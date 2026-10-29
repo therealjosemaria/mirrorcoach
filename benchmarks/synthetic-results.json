@@ -1,0 +1,37 @@
+{
+  "scope": "synthetic landmark counter smoke test only",
+  "cases": [
+    {
+      "case": "synthetic_curls",
+      "expected": 10,
+      "actual": 10,
+      "exact_count_match": true,
+      "frames": 780,
+      "cues": 10,
+      "engine_median_ms": 0.019815,
+      "engine_p95_ms": 0.020556
+    },
+    {
+      "case": "synthetic_reflected_curls",
+      "expected": 10,
+      "actual": 10,
+      "exact_count_match": true,
+      "frames": 780,
+      "cues": 10,
+      "engine_median_ms": 0.019982,
+      "engine_p95_ms": 0.020519
+    },
+    {
+      "case": "synthetic_reflected_upper_arm_displacement",
+      "expected": 10,
+      "actual": 10,
+      "exact_count_match": true,
+      "frames": 780,
+      "cues": 17,
+      "engine_median_ms": 0.020723,
+      "engine_p95_ms": 0.022444
+    }
+  ],
+  "real_mirror_accuracy": null,
+  "capture_to_audible_latency_ms": null
+}

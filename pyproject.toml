@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mirrorcoach"
+version = "0.1.0"
+description = "MirrorCoach landmark replay and curl coaching prototype"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[project.scripts]
+mirrorcoach = "mirrorcoach.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mirrorcoach*"]
+
+[tool.setuptools.package-data]
+"mirrorcoach.vendor" = ["LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"
