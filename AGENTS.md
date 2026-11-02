@@ -219,3 +219,10 @@ checkpoint. At cycle start safely fetch/read current remote AGENTS/protocol/hand
 without overwriting dirty work; at cycle end commit/push compact results and verify
 remote SHA. Record actual sampler/exposure, gradient clipping/norm availability,
 and paired preservation/grounding metrics. Data repair may proceed independently.
+
+
+No arbitrary project wall-clock stop:the user's current Mac window is six hours.
+Fixed per-run update budgets remain for valid comparisons;they are not project
+stops. Continue useful next-cycle work after evaluation,with prereported settings
+before new weights. Follow the later no-wall-clock-cutoff section of the protocol;
+retain regression/nonfinite/resource/stall checks and preserve in-flight snapshots.

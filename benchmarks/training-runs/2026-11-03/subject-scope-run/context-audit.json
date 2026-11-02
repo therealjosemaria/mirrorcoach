@@ -1,0 +1,26 @@
+{
+  "current_run_not_modified": true,
+  "school_hold_records": [
+    {
+      "id": "validation-74-78",
+      "accepted_activity": [
+        "hold"
+      ],
+      "expected_cue": false,
+      "target_person": "Focus on the person wearing the short-sleeved black T-shirt; the hooded person is the coach.",
+      "drill_context": "ordinary_bodyweight"
+    },
+    {
+      "id": "validation-154-158",
+      "accepted_activity": [
+        "hold",
+        "squat"
+      ],
+      "expected_cue": false,
+      "target_person": "Focus on the person wearing the short-sleeved black T-shirt; the hooded person is the coach.",
+      "drill_context": "ordinary_bodyweight"
+    }
+  ],
+  "finding": "SubjectalreadyexplicitinSchoolvalidation;bothdrill_contextordinary_bodyweight,notexplicitholdinstruction.Thepromptlistssquat/holdbutdoesnotoperationallydefine motionvsstationarypose.154\u2013158acceptsbothholdandsquatwhileexpectingnocue. This needs applicability/context audit,not scoreediting or claimingallfourholdclasserrors.",
+  "next_falsifiable_probe": "Frozenweights,same4reusedSchoolwindows,2languages,unchanged8frames;globalactivity/phase taxonomy and cueeligibilitydefinitionsaddedwithoutper-windowobservations. Reusebaselineoutputs;16newgenerationsmaxacross152andcandidate. No weights or sealeddata."
+}

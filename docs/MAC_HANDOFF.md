@@ -5,16 +5,20 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
-Prepared next cycle only — subject/scope data repair. NOT STARTED. Mandatory
-numericreportprotocolcommitted1f02c60;pre-run-settings.jsonmustbepresentedbefore
-newweights. Read benchmarks/training-runs/2026-11-03/data-repair-v2/RESULTS.md.
-68rows/43windows/26videos (24new+44replay);22uncertainrowsexcluded,2oldholdwindows
-restored as4taskrows;no deletion. All68frozenfamilygates pass;exact reconstruction
-verified;300tests pass. No cleantransitionexample claimed. Fullcorrecteddata SHA
-e1be6b8001be4341a844fc5620994293ac34e430d784a4426f1735510b8cff74.
-Subjectidentityandscopeareexplicit;unsupportedexactphaseclaimsremoved.
-Proposedfrom152+Adam,unchanged2e-5optimizer,152updatesmax,68+68+16rowpasses.
-Modelbehaviorhasnotyetbeenmeasuredonthisrepair. No activeprocess.
+Subject/scope datarepair completed and REJECTED.152updates from152+Adam,
+unchanged2e-5/rank8/standardloss,68rows/43windows/26videos. Finaloldactivity21/32
+vs23/32anchor;School32/40vs28/40;newdev12/12vs5/12. Schoolusablecueprecision2/8,
+coverage2/4;hold/demo unwantedcues4/4 andunsupportedSpanishkneelift/unilateral
+cuespersist. Newusablecoverage3/6(allEnglish),language10/12. Keep152;no promotion.
+See subject-scope-run/RESULTS.md,rawscores,semantic-auditandcycle-ledger.
+294.84soptimizer/591.26stotal,8.951GBpeak;reloadexact,base/anchorunchanged.
+No activeprocess;projectcontinues. No arbitraryprojectwall-clockstop perlatestuser
+direction;preservefixedcomparisonupdatebudget and actualregression/resourcechecks.
+Nextfrozenprobe:explicitglobalmotion/hold/applicabilitydefinitions without per-
+windowanswers;Schoolalreadytarget-personexplicit buttaskcontextordinary_bodyweight.
+154–158allowsbothholdandsquatwhileexpectingnocue;do not changeoldlabels to pass.
+Beforeanynewweights reportnumericsettingsagain. Datarepairartifactsremainfrozen,
+exactreconstructionSHAe1be6b...availablein data-repair-v2/. No checkpointdeleted.
 
 Sourceauthorityv3metadataappendsbatches18/19:77videos,50trainpool,6diagnostics,
 8validation,13sealedfinal (monitoring14);deficits20/1/2to70/15/15. Howcast2videos

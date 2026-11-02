@@ -419,3 +419,20 @@ Replay21windows retained11families with at most2windows/family but omitted both
 older holds. Source balance was a heuristic, not behavior-coverage assurance.
 Activity weight1→4 and LR1e-4→2e-5 were separate controlled branches, both rejected;
 never imply the two changes were combined. See the committed run ledgers.
+
+
+## No arbitrary project wall-clock cutoff — later user instruction, 2 November
+
+Mac availability is currently six hours; do not impose an arbitrary30/60minute
+project stop. Continue useful preparation, evaluation and next-cycle work after a
+run finishes. Keep a predeclared optimizer-update budget for causal comparisons;
+this is not a limit on the entire project and does not authorize automatic extra
+epochs. Each new run still needs the numeric previous→proposed report first.
+Future runners must not stop merely because elapsed wall time crosses an invented
+threshold. Preserve nonfinite,resource and measured regression protections;
+investigate genuinely stalled processes rather than blindly wait or restart.
+Do not hotpatch or alter frozen inputs of a healthy in-flight run. If it already
+loaded an older elapsed-time guard, record that fact accurately; finish normally
+when it is below the guard or resume the latest verified checkpoint if interrupted,
+without resetting weights or silently extending the fixed optimizer budget.
+This later instruction supersedes historical arbitrary runtime caps in plans.
