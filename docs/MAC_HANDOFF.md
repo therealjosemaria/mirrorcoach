@@ -5,6 +5,12 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
+V2packetadditionsarrived:SHA27424825c82b6c3c1af2ff214bc2ad0ab0f34764056dceca12d76bcb56e91f1c,
+14units/8publisherfamilies,all112framehashes andexacttrainingrolesverifiedread-only.
+19cumulativeunits/11publisherlabels;notyetvisual/compact-schemaadmitted.No inference
+orweightsfromv2. Keep5unitacquisitionsanityproposal separate;numericreportrequired
+ifexpandeddatachangesrun. Seev2-packet-metadata-check.json forexternalpaths.
+
 
 RunBpublicationblockresolvedwithforwardedstandingauthorization;commit1fdfd07
 pushedandremoteverified. Criteriondiagnosticcompleted86.38s/3.382GB,zero updates:

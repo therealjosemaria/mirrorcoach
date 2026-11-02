@@ -38,3 +38,13 @@ before any weights. Training-fit acquisition is not live coaching validation.
 
 See acquisition-sanity-proposal-v1.json for allnumbers/stops andcriterion-diagnostic/
 for rawper-tokenlosses,masks,base outputs,status andsummary. No newrun hasstarted.
+
+Exact source-criterion acquisition is deliberately a training-fit diagnostic. More
+than one general cue may be reasonable on an active demonstration;0/5newcriteria
+is not a claim that every generic lowering instruction is inherently incorrect.
+The setup/held-context violations and invented instructions are separate errors.
+
+V2additions arrived after this diagnostic:14units/8publisherfamilylabels,112frame
+hashes and exacttrainingroles verified read-only. No visuals/modeltargets admitted
+yet. Combinedv1/v2has19units/11publisherfamilylabels,not verifiedperson-disjoint.
+The5unitexposuresanityproposal is not silently replaced by a19unittrainingrun.
