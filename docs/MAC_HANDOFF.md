@@ -51,13 +51,16 @@ and foundation pretraining absence are unproven. No new teacher/student calls or
 training admission from this extension. Section extraction policy must explicitly
 upgrade its pinned authority hash before processing new training-pool sources.
 
-Next decisive check: frozen step152/304, identical prompts/framecount/resolution,
-full interval versus visibly active-phase ranges on existing development sources,
-with actual frame-time metadata. No weight update until paired outputs support a
-concrete correction. Input timing/patch/LoRA/optimizer audits found no demonstrated
-configuration fault. Privileged text observations leaked activity words and are
-not proof the vision encoder is broken. More tests are software evidence, not
-coaching accuracy. See docs/SECTION_TRANSFER.md for section-only transport.
+Latest frozen sampling diagnostic completed:20generations,5existingdevwindows,
+3publisherfamilies,zero updates. Step152 full/active5/5→5/5;unweighted3042/5→2/5.
+One moving-window recovery and one regression cancel; tighter crops are not a
+sufficient correction. Standing/null1/1both. Timestamp audits10/10 match actual
+selected-frame means. See active-phase-diagnostic/RESULTS.md and raw paired outputs.
+This is inference sensitivity, not a causal training ablation or new test.
+No active process, no further update. Before another run, discriminate remaining
+train/eval representation or phase-target ambiguity on matched development inputs;
+no automatic third LR branch. Keep152. docs/SECTION_TRANSFER.md describes future
+section-only transfer.
 
 ## Latest new-video transfer — DC-030,1 November
 

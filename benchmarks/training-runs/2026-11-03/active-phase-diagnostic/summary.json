@@ -1,0 +1,57 @@
+{
+  "status": "completed",
+  "training_updates": 0,
+  "new_generation_calls": 20,
+  "independent_development_windows": 5,
+  "publisher_families": 3,
+  "counts": {
+    "step152": {
+      "full_interval": {
+        "activity_correct": 5,
+        "windows": 5,
+        "movement_recognition": 4,
+        "movement_windows": 4,
+        "standing_null_correct": 1,
+        "standing_windows": 1
+      },
+      "active_subinterval": {
+        "activity_correct": 5,
+        "windows": 5,
+        "movement_recognition": 4,
+        "movement_windows": 4,
+        "standing_null_correct": 1,
+        "standing_windows": 1
+      }
+    },
+    "step304": {
+      "full_interval": {
+        "activity_correct": 2,
+        "windows": 5,
+        "movement_recognition": 1,
+        "movement_windows": 4,
+        "standing_null_correct": 1,
+        "standing_windows": 1
+      },
+      "active_subinterval": {
+        "activity_correct": 2,
+        "windows": 5,
+        "movement_recognition": 1,
+        "movement_windows": 4,
+        "standing_null_correct": 1,
+        "standing_windows": 1
+      }
+    }
+  },
+  "seconds": 39.97646254207939,
+  "peak_mlx_bytes": 2603564696,
+  "timestamp_cases_verified": 10,
+  "decision": "Active-phase cropping insufficient; retain152, no furtherweightupdate",
+  "limitations": [
+    "Development-only panel selected from previously inspected windows; no statistical generalization claim",
+    "4movementwindows plus1standingcontrol; no fade/holdcases",
+    "Bothconditions freshly resampled from lossless Pi sections and use accurate actualframeindex metadata; not exact reproduction of older8frame2fpscache",
+    "Crop choice changes temporal evidence/temporal span,not label or prompt; no proof this caused trainingregression",
+    "Unweighted304 compared,notweighted304; no claim about all checkpoints",
+    "Allfinalfamiliessealed; expected source-offset quantization <=1frame"
+  ]
+}

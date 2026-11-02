@@ -1,0 +1,19 @@
+{
+  "models": [
+    "step152",
+    "unweighted304"
+  ],
+  "conditions": [
+    "full_interval",
+    "active_subinterval"
+  ],
+  "same_prompt": true,
+  "frames_each": 8,
+  "resolution": "exact cached baseline width/height for each source; same bothconditions",
+  "max_calls": 20,
+  "training_updates": 0,
+  "selection_before_outputs": true,
+  "metadata": "Decode all section framePTS; choose nearest actual8frames to evenly spaced bincenters; pass actualselectedframeindices and sectionfps; record sourceoffset and codecquantization. No repeat/interpolation frames.",
+  "decision": "Descriptive paired recognition and cue outputs on4movementwindows+1standingcontrol. Recovery in304 supports sampling-sensitive hypothesis, not training causation; no recovery requires further hypothesis and no automatic weightupdate.",
+  "not_new_test": true
+}
