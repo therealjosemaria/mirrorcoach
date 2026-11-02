@@ -1,0 +1,1266 @@
+[
+  {
+    "id": "back-only-wodstar-chest-maintenance",
+    "source_id": "3gqTBy0KlxM",
+    "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+    "family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+    "experiment_split": "train",
+    "requested_intent": "back_coaching",
+    "expected_activity": "transition",
+    "expected_cue": "Keep your chest lifted.",
+    "input_kind": "checked_frames",
+    "checked_frames": [
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-wodstar-chest-maintenance/0.jpg",
+        "sha256": "2622e761749254e2246b45106438e5e8e178a2acfaa5e7d1dd83daca02b7419f",
+        "source_time": 21.0215,
+        "section_time": 1.502
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-wodstar-chest-maintenance/1.jpg",
+        "sha256": "fe2f3327320789162b8132093af0fc5859768f90d8cf057bf0cfc10e02ab0650",
+        "source_time": 21.7305,
+        "section_time": 2.211
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-wodstar-chest-maintenance/2.jpg",
+        "sha256": "46070f7cddb4808b6db61e68c06ced064b21c8ac593019fa8b3c75ebb0d0290b",
+        "source_time": 22.439500000000002,
+        "section_time": 2.92
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-wodstar-chest-maintenance/3.jpg",
+        "sha256": "3744c07394bb7f616f643cb9c6b35d2ebef5e2a70206cb61808c9ea337b3e036",
+        "source_time": 23.148500000000002,
+        "section_time": 3.629
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-wodstar-chest-maintenance/4.jpg",
+        "sha256": "955bd6fc81665550671f148a8afb104b57d573a305c5e676d214798b25a85d8e",
+        "source_time": 23.8575,
+        "section_time": 4.338
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-wodstar-chest-maintenance/5.jpg",
+        "sha256": "e5e7556148f17a34a6b6ef1cdb8a2de328d67e9926d9a56a58f40a898f8d7339",
+        "source_time": 24.5665,
+        "section_time": 5.047
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-wodstar-chest-maintenance/6.jpg",
+        "sha256": "496dbd690c9b7ce52489f3546826a20f35a59e9fb27263edd7988bd174f5d655",
+        "source_time": 25.2755,
+        "section_time": 5.756
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-wodstar-chest-maintenance/7.jpg",
+        "sha256": "4a5550ef2b631f195e1dc92ad9c8c7d026dc39f15c0b94c76d9ef3a86ce0e2a4",
+        "source_time": 25.9845,
+        "section_time": 6.465
+      }
+    ],
+    "visual_window_source_seconds": [
+      21,
+      26
+    ],
+    "intended_person": "single woman in dark sports top and shorts",
+    "visual_alignment_evidence": "All8selectedframes show standing then lowering then bottom hold. Maintenance cue, never continued lowering.",
+    "support_load": "unsupported_unloaded_bodyweight",
+    "section": {
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/wodstar-chest-maintenance/cache/d2bef56e26446913b7f9acac7a8c01b9ec8d44900d5c5c6e909f92154373ed05.mkv",
+      "section_sha256": "b2c27b5f8dfe4ebfb949cf0b64f1b589d497f33df3d7d855bb886c2f16bc3a14",
+      "source_start": 19.5195,
+      "source_end": 27.5275,
+      "duration_seconds": 8.008,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 19.5195,
+        "max_frame_mapping_error_seconds": 0.0005000000000023874,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 19.519501133786846,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      }
+    },
+    "instruction_evidence": {
+      "segment_ids": [
+        6
+      ],
+      "original_quotes": [
+        "lifting the chest"
+      ],
+      "raw_transcript_sha256": "24b52c24297f1fa3c1202d5b2e7e824ceec3145de6fedb8f09f25950715a7422",
+      "raw_teacher_sha256": "bda8b855c0ee90842b405c1e79fe5a90468c6e21e00b329d856ee4038f044cb4"
+    }
+  },
+  {
+    "id": "back-only-marine-chest-feet",
+    "source_id": "551837",
+    "source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+    "family": "USMC_FFI_2017_Holfinger",
+    "experiment_split": "train",
+    "requested_intent": "back_coaching",
+    "expected_activity": "squat",
+    "expected_cue": "Keep your chest up.",
+    "input_kind": "checked_frames",
+    "checked_frames": [
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-marine-chest-feet/0.jpg",
+        "sha256": "a5ffe477396470fecaa37fb6b618a6057c8deadfaa1a0aa05d0685c464b39590",
+        "source_time": 15.503633,
+        "section_time": 1.502
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-marine-chest-feet/1.jpg",
+        "sha256": "ce33b9b5db2b7467195256ac8eb6c716b9f1c52d17e6ce81bc336500b96e46bb",
+        "source_time": 16.403633,
+        "section_time": 2.402
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-marine-chest-feet/2.jpg",
+        "sha256": "7199a4de69b8ae50fd0b15a79fd7ff42cc5de66e275dbf695370fe644be8d71d",
+        "source_time": 17.304633,
+        "section_time": 3.303
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-marine-chest-feet/3.jpg",
+        "sha256": "94bc52dc49604f17dea3455964a4afc877267fa6e6bb3781389acba39b9db620",
+        "source_time": 18.205633,
+        "section_time": 4.204
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-marine-chest-feet/4.jpg",
+        "sha256": "cf5d9fb64efee06a20058157f29cc5200a6932339339bcd9131a3c4dc87a19cd",
+        "source_time": 19.073633,
+        "section_time": 5.072
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-marine-chest-feet/5.jpg",
+        "sha256": "675bc182ea9436637a075fd94c5b441c22f3995804db15655eaa59700921faf0",
+        "source_time": 19.974633,
+        "section_time": 5.973
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-marine-chest-feet/6.jpg",
+        "sha256": "7022b5dd89aa2f2b32385210921aa0f5fbc78289bf94fa3c92eec43512929f00",
+        "source_time": 20.875633,
+        "section_time": 6.874
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-marine-chest-feet/7.jpg",
+        "sha256": "8fa798ac8372a6fcd417fe39755024e776d22a443111bc89a68260ae4d0b02c8",
+        "source_time": 21.775633,
+        "section_time": 7.774
+      }
+    ],
+    "visual_window_source_seconds": [
+      15.48,
+      21.8
+    ],
+    "intended_person": "single man in green shirt and shorts",
+    "visual_alignment_evidence": "All8selectedframes show two cycles with standing transitions; keep chest and visible flat-foot geometry maintenance, no pressure claim.",
+    "support_load": "unsupported_unloaded_bodyweight",
+    "section": {
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/marine-chest-feet/cache/ac72fac76ab1874989407421a706026bdd70d55545afc6e0d3697acb09f49932.mkv",
+      "section_sha256": "866f8971e784d7acf24f44aa0f28ff925d36ad24de31736a9cff70af84e170b4",
+      "source_start": 14.001633,
+      "source_end": 23.310933,
+      "duration_seconds": 9.309,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 14.001633,
+        "max_frame_mapping_error_seconds": 0.0005000000000023874,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 14.001645833333333,
+        "audio_boundary_uncertainty_seconds": 2.0833333333333333e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      }
+    },
+    "instruction_evidence": {
+      "segment_ids": [
+        2
+      ],
+      "original_quotes": [
+        "keep the chest up",
+        "feet flat on the deck"
+      ],
+      "raw_transcript_sha256": "174bdace2ac75c4ab80cdd0b0d9ffca902f1c6c36527e64eab100d75e6569903",
+      "raw_teacher_sha256": "eaaaff70d66bb764f0f510a0251ae54c654cf783a849012551056632b13c6836"
+    }
+  },
+  {
+    "id": "back-only-emily-bottom-hold-trunk",
+    "source_id": "AjS8ibRzTiU",
+    "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+    "family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+    "experiment_split": "train",
+    "requested_intent": "back_coaching",
+    "expected_activity": "hold",
+    "expected_cue": "Keep your torso steady in this hold.",
+    "input_kind": "checked_frames",
+    "checked_frames": [
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-emily-bottom-hold-trunk/0.jpg",
+        "sha256": "93245b791ebc72f3e67184d5e0c22d40a16256b306054905a3dd122181ff535b",
+        "source_time": 124.4,
+        "section_time": 1.48
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-emily-bottom-hold-trunk/1.jpg",
+        "sha256": "8677df6f15c324ac91f7fd8f4e388b8d98a5003aa5fc46072e8ac3ef84afe40e",
+        "source_time": 124.96000000000001,
+        "section_time": 2.04
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-emily-bottom-hold-trunk/2.jpg",
+        "sha256": "75508917da92c6749cd4eae257ff98d7ea5a2eabfb417b0a8fe08d5e9261e3c8",
+        "source_time": 125.52,
+        "section_time": 2.6
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-emily-bottom-hold-trunk/3.jpg",
+        "sha256": "8a85c7b79ae30098104fd381f8b1dd6cf605822c4b1f02fe7036df4479b65245",
+        "source_time": 126.08,
+        "section_time": 3.16
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-emily-bottom-hold-trunk/4.jpg",
+        "sha256": "5ebde0261485130d9b1823ebb08c031383f7ef5aaadc391e898bb9edaf310a93",
+        "source_time": 126.68,
+        "section_time": 3.76
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-emily-bottom-hold-trunk/5.jpg",
+        "sha256": "5d088f052c218145f40a21d1a1a408ac985d54d53c75a3c835e8fe617ddd65fc",
+        "source_time": 127.24000000000001,
+        "section_time": 4.32
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-emily-bottom-hold-trunk/6.jpg",
+        "sha256": "06eacf3c38014a2539627cc64b9a8ddc8aae5469d05362f6b4ad09331dab5393",
+        "source_time": 127.8,
+        "section_time": 4.88
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-emily-bottom-hold-trunk/7.jpg",
+        "sha256": "de255647e3604f8aac40ce5aa2cd79e483389ffe47c60b3f270a08d6f20cce25",
+        "source_time": 128.36,
+        "section_time": 5.44
+      }
+    ],
+    "visual_window_source_seconds": [
+      124.4,
+      128.4
+    ],
+    "intended_person": "single woman in green top",
+    "visual_alignment_evidence": "Native row6 at124.74 and127.78s shows bottom hold; standing transition at130.82s excluded from training window. Maintain position, never keep lowering.",
+    "support_load": "unsupported_unloaded_bodyweight",
+    "section": {
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/emily-bottom-hold-trunk/cache/ba31ec6df9c6e3407d98cb0f33ad45d0f510234dd95f62f93ad75eb9720410d9.mkv",
+      "section_sha256": "9e106a6946bbeb6d6946900cee850e03e3f5292592cb1930c6cf3e3e3d65e9e6",
+      "source_start": 122.92,
+      "source_end": 129.92,
+      "duration_seconds": 7.0,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 122.92,
+        "max_frame_mapping_error_seconds": 2.842170943040401e-14,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 122.92,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      }
+    },
+    "instruction_evidence": {
+      "segment_ids": [
+        23
+      ],
+      "original_quotes": [
+        "torso is maintaining that upright position"
+      ],
+      "raw_transcript_sha256": "40783ed638a70ab022bcf16baf320fd7be365029782550b1fa3d26bd75d42ced",
+      "raw_teacher_sha256": "3f65facacd5dc096f0ec5d9d70fc6b9f85c12680354a016eb673109349482ad7"
+    }
+  },
+  {
+    "id": "back-only-ucla-chest-maintenance",
+    "source_id": "zhGVm7IBPuY",
+    "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+    "family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+    "experiment_split": "development",
+    "requested_intent": "back_coaching",
+    "expected_activity": "squat",
+    "expected_cue": "Keep your chest tall.",
+    "input_kind": "checked_frames",
+    "checked_frames": [
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-ucla-chest-maintenance/0.jpg",
+        "sha256": "eaabfdd29a48c3f6e03ab92e95e21b63b42962bac101f1ca4a5632a520e20cff",
+        "source_time": 29.830299999999998,
+        "section_time": 1.502
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-ucla-chest-maintenance/1.jpg",
+        "sha256": "4fc6835bd2c3e81caf9b34623538995125cea97057e4f440459d6c89537ee1d2",
+        "source_time": 31.6653,
+        "section_time": 3.337
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-ucla-chest-maintenance/2.jpg",
+        "sha256": "6eeaaaa19b2749578bcc9c2fbcbeeb123ae8145e6cecc2b101060c8694a68f15",
+        "source_time": 33.5333,
+        "section_time": 5.205
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-ucla-chest-maintenance/3.jpg",
+        "sha256": "91f7e1edc26c77e1110601b743817159129fef906ecf248da52957679b4bddad",
+        "source_time": 35.3683,
+        "section_time": 7.04
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-ucla-chest-maintenance/4.jpg",
+        "sha256": "3e5c38c8c5051cacbe04feeca6b286fc9b6df1ac5672f497ecf2029cab2368d3",
+        "source_time": 37.2373,
+        "section_time": 8.909
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-ucla-chest-maintenance/5.jpg",
+        "sha256": "84d3d770122081fa41154353da8eb2d02ecd96fe1888d1a2753a7f5c3878555c",
+        "source_time": 39.0723,
+        "section_time": 10.744
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-ucla-chest-maintenance/6.jpg",
+        "sha256": "5a343b622c9d27c1f9e1b54f79e2a7eeaaf623247702241a5d602c183bf685aa",
+        "source_time": 40.9413,
+        "section_time": 12.613
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-ucla-chest-maintenance/7.jpg",
+        "sha256": "73d6ebe2dc7b51e85ce194c6a0895919379dca66eecd333c592aaef0cef1b722",
+        "source_time": 42.7763,
+        "section_time": 14.448
+      }
+    ],
+    "visual_window_source_seconds": [
+      29.82,
+      42.8
+    ],
+    "intended_person": "single man in gray UCLA shirt and dark shorts",
+    "visual_alignment_evidence": "Reviewed recut29.82..42.8s excludes outro. Actual8frames show front and side squat cycles with standing transitions; no ongoing descent command.",
+    "support_load": "unsupported_unloaded_bodyweight",
+    "section": {
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/zhGVm7IBPuY/cache/51de53f02c15fff0b010399ced6ad84d17fb7a34385e84ffe6889aaec0b7b322.mkv",
+      "section_sha256": "b949e5e9225cef7ce686aa9e8ceaee0b2d8bccd20288aba682b77266dc594524",
+      "source_start": 28.3283,
+      "source_end": 44.310933,
+      "duration_seconds": 15.982,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 28.3283,
+        "max_frame_mapping_error_seconds": 0.0005000000000023874,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 28.32832199546485,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      }
+    },
+    "supports": [
+      {
+        "segment_id": 3,
+        "source_context_segment_ids": [
+          "2",
+          "3"
+        ],
+        "source_quote": "chest remains tall",
+        "English_support": "chest remains tall",
+        "raw_teacher_cue": "Keep chest tall",
+        "cross_segment_support_repaired_from_adjacent_original_text": true
+      }
+    ]
+  },
+  {
+    "id": "back-only-canberra-chest-maintenance",
+    "source_id": "Lk7l09-m1LU",
+    "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+    "family": "UCx0iVVV9Oj20rI_rrjyc5Dw",
+    "experiment_split": "development",
+    "requested_intent": "back_coaching",
+    "expected_activity": "squat",
+    "expected_cue": "Keep your chest up and open.",
+    "input_kind": "checked_frames",
+    "checked_frames": [
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-canberra-chest-maintenance/0.jpg",
+        "sha256": "fed53c311561fbc9a293209dac52846e17beb054697a184989d9f7beb5555b10",
+        "source_time": 30.066667,
+        "section_time": 1.5
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-canberra-chest-maintenance/1.jpg",
+        "sha256": "3e71bac0f2b0fae9d57ec6f4c84596afd3cf0b5c5003171c96496f23227cbb7b",
+        "source_time": 30.166667,
+        "section_time": 1.6
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-canberra-chest-maintenance/2.jpg",
+        "sha256": "1b97f26ed40a3230ad33ba9a2f641862292a822da427213c7597a18d5f239ea7",
+        "source_time": 31.099667,
+        "section_time": 2.533
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-canberra-chest-maintenance/3.jpg",
+        "sha256": "1fc3854542b4d39e1e15b9e67a2ffb50e3832c56c5f2c417cea9c0904f6cf891",
+        "source_time": 33.133667,
+        "section_time": 4.567
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-canberra-chest-maintenance/4.jpg",
+        "sha256": "d484c3b658a2d90cb73ab6b112e319a1f6f07ae7c7eed99156ba482cb0e19e36",
+        "source_time": 34.166667,
+        "section_time": 5.6
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-canberra-chest-maintenance/5.jpg",
+        "sha256": "2a0dac480ef89c4b83cf82e5a8dd8b05db94f874f402bbab0346e552d0af1f99",
+        "source_time": 35.199667,
+        "section_time": 6.633
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-canberra-chest-maintenance/6.jpg",
+        "sha256": "799033e0b7ba6b7146de5940c20866160bde4c3fcd93d6846971ad130e8a5fec",
+        "source_time": 36.199667,
+        "section_time": 7.633
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-canberra-chest-maintenance/7.jpg",
+        "sha256": "0180746867cd09d7d61fc926fa54de00e38b77b70fe10c5a69eb906d72fb9f15",
+        "source_time": 37.233667,
+        "section_time": 8.667
+      }
+    ],
+    "visual_window_source_seconds": [
+      30.04,
+      37.24
+    ],
+    "intended_person": "central woman in teal top, isolated by original-pixel crop x244,y44,width152,height272",
+    "visual_alignment_evidence": "All8selectedframes reviewed after replacing one source-crossfade ghost frame with actual clear source frame30.166667s. Crop excludes other triptych views; head/feet/knees/trunk remain visible. Chest cue narrowed to visible geometry, no neck/spinal diagnosis.",
+    "support_load": "unsupported_unloaded_bodyweight",
+    "section": {
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/Lk7l09-m1LU/cache/ce1927dbd11ad42adb6b01dd27e467d5316fffb2649258354323ada0196521bc.mkv",
+      "section_sha256": "03a9980eb28f3b0aca06aba15741ccab04a69330865118d85161e9cddac557d5",
+      "source_start": 28.566667,
+      "source_end": 43.466667,
+      "duration_seconds": 14.9,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 28.566667,
+        "max_frame_mapping_error_seconds": 0.0003340000000022769,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 28.566689342403627,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      }
+    },
+    "supports": [
+      {
+        "segment_id": 5,
+        "source_context_segment_ids": [
+          "5"
+        ],
+        "source_quote": "Your chest should be up and open, eyes looking ahead to keep neck and spine alignment",
+        "English_support": "Your chest should be up and open, eyes looking ahead to keep neck and spine alignment.",
+        "raw_teacher_cue": "Keep chest up and open, eyes looking ahead to maintain neck and spine alignment.",
+        "cross_segment_support_repaired_from_adjacent_original_text": false
+      }
+    ]
+  },
+  {
+    "id": "back-only-washington-stance-chest",
+    "source_id": "MdUaeVJGyR0",
+    "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+    "family": "UCPDohXN6jIefij0p3hA_4vw",
+    "experiment_split": "train",
+    "requested_intent": "back_setup",
+    "expected_activity": "standing",
+    "expected_cue": "Keep your chest up.",
+    "input_kind": "checked_frames",
+    "checked_frames": [
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/0.jpg",
+        "sha256": "9ba2dff98e8f70d373c7a2728b993f57b118410dcd6b599490e7d1021f35467e",
+        "source_time": 18.227041999999997,
+        "section_time": 1.502
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/1.jpg",
+        "sha256": "07c49be59c5da339a3c8e4247e16a124231c0b1cb4e9a16ede4c92a616afa7a2",
+        "source_time": 18.644042,
+        "section_time": 1.919
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/2.jpg",
+        "sha256": "b7177f261867f01e3d47eb7b71bfa090f95c8d2491db1f759c6a62441f186629",
+        "source_time": 19.019042,
+        "section_time": 2.294
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/3.jpg",
+        "sha256": "9d1596705c3565334b80231b43bd32af1164958affcc8bf8f0b12c9138daec6e",
+        "source_time": 19.436041999999997,
+        "section_time": 2.711
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/4.jpg",
+        "sha256": "8dae397541421fb6adb85e49d6be58f88eb3975b4562f4354ac063af32fa36d7",
+        "source_time": 19.853042,
+        "section_time": 3.128
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/5.jpg",
+        "sha256": "06c3be3dd416187ad3401b1113800635b11c971a00a3f8d795873bd96fd9a9ce",
+        "source_time": 20.270041999999997,
+        "section_time": 3.545
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/6.jpg",
+        "sha256": "0b9aad28c6b1dc303149d37c7e7a69c314eb8ccdc06365d22944076f4bad3394",
+        "source_time": 20.646041999999998,
+        "section_time": 3.921
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/7.jpg",
+        "sha256": "0d06e171e000a72ce3540947699e1d4851e4f0f7f1198149ee9c4e3657b24185",
+        "source_time": 21.063042,
+        "section_time": 4.338
+      }
+    ],
+    "visual_window_source_seconds": [
+      18.2,
+      21.08
+    ],
+    "intended_person": "single person in gray top and red trousers",
+    "visual_alignment_evidence": "All8actualframes show standing setup/teaching; adjacent box is not used. No squat-motion label.",
+    "support_load": "unsupported_unloaded_bodyweight",
+    "section": {
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/MdUaeVJGyR0/cache/ad9dbe028e1954830432b7e1ea6d2dd070435c4ba72448cdfafe81cadfc76864.mkv",
+      "section_sha256": "74d56c3b0c67daa69d58d810fde4cd199d37c4c629a6e59aaf2f064d5b098654",
+      "source_start": 16.725042,
+      "source_end": 22.605917,
+      "duration_seconds": 5.88,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 16.725042,
+        "max_frame_mapping_error_seconds": 0.0004999999999988347,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 16.725056689342402,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      }
+    },
+    "supports": [
+      {
+        "segment_id": 3,
+        "source_context_segment_ids": [
+          "3"
+        ],
+        "source_quote": "Feet underneath your shoulders",
+        "English_support": "Feet underneath your shoulders",
+        "raw_teacher_cue": "Position feet under shoulders",
+        "cross_segment_support_repaired_from_adjacent_original_text": false
+      },
+      {
+        "segment_id": 3,
+        "source_context_segment_ids": [
+          "3"
+        ],
+        "source_quote": "chest is going to stay up",
+        "English_support": "chest is going to stay up",
+        "raw_teacher_cue": "Keep chest up",
+        "cross_segment_support_repaired_from_adjacent_original_text": false
+      }
+    ]
+  },
+  {
+    "id": "back-only-hawkes-knees-back",
+    "source_id": "oN0mB5oLXHY",
+    "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+    "family": "UCmVPDTBuR2S35eg6gOgDKxw",
+    "experiment_split": "development",
+    "requested_intent": "back_coaching",
+    "expected_activity": "hold",
+    "expected_cue": "Keep your back reasonably straight.",
+    "input_kind": "checked_frames",
+    "checked_frames": [
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-hawkes-knees-back/0.jpg",
+        "sha256": "008f5d5e8a68ff7cb46bad305613638efa13aca61cf53bccacd802659dc3e908",
+        "source_time": 51.64,
+        "section_time": 1.52
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-hawkes-knees-back/1.jpg",
+        "sha256": "d67c7ac60c5558a450a72034024835c9de59d6a34d2e94b84ac6ebe462cc1b0f",
+        "source_time": 52.72,
+        "section_time": 2.6
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-hawkes-knees-back/2.jpg",
+        "sha256": "0566473ef8acc76815b2bd581062ed061726c9aea0adff90ad709f4e5597d807",
+        "source_time": 53.8,
+        "section_time": 3.68
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-hawkes-knees-back/3.jpg",
+        "sha256": "ca5ae4088ddabda3829eb2d182b6f6ba2fe1120f0ef5e3a80efd5ef47c28b301",
+        "source_time": 54.879999999999995,
+        "section_time": 4.76
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-hawkes-knees-back/4.jpg",
+        "sha256": "9898e2f5e33193c274a699a6a655808f272de2be7011d544c46abcb16ac5397f",
+        "source_time": 55.919999999999995,
+        "section_time": 5.8
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-hawkes-knees-back/5.jpg",
+        "sha256": "a35f918b954b550b81aae6cd478cadfc00f88dfc41751eebcbdaa7889aa6c6b1",
+        "source_time": 57.0,
+        "section_time": 6.88
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-hawkes-knees-back/6.jpg",
+        "sha256": "91902836442e6d832f254fe6c8c4a302418b7dc8fe2b475dd14f9df57e55ce90",
+        "source_time": 58.08,
+        "section_time": 7.96
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-hawkes-knees-back/7.jpg",
+        "sha256": "b02a6350a062867590aa34f920f0c21cddfcdc0f41af14c9b9cf98d85592a5ca",
+        "source_time": 59.16,
+        "section_time": 9.04
+      }
+    ],
+    "visual_window_source_seconds": [
+      51.6,
+      59.18
+    ],
+    "intended_person": "single man wearing black top and black striped trousers",
+    "visual_alignment_evidence": "All8model frames and an additional32-frame dense QA contact show bottom hold across front/close/side source-camera edits. Maintenance cue only; no command to keep lowering. Reasonably straight preserves source degree; no 3D spinal correctness claim.",
+    "support_load": "unsupported_unloaded_bodyweight",
+    "section": {
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/oN0mB5oLXHY/cache/387a25f2d869fd59ed435923d81fd68ee5775c93038bfd9310f0ef7321cb711b.mkv",
+      "section_sha256": "f4e071fb5049a129e78ffbd00cc0a3d3d57c8aeb1c2d9d8dc54ff94b8d58038c",
+      "source_start": 50.12,
+      "source_end": 60.68,
+      "duration_seconds": 10.56,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 50.12,
+        "max_frame_mapping_error_seconds": 7.105427357601002e-15,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 50.12,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      }
+    },
+    "supports": [
+      {
+        "segment_id": 9,
+        "source_context_segment_ids": [
+          "9"
+        ],
+        "source_quote": "Your knees should follow the plane of your feet",
+        "English_support": "Your knees should follow the plane of your feet",
+        "raw_teacher_cue": "Keep knees tracking over the feet.",
+        "cross_segment_support_repaired_from_adjacent_original_text": false
+      },
+      {
+        "segment_id": 9,
+        "source_context_segment_ids": [
+          "9",
+          "10"
+        ],
+        "source_quote": "Your back should stay reasonably straight throughout",
+        "English_support": "Your back should stay reasonably straight throughout",
+        "raw_teacher_cue": "Keep your back reasonably straight.",
+        "cross_segment_support_repaired_from_adjacent_original_text": true
+      }
+    ]
+  },
+  {
+    "id": "contrast-ucla-stance",
+    "source_id": "zhGVm7IBPuY",
+    "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+    "family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+    "experiment_split": "development",
+    "requested_intent": "back_coaching",
+    "expected_activity": "standing",
+    "expected_cue": null,
+    "input_kind": "checked_frames",
+    "checked_frames": [
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/ucla-stance/0.jpg",
+        "sha256": "d7d41e6740bdb2f0e5833ec0bfd28675df55969df5e7b8b785353c2465ddabda",
+        "source_time": 11.512,
+        "section_time": 1.502
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/ucla-stance/1.jpg",
+        "sha256": "ce734ea2af2b3fa9f9f460eb7c0a1ef0ca2558916bd3d9eefec726e0f7183317",
+        "source_time": 12.646,
+        "section_time": 2.636
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/ucla-stance/2.jpg",
+        "sha256": "8d36c7dfb2a24ce7466c906f823d93b924a3f260f563d9bcf2b3feb98c436f96",
+        "source_time": 13.78,
+        "section_time": 3.77
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/ucla-stance/3.jpg",
+        "sha256": "facf8c4ab5879b8d2be25a21bd9051ecaa939f5188a0e375a2299003765f74ba",
+        "source_time": 14.915,
+        "section_time": 4.905
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/ucla-stance/4.jpg",
+        "sha256": "1d3eb2e62b7314789c1ddaea1abd0af8620f0c55024cadf1c403a4f570a9ab9d",
+        "source_time": 16.083,
+        "section_time": 6.073
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/ucla-stance/5.jpg",
+        "sha256": "7cd7e6f2729a5e6d186ef19717f2df7e98a91b7f56d0895d90c0dd5e47b2e1a8",
+        "source_time": 17.217,
+        "section_time": 7.207
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/ucla-stance/6.jpg",
+        "sha256": "c3f4f8da96cbb128d297307e6678d224fe9520af569df9ebbc492ed497dbdc88",
+        "source_time": 18.352,
+        "section_time": 8.342
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/ucla-stance/7.jpg",
+        "sha256": "15df4c63032c222e73bdfd73515c8e7e1e466f9cf75ba24ea574727f7c7d7acb",
+        "source_time": 19.486,
+        "section_time": 9.476
+      }
+    ],
+    "visual_window_source_seconds": [
+      11.5,
+      19.5
+    ],
+    "intended_person": "single man in gray UCLA shirt and dark shorts",
+    "visual_alignment_evidence": "Reviewed recut11.5..19.5s removes title cards; all8actualframes show standing stance adjustment, feet/knees/trunk visible.",
+    "support_load": "unsupported_unloaded_bodyweight",
+    "section": {
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/zhGVm7IBPuY/cache/41718f19734b606cceba75fb43c0bd2827a51c194cac8544f81d22754b1b67ee.mkv",
+      "section_sha256": "7739c22ad7f75a2ae19ce6e55fe2db76b8a79d9d2176c829eda0f7055091f7e4",
+      "source_start": 10.01,
+      "source_end": 21.021,
+      "duration_seconds": 11.011,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 10.01,
+        "max_frame_mapping_error_seconds": 0.0005000000000023874,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 10.01,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      }
+    },
+    "supports": [
+      {
+        "segment_id": 0,
+        "source_context_segment_ids": [
+          "0"
+        ],
+        "source_quote": "place your feet shoulder with a part",
+        "English_support": "place your feet shoulder width apart",
+        "raw_teacher_cue": "Place feet shoulder-width apart",
+        "cross_segment_support_repaired_from_adjacent_original_text": false
+      }
+    ]
+  },
+  {
+    "id": "contrast-hawkes-stance",
+    "source_id": "oN0mB5oLXHY",
+    "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+    "family": "UCmVPDTBuR2S35eg6gOgDKxw",
+    "experiment_split": "development",
+    "requested_intent": "back_coaching",
+    "expected_activity": "standing",
+    "expected_cue": null,
+    "input_kind": "checked_frames",
+    "checked_frames": [
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/hawkes-stance/0.jpg",
+        "sha256": "f0dd6a6d1656ed870f33fa1ab1df0a7c00ddc7c44cc7fb605755009b24dbeca4",
+        "source_time": 26.52,
+        "section_time": 1.52
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/hawkes-stance/1.jpg",
+        "sha256": "e5219877ee69d70c4b158ba459274193ac46e7c7b18c82199febd02d4c53978e",
+        "source_time": 27.759999999999998,
+        "section_time": 2.76
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/hawkes-stance/2.jpg",
+        "sha256": "f2ba2ef6e87086d22208c7d3d3a29d07226995a4f0ffa8da7bdfce48ec34e1b6",
+        "source_time": 29.04,
+        "section_time": 4.04
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/hawkes-stance/3.jpg",
+        "sha256": "606d55e1a51263bc266dee45996ec8ac987ca2a38ac0464f68764e8f64665b3a",
+        "source_time": 30.28,
+        "section_time": 5.28
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/hawkes-stance/4.jpg",
+        "sha256": "611a6473b51cfffcdf1629720f5a63a14e14c479e81457f15bdbf82098d1f569",
+        "source_time": 31.52,
+        "section_time": 6.52
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/hawkes-stance/5.jpg",
+        "sha256": "3baf7e092fd6dbdd883ec197e2d76e8cc81f913b8e6cfa631641d62d95ae5531",
+        "source_time": 32.76,
+        "section_time": 7.76
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/hawkes-stance/6.jpg",
+        "sha256": "3baf7e092fd6dbdd883ec197e2d76e8cc81f913b8e6cfa631641d62d95ae5531",
+        "source_time": 34.04,
+        "section_time": 9.04
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/hawkes-stance/7.jpg",
+        "sha256": "f7f70b354ed8049bcca33452955914e13aef2a0bfcfb915211aff56ee91fc028",
+        "source_time": 35.28,
+        "section_time": 10.28
+      }
+    ],
+    "visual_window_source_seconds": [
+      26.5,
+      35.3
+    ],
+    "intended_person": "single man wearing black top and black striped trousers",
+    "visual_alignment_evidence": "Recut26.5..35.3s excludes logo/pain marketing. All8actualframes show standing feet/knees/torso; head partly cropped but stance target visible, no medical claim.",
+    "support_load": "unsupported_unloaded_bodyweight",
+    "section": {
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/oN0mB5oLXHY/cache/e95fd7192cff8b8e6d1f50df6fbf5181f6085ff91a64a4fd450f6e49ced37e8d.mkv",
+      "section_sha256": "ff8b9c7a28a64b41bc393c1997420b7173d62f6961e315684bf8062faa0827a8",
+      "source_start": 25.0,
+      "source_end": 36.8,
+      "duration_seconds": 11.800142857142857,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 25.0,
+        "max_frame_mapping_error_seconds": 7.105427357601002e-15,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 25.0,
+        "audio_boundary_uncertainty_seconds": 0.001,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      }
+    },
+    "supports": [
+      {
+        "segment_id": 5,
+        "source_context_segment_ids": [
+          "4",
+          "5"
+        ],
+        "source_quote": "start in standing with your feet at about hip to shoulder width apart",
+        "English_support": "start in standing with your feet at about hip to shoulder width apart",
+        "raw_teacher_cue": "Stand with feet hip to shoulder width apart.",
+        "cross_segment_support_repaired_from_adjacent_original_text": true
+      },
+      {
+        "segment_id": 5,
+        "source_context_segment_ids": [
+          "5"
+        ],
+        "source_quote": "Have your feet in a natural, relaxed forward pointing direction",
+        "English_support": "Have your feet in a natural, relaxed forward pointing direction",
+        "raw_teacher_cue": "Point feet in a natural, relaxed forward direction.",
+        "cross_segment_support_repaired_from_adjacent_original_text": false
+      }
+    ]
+  },
+  {
+    "id": "contrast-seric-stance-translated",
+    "source_id": "aUpuffoGm_A",
+    "source_sha256": "540d74975057777447959e183d84dbbb9bda581694e71f3edd682119d561e85b",
+    "family": "UCNt_Rs-4zNCcr0Tag-Tk9ng",
+    "experiment_split": "train",
+    "requested_intent": "back_coaching",
+    "expected_activity": "standing",
+    "expected_cue": null,
+    "input_kind": "checked_frames",
+    "checked_frames": [
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/seric-stance-translated/0.jpg",
+        "sha256": "acc9cdaeccd84242417215162ecfc97151f4c9e08e0737471deccfe1da81c7df",
+        "source_time": 0.0,
+        "section_time": 0.0
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/seric-stance-translated/1.jpg",
+        "sha256": "dc93655dfa8dcd77aa6f42ba88bdbc68ee10518ac8b2d2ed7b8506841cbc8619",
+        "source_time": 0.9,
+        "section_time": 0.9
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/seric-stance-translated/2.jpg",
+        "sha256": "1ba76cb39913c73a45dabc704afa551e5a77d920f5ca9a7262440eb489f4b547",
+        "source_time": 1.8,
+        "section_time": 1.8
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/seric-stance-translated/3.jpg",
+        "sha256": "666b97a5f974c8a8a330bd900eefcd4552cf8bca0683f85c63b8489651646055",
+        "source_time": 2.7,
+        "section_time": 2.7
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/seric-stance-translated/4.jpg",
+        "sha256": "c13164ce3cb3e018b1494cd6615c87c45e5dc6223c50d7a66da96b84a217f976",
+        "source_time": 3.567,
+        "section_time": 3.567
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/seric-stance-translated/5.jpg",
+        "sha256": "a25607d41e23a7c0bf11e8863075a263a77abff132c8e39cb623cdece902d790",
+        "source_time": 4.467,
+        "section_time": 4.467
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/seric-stance-translated/6.jpg",
+        "sha256": "398f4211560e4745afbcf89d9688db352cac6d9ead16b3694e10cb2809c0b5e1",
+        "source_time": 5.367,
+        "section_time": 5.367
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/seric-stance-translated/7.jpg",
+        "sha256": "9275af6a67d1fc3dcb654e2293f42178ea3c389f9a73377defab45c986ae54f7",
+        "source_time": 6.267,
+        "section_time": 6.267
+      }
+    ],
+    "visual_window_source_seconds": [
+      0,
+      6.3
+    ],
+    "intended_person": "single man in blue shirt and black shorts",
+    "visual_alignment_evidence": "All8actualframes show standing stance adjustment. Spanish original feet-wider-than-hips quote and English translation checked; wrong knees-to-feet translation from a different teacher record is rejected, not trained.",
+    "support_load": "unsupported_unloaded_bodyweight",
+    "section": {
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/aUpuffoGm_A/cache/37f507ac0c5414bd6884ca5d85e5ca2f57e3d5a2bbad1c2b2110b0badb1152ee.mkv",
+      "section_sha256": "f7eddbe666cd58d025cfe2ed0225b2b58567cc5c1ad81bd308926b2dec98a31b",
+      "source_start": 0.0,
+      "source_end": 7.8,
+      "duration_seconds": 7.8,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 0.0,
+        "max_frame_mapping_error_seconds": 0.0003330000000003608,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 0.0,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      }
+    },
+    "supports": [
+      {
+        "segment_id": 0,
+        "source_context_segment_ids": [
+          "0"
+        ],
+        "source_quote": "colocar los pies a una distancia superior a la cadera",
+        "English_support": "place the feet at a distance wider than the hips",
+        "raw_teacher_cue": "Place feet wider than hip-width.",
+        "cross_segment_support_repaired_from_adjacent_original_text": false
+      }
+    ]
+  },
+  {
+    "id": "contrast-emily-standing",
+    "source_id": "AjS8ibRzTiU",
+    "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+    "family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+    "experiment_split": "train",
+    "requested_intent": "back_coaching",
+    "expected_activity": "standing",
+    "expected_cue": null,
+    "input_kind": "checked_frames",
+    "checked_frames": [
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/primary_cue_training_2026-11-03/packet-v1/frames/emily-standing-stance/0.jpg",
+        "sha256": "2e32c0ac866bed1fe48752849e8cc9c3fb353f6426e4c6ebac935e2699e7f084",
+        "source_time": 0.0,
+        "section_time": 0.0
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/primary_cue_training_2026-11-03/packet-v1/frames/emily-standing-stance/1.jpg",
+        "sha256": "2cdb303db009d05cd64c12a899ab60ee74603c2286dad5a61c9bb71540b6e735",
+        "source_time": 1.24,
+        "section_time": 1.24
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/primary_cue_training_2026-11-03/packet-v1/frames/emily-standing-stance/2.jpg",
+        "sha256": "d9dd19edd8fb991c0408791d970883f7bd7dc03eeac5734f012a4d268f9233e5",
+        "source_time": 2.48,
+        "section_time": 2.48
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/primary_cue_training_2026-11-03/packet-v1/frames/emily-standing-stance/3.jpg",
+        "sha256": "695f010187189eb74884a3566c0847f6239b047ddf5d24ec71f312420f8ac45a",
+        "source_time": 3.72,
+        "section_time": 3.72
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/primary_cue_training_2026-11-03/packet-v1/frames/emily-standing-stance/4.jpg",
+        "sha256": "3517296950f66e2eba7b39c5bb97f0af19aa1adbd97ba67d37b1b91ac26915db",
+        "source_time": 4.92,
+        "section_time": 4.92
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/primary_cue_training_2026-11-03/packet-v1/frames/emily-standing-stance/5.jpg",
+        "sha256": "4cfe1da3e91d95f75813b416469071884e708230fc280b99a5d9d7e116ee30d4",
+        "source_time": 6.16,
+        "section_time": 6.16
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/primary_cue_training_2026-11-03/packet-v1/frames/emily-standing-stance/6.jpg",
+        "sha256": "de10572415002cee5db8976f82f34955b953b7ad1216ab18c2d112034ca3efb6",
+        "source_time": 7.4,
+        "section_time": 7.4
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/primary_cue_training_2026-11-03/packet-v1/frames/emily-standing-stance/7.jpg",
+        "sha256": "06d918746feb7bc59292500284833a70200038b37930d845419b405ab6f333b8",
+        "source_time": 8.64,
+        "section_time": 8.64
+      }
+    ],
+    "visual_window_source_seconds": [
+      0,
+      8.68
+    ],
+    "intended_person": "single woman in green top",
+    "visual_alignment_evidence": "Native review rows0,1 show standing instruction throughout; no squat motion label.",
+    "support_load": "unsupported_unloaded_bodyweight",
+    "section": {
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/emily-standing-stance/cache/c0d9fd1319cef88944ac04304ff7875240b95359fb3cdfecf56f293241131c2d.mkv",
+      "section_sha256": "d33ca26ecfea632ffe89abc26c054836819268615028496f13cc1785609b208e",
+      "source_start": 0.0,
+      "source_end": 10.2,
+      "duration_seconds": 10.2,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 0.0,
+        "max_frame_mapping_error_seconds": 0.0,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 0.0,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      }
+    },
+    "instruction_evidence": {
+      "segment_ids": [
+        0,
+        1
+      ],
+      "original_quotes": [
+        "feet parallel hip width apart or a little bit wider",
+        "toes pointing forward or slightly out to the side"
+      ],
+      "raw_transcript_sha256": "40783ed638a70ab022bcf16baf320fd7be365029782550b1fa3d26bd75d42ced",
+      "raw_teacher_sha256": "3f65facacd5dc096f0ec5d9d70fc6b9f85c12680354a016eb673109349482ad7"
+    }
+  },
+  {
+    "id": "contrast-washington-standing-no-setup-request",
+    "source_id": "MdUaeVJGyR0",
+    "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+    "family": "UCPDohXN6jIefij0p3hA_4vw",
+    "experiment_split": "train",
+    "requested_intent": "back_coaching",
+    "expected_activity": "standing",
+    "expected_cue": null,
+    "input_kind": "checked_frames",
+    "checked_frames": [
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/0.jpg",
+        "sha256": "9ba2dff98e8f70d373c7a2728b993f57b118410dcd6b599490e7d1021f35467e",
+        "source_time": 18.227041999999997,
+        "section_time": 1.502
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/1.jpg",
+        "sha256": "07c49be59c5da339a3c8e4247e16a124231c0b1cb4e9a16ede4c92a616afa7a2",
+        "source_time": 18.644042,
+        "section_time": 1.919
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/2.jpg",
+        "sha256": "b7177f261867f01e3d47eb7b71bfa090f95c8d2491db1f759c6a62441f186629",
+        "source_time": 19.019042,
+        "section_time": 2.294
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/3.jpg",
+        "sha256": "9d1596705c3565334b80231b43bd32af1164958affcc8bf8f0b12c9138daec6e",
+        "source_time": 19.436041999999997,
+        "section_time": 2.711
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/4.jpg",
+        "sha256": "8dae397541421fb6adb85e49d6be58f88eb3975b4562f4354ac063af32fa36d7",
+        "source_time": 19.853042,
+        "section_time": 3.128
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/5.jpg",
+        "sha256": "06c3be3dd416187ad3401b1113800635b11c971a00a3f8d795873bd96fd9a9ce",
+        "source_time": 20.270041999999997,
+        "section_time": 3.545
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/6.jpg",
+        "sha256": "0b9aad28c6b1dc303149d37c7e7a69c314eb8ccdc06365d22944076f4bad3394",
+        "source_time": 20.646041999999998,
+        "section_time": 3.921
+      },
+      {
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/back_posture_training_2026-11-03/frames/back-only-washington-stance-chest/7.jpg",
+        "sha256": "0d06e171e000a72ce3540947699e1d4851e4f0f7f1198149ee9c4e3657b24185",
+        "source_time": 21.063042,
+        "section_time": 4.338
+      }
+    ],
+    "visual_window_source_seconds": [
+      18.2,
+      21.08
+    ],
+    "intended_person": "single person in gray top and red trousers",
+    "visual_alignment_evidence": "All8actualframes show standing setup/teaching; adjacent box is not used. No squat-motion label.",
+    "support_load": "unsupported_unloaded_bodyweight",
+    "section": {
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/MdUaeVJGyR0/cache/ad9dbe028e1954830432b7e1ea6d2dd070435c4ba72448cdfafe81cadfc76864.mkv",
+      "section_sha256": "74d56c3b0c67daa69d58d810fde4cd199d37c4c629a6e59aaf2f064d5b098654",
+      "source_start": 16.725042,
+      "source_end": 22.605917,
+      "duration_seconds": 5.88,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 16.725042,
+        "max_frame_mapping_error_seconds": 0.0004999999999988347,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 16.725056689342402,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      }
+    },
+    "supports": [
+      {
+        "segment_id": 3,
+        "source_context_segment_ids": [
+          "3"
+        ],
+        "source_quote": "Feet underneath your shoulders",
+        "English_support": "Feet underneath your shoulders",
+        "raw_teacher_cue": "Position feet under shoulders",
+        "cross_segment_support_repaired_from_adjacent_original_text": false
+      },
+      {
+        "segment_id": 3,
+        "source_context_segment_ids": [
+          "3"
+        ],
+        "source_quote": "chest is going to stay up",
+        "English_support": "chest is going to stay up",
+        "raw_teacher_cue": "Keep chest up",
+        "cross_segment_support_repaired_from_adjacent_original_text": false
+      }
+    ]
+  },
+  {
+    "id": "contrast-551837-2-6",
+    "source_id": "551837",
+    "source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+    "family": "USMC_FFI_2017_Holfinger",
+    "experiment_split": "train",
+    "requested_intent": "back_coaching",
+    "expected_activity": "standing",
+    "expected_cue": null,
+    "input_kind": "legacy_cache",
+    "cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/551837-2-6.mp4",
+    "cache_sha256": "deb6bce5992bcf0c84a874f772ee1c11578ec6b0ee340662aa8e85354fed7a61",
+    "visual_window_source_seconds": [
+      2,
+      6
+    ],
+    "intended_person": "foreground demonstrator",
+    "reason": "Standaloneuprightinstruction,no squat/hold or explicit backsetuprequest"
+  },
+  {
+    "id": "contrast-FoQzGbnn9Cg-0-4",
+    "source_id": "FoQzGbnn9Cg",
+    "source_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+    "family": "UCu_cu1jydm-RMCpOhmzmEDw",
+    "experiment_split": "train",
+    "requested_intent": "back_setup",
+    "expected_activity": "insufficient_view",
+    "expected_cue": null,
+    "input_kind": "legacy_cache",
+    "cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/FoQzGbnn9Cg-0-4.mp4",
+    "cache_sha256": "5ec24fd59e78f72aba2b3d92c19bb22ce3a573c3b90ff5f896998b2ff2289e3c",
+    "visual_window_source_seconds": [
+      0,
+      4
+    ],
+    "intended_person": "foreground demonstrator",
+    "reason": "Upper-body close view lacks full torso reference"
+  }
+]

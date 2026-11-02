@@ -258,3 +258,20 @@ not a model improvement. Earlier Spanish diagnostics remain historical evidence,
 not the current promotion gate. Preserve action/bodypart/side/phase/degree and
 instruction-versus-observed-error meaning during translation. No B training has
 started merely because this scope has been recorded.
+
+
+## Back-first conditional sequence — latest explicit user direction
+
+Focus the next student trial on source-grounded visible back/trunk/chest posture
+maintenance,English only. No knee,foot or arm cue targets in this run. Do not
+reinterpret chest-up instruction as a universal vertical torso angle,exact spinal
+alignment or an observed error/injury verdict. Normal held squats may receive
+maintenance instructions;bad-form examples are not a prerequisite. The five-cue
+acquisition proposal and provisional knee-first choice are superseded,not executed.
+
+Use the prepared back-only pilot and source-family-excluded validation. Before
+weights,deliver its numeric report. If validation shows a clear paired improvement
+without preservation regression,continue the next cycle from the improved stated-
+capability checkpoint. If negative or no clear gain,retain the best checkpoint and
+try the separate foot-positioning packet next. Do not repeat endless back trials
+or LR sweeps. Commit/push each finished cycle;keep source media/weights external.

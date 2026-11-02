@@ -5,6 +5,18 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
+
+Back-first user choice supersedes knee-first and unexecuted5cueexposureproposal.
+Prepared9backtrainexamples(4cue/5normalcontext),8ranges/6families;5development
+windows/3excludedfamilies(UCLA,Canberra,Hawkes),allglobaltrainingpool,nofinaltest.
+Explicitsetuprequestdistinguishedfromordinarystanding;holdsallowmaintenance.
+Max144updatesfrom152→296,checks9/18/36/72/144(1/2/4/8/16exposures),sameAdam2e-5/
+rank8scale2,8exactreviewedframes. Onlyback/trunkcueobjectives,English. No weights yet;
+DATA_AND_PREREPORT.md mustreachparentbeforelaunch. Allsourceframehashes/roles,
+relatedcomponentdisjointnessandFPS/timingverified;examplesSHA3928a634158ef293c7409a820b5ae3440953624d1c948435e5919a73ed8d2854.
+Conditionalnext:clearpositivefamilyexcludedvalidation+preservation→continuebestnew;
+negative/no cleargain→keepbest152andfootnext,notanotherbackhyperparamsweep.
+
 V2packetadditionsarrived:SHA27424825c82b6c3c1af2ff214bc2ad0ab0f34764056dceca12d76bcb56e91f1c,
 14units/8publisherfamilies,all112framehashes andexacttrainingrolesverifiedread-only.
 19cumulativeunits/11publisherlabels;notyetvisual/compact-schemaadmitted.No inference
