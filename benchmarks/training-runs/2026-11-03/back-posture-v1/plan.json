@@ -1,0 +1,88 @@
+{
+  "status": "numeric_report_delivered17:45UTC;authorized_execution",
+  "objective": "Oneback/trunkmaintenancecuefamilyonly;notunobservableprecisespinalalignmentorerrorclassifier",
+  "starting_checkpoint": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152",
+  "starting_step": 152,
+  "examples_sha256": "3928a634158ef293c7409a820b5ae3440953624d1c948435e5919a73ed8d2854",
+  "source_packet_sha256": "af229febe3dd3199ca4d393e95a90dafbfd2f0c5d3683bdff66c13e01b1ca4ba",
+  "authority_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "train_rows": 9,
+  "train_positive_back_cues": 4,
+  "train_nocue_contexts": 5,
+  "train_distinct_windows": 8,
+  "train_families": 6,
+  "development_rows": 5,
+  "development_positive": 3,
+  "development_nocue": 2,
+  "development_families": 3,
+  "development_frozen_source_ids": [
+    "Lk7l09-m1LU",
+    "oN0mB5oLXHY",
+    "zhGVm7IBPuY"
+  ],
+  "training_output_language": "English",
+  "schema": "Existing4fieldsactivity,cue,correction,unknown;necessarycorrectionalwaysnull;no feet/knee/armcueobjective",
+  "maximum_updates": 144,
+  "maximum_final_step": 296,
+  "training_checks_after_updates": [
+    9,
+    18,
+    36,
+    72,
+    144
+  ],
+  "exposures_per_training_row_at_checks": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "positive_updates_at_cap": 64,
+  "nocue_context_updates_at_cap": 80,
+  "exposure_reason": "LearningcurveafterB2exposuresfailed;16isan8xboundedceiling,notprovenepochoptimum. Stoponacquisitionorregression;notautomaticallyall144.",
+  "batch_size": 1,
+  "gradient_accumulation": 1,
+  "sampler": "Seed20261103+round;complete9rowshuffleperexposure,eachrowonceperround,no replacement",
+  "optimizer": {
+    "type": "Adam",
+    "restore_exact152_state": true,
+    "learning_rate": 2e-05,
+    "schedule": "constant",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "bias_correction": false,
+    "gradient_clipping": null
+  },
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "effective_scale": 2,
+    "layers": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "dropout": 0,
+    "parameters": 229376,
+    "frozen": "base+vision"
+  },
+  "loss": "Unweightedcompletiononly,samemasking;no pressuretasks andnootherbodypartcuetargets",
+  "frames": "8existingPi-reviewedactualframes/newunit;8unchangedcachedframes/2legacycontrasts;actualtimingmetadata. No newfullsourcepreprocessing.",
+  "train_attainment_stop": "Atfirstlearningcheckwith4/4source-supportedbackcuecriteriaand5/5contextnocus,validschema/noclinicalclaimall9,preservedoldEnglishactivity>=6/8+standingnocue2/2.",
+  "regression_stop": "oldEnglishactivity<=4/8,standingabstentionfailure,newunsupportednecessarycorrectionorresource/nonfiniteproblem. Noarbitrarywallcutoff.",
+  "development_evaluation": "BASELINEandTERMINALonly.5familyexcludedwindows:3backmaintenancepositive,2standingnocus. Nouserlabel/timestampwork,no sealedfinal. Repeatedtraining-fitchecksnotvalidation.",
+  "positive_result_criteria": "All5correctsource-groundedcueeligibility/English/schema;3/3positivebackcues,2/2nocus,zerootherbodypart/anatomicalfaultcommands;strictgainover152onsameinputs;oldEnglishactivity>=6/8standing2/2;swapped-framecontrol>=3/4correct. Smallpilotclaimonly.",
+  "controls": "Alwayscueandnevercuebothbalancedaccuracy.5. SwapwithinUCLAandHawkespositive/standingframeskeepingprompt+originaltimingmetadatafixed;4syntheticcontrolcalls/model,reportedseparately.",
+  "conditional_next": "Ifclearpositiveandnopreservationregression,continuefromimproveddevelopmentcheckpointinthenextprereportedcycle. Ifnegative/no cleargain,keepbest152andnexttryPi-readyfoot-onlydataset;NOendlessbackhyperparamreruns.",
+  "maximum_optimizer_estimate_seconds": 210,
+  "no_training_started": false
+}

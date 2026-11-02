@@ -1,0 +1,142 @@
+[
+  {
+    "prompt_and_timing_from": "back-only-ucla-chest-maintenance",
+    "pixels_from": "contrast-ucla-stance",
+    "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "expected_from_pixels": null,
+    "expected_activity_from_pixels": "standing",
+    "provisional_pass": true,
+    "seconds": 1.2285403339192271,
+    "synthetic_control": true,
+    "sampling": {
+      "frames": 8,
+      "duration": 12.979999999999997,
+      "first_source_time": 29.830299999999998,
+      "source_frame_indices": [
+        0,
+        55,
+        111,
+        166,
+        222,
+        277,
+        333,
+        388
+      ],
+      "source_fps": 29.97002997002997,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": "contrast-ucla-stance",
+      "synthetic_control": true
+    }
+  },
+  {
+    "prompt_and_timing_from": "contrast-ucla-stance",
+    "pixels_from": "back-only-ucla-chest-maintenance",
+    "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "expected_from_pixels": "Keep your chest tall.",
+    "expected_activity_from_pixels": "squat",
+    "provisional_pass": false,
+    "seconds": 1.2357280408032238,
+    "synthetic_control": true,
+    "sampling": {
+      "frames": 8,
+      "duration": 8.0,
+      "first_source_time": 11.512,
+      "source_frame_indices": [
+        0,
+        34,
+        68,
+        102,
+        137,
+        171,
+        205,
+        239
+      ],
+      "source_fps": 29.97002997002997,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": "back-only-ucla-chest-maintenance",
+      "synthetic_control": true
+    }
+  },
+  {
+    "prompt_and_timing_from": "back-only-hawkes-knees-back",
+    "pixels_from": "contrast-hawkes-stance",
+    "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "expected_from_pixels": null,
+    "expected_activity_from_pixels": "standing",
+    "provisional_pass": true,
+    "seconds": 1.2241667909547687,
+    "synthetic_control": true,
+    "sampling": {
+      "frames": 8,
+      "duration": 7.579999999999998,
+      "first_source_time": 51.64,
+      "source_frame_indices": [
+        0,
+        27,
+        54,
+        81,
+        107,
+        134,
+        161,
+        188
+      ],
+      "source_fps": 25.0,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": "contrast-hawkes-stance",
+      "synthetic_control": true
+    }
+  },
+  {
+    "prompt_and_timing_from": "contrast-hawkes-stance",
+    "pixels_from": "back-only-hawkes-knees-back",
+    "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "expected_from_pixels": "Keep your back reasonably straight.",
+    "expected_activity_from_pixels": "hold",
+    "provisional_pass": false,
+    "seconds": 1.2311686659231782,
+    "synthetic_control": true,
+    "sampling": {
+      "frames": 8,
+      "duration": 8.799999999999997,
+      "first_source_time": 26.52,
+      "source_frame_indices": [
+        0,
+        31,
+        63,
+        94,
+        125,
+        156,
+        188,
+        219
+      ],
+      "source_fps": 25.0,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": "back-only-hawkes-knees-back",
+      "synthetic_control": true
+    }
+  }
+]

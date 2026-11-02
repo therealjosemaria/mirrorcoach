@@ -6,6 +6,19 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
 
+Backv1COMPLETEDandREJECTED:36updates152→188,predeclaredoldactivity6/8→4/8stop
+(two pausedbodyweightwindows). Cuecoverage0/3→2/3,butcompletevalidation2/5→3/5;
+standing2/2preserved;swapcomplete2/4unchanged. Actualbackwordingacquisitionpartial,
+notvalidatedanatomicalassessment. Optimizer57.27s,total186.20s,peak5.137GB;
+reload/base/152checks passed. No activeprocess. Backv2newpacketmustNOTreplace
+frozenrunortriggerbackretry. Userconditionalfootnextfrombest152,notrejected188.
+Footprepared14trainrows(9footcues5context),11ranges7families;7developmentresponses/
+4windows3excludedfamilies(Navy,Runna,UCLA). Three normalmoving/heldwindows reuse
+same-source earlierfootinstruction,explicitnarrationlag;notnewvideosorfaultlabels.
+Footmax224updates→376,checks14/28/56/112/224,same2e-5/rank8scale2/8frames,English.
+No footweightsyet;DATA_AND_PREREPORT.md needsparentdeliverybeforeexecution.
+
+
 Back-first user choice supersedes knee-first and unexecuted5cueexposureproposal.
 Prepared9backtrainexamples(4cue/5normalcontext),8ranges/6families;5development
 windows/3excludedfamilies(UCLA,Canberra,Hawkes),allglobaltrainingpool,nofinaltest.

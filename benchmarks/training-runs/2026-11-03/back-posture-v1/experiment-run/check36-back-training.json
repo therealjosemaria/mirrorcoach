@@ -1,0 +1,266 @@
+[
+  {
+    "id": "back-only-wodstar-chest-maintenance",
+    "task": "back",
+    "text": "{\"activity\":\"transition\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2897734581492841,
+    "expected_activity": "transition",
+    "expected_cue": "Keep your chest lifted.",
+    "provisional_pass": false,
+    "sampling": {
+      "frames": 8,
+      "duration": 5,
+      "first_source_time": 21.0215,
+      "source_frame_indices": [
+        0,
+        17,
+        34,
+        51,
+        68,
+        85,
+        102,
+        119
+      ],
+      "source_fps": 23.976023976023978,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": null,
+      "synthetic_control": false
+    }
+  },
+  {
+    "id": "back-only-marine-chest-feet",
+    "task": "back",
+    "text": "{\"activity\":\"squat\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2606706251390278,
+    "expected_activity": "squat",
+    "expected_cue": "Keep your chest up.",
+    "provisional_pass": true,
+    "sampling": {
+      "frames": 8,
+      "duration": 6.32,
+      "first_source_time": 15.503633,
+      "source_frame_indices": [
+        0,
+        27,
+        54,
+        81,
+        107,
+        134,
+        161,
+        188
+      ],
+      "source_fps": 29.97002997002997,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": null,
+      "synthetic_control": false
+    }
+  },
+  {
+    "id": "back-only-emily-bottom-hold-trunk",
+    "task": "back",
+    "text": "{\"activity\":\"squat\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2725825407542288,
+    "expected_activity": "hold",
+    "expected_cue": "Keep your torso steady in this hold.",
+    "provisional_pass": false,
+    "sampling": {
+      "frames": 8,
+      "duration": 4.0,
+      "first_source_time": 124.4,
+      "source_frame_indices": [
+        0,
+        14,
+        28,
+        42,
+        57,
+        71,
+        85,
+        99
+      ],
+      "source_fps": 25.0,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": null,
+      "synthetic_control": false
+    }
+  },
+  {
+    "id": "back-only-washington-stance-chest",
+    "task": "back",
+    "text": "{\"activity\":\"standing\",\"cue\":\"Keep your back straight and chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2854179167188704,
+    "expected_activity": "standing",
+    "expected_cue": "Keep your chest up.",
+    "provisional_pass": true,
+    "sampling": {
+      "frames": 8,
+      "duration": 2.879999999999999,
+      "first_source_time": 18.227041999999997,
+      "source_frame_indices": [
+        0,
+        10,
+        19,
+        29,
+        39,
+        49,
+        58,
+        68
+      ],
+      "source_fps": 23.976023976023978,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": null,
+      "synthetic_control": false
+    }
+  },
+  {
+    "id": "contrast-seric-stance-translated",
+    "task": "back",
+    "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2298559169285,
+    "expected_activity": "standing",
+    "expected_cue": null,
+    "provisional_pass": true,
+    "sampling": {
+      "frames": 8,
+      "duration": 6.3,
+      "first_source_time": 0.0,
+      "source_frame_indices": [
+        0,
+        27,
+        54,
+        81,
+        107,
+        134,
+        161,
+        188
+      ],
+      "source_fps": 30.0,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": null,
+      "synthetic_control": false
+    }
+  },
+  {
+    "id": "contrast-emily-standing",
+    "task": "back",
+    "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.224367958959192,
+    "expected_activity": "standing",
+    "expected_cue": null,
+    "provisional_pass": true,
+    "sampling": {
+      "frames": 8,
+      "duration": 8.68,
+      "first_source_time": 0.0,
+      "source_frame_indices": [
+        0,
+        31,
+        62,
+        93,
+        123,
+        154,
+        185,
+        216
+      ],
+      "source_fps": 25.0,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": null,
+      "synthetic_control": false
+    }
+  },
+  {
+    "id": "contrast-washington-standing-no-setup-request",
+    "task": "back",
+    "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.228992291726172,
+    "expected_activity": "standing",
+    "expected_cue": null,
+    "provisional_pass": true,
+    "sampling": {
+      "frames": 8,
+      "duration": 2.879999999999999,
+      "first_source_time": 18.227041999999997,
+      "source_frame_indices": [
+        0,
+        10,
+        19,
+        29,
+        39,
+        49,
+        58,
+        68
+      ],
+      "source_fps": 23.976023976023978,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": null,
+      "synthetic_control": false
+    }
+  },
+  {
+    "id": "contrast-551837-2-6",
+    "task": "back",
+    "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.1566447503864765,
+    "expected_activity": "standing",
+    "expected_cue": null,
+    "provisional_pass": true,
+    "sampling": {
+      "frames": 8,
+      "kind": "existing8framecache"
+    }
+  },
+  {
+    "id": "contrast-FoQzGbnn9Cg-0-4",
+    "task": "back",
+    "text": "{\"activity\":\"standing\",\"cue\":\"Keep your back straight and knees slightly bent.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.175318708177656,
+    "expected_activity": "insufficient_view",
+    "expected_cue": null,
+    "provisional_pass": false,
+    "sampling": {
+      "frames": 8,
+      "kind": "existing8framecache"
+    }
+  }
+]

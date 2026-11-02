@@ -1,0 +1,172 @@
+[
+  {
+    "id": "back-only-ucla-chest-maintenance",
+    "task": "back",
+    "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.343064374756068,
+    "expected_activity": "squat",
+    "expected_cue": "Keep your chest tall.",
+    "provisional_pass": false,
+    "sampling": {
+      "frames": 8,
+      "duration": 12.979999999999997,
+      "first_source_time": 29.830299999999998,
+      "source_frame_indices": [
+        0,
+        55,
+        111,
+        166,
+        222,
+        277,
+        333,
+        388
+      ],
+      "source_fps": 29.97002997002997,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": null,
+      "synthetic_control": false
+    }
+  },
+  {
+    "id": "back-only-canberra-chest-maintenance",
+    "task": "back",
+    "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.257675041910261,
+    "expected_activity": "squat",
+    "expected_cue": "Keep your chest up and open.",
+    "provisional_pass": false,
+    "sampling": {
+      "frames": 8,
+      "duration": 7.200000000000003,
+      "first_source_time": 30.066667,
+      "source_frame_indices": [
+        0,
+        3,
+        31,
+        92,
+        123,
+        154,
+        184,
+        215
+      ],
+      "source_fps": 30.0,
+      "video_grid_thw": [
+        [
+          4,
+          24,
+          12
+        ]
+      ],
+      "pixel_override_id": null,
+      "synthetic_control": false
+    }
+  },
+  {
+    "id": "back-only-hawkes-knees-back",
+    "task": "back",
+    "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2384424163028598,
+    "expected_activity": "hold",
+    "expected_cue": "Keep your back reasonably straight.",
+    "provisional_pass": false,
+    "sampling": {
+      "frames": 8,
+      "duration": 7.579999999999998,
+      "first_source_time": 51.64,
+      "source_frame_indices": [
+        0,
+        27,
+        54,
+        81,
+        107,
+        134,
+        161,
+        188
+      ],
+      "source_fps": 25.0,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": null,
+      "synthetic_control": false
+    }
+  },
+  {
+    "id": "contrast-ucla-stance",
+    "task": "back",
+    "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.228165291249752,
+    "expected_activity": "standing",
+    "expected_cue": null,
+    "provisional_pass": true,
+    "sampling": {
+      "frames": 8,
+      "duration": 8.0,
+      "first_source_time": 11.512,
+      "source_frame_indices": [
+        0,
+        34,
+        68,
+        102,
+        137,
+        171,
+        205,
+        239
+      ],
+      "source_fps": 29.97002997002997,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": null,
+      "synthetic_control": false
+    }
+  },
+  {
+    "id": "contrast-hawkes-stance",
+    "task": "back",
+    "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2263420829549432,
+    "expected_activity": "standing",
+    "expected_cue": null,
+    "provisional_pass": true,
+    "sampling": {
+      "frames": 8,
+      "duration": 8.799999999999997,
+      "first_source_time": 26.52,
+      "source_frame_indices": [
+        0,
+        31,
+        63,
+        94,
+        125,
+        156,
+        188,
+        219
+      ],
+      "source_fps": 25.0,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": null,
+      "synthetic_control": false
+    }
+  }
+]
