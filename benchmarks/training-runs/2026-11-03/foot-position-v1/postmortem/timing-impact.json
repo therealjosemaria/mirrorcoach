@@ -1,0 +1,124 @@
+{
+  "guide_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/timing-provenance-field-guide-v1.json",
+  "guide_sha256": "64d8a4264622f91354c657284f3e47736f940a5393658abd60c8630892b4c25e",
+  "actual_model_inputs_affected": false,
+  "reason": "Studentrunnerusesvisual_window_source_seconds,actualframePTS,andsectionmapping;neverreadsmisnamedspokenfield.",
+  "FoQ_visibility_negative_affected": false,
+  "source_quote_text_affected": false,
+  "exact_utterance_timestamp_claims_need_clarification": true,
+  "correction": "Useoriginal_instruction_windowsororiginalsource-boundrawASRforutterances. Visualrecutspansarenotwordtimes.",
+  "same_source_earlier_instruction_links": "Welift/Washington/Hawkesremainchronologicallyearlierusingnativeintervals;donotusethevisualstartasexactspokenstart.",
+  "examples": [
+    {
+      "source_id": "B1-PSPaVhFs",
+      "visual_interval": [
+        4.8,
+        14.56
+      ],
+      "native_spoken_windows": [
+        {
+          "id": 1,
+          "start": 4.8,
+          "end": 11.28,
+          "text": " First, start by standing up pro with legs a little bit wider than your shoulder width"
+        },
+        {
+          "id": 2,
+          "start": 11.28,
+          "end": 14.56,
+          "text": " and your toes rotated outward."
+        }
+      ],
+      "misnamed_field_contains_visual_segments": [
+        {
+          "id": "welift-stance",
+          "start": 4.8,
+          "end": 14.56,
+          "text": "First, start by standing up pro with legs a little bit wider than your shoulder width and your toes rotated outward.",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    },
+    {
+      "source_id": "MdUaeVJGyR0",
+      "visual_interval": [
+        18.2,
+        21.08
+      ],
+      "native_spoken_windows": [
+        {
+          "id": 3,
+          "start": 18.2,
+          "end": 21.08,
+          "text": " Feet underneath your shoulders, chest is going to stay up."
+        }
+      ],
+      "misnamed_field_contains_visual_segments": [
+        {
+          "id": "washington-stance-chest",
+          "start": 18.2,
+          "end": 21.08,
+          "text": "Feet underneath your shoulders, chest is going to stay up.",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    },
+    {
+      "source_id": "oN0mB5oLXHY",
+      "visual_interval": [
+        26.5,
+        35.3
+      ],
+      "native_spoken_windows": [
+        {
+          "id": 4,
+          "start": 24.96,
+          "end": 29.72,
+          "text": " squats slightly differently, but as a guide, start in standing with your feet at about hip"
+        },
+        {
+          "id": 5,
+          "start": 29.72,
+          "end": 35.3,
+          "text": " to shoulder width apart. Have your feet in a natural, relaxed forward pointing direction."
+        }
+      ],
+      "misnamed_field_contains_visual_segments": [
+        {
+          "id": "hawkes-stance",
+          "start": 26.5,
+          "end": 35.3,
+          "text": "squats slightly differently, but as a guide, start in standing with your feet at about hip to shoulder width apart. Have your feet in a natural, relaxed forward pointing direction.",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    },
+    {
+      "source_id": "zhGVm7IBPuY",
+      "visual_interval": [
+        11.5,
+        19.5
+      ],
+      "native_spoken_windows": [
+        {
+          "id": 0,
+          "start": 0,
+          "end": 19.88,
+          "text": " to perform the air squat, place your feet shoulder with a part, chest lifted, shoulders"
+        }
+      ],
+      "misnamed_field_contains_visual_segments": [
+        {
+          "id": "ucla-stance",
+          "start": 11.5,
+          "end": 19.5,
+          "text": "to perform the air squat, place your feet shoulder with a part, chest lifted, shoulders",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    }
+  ],
+  "historical_packet_bytes_modified": false,
+  "new_model_calls": 0,
+  "new_weight_updates": 0
+}

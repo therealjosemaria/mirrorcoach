@@ -73,3 +73,19 @@ source-relativefootattributes. Exacthashes/data/settings/retentionneednewprerepo
 
 Zero newmodelcalls orweightupdates thiscycle. Best152unchanged. Reviewcontactimages
 arelocalQAderivativesonly,notnewtrainingdata orindependentvideos.
+
+
+## Late timing-field clarification — bounded impact check
+
+The Pi guide says historical `original_spoken_instruction_segments` may contain
+visual alignment intervals. Native speech authority is `original_instruction_windows`
+or the original source-bound raw ASR. Our student never reads the misnamed field:
+actual frame PTS,visual_window_source_seconds and section mapping define its input.
+Thus the close-up/negative target,model timestamps and all run outcomes are
+unaffected. Do not call visual recut bounds exact utterance or word boundaries.
+UCLAstancevisual11.5–19.5corresponds to a broad native spoken segment0–19.88;
+Hawkesstancevisual26.5–35.3has native speech24.96–35.3. Weliftfootsetup native4.8–14.56
+andWashington18.2–21.08stillprecede their later maintenance demonstrations,so those
+chronology claims stand. Raw speech remains authoritative for precise quotes.
+The guide and timing-impact.json append this clarification;no historicalbytes
+are rewritten. Newfoot-v2packet is noted forfuture,not consumed ortrained here.

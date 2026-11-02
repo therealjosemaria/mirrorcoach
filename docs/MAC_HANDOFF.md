@@ -6,6 +6,14 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
 
+Timingfieldguideappended:historicaloriginal_spoken_instruction_segmentsmayhold
+visualspans;useoriginal_instruction_windows/rawASRfornativespeech. Actualstudent
+inputusesframePTS/visualwindows/sectionmapping,soFoQnegativeandrunresultsunchanged.
+UCLAvisual11.5–19.5isnotexactnativeutterance0–19.88;Hawkesstancevisual26.5–35.3vs
+native24.96–35.3. EarlierinstructionlinksWelift/Washington/Hawkesremainvalid;no
+historicalpacketbytesrewritten. Newfootv2eightunitsreceivedforfutureonly,nottrained.
+
+
 Footpostmortemcompletedread-only:FoQ0–4actual8frames320x180hasnofeet;actualtarget
 cue=null/insufficientview/feetnotvisible,8exposures.152alreadyhallucinatedhipwidth;
 264addedtoesout. NOinvisiblepositiveamong14rows:9visibleinstructionpositives,

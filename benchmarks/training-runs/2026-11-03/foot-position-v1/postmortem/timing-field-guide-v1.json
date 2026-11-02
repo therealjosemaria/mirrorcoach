@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "clarification": "A historical field name original_spoken_instruction_segments may contain locally derived alignment-packet visual intervals, not native utterance timestamps. The native timings were preserved separately; no frames or targets are changed by this clarification.",
+  "native_spoken_time_authority": "original_instruction_windows when present, otherwise the source-hash-bound raw transcript identified by the unit; do not infer word times from a recut alignment packet.",
+  "visual_time_authority": "visual_window_source_seconds and training_input.frames[].source_pts_seconds, plus section.source_time_mapping. These are actual source-frame timestamps.",
+  "new_foot_v2_fields": "foot-only-expansion-v2 separates source_alignment_packet_visual_segments from original_spoken_instruction_segments, which now copies native original_instruction_windows.",
+  "packets_unchanged": [
+    {
+      "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/packet.json",
+      "sha256": "27424825c82b6c3c1af2ff214bc2ad0ab0f34764056dceca12d76bcb56e91f1c",
+      "units_with_native_window_field": [
+        {
+          "unit_id": "navy-stance",
+          "native_spoken_intervals": [
+            {
+              "id": 3,
+              "start": 13.18,
+              "end": 14.559
+            },
+            {
+              "id": 5,
+              "start": 14.559,
+              "end": 16.81
+            }
+          ]
+        },
+        {
+          "unit_id": "runna-toe-direction",
+          "native_spoken_intervals": [
+            {
+              "id": 3,
+              "start": 12.16,
+              "end": 16.8
+            }
+          ]
+        },
+        {
+          "unit_id": "runna-heels-grounded",
+          "native_spoken_intervals": [
+            {
+              "id": 9,
+              "start": 41.52,
+              "end": 46.64
+            }
+          ]
+        },
+        {
+          "unit_id": "ucla-stance",
+          "native_spoken_intervals": [
+            {
+              "id": 0,
+              "start": 0,
+              "end": 19.88
+            }
+          ]
+        },
+        {
+          "unit_id": "ucla-chest-maintenance",
+          "native_spoken_intervals": [
+            {
+              "id": 2,
+              "start": 29.82,
+              "end": 39.68
+            },
+            {
+              "id": 3,
+              "start": 39.68,
+              "end": 45.14
+            }
+          ]
+        },
+        {
+          "unit_id": "welift-stance",
+          "native_spoken_intervals": [
+            {
+              "id": 1,
+              "start": 4.8,
+              "end": 11.28
+            },
+            {
+              "id": 2,
+              "start": 11.28,
+              "end": 14.56
+            }
+          ]
+        },
+        {
+          "unit_id": "welift-knee-direction",
+          "native_spoken_intervals": [
+            {
+              "id": 8,
+              "start": 39.32,
+              "end": 46.52
+            }
+          ]
+        },
+        {
+          "unit_id": "canberra-chest-maintenance",
+          "native_spoken_intervals": [
+            {
+              "id": 5,
+              "start": 30.04,
+              "end": 37.24
+            }
+          ]
+        },
+        {
+          "unit_id": "canberra-knee-direction",
+          "native_spoken_intervals": [
+            {
+              "id": 6,
+              "start": 37.24,
+              "end": 41.96
+            }
+          ]
+        },
+        {
+          "unit_id": "washington-stance-chest",
+          "native_spoken_intervals": [
+            {
+              "id": 3,
+              "start": 18.2,
+              "end": 21.08
+            }
+          ]
+        },
+        {
+          "unit_id": "washington-knee-direction",
+          "native_spoken_intervals": [
+            {
+              "id": 4,
+              "start": 21.08,
+              "end": 24.56
+            }
+          ]
+        },
+        {
+          "unit_id": "hawkes-stance",
+          "native_spoken_intervals": [
+            {
+              "id": 4,
+              "start": 24.96,
+              "end": 29.72
+            },
+            {
+              "id": 5,
+              "start": 29.72,
+              "end": 35.3
+            }
+          ]
+        },
+        {
+          "unit_id": "hawkes-knees-back",
+          "native_spoken_intervals": [
+            {
+              "id": 9,
+              "start": 51.6,
+              "end": 55.46
+            },
+            {
+              "id": 10,
+              "start": 55.46,
+              "end": 59.18
+            }
+          ]
+        },
+        {
+          "unit_id": "seric-stance-translated",
+          "native_spoken_intervals": [
+            {
+              "id": 0,
+              "start": 0,
+              "end": 6.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-pilot-v1/packet.json",
+      "sha256": "af229febe3dd3199ca4d393e95a90dafbfd2f0c5d3683bdff66c13e01b1ca4ba",
+      "units_with_native_window_field": [
+        {
+          "unit_id": "back-only-ucla-chest-maintenance",
+          "native_spoken_intervals": [
+            {
+              "id": 2,
+              "start": 29.82,
+              "end": 39.68
+            },
+            {
+              "id": 3,
+              "start": 39.68,
+              "end": 45.14
+            }
+          ]
+        },
+        {
+          "unit_id": "back-only-canberra-chest-maintenance",
+          "native_spoken_intervals": [
+            {
+              "id": 5,
+              "start": 30.04,
+              "end": 37.24
+            }
+          ]
+        },
+        {
+          "unit_id": "back-only-washington-stance-chest",
+          "native_spoken_intervals": [
+            {
+              "id": 3,
+              "start": 18.2,
+              "end": 21.08
+            }
+          ]
+        },
+        {
+          "unit_id": "back-only-hawkes-knees-back",
+          "native_spoken_intervals": [
+            {
+              "id": 9,
+              "start": 51.6,
+              "end": 55.46
+            },
+            {
+              "id": 10,
+              "start": 55.46,
+              "end": 59.18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/packet.json",
+      "sha256": "e7b4520791a8725b7cc1757fb37997dcb873b7e12a1f8ebbc30cf800113c9492",
+      "units_with_native_window_field": [
+        {
+          "unit_id": "back-fittr-standing",
+          "native_spoken_intervals": [
+            {
+              "id": 4,
+              "start": 20.0,
+              "end": 24.0
+            }
+          ]
+        },
+        {
+          "unit_id": "back-cult-profile-hold",
+          "native_spoken_intervals": [
+            {
+              "id": 3,
+              "start": 21.0,
+              "end": 27.0
+            }
+          ]
+        },
+        {
+          "unit_id": "back-healthfx-front-cycle",
+          "native_spoken_intervals": [
+            {
+              "id": 13,
+              "start": 54.52,
+              "end": 60.2
+            }
+          ]
+        },
+        {
+          "unit_id": "back-healthfx-side-cycle",
+          "native_spoken_intervals": [
+            {
+              "id": 13,
+              "start": 54.52,
+              "end": 60.2
+            }
+          ]
+        },
+        {
+          "unit_id": "back-athletic-side-cycle",
+          "native_spoken_intervals": [
+            {
+              "id": 21,
+              "start": 22.92,
+              "end": 25.0
+            },
+            {
+              "id": 23,
+              "start": 25.0,
+              "end": 28.119
+            }
+          ]
+        },
+        {
+          "unit_id": "back-plymouth-cycle",
+          "native_spoken_intervals": [
+            {
+              "id": 29,
+              "start": 89.96,
+              "end": 93.08
+            },
+            {
+              "id": 30,
+              "start": 93.08,
+              "end": 95.04
+            }
+          ]
+        },
+        {
+          "unit_id": "back-scott-front-cycles",
+          "native_spoken_intervals": [
+            {
+              "id": 35,
+              "start": 45.66,
+              "end": 46.86
+            },
+            {
+              "id": 37,
+              "start": 46.86,
+              "end": 51.329
+            }
+          ]
+        },
+        {
+          "unit_id": "back-fitness4life-cycles",
+          "native_spoken_intervals": [
+            {
+              "id": 14,
+              "start": 68.0,
+              "end": 72.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-fallback-v1/packet.json",
+      "sha256": "1282fd750e230562af997b2d494c4291b8cd4967c1fec100ba8ac3f58b7266c1",
+      "units_with_native_window_field": [
+        {
+          "unit_id": "foot-only-navy-stance",
+          "native_spoken_intervals": [
+            {
+              "id": 3,
+              "start": 13.18,
+              "end": 14.559
+            },
+            {
+              "id": 5,
+              "start": 14.559,
+              "end": 16.81
+            }
+          ]
+        },
+        {
+          "unit_id": "foot-only-runna-toe-direction",
+          "native_spoken_intervals": [
+            {
+              "id": 3,
+              "start": 12.16,
+              "end": 16.8
+            }
+          ]
+        },
+        {
+          "unit_id": "foot-only-runna-heels-grounded",
+          "native_spoken_intervals": [
+            {
+              "id": 9,
+              "start": 41.52,
+              "end": 46.64
+            }
+          ]
+        },
+        {
+          "unit_id": "foot-only-ucla-stance",
+          "native_spoken_intervals": [
+            {
+              "id": 0,
+              "start": 0,
+              "end": 19.88
+            }
+          ]
+        },
+        {
+          "unit_id": "foot-only-welift-stance",
+          "native_spoken_intervals": [
+            {
+              "id": 1,
+              "start": 4.8,
+              "end": 11.28
+            },
+            {
+              "id": 2,
+              "start": 11.28,
+              "end": 14.56
+            }
+          ]
+        },
+        {
+          "unit_id": "foot-only-washington-stance-chest",
+          "native_spoken_intervals": [
+            {
+              "id": 3,
+              "start": 18.2,
+              "end": 21.08
+            }
+          ]
+        },
+        {
+          "unit_id": "foot-only-hawkes-stance",
+          "native_spoken_intervals": [
+            {
+              "id": 4,
+              "start": 24.96,
+              "end": 29.72
+            },
+            {
+              "id": 5,
+              "start": 29.72,
+              "end": 35.3
+            }
+          ]
+        },
+        {
+          "unit_id": "foot-only-seric-stance-translated",
+          "native_spoken_intervals": [
+            {
+              "id": 0,
+              "start": 0,
+              "end": 6.3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "no_training_data_frames_targets_or_packet_bytes_changed": true
+}
