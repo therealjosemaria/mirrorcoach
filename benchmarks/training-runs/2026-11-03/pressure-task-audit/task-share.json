@@ -1,0 +1,187 @@
+[
+  {
+    "run": "step152",
+    "source_audit": "activity_training_2026-11-02/recovery-run-02/training-targets-mask-audit.json",
+    "groups": {
+      "coach": {
+        "rows": 38,
+        "unique_supervised_tokens": 1322,
+        "updates": 76,
+        "sampled_supervised_tokens": 2644,
+        "optimizer_seconds": 98.43773211864755,
+        "mean_observed_loss": 0.37324264236284715,
+        "median_observed_gradient_l2": 1.7306405901908875
+      },
+      "pressure": {
+        "rows": 38,
+        "unique_supervised_tokens": 1168,
+        "updates": 76,
+        "sampled_supervised_tokens": 2336,
+        "optimizer_seconds": 99.9668367872946,
+        "mean_observed_loss": 0.1947368104746075,
+        "median_observed_gradient_l2": 1.2023081183433533
+      }
+    },
+    "totals": {
+      "rows": 76,
+      "unique_supervised_tokens": 2490,
+      "updates": 152,
+      "sampled_supervised_tokens": 4980
+    },
+    "pressure_share": {
+      "rows": 0.5,
+      "unique_supervised_tokens": 0.46907630522088356,
+      "updates": 0.5,
+      "sampled_supervised_tokens": 0.46907630522088356
+    },
+    "caveat": "Tokenvolume includesJSONanduncertaintytext;lossmean is normalized perexample,notgradientattribution.Weighted304hasactivityfieldweight4andnotcomparablelossunits."
+  },
+  {
+    "run": "unweighted304",
+    "source_audit": "continued_training_2026-11-03/experiment-run/training-target-mask-audit.json",
+    "groups": {
+      "coach": {
+        "rows": 65,
+        "unique_supervised_tokens": 2075,
+        "updates": 114,
+        "sampled_supervised_tokens": 3645,
+        "optimizer_seconds": 313.01760095590726,
+        "mean_observed_loss": 0.3690312190937172,
+        "median_observed_gradient_l2": 1.872467279434204
+      },
+      "pressure": {
+        "rows": 21,
+        "unique_supervised_tokens": 623,
+        "updates": 38,
+        "sampled_supervised_tokens": 1129,
+        "optimizer_seconds": 50.22891396144405,
+        "mean_observed_loss": 0.03149529784231594,
+        "median_observed_gradient_l2": 0.2871205359697342
+      }
+    },
+    "totals": {
+      "rows": 86,
+      "unique_supervised_tokens": 2698,
+      "updates": 152,
+      "sampled_supervised_tokens": 4774
+    },
+    "pressure_share": {
+      "rows": 0.2441860465116279,
+      "unique_supervised_tokens": 0.23091178650852484,
+      "updates": 0.25,
+      "sampled_supervised_tokens": 0.23648931713447843
+    },
+    "caveat": "Tokenvolume includesJSONanduncertaintytext;lossmean is normalized perexample,notgradientattribution.Weighted304hasactivityfieldweight4andnotcomparablelossunits."
+  },
+  {
+    "run": "weighted304",
+    "source_audit": "weighted_activity_training_2026-11-03/experiment-run/training-target-mask-audit.json",
+    "groups": {
+      "coach": {
+        "rows": 65,
+        "unique_supervised_tokens": 2075,
+        "updates": 114,
+        "sampled_supervised_tokens": 3645,
+        "optimizer_seconds": 256.785936829634,
+        "mean_observed_loss": 0.41389983853227214,
+        "median_observed_gradient_l2": 2.207661271095276
+      },
+      "pressure": {
+        "rows": 21,
+        "unique_supervised_tokens": 623,
+        "updates": 38,
+        "sampled_supervised_tokens": 1129,
+        "optimizer_seconds": 49.547227499075234,
+        "mean_observed_loss": 0.10814767971781916,
+        "median_observed_gradient_l2": 0.6575180292129517
+      }
+    },
+    "totals": {
+      "rows": 86,
+      "unique_supervised_tokens": 2698,
+      "updates": 152,
+      "sampled_supervised_tokens": 4774
+    },
+    "pressure_share": {
+      "rows": 0.2441860465116279,
+      "unique_supervised_tokens": 0.23091178650852484,
+      "updates": 0.25,
+      "sampled_supervised_tokens": 0.23648931713447843
+    },
+    "caveat": "Tokenvolume includesJSONanduncertaintytext;lossmean is normalized perexample,notgradientattribution.Weighted304hasactivityfieldweight4andnotcomparablelossunits."
+  },
+  {
+    "run": "lowerLR304",
+    "source_audit": "lower_lr_training_2026-11-03/experiment-run/training-target-mask-audit.json",
+    "groups": {
+      "coach": {
+        "rows": 65,
+        "unique_supervised_tokens": 2075,
+        "updates": 114,
+        "sampled_supervised_tokens": 3645,
+        "optimizer_seconds": 261.4975367980078,
+        "mean_observed_loss": 0.4349430847275806,
+        "median_observed_gradient_l2": 1.9305461049079895
+      },
+      "pressure": {
+        "rows": 21,
+        "unique_supervised_tokens": 623,
+        "updates": 38,
+        "sampled_supervised_tokens": 1129,
+        "optimizer_seconds": 50.157970123924315,
+        "mean_observed_loss": 0.02550982001335605,
+        "median_observed_gradient_l2": 0.38913972675800323
+      }
+    },
+    "totals": {
+      "rows": 86,
+      "unique_supervised_tokens": 2698,
+      "updates": 152,
+      "sampled_supervised_tokens": 4774
+    },
+    "pressure_share": {
+      "rows": 0.2441860465116279,
+      "unique_supervised_tokens": 0.23091178650852484,
+      "updates": 0.25,
+      "sampled_supervised_tokens": 0.23648931713447843
+    },
+    "caveat": "Tokenvolume includesJSONanduncertaintytext;lossmean is normalized perexample,notgradientattribution.Weighted304hasactivityfieldweight4andnotcomparablelossunits."
+  },
+  {
+    "run": "repaired304",
+    "source_audit": "subject_scope_training_2026-11-03/experiment-run/training-target-mask-audit.json",
+    "groups": {
+      "coach": {
+        "rows": 46,
+        "unique_supervised_tokens": 1529,
+        "updates": 103,
+        "sampled_supervised_tokens": 3446,
+        "optimizer_seconds": 225.74025970185176,
+        "mean_observed_loss": 0.377386886626482,
+        "median_observed_gradient_l2": 1.6727124452590942
+      },
+      "pressure": {
+        "rows": 22,
+        "unique_supervised_tokens": 676,
+        "updates": 49,
+        "sampled_supervised_tokens": 1509,
+        "optimizer_seconds": 69.10255517018959,
+        "mean_observed_loss": 0.02604375378589849,
+        "median_observed_gradient_l2": 0.47276678681373596
+      }
+    },
+    "totals": {
+      "rows": 68,
+      "unique_supervised_tokens": 2205,
+      "updates": 152,
+      "sampled_supervised_tokens": 4955
+    },
+    "pressure_share": {
+      "rows": 0.3235294117647059,
+      "unique_supervised_tokens": 0.30657596371882084,
+      "updates": 0.3223684210526316,
+      "sampled_supervised_tokens": 0.30454086781029266
+    },
+    "caveat": "Tokenvolume includesJSONanduncertaintytext;lossmean is normalized perexample,notgradientattribution.Weighted304hasactivityfieldweight4andnotcomparablelossunits."
+  }
+]

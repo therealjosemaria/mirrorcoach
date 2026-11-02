@@ -5,6 +5,18 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
+NextA PREPAREDNOTSTARTED:remove ONLY49pressureupdates from completedcontrol,
+keep103coachupdates/46rows/43windows/26videos in identicalcoachorder/exposure.
+Parent must present ten settings before launch; no extrauserapproval required.
+Start152+Adam,same2e-5/rank8/scale2/standardloss;finalstep255. Do not resample
+to152coachupdates. Numericproposal and testedfilterin pressure-task-audit/.
+Primaryevalunchangedcoachsubsetold16/School20/new6;limitationcheck8separate.
+Historicaloldcoachactivity12/16→12/16:reported23/32→21/32dropwasauxiliarypressure
+activity,notcoachingactivity. UnsupportedSpanish/holdcuesstillpreventpromotion.
+BrequestedsequentiallyafterA,source-groundedprimarycuecontent/no pressuretasks;
+preparelightlywhileAruns,prereportactualdata/settingsbeforeBweights.Noconcurrent
+MLXtrainingjobs. Noarbitrarywallcap;keepmeasurablestop/resourceguards.
+
 Subject/scope datarepair completed and REJECTED.152updates from152+Adam,
 unchanged2e-5/rank8/standardloss,68rows/43windows/26videos. Finaloldactivity21/32
 vs23/32anchor;School32/40vs28/40;newdev12/12vs5/12. Schoolusablecueprecision2/8,

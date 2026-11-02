@@ -436,3 +436,41 @@ loaded an older elapsed-time guard, record that fact accurately; finish normally
 when it is below the guard or resume the latest verified checkpoint if interrupted,
 without resetting weights or silently extending the fixed optimizer budget.
 This later instruction supersedes historical arbitrary runtime caps in plans.
+
+
+## Primary observable coaching and pressure-task correction — later user direction
+
+Prioritize trainer-grounded stance/foot positioning,knee bending/movement and
+back/trunk posture in the selected squat context. Forward arm extension is usually
+secondary for balance in this ordinary unloaded task;source applicability may
+change priorities. This is a coaching-content priority,not a universal medical
+ranking or injury-risk estimate. Do not infer spinal curvature or3Dknee mechanics
+from unsupported projections. Constructive general technique instruction does not
+require an observed defect;distinguish it from claiming the person made an error.
+
+Remove synthetic foot-pressure-distribution QUESTION rows from subsequent core
+training. They were an auxiliary uncertainty check,not a trainer-derived priority;
+50%of original updates and32.2%of latest updates was not empirically justified.
+Visible foot position is not measured plantar pressure. Our dataset supplies no
+validated calibrated pressure labels. Keep only a small fixed limitation-regression
+panel (four existingdevelopmentwindows×two languages=8checks),separate from the
+primary movement/cue metrics. Preserve normal visibility/context abstention within
+actual coaching examples;do not replace useful coaching with constant disclaimers.
+
+Pressure-driven regression is a hypothesis,not a finding. Controlled A starts152
+and removes only the49pressure updates from the completed152update control;the
+remaining103coachingupdates keep identical order/exposure/targets and optimization.
+Do not resample to152coachupdates,which would add practice and confound the test.
+A cannot undo pressure training already inherited in checkpoint152. Keep historical
+all-task scores unchanged;prospectively report the SAME coaching-task subset as
+primary and the8limitation checks separately. No posthoc promotion of rejected runs.
+
+User requests two variants:A controlled removal,B source-grounded primary-cue
+content improvement without pressure tasks. Both independently start the same152
+checkpoint. Run their actual MLX jobs sequentially on the16GBshared-memoryMac;
+prepareB lightly whileAruns. One run peaked~9GB;no measured evidence supports
+concurrent training memory or throughput. No paidGPU without authorization. B is
+multifactor content work,not a second pure pressure-causality result. Prereport
+its actual frozen data/configuration before launching;report is not another user
+approval gate. Continue useful work within the Mac access window without arbitrary
+wall-time stops or automatic epoch extensions.

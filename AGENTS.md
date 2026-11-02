@@ -226,3 +226,12 @@ Fixed per-run update budgets remain for valid comparisons;they are not project
 stops. Continue useful next-cycle work after evaluation,with prereported settings
 before new weights. Follow the later no-wall-clock-cutoff section of the protocol;
 retain regression/nonfinite/resource/stall checks and preserve in-flight snapshots.
+
+
+Primary squat coaching priorities are stance/visiblefootposition,knee movement and
+trunk/back context;armforwardextension is secondarybalance unlessselecteddrill
+saysotherwise. Remove syntheticpressure-question training rows;retain only a small
+separate frozen nonobservable-claim regression check. Pressure is not visiblefoot
+position. The user's pressure-regression hypothesis needs controlledA,not assertion.
+Two requested runs execute sequentially onMac,withlightweightBprep inparallel;
+newnumericreports precede each actualtraining,without reneweduserapproval.

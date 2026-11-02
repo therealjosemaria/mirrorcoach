@@ -1,0 +1,65 @@
+{
+  "status": "Preparednotstarted;reportparentbeforenewweights",
+  "details": [
+    {
+      "setting": "Checkpoint",
+      "previous": "Step152adapter+Adamstart",
+      "proposed": "Sameverifiedstep152\u2014notrejected304;Qwen3VL2BInstruct4bitrevision9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+      "why": "Sameinitializationisneededtoisolateadditionalpressureupdates"
+    },
+    {
+      "setting": "Rows and source scope",
+      "previous": "68rows=24new+44replay;26videos,43windows",
+      "proposed": "46rows=24new+22replay;26videos,43windows;zero pressuretrainingquestions",
+      "why": "Remove22syntheticpressureduplicatesonly;allcoachlabels/person/scope/framesunchanged"
+    },
+    {
+      "setting": "Update order/exposure",
+      "previous": "152updates=103coach+49pressure",
+      "proposed": "103updates,global152\u2192255;35coachrowstwice11thrice;53new/50replay;7holdupdates;filterexactactualcontrolorder",
+      "why": "Do notreplacepressurestepswithextracoachpractice;thisisstrongercontrolledremovalthan152reshuffledcoachupdates;budgetnotanoptimum"
+    },
+    {
+      "setting": "Batch",
+      "previous": "1example,noaccumulation",
+      "proposed": "Same1/noaccumulation;videoframesarenotexamples",
+      "why": "Holdoptimizerbatchfixed"
+    },
+    {
+      "setting": "Optimizer",
+      "previous": "Adam2e-5constant,beta.9/.999,eps1e-8,biasFalse",
+      "proposed": "Unchanged;restoremomentsfrom152thenexplicitLR2e-5;no scheduler,no clipping",
+      "why": "Noadditionalhyperparameterchange;logmeasuredgradientnorms"
+    },
+    {
+      "setting": "Adapter",
+      "previous": "Rank8,actualscale2,dropout0,q/vlayers24\u201327,frozenvision/base,4bitaffinegroup64",
+      "proposed": "Unchanged229376trainableparams",
+      "why": "Noarchitectureconfound"
+    },
+    {
+      "setting": "Loss and video",
+      "previous": "Standardcompletion-onlyCE,weights1,new16frames/replay8frames",
+      "proposed": "Unchangedtargets/masks/sampling;pressurequestionsremoved,notvisiblefootpositioncues",
+      "why": "Testauxiliarytaskremoval,notnewcuecurriculum"
+    },
+    {
+      "setting": "Primary evaluation",
+      "previous": "Historicalalltasktotalsmixedpressureactivitywithcoaching",
+      "proposed": "Samefrozencoachinginputs/rubric:old16,School20,new6responses;pairedcachedbaseline/control. Historical32/40/12numbersremainunchanged;pressurelimitedto8separateregressionchecks",
+      "why": "Measureactualmovementcoaching;do notrelabeloldresultsorclaimrejectionsreversed"
+    },
+    {
+      "setting": "Success/stop",
+      "previous": "Corecoachbaselineold12/16,Schoolcontrol16/20,newcontrol6/6;Schoolusable2/8,2/4;new3/6",
+      "proposed": "Preserveactivityfloors12/16,16/20,6/6;improveSchoolusableprecision>=.5withcoverage>=2/4,unwantedheldcues<=1/4,unilateral0;newusable>=3/6;smallpressureguard8/8. Interim40/80stoprepeated<=10/16;stopnonfinite/resourceviolations,investigatestalls;noarbitrarywallcap",
+      "why": "Usefulgroundedcueimprovement,notsimplybetterauxiliaryscore;noguarantee"
+    },
+    {
+      "setting": "Scheduling B",
+      "previous": "OneMLXjobpeaked8.95\u20139.22GBon16GBMac",
+      "proposed": "AthenBsequentialGPU;lightweightBsourceprepwhileAruns;Balsozero pressuretasksandseparatelyprereported",
+      "why": "Twoheavyjobswouldsharescarceunifiedmemory;no evidenceconcurrenttrainingisstableorfaster;Bcontentchangesaremultifactor,notpressurecausalproof"
+    }
+  ]
+}
