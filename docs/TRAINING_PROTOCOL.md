@@ -517,3 +517,25 @@ without preservation regression,continue the next cycle from the improved stated
 capability checkpoint. If negative or no clear gain,retain the best checkpoint and
 try the separate foot-positioning packet next. Do not repeat endless back trials
 or LR sweeps. Commit/push each finished cycle;keep source media/weights external.
+
+
+## Actual-input foot observability and instruction/reference roles
+
+A trainer's setup instruction defines a desired goal;it does not automatically
+label the shown stance as an observed positive reference. Keep instruction-only,
+demonstrated-reference,context-contrast and visibility-contrast roles explicit.
+For future frame-grounded foot preflight,use `validate_foot_evidence` with the
+actual decoded `supervised_target`,an input fingerprint and reviews covering the
+actual selected frames AFTER any crop. Source packet cues can be overridden by
+context and are not necessarily the loss target. Non-null cues on declared
+invisible-foot input fail;correct invisible/null examples must remain. Reference
+attributes need visible witnesses;the metadata checker does not detect pixels
+or guarantee that the student obeys visibility. Never sanitize rawmodel evaluation
+with gold reviewlabels. Source professional instruction and assistant pixel review
+remain sufficient for development;no new Jose timestamp/expert-review prerequisite.
+
+The completed foot run's sole invisible-viewcase was correctly null-labelled but
+the inherited model still hallucinated stance. Future data should isolate foot
+visibility from requested intent and wholebody activity using normal framing
+contrasts,with source-grouped derivations. This is a bounded grounding diagnostic,
+not proof of foot posture correctness or a substitute framing-only product.

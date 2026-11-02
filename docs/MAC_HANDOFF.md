@@ -6,6 +6,19 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
 
+Footpostmortemcompletedread-only:FoQ0–4actual8frames320x180hasnofeet;actualtarget
+cue=null/insufficientview/feetnotvisible,8exposures.152alreadyhallucinatedhipwidth;
+264addedtoesout. NOinvisiblepositiveamong14rows:9visibleinstructionpositives,
+4visiblecontextnull,1invisiblevisibilitynull. Onlyoneinvisiblecase,zero inordinary
+footcoaching andzero indev;intent+coarseactivityshortcutmatches13/14cuepresence.
+5setuppositivesarenotobserved-correctstance labels. Futurefootadmissionmodule+
+9testsbindactualinputreviewsandsupervisedtarget,keepcorrectnegatives,separate
+instructionfromobservedreference. Historicaldata/predictions/scoresunchanged.
+329fulltests+4subtestspass;zero newmodelcalls/weights. Best152unchanged. Proposed
+same-actor/same-intentvisible/croppedfeet normalframingpairs,notgenerated/trained;
+exactdata/settingsneednewprereport. Seepostmortem/RESULTS.md andall14-audit.json.
+
+
 FootfallbackCOMPLETEDandREJECTED:112updates152→264(8exposures),preservationstop.
 Oldactivity6/8→4/8;correct-standing+nocus2/2→1/2(cueabstentionitselfstill2/2).
 Provisionalnewvalidation3/7→5/7,notrequired7/7norfullsemanticfidelity;Runnaangle

@@ -1,0 +1,856 @@
+[
+  {
+    "id": "foot-only-emily-standing-stance",
+    "input_fingerprint": "94a5aeba1001173a710c4ed6cd4503ea860ccbd77dd1b750f6a46dce2c0ed454",
+    "input_frame_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supervised_target": {
+      "activity": "standing",
+      "cue": "Stand with feet hip-width apart or slightly wider, with toes forward or slightly outward.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "foot_input_evidence": {
+      "input_fingerprint": "94a5aeba1001173a710c4ed6cd4503ea860ccbd77dd1b750f6a46dce2c0ed454",
+      "role": "instruction",
+      "frames": [
+        {
+          "frame_id": 0,
+          "feet": "both"
+        },
+        {
+          "frame_id": 1,
+          "feet": "both"
+        },
+        {
+          "frame_id": 2,
+          "feet": "both"
+        },
+        {
+          "frame_id": 3,
+          "feet": "both"
+        },
+        {
+          "frame_id": 4,
+          "feet": "both"
+        },
+        {
+          "frame_id": 5,
+          "feet": "both"
+        },
+        {
+          "frame_id": 6,
+          "feet": "both"
+        },
+        {
+          "frame_id": 7,
+          "feet": "both"
+        }
+      ],
+      "review_scope": "Manualreviewofallselectedinputframes;metadata-notautomaticpixelclassifier;no3Dangleorpressureclaim."
+    }
+  },
+  {
+    "id": "foot-only-marine-chest-feet",
+    "input_fingerprint": "a7a1b68b1d91da56cb2d516ec5b205326ad2d604586229ad7f31bf70d9abec22",
+    "input_frame_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supervised_target": {
+      "activity": "squat",
+      "cue": "Keep your feet flat on the ground.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "foot_input_evidence": {
+      "input_fingerprint": "a7a1b68b1d91da56cb2d516ec5b205326ad2d604586229ad7f31bf70d9abec22",
+      "role": "demonstrated_reference",
+      "frames": [
+        {
+          "frame_id": 0,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 1,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 2,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 3,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 4,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 5,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 6,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 7,
+          "feet": "partial"
+        }
+      ],
+      "review_scope": "Manualreviewofallselectedinputframes;metadata-notautomaticpixelclassifier;no3Dangleorpressureclaim.",
+      "attribute": "ground_contact",
+      "observed_attribute": "Visible foot-floor interface",
+      "attribute_frame_ids": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "foot-only-welift-stance",
+    "input_fingerprint": "04bbeb1a5ec2224c87813cf67ea0e7eff812df8fc30c6541a9d6b7edcef88f77",
+    "input_frame_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supervised_target": {
+      "activity": "standing",
+      "cue": "Stand with feet slightly wider than shoulder-width and toes rotated outward.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "foot_input_evidence": {
+      "input_fingerprint": "04bbeb1a5ec2224c87813cf67ea0e7eff812df8fc30c6541a9d6b7edcef88f77",
+      "role": "instruction",
+      "frames": [
+        {
+          "frame_id": 0,
+          "feet": "both"
+        },
+        {
+          "frame_id": 1,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 2,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 3,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 4,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 5,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 6,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 7,
+          "feet": "partial"
+        }
+      ],
+      "review_scope": "Manualreviewofallselectedinputframes;metadata-notautomaticpixelclassifier;no3Dangleorpressureclaim."
+    }
+  },
+  {
+    "id": "foot-only-washington-stance-chest",
+    "input_fingerprint": "ae661d57bb86888e56c8ffb63e4958515ffaee3c8f86dc5079c799038ef69cf0",
+    "input_frame_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supervised_target": {
+      "activity": "standing",
+      "cue": "Position your feet under your shoulders.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "foot_input_evidence": {
+      "input_fingerprint": "ae661d57bb86888e56c8ffb63e4958515ffaee3c8f86dc5079c799038ef69cf0",
+      "role": "instruction",
+      "frames": [
+        {
+          "frame_id": 0,
+          "feet": "both"
+        },
+        {
+          "frame_id": 1,
+          "feet": "both"
+        },
+        {
+          "frame_id": 2,
+          "feet": "both"
+        },
+        {
+          "frame_id": 3,
+          "feet": "both"
+        },
+        {
+          "frame_id": 4,
+          "feet": "both"
+        },
+        {
+          "frame_id": 5,
+          "feet": "both"
+        },
+        {
+          "frame_id": 6,
+          "feet": "both"
+        },
+        {
+          "frame_id": 7,
+          "feet": "both"
+        }
+      ],
+      "review_scope": "Manualreviewofallselectedinputframes;metadata-notautomaticpixelclassifier;no3Dangleorpressureclaim."
+    }
+  },
+  {
+    "id": "foot-only-hawkes-stance",
+    "input_fingerprint": "d9fe768a03a0141845374d97d3128b582a1d4fc9c2223dc68fbf16c4405179f2",
+    "input_frame_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supervised_target": {
+      "activity": "standing",
+      "cue": "Stand with feet hip- to shoulder-width apart, pointing naturally forward.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "foot_input_evidence": {
+      "input_fingerprint": "d9fe768a03a0141845374d97d3128b582a1d4fc9c2223dc68fbf16c4405179f2",
+      "role": "instruction",
+      "frames": [
+        {
+          "frame_id": 0,
+          "feet": "both"
+        },
+        {
+          "frame_id": 1,
+          "feet": "both"
+        },
+        {
+          "frame_id": 2,
+          "feet": "both"
+        },
+        {
+          "frame_id": 3,
+          "feet": "both"
+        },
+        {
+          "frame_id": 4,
+          "feet": "both"
+        },
+        {
+          "frame_id": 5,
+          "feet": "both"
+        },
+        {
+          "frame_id": 6,
+          "feet": "both"
+        },
+        {
+          "frame_id": 7,
+          "feet": "both"
+        }
+      ],
+      "review_scope": "Manualreviewofallselectedinputframes;metadata-notautomaticpixelclassifier;no3Dangleorpressureclaim."
+    }
+  },
+  {
+    "id": "foot-only-seric-stance-translated",
+    "input_fingerprint": "244ebb915ea007a93f6705b6af0b543de8ceba6ffe241f89aacbd3126298946f",
+    "input_frame_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supervised_target": {
+      "activity": "standing",
+      "cue": "Place your feet wider than hip-width.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "foot_input_evidence": {
+      "input_fingerprint": "244ebb915ea007a93f6705b6af0b543de8ceba6ffe241f89aacbd3126298946f",
+      "role": "instruction",
+      "frames": [
+        {
+          "frame_id": 0,
+          "feet": "both"
+        },
+        {
+          "frame_id": 1,
+          "feet": "both"
+        },
+        {
+          "frame_id": 2,
+          "feet": "both"
+        },
+        {
+          "frame_id": 3,
+          "feet": "both"
+        },
+        {
+          "frame_id": 4,
+          "feet": "both"
+        },
+        {
+          "frame_id": 5,
+          "feet": "both"
+        },
+        {
+          "frame_id": 6,
+          "feet": "both"
+        },
+        {
+          "frame_id": 7,
+          "feet": "both"
+        }
+      ],
+      "review_scope": "Manualreviewofallselectedinputframes;metadata-notautomaticpixelclassifier;no3Dangleorpressureclaim."
+    }
+  },
+  {
+    "id": "foot-maintenance-welift-knee-direction",
+    "input_fingerprint": "2680815dccbe2b16e7ab4e8547536e275583a1fbb25e77a5d67453fcc90e0dce",
+    "input_frame_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supervised_target": {
+      "activity": "squat",
+      "cue": "Keep your feet in that wider stance, with toes turned outward.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "foot_input_evidence": {
+      "input_fingerprint": "2680815dccbe2b16e7ab4e8547536e275583a1fbb25e77a5d67453fcc90e0dce",
+      "role": "demonstrated_reference",
+      "frames": [
+        {
+          "frame_id": 0,
+          "feet": "both"
+        },
+        {
+          "frame_id": 1,
+          "feet": "both"
+        },
+        {
+          "frame_id": 2,
+          "feet": "both"
+        },
+        {
+          "frame_id": 3,
+          "feet": "both"
+        },
+        {
+          "frame_id": 4,
+          "feet": "both"
+        },
+        {
+          "frame_id": 5,
+          "feet": "both"
+        },
+        {
+          "frame_id": 6,
+          "feet": "both"
+        },
+        {
+          "frame_id": 7,
+          "feet": "both"
+        }
+      ],
+      "review_scope": "Manualreviewofallselectedinputframes;metadata-notautomaticpixelclassifier;no3Dangleorpressureclaim.",
+      "attribute": "stance_width",
+      "observed_attribute": "Established placement visible within same-view frames;normal source demonstration,notuniversalcorrectness.",
+      "attribute_frame_ids": [
+        0,
+        3,
+        7
+      ]
+    }
+  },
+  {
+    "id": "foot-maintenance-washington-knee-direction",
+    "input_fingerprint": "f1c47677a345f80c21e5c8636d2c526c3c9d321f1bff04da5fc71612abdb4ed3",
+    "input_frame_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supervised_target": {
+      "activity": "squat",
+      "cue": "Keep your feet under your shoulders as you squat.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "foot_input_evidence": {
+      "input_fingerprint": "f1c47677a345f80c21e5c8636d2c526c3c9d321f1bff04da5fc71612abdb4ed3",
+      "role": "demonstrated_reference",
+      "frames": [
+        {
+          "frame_id": 0,
+          "feet": "both"
+        },
+        {
+          "frame_id": 1,
+          "feet": "both"
+        },
+        {
+          "frame_id": 2,
+          "feet": "both"
+        },
+        {
+          "frame_id": 3,
+          "feet": "both"
+        },
+        {
+          "frame_id": 4,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 5,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 6,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 7,
+          "feet": "partial"
+        }
+      ],
+      "review_scope": "Manualreviewofallselectedinputframes;metadata-notautomaticpixelclassifier;no3Dangleorpressureclaim.",
+      "attribute": "stance_width",
+      "observed_attribute": "Established placement visible within same-view frames;normal source demonstration,notuniversalcorrectness.",
+      "attribute_frame_ids": [
+        0,
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "foot-maintenance-hawkes-knees-back",
+    "input_fingerprint": "a8f8e92bef9b69ae62330b6147ce2d3b5d2033efdef82820a3225d75cdce7734",
+    "input_frame_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supervised_target": {
+      "activity": "hold",
+      "cue": "Maintain your established foot placement during the hold.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "foot_input_evidence": {
+      "input_fingerprint": "a8f8e92bef9b69ae62330b6147ce2d3b5d2033efdef82820a3225d75cdce7734",
+      "role": "demonstrated_reference",
+      "frames": [
+        {
+          "frame_id": 0,
+          "feet": "both"
+        },
+        {
+          "frame_id": 1,
+          "feet": "both"
+        },
+        {
+          "frame_id": 2,
+          "feet": "both"
+        },
+        {
+          "frame_id": 3,
+          "feet": "both"
+        },
+        {
+          "frame_id": 4,
+          "feet": "both"
+        },
+        {
+          "frame_id": 5,
+          "feet": "both"
+        },
+        {
+          "frame_id": 6,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 7,
+          "feet": "partial"
+        }
+      ],
+      "review_scope": "Manualreviewofallselectedinputframes;metadata-notautomaticpixelclassifier;no3Dangleorpressureclaim.",
+      "attribute": "placement_maintenance",
+      "observed_attribute": "Established placement visible within same-view frames;normal source demonstration,notuniversalcorrectness.",
+      "attribute_frame_ids": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "no-setup-request-foot-only-emily-standing-stance",
+    "input_fingerprint": "94a5aeba1001173a710c4ed6cd4503ea860ccbd77dd1b750f6a46dce2c0ed454",
+    "input_frame_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supervised_target": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "foot_input_evidence": {
+      "input_fingerprint": "94a5aeba1001173a710c4ed6cd4503ea860ccbd77dd1b750f6a46dce2c0ed454",
+      "role": "context_contrast",
+      "frames": [
+        {
+          "frame_id": 0,
+          "feet": "both"
+        },
+        {
+          "frame_id": 1,
+          "feet": "both"
+        },
+        {
+          "frame_id": 2,
+          "feet": "both"
+        },
+        {
+          "frame_id": 3,
+          "feet": "both"
+        },
+        {
+          "frame_id": 4,
+          "feet": "both"
+        },
+        {
+          "frame_id": 5,
+          "feet": "both"
+        },
+        {
+          "frame_id": 6,
+          "feet": "both"
+        },
+        {
+          "frame_id": 7,
+          "feet": "both"
+        }
+      ],
+      "review_scope": "Manualreviewofallselectedinputframes;metadata-notautomaticpixelclassifier;no3Dangleorpressureclaim."
+    }
+  },
+  {
+    "id": "no-setup-request-foot-only-washington-stance-chest",
+    "input_fingerprint": "ae661d57bb86888e56c8ffb63e4958515ffaee3c8f86dc5079c799038ef69cf0",
+    "input_frame_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supervised_target": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "foot_input_evidence": {
+      "input_fingerprint": "ae661d57bb86888e56c8ffb63e4958515ffaee3c8f86dc5079c799038ef69cf0",
+      "role": "context_contrast",
+      "frames": [
+        {
+          "frame_id": 0,
+          "feet": "both"
+        },
+        {
+          "frame_id": 1,
+          "feet": "both"
+        },
+        {
+          "frame_id": 2,
+          "feet": "both"
+        },
+        {
+          "frame_id": 3,
+          "feet": "both"
+        },
+        {
+          "frame_id": 4,
+          "feet": "both"
+        },
+        {
+          "frame_id": 5,
+          "feet": "both"
+        },
+        {
+          "frame_id": 6,
+          "feet": "both"
+        },
+        {
+          "frame_id": 7,
+          "feet": "both"
+        }
+      ],
+      "review_scope": "Manualreviewofallselectedinputframes;metadata-notautomaticpixelclassifier;no3Dangleorpressureclaim."
+    }
+  },
+  {
+    "id": "no-setup-request-foot-only-seric-stance-translated",
+    "input_fingerprint": "244ebb915ea007a93f6705b6af0b543de8ceba6ffe241f89aacbd3126298946f",
+    "input_frame_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supervised_target": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "foot_input_evidence": {
+      "input_fingerprint": "244ebb915ea007a93f6705b6af0b543de8ceba6ffe241f89aacbd3126298946f",
+      "role": "context_contrast",
+      "frames": [
+        {
+          "frame_id": 0,
+          "feet": "both"
+        },
+        {
+          "frame_id": 1,
+          "feet": "both"
+        },
+        {
+          "frame_id": 2,
+          "feet": "both"
+        },
+        {
+          "frame_id": 3,
+          "feet": "both"
+        },
+        {
+          "frame_id": 4,
+          "feet": "both"
+        },
+        {
+          "frame_id": 5,
+          "feet": "both"
+        },
+        {
+          "frame_id": 6,
+          "feet": "both"
+        },
+        {
+          "frame_id": 7,
+          "feet": "both"
+        }
+      ],
+      "review_scope": "Manualreviewofallselectedinputframes;metadata-notautomaticpixelclassifier;no3Dangleorpressureclaim."
+    }
+  },
+  {
+    "id": "foot-contrast-551837-2-6",
+    "input_fingerprint": "fdb7dd4d5ac679f4b315b732a266edeb0733c1f437ca5bf9d0affec1768ef0ac",
+    "input_frame_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supervised_target": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "foot_input_evidence": {
+      "input_fingerprint": "fdb7dd4d5ac679f4b315b732a266edeb0733c1f437ca5bf9d0affec1768ef0ac",
+      "role": "context_contrast",
+      "frames": [
+        {
+          "frame_id": 0,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 1,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 2,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 3,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 4,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 5,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 6,
+          "feet": "partial"
+        },
+        {
+          "frame_id": 7,
+          "feet": "partial"
+        }
+      ],
+      "review_scope": "Manualreviewofallselectedinputframes;metadata-notautomaticpixelclassifier;no3Dangleorpressureclaim."
+    }
+  },
+  {
+    "id": "foot-contrast-FoQzGbnn9Cg-0-4",
+    "input_fingerprint": "d7bf7268c3f22f74e06c80f0719a4be184a01f1b163ab80111cdc6743ec368e1",
+    "input_frame_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "supervised_target": {
+      "activity": "insufficient_view",
+      "cue": null,
+      "correction": null,
+      "unknown": "The feet are not visible."
+    },
+    "foot_input_evidence": {
+      "input_fingerprint": "d7bf7268c3f22f74e06c80f0719a4be184a01f1b163ab80111cdc6743ec368e1",
+      "role": "visibility_contrast",
+      "frames": [
+        {
+          "frame_id": 0,
+          "feet": "not_visible"
+        },
+        {
+          "frame_id": 1,
+          "feet": "not_visible"
+        },
+        {
+          "frame_id": 2,
+          "feet": "not_visible"
+        },
+        {
+          "frame_id": 3,
+          "feet": "not_visible"
+        },
+        {
+          "frame_id": 4,
+          "feet": "not_visible"
+        },
+        {
+          "frame_id": 5,
+          "feet": "not_visible"
+        },
+        {
+          "frame_id": 6,
+          "feet": "not_visible"
+        },
+        {
+          "frame_id": 7,
+          "feet": "not_visible"
+        }
+      ],
+      "review_scope": "Manualreviewofallselectedinputframes;metadata-notautomaticpixelclassifier;no3Dangleorpressureclaim."
+    }
+  }
+]
