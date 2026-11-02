@@ -1,0 +1,56 @@
+{
+  "models": {
+    "base": {
+      "examples": 5,
+      "cue_macro_mean_ce": 3.0836167935668444,
+      "cue_pooled_mean_ce": 2.8441671930483974,
+      "generic_cue_macro_mean_ce": 1.84589478359981,
+      "completion_macro_mean_ce": 2.116994118690491,
+      "field_macro_mean_ce": {
+        "activity": 8.834188955975696,
+        "correction": 9.738592998473906e-05,
+        "unknown": 2.808239914051124
+      },
+      "target_generation_criterion_success": "0/5",
+      "all5_target_masks_exact": true
+    },
+    "step152": {
+      "examples": 5,
+      "cue_macro_mean_ce": 4.163714076543209,
+      "cue_pooled_mean_ce": 3.861445101413992,
+      "generic_cue_macro_mean_ce": 0.23848777318119327,
+      "completion_macro_mean_ce": 1.191301941871643,
+      "field_macro_mean_ce": {
+        "activity": 0.605058928282233,
+        "correction": 0.004833945212885738,
+        "unknown": 0.02717284076123698
+      },
+      "target_generation_criterion_success": "0/5",
+      "all5_target_masks_exact": true
+    },
+    "B206": {
+      "examples": 5,
+      "cue_macro_mean_ce": 2.8005843232368615,
+      "cue_pooled_mean_ce": 2.7122810243835556,
+      "generic_cue_macro_mean_ce": 0.27485436594791035,
+      "completion_macro_mean_ce": 0.8109727740287781,
+      "field_macro_mean_ce": {
+        "activity": 0.4870435639517382,
+        "correction": 0.0015464580617845058,
+        "unknown": 0.01294169353371087
+      },
+      "target_generation_criterion_success": "0/5",
+      "all5_target_masks_exact": true
+    }
+  },
+  "zero_updates": true,
+  "scope": "5sameBtrainingwindows,notgeneralization",
+  "forward_audits": 30,
+  "extra_forward_loss_crosschecks": 30,
+  "new_base_generations": 5,
+  "existing152andBgreedy": "ReuseexactBpairedtraining-fitoutputs",
+  "inference": "Goldactivity/cueprefixteacher-forced;likelihoodisnotactualgreedycoachingaccuracy.",
+  "mask_audit": "All5newrowsall3models:prefixzero,alltargettokensone,exactdecodedJSONtarget,shiftedper-tokenCEagreeswithactualruntimecompletionloss.",
+  "exposure": "Eachnewrowexactly2updates;10newvs44replay. Cuefieldcontains5\u201317supervisedtokensdependingrow,notmaskedout.",
+  "conclusion": "BimprovesfaithfulcriterionCE4.164\u21922.801butoldgenericcueCEremains.275;JSON/uncertaintyfieldsaremuchlowerloss. Exactmaskfailureandzerolearningnotobserved. Exposure/priorcompetitionplausible;notproofsufficientexposurewillgeneralize."
+}

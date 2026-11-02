@@ -6,6 +6,18 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
 
+RunBpublicationblockresolvedwithforwardedstandingauthorization;commit1fdfd07
+pushedandremoteverified. Criteriondiagnosticcompleted86.38s/3.382GB,zero updates:
+all5newtargetmasksexactandruntimeCEcrosschecked. CuecontentmacroCEbase3.084,
+1524.164,B2.801;oldgenericcueCE1.846/.238/.275. BoilerplateunknownCE152.027→B.013.
+All5criterionlossesimprovebutnonegeneratesfaithfully;untunedbasealso0/5. Two
+exposurespernewtargetvs44replayupdatesplausibleacquisitionbottleneck,notproven
+vision/optimizerfailure. See CRITERION_DIAGNOSTIC.md andper-tokenrawaudits.
+AcquisitionsanityproposalONLY:from152,same5+22data/frames/LR/rank/loss,alternate
+new/replay1:1;checkexposures1,2,4,8,16(max160updates→312),stopontargetattainment
+orpreservationfailure. Numericreportmustreachparentbeforeweights;NOTSTARTED.
+
+
 RunBv1completed54updates152→206andREJECTED.27Englishrows(5new+22replay),
 12videos/families;fivecheckedPiunitsareNOT70alignedvideos.8exactPi-reviewedframes
 pernewunit,nativevideoactualtimestampgaps;22replayEnglish,8translatedrows. Same

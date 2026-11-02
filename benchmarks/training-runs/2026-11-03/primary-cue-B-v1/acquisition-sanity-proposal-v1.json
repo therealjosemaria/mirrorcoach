@@ -1,0 +1,873 @@
+{
+  "status": "PROPOSAL_ONLY;no_weights_authorized_until_numeric_report_delivered",
+  "question": "Can unchanged152adaptersacquirethe5sourcecriteriawithmeasuredexposurebeforepreservationfails?",
+  "baseline": "step152+exactAdam;do notresumeB206",
+  "changed_factor": "Exposureallocationandbudgetonly;sametargets/prompts/frames/optimizer/loss. This is an acquisition sanity test,not a pure independent generalization claim.",
+  "old_schedule": "B54updates,10new44replay;2exposurespernewrow",
+  "schedule": "Alternateonecheckednewrowwithoneexistingreplayrow;shuffle5newrowsonceeachcycle,cycleall22replayrowswithoutreplacementbeforecycling.",
+  "max_target_exposures": 16,
+  "max_updates": 160,
+  "max_final_step": 312,
+  "check_target_exposures": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "check_updates": [
+    10,
+    20,
+    40,
+    80,
+    160
+  ],
+  "new_updates_at_cap": 80,
+  "replay_updates_at_cap": 80,
+  "data": "Same5new+22Englishreplay;27rows/12videos12families;noexpandedpacketfoldedintorun",
+  "training_language": "Englishonly",
+  "batch_size": 1,
+  "accumulation": 1,
+  "lr": 2e-05,
+  "schedule_lr": "constant",
+  "Adam": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "bias_correction": false,
+    "gradient_clipping": null,
+    "exact152state": true
+  },
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "scale": 2,
+    "layers": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "dropout": 0,
+    "frozen": "base+vision"
+  },
+  "loss": "Completiononly,allweights1,samemasks;no pressuretraining",
+  "frames": "Same8exactPireviewednewframesand8cachedreplayframes",
+  "stop_acquisition": "Stopatfirstcheckwith>=4/5source-criterion-faithfulgenerations,all5schema-valid/correctionnull/noinventedcue,andpreservedoldEnglishactivity>=6/8+standingnocue2/2. This measuresacquisition,notcoachpromotion.",
+  "stop_regression": "StopwhenoldEnglishactivity<=4/8,standingcueorunsupportednecessarycorrectionemerges;also resource/nonfinitechecks. Saveonecurrentcandidate,metricsatallchecks.",
+  "cap_reason": "16isabounded8xexposureceilingrelativetoprior2,notanoptimalepochcount. Exponentiallyspacedchecksshowthecurve;stopearlyatattainmentorregression,donotrunall160automatically.",
+  "evaluation": "Training5targetfit+old8devpreservationatchecks;School10/newdev3/fourlimitationchecksONCEafterselectedterminalcandidate. Lance/finaltestsealed.",
+  "promotion": "Acquisition success alone never promotes livecoach;paired source-grounded cue/phase/standing criteria still required at end.",
+  "runtime_estimate": "160updatesatprior1.45s\u2248232soptimizermaximumpluscheckpointgeneration;estimateonly,noprojectwallcap.",
+  "dataset_manifest_sha256": "59c5a32790a9155d6c26e3a143909bdd2cb015ede43d3ce25cf20693df998ce4",
+  "replay_sha256": "5c3ba8cc31de7d6a51006f935f0501bc931c3f1806c3a9ae34fb3c56a379c26d",
+  "evidence": "Masksall5exact;faithfulcueCE4.164\u21922.801butgeneric.275afterB;newtargetgeneration0/5.",
+  "order": [
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 1
+    },
+    {
+      "id": "_cejdPlc4qw-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 1
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 1
+    },
+    {
+      "id": "YvTlg_gW4B4-20-24-coach",
+      "kind": "replay",
+      "target_exposure": 1
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 1
+    },
+    {
+      "id": "AO99m52vrTM-10-14-coach",
+      "kind": "replay",
+      "target_exposure": 1
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 1
+    },
+    {
+      "id": "551837-12-16-coach",
+      "kind": "replay",
+      "target_exposure": 1
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 1
+    },
+    {
+      "id": "B5qiRNa2BBM-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 1
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 2
+    },
+    {
+      "id": "9Jg8CGu0VHE-4-8-coach",
+      "kind": "replay",
+      "target_exposure": 2
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 2
+    },
+    {
+      "id": "AjS8ibRzTiU-30-34-coach",
+      "kind": "replay",
+      "target_exposure": 2
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 2
+    },
+    {
+      "id": "FoQzGbnn9Cg-153-157-coach",
+      "kind": "replay",
+      "target_exposure": 2
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 2
+    },
+    {
+      "id": "FoQzGbnn9Cg-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 2
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 2
+    },
+    {
+      "id": "YvTlg_gW4B4-11-15-coach",
+      "kind": "replay",
+      "target_exposure": 2
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 3
+    },
+    {
+      "id": "aznbQpkS2Wc-5-9-coach",
+      "kind": "replay",
+      "target_exposure": 3
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 3
+    },
+    {
+      "id": "aznbQpkS2Wc-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 3
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 3
+    },
+    {
+      "id": "FoQzGbnn9Cg-122-126-coach",
+      "kind": "replay",
+      "target_exposure": 3
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 3
+    },
+    {
+      "id": "AO99m52vrTM-27-31-coach",
+      "kind": "replay",
+      "target_exposure": 3
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 3
+    },
+    {
+      "id": "9Jg8CGu0VHE-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 3
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 4
+    },
+    {
+      "id": "mqYI2gZwHdg-24-28-coach",
+      "kind": "replay",
+      "target_exposure": 4
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 4
+    },
+    {
+      "id": "YvTlg_gW4B4-140-144-coach",
+      "kind": "replay",
+      "target_exposure": 4
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 4
+    },
+    {
+      "id": "3R2OsX6JMAs-4-8-coach",
+      "kind": "replay",
+      "target_exposure": 4
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 4
+    },
+    {
+      "id": "551837-2-6-coach",
+      "kind": "replay",
+      "target_exposure": 4
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 4
+    },
+    {
+      "id": "3R2OsX6JMAs-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 4
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 5
+    },
+    {
+      "id": "AjS8ibRzTiU-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 5
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 5
+    },
+    {
+      "id": "mqYI2gZwHdg-3-7-coach",
+      "kind": "replay",
+      "target_exposure": 5
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 5
+    },
+    {
+      "id": "3R2OsX6JMAs-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 5
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 5
+    },
+    {
+      "id": "551837-12-16-coach",
+      "kind": "replay",
+      "target_exposure": 5
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 5
+    },
+    {
+      "id": "9Jg8CGu0VHE-4-8-coach",
+      "kind": "replay",
+      "target_exposure": 5
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 6
+    },
+    {
+      "id": "YvTlg_gW4B4-11-15-coach",
+      "kind": "replay",
+      "target_exposure": 6
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 6
+    },
+    {
+      "id": "551837-2-6-coach",
+      "kind": "replay",
+      "target_exposure": 6
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 6
+    },
+    {
+      "id": "mqYI2gZwHdg-3-7-coach",
+      "kind": "replay",
+      "target_exposure": 6
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 6
+    },
+    {
+      "id": "YvTlg_gW4B4-140-144-coach",
+      "kind": "replay",
+      "target_exposure": 6
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 6
+    },
+    {
+      "id": "YvTlg_gW4B4-20-24-coach",
+      "kind": "replay",
+      "target_exposure": 6
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 7
+    },
+    {
+      "id": "aznbQpkS2Wc-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 7
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 7
+    },
+    {
+      "id": "AO99m52vrTM-10-14-coach",
+      "kind": "replay",
+      "target_exposure": 7
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 7
+    },
+    {
+      "id": "9Jg8CGu0VHE-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 7
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 7
+    },
+    {
+      "id": "FoQzGbnn9Cg-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 7
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 7
+    },
+    {
+      "id": "AjS8ibRzTiU-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 7
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 8
+    },
+    {
+      "id": "mqYI2gZwHdg-24-28-coach",
+      "kind": "replay",
+      "target_exposure": 8
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 8
+    },
+    {
+      "id": "_cejdPlc4qw-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 8
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 8
+    },
+    {
+      "id": "AjS8ibRzTiU-30-34-coach",
+      "kind": "replay",
+      "target_exposure": 8
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 8
+    },
+    {
+      "id": "AO99m52vrTM-27-31-coach",
+      "kind": "replay",
+      "target_exposure": 8
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 8
+    },
+    {
+      "id": "B5qiRNa2BBM-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 8
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 9
+    },
+    {
+      "id": "3R2OsX6JMAs-4-8-coach",
+      "kind": "replay",
+      "target_exposure": 9
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 9
+    },
+    {
+      "id": "FoQzGbnn9Cg-153-157-coach",
+      "kind": "replay",
+      "target_exposure": 9
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 9
+    },
+    {
+      "id": "aznbQpkS2Wc-5-9-coach",
+      "kind": "replay",
+      "target_exposure": 9
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 9
+    },
+    {
+      "id": "FoQzGbnn9Cg-122-126-coach",
+      "kind": "replay",
+      "target_exposure": 9
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 9
+    },
+    {
+      "id": "aznbQpkS2Wc-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 9
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 10
+    },
+    {
+      "id": "AjS8ibRzTiU-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 10
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 10
+    },
+    {
+      "id": "YvTlg_gW4B4-140-144-coach",
+      "kind": "replay",
+      "target_exposure": 10
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 10
+    },
+    {
+      "id": "YvTlg_gW4B4-20-24-coach",
+      "kind": "replay",
+      "target_exposure": 10
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 10
+    },
+    {
+      "id": "AO99m52vrTM-10-14-coach",
+      "kind": "replay",
+      "target_exposure": 10
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 10
+    },
+    {
+      "id": "551837-2-6-coach",
+      "kind": "replay",
+      "target_exposure": 10
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 11
+    },
+    {
+      "id": "3R2OsX6JMAs-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 11
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 11
+    },
+    {
+      "id": "mqYI2gZwHdg-3-7-coach",
+      "kind": "replay",
+      "target_exposure": 11
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 11
+    },
+    {
+      "id": "FoQzGbnn9Cg-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 11
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 11
+    },
+    {
+      "id": "_cejdPlc4qw-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 11
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 11
+    },
+    {
+      "id": "B5qiRNa2BBM-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 11
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 12
+    },
+    {
+      "id": "FoQzGbnn9Cg-122-126-coach",
+      "kind": "replay",
+      "target_exposure": 12
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 12
+    },
+    {
+      "id": "YvTlg_gW4B4-11-15-coach",
+      "kind": "replay",
+      "target_exposure": 12
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 12
+    },
+    {
+      "id": "FoQzGbnn9Cg-153-157-coach",
+      "kind": "replay",
+      "target_exposure": 12
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 12
+    },
+    {
+      "id": "AO99m52vrTM-27-31-coach",
+      "kind": "replay",
+      "target_exposure": 12
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 12
+    },
+    {
+      "id": "aznbQpkS2Wc-5-9-coach",
+      "kind": "replay",
+      "target_exposure": 12
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 13
+    },
+    {
+      "id": "AjS8ibRzTiU-30-34-coach",
+      "kind": "replay",
+      "target_exposure": 13
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 13
+    },
+    {
+      "id": "mqYI2gZwHdg-24-28-coach",
+      "kind": "replay",
+      "target_exposure": 13
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 13
+    },
+    {
+      "id": "9Jg8CGu0VHE-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 13
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 13
+    },
+    {
+      "id": "9Jg8CGu0VHE-4-8-coach",
+      "kind": "replay",
+      "target_exposure": 13
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 13
+    },
+    {
+      "id": "551837-12-16-coach",
+      "kind": "replay",
+      "target_exposure": 13
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 14
+    },
+    {
+      "id": "3R2OsX6JMAs-4-8-coach",
+      "kind": "replay",
+      "target_exposure": 14
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 14
+    },
+    {
+      "id": "B5qiRNa2BBM-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 14
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 14
+    },
+    {
+      "id": "551837-12-16-coach",
+      "kind": "replay",
+      "target_exposure": 14
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 14
+    },
+    {
+      "id": "YvTlg_gW4B4-140-144-coach",
+      "kind": "replay",
+      "target_exposure": 14
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 14
+    },
+    {
+      "id": "mqYI2gZwHdg-24-28-coach",
+      "kind": "replay",
+      "target_exposure": 14
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 15
+    },
+    {
+      "id": "AO99m52vrTM-10-14-coach",
+      "kind": "replay",
+      "target_exposure": 15
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 15
+    },
+    {
+      "id": "9Jg8CGu0VHE-4-8-coach",
+      "kind": "replay",
+      "target_exposure": 15
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 15
+    },
+    {
+      "id": "FoQzGbnn9Cg-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 15
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 15
+    },
+    {
+      "id": "YvTlg_gW4B4-11-15-coach",
+      "kind": "replay",
+      "target_exposure": 15
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 15
+    },
+    {
+      "id": "3R2OsX6JMAs-4-8-coach",
+      "kind": "replay",
+      "target_exposure": 15
+    },
+    {
+      "id": "emily-standing-stance",
+      "kind": "new",
+      "target_exposure": 16
+    },
+    {
+      "id": "9Jg8CGu0VHE-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 16
+    },
+    {
+      "id": "wodstar-knee-tracking",
+      "kind": "new",
+      "target_exposure": 16
+    },
+    {
+      "id": "mqYI2gZwHdg-3-7-coach",
+      "kind": "replay",
+      "target_exposure": 16
+    },
+    {
+      "id": "wodstar-chest-maintenance",
+      "kind": "new",
+      "target_exposure": 16
+    },
+    {
+      "id": "551837-2-6-coach",
+      "kind": "replay",
+      "target_exposure": 16
+    },
+    {
+      "id": "marine-chest-feet",
+      "kind": "new",
+      "target_exposure": 16
+    },
+    {
+      "id": "YvTlg_gW4B4-20-24-coach",
+      "kind": "replay",
+      "target_exposure": 16
+    },
+    {
+      "id": "emily-bottom-hold-trunk",
+      "kind": "new",
+      "target_exposure": 16
+    },
+    {
+      "id": "_cejdPlc4qw-0-4-coach",
+      "kind": "replay",
+      "target_exposure": 16
+    }
+  ]
+}

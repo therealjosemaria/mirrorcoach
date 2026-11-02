@@ -1,0 +1,19 @@
+{
+  "question": "Are all five cue targets actually supervised and do their teacher-forced token probabilities improve despite failed generation?",
+  "models": [
+    "untunedbase",
+    "step152",
+    "B206"
+  ],
+  "examples": 5,
+  "conditions": [
+    "faithfulsourcecriterion",
+    "oldgenericloweringalternative"
+  ],
+  "forwards": 30,
+  "additional_loss_crosschecks": 30,
+  "base_generations": 5,
+  "training_updates": 0,
+  "interpretation": "Development training-fit diagnostic,not independent evaluation. Generic cue is only a diagnostic alternative and never a new targetlabel.",
+  "next": "Propose exposure-focused acquisition sanity experiment only after this audit;report settings beforeweights."
+}
