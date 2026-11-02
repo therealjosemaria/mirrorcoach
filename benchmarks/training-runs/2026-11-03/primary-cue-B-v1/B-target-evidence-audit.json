@@ -1,0 +1,105 @@
+[
+  {
+    "id": "emily-standing-stance",
+    "target": {
+      "activity": "standing",
+      "intent": "setup_instruction",
+      "cue": "Stand with feet hip-width apart or slightly wider, with toes forward or slightly outward.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "source_quotes": [
+      "feet parallel hip width apart or a little bit wider",
+      "toes pointing forward or slightly out to the side"
+    ],
+    "categories": [
+      "stance_feet"
+    ],
+    "phase": "standing_setup",
+    "scope": "affirmative instruction/maintenance,not verified observed fault",
+    "native_activity": "standing_setup",
+    "mapped_activity": "standing"
+  },
+  {
+    "id": "wodstar-knee-tracking",
+    "target": {
+      "activity": "transition",
+      "intent": "movement_coaching",
+      "cue": "Keep your knees tracking outward over your toes.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "source_quotes": [
+      "Keep the knees tracking out over the toes."
+    ],
+    "categories": [
+      "knees"
+    ],
+    "phase": "standing_to_descent",
+    "scope": "affirmative instruction/maintenance,not verified observed fault",
+    "native_activity": "squat_transition",
+    "mapped_activity": "transition"
+  },
+  {
+    "id": "wodstar-chest-maintenance",
+    "target": {
+      "activity": "transition",
+      "intent": "movement_coaching",
+      "cue": "Keep your chest lifted.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "source_quotes": [
+      "lifting the chest"
+    ],
+    "categories": [
+      "trunk_back"
+    ],
+    "phase": "standing_descent_bottom_hold",
+    "scope": "affirmative instruction/maintenance,not verified observed fault",
+    "native_activity": "squat_transition",
+    "mapped_activity": "transition"
+  },
+  {
+    "id": "marine-chest-feet",
+    "target": {
+      "activity": "squat",
+      "intent": "movement_coaching",
+      "cue": "Keep your chest up and your feet flat on the ground.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "source_quotes": [
+      "keep the chest up",
+      "feet flat on the deck"
+    ],
+    "categories": [
+      "trunk_back",
+      "stance_feet"
+    ],
+    "phase": "repeated_squat_cycles",
+    "scope": "affirmative instruction/maintenance,not verified observed fault",
+    "native_activity": "squat",
+    "mapped_activity": "squat"
+  },
+  {
+    "id": "emily-bottom-hold-trunk",
+    "target": {
+      "activity": "hold",
+      "intent": "maintenance_instruction",
+      "cue": "Maintain your upright torso position.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "source_quotes": [
+      "torso is maintaining that upright position"
+    ],
+    "categories": [
+      "trunk_back"
+    ],
+    "phase": "bottom_hold",
+    "scope": "affirmative instruction/maintenance,not verified observed fault",
+    "native_activity": "squat_hold",
+    "mapped_activity": "hold"
+  }
+]

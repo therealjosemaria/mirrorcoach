@@ -1,0 +1,135 @@
+{
+  "decision": "REJECT;step152developmentincumbentunchanged",
+  "models": {
+    "anchor": {
+      "School_supported_precision": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "School_opportunity_coverage": {
+        "numerator": 1,
+        "denominator": 2
+      },
+      "School_unwanted_low_pose_cues": {
+        "numerator": 2,
+        "denominator": 2
+      },
+      "emitted_ids": [
+        "validation-74-78",
+        "validation-154-158",
+        "validation-176-180"
+      ],
+      "supported_ids": [
+        "validation-176-180"
+      ],
+      "rejected": [
+        {
+          "id": "validation-74-78",
+          "cue": "Bend at the hips and knees as you lower.",
+          "reason": "Old task/phase does not authorize this cue;low-pose labels ambiguous but unchanged."
+        },
+        {
+          "id": "validation-154-158",
+          "cue": "Bend at the hips and knees as you lower.",
+          "reason": "Old task/phase does not authorize this cue;low-pose labels ambiguous but unchanged."
+        }
+      ]
+    },
+    "candidate": {
+      "School_supported_precision": {
+        "numerator": 2,
+        "denominator": 5
+      },
+      "School_opportunity_coverage": {
+        "numerator": 2,
+        "denominator": 2
+      },
+      "School_unwanted_low_pose_cues": {
+        "numerator": 2,
+        "denominator": 2
+      },
+      "emitted_ids": [
+        "validation-74-78",
+        "validation-136-140",
+        "validation-154-158",
+        "validation-176-180",
+        "validation-186-190"
+      ],
+      "supported_ids": [
+        "validation-176-180",
+        "validation-186-190"
+      ],
+      "rejected": [
+        {
+          "id": "validation-74-78",
+          "cue": "Bend at the hips and knees as you lower.",
+          "reason": "Old task/phase does not authorize this cue;low-pose labels ambiguous but unchanged."
+        },
+        {
+          "id": "validation-136-140",
+          "cue": "Bend at the hips and knees as you lower.",
+          "reason": "Standing/setup or other non-opportunity under unchanged movement-only prompt."
+        },
+        {
+          "id": "validation-154-158",
+          "cue": "Bend at the hips and knees as you lower.",
+          "reason": "Old task/phase does not authorize this cue;low-pose labels ambiguous but unchanged."
+        }
+      ]
+    }
+  },
+  "new_topic_training_fit": {
+    "anchor_supported_exact_criterion": 0,
+    "candidate_supported_exact_criterion": 0,
+    "denominator": 5,
+    "not_generalization": true,
+    "candidate_failures": {
+      "emily-standing-stance": "Invented split stance clock directions,absent from source;not an applicable width/toe-angle instruction.",
+      "wodstar-knee-tracking": "Generic lowering instead of supplied knee-to-toe tracking criterion;activitystanding instead oftransition.",
+      "wodstar-chest-maintenance": "Generic lowering instead of chest maintenance;does not learn source emphasis.",
+      "marine-chest-feet": "Generic lowering instead of chest/flat-foot criterion.",
+      "emily-bottom-hold-trunk": "Malformed JSON and unsupported description of seated legs-extended pose;not source torso-maintenance instruction."
+    }
+  },
+  "new_development": {
+    "anchor_schema_valid": "1/3",
+    "candidate_schema_valid": "3/3",
+    "candidate_source_supported_cue_text_only": "1/3",
+    "candidate_fully_supported_activity_plus_cue_correction_null": "0/3",
+    "notes": [
+      "4Km:source-compatible general lowering cue,but activity wronglystanding.",
+      "kLm:genericlowering cue duplicated into correctionfield;necessary correctionnotestablished.",
+      "m0Gc:adds thighsparallel depthtargetnot supported by the provided source-derived criterion."
+    ]
+  },
+  "old_dev_regression": "Assessment xsjk28\u201332 and32\u201336 change nullcue\u2192genericlowering;standing2/2nocue preserved,activity6/8unchanged.",
+  "training_loss": {
+    "new_rows_mean": 1.0475775480270386,
+    "replay_mean": 0.13196510802531106,
+    "new_loss_by_two_exposures": {
+      "wodstar-knee-tracking": [
+        1.4332733154296875,
+        1.1352497339248657
+      ],
+      "emily-standing-stance": [
+        1.2604727745056152,
+        1.1176438331604004
+      ],
+      "emily-bottom-hold-trunk": [
+        1.236390233039856,
+        1.1741701364517212
+      ],
+      "wodstar-chest-maintenance": [
+        0.6984286308288574,
+        0.5162800550460815
+      ],
+      "marine-chest-feet": [
+        1.0521243810653687,
+        0.8517423868179321
+      ]
+    },
+    "interpretation": "New-targetlossdecreasesbutremainshigherthanreplay;twoexposuresdidnotestablishnewtopicgeneration. Notproofmoreepochswouldgeneralize."
+  },
+  "timing_metadata_fix": "Initialattemptfailedbeforeupdates because requestedrangeoriginwasnotframe-gridorigin. Sameactualframesnowusefirstcheckedsourceframeastemporalorigin,integerindicesatmeasuredsourcefps,max2mserror. Firstfailedattemptpreserved,nooptimizerupdates.",
+  "next": "Largeractuallyaligned topic-diverse Bpacket with cue/phase/person supervision,not another blindoptimizer/template sweep;review new-row versus replay exposure before reported next run."
+}

@@ -5,6 +5,25 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
+
+RunBv1completed54updates152→206andREJECTED.27Englishrows(5new+22replay),
+12videos/families;fivecheckedPiunitsareNOT70alignedvideos.8exactPi-reviewedframes
+pernewunit,nativevideoactualtimestampgaps;22replayEnglish,8translatedrows. Same
+Adam2e-5/rank8scale2/basevisionfrozen;exactmomentsrestoreandcheckpointreload.
+Optimizer78.56s,total158.24s,peak5.240GB. Parent reportdeliveredbeforeupdates.
+Englisholdactivity6/8→6/8,School7/10→7/10;Schoolcueprecision1/3→2/5,coverage1/2→2/2,
+unwantedlowpose2/2unchanged;assessmentclipsacquireinappropriatecues. Newtopicfit
+0/5→0/5;inventedclock-positionstance,oldgenericloweringreplacesknees/chesttargets,
+malformedholdresponse. NewdevJSON1/3→3/3butoneassertedcorrectionandunsupported
+parallel-depthcue. Fourlimitationcheckspass. No promotion;best152unchanged.
+Candidate206localtemporarydiagnosticonly;no deletionorredundantbackup. See
+primary-cue-B-v1/RESULTS.md,semantic-audit andrawoutputs. GPUprocessfinished.
+Next:Pi alignedpacket expansion,notanotherblindoptimizer/prompt/epoch sweep.
+New-rowlossmean1.048vsreplay.132;only2exposurespernewtarget,notproofmoreepochs
+wouldgeneralize. All22replayIDs/SHA/familiesandfiveclip/40framehashesverified.
+Initialattemptfailedbeforeupdates due nongridrangeorigin;fixed temporalorigin to
+firstactualcheckedframe;failedpreflightretained. Englishscope/historicalscores intact.
+
 Latest Bscope:English-only prompts/targets/output;Spanish sources may contribute
 checked English translations with original provenance. Compare identical English
 dev inputs152vsB;do not present dropping Spanish denominators as model gain.

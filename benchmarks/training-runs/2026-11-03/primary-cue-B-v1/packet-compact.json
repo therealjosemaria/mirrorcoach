@@ -1,0 +1,539 @@
+{
+  "schema_version": 1,
+  "source_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "source_count": 3,
+  "family_count": 3,
+  "distinct_visual_windows": 5,
+  "checked_supervision_units": 5,
+  "frame_count": 40,
+  "section_count": 5,
+  "section_payload_bytes": 5916377,
+  "cue_category_unit_counts": {
+    "stance_feet": 2,
+    "knees": 1,
+    "trunk_back": 3
+  },
+  "activity_counts": {
+    "standing_setup": 1,
+    "squat_transition": 2,
+    "squat": 1,
+    "squat_hold": 1
+  },
+  "phase_counts": {
+    "standing_setup": 1,
+    "standing_to_descent": 1,
+    "standing_descent_bottom_hold": 1,
+    "repeated_squat_cycles": 1,
+    "bottom_hold": 1
+  },
+  "target_language": "English only",
+  "Spanish_output_examples": 0,
+  "observed_defect_correction_examples": 0,
+  "new_training_weight_updates": 0,
+  "frozen_data_modified": false,
+  "heldout_processed": 0,
+  "section_format": "Matroska H264/FLAC; lossless audio avoids AAC priming and MP4 discard edit; actual decoded frame count and PTS mapping checked per section",
+  "source_language": "These first3sources have English speech; source translations not needed for this packet",
+  "readiness": "checked neutral supervision units; training owner must map compact activity/phase/cue schema and reject if incompatible; not fitted or independently evaluated",
+  "units": [
+    {
+      "unit_id": "emily-standing-stance",
+      "source_id": "AjS8ibRzTiU",
+      "family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "assigned_role": "training_pool",
+      "target_language": "en",
+      "target": {
+        "activity": "standing_setup",
+        "phase": "standing_setup",
+        "cue": "Stand with feet hip-width apart or slightly wider, with toes forward or slightly outward."
+      },
+      "cue_categories": [
+        "stance_feet"
+      ],
+      "speech_act": "affirmative_conditional_instruction_or_maintenance",
+      "support_load": "unsupported_unloaded_bodyweight",
+      "intended_person": "single woman in green top",
+      "visual_window_source_seconds": [
+        0,
+        8.68
+      ],
+      "visual_alignment_evidence": "Native review rows0,1 show standing instruction throughout; no squat motion label.",
+      "framing": "feet knees trunk visible; side/oblique view does not establish 3D or clinical correctness",
+      "evidence": {
+        "segment_ids": [
+          0,
+          1
+        ],
+        "original_quotes": [
+          "feet parallel hip width apart or a little bit wider",
+          "toes pointing forward or slightly out to the side"
+        ],
+        "raw_transcript_sha256": "40783ed638a70ab022bcf16baf320fd7be365029782550b1fa3d26bd75d42ced",
+        "raw_teacher_sha256": "3f65facacd5dc096f0ec5d9d70fc6b9f85c12680354a016eb673109349482ad7"
+      },
+      "section": {
+        "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/emily-standing-stance/cache/c0d9fd1319cef88944ac04304ff7875240b95359fb3cdfecf56f293241131c2d.mkv",
+        "section_sha256": "d33ca26ecfea632ffe89abc26c054836819268615028496f13cc1785609b208e",
+        "bytes": 1431741,
+        "source_start": 0.0,
+        "source_end": 10.2,
+        "duration_seconds": 10.2,
+        "decode_ok": true,
+        "audio_ok": true,
+        "source_time_mapping": {
+          "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+          "video_offset_seconds": 0.0,
+          "max_frame_mapping_error_seconds": 0.0,
+          "source_container_start_time_seconds": 0.0,
+          "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+          "audio_offset_seconds": 0.0,
+          "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+          "audio_encoder": "flac_no_AAC_priming",
+          "container": "matroska",
+          "asr_phase_uncertainty_preserved": true
+        }
+      },
+      "checked_frames": [
+        {
+          "sha256": "2e32c0ac866bed1fe48752849e8cc9c3fb353f6426e4c6ebac935e2699e7f084",
+          "section_pts_seconds": 0.0,
+          "source_pts_seconds": 0.0
+        },
+        {
+          "sha256": "2cdb303db009d05cd64c12a899ab60ee74603c2286dad5a61c9bb71540b6e735",
+          "section_pts_seconds": 1.24,
+          "source_pts_seconds": 1.24
+        },
+        {
+          "sha256": "d9dd19edd8fb991c0408791d970883f7bd7dc03eeac5734f012a4d268f9233e5",
+          "section_pts_seconds": 2.48,
+          "source_pts_seconds": 2.48
+        },
+        {
+          "sha256": "695f010187189eb74884a3566c0847f6239b047ddf5d24ec71f312420f8ac45a",
+          "section_pts_seconds": 3.72,
+          "source_pts_seconds": 3.72
+        },
+        {
+          "sha256": "3517296950f66e2eba7b39c5bb97f0af19aa1adbd97ba67d37b1b91ac26915db",
+          "section_pts_seconds": 4.92,
+          "source_pts_seconds": 4.92
+        },
+        {
+          "sha256": "4cfe1da3e91d95f75813b416469071884e708230fc280b99a5d9d7e116ee30d4",
+          "section_pts_seconds": 6.16,
+          "source_pts_seconds": 6.16
+        },
+        {
+          "sha256": "de10572415002cee5db8976f82f34955b953b7ad1216ab18c2d112034ca3efb6",
+          "section_pts_seconds": 7.4,
+          "source_pts_seconds": 7.4
+        },
+        {
+          "sha256": "06d918746feb7bc59292500284833a70200038b37930d845419b405ab6f333b8",
+          "section_pts_seconds": 8.64,
+          "source_pts_seconds": 8.64
+        }
+      ]
+    },
+    {
+      "unit_id": "wodstar-knee-tracking",
+      "source_id": "3gqTBy0KlxM",
+      "family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+      "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "assigned_role": "training_pool",
+      "target_language": "en",
+      "target": {
+        "activity": "squat_transition",
+        "phase": "standing_to_descent",
+        "cue": "Keep your knees tracking outward over your toes."
+      },
+      "cue_categories": [
+        "knees"
+      ],
+      "speech_act": "affirmative_conditional_instruction_or_maintenance",
+      "support_load": "unsupported_unloaded_bodyweight",
+      "intended_person": "single woman in dark sports top and shorts",
+      "visual_window_source_seconds": [
+        13,
+        16
+      ],
+      "visual_alignment_evidence": "Native row0 at13.3,14.5,15.7s shows standing then descent; teacher concentric phase rejected and replaced by observed transition. Positive conditional instruction, no fault asserted.",
+      "framing": "feet knees trunk visible; side/oblique view does not establish 3D or clinical correctness",
+      "evidence": {
+        "segment_ids": [
+          3
+        ],
+        "original_quotes": [
+          "Keep the knees tracking out over the toes."
+        ],
+        "raw_transcript_sha256": "24b52c24297f1fa3c1202d5b2e7e824ceec3145de6fedb8f09f25950715a7422",
+        "raw_teacher_sha256": "bda8b855c0ee90842b405c1e79fe5a90468c6e21e00b329d856ee4038f044cb4"
+      },
+      "section": {
+        "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/wodstar-knee-tracking/cache/ce7af180fd7a84a3d3696671e525cc32397d93af663138bc9a915714a9c938b0.mkv",
+        "section_sha256": "9a8bc52e1de01c95ca57e74bd1741acb0aec3f8dbaca732b8311a8edd2eb4aa9",
+        "bytes": 1061912,
+        "source_start": 11.5115,
+        "source_end": 17.5175,
+        "duration_seconds": 6.006,
+        "decode_ok": true,
+        "audio_ok": true,
+        "source_time_mapping": {
+          "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+          "video_offset_seconds": 11.5115,
+          "max_frame_mapping_error_seconds": 0.0005000000000023874,
+          "source_container_start_time_seconds": 0.0,
+          "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+          "audio_offset_seconds": 11.511519274376417,
+          "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+          "audio_encoder": "flac_no_AAC_priming",
+          "container": "matroska",
+          "asr_phase_uncertainty_preserved": true
+        }
+      },
+      "checked_frames": [
+        {
+          "sha256": "74b46523e5646bae9934649f2a41f8698a889a70d7f6db67fee00200150e7bcb",
+          "section_pts_seconds": 1.502,
+          "source_pts_seconds": 13.0135
+        },
+        {
+          "sha256": "ae1ab1425ee865a5a00c5a5b8a006d09ce7087027855e4a0846d83ad236c65b0",
+          "section_pts_seconds": 1.919,
+          "source_pts_seconds": 13.4305
+        },
+        {
+          "sha256": "ab767303d118102d14f429d8db39d63cf9f03a67d92247bf3346f00ded5f9ecd",
+          "section_pts_seconds": 2.336,
+          "source_pts_seconds": 13.8475
+        },
+        {
+          "sha256": "ab5139c0e4473e42ba589c39ee3af39ce705d1362977fe618d1801e367202763",
+          "section_pts_seconds": 2.753,
+          "source_pts_seconds": 14.2645
+        },
+        {
+          "sha256": "00810a7ff4d51746e26620ba4c94feab1269ddd644c32bb003ba0f17f651c975",
+          "section_pts_seconds": 3.212,
+          "source_pts_seconds": 14.7235
+        },
+        {
+          "sha256": "b9333691b786e7630fafd31aa3f3a84eca4118d8b72ada7a6a1e7caa12386346",
+          "section_pts_seconds": 3.629,
+          "source_pts_seconds": 15.1405
+        },
+        {
+          "sha256": "3843afb7cbd0d740753e07be155e429ba0d1fad1bc4d1221301098d9b2289477",
+          "section_pts_seconds": 4.046,
+          "source_pts_seconds": 15.557500000000001
+        },
+        {
+          "sha256": "e0bca11ff25a9b289ab47069e93c8d68a2c15f9cee4b2c1b0a65c9aa61545361",
+          "section_pts_seconds": 4.463,
+          "source_pts_seconds": 15.974499999999999
+        }
+      ]
+    },
+    {
+      "unit_id": "wodstar-chest-maintenance",
+      "source_id": "3gqTBy0KlxM",
+      "family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+      "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "assigned_role": "training_pool",
+      "target_language": "en",
+      "target": {
+        "activity": "squat_transition",
+        "phase": "standing_descent_bottom_hold",
+        "cue": "Keep your chest lifted."
+      },
+      "cue_categories": [
+        "trunk_back"
+      ],
+      "speech_act": "affirmative_conditional_instruction_or_maintenance",
+      "support_load": "unsupported_unloaded_bodyweight",
+      "intended_person": "single woman in dark sports top and shorts",
+      "visual_window_source_seconds": [
+        21,
+        26
+      ],
+      "visual_alignment_evidence": "All8selectedframes show standing then lowering then bottom hold. Maintenance cue, never continued lowering.",
+      "framing": "feet knees trunk visible; side/oblique view does not establish 3D or clinical correctness",
+      "evidence": {
+        "segment_ids": [
+          6
+        ],
+        "original_quotes": [
+          "lifting the chest"
+        ],
+        "raw_transcript_sha256": "24b52c24297f1fa3c1202d5b2e7e824ceec3145de6fedb8f09f25950715a7422",
+        "raw_teacher_sha256": "bda8b855c0ee90842b405c1e79fe5a90468c6e21e00b329d856ee4038f044cb4"
+      },
+      "section": {
+        "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/wodstar-chest-maintenance/cache/d2bef56e26446913b7f9acac7a8c01b9ec8d44900d5c5c6e909f92154373ed05.mkv",
+        "section_sha256": "b2c27b5f8dfe4ebfb949cf0b64f1b589d497f33df3d7d855bb886c2f16bc3a14",
+        "bytes": 1357004,
+        "source_start": 19.5195,
+        "source_end": 27.5275,
+        "duration_seconds": 8.008,
+        "decode_ok": true,
+        "audio_ok": true,
+        "source_time_mapping": {
+          "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+          "video_offset_seconds": 19.5195,
+          "max_frame_mapping_error_seconds": 0.0005000000000023874,
+          "source_container_start_time_seconds": 0.0,
+          "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+          "audio_offset_seconds": 19.519501133786846,
+          "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+          "audio_encoder": "flac_no_AAC_priming",
+          "container": "matroska",
+          "asr_phase_uncertainty_preserved": true
+        }
+      },
+      "checked_frames": [
+        {
+          "sha256": "2622e761749254e2246b45106438e5e8e178a2acfaa5e7d1dd83daca02b7419f",
+          "section_pts_seconds": 1.502,
+          "source_pts_seconds": 21.0215
+        },
+        {
+          "sha256": "fe2f3327320789162b8132093af0fc5859768f90d8cf057bf0cfc10e02ab0650",
+          "section_pts_seconds": 2.211,
+          "source_pts_seconds": 21.7305
+        },
+        {
+          "sha256": "46070f7cddb4808b6db61e68c06ced064b21c8ac593019fa8b3c75ebb0d0290b",
+          "section_pts_seconds": 2.92,
+          "source_pts_seconds": 22.439500000000002
+        },
+        {
+          "sha256": "3744c07394bb7f616f643cb9c6b35d2ebef5e2a70206cb61808c9ea337b3e036",
+          "section_pts_seconds": 3.629,
+          "source_pts_seconds": 23.148500000000002
+        },
+        {
+          "sha256": "955bd6fc81665550671f148a8afb104b57d573a305c5e676d214798b25a85d8e",
+          "section_pts_seconds": 4.338,
+          "source_pts_seconds": 23.8575
+        },
+        {
+          "sha256": "e5e7556148f17a34a6b6ef1cdb8a2de328d67e9926d9a56a58f40a898f8d7339",
+          "section_pts_seconds": 5.047,
+          "source_pts_seconds": 24.5665
+        },
+        {
+          "sha256": "496dbd690c9b7ce52489f3546826a20f35a59e9fb27263edd7988bd174f5d655",
+          "section_pts_seconds": 5.756,
+          "source_pts_seconds": 25.2755
+        },
+        {
+          "sha256": "4a5550ef2b631f195e1dc92ad9c8c7d026dc39f15c0b94c76d9ef3a86ce0e2a4",
+          "section_pts_seconds": 6.465,
+          "source_pts_seconds": 25.9845
+        }
+      ]
+    },
+    {
+      "unit_id": "marine-chest-feet",
+      "source_id": "551837",
+      "family": "USMC_FFI_2017_Holfinger",
+      "source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "assigned_role": "training_pool",
+      "target_language": "en",
+      "target": {
+        "activity": "squat",
+        "phase": "repeated_squat_cycles",
+        "cue": "Keep your chest up and your feet flat on the ground."
+      },
+      "cue_categories": [
+        "trunk_back",
+        "stance_feet"
+      ],
+      "speech_act": "affirmative_conditional_instruction_or_maintenance",
+      "support_load": "unsupported_unloaded_bodyweight",
+      "intended_person": "single man in green shirt and shorts",
+      "visual_window_source_seconds": [
+        15.48,
+        21.8
+      ],
+      "visual_alignment_evidence": "All8selectedframes show two cycles with standing transitions; keep chest and visible flat-foot geometry maintenance, no pressure claim.",
+      "framing": "feet knees trunk visible; side/oblique view does not establish 3D or clinical correctness",
+      "evidence": {
+        "segment_ids": [
+          2
+        ],
+        "original_quotes": [
+          "keep the chest up",
+          "feet flat on the deck"
+        ],
+        "raw_transcript_sha256": "174bdace2ac75c4ab80cdd0b0d9ffca902f1c6c36527e64eab100d75e6569903",
+        "raw_teacher_sha256": "eaaaff70d66bb764f0f510a0251ae54c654cf783a849012551056632b13c6836"
+      },
+      "section": {
+        "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/marine-chest-feet/cache/ac72fac76ab1874989407421a706026bdd70d55545afc6e0d3697acb09f49932.mkv",
+        "section_sha256": "866f8971e784d7acf24f44aa0f28ff925d36ad24de31736a9cff70af84e170b4",
+        "bytes": 1088472,
+        "source_start": 14.001633,
+        "source_end": 23.310933,
+        "duration_seconds": 9.309,
+        "decode_ok": true,
+        "audio_ok": true,
+        "source_time_mapping": {
+          "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+          "video_offset_seconds": 14.001633,
+          "max_frame_mapping_error_seconds": 0.0005000000000023874,
+          "source_container_start_time_seconds": 0.0,
+          "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+          "audio_offset_seconds": 14.001645833333333,
+          "audio_boundary_uncertainty_seconds": 2.0833333333333333e-05,
+          "audio_encoder": "flac_no_AAC_priming",
+          "container": "matroska",
+          "asr_phase_uncertainty_preserved": true
+        }
+      },
+      "checked_frames": [
+        {
+          "sha256": "a5ffe477396470fecaa37fb6b618a6057c8deadfaa1a0aa05d0685c464b39590",
+          "section_pts_seconds": 1.502,
+          "source_pts_seconds": 15.503633
+        },
+        {
+          "sha256": "ce33b9b5db2b7467195256ac8eb6c716b9f1c52d17e6ce81bc336500b96e46bb",
+          "section_pts_seconds": 2.402,
+          "source_pts_seconds": 16.403633
+        },
+        {
+          "sha256": "7199a4de69b8ae50fd0b15a79fd7ff42cc5de66e275dbf695370fe644be8d71d",
+          "section_pts_seconds": 3.303,
+          "source_pts_seconds": 17.304633
+        },
+        {
+          "sha256": "94bc52dc49604f17dea3455964a4afc877267fa6e6bb3781389acba39b9db620",
+          "section_pts_seconds": 4.204,
+          "source_pts_seconds": 18.205633
+        },
+        {
+          "sha256": "cf5d9fb64efee06a20058157f29cc5200a6932339339bcd9131a3c4dc87a19cd",
+          "section_pts_seconds": 5.072,
+          "source_pts_seconds": 19.073633
+        },
+        {
+          "sha256": "675bc182ea9436637a075fd94c5b441c22f3995804db15655eaa59700921faf0",
+          "section_pts_seconds": 5.973,
+          "source_pts_seconds": 19.974633
+        },
+        {
+          "sha256": "7022b5dd89aa2f2b32385210921aa0f5fbc78289bf94fa3c92eec43512929f00",
+          "section_pts_seconds": 6.874,
+          "source_pts_seconds": 20.875633
+        },
+        {
+          "sha256": "8fa798ac8372a6fcd417fe39755024e776d22a443111bc89a68260ae4d0b02c8",
+          "section_pts_seconds": 7.774,
+          "source_pts_seconds": 21.775633
+        }
+      ]
+    },
+    {
+      "unit_id": "emily-bottom-hold-trunk",
+      "source_id": "AjS8ibRzTiU",
+      "family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "assigned_role": "training_pool",
+      "target_language": "en",
+      "target": {
+        "activity": "squat_hold",
+        "phase": "bottom_hold",
+        "cue": "Maintain your upright torso position."
+      },
+      "cue_categories": [
+        "trunk_back"
+      ],
+      "speech_act": "affirmative_conditional_instruction_or_maintenance",
+      "support_load": "unsupported_unloaded_bodyweight",
+      "intended_person": "single woman in green top",
+      "visual_window_source_seconds": [
+        124.4,
+        128.4
+      ],
+      "visual_alignment_evidence": "Native row6 at124.74 and127.78s shows bottom hold; standing transition at130.82s excluded from training window. Maintain position, never keep lowering.",
+      "framing": "feet knees trunk visible; side/oblique view does not establish 3D or clinical correctness",
+      "evidence": {
+        "segment_ids": [
+          23
+        ],
+        "original_quotes": [
+          "torso is maintaining that upright position"
+        ],
+        "raw_transcript_sha256": "40783ed638a70ab022bcf16baf320fd7be365029782550b1fa3d26bd75d42ced",
+        "raw_teacher_sha256": "3f65facacd5dc096f0ec5d9d70fc6b9f85c12680354a016eb673109349482ad7"
+      },
+      "section": {
+        "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/emily-bottom-hold-trunk/cache/ba31ec6df9c6e3407d98cb0f33ad45d0f510234dd95f62f93ad75eb9720410d9.mkv",
+        "section_sha256": "9e106a6946bbeb6d6946900cee850e03e3f5292592cb1930c6cf3e3e3d65e9e6",
+        "bytes": 977248,
+        "source_start": 122.92,
+        "source_end": 129.92,
+        "duration_seconds": 7.0,
+        "decode_ok": true,
+        "audio_ok": true,
+        "source_time_mapping": {
+          "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+          "video_offset_seconds": 122.92,
+          "max_frame_mapping_error_seconds": 2.842170943040401e-14,
+          "source_container_start_time_seconds": 0.0,
+          "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+          "audio_offset_seconds": 122.92,
+          "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+          "audio_encoder": "flac_no_AAC_priming",
+          "container": "matroska",
+          "asr_phase_uncertainty_preserved": true
+        }
+      },
+      "checked_frames": [
+        {
+          "sha256": "93245b791ebc72f3e67184d5e0c22d40a16256b306054905a3dd122181ff535b",
+          "section_pts_seconds": 1.48,
+          "source_pts_seconds": 124.4
+        },
+        {
+          "sha256": "8677df6f15c324ac91f7fd8f4e388b8d98a5003aa5fc46072e8ac3ef84afe40e",
+          "section_pts_seconds": 2.04,
+          "source_pts_seconds": 124.96000000000001
+        },
+        {
+          "sha256": "75508917da92c6749cd4eae257ff98d7ea5a2eabfb417b0a8fe08d5e9261e3c8",
+          "section_pts_seconds": 2.6,
+          "source_pts_seconds": 125.52
+        },
+        {
+          "sha256": "8a85c7b79ae30098104fd381f8b1dd6cf605822c4b1f02fe7036df4479b65245",
+          "section_pts_seconds": 3.16,
+          "source_pts_seconds": 126.08
+        },
+        {
+          "sha256": "5ebde0261485130d9b1823ebb08c031383f7ef5aaadc391e898bb9edaf310a93",
+          "section_pts_seconds": 3.76,
+          "source_pts_seconds": 126.68
+        },
+        {
+          "sha256": "5d088f052c218145f40a21d1a1a408ac985d54d53c75a3c835e8fe617ddd65fc",
+          "section_pts_seconds": 4.32,
+          "source_pts_seconds": 127.24000000000001
+        },
+        {
+          "sha256": "06eacf3c38014a2539627cc64b9a8ddc8aae5469d05362f6b4ad09331dab5393",
+          "section_pts_seconds": 4.88,
+          "source_pts_seconds": 127.8
+        },
+        {
+          "sha256": "de255647e3604f8aac40ce5aa2cd79e483389ffe47c60b3f270a08d6f20cce25",
+          "section_pts_seconds": 5.44,
+          "source_pts_seconds": 128.36
+        }
+      ]
+    }
+  ]
+}

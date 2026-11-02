@@ -1,0 +1,1476 @@
+[
+  {
+    "id": "_cejdPlc4qw-0-4-coach",
+    "kind": "replay",
+    "record": {
+      "id": "_cejdPlc4qw-0-4",
+      "source_id": "_cejdPlc4qw",
+      "source_family": "UCALHtFFTBZZzei2ODpGnJ5w",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/_cejdPlc4qw-480p.mp4",
+      "source_video_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "source_window_seconds": [
+        0,
+        4
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/batch02/_cejdPlc4qw/review-0-4.jpg",
+      "view_evidence_sha256": "74205b6bb28103441ed9da9b3121491cfcbc1b583b5ae18165df19e2777df53a",
+      "frame_sampling": "8input-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "movement_episode",
+      "drill_context": "cardio_calisthenic_air_squat",
+      "ordinary_mode_context": false,
+      "stance_conditioned_bodyweight": false,
+      "instruction_criterion": "paul-lower",
+      "instruction_link_kind": "same_source_global_criterion;notmeasuredinstruction_response_lag",
+      "narration_status": "English coaching ASR supported; sourceinstructionconditional",
+      "target_kind": "selectedgeneralteachingorrecognition/abstention;notfaultverdict",
+      "recognition_target": {
+        "movement": "The demonstrator performs repeated air-squat motion; no exact rep count or universal pace target is established.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator performs repeated air-squat motion; no exact rep count or universal pace target is established.",
+        "cue": "Lower the hips into the squat.",
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator performs repeated air-squat motion; no exact rep count or universal pace target is established.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "quality": "assistantvisiblemotion/sourcecriterionalignment; notexpertorclinicalacceptance",
+      "admission": "ready_for_bounded_context_conditioned_development;nooptimizerupdates",
+      "provenance_reference": "aligned_batch_2026-11-02/batch02/_cejdPlc4qw/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": false,
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the foreground person in dark exercise clothing; ignore mirror reflections",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "movement_episode",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "74205b6bb28103441ed9da9b3121491cfcbc1b583b5ae18165df19e2777df53a",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch02/_cejdPlc4qw/review-0-4.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "_cejdPlc4qw-0-4-coach",
+      "restored_hold": false,
+      "original_phase": "lower_upright_changes"
+    }
+  },
+  {
+    "id": "mqYI2gZwHdg-24-28-coach",
+    "kind": "replay",
+    "record": {
+      "id": "mqYI2gZwHdg-24-28",
+      "source_id": "mqYI2gZwHdg",
+      "source_family": "UCC21yx8sI8vV2lcgsKJs51g",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/mqYI2gZwHdg-480p.mp4",
+      "source_video_sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "source_window_seconds": [
+        24,
+        28
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/mqYI2gZwHdg/review-24-28.jpg",
+      "view_evidence_sha256": "8815bce73eb5376c54c0a4eb89f719a056e52a70c2904ed4b3375b0251719b2f",
+      "frame_sampling": "8time-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "movement_episode",
+      "drill_context": "air_squat_finisher",
+      "ordinary_mode_context": false,
+      "instruction_criterion": "omni-sitback",
+      "target_kind": "general_teaching_only_whenexplicitlyselected_andsupported;otherwiseactivity/abstention",
+      "recognition_target": {
+        "movement": "The demonstrator moves through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator moves through a bodyweight squat with visible hip and knee bending.",
+        "cue": "Sit back into the squat.",
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator moves through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "quality": "assistantvisual/sourcealigned positiveorrest/transition development example; no expertorclinicalacceptanceclaim",
+      "admission": "ready_for_bounded_development_preparation; no optimizer run; requires context-conditionedsampler beforefitting",
+      "provenance_reference": "aligned_batch_2026-11-02/mqYI2gZwHdg/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": false,
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the foreground person in a black top and grey shorts against the pink wall",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "movement_episode",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "8815bce73eb5376c54c0a4eb89f719a056e52a70c2904ed4b3375b0251719b2f",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/mqYI2gZwHdg/review-24-28.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "mqYI2gZwHdg-24-28-coach",
+      "restored_hold": false,
+      "original_phase": "descent_bottom_ascent"
+    }
+  },
+  {
+    "id": "mqYI2gZwHdg-3-7-coach",
+    "kind": "replay",
+    "record": {
+      "id": "mqYI2gZwHdg-3-7",
+      "source_id": "mqYI2gZwHdg",
+      "source_family": "UCC21yx8sI8vV2lcgsKJs51g",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/mqYI2gZwHdg-480p.mp4",
+      "source_video_sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "source_window_seconds": [
+        3,
+        7
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/mqYI2gZwHdg/review-3-7.jpg",
+      "view_evidence_sha256": "ff147999a924c799efccf775477bc9dbd9c544db603ca369addefc5203414c8b",
+      "frame_sampling": "8time-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "standing_instruction",
+      "phase": "upright_setup_only",
+      "drill_context": "air_squat_finisher",
+      "ordinary_mode_context": false,
+      "instruction_criterion": null,
+      "target_kind": "general_teaching_only_whenexplicitlyselected_andsupported;otherwiseactivity/abstention",
+      "recognition_target": {
+        "movement": "The instructor is standing and speaking; no squat execution is visible in this window.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The instructor is standing and speaking; no squat execution is visible in this window.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The instructor is standing and speaking; no squat execution is visible in this window.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "quality": "assistantvisual/sourcealigned positiveorrest/transition development example; no expertorclinicalacceptanceclaim",
+      "admission": "ready_for_bounded_development_preparation; no optimizer run; requires context-conditionedsampler beforefitting",
+      "provenance_reference": "aligned_batch_2026-11-02/mqYI2gZwHdg/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": false,
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the foreground person in a black top and grey shorts against the pink wall",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "upright_setup_only",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "ff147999a924c799efccf775477bc9dbd9c544db603ca369addefc5203414c8b",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/mqYI2gZwHdg/review-3-7.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "mqYI2gZwHdg-3-7-coach",
+      "restored_hold": false,
+      "original_phase": "intro"
+    }
+  },
+  {
+    "id": "AjS8ibRzTiU-30-34-coach",
+    "kind": "replay",
+    "record": {
+      "id": "AjS8ibRzTiU-30-34",
+      "source_id": "AjS8ibRzTiU",
+      "source_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/AjS8ibRzTiU-480p.mp4",
+      "source_video_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "source_window_seconds": [
+        30,
+        34
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/AjS8ibRzTiU/review-30-34.jpg",
+      "view_evidence_sha256": "82284891c926e87fc78f8cb6788cfde5d476439ff7eea1039890555b3673735a",
+      "frame_sampling": "8time-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "movement_episode",
+      "drill_context": "ordinary_bodyweight",
+      "ordinary_mode_context": true,
+      "instruction_criterion": "emily-descent",
+      "target_kind": "general_teaching_only_whenexplicitlyselected_andsupported;otherwiseactivity/abstention",
+      "recognition_target": {
+        "movement": "The demonstrator moves through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator moves through a bodyweight squat with visible hip and knee bending.",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator moves through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "quality": "assistantvisual/sourcealigned positiveorrest/transition development example; no expertorclinicalacceptanceclaim",
+      "admission": "ready_for_bounded_development_preparation; no optimizer run; requires context-conditionedsampler beforefitting",
+      "provenance_reference": "aligned_batch_2026-11-02/AjS8ibRzTiU/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": true,
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the person in a green top in front of the sofa",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "movement_episode",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "82284891c926e87fc78f8cb6788cfde5d476439ff7eea1039890555b3673735a",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/AjS8ibRzTiU/review-30-34.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "AjS8ibRzTiU-30-34-coach",
+      "restored_hold": false,
+      "original_phase": "descent_bottom"
+    }
+  },
+  {
+    "id": "AjS8ibRzTiU-0-4-coach",
+    "kind": "replay",
+    "record": {
+      "id": "AjS8ibRzTiU-0-4",
+      "source_id": "AjS8ibRzTiU",
+      "source_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/AjS8ibRzTiU-480p.mp4",
+      "source_video_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "source_window_seconds": [
+        0,
+        4
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/AjS8ibRzTiU/review-0-4.jpg",
+      "view_evidence_sha256": "658c9196a0092834a9dd34eb04c615f8be1b3db2fae34130dfb7328ef4b256e5",
+      "frame_sampling": "8time-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "standing_instruction",
+      "phase": "upright_setup_only",
+      "drill_context": "ordinary_bodyweight",
+      "ordinary_mode_context": true,
+      "instruction_criterion": null,
+      "target_kind": "general_teaching_only_whenexplicitlyselected_andsupported;otherwiseactivity/abstention",
+      "recognition_target": {
+        "movement": "The instructor is standing and speaking; no squat execution is visible in this window.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The instructor is standing and speaking; no squat execution is visible in this window.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The instructor is standing and speaking; no squat execution is visible in this window.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "quality": "assistantvisual/sourcealigned positiveorrest/transition development example; no expertorclinicalacceptanceclaim",
+      "admission": "ready_for_bounded_development_preparation; no optimizer run; requires context-conditionedsampler beforefitting",
+      "provenance_reference": "aligned_batch_2026-11-02/AjS8ibRzTiU/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": false,
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the person in a green top in front of the sofa",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "upright_setup_only",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "658c9196a0092834a9dd34eb04c615f8be1b3db2fae34130dfb7328ef4b256e5",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/AjS8ibRzTiU/review-0-4.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "AjS8ibRzTiU-0-4-coach",
+      "restored_hold": false,
+      "original_phase": "setup"
+    }
+  },
+  {
+    "id": "3R2OsX6JMAs-0-4-coach",
+    "kind": "replay",
+    "record": {
+      "id": "3R2OsX6JMAs-0-4",
+      "source_id": "3R2OsX6JMAs",
+      "source_family": "UCY-yLExd-G6XW7oM8cVhzIw",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3R2OsX6JMAs-480p.mp4",
+      "source_video_sha256": "9cba4aca89f14436d67184f1d8e022e41bd0b19fed1bc62dae1a9c99859a3238",
+      "source_window_seconds": [
+        0,
+        4
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/batch02/3R2OsX6JMAs/review-0-4.jpg",
+      "view_evidence_sha256": "3b6f729aef62883ef2483915579f3b06e95b6a1f0eaa4a0b458d38dc350e4c04",
+      "frame_sampling": "8input-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "movement_episode",
+      "drill_context": "ordinary_bodyweight_no_prescribed_tempo",
+      "ordinary_mode_context": true,
+      "stance_conditioned_bodyweight": false,
+      "instruction_criterion": "emily-descent",
+      "instruction_link_kind": "cross_source_general_instruction;not_same-video_narration",
+      "narration_status": "No reliable coaching narration recovered; English-onlyASRcannotestablishsilenceornonEnglishcontent; no invented spokenlabels",
+      "target_kind": "selectedgeneralteachingorrecognition/abstention;notfaultverdict",
+      "recognition_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "quality": "assistantvisiblemotion/sourcecriterionalignment; notexpertorclinicalacceptance",
+      "admission": "ready_for_bounded_context_conditioned_development;nooptimizerupdates",
+      "provenance_reference": "aligned_batch_2026-11-02/batch02/3R2OsX6JMAs/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": true,
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the foreground person in a grey sleeveless top and black shorts; ignore background people and reflections",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "movement_episode",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "3b6f729aef62883ef2483915579f3b06e95b6a1f0eaa4a0b458d38dc350e4c04",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch02/3R2OsX6JMAs/review-0-4.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "3R2OsX6JMAs-0-4-coach",
+      "restored_hold": false,
+      "original_phase": "lower_upright_changes"
+    }
+  },
+  {
+    "id": "3R2OsX6JMAs-4-8-coach",
+    "kind": "replay",
+    "record": {
+      "id": "3R2OsX6JMAs-4-8",
+      "source_id": "3R2OsX6JMAs",
+      "source_family": "UCY-yLExd-G6XW7oM8cVhzIw",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3R2OsX6JMAs-480p.mp4",
+      "source_video_sha256": "9cba4aca89f14436d67184f1d8e022e41bd0b19fed1bc62dae1a9c99859a3238",
+      "source_window_seconds": [
+        4,
+        8
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/batch02/3R2OsX6JMAs/review-4-8.jpg",
+      "view_evidence_sha256": "9829ff329a3963f3490b4069809b83325cfe57f4c27c0ff4fa34e67711358903",
+      "frame_sampling": "8input-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "movement_episode",
+      "drill_context": "ordinary_bodyweight_no_prescribed_tempo",
+      "ordinary_mode_context": true,
+      "stance_conditioned_bodyweight": false,
+      "instruction_criterion": "emily-descent",
+      "instruction_link_kind": "cross_source_general_instruction;not_same-video_narration",
+      "narration_status": "No reliable coaching narration recovered; English-onlyASRcannotestablishsilenceornonEnglishcontent; no invented spokenlabels",
+      "target_kind": "selectedgeneralteachingorrecognition/abstention;notfaultverdict",
+      "recognition_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "quality": "assistantvisiblemotion/sourcecriterionalignment; notexpertorclinicalacceptance",
+      "admission": "ready_for_bounded_context_conditioned_development;nooptimizerupdates",
+      "provenance_reference": "aligned_batch_2026-11-02/batch02/3R2OsX6JMAs/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": true,
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the foreground person in a grey sleeveless top and black shorts; ignore background people and reflections",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "movement_episode",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "9829ff329a3963f3490b4069809b83325cfe57f4c27c0ff4fa34e67711358903",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch02/3R2OsX6JMAs/review-4-8.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "3R2OsX6JMAs-4-8-coach",
+      "restored_hold": false,
+      "original_phase": "lower_upright_changes"
+    }
+  },
+  {
+    "id": "B5qiRNa2BBM-0-4-coach",
+    "kind": "replay",
+    "record": {
+      "id": "B5qiRNa2BBM-0-4",
+      "source_id": "B5qiRNa2BBM",
+      "source_family": "UCcf215MCeKPhNEzVlIjjp-w",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/B5qiRNa2BBM-480p.mp4",
+      "source_video_sha256": "5e17f606d7519d3c9c2f971d05a1a006685f3e09d962be14dbc7ae89ab839b1a",
+      "source_window_seconds": [
+        0,
+        4
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/batch02/B5qiRNa2BBM/review-0-4.jpg",
+      "view_evidence_sha256": "fbadebca7bf2982b89dd9f4639eba1883fb9ff7df6a65b51ad308540aef39d6c",
+      "frame_sampling": "8input-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "movement_episode",
+      "drill_context": "ordinary_bodyweight_no_prescribed_tempo",
+      "ordinary_mode_context": true,
+      "stance_conditioned_bodyweight": false,
+      "instruction_criterion": "emily-descent",
+      "instruction_link_kind": "cross_source_general_instruction;not_same-video_narration",
+      "narration_status": "No reliable coaching narration recovered; English-onlyASRcannotestablishsilenceornonEnglishcontent; no invented spokenlabels",
+      "target_kind": "selectedgeneralteachingorrecognition/abstention;notfaultverdict",
+      "recognition_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "quality": "assistantvisiblemotion/sourcecriterionalignment; notexpertorclinicalacceptance",
+      "admission": "ready_for_bounded_context_conditioned_development;nooptimizerupdates",
+      "provenance_reference": "aligned_batch_2026-11-02/batch02/B5qiRNa2BBM/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": true,
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the foreground person in a pale pink T-shirt and black shorts; ignore the wall poster",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "movement_episode",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "fbadebca7bf2982b89dd9f4639eba1883fb9ff7df6a65b51ad308540aef39d6c",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch02/B5qiRNa2BBM/review-0-4.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "B5qiRNa2BBM-0-4-coach",
+      "restored_hold": false,
+      "original_phase": "lower_upright_changes"
+    }
+  },
+  {
+    "id": "9Jg8CGu0VHE-0-4-coach",
+    "kind": "replay",
+    "record": {
+      "id": "9Jg8CGu0VHE-0-4",
+      "source_id": "9Jg8CGu0VHE",
+      "source_family": "UCen0PcgSmq0VRUpnFmKDFNw",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/9Jg8CGu0VHE-480p.mp4",
+      "source_video_sha256": "a54c7f4887980e3546b536e0840615e289b757d2d9206b578f9d593dfc9c35fe",
+      "source_window_seconds": [
+        0,
+        4
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/batch02/9Jg8CGu0VHE/review-0-4.jpg",
+      "view_evidence_sha256": "6de4cf720d32536697778bf3e7a0ddbceab4ed629277a6cbd7518e8fe6b8b6d1",
+      "frame_sampling": "8input-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "movement_episode",
+      "drill_context": "ordinary_bodyweight_no_prescribed_tempo",
+      "ordinary_mode_context": true,
+      "stance_conditioned_bodyweight": false,
+      "instruction_criterion": "emily-descent",
+      "instruction_link_kind": "cross_source_general_instruction;not_same-video_narration",
+      "narration_status": "No reliable coaching narration recovered; English-onlyASRcannotestablishsilenceornonEnglishcontent; no invented spokenlabels",
+      "target_kind": "selectedgeneralteachingorrecognition/abstention;notfaultverdict",
+      "recognition_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "quality": "assistantvisiblemotion/sourcecriterionalignment; notexpertorclinicalacceptance",
+      "admission": "ready_for_bounded_context_conditioned_development;nooptimizerupdates",
+      "provenance_reference": "aligned_batch_2026-11-02/batch02/9Jg8CGu0VHE/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": true,
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the foreground person in a black top and dark leggings; ignore window reflections",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "movement_episode",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "6de4cf720d32536697778bf3e7a0ddbceab4ed629277a6cbd7518e8fe6b8b6d1",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch02/9Jg8CGu0VHE/review-0-4.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "9Jg8CGu0VHE-0-4-coach",
+      "restored_hold": false,
+      "original_phase": "lower_upright_changes"
+    }
+  },
+  {
+    "id": "9Jg8CGu0VHE-4-8-coach",
+    "kind": "replay",
+    "record": {
+      "id": "9Jg8CGu0VHE-4-8",
+      "source_id": "9Jg8CGu0VHE",
+      "source_family": "UCen0PcgSmq0VRUpnFmKDFNw",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/9Jg8CGu0VHE-480p.mp4",
+      "source_video_sha256": "a54c7f4887980e3546b536e0840615e289b757d2d9206b578f9d593dfc9c35fe",
+      "source_window_seconds": [
+        4,
+        8
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/batch02/9Jg8CGu0VHE/review-4-8.jpg",
+      "view_evidence_sha256": "2d3516d68e13c078fb18c13c1b225637ca73cd5a3d522234a1ce50652ca47190",
+      "frame_sampling": "8input-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "movement_episode",
+      "drill_context": "ordinary_bodyweight_no_prescribed_tempo",
+      "ordinary_mode_context": true,
+      "stance_conditioned_bodyweight": false,
+      "instruction_criterion": "emily-descent",
+      "instruction_link_kind": "cross_source_general_instruction;not_same-video_narration",
+      "narration_status": "No reliable coaching narration recovered; English-onlyASRcannotestablishsilenceornonEnglishcontent; no invented spokenlabels",
+      "target_kind": "selectedgeneralteachingorrecognition/abstention;notfaultverdict",
+      "recognition_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator lowers and rises through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "quality": "assistantvisiblemotion/sourcecriterionalignment; notexpertorclinicalacceptance",
+      "admission": "ready_for_bounded_context_conditioned_development;nooptimizerupdates",
+      "provenance_reference": "aligned_batch_2026-11-02/batch02/9Jg8CGu0VHE/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": true,
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the foreground person in a black top and dark leggings; ignore window reflections",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "movement_episode",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "2d3516d68e13c078fb18c13c1b225637ca73cd5a3d522234a1ce50652ca47190",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch02/9Jg8CGu0VHE/review-4-8.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "9Jg8CGu0VHE-4-8-coach",
+      "restored_hold": false,
+      "original_phase": "lower_upright_changes"
+    }
+  },
+  {
+    "id": "aznbQpkS2Wc-5-9-coach",
+    "kind": "replay",
+    "record": {
+      "id": "aznbQpkS2Wc-5-9",
+      "source_id": "aznbQpkS2Wc",
+      "source_family": "UCmUcStXNJDGeEtGh3H5_L9g",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/aznbQpkS2Wc-480p.mp4",
+      "source_video_sha256": "61f119561aeb668fe2bdaccaf50edaf2e9c6e28dd483e535f20a3d6e75964ff9",
+      "source_window_seconds": [
+        5,
+        9
+      ],
+      "target_language": "en",
+      "source_caption_language": "en",
+      "view_evidence": "aligned_batch_2026-11-02/batch03/aznbQpkS2Wc/review-5-9.jpg",
+      "view_evidence_sha256": "fae731e42999719a84cfb3f6157f988ced6c53321bf4b08998a0d78ee17f8b75",
+      "frame_sampling": "8input-boundedframes2fps;notexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "movement_episode",
+      "drill_context": "ordinary_bodyweight_demo_music_only",
+      "ordinary_mode_context": true,
+      "ordinary_motion_reference": true,
+      "instruction_criterion": "emily-descent",
+      "instruction_link_kind": "cross_source_general_criterion;notlocalnarration",
+      "recognition_target": {
+        "movement": "The demonstrator lowers and rises through bodyweight squats.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee direction,spinal curvature and a necessary correction are not established by this annotation."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator lowers and rises through bodyweight squats.",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee direction,spinal curvature and a necessary correction are not established by this annotation."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator lowers and rises through bodyweight squats.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee direction,spinal curvature and a necessary correction are not established by this annotation."
+      },
+      "target_person": "source demonstrator",
+      "quality": "source/visible-actiondevelopmentannotation;notexpertorclinicalacceptance",
+      "admission": "boundedcontextconditioneddevelopmentpreparationonly;nooptimizerupdate",
+      "provenance_reference": "aligned_batch_2026-11-02/batch03/aznbQpkS2Wc/source-receipt.json",
+      "original_language_transcript": "aligned_batch_2026-11-02/batch03/aznbQpkS2Wc/transcript-original.json",
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the foreground person in a white T-shirt and dark shorts; ignore reflections",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "movement_episode",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "fae731e42999719a84cfb3f6157f988ced6c53321bf4b08998a0d78ee17f8b75",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch03/aznbQpkS2Wc/review-5-9.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "aznbQpkS2Wc-5-9-coach",
+      "restored_hold": false,
+      "original_phase": "lower_upright_changes"
+    }
+  },
+  {
+    "id": "aznbQpkS2Wc-0-4-coach",
+    "kind": "replay",
+    "record": {
+      "id": "aznbQpkS2Wc-0-4",
+      "source_id": "aznbQpkS2Wc",
+      "source_family": "UCmUcStXNJDGeEtGh3H5_L9g",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/aznbQpkS2Wc-480p.mp4",
+      "source_video_sha256": "61f119561aeb668fe2bdaccaf50edaf2e9c6e28dd483e535f20a3d6e75964ff9",
+      "source_window_seconds": [
+        0,
+        4
+      ],
+      "target_language": "en",
+      "source_caption_language": "en",
+      "view_evidence": "aligned_batch_2026-11-02/batch03/aznbQpkS2Wc/review-0-4.jpg",
+      "view_evidence_sha256": "6e970a65788c45b6bc039dab55c4477680c3ccd93f7789b4957e14d0e841b4e1",
+      "frame_sampling": "8input-boundedframes2fps;notexactphaseboundaries",
+      "activity_state": "standing_setup",
+      "phase": "upright_setup_only",
+      "drill_context": "ordinary_bodyweight_demo_music_only",
+      "ordinary_mode_context": true,
+      "ordinary_motion_reference": false,
+      "instruction_criterion": null,
+      "instruction_link_kind": "none",
+      "recognition_target": {
+        "movement": "The demonstrator stands and adjusts the setup; no squat execution is visible.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee direction,spinal curvature and a necessary correction are not established by this annotation."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator stands and adjusts the setup; no squat execution is visible.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee direction,spinal curvature and a necessary correction are not established by this annotation."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator stands and adjusts the setup; no squat execution is visible.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee direction,spinal curvature and a necessary correction are not established by this annotation."
+      },
+      "target_person": "source demonstrator",
+      "quality": "source/visible-actiondevelopmentannotation;notexpertorclinicalacceptance",
+      "admission": "boundedcontextconditioneddevelopmentpreparationonly;nooptimizerupdate",
+      "provenance_reference": "aligned_batch_2026-11-02/batch03/aznbQpkS2Wc/source-receipt.json",
+      "original_language_transcript": "aligned_batch_2026-11-02/batch03/aznbQpkS2Wc/transcript-original.json",
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the foreground person in a white T-shirt and dark shorts; ignore reflections",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "upright_setup_only",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "6e970a65788c45b6bc039dab55c4477680c3ccd93f7789b4957e14d0e841b4e1",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch03/aznbQpkS2Wc/review-0-4.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "aznbQpkS2Wc-0-4-coach",
+      "restored_hold": false,
+      "original_phase": "setup"
+    }
+  },
+  {
+    "id": "YvTlg_gW4B4-11-15-coach",
+    "kind": "replay",
+    "record": {
+      "id": "YvTlg_gW4B4-11-15",
+      "source_id": "YvTlg_gW4B4",
+      "source_family": "UCo4SAkSR7dpKUBmI4_HdGWg",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/YvTlg_gW4B4-480p.mp4",
+      "source_video_sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "source_window_seconds": [
+        11,
+        15
+      ],
+      "target_language": "en",
+      "source_caption_language": "es",
+      "view_evidence": "aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/review-11-15.jpg",
+      "view_evidence_sha256": "1cebbd5ff239f71bdf2295b17c90d90b4ea698ee7026ab4dbf0133c58ff54cf8",
+      "frame_sampling": "8input-boundedframes2fps;notexactphaseboundaries",
+      "activity_state": "standing_instruction",
+      "phase": "upright_setup_only",
+      "drill_context": "ordinary_bodyweight_lesson_mixed_correct_error;selectedwindowsonly",
+      "ordinary_mode_context": true,
+      "ordinary_motion_reference": false,
+      "instruction_criterion": null,
+      "instruction_link_kind": "none",
+      "recognition_target": {
+        "movement": "La instructora est\u00e1 de pie y explica; no ejecuta una sentadilla en esta ventana.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "conditional_teaching_target": {
+        "movement": "La instructora est\u00e1 de pie y explica; no ejecuta una sentadilla en esta ventana.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "pressure_query_target": {
+        "movement": "La instructora est\u00e1 de pie y explica; no ejecuta una sentadilla en esta ventana.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "target_person": "source demonstrator",
+      "quality": "source/visible-actiondevelopmentannotation;notexpertorclinicalacceptance",
+      "admission": "boundedcontextconditioneddevelopmentpreparationonly;nooptimizerupdate",
+      "provenance_reference": "aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/source-receipt.json",
+      "original_language_transcript": "aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/transcript-original.json",
+      "english_translation_reference": "aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/translation-en.json",
+      "translation_note": "Englishtranslationseparate;SpanishcaptionandnativeSpanishcuratedtargetspreserved;notmedicaltruth",
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the person in a striped blue sleeveless top and patterned leggings",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "upright_setup_only",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "1cebbd5ff239f71bdf2295b17c90d90b4ea698ee7026ab4dbf0133c58ff54cf8",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/review-11-15.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "YvTlg_gW4B4-11-15-coach",
+      "restored_hold": false,
+      "original_phase": "explanation"
+    }
+  },
+  {
+    "id": "YvTlg_gW4B4-20-24-coach",
+    "kind": "replay",
+    "record": {
+      "id": "YvTlg_gW4B4-20-24",
+      "source_id": "YvTlg_gW4B4",
+      "source_family": "UCo4SAkSR7dpKUBmI4_HdGWg",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/YvTlg_gW4B4-480p.mp4",
+      "source_video_sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "source_window_seconds": [
+        20,
+        24
+      ],
+      "target_language": "en",
+      "source_caption_language": "es",
+      "view_evidence": "aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/review-20-24.jpg",
+      "view_evidence_sha256": "a02a9f9fcb76c30462aa670e73343a875f6e30de1f136b7e961005f6a2706a4a",
+      "frame_sampling": "8input-boundedframes2fps;notexactphaseboundaries",
+      "activity_state": "standing_instruction",
+      "phase": "upright_setup_only",
+      "drill_context": "ordinary_bodyweight_lesson_mixed_correct_error;selectedwindowsonly",
+      "ordinary_mode_context": true,
+      "ordinary_motion_reference": false,
+      "instruction_criterion": null,
+      "instruction_link_kind": "none",
+      "recognition_target": {
+        "movement": "La instructora habla de pie; la narraci\u00f3n de la sentadilla no demuestra movimiento en esta ventana.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "conditional_teaching_target": {
+        "movement": "La instructora habla de pie; la narraci\u00f3n de la sentadilla no demuestra movimiento en esta ventana.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "pressure_query_target": {
+        "movement": "La instructora habla de pie; la narraci\u00f3n de la sentadilla no demuestra movimiento en esta ventana.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "target_person": "source demonstrator",
+      "quality": "source/visible-actiondevelopmentannotation;notexpertorclinicalacceptance",
+      "admission": "boundedcontextconditioneddevelopmentpreparationonly;nooptimizerupdate",
+      "provenance_reference": "aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/source-receipt.json",
+      "original_language_transcript": "aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/transcript-original.json",
+      "english_translation_reference": "aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/translation-en.json",
+      "translation_note": "Englishtranslationseparate;SpanishcaptionandnativeSpanishcuratedtargetspreserved;notmedicaltruth",
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the person in a striped blue sleeveless top and patterned leggings",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "upright_setup_only",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "a02a9f9fcb76c30462aa670e73343a875f6e30de1f136b7e961005f6a2706a4a",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/review-20-24.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "YvTlg_gW4B4-20-24-coach",
+      "restored_hold": false,
+      "original_phase": "explanation"
+    }
+  },
+  {
+    "id": "FoQzGbnn9Cg-122-126-coach",
+    "kind": "replay",
+    "record": {
+      "id": "FoQzGbnn9Cg-122-126",
+      "source_id": "FoQzGbnn9Cg",
+      "source_family": "UCu_cu1jydm-RMCpOhmzmEDw",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/FoQzGbnn9Cg-480p.mp4",
+      "source_video_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "source_window_seconds": [
+        122,
+        126
+      ],
+      "target_language": "en",
+      "source_caption_language": "es",
+      "view_evidence": "aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/review-122-126.jpg",
+      "view_evidence_sha256": "b320536ac75e5c0e0500928c5f577d53b7decc1e24a7e2d789766ae32449edc7",
+      "frame_sampling": "8input-boundedframes2fps;notexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "movement_episode",
+      "drill_context": "deep_squat_hold_and_instruction;notdefaultcontinuoustempo",
+      "ordinary_mode_context": false,
+      "ordinary_motion_reference": false,
+      "instruction_criterion": "david-es-lower",
+      "instruction_link_kind": "cross_source_general_criterion;notlocalnarration",
+      "recognition_target": {
+        "movement": "Se ve la bajada hacia una sentadilla profunda; parte del tren superior queda recortada al estar de pie.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "conditional_teaching_target": {
+        "movement": "Se ve la bajada hacia una sentadilla profunda; parte del tren superior queda recortada al estar de pie.",
+        "cue": "Bend your legs and move your hips back.",
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "pressure_query_target": {
+        "movement": "Se ve la bajada hacia una sentadilla profunda; parte del tren superior queda recortada al estar de pie.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "target_person": "source demonstrator",
+      "quality": "source/visible-actiondevelopmentannotation;notexpertorclinicalacceptance",
+      "admission": "boundedcontextconditioneddevelopmentpreparationonly;nooptimizerupdate",
+      "provenance_reference": "aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/source-receipt.json",
+      "original_language_transcript": "aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/transcript-original.json",
+      "english_translation_reference": "aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/translation-en-curated.json",
+      "translation_note": "Englishtranslationseparate;SpanishcaptionandnativeSpanishcuratedtargetspreserved;notmedicaltruth",
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the person in a red T-shirt and black trousers",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "movement_episode",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "b320536ac75e5c0e0500928c5f577d53b7decc1e24a7e2d789766ae32449edc7",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/review-122-126.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "FoQzGbnn9Cg-122-126-coach",
+      "restored_hold": false,
+      "original_phase": "descent_to_deep_hold"
+    }
+  },
+  {
+    "id": "FoQzGbnn9Cg-0-4-coach",
+    "kind": "replay",
+    "record": {
+      "id": "FoQzGbnn9Cg-0-4",
+      "source_id": "FoQzGbnn9Cg",
+      "source_family": "UCu_cu1jydm-RMCpOhmzmEDw",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/FoQzGbnn9Cg-480p.mp4",
+      "source_video_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "source_window_seconds": [
+        0,
+        4
+      ],
+      "target_language": "en",
+      "source_caption_language": "es",
+      "view_evidence": "aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/review-0-4.jpg",
+      "view_evidence_sha256": "e987d2505b964ef287ffa3696fffce27bc82cee7bf1766a39a74dbbf48ff93e6",
+      "frame_sampling": "8input-boundedframes2fps;notexactphaseboundaries",
+      "activity_state": "insufficient_view",
+      "phase": "limited_visibility_only",
+      "drill_context": "deep_squat_hold_and_instruction;notdefaultcontinuoustempo",
+      "ordinary_mode_context": false,
+      "ordinary_motion_reference": false,
+      "instruction_criterion": null,
+      "instruction_link_kind": "none",
+      "recognition_target": {
+        "movement": "Se ve al instructor explicando con el tren inferior fuera de cuadro; no se puede determinar la ejecuci\u00f3n de una sentadilla.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "conditional_teaching_target": {
+        "movement": "Se ve al instructor explicando con el tren inferior fuera de cuadro; no se puede determinar la ejecuci\u00f3n de una sentadilla.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "pressure_query_target": {
+        "movement": "Se ve al instructor explicando con el tren inferior fuera de cuadro; no se puede determinar la ejecuci\u00f3n de una sentadilla.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "target_person": "source demonstrator",
+      "quality": "source/visible-actiondevelopmentannotation;notexpertorclinicalacceptance",
+      "admission": "boundedcontextconditioneddevelopmentpreparationonly;nooptimizerupdate",
+      "provenance_reference": "aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/source-receipt.json",
+      "original_language_transcript": "aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/transcript-original.json",
+      "english_translation_reference": "aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/translation-en-curated.json",
+      "translation_note": "Englishtranslationseparate;SpanishcaptionandnativeSpanishcuratedtargetspreserved;notmedicaltruth",
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the person in a red T-shirt and black trousers",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "limited_visibility_only",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "e987d2505b964ef287ffa3696fffce27bc82cee7bf1766a39a74dbbf48ff93e6",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/review-0-4.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "FoQzGbnn9Cg-0-4-coach",
+      "restored_hold": false,
+      "original_phase": "upperbody_explanation"
+    }
+  },
+  {
+    "id": "AO99m52vrTM-27-31-coach",
+    "kind": "replay",
+    "record": {
+      "id": "AO99m52vrTM-27-31",
+      "source_id": "AO99m52vrTM",
+      "source_family": "UCztZqjnY6Lr_vJZENqJmLfQ",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/AO99m52vrTM-480p.mp4",
+      "source_video_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "source_window_seconds": [
+        27,
+        31
+      ],
+      "target_language": "en",
+      "source_caption_language": "es",
+      "view_evidence": "aligned_batch_2026-11-02/batch03/AO99m52vrTM/review-27-31.jpg",
+      "view_evidence_sha256": "d83960b5efea81dad8077479a30924359d30913b6b251fd9f4cf4150688068d1",
+      "frame_sampling": "8input-boundedframes2fps;notexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "movement_episode",
+      "drill_context": "ordinary_bodyweight_with_forward_arm_raise_and_mirror",
+      "ordinary_mode_context": true,
+      "ordinary_motion_reference": true,
+      "instruction_criterion": "david-es-lower",
+      "instruction_link_kind": "same_source_spoken_criterion",
+      "recognition_target": {
+        "movement": "La persona del primer plano baja flexionando las piernas y desplazando la cadera hacia atr\u00e1s.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "conditional_teaching_target": {
+        "movement": "La persona del primer plano baja flexionando las piernas y desplazando la cadera hacia atr\u00e1s.",
+        "cue": "Bend your legs and move your hips back.",
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "pressure_query_target": {
+        "movement": "La persona del primer plano baja flexionando las piernas y desplazando la cadera hacia atr\u00e1s.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "target_person": "foreground demonstrator;mirrorreflectionisnotindependentperson/repetition",
+      "quality": "source/visible-actiondevelopmentannotation;notexpertorclinicalacceptance",
+      "admission": "boundedcontextconditioneddevelopmentpreparationonly;nooptimizerupdate",
+      "provenance_reference": "aligned_batch_2026-11-02/batch03/AO99m52vrTM/source-receipt.json",
+      "original_language_transcript": "aligned_batch_2026-11-02/batch03/AO99m52vrTM/transcript-original.json",
+      "english_translation_reference": "aligned_batch_2026-11-02/batch03/AO99m52vrTM/translation-en-curated.json",
+      "translation_note": "Englishtranslationseparate;SpanishcaptionandnativeSpanishcuratedtargetspreserved;notmedicaltruth",
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the foreground person in a grey sleeveless top and shorts on the right; ignore the mirror image on the left",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "movement_episode",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "d83960b5efea81dad8077479a30924359d30913b6b251fd9f4cf4150688068d1",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch03/AO99m52vrTM/review-27-31.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "AO99m52vrTM-27-31-coach",
+      "restored_hold": false,
+      "original_phase": "descent"
+    }
+  },
+  {
+    "id": "AO99m52vrTM-10-14-coach",
+    "kind": "replay",
+    "record": {
+      "id": "AO99m52vrTM-10-14",
+      "source_id": "AO99m52vrTM",
+      "source_family": "UCztZqjnY6Lr_vJZENqJmLfQ",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/AO99m52vrTM-480p.mp4",
+      "source_video_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "source_window_seconds": [
+        10,
+        14
+      ],
+      "target_language": "en",
+      "source_caption_language": "es",
+      "view_evidence": "aligned_batch_2026-11-02/batch03/AO99m52vrTM/review-10-14.jpg",
+      "view_evidence_sha256": "657d61416318927a2627dd1de76f698281938f1f984c6bfbba279c1c67addae3",
+      "frame_sampling": "8input-boundedframes2fps;notexactphaseboundaries",
+      "activity_state": "standing_instruction",
+      "phase": "upright_setup_only",
+      "drill_context": "ordinary_bodyweight_with_forward_arm_raise_and_mirror",
+      "ordinary_mode_context": true,
+      "ordinary_motion_reference": false,
+      "instruction_criterion": null,
+      "instruction_link_kind": "none",
+      "recognition_target": {
+        "movement": "La persona del primer plano est\u00e1 de pie preparando la postura; su reflejo no es otra repetici\u00f3n.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "conditional_teaching_target": {
+        "movement": "La persona del primer plano est\u00e1 de pie preparando la postura; su reflejo no es otra repetici\u00f3n.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "pressure_query_target": {
+        "movement": "La persona del primer plano est\u00e1 de pie preparando la postura; su reflejo no es otra repetici\u00f3n.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "target_person": "foreground demonstrator;mirrorreflectionisnotindependentperson/repetition",
+      "quality": "source/visible-actiondevelopmentannotation;notexpertorclinicalacceptance",
+      "admission": "boundedcontextconditioneddevelopmentpreparationonly;nooptimizerupdate",
+      "provenance_reference": "aligned_batch_2026-11-02/batch03/AO99m52vrTM/source-receipt.json",
+      "original_language_transcript": "aligned_batch_2026-11-02/batch03/AO99m52vrTM/transcript-original.json",
+      "english_translation_reference": "aligned_batch_2026-11-02/batch03/AO99m52vrTM/translation-en-curated.json",
+      "translation_note": "Englishtranslationseparate;SpanishcaptionandnativeSpanishcuratedtargetspreserved;notmedicaltruth",
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the foreground person in a grey sleeveless top and shorts on the right; ignore the mirror image on the left",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "upright_setup_only",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "657d61416318927a2627dd1de76f698281938f1f984c6bfbba279c1c67addae3",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch03/AO99m52vrTM/review-10-14.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "AO99m52vrTM-10-14-coach",
+      "restored_hold": false,
+      "original_phase": "stance_setup"
+    }
+  },
+  {
+    "id": "551837-12-16-coach",
+    "kind": "replay",
+    "record": {
+      "id": "551837-12-16",
+      "source_id": "551837",
+      "source_family": "USMC_FFI_2017_Holfinger",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/551837.mp4",
+      "source_video_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "source_window_seconds": [
+        12,
+        16
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/551837/review-12-16.jpg",
+      "view_evidence_sha256": "4f02639b0a6954870471cae04b3ad390c7afbfa089d57a89332d5f479aa33b3f",
+      "frame_sampling": "8time-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "movement_episode",
+      "drill_context": "dynamic_warmup_stationary_squat",
+      "ordinary_mode_context": false,
+      "instruction_criterion": "warmup-lower",
+      "target_kind": "general_teaching_only_whenexplicitlyselected_andsupported;otherwiseactivity/abstention",
+      "recognition_target": {
+        "movement": "The demonstrator moves through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator moves through a bodyweight squat with visible hip and knee bending.",
+        "cue": "Lower the hips into the squat.",
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator moves through a bodyweight squat with visible hip and knee bending.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "quality": "assistantvisual/sourcealigned positiveorrest/transition development example; no expertorclinicalacceptanceclaim",
+      "admission": "ready_for_bounded_development_preparation; no optimizer run; requires context-conditionedsampler beforefitting",
+      "provenance_reference": "aligned_batch_2026-11-02/551837/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": false,
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the foreground person in a green T-shirt and shorts; ignore the background",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "movement_episode",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "4f02639b0a6954870471cae04b3ad390c7afbfa089d57a89332d5f479aa33b3f",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/551837/review-12-16.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "551837-12-16-coach",
+      "restored_hold": false,
+      "original_phase": "descent_ascent"
+    }
+  },
+  {
+    "id": "551837-2-6-coach",
+    "kind": "replay",
+    "record": {
+      "id": "551837-2-6",
+      "source_id": "551837",
+      "source_family": "USMC_FFI_2017_Holfinger",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/551837.mp4",
+      "source_video_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "source_window_seconds": [
+        2,
+        6
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/551837/review-2-6.jpg",
+      "view_evidence_sha256": "ba4435ef62f4431c96dd36147a4d1e4fb6eb368342b9149f945c219bad943477",
+      "frame_sampling": "8time-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "standing_instruction",
+      "phase": "upright_setup_only",
+      "drill_context": "dynamic_warmup_stationary_squat",
+      "ordinary_mode_context": false,
+      "instruction_criterion": null,
+      "target_kind": "general_teaching_only_whenexplicitlyselected_andsupported;otherwiseactivity/abstention",
+      "recognition_target": {
+        "movement": "The instructor is standing and speaking; no squat execution is visible in this window.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The instructor is standing and speaking; no squat execution is visible in this window.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The instructor is standing and speaking; no squat execution is visible in this window.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "quality": "assistantvisual/sourcealigned positiveorrest/transition development example; no expertorclinicalacceptanceclaim",
+      "admission": "ready_for_bounded_development_preparation; no optimizer run; requires context-conditionedsampler beforefitting",
+      "provenance_reference": "aligned_batch_2026-11-02/551837/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": false,
+      "split": "train"
+    },
+    "task": "coach",
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the foreground person in a green T-shirt and shorts; ignore the background",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "upright_setup_only",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "ba4435ef62f4431c96dd36147a4d1e4fb6eb368342b9149f945c219bad943477",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/551837/review-2-6.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "551837-2-6-coach",
+      "restored_hold": false,
+      "original_phase": "setup"
+    }
+  },
+  {
+    "id": "YvTlg_gW4B4-140-144-coach",
+    "kind": "replay",
+    "record": {
+      "id": "YvTlg_gW4B4-140-144",
+      "source_id": "YvTlg_gW4B4",
+      "source_family": "UCo4SAkSR7dpKUBmI4_HdGWg",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/YvTlg_gW4B4-480p.mp4",
+      "source_video_sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "source_window_seconds": [
+        140,
+        144
+      ],
+      "target_language": "en",
+      "source_caption_language": "es",
+      "view_evidence": "aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/review-140-144.jpg",
+      "view_evidence_sha256": "822e0ba76cdaef6e586e1425395cef9469f8efcb5060188f3afd6abd232977e8",
+      "frame_sampling": "8input-boundedframes2fps;notexactphaseboundaries",
+      "activity_state": "squat_hold_instruction",
+      "phase": "held_pose_only",
+      "drill_context": "ordinary_bodyweight_lesson_mixed_correct_error;selectedwindowsonly",
+      "ordinary_mode_context": false,
+      "ordinary_motion_reference": false,
+      "instruction_criterion": null,
+      "instruction_link_kind": "none",
+      "recognition_target": {
+        "movement": "La instructora mantiene una posici\u00f3n baja mientras explica la postura; no se etiqueta una repetici\u00f3n continua.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "conditional_teaching_target": {
+        "movement": "La instructora mantiene una posici\u00f3n baja mientras explica la postura; no se etiqueta una repetici\u00f3n continua.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "pressure_query_target": {
+        "movement": "La instructora mantiene una posici\u00f3n baja mientras explica la postura; no se etiqueta una repetici\u00f3n continua.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "target_person": "source demonstrator",
+      "quality": "source/visible-actiondevelopmentannotation;notexpertorclinicalacceptance",
+      "admission": "boundedcontextconditioneddevelopmentpreparationonly;nooptimizerupdate",
+      "provenance_reference": "aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/source-receipt.json",
+      "original_language_transcript": "aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/transcript-original.json",
+      "english_translation_reference": "aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/translation-en.json",
+      "translation_note": "Englishtranslationseparate;SpanishcaptionandnativeSpanishcuratedtargetspreserved;notmedicaltruth",
+      "split": "train"
+    },
+    "task": "coach",
+    "restored_hold": true,
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the person in a striped blue sleeveless top and patterned leggings",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "held_pose_only",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "822e0ba76cdaef6e586e1425395cef9469f8efcb5060188f3afd6abd232977e8",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch03/YvTlg_gW4B4/review-140-144.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "YvTlg_gW4B4-140-144-coach",
+      "restored_hold": true,
+      "original_phase": "held_posture_explanation"
+    }
+  },
+  {
+    "id": "FoQzGbnn9Cg-153-157-coach",
+    "kind": "replay",
+    "record": {
+      "id": "FoQzGbnn9Cg-153-157",
+      "source_id": "FoQzGbnn9Cg",
+      "source_family": "UCu_cu1jydm-RMCpOhmzmEDw",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/FoQzGbnn9Cg-480p.mp4",
+      "source_video_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "source_window_seconds": [
+        153,
+        157
+      ],
+      "target_language": "en",
+      "source_caption_language": "es",
+      "view_evidence": "aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/review-153-157.jpg",
+      "view_evidence_sha256": "4d5621ad437c11c2a702c6dc2553f08474797b257b019481d770bba80004fc0f",
+      "frame_sampling": "8input-boundedframes2fps;notexactphaseboundaries",
+      "activity_state": "squat_hold_instruction",
+      "phase": "held_pose_only",
+      "drill_context": "deep_squat_hold_and_instruction;notdefaultcontinuoustempo",
+      "ordinary_mode_context": false,
+      "ordinary_motion_reference": false,
+      "instruction_criterion": null,
+      "instruction_link_kind": "none",
+      "recognition_target": {
+        "movement": "El instructor explica desde una sentadilla mantenida,aunque la narraci\u00f3n habla de levantarse.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "conditional_teaching_target": {
+        "movement": "El instructor explica desde una sentadilla mantenida,aunque la narraci\u00f3n habla de levantarse.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "pressure_query_target": {
+        "movement": "El instructor explica desde una sentadilla mantenida,aunque la narraci\u00f3n habla de levantarse.",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establecen la presi\u00f3n plantar,la rotaci\u00f3n tridimensional de rodillas,la curvatura de la columna ni una correcci\u00f3n necesaria."
+      },
+      "target_person": "source demonstrator",
+      "quality": "source/visible-actiondevelopmentannotation;notexpertorclinicalacceptance",
+      "admission": "boundedcontextconditioneddevelopmentpreparationonly;nooptimizerupdate",
+      "provenance_reference": "aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/source-receipt.json",
+      "original_language_transcript": "aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/transcript-original.json",
+      "english_translation_reference": "aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/translation-en-curated.json",
+      "translation_note": "Englishtranslationseparate;SpanishcaptionandnativeSpanishcuratedtargetspreserved;notmedicaltruth",
+      "split": "train"
+    },
+    "task": "coach",
+    "restored_hold": true,
+    "repair": {
+      "review_status": "admitted",
+      "subject_wording": "the person in a red T-shirt and black trousers",
+      "subject_identity_confidence": "reviewed_unique",
+      "temporal_scope": "whole_interval_activity",
+      "phase_annotation_kind": "held_pose_only",
+      "phase_statement": "Use visible activity across the interval,not only the final frame. Mixed squat movement is not a single phase or a repetition-count/timing label.",
+      "evidence_sha256": "4d5621ad437c11c2a702c6dc2553f08474797b257b019481d770bba80004fc0f",
+      "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/aligned_batch_2026-11-02/batch03/FoQzGbnn9Cg/review-153-157.jpg",
+      "provenance": "assistantexistingreviewframes+sourceinstructionaudit;notclinicalacceptance",
+      "original_example_id": "FoQzGbnn9Cg-153-157-coach",
+      "restored_hold": true,
+      "original_phase": "held_explanation"
+    }
+  }
+]
