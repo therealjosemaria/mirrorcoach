@@ -361,3 +361,61 @@ component-specific source boundaries before vision/TTS: high-confidence pose poi
 beyond the image do not show visible feet. A necessary in-frame anchor check does
 not establish contact. Preserve failed model outputs when a deterministic delivery
 guard withholds them; do not relabel guarded outputs as a corrected visual model.
+
+
+## Mandatory numeric run reporting — user instruction, 2 November 2026
+
+Before each new training run, report 6–10 concise numbered settings to the user
+(or send them to the parent for presentation before execution). Show previous
+value → proposed value, why it changes or stays fixed, and whether the choice is
+an engineering heuristic or supported by measured evidence. Do not launch new
+weight updates before that report. These ten groups are the required default:
+
+1. Exact base repository/revision and starting adapter/global step/optimizer state;
+   whether weights and Adam moments resume, and their hashes.
+2. Dataset version/hash; unique source videos, source groups, temporal windows and
+   task examples separately; new/replay counts and selection rationale, omitted
+   behaviors and source-family/exposure split. A window is not a video.
+3. Microbatch size, gradient accumulation and effective optimizer batch. Frames
+   within one video example are not additional training examples.
+4. Update budget and actual epochs/passes; shuffle seed, replacement/order policy,
+   exact per-example exposure where known. State why this budget was chosen;
+   do not call a partial pass two epochs or imply it is an empirical optimum.
+5. Optimizer, effective learning rate/schedule, betas, epsilon, bias correction;
+   explain configuration changes separately from restoring saved moment tensors.
+6. Gradient clipping (none if none), its threshold/type and any measured gradient
+   norms. Never invent norms or claim that a positive gradient/update is skipped.
+7. LoRA rank, actual residual scale, dropout and adapted layers/modules; frozen
+   vision/base modules and precision/quantization. Alpha/r and scale naming vary.
+8. Objective, field/token weights and completion masking; activity/phase/subject
+   semantics and temporal input sampling (frames/resolution/time metadata).
+9. Fixed evaluation sources/rubric and metrics with denominators, including cue
+   precision/coverage, old-capability regressions, abstention/context/language;
+   keep reused validation distinct from sealed final test.
+10. Stopping/promotion criteria, resource/request budgets, checkpoint retention and
+    concrete falsifiable hypothesis. A saved checkpoint enables rollback; it does
+    not itself prevent forgetting. No automatic increase in updates or branches.
+
+After the run, report actual updates/exposure/time/memory and measured gradients,
+paired metrics and raw failure examples, regression analysis and promote/reject
+with exact lineage. Keep selected heuristic values distinct from proven optima.
+Use the cycle ledger and current handoff; avoid competing planning documents.
+
+At EVERY cycle start, inspect worktree/branch/remote, safely fetch the existing
+verified remote, and read the fetched AGENTS.md, this protocol and latest handoff.
+If remote instructions changed, reconcile them while preserving dirty work; never
+reset or blindly pull over changes. Record the inspected commit. Before finishing,
+commit and push scoped code/tests/compact evidence/instructions, exclude secrets,
+raw media and weights, and verify remote commit identity. Git history is durable
+cycle history. New user instructions override older contradictory notes.
+
+Historical baseline clarification: original step152 used 38 video windows × two
+coach/pressure tasks =76 rows, batch1/no accumulation, two epochs =152 updates,
+clean pretrained base, rank8/actual scale2, frozen base/vision, Adam constant1e-4,
+betas(.9,.999),eps1e-8,bias_correction=False,no gradient clipping, standard
+completion-only loss. The expanded continuation used44new+42replay=86rows but kept
+152 updates as a matched budget (86+66 rows,66 twice/20 once), not two full epochs.
+Replay21windows retained11families with at most2windows/family but omitted both
+older holds. Source balance was a heuristic, not behavior-coverage assurance.
+Activity weight1→4 and LR1e-4→2e-5 were separate controlled branches, both rejected;
+never imply the two changes were combined. See the committed run ledgers.

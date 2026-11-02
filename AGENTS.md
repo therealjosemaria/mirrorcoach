@@ -207,3 +207,15 @@ preprocessing/seeds/environment, paired metrics with denominators, decision and
 next hypothesis. Never commit credentials, raw private media, full transcript
 caches, model weights, optimizer tensors or bulky derivatives. Git history is the
 cycle history; docs/MAC_HANDOFF.md is the latest resumable state.
+
+
+## Mandatory pre-run numbers and cycle synchronization
+
+Read the versioned numeric reporting protocol in `docs/TRAINING_PROTOCOL.md`
+(Mandatory numeric run reporting,2November2026). Before ANY new weight update,
+send6–10 previous→proposed settings with concise reasons and heuristic/evidence
+status to the user or parent for presentation. Do not silently launch after a
+checkpoint. At cycle start safely fetch/read current remote AGENTS/protocol/handoff
+without overwriting dirty work; at cycle end commit/push compact results and verify
+remote SHA. Record actual sampler/exposure, gradient clipping/norm availability,
+and paired preservation/grounding metrics. Data repair may proceed independently.
