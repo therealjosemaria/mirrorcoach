@@ -1,0 +1,35 @@
+{
+  "models": [
+    "step152",
+    "Astep255"
+  ],
+  "cases": 8,
+  "publisher_families": 3,
+  "perception_calls": 16,
+  "selection_calls": 48,
+  "rendering_calls": 8,
+  "max_new_calls": 72,
+  "rotated_cases": [
+    "validation-74-78",
+    "validation-176-180",
+    "xsjkOnpLuFg-3-7",
+    "MtCmspiA6Pc-2-6"
+  ],
+  "orders": [
+    "canonical",
+    "reverse"
+  ],
+  "training_updates": 0,
+  "perception": "NeutralvisibleprimitiveswithframeIDs,no advice;referenceisassistantvisualQA,not3Dgroundtruth",
+  "selection": "Nativevideo versusprivilegedneutralreferenceobservations;inventoryoptionorderreversedonfourcontrastcases;do notputallowedIDs/referenceprimitivesinmodelprompt",
+  "rendering": "GivenfixedID+Englishmeaning/slotsonly,freerenderEN/ES;ESbankiswithheldfrommodelanddeterministiclookupissoftwarebaseline",
+  "limits": [
+    "TwoSchoollow-posepartial-motionwindowsambiguous;excludedfromprimarysingle-IDaccuracy,describedseparately",
+    "No per-windowcueoractivitylabelsintheprompts;oracleobservationsareprivilegeddiagnosticnotdeployable",
+    "Nativevideoencoderfuseseightframesintofourtemporalpairs;evidenceIDsarecoarsecitationnotverifiedattentionlocalization",
+    "Positivegeneralinstructiondoesnotrequirefault;choosingcueisnotfaultdiagnosis",
+    "No sealedfinalornewsourceprocessing;sameexistingcached8frames",
+    "No optimizerupdate,teacherrequest,localteachercomparisonorpaidcompute"
+  ],
+  "decision": "Ifperceptionpoor\u2192groundingbottleneck;iforacleimprovescueIDs\u2192perception/context;ifIDsappropriatebutfreeESaddsbody/side/action\u2192renderingbottleneck.Constrainedlookupmaypreventlanguagehallucinationbutisnotlearnedmodelimprovement."
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "C0",
+    "meaning": "No specific applicable technique instruction is established for this intent and interval.",
+    "phase": "any;none applicable",
+    "context": "usewhenassessmentonly,visibilityinadequate,or nocueapplicable",
+    "en": null,
+    "es": null
+  },
+  {
+    "id": "C1",
+    "meaning": "Bend the hips and knees as you lower.",
+    "phase": "visible lowering in the selected ordinary bodyweight episode",
+    "context": "constructivegeneralinstruction;not a claim of an observed fault;not a request to lower further in a stationary pose",
+    "en": "Bend at the hips and knees as you lower.",
+    "es": "Flexiona las caderas y las rodillas mientras bajas.",
+    "source": "AjS8ibRzTiU",
+    "source_time": [
+      25.14,
+      36.66
+    ],
+    "support": "we'll bend our knees and lower ourselves down",
+    "body_parts": [
+      "hips",
+      "knees"
+    ],
+    "action": "bend_while_lowering",
+    "side": null,
+    "degree": null
+  },
+  {
+    "id": "C2",
+    "meaning": "For this setup, choose a comfortable foot stance.",
+    "phase": "setup",
+    "context": "onlywhen setup instruction explicitly requested;allow individual stancevariation",
+    "en": "For this setup, choose a comfortable foot stance.",
+    "es": "Para esta preparaci\u00f3n, elige una separaci\u00f3n c\u00f3moda de los pies.",
+    "source": "ckvHymGK3s0",
+    "source_time": [
+      17.24,
+      23.16
+    ],
+    "support": "everybody's got a little bit of a different squat stance.",
+    "body_parts": [
+      "feet"
+    ],
+    "action": "choose_comfortable_stance",
+    "side": null,
+    "degree": null
+  },
+  {
+    "id": "C3",
+    "meaning": "Keep the brief pause for the selected paused-squat drill.",
+    "phase": "low stationary position",
+    "context": "onlywhen a paused-squat drill is selected,not a default command to stay low",
+    "en": "Keep the brief pause for the selected paused-squat drill.",
+    "es": "Mant\u00e9n la pausa breve en la variante de sentadilla con pausa seleccionada.",
+    "source": "Ul2idJKmpAc",
+    "source_time": [
+      34.239,
+      38.719
+    ],
+    "support": "hold the position for a second",
+    "body_parts": [],
+    "action": "maintain_selected_pause",
+    "side": null,
+    "degree": "brief"
+  },
+  {
+    "id": "C4",
+    "meaning": "After the selected pause, return to the starting position.",
+    "phase": "ascent after selected pause",
+    "context": "onlywhen the selected paused drill calls for return to its starting position",
+    "en": "After the selected pause, return to the starting position.",
+    "es": "Despu\u00e9s de la pausa indicada, vuelve a la posici\u00f3n inicial.",
+    "source": "Ul2idJKmpAc",
+    "source_time": [
+      36.48,
+      43.44
+    ],
+    "support": "exhale and push back to the starting position",
+    "body_parts": [],
+    "action": "return_after_pause",
+    "side": null,
+    "degree": null
+  }
+]

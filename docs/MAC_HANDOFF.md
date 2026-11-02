@@ -5,6 +5,21 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
+
+Frozen bottleneck diagnostic completed:80generations,zero weight updates,127.47s,
+peak2.701GB. Eight exposed windows/three publisher families,two ambiguous low-pose
+windows excluded from six-window cue-ID audit. Canonical video selection1522/6,
+A3/6;privileged text3/6 each but advises all contexts. Inventory reversal changes
+video3/4 and text4/4 choices for both. Removing concrete C0 schema example fixes
+one active choice but introduces standing advice. Neutral primitive schema valid
+4/8 and3/8;both miss knee+hip change on4clear active intervals in this novel task.
+Fixed meaning renderingEN4/4,ES3/4 each;C1 mixes English Bend into Spanish.
+No isolated perception or optimizer cause proven;prompt/schema/applicability and
+language errors coexist. No promotion or production lookup adoption. See
+bottleneck-probe/RESULTS.md and raw outputs. Both processes finished. Next remains
+Pi-prepared B,not a prompt sweep. Pi SSH reauth pending;worker owns university
+consent retry. No admitted Bpacket/weights yet;18transcripts are not training rows.
+
 Frozen sharedtaxonomy probe completed,16newgenerations/zero weights:4reused
 Schoolwindows×2languages,152vsA. Aheld-demo unwantedcues4/4→0butactiveusable
 coverage2/4→1/4,movingrecognition4/4→1/4;152losesallactivecues. REJECTprompt-only

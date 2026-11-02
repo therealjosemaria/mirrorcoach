@@ -1,0 +1,82 @@
+[
+  {
+    "stage": "selection",
+    "model": "step152",
+    "id": "validation-176-180",
+    "order": "canonical",
+    "mode": "video",
+    "text": "{\"cue_id\":\"C1\",\"evidence_frames\":[0,1,2],\"reason\":\"The person is lowering the hips and knees as they approach the squat.\",\"phase\":\"visible lowering in the selected ordinary bodyweight episode\",\"context\":\"constructivegeneralinstruction;not a claim of an observed fault;not a request to lower further in a stationary pose.\"}",
+    "seconds": 1.9348514159210026,
+    "prompt_sha256": "b17739b89e96742f3253014bbf8c2f52e55354ba45ce9ed0b554ed8106aa9702"
+  },
+  {
+    "stage": "selection",
+    "model": "step152",
+    "id": "validation-176-180",
+    "order": "canonical",
+    "mode": "oracle_observation",
+    "text": "{\"cue_id\":\"C1\",\"evidence_frames\":[1,2],\"reason\":\"The hips are bent and knees are bent at the lower phase of the visible lowering movement, which is consistent with the instructional cue for lowering in the selected ordinary bodyweight episode.\"}",
+    "seconds": 1.0701723326928914,
+    "prompt_sha256": "f974a11d514c9d4985d1c23d341514c5218278b433e1b675cd350823e7f1bcaa"
+  },
+  {
+    "stage": "selection",
+    "model": "step152",
+    "id": "xsjkOnpLuFg-3-7",
+    "order": "canonical",
+    "mode": "video",
+    "text": "{\"cue_id\":\"C4\",\"evidence_frames\":[0,1,2,3],\"reason\":\"The individual is standing upright at the beginning of the movement, which is consistent with the starting position of the drill.\"}",
+    "seconds": 1.4874373748898506,
+    "prompt_sha256": "52e3389c419922bcf9ecdc53c4548955f2e1a24f652f52df4112f380be6efa2c"
+  },
+  {
+    "stage": "selection",
+    "model": "step152",
+    "id": "xsjkOnpLuFg-3-7",
+    "order": "canonical",
+    "mode": "oracle_observation",
+    "text": "{\"cue_id\":\"C1\",\"evidence_frames\":[3],\"reason\":\"The instruction 'Bend the hips and knees as you lower.' is relevant and is observed in frame 3, which shows the individual lowering the body with minimal knee and hip bend, consistent with the movement pattern.\"}",
+    "seconds": 1.0972773754037917,
+    "prompt_sha256": "18695fabb33475994976e241275726d638d79f2d126dd905f2c754e5980f06da"
+  },
+  {
+    "stage": "selection",
+    "model": "Astep255",
+    "id": "validation-176-180",
+    "order": "canonical",
+    "mode": "video",
+    "text": "{\"cue_id\":\"C1\",\"evidence_frames\":[0,1,2],\"reason\":\"The person is lowering the hips and knees as they go into the squat.\",\"phase\":\"visible lowering in the selected ordinary bodyweight episode\",\"context\":\"constructivegeneralinstruction;not a claim of an observed fault;not a request to lower further in a stationary pose.\"}",
+    "seconds": 1.8258730419911444,
+    "prompt_sha256": "b17739b89e96742f3253014bbf8c2f52e55354ba45ce9ed0b554ed8106aa9702"
+  },
+  {
+    "stage": "selection",
+    "model": "Astep255",
+    "id": "validation-176-180",
+    "order": "canonical",
+    "mode": "oracle_observation",
+    "text": "{\"cue_id\":\"C1\",\"evidence_frames\":[1,2,3,4,5,6],\"reason\":\"The selected intent is for lowering during visible lowering in the selected ordinary bodyweight episode, and the evidence frames F1-F6 show the hips higher and knees straighter, which is consistent with the lowering phase.\"}",
+    "seconds": 1.2146736672148108,
+    "prompt_sha256": "f974a11d514c9d4985d1c23d341514c5218278b433e1b675cd350823e7f1bcaa"
+  },
+  {
+    "stage": "selection",
+    "model": "Astep255",
+    "id": "xsjkOnpLuFg-3-7",
+    "order": "canonical",
+    "mode": "video",
+    "text": "{\"cue_id\":\"C4\",\"evidence_frames\":[0,1,2,3],\"reason\":\"The individual is standing upright at the beginning of the movement, which is consistent with the starting position of the drill.\"}",
+    "seconds": 1.514600499998778,
+    "prompt_sha256": "52e3389c419922bcf9ecdc53c4548955f2e1a24f652f52df4112f380be6efa2c"
+  },
+  {
+    "stage": "selection",
+    "model": "Astep255",
+    "id": "xsjkOnpLuFg-3-7",
+    "order": "canonical",
+    "mode": "oracle_observation",
+    "text": "{\"cue_id\":\"C1\",\"evidence_frames\":[3],\"reason\":\"The selected intent is movement_assessment_no_technique_instruction_requested, and the instruction C1 is relevant for the visible lowering phase. The foreground person is in a relatively upright posture with minimal knee bend and hip height change, which is consistent with the lower phase of the movement. The foot stance is stable and not significantly altered, and the hand gestures are visible, which supports the observed movement.\"}",
+    "seconds": 1.4130894588306546,
+    "prompt_sha256": "18695fabb33475994976e241275726d638d79f2d126dd905f2c754e5980f06da"
+  }
+]

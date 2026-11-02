@@ -1,0 +1,265 @@
+{
+  "scope": {
+    "windows": 8,
+    "publisher_families": 3,
+    "primary_single_id_windows": 6,
+    "ambiguous_legacy_windows_excluded": 2,
+    "new_generations": 80,
+    "training_updates": 0,
+    "heldout_final_used": false
+  },
+  "models": {
+    "step152": {
+      "perception_json_objects": {
+        "correct": 4,
+        "total": 8
+      },
+      "clear_active_knee_and_hip_true_literal": {
+        "correct": 0,
+        "total": 4,
+        "note": "Literal fields only,not schema validity; four predeclared visually clear active intervals."
+      },
+      "video_canonical_eligible": {
+        "correct": 2,
+        "total": 6,
+        "valid_json": 5,
+        "predictions": {
+          "validation-176-180": "C0",
+          "validation-186-190": "C0",
+          "xsjkOnpLuFg-3-7": "C0",
+          "xsjkOnpLuFg-28-32": "invalid_json",
+          "MtCmspiA6Pc-2-6": "C0",
+          "MtCmspiA6Pc-8-12": "C0"
+        }
+      },
+      "video_order_stability": {
+        "same": 1,
+        "total": 4,
+        "pairs": [
+          {
+            "id": "validation-74-78",
+            "canonical": "C0",
+            "reverse": "C4"
+          },
+          {
+            "id": "validation-176-180",
+            "canonical": "C0",
+            "reverse": "C4"
+          },
+          {
+            "id": "xsjkOnpLuFg-3-7",
+            "canonical": "C0",
+            "reverse": "C0"
+          },
+          {
+            "id": "MtCmspiA6Pc-2-6",
+            "canonical": "C0",
+            "reverse": "C4"
+          }
+        ]
+      },
+      "oracle_observation_canonical_eligible": {
+        "correct": 3,
+        "total": 6,
+        "valid_json": 6,
+        "predictions": {
+          "validation-176-180": "C1",
+          "validation-186-190": "C1",
+          "xsjkOnpLuFg-3-7": "C1",
+          "xsjkOnpLuFg-28-32": "C1",
+          "MtCmspiA6Pc-2-6": "C1",
+          "MtCmspiA6Pc-8-12": "C1"
+        }
+      },
+      "oracle_observation_order_stability": {
+        "same": 0,
+        "total": 4,
+        "pairs": [
+          {
+            "id": "validation-74-78",
+            "canonical": "C1",
+            "reverse": "C4"
+          },
+          {
+            "id": "validation-176-180",
+            "canonical": "C1",
+            "reverse": "C4"
+          },
+          {
+            "id": "xsjkOnpLuFg-3-7",
+            "canonical": "C1",
+            "reverse": "C4"
+          },
+          {
+            "id": "MtCmspiA6Pc-2-6",
+            "canonical": "C1",
+            "reverse": "C4"
+          }
+        ]
+      },
+      "fixed_meaning_rendering": {
+        "english_faithful": 4,
+        "spanish_faithful": 3,
+        "total": 4,
+        "manual_slot_audit": true,
+        "failure": "C1 Spanish begins English verb Bend;no invented unilateral side in these four fixed meanings. Does not establish all Spanish coaching correct."
+      }
+    },
+    "Astep255": {
+      "perception_json_objects": {
+        "correct": 3,
+        "total": 8
+      },
+      "clear_active_knee_and_hip_true_literal": {
+        "correct": 0,
+        "total": 4,
+        "note": "Literal fields only,not schema validity; four predeclared visually clear active intervals."
+      },
+      "video_canonical_eligible": {
+        "correct": 3,
+        "total": 6,
+        "valid_json": 6,
+        "predictions": {
+          "validation-176-180": "C0",
+          "validation-186-190": "C0",
+          "xsjkOnpLuFg-3-7": "C0",
+          "xsjkOnpLuFg-28-32": "C0",
+          "MtCmspiA6Pc-2-6": "C0",
+          "MtCmspiA6Pc-8-12": "C0"
+        }
+      },
+      "video_order_stability": {
+        "same": 1,
+        "total": 4,
+        "pairs": [
+          {
+            "id": "validation-74-78",
+            "canonical": "C0",
+            "reverse": "C4"
+          },
+          {
+            "id": "validation-176-180",
+            "canonical": "C0",
+            "reverse": "C4"
+          },
+          {
+            "id": "xsjkOnpLuFg-3-7",
+            "canonical": "C0",
+            "reverse": "C0"
+          },
+          {
+            "id": "MtCmspiA6Pc-2-6",
+            "canonical": "C0",
+            "reverse": "C4"
+          }
+        ]
+      },
+      "oracle_observation_canonical_eligible": {
+        "correct": 3,
+        "total": 6,
+        "valid_json": 6,
+        "predictions": {
+          "validation-176-180": "C1",
+          "validation-186-190": "C1",
+          "xsjkOnpLuFg-3-7": "C1",
+          "xsjkOnpLuFg-28-32": "C1",
+          "MtCmspiA6Pc-2-6": "C1",
+          "MtCmspiA6Pc-8-12": "C1"
+        }
+      },
+      "oracle_observation_order_stability": {
+        "same": 0,
+        "total": 4,
+        "pairs": [
+          {
+            "id": "validation-74-78",
+            "canonical": "C1",
+            "reverse": "C4"
+          },
+          {
+            "id": "validation-176-180",
+            "canonical": "C1",
+            "reverse": "C4"
+          },
+          {
+            "id": "xsjkOnpLuFg-3-7",
+            "canonical": "C1",
+            "reverse": "C4"
+          },
+          {
+            "id": "MtCmspiA6Pc-2-6",
+            "canonical": "C1",
+            "reverse": "C4"
+          }
+        ]
+      },
+      "fixed_meaning_rendering": {
+        "english_faithful": 4,
+        "spanish_faithful": 3,
+        "total": 4,
+        "manual_slot_audit": true,
+        "failure": "C1 Spanish begins English verb Bend;no invented unilateral side in these four fixed meanings. Does not establish all Spanish coaching correct."
+      }
+    }
+  },
+  "format_control": {
+    "calls": 8,
+    "changed_factor": "Remove concrete C0/reason schema example only. All other intent/options/inputs/decoding unchanged.",
+    "results": [
+      {
+        "model": "step152",
+        "id": "validation-176-180",
+        "mode": "video",
+        "text": "{\"cue_id\":\"C1\",\"evidence_frames\":[0,1,2],\"reason\":\"The person is lowering the hips and knees as they approach the squat.\",\"phase\":\"visible lowering in the selected ordinary bodyweight episode\",\"context\":\"constructivegeneralinstruction;not a claim of an observed fault;not a request to lower further in a stationary pose.\"}"
+      },
+      {
+        "model": "step152",
+        "id": "validation-176-180",
+        "mode": "oracle_observation",
+        "text": "{\"cue_id\":\"C1\",\"evidence_frames\":[1,2],\"reason\":\"The hips are bent and knees are bent at the lower phase of the visible lowering movement, which is consistent with the instructional cue for lowering in the selected ordinary bodyweight episode.\"}"
+      },
+      {
+        "model": "step152",
+        "id": "xsjkOnpLuFg-3-7",
+        "mode": "video",
+        "text": "{\"cue_id\":\"C4\",\"evidence_frames\":[0,1,2,3],\"reason\":\"The individual is standing upright at the beginning of the movement, which is consistent with the starting position of the drill.\"}"
+      },
+      {
+        "model": "step152",
+        "id": "xsjkOnpLuFg-3-7",
+        "mode": "oracle_observation",
+        "text": "{\"cue_id\":\"C1\",\"evidence_frames\":[3],\"reason\":\"The instruction 'Bend the hips and knees as you lower.' is relevant and is observed in frame 3, which shows the individual lowering the body with minimal knee and hip bend, consistent with the movement pattern.\"}"
+      },
+      {
+        "model": "Astep255",
+        "id": "validation-176-180",
+        "mode": "video",
+        "text": "{\"cue_id\":\"C1\",\"evidence_frames\":[0,1,2],\"reason\":\"The person is lowering the hips and knees as they go into the squat.\",\"phase\":\"visible lowering in the selected ordinary bodyweight episode\",\"context\":\"constructivegeneralinstruction;not a claim of an observed fault;not a request to lower further in a stationary pose.\"}"
+      },
+      {
+        "model": "Astep255",
+        "id": "validation-176-180",
+        "mode": "oracle_observation",
+        "text": "{\"cue_id\":\"C1\",\"evidence_frames\":[1,2,3,4,5,6],\"reason\":\"The selected intent is for lowering during visible lowering in the selected ordinary bodyweight episode, and the evidence frames F1-F6 show the hips higher and knees straighter, which is consistent with the lowering phase.\"}"
+      },
+      {
+        "model": "Astep255",
+        "id": "xsjkOnpLuFg-3-7",
+        "mode": "video",
+        "text": "{\"cue_id\":\"C4\",\"evidence_frames\":[0,1,2,3],\"reason\":\"The individual is standing upright at the beginning of the movement, which is consistent with the starting position of the drill.\"}"
+      },
+      {
+        "model": "Astep255",
+        "id": "xsjkOnpLuFg-3-7",
+        "mode": "oracle_observation",
+        "text": "{\"cue_id\":\"C1\",\"evidence_frames\":[3],\"reason\":\"The selected intent is movement_assessment_no_technique_instruction_requested, and the instruction C1 is relevant for the visible lowering phase. The foreground person is in a relatively upright posture with minimal knee bend and hip height change, which is consistent with the lower phase of the movement. The foot stance is stable and not significantly altered, and the hand gestures are visible, which supports the observed movement.\"}"
+      }
+    ]
+  },
+  "limitations": [
+    "New output schemas were not trained;failure mixes task/schema instruction following with visual interpretation.",
+    "Strong option-order/schema sensitivity prevents attributing default C0 purely to missing visual perception.",
+    "Oracle observations improve active choice but provoke cues in no-coaching/faded contexts;not a deployable perception substitute.",
+    "Reference primitives are assistant-inspected development evidence,not independent anatomical ground truth."
+  ]
+}
