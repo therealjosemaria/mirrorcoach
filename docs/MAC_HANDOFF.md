@@ -6,6 +6,20 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
 
+FootfallbackCOMPLETEDandREJECTED:112updates152→264(8exposures),preservationstop.
+Oldactivity6/8→4/8;correct-standing+nocus2/2→1/2(cueabstentionitselfstill2/2).
+Provisionalnewvalidation3/7→5/7,notrequired7/7norfullsemanticfidelity;Runnaangle
+responseinvalid/repetitive,Navy/UCLAwidthsubstitutionsandtoe-spreadadditions.
+Swapfootconcept1/2→2/2butdoesnotprovefootdetailunderstanding;head-onlytraining
+viewstillgetsfootstanceclaim. Optimizer178.94s,total376.55s,peak5.172GB. Restore/
+reload/base/152checks passed. No activeprocess;NO checkpointpromoted,best152kept.
+Seefoot-position-v1/RESULTS.md andrawscores/semanticcautions. Noextraautomaticrun.
+Newpipelinehandoffbuilders,framepackager,H264/FLACMatroskasectionengineandstrict
+cache receiver committedwithcycle.16focusedtestsand320fulltests+4subtestspass;
+engineeringtestsarenotcoachingaccuracy. Nextworkshouldaddresssource/visual
+conditioning+retention,ratherthananotherbodypart orblindepoch/LRsweep.
+
+
 Backv1COMPLETEDandREJECTED:36updates152→188,predeclaredoldactivity6/8→4/8stop
 (two pausedbodyweightwindows). Cuecoverage0/3→2/3,butcompletevalidation2/5→3/5;
 standing2/2preserved;swapcomplete2/4unchanged. Actualbackwordingacquisitionpartial,

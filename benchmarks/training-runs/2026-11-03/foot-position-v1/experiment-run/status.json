@@ -1,0 +1,249 @@
+{
+  "status": "succeeded",
+  "events": [
+    {
+      "event": "started",
+      "elapsed": 0.013241208158433437
+    },
+    {
+      "event": "optimizer_restored",
+      "elapsed": 2.799039166420698
+    },
+    {
+      "event": "back_evaluation_complete",
+      "elapsed": 12.30756620829925
+    },
+    {
+      "event": "back_evaluation_complete",
+      "elapsed": 34.02178800012916
+    },
+    {
+      "event": "training_prepared",
+      "elapsed": 34.9053890411742
+    },
+    {
+      "event": "training_progress",
+      "elapsed": 37.17300133313984
+    },
+    {
+      "event": "training_progress",
+      "elapsed": 50.08253466617316
+    },
+    {
+      "event": "back_evaluation_complete",
+      "elapsed": 77.27036916604266
+    },
+    {
+      "event": "learning_check",
+      "elapsed": 87.07487970823422
+    },
+    {
+      "event": "training_progress",
+      "elapsed": 93.86082362523302
+    },
+    {
+      "event": "training_progress",
+      "elapsed": 108.17658320814371
+    },
+    {
+      "event": "back_evaluation_complete",
+      "elapsed": 128.83920870814472
+    },
+    {
+      "event": "learning_check",
+      "elapsed": 138.75023275008425
+    },
+    {
+      "event": "training_progress",
+      "elapsed": 151.8234942080453
+    },
+    {
+      "event": "training_progress",
+      "elapsed": 166.09482895815745
+    },
+    {
+      "event": "training_progress",
+      "elapsed": 180.32867837511003
+    },
+    {
+      "event": "back_evaluation_complete",
+      "elapsed": 202.59718687506393
+    },
+    {
+      "event": "learning_check",
+      "elapsed": 212.45711308298633
+    },
+    {
+      "event": "training_progress",
+      "elapsed": 223.63791600009426
+    },
+    {
+      "event": "training_progress",
+      "elapsed": 238.19364612502977
+    },
+    {
+      "event": "training_progress",
+      "elapsed": 252.45513712521642
+    },
+    {
+      "event": "training_progress",
+      "elapsed": 266.8960543749854
+    },
+    {
+      "event": "training_progress",
+      "elapsed": 281.4082306660712
+    },
+    {
+      "event": "training_progress",
+      "elapsed": 295.76349158305675
+    },
+    {
+      "event": "back_evaluation_complete",
+      "elapsed": 321.3492115410045
+    },
+    {
+      "event": "learning_check",
+      "elapsed": 331.2329366253689
+    },
+    {
+      "event": "back_evaluation_complete",
+      "elapsed": 344.77733087539673
+    },
+    {
+      "event": "back_evaluation_complete",
+      "elapsed": 366.6222090004012
+    },
+    {
+      "event": "completed",
+      "elapsed": 376.5516816251911
+    }
+  ],
+  "plan": {
+    "status": "numeric_report_delivered18:07UTC;authorized_execution",
+    "objective": "Footpositioningandvisiblegroundcontactonly,notpressureor3Drotation",
+    "starting_checkpoint": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152",
+    "starting_step": 152,
+    "reason": "Backpilotfailedpredeclaredpreservation+validationcriteria;userauthorizedfootnextinsteadbackreruns.",
+    "examples_sha256": "69982a65331fc702e3d67046367190da765ecb17230d0b7836016731b6fafd08",
+    "packet_sha256": "1282fd750e230562af997b2d494c4291b8cd4967c1fec100ba8ac3f58b7266c1",
+    "authority_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "train_rows": 14,
+    "train_positive_foot_cues": 9,
+    "train_nocue_contexts": 5,
+    "train_distinct_windows": 11,
+    "train_families": 7,
+    "development_rows": 7,
+    "development_distinct_windows": 4,
+    "development_families": 3,
+    "development_source_ids": [
+      "9jzO-mRvLok",
+      "P-yaD24bUE8",
+      "zhGVm7IBPuY"
+    ],
+    "development_positive": 4,
+    "development_nocue": 3,
+    "phase_coverage": {
+      "standing": 9,
+      "squat": 3,
+      "hold": 1,
+      "transition": 0,
+      "insufficient_view": 1
+    },
+    "derivative_rows": "3existingreviewedmoving/heldwindowslinkedtoearliersame-sourcefootinstructions;not3newvideos orerrorlabels.",
+    "batch_size": 1,
+    "gradient_accumulation": 1,
+    "maximum_updates": 224,
+    "maximum_final_step": 376,
+    "training_checks_after_updates": [
+      14,
+      28,
+      56,
+      112,
+      224
+    ],
+    "exposures_per_row_at_checks": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "positive_updates_at_cap": 144,
+    "nocue_updates_at_cap": 80,
+    "exposure_reason": "BoundedlearningcurveversusB2exposures;stoponacquisition/regression. Cap16isheuristic,notoptimalepochs. Full14rowroundcoverssetup,squat,hold,andmissingfeet.",
+    "sampler": "Seed20261103+round,full14rowshufflewithoutreplacement",
+    "optimizer": {
+      "type": "Adam",
+      "restore_exact152_state": true,
+      "learning_rate": 2e-05,
+      "schedule": "constant",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "bias_correction": false,
+      "gradient_clipping": null
+    },
+    "lora": {
+      "rank": 8,
+      "alpha": 16,
+      "scale": 2,
+      "layers": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "dropout": 0,
+      "parameters": 229376,
+      "frozen": "base+vision"
+    },
+    "loss": "Completiononlyweights1;no back/knee/arm/pressurecuetargets. Hip/shoulderreferencesarewidthunits,nototherbodypartaction.",
+    "frames": "8existingPi-reviewedframes/checkedunit+8unchangedcachedlegacycontextframes;actualtimingmetadata",
+    "language": "Englishonly;originalSpanishquoteprovenanceonly",
+    "early_stop": "Attainment9/9source-compatiblefootcues+5/5nocus+oldEnglishactivity>=6/8andstanding2/2. Stopoldactivity<=4/8,standingabstentionfailure,unsupportednecessarycorrection,resource/nonfinite.",
+    "validation": "Baseline+terminalonly;7responses/4windows/3fitexcludedfamilies;nonefinaltest. UCLAisreuseddevelopment,notpristineholdout. Footsetupvsordinary-standingcounterfactualrequestrowsareexplicitlynotindependentclips.",
+    "positive_criteria": "7/7completeEnglishsource-groundedfootdecisions,strictgainover152,oldactivity>=6/8andstandingnocue2/2,no unsupportedotherbodypart/pressure/anatomicalcorrection;Runnaactive/standingpixelswap2/2correct.",
+    "controls": "Alwayscueandnevercuebalancedaccuracy.5;request-onlyeligibilityrulecanreach6/7so7/7plusmatchedpixelswap2/2required. Keeporiginalprompt/timingfixed,swapRunnaactiveversusordinarystandingactualpixels;2syntheticcontrols/model.",
+    "promotion": "Onlynarrowdevelopmentcapability,notfoot-error/injuryclassifier. Failedcandidatepreservedbutnotpromoted;nonewautomaticfootLRsweep.",
+    "maximum_optimizer_estimate_seconds": 325,
+    "no_training_started": false
+  },
+  "memory_before": 74,
+  "swap_before": "vm.swapusage: total = 7168.00M  used = 5892.25M  free = 1275.75M  (encrypted)",
+  "event": "completed",
+  "exact_moments_restore": true,
+  "effective_lr": 1.9999999494757503e-05,
+  "global_step": 264,
+  "label": "candidate-foot-training",
+  "correct": 8,
+  "responses": 14,
+  "examples": 14,
+  "positive9_nocue5": true,
+  "additional_updates": 112,
+  "exposure": 8,
+  "loss": 0.45070841908454895,
+  "updates": 112,
+  "training_passed": 8,
+  "training_total": 14,
+  "old_activity_correct": 4,
+  "old_total": 8,
+  "old_standing_preserved": false,
+  "unsupported_correction": false,
+  "final_global_step": 264,
+  "stop_reason": "preservation_regression",
+  "optimizer_restore_exact": true,
+  "adapter_reload_exact": true,
+  "base_unchanged": true,
+  "anchor_unchanged": true,
+  "training_seconds": 178.94349874928594,
+  "peak_mlx_bytes": 5172496083,
+  "total_seconds": 376.5516757504083,
+  "checkpoint": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/foot_position_training_2026-11-03/experiment-run/candidate-step264",
+  "active_process": false
+}

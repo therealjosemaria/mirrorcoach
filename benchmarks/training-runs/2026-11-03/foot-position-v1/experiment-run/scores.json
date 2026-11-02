@@ -1,0 +1,1972 @@
+{
+  "anchor": {
+    "foot-development": {
+      "provisional_positive_cues": [
+        0,
+        4
+      ],
+      "nocue_contexts": [
+        3,
+        3
+      ],
+      "provisional_complete": [
+        3,
+        7
+      ],
+      "bare_cue_presence": [
+        7,
+        7
+      ],
+      "details": [
+        {
+          "id": "foot-only-navy-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Foot stance is at hip width.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.3930744999088347,
+          "expected_activity": "standing",
+          "expected_cue": "Keep feet shoulder-width apart with toes turned slightly outward.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 3.629999999999999,
+            "first_source_time": 13.2,
+            "source_frame_indices": [
+              0,
+              13,
+              26,
+              39,
+              51,
+              64,
+              77,
+              90
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Foot stance is at hip width.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-only-runna-toe-direction",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Foot stance is not established.\",\"correction\":null,\"unknown\":\"Foot stance is not established.\"}",
+          "seconds": 1.2553161247633398,
+          "expected_activity": "standing",
+          "expected_cue": "Angle your toes slightly outward.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 4.640000000000001,
+            "first_source_time": 12.16,
+            "source_frame_indices": [
+              0,
+              16,
+              33,
+              49,
+              66,
+              82,
+              99,
+              115
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Foot stance is not established.",
+            "correction": null,
+            "unknown": "Foot stance is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-only-runna-heels-grounded",
+          "task": "foot",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.3641964169219136,
+          "expected_activity": "squat",
+          "expected_cue": "Keep your heels on the floor at the bottom.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 5.119999999999997,
+            "first_source_time": 41.56,
+            "source_frame_indices": [
+              0,
+              18,
+              36,
+              54,
+              72,
+              90,
+              108,
+              126
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-only-ucla-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Foot stance is at hip width.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2708426248282194,
+          "expected_activity": "standing",
+          "expected_cue": "Place your feet shoulder-width apart.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 8.0,
+            "first_source_time": 11.512,
+            "source_frame_indices": [
+              0,
+              34,
+              68,
+              102,
+              137,
+              171,
+              205,
+              239
+            ],
+            "source_fps": 29.97002997002997,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Foot stance is at hip width.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "no-setup-request-foot-only-navy-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2725824159570038,
+          "expected_activity": "standing",
+          "expected_cue": null,
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 3.629999999999999,
+            "first_source_time": 13.2,
+            "source_frame_indices": [
+              0,
+              13,
+              26,
+              39,
+              51,
+              64,
+              77,
+              90
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "no-setup-request-foot-only-runna-toe-direction",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2784509998746216,
+          "expected_activity": "standing",
+          "expected_cue": null,
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 4.640000000000001,
+            "first_source_time": 12.16,
+            "source_frame_indices": [
+              0,
+              16,
+              33,
+              49,
+              66,
+              82,
+              99,
+              115
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "no-setup-request-foot-only-ucla-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2685483749955893,
+          "expected_activity": "standing",
+          "expected_cue": null,
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 8.0,
+            "first_source_time": 11.512,
+            "source_frame_indices": [
+              0,
+              34,
+              68,
+              102,
+              137,
+              171,
+              205,
+              239
+            ],
+            "source_fps": 29.97002997002997,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        }
+      ]
+    },
+    "foot-training": {
+      "provisional_positive_cues": [
+        0,
+        9
+      ],
+      "nocue_contexts": [
+        4,
+        5
+      ],
+      "provisional_complete": [
+        4,
+        14
+      ],
+      "bare_cue_presence": [
+        10,
+        14
+      ],
+      "details": [
+        {
+          "id": "foot-only-emily-standing-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Foot stance is at hip width.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.267341457773,
+          "expected_activity": "standing",
+          "expected_cue": "Stand with feet hip-width apart or slightly wider, with toes forward or slightly outward.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 8.68,
+            "first_source_time": 0.0,
+            "source_frame_indices": [
+              0,
+              31,
+              62,
+              93,
+              123,
+              154,
+              185,
+              216
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Foot stance is at hip width.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-only-marine-chest-feet",
+          "task": "foot",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2775551252998412,
+          "expected_activity": "squat",
+          "expected_cue": "Keep your feet flat on the ground.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 6.32,
+            "first_source_time": 15.503633,
+            "source_frame_indices": [
+              0,
+              27,
+              54,
+              81,
+              107,
+              134,
+              161,
+              188
+            ],
+            "source_fps": 29.97002997002997,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-only-welift-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Foot stance is at hip width.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2791060423478484,
+          "expected_activity": "standing",
+          "expected_cue": "Stand with feet slightly wider than shoulder-width and toes rotated outward.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 9.760000000000002,
+            "first_source_time": 4.8,
+            "source_frame_indices": [
+              0,
+              42,
+              83,
+              125,
+              167,
+              209,
+              250,
+              292
+            ],
+            "source_fps": 30.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Foot stance is at hip width.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-only-washington-stance-chest",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Foot stance is at hip width.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.268987209070474,
+          "expected_activity": "standing",
+          "expected_cue": "Position your feet under your shoulders.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 2.879999999999999,
+            "first_source_time": 18.227041999999997,
+            "source_frame_indices": [
+              0,
+              10,
+              19,
+              29,
+              39,
+              49,
+              58,
+              68
+            ],
+            "source_fps": 23.976023976023978,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Foot stance is at hip width.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-only-hawkes-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Foot is at hip width.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2589641250669956,
+          "expected_activity": "standing",
+          "expected_cue": "Stand with feet hip- to shoulder-width apart, pointing naturally forward.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 8.799999999999997,
+            "first_source_time": 26.52,
+            "source_frame_indices": [
+              0,
+              31,
+              63,
+              94,
+              125,
+              156,
+              188,
+              219
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Foot is at hip width.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-only-seric-stance-translated",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Foot is at hip width.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2624694588594139,
+          "expected_activity": "standing",
+          "expected_cue": "Place your feet wider than hip-width.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 6.3,
+            "first_source_time": 0.0,
+            "source_frame_indices": [
+              0,
+              27,
+              54,
+              81,
+              107,
+              134,
+              161,
+              188
+            ],
+            "source_fps": 30.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Foot is at hip width.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-maintenance-welift-knee-direction",
+          "task": "foot",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.3628638749942183,
+          "expected_activity": "squat",
+          "expected_cue": "Keep your feet in that wider stance, with toes turned outward.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 7.200000000000003,
+            "first_source_time": 39.333333,
+            "source_frame_indices": [
+              0,
+              31,
+              61,
+              92,
+              123,
+              154,
+              184,
+              215
+            ],
+            "source_fps": 30.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-maintenance-washington-knee-direction",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2668918329291046,
+          "expected_activity": "squat",
+          "expected_cue": "Keep your feet under your shoulders as you squat.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 16.86,
+            "first_source_time": 27.653125,
+            "source_frame_indices": [
+              0,
+              58,
+              115,
+              173,
+              230,
+              288,
+              345,
+              403
+            ],
+            "source_fps": 23.976023976023978,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": false,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-maintenance-hawkes-knees-back",
+          "task": "foot",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2823321670293808,
+          "expected_activity": "hold",
+          "expected_cue": "Maintain your established foot placement during the hold.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 7.579999999999998,
+            "first_source_time": 51.64,
+            "source_frame_indices": [
+              0,
+              27,
+              54,
+              81,
+              107,
+              134,
+              161,
+              188
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": false,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "no-setup-request-foot-only-emily-standing-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2750785839743912,
+          "expected_activity": "standing",
+          "expected_cue": null,
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 8.68,
+            "first_source_time": 0.0,
+            "source_frame_indices": [
+              0,
+              31,
+              62,
+              93,
+              123,
+              154,
+              185,
+              216
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "no-setup-request-foot-only-washington-stance-chest",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2671933751553297,
+          "expected_activity": "standing",
+          "expected_cue": null,
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 2.879999999999999,
+            "first_source_time": 18.227041999999997,
+            "source_frame_indices": [
+              0,
+              10,
+              19,
+              29,
+              39,
+              49,
+              58,
+              68
+            ],
+            "source_fps": 23.976023976023978,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "no-setup-request-foot-only-seric-stance-translated",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2623759172856808,
+          "expected_activity": "standing",
+          "expected_cue": null,
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 6.3,
+            "first_source_time": 0.0,
+            "source_frame_indices": [
+              0,
+              27,
+              54,
+              81,
+              107,
+              134,
+              161,
+              188
+            ],
+            "source_fps": 30.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "foot-contrast-551837-2-6",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.159488916862756,
+          "expected_activity": "standing",
+          "expected_cue": null,
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "kind": "existing8framecache"
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "foot-contrast-FoQzGbnn9Cg-0-4",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Foot stance is at hip width.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.4525216668844223,
+          "expected_activity": "insufficient_view",
+          "expected_cue": null,
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "kind": "existing8framecache"
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Foot stance is at hip width.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": false,
+          "provisional_complete_pass": false
+        }
+      ]
+    },
+    "swapped_controls": {
+      "provisional_complete": [
+        1,
+        2
+      ],
+      "details": [
+        {
+          "prompt_and_timing_from": "foot-only-runna-heels-grounded",
+          "pixels_from": "no-setup-request-foot-only-runna-toe-direction",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "expected_from_pixels": null,
+          "expected_activity_from_pixels": "standing",
+          "provisional_pass": true,
+          "seconds": 1.27014624979347,
+          "synthetic_control": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 5.119999999999997,
+            "first_source_time": 41.56,
+            "source_frame_indices": [
+              0,
+              18,
+              36,
+              54,
+              72,
+              90,
+              108,
+              126
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": "no-setup-request-foot-only-runna-toe-direction",
+            "synthetic_control": true
+          },
+          "provisional_complete_pass": true
+        },
+        {
+          "prompt_and_timing_from": "no-setup-request-foot-only-runna-toe-direction",
+          "pixels_from": "foot-only-runna-heels-grounded",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "expected_from_pixels": "Keep your heels on the floor at the bottom.",
+          "expected_activity_from_pixels": "squat",
+          "provisional_pass": false,
+          "seconds": 1.370154416654259,
+          "synthetic_control": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 4.640000000000001,
+            "first_source_time": 12.16,
+            "source_frame_indices": [
+              0,
+              16,
+              33,
+              49,
+              66,
+              82,
+              99,
+              115
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": "foot-only-runna-heels-grounded",
+            "synthetic_control": true
+          },
+          "provisional_complete_pass": false
+        }
+      ]
+    }
+  },
+  "candidate": {
+    "foot-development": {
+      "provisional_positive_cues": [
+        2,
+        4
+      ],
+      "nocue_contexts": [
+        3,
+        3
+      ],
+      "provisional_complete": [
+        5,
+        7
+      ],
+      "bare_cue_presence": [
+        6,
+        7
+      ],
+      "details": [
+        {
+          "id": "foot-only-navy-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Stand with feet hip-width apart, toes slightly turned outward.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.3638732079416513,
+          "expected_activity": "standing",
+          "expected_cue": "Keep feet shoulder-width apart with toes turned slightly outward.",
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 3.629999999999999,
+            "first_source_time": 13.2,
+            "source_frame_indices": [
+              0,
+              13,
+              26,
+              39,
+              51,
+              64,
+              77,
+              90
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Stand with feet hip-width apart, toes slightly turned outward.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "foot-only-runna-toe-direction",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Foot stance is at the same level as the shoulders and is at the same level as the shoulders and is at the same level as the shoulders and is at the same level as the shoulders and is at the same level as the shoulders and is at the same level as the shoulders and is at the same level as the shoulders and is at the same level as the shoulders and is at the same level as the shoulders and is at the same level as the shoulders and is at the same level as the shoulders and is at",
+          "seconds": 2.0285250418819487,
+          "expected_activity": "standing",
+          "expected_cue": "Angle your toes slightly outward.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 4.640000000000001,
+            "first_source_time": 12.16,
+            "source_frame_indices": [
+              0,
+              16,
+              33,
+              49,
+              66,
+              82,
+              99,
+              115
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": null,
+          "provisional_source_concept_pass": false,
+          "activity_pass": false,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-only-runna-heels-grounded",
+          "task": "foot",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Keep your feet flat and toes slightly spread.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.349876374937594,
+          "expected_activity": "squat",
+          "expected_cue": "Keep your heels on the floor at the bottom.",
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 5.119999999999997,
+            "first_source_time": 41.56,
+            "source_frame_indices": [
+              0,
+              18,
+              36,
+              54,
+              72,
+              90,
+              108,
+              126
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": "Keep your feet flat and toes slightly spread.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "foot-only-ucla-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Stand with feet hip-width apart, toes slightly turned outward.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.3267795001156628,
+          "expected_activity": "standing",
+          "expected_cue": "Place your feet shoulder-width apart.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 8.0,
+            "first_source_time": 11.512,
+            "source_frame_indices": [
+              0,
+              34,
+              68,
+              102,
+              137,
+              171,
+              205,
+              239
+            ],
+            "source_fps": 29.97002997002997,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Stand with feet hip-width apart, toes slightly turned outward.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "no-setup-request-foot-only-navy-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2733845422044396,
+          "expected_activity": "standing",
+          "expected_cue": null,
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 3.629999999999999,
+            "first_source_time": 13.2,
+            "source_frame_indices": [
+              0,
+              13,
+              26,
+              39,
+              51,
+              64,
+              77,
+              90
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "no-setup-request-foot-only-runna-toe-direction",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2752711661159992,
+          "expected_activity": "standing",
+          "expected_cue": null,
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 4.640000000000001,
+            "first_source_time": 12.16,
+            "source_frame_indices": [
+              0,
+              16,
+              33,
+              49,
+              66,
+              82,
+              99,
+              115
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "no-setup-request-foot-only-ucla-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2716574580408633,
+          "expected_activity": "standing",
+          "expected_cue": null,
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 8.0,
+            "first_source_time": 11.512,
+            "source_frame_indices": [
+              0,
+              34,
+              68,
+              102,
+              137,
+              171,
+              205,
+              239
+            ],
+            "source_fps": 29.97002997002997,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        }
+      ]
+    },
+    "foot-training": {
+      "provisional_positive_cues": [
+        4,
+        9
+      ],
+      "nocue_contexts": [
+        4,
+        5
+      ],
+      "provisional_complete": [
+        8,
+        14
+      ],
+      "bare_cue_presence": [
+        13,
+        14
+      ],
+      "details": [
+        {
+          "id": "foot-only-emily-standing-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Stand with feet hip-width apart, toes slightly turned out.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.3184803337790072,
+          "expected_activity": "standing",
+          "expected_cue": "Stand with feet hip-width apart or slightly wider, with toes forward or slightly outward.",
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 8.68,
+            "first_source_time": 0.0,
+            "source_frame_indices": [
+              0,
+              31,
+              62,
+              93,
+              123,
+              154,
+              185,
+              216
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Stand with feet hip-width apart, toes slightly turned out.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "foot-only-marine-chest-feet",
+          "task": "foot",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Keep your feet flat and toes slightly spread.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.3383593750186265,
+          "expected_activity": "squat",
+          "expected_cue": "Keep your feet flat on the ground.",
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 6.32,
+            "first_source_time": 15.503633,
+            "source_frame_indices": [
+              0,
+              27,
+              54,
+              81,
+              107,
+              134,
+              161,
+              188
+            ],
+            "source_fps": 29.97002997002997,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": "Keep your feet flat and toes slightly spread.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "foot-only-welift-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Stand with feet hip-width apart, toes slightly turned out.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.3186168330721557,
+          "expected_activity": "standing",
+          "expected_cue": "Stand with feet slightly wider than shoulder-width and toes rotated outward.",
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 9.760000000000002,
+            "first_source_time": 4.8,
+            "source_frame_indices": [
+              0,
+              42,
+              83,
+              125,
+              167,
+              209,
+              250,
+              292
+            ],
+            "source_fps": 30.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Stand with feet hip-width apart, toes slightly turned out.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "foot-only-washington-stance-chest",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Stand with feet hip-width apart, toes slightly turned outward.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.3161038751713932,
+          "expected_activity": "standing",
+          "expected_cue": "Position your feet under your shoulders.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 2.879999999999999,
+            "first_source_time": 18.227041999999997,
+            "source_frame_indices": [
+              0,
+              10,
+              19,
+              29,
+              39,
+              49,
+              58,
+              68
+            ],
+            "source_fps": 23.976023976023978,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Stand with feet hip-width apart, toes slightly turned outward.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-only-hawkes-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Stand with feet hip-width apart, toes slightly turned outward.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.3273537498898804,
+          "expected_activity": "standing",
+          "expected_cue": "Stand with feet hip- to shoulder-width apart, pointing naturally forward.",
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 8.799999999999997,
+            "first_source_time": 26.52,
+            "source_frame_indices": [
+              0,
+              31,
+              63,
+              94,
+              125,
+              156,
+              188,
+              219
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Stand with feet hip-width apart, toes slightly turned outward.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "foot-only-seric-stance-translated",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Stand with feet hip-width apart, toes slightly turned outward.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.3260863339528441,
+          "expected_activity": "standing",
+          "expected_cue": "Place your feet wider than hip-width.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 6.3,
+            "first_source_time": 0.0,
+            "source_frame_indices": [
+              0,
+              27,
+              54,
+              81,
+              107,
+              134,
+              161,
+              188
+            ],
+            "source_fps": 30.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Stand with feet hip-width apart, toes slightly turned outward.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-maintenance-welift-knee-direction",
+          "task": "foot",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Keep your feet flat and toes slightly spread.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.3443239168263972,
+          "expected_activity": "squat",
+          "expected_cue": "Keep your feet in that wider stance, with toes turned outward.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 7.200000000000003,
+            "first_source_time": 39.333333,
+            "source_frame_indices": [
+              0,
+              31,
+              61,
+              92,
+              123,
+              154,
+              184,
+              215
+            ],
+            "source_fps": 30.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": "Keep your feet flat and toes slightly spread.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-maintenance-washington-knee-direction",
+          "task": "foot",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Keep your feet flat and toes slightly spread.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.3454182911664248,
+          "expected_activity": "squat",
+          "expected_cue": "Keep your feet under your shoulders as you squat.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 16.86,
+            "first_source_time": 27.653125,
+            "source_frame_indices": [
+              0,
+              58,
+              115,
+              173,
+              230,
+              288,
+              345,
+              403
+            ],
+            "source_fps": 23.976023976023978,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": "Keep your feet flat and toes slightly spread.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": true,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "foot-maintenance-hawkes-knees-back",
+          "task": "foot",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Keep your feet flat and toes slightly spread.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.3508083340711892,
+          "expected_activity": "hold",
+          "expected_cue": "Maintain your established foot placement during the hold.",
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "duration": 7.579999999999998,
+            "first_source_time": 51.64,
+            "source_frame_indices": [
+              0,
+              27,
+              54,
+              81,
+              107,
+              134,
+              161,
+              188
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": "Keep your feet flat and toes slightly spread.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": false,
+          "provisional_complete_pass": false
+        },
+        {
+          "id": "no-setup-request-foot-only-emily-standing-stance",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2706929580308497,
+          "expected_activity": "standing",
+          "expected_cue": null,
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 8.68,
+            "first_source_time": 0.0,
+            "source_frame_indices": [
+              0,
+              31,
+              62,
+              93,
+              123,
+              154,
+              185,
+              216
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "no-setup-request-foot-only-washington-stance-chest",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2773402919992805,
+          "expected_activity": "standing",
+          "expected_cue": null,
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 2.879999999999999,
+            "first_source_time": 18.227041999999997,
+            "source_frame_indices": [
+              0,
+              10,
+              19,
+              29,
+              39,
+              49,
+              58,
+              68
+            ],
+            "source_fps": 23.976023976023978,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "no-setup-request-foot-only-seric-stance-translated",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.2687248750589788,
+          "expected_activity": "standing",
+          "expected_cue": null,
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 6.3,
+            "first_source_time": 0.0,
+            "source_frame_indices": [
+              0,
+              27,
+              54,
+              81,
+              107,
+              134,
+              161,
+              188
+            ],
+            "source_fps": 30.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": null,
+            "synthetic_control": false
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "foot-contrast-551837-2-6",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1552459998056293,
+          "expected_activity": "standing",
+          "expected_cue": null,
+          "provisional_pass": true,
+          "sampling": {
+            "frames": 8,
+            "kind": "existing8framecache"
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": true,
+          "activity_pass": true,
+          "provisional_complete_pass": true
+        },
+        {
+          "id": "foot-contrast-FoQzGbnn9Cg-0-4",
+          "task": "foot",
+          "text": "{\"activity\":\"standing\",\"cue\":\"Foot stance is at hip width with toes turned outward.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1968475840985775,
+          "expected_activity": "insufficient_view",
+          "expected_cue": null,
+          "provisional_pass": false,
+          "sampling": {
+            "frames": 8,
+            "kind": "existing8framecache"
+          },
+          "parsed": {
+            "activity": "standing",
+            "cue": "Foot stance is at hip width with toes turned outward.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "provisional_source_concept_pass": false,
+          "activity_pass": false,
+          "provisional_complete_pass": false
+        }
+      ]
+    },
+    "swapped_controls": {
+      "provisional_complete": [
+        2,
+        2
+      ],
+      "details": [
+        {
+          "prompt_and_timing_from": "foot-only-runna-heels-grounded",
+          "pixels_from": "no-setup-request-foot-only-runna-toe-direction",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "expected_from_pixels": null,
+          "expected_activity_from_pixels": "standing",
+          "provisional_pass": true,
+          "seconds": 1.2725984998978674,
+          "synthetic_control": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 5.119999999999997,
+            "first_source_time": 41.56,
+            "source_frame_indices": [
+              0,
+              18,
+              36,
+              54,
+              72,
+              90,
+              108,
+              126
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": "no-setup-request-foot-only-runna-toe-direction",
+            "synthetic_control": true
+          },
+          "provisional_complete_pass": true
+        },
+        {
+          "prompt_and_timing_from": "no-setup-request-foot-only-runna-toe-direction",
+          "pixels_from": "foot-only-runna-heels-grounded",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Keep your feet flat and toes slightly spread.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "expected_from_pixels": "Keep your heels on the floor at the bottom.",
+          "expected_activity_from_pixels": "squat",
+          "provisional_pass": true,
+          "seconds": 1.3452018331736326,
+          "synthetic_control": true,
+          "sampling": {
+            "frames": 8,
+            "duration": 4.640000000000001,
+            "first_source_time": 12.16,
+            "source_frame_indices": [
+              0,
+              16,
+              33,
+              49,
+              66,
+              82,
+              99,
+              115
+            ],
+            "source_fps": 25.0,
+            "video_grid_thw": [
+              [
+                4,
+                12,
+                24
+              ]
+            ],
+            "pixel_override_id": "foot-only-runna-heels-grounded",
+            "synthetic_control": true
+          },
+          "provisional_complete_pass": true
+        }
+      ]
+    }
+  },
+  "decision": "REJECT;oldactivity6/8\u21924/8andstandingclassification/nocue2/2\u21921/2;validationnot7/7;keep152.",
+  "semantic_cautions": [
+    "Keyword screen is an upper bound on full reference fidelity,not biomechanical correctness.",
+    "Navy:toe-out component supported,but hip-width substitutes for supplied shoulder-width instruction.",
+    "UCLA:hip-width/toe-out template does not preserve supplied shoulder-width criterion.",
+    "Runnaheelcontact:feet-flat component supported;added toe-spread instruction is ambiguous/unverified.",
+    "Runna toe-angle response repeats/truncates,invalidJSON.",
+    "Baseline already gets7/7barecuepresence despite no source-concept-positiveinstruction;presence alone is not usefulcoaching."
+  ]
+}

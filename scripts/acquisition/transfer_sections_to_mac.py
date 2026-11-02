@@ -3,6 +3,9 @@ import argparse,hashlib,json,os,pathlib,re,subprocess,time,uuid
 HOST='jmos0905@100.64.230.61'
 ROOT='/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def is_section_cache_path(remote):
+ p=pathlib.PurePosixPath(remote)
+ return remote.startswith(ROOT) and '/cache/' in remote and '..' not in p.parts and bool(re.fullmatch(r'[0-9a-f]{64}\.(?:mp4|mkv)',p.name))
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('manifest');ap.add_argument('--dest',required=True);a=ap.parse_args();manifest=json.loads(pathlib.Path(a.manifest).read_text());dest=pathlib.Path(a.dest);dest.mkdir(parents=True,exist_ok=True)
  if manifest.get('full_source_video_transfer_allowed') is not False:raise ValueError('section_only_policy_missing')
@@ -10,7 +13,7 @@ def main():
  rows=[];seen=set()
  for x in manifest['video_transfer_allowlist']:
   remote=x['pi_path'];name=pathlib.PurePosixPath(remote).name
-  if not remote.startswith(ROOT) or '/cache/' not in remote or not re.fullmatch(r'[0-9a-f]{64}\.mp4',name):raise ValueError('not_a_section_cache_path')
+  if not is_section_cache_path(remote):raise ValueError('not_a_section_cache_path')
   if remote==manifest['source_path_pi_only'] or not 0<=x['source_start']<x['source_end']:raise ValueError('source_or_invalid_bounds_not_allowed')
   if x['source_sha256']!=manifest['source_sha256']:raise ValueError('source_identity_mismatch')
   if name in seen:continue
@@ -18,7 +21,7 @@ def main():
   if cache_hit:
    if sha(target)!=x['sha256']:raise ValueError('existing_mac_section_hash_mismatch_preserved')
   else:
-   temp=dest/(name+'.'+uuid.uuid4().hex+'.inprogress.mp4');beg=time.monotonic();subprocess.run(['scp','-q',HOST+':'+remote,str(temp)],check=True);elapsed=time.monotonic()-beg
+   temp=dest/(name+'.'+uuid.uuid4().hex+'.inprogress'+target.suffix);beg=time.monotonic();subprocess.run(['scp','-q',HOST+':'+remote,str(temp)],check=True);elapsed=time.monotonic()-beg
    if temp.stat().st_size!=x['bytes'] or sha(temp)!=x['sha256']:raise ValueError('transferred_section_hash_mismatch_partial_preserved')
    probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(temp)]));dec=subprocess.run(['ffmpeg','-nostdin','-v','error','-i',str(temp),'-f','null','-'],capture_output=True)
    if dec.returncode or not any(s['codec_type']=='audio' for s in probe['streams']):raise ValueError('mac_section_decode_or_audio_failure_preserved')

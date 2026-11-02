@@ -106,3 +106,23 @@ sourceauthority,pressure-task exclusion and no access to absentPi originals.
 The timestamp-seeking option is present in installedFFmpeg. Unit mapping checks
 are software evidence;the actual B packet still requires its own hash/decode and
 content/target review before numericreport/training. No B data invented or run.
+
+
+## Recorded checked-packet recipes
+
+`scripts/acquisition/pi_section_transfer_b.py` records the H264/FLAC Matroska
+source-frame-aligned recipe used by the checked packets. The receiver accepts
+only hashed cache .mp4/.mkv files under the existing Pi acquisition root,not
+originals or traversal paths. `build_b_checked_packet.py`,
+`prepare_b2_final_checks.py`, `publish_checked_b_v2.py`, `package_b2_frames.py`,
+`build_back_only_pilot_v1.py`, and `build_foot_only_fallback_v1.py` preserve the
+actual Pi packet construction/QA/packaging used for these cycles. They are frozen
+Pi recipes with pinned input paths/hashes,not general discovery tools or imports.
+Do not run them on the Mac or silently republish an immutable packet. Install the
+recorded code into the corresponding Pi working layout only when intentionally
+reproducing that packet with its source inputs. No automatic deployment occurred.
+
+Student runs consume exact reviewed frames and source timing;current scripts and
+compact manifests/results live in benchmarks/training-runs/2026-11-03. Fullmedia,
+raw ASR caches and tensors remain external. A focused packet reuses existing
+windows;its units are not newly acquired independent videos.

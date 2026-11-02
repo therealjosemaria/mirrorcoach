@@ -1,0 +1,72 @@
+[
+  {
+    "prompt_and_timing_from": "foot-only-runna-heels-grounded",
+    "pixels_from": "no-setup-request-foot-only-runna-toe-direction",
+    "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "expected_from_pixels": null,
+    "expected_activity_from_pixels": "standing",
+    "provisional_pass": true,
+    "seconds": 1.2725984998978674,
+    "synthetic_control": true,
+    "sampling": {
+      "frames": 8,
+      "duration": 5.119999999999997,
+      "first_source_time": 41.56,
+      "source_frame_indices": [
+        0,
+        18,
+        36,
+        54,
+        72,
+        90,
+        108,
+        126
+      ],
+      "source_fps": 25.0,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": "no-setup-request-foot-only-runna-toe-direction",
+      "synthetic_control": true
+    }
+  },
+  {
+    "prompt_and_timing_from": "no-setup-request-foot-only-runna-toe-direction",
+    "pixels_from": "foot-only-runna-heels-grounded",
+    "text": "{\"activity\":\"squat\",\"cue\":\"Keep your feet flat and toes slightly spread.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "expected_from_pixels": "Keep your heels on the floor at the bottom.",
+    "expected_activity_from_pixels": "squat",
+    "provisional_pass": true,
+    "seconds": 1.3452018331736326,
+    "synthetic_control": true,
+    "sampling": {
+      "frames": 8,
+      "duration": 4.640000000000001,
+      "first_source_time": 12.16,
+      "source_frame_indices": [
+        0,
+        16,
+        33,
+        49,
+        66,
+        82,
+        99,
+        115
+      ],
+      "source_fps": 25.0,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          24
+        ]
+      ],
+      "pixel_override_id": "foot-only-runna-heels-grounded",
+      "synthetic_control": true
+    }
+  }
+]
