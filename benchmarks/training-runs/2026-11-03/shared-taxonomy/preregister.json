@@ -1,0 +1,32 @@
+{
+  "models": [
+    "step152",
+    "Astep255"
+  ],
+  "cases": [
+    "validation-74-78",
+    "validation-154-158",
+    "validation-176-180",
+    "validation-186-190"
+  ],
+  "languages": [
+    "en",
+    "es"
+  ],
+  "conditions": [
+    "cached_original_prompt",
+    "same_prompt_plus_shared_definitions"
+  ],
+  "new_generations": 16,
+  "cache_observations": 16,
+  "frames": 8,
+  "fps": 2,
+  "temperature": 0,
+  "max_tokens": 110,
+  "training_updates": 0,
+  "policy": " Shared task definitions,identical for every clip: activity=squat requires visible lowering or rising of the intended person through the selected squat; activity=hold means maintaining a low squat pose without clear vertical progression. Arm gestures or a camera change alone are not squat execution. Standing means upright without execution;transition means setup or repositioning without a clearly identifiable squat episode;insufficient_view means the requested activity cannot be reliably established. A constructive general technique instruction can be useful on a normal demonstration;it does not assert an observed defect. Select at most one action that fits the visible phase and selected intent. A held pose may support a source-backed maintenance cue when that is the selected intent,but does not automatically justify further lowering. Do not add an unsupported body-part side,extra degree such as more,or a new knee-lifting action. If no specific instruction is applicable,use cue=null. Keep correction=null unless an actual observed error is independently established. Keep the originally requested output language.",
+  "no_per_window_observations_or_answers_in_prompt": true,
+  "rubric": "ExistingreusedSchoollabels andapplicabilitycriteriaunchanged.154allowsbothhold/squatbutexpectednocue;reportambiguityseparately.",
+  "analysis": "Prompt-onlypolicybundle,notindividualdefinitioncausality. Reportactivity,held-demo unwantedcue counts,usable activecue precision/coverage,unsupported side/action andlanguage. Success cannot come from abstaining on all active windows.",
+  "current_model_controls_unchanged": true
+}

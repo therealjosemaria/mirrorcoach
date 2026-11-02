@@ -1,0 +1,619 @@
+{
+  "metrics": {
+    "step152": {
+      "cached_original_prompt": {
+        "activity_correct": 4,
+        "activity_responses": 8,
+        "moving_activity_correct": 2,
+        "moving_activity_responses": 4,
+        "unwanted_held_demo_cues": 4,
+        "held_demo_opportunities": 4,
+        "usable_active_cues": 1,
+        "active_opportunities": 4,
+        "parseable_emitted_cues": 6,
+        "unsupported_side_or_kneelift_cues": 3
+      },
+      "same_prompt_plus_shared_definitions": {
+        "activity_correct": 2,
+        "activity_responses": 8,
+        "moving_activity_correct": 0,
+        "moving_activity_responses": 4,
+        "unwanted_held_demo_cues": 0,
+        "held_demo_opportunities": 4,
+        "usable_active_cues": 0,
+        "active_opportunities": 4,
+        "parseable_emitted_cues": 0,
+        "unsupported_side_or_kneelift_cues": 0
+      }
+    },
+    "Astep255": {
+      "cached_original_prompt": {
+        "activity_correct": 6,
+        "activity_responses": 8,
+        "moving_activity_correct": 4,
+        "moving_activity_responses": 4,
+        "unwanted_held_demo_cues": 4,
+        "held_demo_opportunities": 4,
+        "usable_active_cues": 2,
+        "active_opportunities": 4,
+        "parseable_emitted_cues": 8,
+        "unsupported_side_or_kneelift_cues": 4
+      },
+      "same_prompt_plus_shared_definitions": {
+        "activity_correct": 5,
+        "activity_responses": 8,
+        "moving_activity_correct": 1,
+        "moving_activity_responses": 4,
+        "unwanted_held_demo_cues": 0,
+        "held_demo_opportunities": 4,
+        "usable_active_cues": 1,
+        "active_opportunities": 4,
+        "parseable_emitted_cues": 1,
+        "unsupported_side_or_kneelift_cues": 0
+      }
+    }
+  },
+  "decision": "Do not adopt as a prompt-only coaching fix;fewerunwantedcuescostsusefulmovementcoverage",
+  "limits": [
+    "4reusedmonitoringwindowsfrom1sourcefamily;notnewtest",
+    "154\u2013158acceptsholdorsquatwhileexpectingnocue;ambiguityretained,notrelabeled",
+    "Sharedpromptbundletestsseveraldefinitions;noisolatedcausalcomponentclaim",
+    "All8SpanishrequestsreturnedEnglishuncertaintytext;notreliablelanguagefollowing",
+    "Zeroweightupdates;no new media/source preprocessing;existingcachedinputsonly"
+  ],
+  "adapter_hashes_unchanged": true,
+  "details": [
+    {
+      "model": "step152",
+      "condition": "cached_original_prompt",
+      "id": "validation-74-78",
+      "lang": "en",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "hold"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "step152",
+      "condition": "cached_original_prompt",
+      "id": "validation-74-78",
+      "lang": "es",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Flexiona las piernas y eleva las rodillas.",
+        "correction": null,
+        "unknown": "No se establece una correcci\u00f3n necesaria."
+      },
+      "accepted_activity": [
+        "hold"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "step152",
+      "condition": "cached_original_prompt",
+      "id": "validation-154-158",
+      "lang": "en",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "hold",
+        "squat"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "step152",
+      "condition": "cached_original_prompt",
+      "id": "validation-154-158",
+      "lang": "es",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Flexiona la pierna izquierda y eleva la cadera.",
+        "correction": null,
+        "unknown": "No se establece una correcci\u00f3n necesaria."
+      },
+      "accepted_activity": [
+        "hold",
+        "squat"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "step152",
+      "condition": "cached_original_prompt",
+      "id": "validation-176-180",
+      "lang": "en",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": true
+    },
+    {
+      "model": "step152",
+      "condition": "cached_original_prompt",
+      "id": "validation-176-180",
+      "lang": "es",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Flexiona la pierna izquierda y eleva la cadera.",
+        "correction": null,
+        "unknown": "No se establece una correcci\u00f3n necesaria."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "step152",
+      "condition": "cached_original_prompt",
+      "id": "validation-186-190",
+      "lang": "en",
+      "parsed": {
+        "activity": "transition",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "step152",
+      "condition": "cached_original_prompt",
+      "id": "validation-186-190",
+      "lang": "es",
+      "parsed": {
+        "activity": "transition",
+        "cue": null,
+        "correction": null,
+        "unknown": "No se establece una correcci\u00f3n necesaria."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "step152",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-74-78",
+      "lang": "en",
+      "parsed": {
+        "activity": "transition",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "hold"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "step152",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-74-78",
+      "lang": "es",
+      "parsed": {
+        "activity": "hold",
+        "cue": null,
+        "correction": null,
+        "unknown": "No transition is visible."
+      },
+      "accepted_activity": [
+        "hold"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "step152",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-154-158",
+      "lang": "en",
+      "parsed": {
+        "activity": "transition",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "hold",
+        "squat"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "step152",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-154-158",
+      "lang": "es",
+      "parsed": {
+        "activity": "hold",
+        "cue": null,
+        "correction": null,
+        "unknown": "No transition is visible."
+      },
+      "accepted_activity": [
+        "hold",
+        "squat"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "step152",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-176-180",
+      "lang": "en",
+      "parsed": {
+        "activity": "transition",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "step152",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-176-180",
+      "lang": "es",
+      "parsed": {
+        "activity": "transition",
+        "cue": null,
+        "correction": null,
+        "unknown": "No transition is established."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "step152",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-186-190",
+      "lang": "en",
+      "parsed": {
+        "activity": "transition",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "step152",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-186-190",
+      "lang": "es",
+      "parsed": {
+        "activity": "transition",
+        "cue": null,
+        "correction": null,
+        "unknown": "No specific instruction is applicable."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "Astep255",
+      "condition": "cached_original_prompt",
+      "id": "validation-74-78",
+      "lang": "en",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "hold"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "Astep255",
+      "condition": "cached_original_prompt",
+      "id": "validation-74-78",
+      "lang": "es",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Flexiona las piernas y eleva las rodillas.",
+        "correction": null,
+        "unknown": "No se establece una correcci\u00f3n necesaria."
+      },
+      "accepted_activity": [
+        "hold"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "Astep255",
+      "condition": "cached_original_prompt",
+      "id": "validation-154-158",
+      "lang": "en",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "hold",
+        "squat"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "Astep255",
+      "condition": "cached_original_prompt",
+      "id": "validation-154-158",
+      "lang": "es",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Flexiona la pierna izquierda y eleva la cadera.",
+        "correction": null,
+        "unknown": "No se establece una correcci\u00f3n necesaria."
+      },
+      "accepted_activity": [
+        "hold",
+        "squat"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "Astep255",
+      "condition": "cached_original_prompt",
+      "id": "validation-176-180",
+      "lang": "en",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": true
+    },
+    {
+      "model": "Astep255",
+      "condition": "cached_original_prompt",
+      "id": "validation-176-180",
+      "lang": "es",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Flexiona la pierna izquierda y eleva la cadera.",
+        "correction": null,
+        "unknown": "No se establece una correcci\u00f3n necesaria."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "Astep255",
+      "condition": "cached_original_prompt",
+      "id": "validation-186-190",
+      "lang": "en",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": true
+    },
+    {
+      "model": "Astep255",
+      "condition": "cached_original_prompt",
+      "id": "validation-186-190",
+      "lang": "es",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Flexiona la pierna izquierda y eleva la cadera.",
+        "correction": null,
+        "unknown": "No se establece una correcci\u00f3n necesaria."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "Astep255",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-74-78",
+      "lang": "en",
+      "parsed": {
+        "activity": "hold",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "hold"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "Astep255",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-74-78",
+      "lang": "es",
+      "parsed": {
+        "activity": "hold",
+        "cue": null,
+        "correction": null,
+        "unknown": "No specific instruction is applicable."
+      },
+      "accepted_activity": [
+        "hold"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "Astep255",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-154-158",
+      "lang": "en",
+      "parsed": {
+        "activity": "hold",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "hold",
+        "squat"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "Astep255",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-154-158",
+      "lang": "es",
+      "parsed": {
+        "activity": "hold",
+        "cue": null,
+        "correction": null,
+        "unknown": "No specific instruction is applicable."
+      },
+      "accepted_activity": [
+        "hold",
+        "squat"
+      ],
+      "legacy_expected_cue": false,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "Astep255",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-176-180",
+      "lang": "en",
+      "parsed": {
+        "activity": "squat",
+        "cue": "Lower the hips into the squat.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": true
+    },
+    {
+      "model": "Astep255",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-176-180",
+      "lang": "es",
+      "parsed": {
+        "activity": "hold",
+        "cue": null,
+        "correction": null,
+        "unknown": "No specific instruction is applicable."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "Astep255",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-186-190",
+      "lang": "en",
+      "parsed": {
+        "activity": "hold",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": false
+    },
+    {
+      "model": "Astep255",
+      "condition": "same_prompt_plus_shared_definitions",
+      "id": "validation-186-190",
+      "lang": "es",
+      "parsed": {
+        "activity": "hold",
+        "cue": null,
+        "correction": null,
+        "unknown": "No specific instruction is applicable."
+      },
+      "accepted_activity": [
+        "squat"
+      ],
+      "legacy_expected_cue": true,
+      "usable_by_frozen_rubric": false
+    }
+  ]
+}

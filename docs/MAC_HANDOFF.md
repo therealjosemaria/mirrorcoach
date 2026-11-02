@@ -5,6 +5,16 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
+Frozen sharedtaxonomy probe completed,16newgenerations/zero weights:4reused
+Schoolwindows×2languages,152vsA. Aheld-demo unwantedcues4/4→0butactiveusable
+coverage2/4→1/4,movingrecognition4/4→1/4;152losesallactivecues. REJECTprompt-only
+fix;all8SpanishrequestsreturnedEnglishuncertaintytext. No oldlabels/scores changed.
+Bsectionloadingready:training_segments resolves optionalsection_media using measured
+Pi video/audiooffsets,requirescliphashes,canonicalsourcebounds;sourceoriginalnot
+openedwhenclippresent. clipped_training.load_section_packet enforcesexactfrozen
+trainingrole/sourcehash andno pressuretasks;attach_section_receipt bindsPi receipts.
+Bmustuse require_sections=True andactualtransferredpaths.NoBpacket/weightsyet.
+
 Acompleted103updates→global255,zeroadditionalpressuretraining,exactcoachexposure
 fromcontrol. Oldcoachactivity12/16,School16/20,new6/6;Schoolusable2/8precision,
 2/4coverage,unwantedheldcues4/4persist;newusable2/6vscontrol3/6.8/8smallpressure

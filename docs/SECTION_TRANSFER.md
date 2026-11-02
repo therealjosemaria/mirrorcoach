@@ -66,3 +66,43 @@ Trainingworker waits for the actual frozenBpacket and its counts/hash to issue B
 numericreport,then runsBsequentially afterA. A completed andwasrejected;its dataset
 andhistoricalscores remain unchanged. No separateuserapproval is needed for already
 authorizedB,butthe prereport and datapreparationchecks must actuallyoccur.
+
+## Mac B input contract — section-only, source coordinates retained
+
+Pi should send admitted flat JSONL records plus verified section receipts/allowlist,
+not full originals. Canonical record `start`,`end`,`source_duration`,`source_sha256`
+remain in ORIGINAL SOURCE coordinates;`source_path` is provenance and can remain a
+Pi path that does not exist onMac. Do not overwrite source times with clip times.
+
+Bind each selected section using
+`mirrorcoach.clipped_training.attach_section_receipt(record, section, local_path)`.
+It copies the existing producer's `section_sha256`,`source_start`,`source_end`,
+`duration_seconds`,`source_time_mapping` into `record.section_media`;it does not
+recut media or infer a zero offset. `local_path` comes from verified transfer.
+Then load through `load_section_packet(jsonl, authority_path,
+expected_authority_sha256=...)`,which requires exact registered training-pool
+source/family/hash, rejects pressure-task rows, and hashes section files only.
+Underlying `load_training_segments(...,require_sections=True)` refuses fallback
+to full sources. No optimizer/model is initialized by this preflight.
+
+The existing native-video `decode_segment` path now consumes section_media:seek
+video PTS = canonical source time − measured `video_offset_seconds`. It uses
+FFmpeg timestamp seeking,not container-start-relative seeking;requested context
+`source_start` is NOT a substitute for the measured offset. Returned sampling
+metadata contains both nominal source/media times and offset. Preserve these in
+B's batch audit. Decode only the admitted selected range inside the padded clip.
+There is no silent clamping,padding or replacement with arbitrary source frames.
+
+Audio/ASR time uses `audio_offset_seconds` separately via
+`source_time_to_section_time(...,stream='audio')`;never reuse video's offset for
+AAC timing. Missing/mismatched/nonfinite mapping or source identity fails. Actual
+Pi packet duration/ASR uncertainty and producer mapping error remain provenance;
+nominal sampling bins are not verified movement-phase boundaries.
+
+317repository tests including11newsection/preflightcases pass. They verify
+nonzero/different requested versus measured offsets,source/clip time distinction,
+separate audio offsets,actual clip hash checking,held-out split aliases,exact
+sourceauthority,pressure-task exclusion and no access to absentPi originals.
+The timestamp-seeking option is present in installedFFmpeg. Unit mapping checks
+are software evidence;the actual B packet still requires its own hash/decode and
+content/target review before numericreport/training. No B data invented or run.
