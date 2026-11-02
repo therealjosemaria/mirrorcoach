@@ -1,0 +1,69 @@
+{
+  "facts": {
+    "prompt_contract": "42replayexamplesuseexactstep152prompt/targetschema;44newexamplesexplicitlyaddrequestedintentandvariant.General-next-repinstructiondiffersfromoldordinarycoachprompt;newEnglishonlygoalsnottrainedinSpanish.",
+    "sampling": "oldreplay8frames2fps4sec,411-474tokens;new16framesentire5.5-21secranges,815-847tokens. Oldeval8framesunchanged;newpanel16framessameanchor/candidate.",
+    "sample_exposure": {
+      "new": 76,
+      "replay": 76
+    },
+    "activity_exposure": {
+      "standing": 52,
+      "squat": 78,
+      "insufficient_view": 10,
+      "hold": 2,
+      "transition": 10
+    },
+    "nonnull_cue_exposure": 62,
+    "hold_exposure": 2,
+    "old_prompt_cached_anchor_identity": "experiment-run/anchor-cache-identity.json",
+    "model_and_inference": "samebase/rank8/alpha16/Adam1e-4,temperature0,max110tokens;exactoptimizerrestoreandadapterreload",
+    "preprocessing_order_check": {
+      "model_weights_loaded": false,
+      "model_generation_calls": 0,
+      "processor_old_only_vs_new_then_old": {
+        "input_ids": {
+          "exact": true,
+          "shape": [
+            1,
+            285
+          ]
+        },
+        "attention_mask": {
+          "exact": true,
+          "shape": [
+            1,
+            285
+          ]
+        },
+        "video_grid_thw": {
+          "exact": true,
+          "shape": [
+            1,
+            3
+          ]
+        },
+        "pixel_values_videos": {
+          "exact": true,
+          "shape": [
+            960,
+            1536
+          ]
+        }
+      },
+      "conclusion": "Old8-framepreprocessingunchangedbyprior16-framepreparation;notproofallotherpossibleinferenceissuesexcluded"
+    }
+  },
+  "strongest_findings": [
+    "Predictedstanding8/32->27/32onolddevdespitetrainingstanding52/152vsquat78/152:collapseisnotexplainedbymajoritystandingtargets.",
+    "Newnulltargets51/86andsparseholdcoverage1/86;replaycapdroppedolderholdexamples,soexplicitphasecoveragewasnotpreserved.",
+    "NewgoalsadaptedJSONformat7/12->11/12butactivity5/12unchangedandSpanishconsistency3/6->2/6:formatlearningoutpacedgrounding.",
+    "Oldinputpreparationordercheckseparatesprocessorstateeffectsfromweightchanges;noevidenceofweightloadoroptimizerfailure."
+  ],
+  "hypotheses": [
+    "Mixed-phasewhole-sequencetargets(starts/endsstanding)pluschanged16frameprofilecouldconfuseactivity/phasegrounding.",
+    "Expandedintenttemplatesandlongercontextmaynottransferwellenoughtooldcoachingtemplate;replaydidnotpreventforgetting.",
+    "Visionfrozen/adapterrankarenotprovenrootcauses;donotchangearchitecturebasedonthisrun."
+  ],
+  "smallest_next_action": "Beforeanymoreupdates,usepairedsame-sourcemotion/standing/holddevelopmentwindowsunderidenticalpromptandseparateauthored-observationconditiontoisolatevisualrecognitionversuscuelanguage. NoLance,nooptimizer. Thenonecandidatefrom152withonlyevidence-supportedphase-targetalignmentfix,matchedsamplingandexplicitrarehold/transitionreplay;notmoreepochsorautomaticbasereset.",
+  "no_further_training_this_turn": true
+}

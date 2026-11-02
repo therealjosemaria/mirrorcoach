@@ -1,15 +1,27 @@
-# MirrorCoach
+# Mirror PT
+
+Mirror PT is the product name; existing `mirrorcoach` package and CLI identifiers
+are retained for compatibility.
 
 **Continuing on the Mac? Start with [the Mac handoff](docs/MAC_HANDOFF.md).**
+
+**Current work:** offline evaluation of existing frozen checkpoints on public
+exercise videos. The Mac is a development machine; Raspberry Pi 5 is the intended
+future API host. No training or Pi deployment is underway. See the
+[offline validation record](research/VALIDATION.md#offline-model-and-video-evaluation--30-october-2026).
 
 Phase 0 research and a runnable curl-coaching prototype for Ray-Ban Meta glasses
 and iPhone. The prototype takes selected-person pose landmarks, counts a set,
 produces concise cues and saves a local summary. It reuses an MIT-licensed exercise
 counter rather than rebuilding that state machine.
 
-**Status:** the Python replay and HTTP flow are tested. The iOS bridge is source
-only and uncompiled here. Live glasses capture, mirror-body identity, exercise
-recognition, voice commands and sub-second audible coaching remain unvalidated.
+**Status (30 October 2026):** live Gen 1 glasses video and simultaneous app speech
+are confirmed on the iPhone. The bridge source now compiles inside a separate
+local CameraAccess sample and sends Vision landmarks to the Mac service. Python
+has 23 passing tests. A five-curl hardware demonstration is still in progress;
+mirror counting accuracy, mirror-body identity, exercise recognition, voice
+commands and sub-second audible coaching remain unvalidated. See the handoff
+for exact hardware evidence and the current pose-tracking investigation.
 
 ## Run the ten-rep replay
 

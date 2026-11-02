@@ -1,5 +1,35 @@
 # Phase 0 technical audit
 
+## Offline reuse follow-up — 30 October 2026
+
+The product is now **Mirror PT**. Camera and simultaneous glasses speech are
+confirmed; the user authorised offline pretrained-model research while away.
+Mac is development-only; future runtime should fit the Raspberry Pi 5 or split
+lightweight pose extraction onto iPhone. No new training or Pi access occurred.
+Actual replay evidence is in the 30 October section of `VALIDATION.md` and
+`benchmarks/offline-results/2026-10-30/`. Earlier Linux observations below remain
+historical and must not override that newer hardware evidence.
+
+| Existing project | Reuse value | Current assessment |
+| --- | --- | --- |
+| [Qualcomm FitCoach](https://github.com/Qualcomm-AI-research/FitCoach) | Frozen fitness video encoder plus a large streaming coaching model | Small encoder actually downloaded, strictly loaded and replayed. No curl labels; slow CPU replay and unhelpful recognition on the creator clip. Full LLM was not downloaded. |
+| [PoseRAC](https://github.com/MiracleDance/PoseRAC) | Published 11 MB, eight-channel learned pose-saliency/counting checkpoint; repository MIT | Actually replayed original, flipped, body-cropped MP4 and WebM clips. Small/fast but overcounting and future-context sensitivity remain. Its upstream demo uses ground-truth count for channel selection; our explicit-channel runner does not. No curl or form-error head. |
+| [Qualcomm Sense](https://github.com/quic/sense/tree/v2.0) | CPU-oriented video backbones and pretrained fitness activity tracker | Primary README describes roughly 80 fitness activities and TFLite conversion. Backbone weights require separate evaluation terms/account; not fetched or run. Source licence alone does not cover those weights. |
+| [MoveMate pose classifier](https://github.com/pdshi/activity-recognition-model) | Released MoveNet/TFLite push-up and sit-up classification assets | Primary README advertises small pretrained classifiers. Not downloaded or independently evaluated; static pose classification is not established temporal form assessment. Reported dataset accuracy is not adopted as Mirror PT evidence. |
+| [TensorFlow Raspberry Pi pose sample](https://github.com/tensorflow/examples/tree/master/lite/examples/pose_estimation/raspberry_pi) | Existing Pi pose-estimation/classification integration | Official source documents MoveNet and a yoga classifier. Useful deployment reference; not a complete pretrained exercise-quality coach. Not run on this user's Pi. |
+| [BioCoach](https://github.com/VILab-Drexel/Biocoach) | 2026 video + 3D biomechanics + timed feedback architecture | Closely matches coaching goal, but released evaluation uses precomputed inputs, newer weights remain partly unreleased, and no root source licence was found in the inspected tree. No source copied or large weights downloaded. |
+| [Fitness-AQA](https://github.com/ParitoshParmar/Fitness-AQA), [FLEX](https://github.com/HaoYin116/FLEX_AQA_Dataset) | Fitness-error annotations and research assessment frameworks | Relevant future evaluation/training resources; access/noncommercial restrictions and dataset-vs-runnable-model distinction remain. Not downloaded. |
+| [Exercise Form Correction](https://github.com/shahmir2004/exercise-form-correction) | Existing MIT smoothing/classification/counter/form pipeline | Prior audit remains relevant. Only its counter is incorporated; no additional upstream stack has been silently adopted or called a validated pretrained quality model. |
+
+No project is selected for production. An existing checkpoint can save model
+development effort while still failing an unfamiliar view, a hold, or an input
+pipeline. Prioritise frozen-weight validation and compact full-body preprocessing
+before introducing more custom form rules or beginning training.
+
+---
+
+## Original 29 October audit
+
 Audit date: **29 October 2026, Australia/Sydney**. Repositories were inspected
 through the GitHub connector at the commits below, not assumed to match the
 handoff. Local host: Linux aarch64 / Python 3.13.5; no Swift, Xcode, iPhone or

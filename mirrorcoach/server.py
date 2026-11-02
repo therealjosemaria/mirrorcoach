@@ -57,7 +57,7 @@ class Handler(BaseHTTPRequestHandler):
             if len(self.server.sessions) >= 16:
                 raise ValueError("finish an existing session before starting another")
             sid = str(uuid4())
-            session = CurlSession(data.get("target", 10))
+            session = CurlSession(data.get("target", 10), counts_only=data.get("counts_only", False))
             self.server.sessions[sid] = session
             return {"session_id": sid}
         parts = self.path.strip("/").split("/")

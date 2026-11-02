@@ -4,10 +4,13 @@ from .vendor.rep_counter import HysteresisRepCounter
 
 
 class CurlSession:
-    def __init__(self, target=10):
+    def __init__(self, target=10, counts_only=False):
         if isinstance(target, bool) or not isinstance(target, int) or not 1 <= target <= 100:
             raise ValueError("target must be an integer between 1 and 100")
         self.target = target
+        if not isinstance(counts_only, bool):
+            raise ValueError("counts_only must be a boolean")
+        self.counts_only = counts_only
         self.reps = 0
         self.counter = self._counter()
         self.last_timestamp = None
@@ -43,14 +46,15 @@ class CurlSession:
             self._lose_tracking()
         self.last_timestamp = t
         self.person_id = pose.person_id
-        confidence = min(p.confidence for p in pose.points.values())
+        required = ("shoulder", "elbow", "wrist") if self.counts_only else pose.points
+        confidence = min(pose.points[name].confidence for name in required)
         if confidence < 0.6:
             self._lose_tracking()
             return self._result("tracking_lost")
         p = pose.points
         try:
             elbow = angle(p["shoulder"], p["elbow"], p["wrist"])
-            upper_arm = angle(p["hip"], p["shoulder"], p["elbow"])
+            upper_arm = 0 if self.counts_only else angle(p["hip"], p["shoulder"], p["elbow"])
         except ValueError:
             self._lose_tracking()
             return self._result("tracking_lost")

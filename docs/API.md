@@ -6,6 +6,12 @@ This HTTP harness is for a trusted development LAN, not public hosting.
 
 `POST /sessions` accepts `{"target":10}` and returns `{"session_id":"<uuid>"}`.
 Target must be an integer from 1 to 100. At most 16 sessions may remain open.
+Optional `"counts_only": true` disables experimental form observations/corrections
+and requires confidence >= 0.60 only for shoulder, elbow and wrist. Hip is still
+present in each frame's schema but does not gate counting in this mode. The
+default is `false`, retaining the existing four-joint confidence requirement.
+`counts_only` must be a JSON boolean. This mode isolates the elbow-counting trial;
+it does not establish real-video counting accuracy.
 
 `POST /sessions/<uuid>/frame` accepts one selected arm:
 

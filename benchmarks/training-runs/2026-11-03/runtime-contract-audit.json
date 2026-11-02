@@ -1,0 +1,132 @@
+{
+  "model_generation_calls": 0,
+  "weight_updates": 0,
+  "loaded_anchor_lora_scale": 2.0,
+  "optimizer": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "bias_correction": false,
+    "learning_rate": 9.999999747378752e-05,
+    "step": 152,
+    "constructor_signature": "(learning_rate: Union[float, Callable[[mlx.core.array], mlx.core.array]], betas: List[float] = [0.9, 0.999], eps: float = 1e-08, bias_correction: bool = False)",
+    "scheduler_kind": "constant1e-4inallthreearchivedconstructors;nocallableschedulerpassed"
+  },
+  "adapter_configs": [
+    {
+      "checkpoint": "activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152",
+      "rank": 8,
+      "scale": 2.0,
+      "dropout": 0
+    },
+    {
+      "checkpoint": "continued_training_2026-11-03/experiment-run/candidate-step304",
+      "rank": 8,
+      "scale": 2.0,
+      "dropout": 0
+    },
+    {
+      "checkpoint": "weighted_activity_training_2026-11-03/experiment-run/candidate-step304",
+      "rank": 8,
+      "scale": 2.0,
+      "dropout": 0
+    }
+  ],
+  "temporal_inputs": [
+    {
+      "case": "old8",
+      "input_frames": 8,
+      "interval_duration": 4.0,
+      "supplied_metadata_fps": 2.0,
+      "supplied_metadata_frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          20
+        ]
+      ],
+      "rendered_group_timestamps": [
+        "0.2",
+        "1.2",
+        "2.2",
+        "3.2"
+      ],
+      "expected_from_supplied_metadata": [
+        "0.2",
+        "1.2",
+        "2.2",
+        "3.2"
+      ],
+      "exact": true,
+      "patch_size": 16,
+      "temporal_patch_size": 2
+    },
+    {
+      "case": "variable16",
+      "input_frames": 16,
+      "interval_duration": 13,
+      "supplied_metadata_fps": 1.2307692307692308,
+      "supplied_metadata_frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "video_grid_thw": [
+        [
+          8,
+          12,
+          24
+        ]
+      ],
+      "rendered_group_timestamps": [
+        "0.4",
+        "2.0",
+        "3.7",
+        "5.3",
+        "6.9",
+        "8.5",
+        "10.2",
+        "11.8"
+      ],
+      "expected_from_supplied_metadata": [
+        "0.4",
+        "2.0",
+        "3.7",
+        "5.3",
+        "6.9",
+        "8.5",
+        "10.2",
+        "11.8"
+      ],
+      "exact": true,
+      "patch_size": 16,
+      "temporal_patch_size": 2
+    }
+  ],
+  "limits": "Timestampsverifiedagainstsuppliedsampled-video clock,notclaimedexactoriginalsourcePTS. Sourceintervaloffsetstoredseparately;resamplingbin/sourceframequantizationuncertaintyremains. No wrongpatchsize,extraalphafactororvariableFPScompressionfoundincheckedcases;notproofnocapture/labelissues."
+}

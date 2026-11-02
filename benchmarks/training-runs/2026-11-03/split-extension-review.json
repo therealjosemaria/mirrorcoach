@@ -1,0 +1,36 @@
+{
+  "parent_sha256": "aeeaad02ae0bc560973c5de7662a75304bb13016a1e2381bee93a1db82d51cb8",
+  "proposal_sha256": "3290ebda8929579dbbb4aab32e739322bf05d0f2a637767928719d27b520c456",
+  "new_ids": [
+    "RoyfbpR5nmA",
+    "vE6z5hARhKs",
+    "oas5rJiC61w",
+    "aUpuffoGm_A"
+  ],
+  "checks": [
+    "source ID distinct",
+    "source hash distinct",
+    "normalized known publisher/person labels noncolliding",
+    "acquisition supplied repost/content QA"
+  ],
+  "limitation": "Known grouping only, not proven person disjointness or foundation-pretraining absence",
+  "new_model_calls": 0,
+  "counts": {
+    "training_pool": {
+      "recordings": 43,
+      "families": 41
+    },
+    "development_diagnostic": {
+      "recordings": 6,
+      "families": 6
+    },
+    "validation": {
+      "recordings": 5,
+      "families": 5
+    },
+    "final_test": {
+      "recordings": 7,
+      "families": 7
+    }
+  }
+}

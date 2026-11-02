@@ -1,8 +1,10 @@
 # iPhone and glasses integration runbook
 
-This native bridge is **uncompiled source** on this Linux host. These steps require
-a Mac, Xcode, an iPhone and the actual Ray-Ban Meta Gen 1 glasses. The working
-Python flow does not establish hardware compatibility.
+The bridge source now compiles inside the separate local CameraAccess sample on
+the Mac. Live Gen 1 glasses video and simultaneous app speech are hardware-confirmed;
+five-curl counting is still being debugged. Read `MAC_HANDOFF.md` for the latest
+evidence and `ios/CameraAccessSupport/README.md` for the applied development
+support. The standalone package remains a library, not a complete iPhone app.
 
 ## 1. Establish the official camera baseline
 

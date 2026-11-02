@@ -106,3 +106,25 @@ def test_local_summary_is_idempotent_and_contains_no_landmarks(tmp_path):
         rows = db.execute("SELECT summary FROM sets").fetchall()
     assert len(rows) == 1
     assert json.loads(rows[0][0]) == summary
+
+
+def test_count_only_ignores_untrusted_hip_without_emitting_corrections():
+    frames = list(curls(5, swing=True))
+    for frame in frames:
+        frame["points"]["hip"] = {"x": 0, "y": 0, "confidence": 0}
+    session = CurlSession(5, counts_only=True)
+    results = [session.process(Pose.parse(frame)) for frame in frames]
+    assert session.reps == 5 and session.done
+    assert sum(bool(r["cue"]) for r in results) == 5
+    assert not any(r["observations"] or "upper arm" in (r["cue"] or "") for r in results)
+    # The existing correction-enabled mode still requires a trusted hip.
+    assert feed(frames, target=5)[0].reps == 0
+
+
+@pytest.mark.parametrize("joint", ["shoulder", "elbow", "wrist"])
+def test_count_only_still_rejects_untrusted_arm(joint):
+    session = CurlSession(5, counts_only=True)
+    for frame in curls(5):
+        frame["points"][joint]["confidence"] = 0.59
+        assert session.process(Pose.parse(frame))["status"] == "tracking_lost"
+    assert session.reps == 0

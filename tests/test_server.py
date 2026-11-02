@@ -52,3 +52,18 @@ def test_bad_auth_and_bad_frame_are_rejected(service):
     with pytest.raises(urllib.error.HTTPError) as error:
         post(server, f"/sessions/{sid}/frame", {"timestamp": 0})
     assert error.value.code == 400
+
+
+def test_http_count_only_option_is_validated_and_counts_without_hip(service):
+    server, _ = service
+    with pytest.raises(urllib.error.HTTPError) as error:
+        post(server, "/sessions", {"counts_only": "true"})
+    assert error.value.code == 400
+    assert not server.sessions
+    sid = post(server, "/sessions", {"target": 5, "counts_only": True})["session_id"]
+    for frame in curls(5, swing=True):
+        frame["points"]["hip"]["confidence"] = 0
+        result = post(server, f"/sessions/{sid}/frame", frame)
+        assert not result["observations"]
+    assert result["reps"] == 5 and result["status"] == "complete"
+    assert post(server, f"/sessions/{sid}/finish", {})["completed"]
