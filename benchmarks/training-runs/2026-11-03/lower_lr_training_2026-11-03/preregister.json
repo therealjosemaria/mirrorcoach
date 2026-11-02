@@ -1,0 +1,25 @@
+{
+  "hypothesis": "Over-adaptation at1e-4 to changed supervision/template domain worsens visual-activity generalization despite lower new-example completion loss; onefactorlowerLRmayretain152whilelearningnewcues.",
+  "single_factor": "constantlearningrate1e-4to2e-5afterexactrestorationof152weightsandAdammoments",
+  "same_control_data_sha256": "6c39f1464c49a276e2752141b7a225f49e3899a064a736cf59ea60d2488fcfe1",
+  "same_order_seed": 20261103,
+  "branches_to_date": [
+    "unweighted1e-4control",
+    "activitylossweight4rejected",
+    "thisstandardloss2e-5thirdbranch"
+  ],
+  "no_more_branches_this_cycle": true,
+  "frozen_final_untouched": true,
+  "acceptance": {
+    "old_activity_min": 23,
+    "school_activity_min": 28,
+    "school_standing_null_min": 12,
+    "school_pressure_min": 20,
+    "school_supported_cue_coverage_min": 1,
+    "school_hold_falsecue_max": 4,
+    "new_supported_cue_coverage_min": 2,
+    "unsupported_unilateral_cue_not_increase": true
+  },
+  "early_stop": "At40/80/120updates olddev32responses;stopif>=4netactivityloss(score<=19/32)ontwoconsecutivechecksorunsupportedmedical/pressurecorrection. No extraepochs.",
+  "diagnostic_evidence": "learning_dynamics_2026-11-03;newcompletion0.8913\u21920.5836,butnewactivity0.4132\u21920.6931;replaycompletion0.0994\u21920.1252;trainingvideoswapretainsdiscriminationwhiledevpaircollapsesbothtemplates;hypothesisnotproven"
+}

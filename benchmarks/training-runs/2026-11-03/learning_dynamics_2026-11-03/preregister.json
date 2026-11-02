@@ -1,0 +1,32 @@
+{
+  "training_sample_indices": [
+    0,
+    5,
+    9,
+    32,
+    44,
+    50,
+    74,
+    80
+  ],
+  "selection": "fixed8 trainingexamples:4new(standing,explicitsetup,shortsquat,longsquat),4replay(EnglishandSpanishsquat/standing). Chosen before losses/generations.",
+  "swap_pairs": [
+    {
+      "role": "training",
+      "source_id": "mqYI2gZwHdg",
+      "standing": "mqYI2gZwHdg-3-7",
+      "squat": "mqYI2gZwHdg-24-28"
+    },
+    {
+      "role": "development",
+      "source_id": "xsjkOnpLuFg",
+      "standing": "xsjkOnpLuFg-3-7",
+      "squat": "xsjkOnpLuFg-28-32"
+    }
+  ],
+  "swap_conditions": "2templates x sameprompt within eachpair x opposingactualvideos x2frozenmodels;16generations",
+  "loss_conditions": "exactactualtrainprompt,target,frames on8examples x2models;16forwardpasses;semanticvalueNLL activity/cue/unknown,not syntax dilution",
+  "training_updates": 0,
+  "purpose": "Distinguish training-fit changes and visual/template dependence; single smallpanel cannotproveuniquecause",
+  "branch_gate": "If304 fits continuation training better but losesmatcheddev discrimination and152remainsbetter, overadaptation hypothesis justifies one preregisteredlowerLR controlledbranch. Iflabels/inputcontradictionsfound fix thosefirst. No automaticepochincrease."
+}

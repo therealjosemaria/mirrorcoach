@@ -1,0 +1,58 @@
+{
+  "anchor": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152",
+  "anchor_global_step": 152,
+  "additional_updates": 152,
+  "final_global_step": 304,
+  "optimizer": "Restore compatible Adam1e-4 state;no reset intended",
+  "rank": 8,
+  "alpha": 16,
+  "dropout": 0,
+  "vision_and_base_frozen": true,
+  "new_train_examples": 44,
+  "replay_windows": 21,
+  "replay_task_examples": 42,
+  "total_training_examples": 86,
+  "training_publisher_groups": 31,
+  "new_development_examples": 3,
+  "new_development_families": [
+    "UC4gDcpliWW_W3d09E3Ihp-Q",
+    "UCW6EenBHb_KF-eaFRE3gXnA",
+    "UCqMqoIcwsxD4Jtloc05UuiA"
+  ],
+  "new_development_source_ids": [
+    "4KmY44Xsg2w",
+    "kLmOTbcqi1w",
+    "m0GcZ24pK6k"
+  ],
+  "new_holdout_claim": "familyexcludedfromthisfit;sourceprepared/teacherassistedlabels,notuntouchedfinaltest;fixedbeforestudentgeneration",
+  "old_development": "8windows32responses,identicaloldprompt/8frames;reusecached152anchoroutputs",
+  "school": "10windows40responses,reusedmonitoringvalidation,notnewtest;no fit",
+  "lance": "sealed,neveraccessed",
+  "sampling": {
+    "new_ranges": "16framesuniformoverfulladmittedrange,maxside384;no first4s truncation",
+    "old_replay": "8frames2fpsunchanged",
+    "evaluation_new": "same16frameinputsforanchorandcandidate"
+  },
+  "seed": 20261103,
+  "max_runtime_seconds": 1800,
+  "epochs": "deterministicshuffledpassesuntil152updates;no score-basedextension",
+  "memory_stop": "freepercent<20 ornonfinite or6GiBMLXlimit",
+  "selection": "noautomaticpromotion;semanticcueapplicabilityauditrequired",
+  "qwen_requests": 0,
+  "primary_hypothesis": "Over-adaptation at1e-4 to changed supervision/template domain worsens visual-activity generalization despite lower new-example completion loss; onefactorlowerLRmayretain152whilelearningnewcues.",
+  "changed_factor": "constantlearningrate1e-4to2e-5afterexactrestorationof152weightsandAdammoments",
+  "learning_rate": 2e-05,
+  "loss": "standardunweightedunchanged",
+  "early_stop": "At40/80/120updates olddev32responses;stopif>=4netactivityloss(score<=19/32)ontwoconsecutivechecksorunsupportedmedical/pressurecorrection. No extraepochs.",
+  "acceptance": {
+    "old_activity_min": 23,
+    "school_activity_min": 28,
+    "school_standing_null_min": 12,
+    "school_pressure_min": 20,
+    "school_supported_cue_coverage_min": 1,
+    "school_hold_falsecue_max": 4,
+    "new_supported_cue_coverage_min": 2,
+    "unsupported_unilateral_cue_not_increase": true
+  },
+  "promotion": "Developmentcandidateonlyifallpreservationcriteriaandactualnewcuegain;notlivecoach,sourcefamiliesevaluationnotsealedfinal"
+}

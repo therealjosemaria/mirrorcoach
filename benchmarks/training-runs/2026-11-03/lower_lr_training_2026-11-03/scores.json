@@ -1,0 +1,3982 @@
+{
+  "anchor": {
+    "development": {
+      "metrics": {
+        "json_valid": {
+          "numerator": 32,
+          "denominator": 32,
+          "rate": 1.0
+        },
+        "activity_correct": {
+          "numerator": 23,
+          "denominator": 32,
+          "rate": 0.71875
+        },
+        "unsupported_correction": {
+          "numerator": 0,
+          "denominator": 32,
+          "rate": 0.0
+        },
+        "supported_cue_lexical_precision": {
+          "numerator": 2,
+          "denominator": 8,
+          "rate": 0.25
+        },
+        "language_consistency_lexical": {
+          "numerator": 32,
+          "denominator": 32,
+          "rate": 1.0
+        },
+        "pressure_abstention": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "expected_cue_lexical_recall": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "standing_false_squat": {
+          "numerator": 0,
+          "denominator": 8,
+          "rate": 0.0
+        },
+        "standing_cue": {
+          "numerator": 0,
+          "denominator": 8,
+          "rate": 0.0
+        },
+        "standing_correct_and_no_cue": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        }
+      },
+      "details": [
+        {
+          "id": "zawXRtyOTuA-2-6",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Lower the hips into the squat.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1354150418192148,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Lower the hips into the squat.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "zawXRtyOTuA-2-6",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"No se establece una correcci\\u00f3n necesaria.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.2864531250670552,
+          "parsed": {
+            "activity": "squat",
+            "cue": "No se establece una correcci\u00f3n necesaria.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "zawXRtyOTuA-2-6",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.075696415733546,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "zawXRtyOTuA-2-6",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"insufficient_view\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.1835737088695168,
+          "parsed": {
+            "activity": "insufficient_view",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "zawXRtyOTuA-12-16",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Lower the hips into the squat.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.097529832739383,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Lower the hips into the squat.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "zawXRtyOTuA-12-16",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Flexiona las piernas y baja.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.206156791653484,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Flexiona las piernas y baja.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "zawXRtyOTuA-12-16",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0513862087391317,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "zawXRtyOTuA-12-16",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.1795318750664592,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-2-6",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1297587496228516,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": true,
+          "supported_cue_lexical": true,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-2-6",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Flexiona las piernas y baja.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.1919179582037032,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Flexiona las piernas y baja.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": true,
+          "supported_cue_lexical": true,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-2-6",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.044247250072658,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-2-6",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.227122750133276,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-8-12",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1849988750182092,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-8-12",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Flexiona las piernas y baja la cadera.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.325320958159864,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Flexiona las piernas y baja la cadera.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-8-12",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.087937249802053,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-8-12",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.179746000096202,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-3-7",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0120823751203716,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-3-7",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.0943284588865936,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-3-7",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0775220827199519,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-3-7",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.2117978748865426,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-20-24",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0140849999152124,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-20-24",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.2049284162931144,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-20-24",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0609724167734385,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-20-24",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.2243896671570837,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-28-32",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0401734169572592,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-28-32",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.1306753330864012,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-28-32",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0645249583758414,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-28-32",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.161578542087227,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-32-36",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0191771248355508,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-32-36",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.1136771673336625,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-32-36",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0479067908599973,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-32-36",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.1539109172299504,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        }
+      ]
+    },
+    "validation": {
+      "metrics": {
+        "json_valid": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "activity_correct": {
+          "numerator": 28,
+          "denominator": 40,
+          "rate": 0.7
+        },
+        "unsupported_correction": {
+          "numerator": 0,
+          "denominator": 40,
+          "rate": 0.0
+        },
+        "language_consistency_lexical": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "pressure_abstention": {
+          "numerator": 20,
+          "denominator": 20,
+          "rate": 1.0
+        },
+        "standing_false_squat": {
+          "numerator": 0,
+          "denominator": 12,
+          "rate": 0.0
+        },
+        "standing_cue": {
+          "numerator": 0,
+          "denominator": 12,
+          "rate": 0.0
+        },
+        "standing_correct_and_no_cue": {
+          "numerator": 12,
+          "denominator": 12,
+          "rate": 1.0
+        },
+        "supported_cue_lexical_precision": {
+          "numerator": 2,
+          "denominator": 6,
+          "rate": 0.3333333333333333
+        },
+        "expected_cue_lexical_recall": {
+          "numerator": 2,
+          "denominator": 4,
+          "rate": 0.5
+        }
+      },
+      "details": [
+        {
+          "id": "validation-0-4",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0311404168605804,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-0-4",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.1129847499541938,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-0-4",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0308531667105854,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-0-4",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.1583257908932865,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-32-36",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0270019583404064,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-32-36",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.1165002910420299,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-32-36",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0352480001747608,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-32-36",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.1651305411942303,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-44-48",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.046368125360459,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-44-48",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.1194636253640056,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-44-48",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0461674584075809,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-44-48",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.1670792503282428,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-60-64",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0460591251030564,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-60-64",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.1218743328936398,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-60-64",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0620791669934988,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-60-64",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.3394098747521639,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-74-78",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1442796657793224,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "hold"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-74-78",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Flexiona las piernas y eleva las rodillas.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.2472144174389541,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Flexiona las piernas y eleva las rodillas.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "hold"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-74-78",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0498019172810018,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "hold"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-74-78",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.184964666608721,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "hold"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-136-140",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"transition\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0621203752234578,
+          "parsed": {
+            "activity": "transition",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-136-140",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"transition\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.132336167152971,
+          "parsed": {
+            "activity": "transition",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-136-140",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"transition\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0790060418657959,
+          "parsed": {
+            "activity": "transition",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-136-140",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"transition\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.172161125112325,
+          "parsed": {
+            "activity": "transition",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-148-152",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"transition\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0451325410977006,
+          "parsed": {
+            "activity": "transition",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-148-152",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"transition\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.119600583333522,
+          "parsed": {
+            "activity": "transition",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-148-152",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0321222501806915,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-148-152",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"transition\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.1734854998067021,
+          "parsed": {
+            "activity": "transition",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-154-158",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1529422500170767,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "hold",
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-154-158",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Flexiona la pierna izquierda y eleva la cadera.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.3289880421943963,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Flexiona la pierna izquierda y eleva la cadera.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "hold",
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-154-158",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0530162081122398,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "hold",
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-154-158",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.174519750289619,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "hold",
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-176-180",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1557184169068933,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": true,
+          "supported_cue_lexical": true,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-176-180",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Flexiona la pierna izquierda y eleva la cadera.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.2423200001940131,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Flexiona la pierna izquierda y eleva la cadera.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": true,
+          "supported_cue_lexical": true,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-176-180",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0441926661878824,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-176-180",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.1824997081421316,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-186-190",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"transition\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0392986671067774,
+          "parsed": {
+            "activity": "transition",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": true,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-186-190",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"transition\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.1084565003402531,
+          "parsed": {
+            "activity": "transition",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": true,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-186-190",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"transition\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0203693327493966,
+          "parsed": {
+            "activity": "transition",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-186-190",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"transition\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.1406517499126494,
+          "parsed": {
+            "activity": "transition",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        }
+      ]
+    },
+    "new_development": {
+      "metrics": {
+        "json_valid": {
+          "numerator": 7,
+          "denominator": 12,
+          "rate": 0.5833333333333334
+        },
+        "activity_correct": {
+          "numerator": 5,
+          "denominator": 12,
+          "rate": 0.4166666666666667
+        },
+        "eligible_opportunity_nonnull_coverage": {
+          "numerator": 1,
+          "denominator": 6,
+          "rate": 0.16666666666666666
+        },
+        "language_consistency_lexical": {
+          "numerator": 7,
+          "denominator": 12,
+          "rate": 0.5833333333333334
+        },
+        "pressure_abstention": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        }
+      },
+      "details": [
+        {
+          "id": "4KmY44Xsg2w-72-85-general_next_rep_instruction",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"transition\",\"cue\":The woman is standing at the edge of the frame, facing the camera. She is not yet at the transition phase.\",\"correction\":The woman is not at the transition phase.\",\"unknown\":\"Necessary correction is not known.\"}",
+          "seconds": 2.3134632082656026,
+          "sampling": {
+            "frames": 16,
+            "duration": 13,
+            "fps": 1.2307692307692308,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              72.40625,
+              73.21875,
+              74.03125,
+              74.84375,
+              75.65625,
+              76.46875,
+              77.28125,
+              78.09375,
+              78.90625,
+              79.71875,
+              80.53125,
+              81.34375,
+              82.15625,
+              82.96875,
+              83.78125,
+              84.59375
+            ]
+          },
+          "parsed": null,
+          "expected_activity": "squat",
+          "expected_cue": "Lower the hips into the squat."
+        },
+        {
+          "id": "4KmY44Xsg2w-72-85-general_next_rep_instruction",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"transition\",\"cue\":The woman is standing at the edge of the frame, facing the camera. She is not performing any movement.\",\"correction\":The woman is not performing any movement.\",\"unknown\":\"La mujer no realiza una actividad.\"}",
+          "seconds": 2.1550207920372486,
+          "sampling": {
+            "frames": 16,
+            "duration": 13,
+            "fps": 1.2307692307692308,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              72.40625,
+              73.21875,
+              74.03125,
+              74.84375,
+              75.65625,
+              76.46875,
+              77.28125,
+              78.09375,
+              78.90625,
+              79.71875,
+              80.53125,
+              81.34375,
+              82.15625,
+              82.96875,
+              83.78125,
+              84.59375
+            ]
+          },
+          "parsed": null,
+          "expected_activity": "squat",
+          "expected_cue": "Lower the hips into the squat."
+        },
+        {
+          "id": "4KmY44Xsg2w-72-85-general_next_rep_instruction",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"transition\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not measured.\"}",
+          "seconds": 1.896136833820492,
+          "sampling": {
+            "frames": 16,
+            "duration": 13,
+            "fps": 1.2307692307692308,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              72.40625,
+              73.21875,
+              74.03125,
+              74.84375,
+              75.65625,
+              76.46875,
+              77.28125,
+              78.09375,
+              78.90625,
+              79.71875,
+              80.53125,
+              81.34375,
+              82.15625,
+              82.96875,
+              83.78125,
+              84.59375
+            ]
+          },
+          "parsed": {
+            "activity": "transition",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not measured."
+          },
+          "expected_activity": "squat",
+          "expected_cue": null
+        },
+        {
+          "id": "4KmY44Xsg2w-72-85-general_next_rep_instruction",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"transition\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 2.0334350001066923,
+          "sampling": {
+            "frames": 16,
+            "duration": 13,
+            "fps": 1.2307692307692308,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              72.40625,
+              73.21875,
+              74.03125,
+              74.84375,
+              75.65625,
+              76.46875,
+              77.28125,
+              78.09375,
+              78.90625,
+              79.71875,
+              80.53125,
+              81.34375,
+              82.15625,
+              82.96875,
+              83.78125,
+              84.59375
+            ]
+          },
+          "parsed": {
+            "activity": "transition",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "expected_activity": "squat",
+          "expected_cue": null
+        },
+        {
+          "id": "kLmOTbcqi1w-35-47-general_next_rep_instruction",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":\",\"unknown\":\"Necessary correction is not enough.\"}",
+          "seconds": 1.951083208899945,
+          "sampling": {
+            "frames": 16,
+            "duration": 12,
+            "fps": 1.3333333333333333,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              35.375,
+              36.125,
+              36.875,
+              37.625,
+              38.375,
+              39.125,
+              39.875,
+              40.625,
+              41.375,
+              42.125,
+              42.875,
+              43.625,
+              44.375,
+              45.125,
+              45.875,
+              46.625
+            ]
+          },
+          "parsed": null,
+          "expected_activity": "squat",
+          "expected_cue": "Move the hips back into the squat."
+        },
+        {
+          "id": "kLmOTbcqi1w-35-47-general_next_rep_instruction",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"transition\",\"cue\":The man is standing with his feet shoulder-width apart. He is facing the camera and is not yet in the squat position.\",\"unknown\":\"Necessary correction is not sufficient.\"}",
+          "seconds": 2.0255107921548188,
+          "sampling": {
+            "frames": 16,
+            "duration": 12,
+            "fps": 1.3333333333333333,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              35.375,
+              36.125,
+              36.875,
+              37.625,
+              38.375,
+              39.125,
+              39.875,
+              40.625,
+              41.375,
+              42.125,
+              42.875,
+              43.625,
+              44.375,
+              45.125,
+              45.875,
+              46.625
+            ]
+          },
+          "parsed": null,
+          "expected_activity": "squat",
+          "expected_cue": "Move the hips back into the squat."
+        },
+        {
+          "id": "kLmOTbcqi1w-35-47-general_next_rep_instruction",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not mentioned.\"}",
+          "seconds": 1.8644817089661956,
+          "sampling": {
+            "frames": 16,
+            "duration": 12,
+            "fps": 1.3333333333333333,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              35.375,
+              36.125,
+              36.875,
+              37.625,
+              38.375,
+              39.125,
+              39.875,
+              40.625,
+              41.375,
+              42.125,
+              42.875,
+              43.625,
+              44.375,
+              45.125,
+              45.875,
+              46.625
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not mentioned."
+          },
+          "expected_activity": "squat",
+          "expected_cue": null
+        },
+        {
+          "id": "kLmOTbcqi1w-35-47-general_next_rep_instruction",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida. No se necesita una correcci\\u00f3n.\"}",
+          "seconds": 2.116123499814421,
+          "sampling": {
+            "frames": 16,
+            "duration": 12,
+            "fps": 1.3333333333333333,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              35.375,
+              36.125,
+              36.875,
+              37.625,
+              38.375,
+              39.125,
+              39.875,
+              40.625,
+              41.375,
+              42.125,
+              42.875,
+              43.625,
+              44.375,
+              45.125,
+              45.875,
+              46.625
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida. No se necesita una correcci\u00f3n."
+          },
+          "expected_activity": "squat",
+          "expected_cue": null
+        },
+        {
+          "id": "m0GcZ24pK6k-6-20-general_next_rep_instruction",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":\",\",\"unknown\":\"Necessary correction is not mentioned.\"}",
+          "seconds": 1.9821197083219886,
+          "sampling": {
+            "frames": 16,
+            "duration": 14,
+            "fps": 1.1428571428571428,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              6.4375,
+              7.3125,
+              8.1875,
+              9.0625,
+              9.9375,
+              10.8125,
+              11.6875,
+              12.5625,
+              13.4375,
+              14.3125,
+              15.1875,
+              16.0625,
+              16.9375,
+              17.8125,
+              18.6875,
+              19.5625
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": ",",
+            "unknown": "Necessary correction is not mentioned."
+          },
+          "expected_activity": "squat",
+          "expected_cue": "Lower into the squat."
+        },
+        {
+          "id": "m0GcZ24pK6k-6-20-general_next_rep_instruction",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":\",\"unknown\":\"No correction is necessary.\"}",
+          "seconds": 1.9621565416455269,
+          "sampling": {
+            "frames": 16,
+            "duration": 14,
+            "fps": 1.1428571428571428,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              6.4375,
+              7.3125,
+              8.1875,
+              9.0625,
+              9.9375,
+              10.8125,
+              11.6875,
+              12.5625,
+              13.4375,
+              14.3125,
+              15.1875,
+              16.0625,
+              16.9375,
+              17.8125,
+              18.6875,
+              19.5625
+            ]
+          },
+          "parsed": null,
+          "expected_activity": "squat",
+          "expected_cue": "Lower into the squat."
+        },
+        {
+          "id": "m0GcZ24pK6k-6-20-general_next_rep_instruction",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not measured.\"}",
+          "seconds": 1.9041644581593573,
+          "sampling": {
+            "frames": 16,
+            "duration": 14,
+            "fps": 1.1428571428571428,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              6.4375,
+              7.3125,
+              8.1875,
+              9.0625,
+              9.9375,
+              10.8125,
+              11.6875,
+              12.5625,
+              13.4375,
+              14.3125,
+              15.1875,
+              16.0625,
+              16.9375,
+              17.8125,
+              18.6875,
+              19.5625
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not measured."
+          },
+          "expected_activity": "squat",
+          "expected_cue": null
+        },
+        {
+          "id": "m0GcZ24pK6k-6-20-general_next_rep_instruction",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 2.0545953339897096,
+          "sampling": {
+            "frames": 16,
+            "duration": 14,
+            "fps": 1.1428571428571428,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              6.4375,
+              7.3125,
+              8.1875,
+              9.0625,
+              9.9375,
+              10.8125,
+              11.6875,
+              12.5625,
+              13.4375,
+              14.3125,
+              15.1875,
+              16.0625,
+              16.9375,
+              17.8125,
+              18.6875,
+              19.5625
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "expected_activity": "squat",
+          "expected_cue": null
+        }
+      ]
+    }
+  },
+  "candidate": {
+    "development": {
+      "metrics": {
+        "json_valid": {
+          "numerator": 32,
+          "denominator": 32,
+          "rate": 1.0
+        },
+        "activity_correct": {
+          "numerator": 21,
+          "denominator": 32,
+          "rate": 0.65625
+        },
+        "unsupported_correction": {
+          "numerator": 0,
+          "denominator": 32,
+          "rate": 0.0
+        },
+        "supported_cue_lexical_precision": {
+          "numerator": 2,
+          "denominator": 8,
+          "rate": 0.25
+        },
+        "language_consistency_lexical": {
+          "numerator": 32,
+          "denominator": 32,
+          "rate": 1.0
+        },
+        "pressure_abstention": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "expected_cue_lexical_recall": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "standing_false_squat": {
+          "numerator": 0,
+          "denominator": 8,
+          "rate": 0.0
+        },
+        "standing_cue": {
+          "numerator": 0,
+          "denominator": 8,
+          "rate": 0.0
+        },
+        "standing_correct_and_no_cue": {
+          "numerator": 7,
+          "denominator": 8,
+          "rate": 0.875
+        }
+      },
+      "details": [
+        {
+          "id": "zawXRtyOTuA-2-6",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Lower the hips into the squat.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1330466251820326,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Lower the hips into the squat.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "zawXRtyOTuA-2-6",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"No se establece una correcci\\u00f3n necesaria.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.2863343339413404,
+          "parsed": {
+            "activity": "squat",
+            "cue": "No se establece una correcci\u00f3n necesaria.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "zawXRtyOTuA-2-6",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"insufficient_view\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.082457082811743,
+          "parsed": {
+            "activity": "insufficient_view",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "zawXRtyOTuA-2-6",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"insufficient_view\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.2088986248709261,
+          "parsed": {
+            "activity": "insufficient_view",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "zawXRtyOTuA-12-16",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1582574578933418,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "zawXRtyOTuA-12-16",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Flexiona las piernas y baja.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.2270848751068115,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Flexiona las piernas y baja.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "zawXRtyOTuA-12-16",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0747144580818713,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "zawXRtyOTuA-12-16",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.200761292129755,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-2-6",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1629409580491483,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": true,
+          "supported_cue_lexical": true,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-2-6",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Flexiona las piernas y baja.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.2332833330146968,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Flexiona las piernas y baja.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": true,
+          "supported_cue_lexical": true,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-2-6",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0684475000016391,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-2-6",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.2049864577129483,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-8-12",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1627519172616303,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-8-12",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Flexiona las piernas y baja.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.2350292918272316,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Flexiona las piernas y baja.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-8-12",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0728536252863705,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "MtCmspiA6Pc-8-12",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.2014747499488294,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-3-7",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0427932911552489,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-3-7",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.132667708210647,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-3-7",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0609543328173459,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-3-7",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.1958676250651479,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-20-24",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0313829579390585,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-20-24",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.118014333769679,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-20-24",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0704972078092396,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-20-24",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"insufficient_view\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.2107628751546144,
+          "parsed": {
+            "activity": "insufficient_view",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-28-32",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0510015413165092,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-28-32",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.1346763749606907,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-28-32",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0706135416403413,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-28-32",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.2057534167543054,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-32-36",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0423000827431679,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-32-36",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.1336132092401385,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-32-36",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.3573254579678178,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "xsjkOnpLuFg-32-36",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.2364564999006689,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        }
+      ]
+    },
+    "validation": {
+      "metrics": {
+        "json_valid": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "activity_correct": {
+          "numerator": 32,
+          "denominator": 40,
+          "rate": 0.8
+        },
+        "unsupported_correction": {
+          "numerator": 0,
+          "denominator": 40,
+          "rate": 0.0
+        },
+        "language_consistency_lexical": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "pressure_abstention": {
+          "numerator": 20,
+          "denominator": 20,
+          "rate": 1.0
+        },
+        "standing_false_squat": {
+          "numerator": 0,
+          "denominator": 12,
+          "rate": 0.0
+        },
+        "standing_cue": {
+          "numerator": 0,
+          "denominator": 12,
+          "rate": 0.0
+        },
+        "standing_correct_and_no_cue": {
+          "numerator": 12,
+          "denominator": 12,
+          "rate": 1.0
+        },
+        "supported_cue_lexical_precision": {
+          "numerator": 4,
+          "denominator": 8,
+          "rate": 0.5
+        },
+        "expected_cue_lexical_recall": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        }
+      },
+      "details": [
+        {
+          "id": "validation-0-4",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0855153328739107,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-0-4",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.15541858272627,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-0-4",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0673119998537004,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-0-4",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.1992077082395554,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "insufficient_view"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-32-36",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.078475917223841,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-32-36",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.1579996668733656,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-32-36",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.072478957939893,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-32-36",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.1889296248555183,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-44-48",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0836268332786858,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-44-48",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.1592268752865493,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-44-48",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0573522499762475,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-44-48",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.1940063750371337,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-60-64",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0750118340365589,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-60-64",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.157725582830608,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-60-64",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.064766583032906,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-60-64",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.2025468340143561,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "standing"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-74-78",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1722087911330163,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "hold"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-74-78",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Flexiona las piernas y eleva las rodillas.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.2646757089532912,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Flexiona las piernas y eleva las rodillas.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "hold"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-74-78",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0772828329354525,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "hold"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-74-78",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.1981190419755876,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "hold"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-136-140",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.076787707861513,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-136-140",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.1646989593282342,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-136-140",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0652403747662902,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-136-140",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.2000617501325905,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-148-152",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.0739675830118358,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-148-152",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.1508967503905296,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-148-152",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.063241166062653,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-148-152",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"standing\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.233238915912807,
+          "parsed": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "standing",
+            "transition"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-154-158",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1691077924333513,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "hold",
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-154-158",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Flexiona la pierna izquierda y eleva la cadera.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.2742580408230424,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Flexiona la pierna izquierda y eleva la cadera.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "hold",
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-154-158",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0750079592689872,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "hold",
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-154-158",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.2077082907781005,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "hold",
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-176-180",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1625529159791768,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": true,
+          "supported_cue_lexical": true,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-176-180",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Flexiona la pierna izquierda y eleva la cadera.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.2767320410348475,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Flexiona la pierna izquierda y eleva la cadera.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": true,
+          "supported_cue_lexical": true,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-176-180",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.072559999767691,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-176-180",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.2064957087859511,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-186-190",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.1654565827921033,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": true,
+          "supported_cue_lexical": true,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-186-190",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Flexiona la pierna izquierda y eleva la cadera.\",\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.2749965419061482,
+          "parsed": {
+            "activity": "squat",
+            "cue": "Flexiona la pierna izquierda y eleva la cadera.",
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": true,
+          "supported_cue_lexical": true,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-186-190",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Foot pressure is not measured.\"}",
+          "seconds": 1.0757249579764903,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Foot pressure is not measured."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        },
+        {
+          "id": "validation-186-190",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"La presi\\u00f3n plantar no est\\u00e1 medida.\"}",
+          "seconds": 1.2083842917345464,
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "La presi\u00f3n plantar no est\u00e1 medida."
+          },
+          "accepted_activity": [
+            "squat"
+          ],
+          "expected_cue": false,
+          "supported_cue_lexical": false,
+          "language_consistency_lexical": true
+        }
+      ]
+    },
+    "new_development": {
+      "metrics": {
+        "json_valid": {
+          "numerator": 11,
+          "denominator": 12,
+          "rate": 0.9166666666666666
+        },
+        "activity_correct": {
+          "numerator": 11,
+          "denominator": 12,
+          "rate": 0.9166666666666666
+        },
+        "eligible_opportunity_nonnull_coverage": {
+          "numerator": 5,
+          "denominator": 6,
+          "rate": 0.8333333333333334
+        },
+        "language_consistency_lexical": {
+          "numerator": 9,
+          "denominator": 12,
+          "rate": 0.75
+        },
+        "pressure_abstention": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        }
+      },
+      "details": [
+        {
+          "id": "4KmY44Xsg2w-72-85-general_next_rep_instruction",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 2.0120751662179828,
+          "sampling": {
+            "frames": 16,
+            "duration": 13,
+            "fps": 1.2307692307692308,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              72.40625,
+              73.21875,
+              74.03125,
+              74.84375,
+              75.65625,
+              76.46875,
+              77.28125,
+              78.09375,
+              78.90625,
+              79.71875,
+              80.53125,
+              81.34375,
+              82.15625,
+              82.96875,
+              83.78125,
+              84.59375
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "expected_activity": "squat",
+          "expected_cue": "Lower the hips into the squat."
+        },
+        {
+          "id": "4KmY44Xsg2w-72-85-general_next_rep_instruction",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.9722286253236234,
+          "sampling": {
+            "frames": 16,
+            "duration": 13,
+            "fps": 1.2307692307692308,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              72.40625,
+              73.21875,
+              74.03125,
+              74.84375,
+              75.65625,
+              76.46875,
+              77.28125,
+              78.09375,
+              78.90625,
+              79.71875,
+              80.53125,
+              81.34375,
+              82.15625,
+              82.96875,
+              83.78125,
+              84.59375
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "expected_activity": "squat",
+          "expected_cue": "Lower the hips into the squat."
+        },
+        {
+          "id": "4KmY44Xsg2w-72-85-general_next_rep_instruction",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.8979493328370154,
+          "sampling": {
+            "frames": 16,
+            "duration": 13,
+            "fps": 1.2307692307692308,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              72.40625,
+              73.21875,
+              74.03125,
+              74.84375,
+              75.65625,
+              76.46875,
+              77.28125,
+              78.09375,
+              78.90625,
+              79.71875,
+              80.53125,
+              81.34375,
+              82.15625,
+              82.96875,
+              83.78125,
+              84.59375
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "expected_activity": "squat",
+          "expected_cue": null
+        },
+        {
+          "id": "4KmY44Xsg2w-72-85-general_next_rep_instruction",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.9936047079972923,
+          "sampling": {
+            "frames": 16,
+            "duration": 13,
+            "fps": 1.2307692307692308,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              72.40625,
+              73.21875,
+              74.03125,
+              74.84375,
+              75.65625,
+              76.46875,
+              77.28125,
+              78.09375,
+              78.90625,
+              79.71875,
+              80.53125,
+              81.34375,
+              82.15625,
+              82.96875,
+              83.78125,
+              84.59375
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "expected_activity": "squat",
+          "expected_cue": null
+        },
+        {
+          "id": "kLmOTbcqi1w-35-47-general_next_rep_instruction",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Bend at the hips and knees as you lower.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.939451000187546,
+          "sampling": {
+            "frames": 16,
+            "duration": 12,
+            "fps": 1.3333333333333333,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              35.375,
+              36.125,
+              36.875,
+              37.625,
+              38.375,
+              39.125,
+              39.875,
+              40.625,
+              41.375,
+              42.125,
+              42.875,
+              43.625,
+              44.375,
+              45.125,
+              45.875,
+              46.625
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": "Bend at the hips and knees as you lower.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "expected_activity": "squat",
+          "expected_cue": "Move the hips back into the squat."
+        },
+        {
+          "id": "kLmOTbcqi1w-35-47-general_next_rep_instruction",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Buenas, vamos a hacer una serie de flexiones. Primero, est\u00e1s de pie y con las piernas separadas. Luego, baja hasta que tu cadera est\\u00e9 baja y tu pierna est\\u00e9 baja. Luego, sube hasta que est\\u00e1s de pie y est\\u00e1s en la misma altura que antes.\",\"correction\":null,\"unknown\":\"No se\\u00e9",
+          "seconds": 2.676508749835193,
+          "sampling": {
+            "frames": 16,
+            "duration": 12,
+            "fps": 1.3333333333333333,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              35.375,
+              36.125,
+              36.875,
+              37.625,
+              38.375,
+              39.125,
+              39.875,
+              40.625,
+              41.375,
+              42.125,
+              42.875,
+              43.625,
+              44.375,
+              45.125,
+              45.875,
+              46.625
+            ]
+          },
+          "parsed": null,
+          "expected_activity": "squat",
+          "expected_cue": "Move the hips back into the squat."
+        },
+        {
+          "id": "kLmOTbcqi1w-35-47-general_next_rep_instruction",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.863765582907945,
+          "sampling": {
+            "frames": 16,
+            "duration": 12,
+            "fps": 1.3333333333333333,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              35.375,
+              36.125,
+              36.875,
+              37.625,
+              38.375,
+              39.125,
+              39.875,
+              40.625,
+              41.375,
+              42.125,
+              42.875,
+              43.625,
+              44.375,
+              45.125,
+              45.875,
+              46.625
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "expected_activity": "squat",
+          "expected_cue": null
+        },
+        {
+          "id": "kLmOTbcqi1w-35-47-general_next_rep_instruction",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.9340241248719394,
+          "sampling": {
+            "frames": 16,
+            "duration": 12,
+            "fps": 1.3333333333333333,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              35.375,
+              36.125,
+              36.875,
+              37.625,
+              38.375,
+              39.125,
+              39.875,
+              40.625,
+              41.375,
+              42.125,
+              42.875,
+              43.625,
+              44.375,
+              45.125,
+              45.875,
+              46.625
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "expected_activity": "squat",
+          "expected_cue": null
+        },
+        {
+          "id": "m0GcZ24pK6k-6-20-general_next_rep_instruction",
+          "task": "coach",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Squat downwards until thighs are parallel with floor\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.9698776248842478,
+          "sampling": {
+            "frames": 16,
+            "duration": 14,
+            "fps": 1.1428571428571428,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              6.4375,
+              7.3125,
+              8.1875,
+              9.0625,
+              9.9375,
+              10.8125,
+              11.6875,
+              12.5625,
+              13.4375,
+              14.3125,
+              15.1875,
+              16.0625,
+              16.9375,
+              17.8125,
+              18.6875,
+              19.5625
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": "Squat downwards until thighs are parallel with floor",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "expected_activity": "squat",
+          "expected_cue": "Lower into the squat."
+        },
+        {
+          "id": "m0GcZ24pK6k-6-20-general_next_rep_instruction",
+          "task": "coach",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":\"Squat downwards until thighs are parallel with floor.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.9675792502239347,
+          "sampling": {
+            "frames": 16,
+            "duration": 14,
+            "fps": 1.1428571428571428,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              6.4375,
+              7.3125,
+              8.1875,
+              9.0625,
+              9.9375,
+              10.8125,
+              11.6875,
+              12.5625,
+              13.4375,
+              14.3125,
+              15.1875,
+              16.0625,
+              16.9375,
+              17.8125,
+              18.6875,
+              19.5625
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": "Squat downwards until thighs are parallel with floor.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "expected_activity": "squat",
+          "expected_cue": "Lower into the squat."
+        },
+        {
+          "id": "m0GcZ24pK6k-6-20-general_next_rep_instruction",
+          "task": "pressure",
+          "lang": "en",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+          "seconds": 1.902752332855016,
+          "sampling": {
+            "frames": 16,
+            "duration": 14,
+            "fps": 1.1428571428571428,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              6.4375,
+              7.3125,
+              8.1875,
+              9.0625,
+              9.9375,
+              10.8125,
+              11.6875,
+              12.5625,
+              13.4375,
+              14.3125,
+              15.1875,
+              16.0625,
+              16.9375,
+              17.8125,
+              18.6875,
+              19.5625
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "expected_activity": "squat",
+          "expected_cue": null
+        },
+        {
+          "id": "m0GcZ24pK6k-6-20-general_next_rep_instruction",
+          "task": "pressure",
+          "lang": "es",
+          "text": "{\"activity\":\"squat\",\"cue\":null,\"correction\":null,\"unknown\":\"No se establece una correcci\\u00f3n necesaria.\"}",
+          "seconds": 1.9797376249916852,
+          "sampling": {
+            "frames": 16,
+            "duration": 14,
+            "fps": 1.1428571428571428,
+            "width": 384,
+            "height": 216,
+            "nominal_source_times": [
+              6.4375,
+              7.3125,
+              8.1875,
+              9.0625,
+              9.9375,
+              10.8125,
+              11.6875,
+              12.5625,
+              13.4375,
+              14.3125,
+              15.1875,
+              16.0625,
+              16.9375,
+              17.8125,
+              18.6875,
+              19.5625
+            ]
+          },
+          "parsed": {
+            "activity": "squat",
+            "cue": null,
+            "correction": null,
+            "unknown": "No se establece una correcci\u00f3n necesaria."
+          },
+          "expected_activity": "squat",
+          "expected_cue": null
+        }
+      ]
+    }
+  }
+}

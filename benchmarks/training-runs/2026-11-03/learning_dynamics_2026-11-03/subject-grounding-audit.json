@@ -1,0 +1,12 @@
+{
+  "scope": "Read-only provenance audit; no dataset edits",
+  "example_id": "8uoaYwS6iFM-20-24-movement_coaching",
+  "reviewed_intended_subject": "grey-shirted person at right remains standing",
+  "other_visible_actor": "black-clothed coach at left visibly bends toward squat near interval end",
+  "training_prompt_subject": "Focus on the demonstrator,not reflections or another coach.",
+  "gap": "No visual identifier is supplied for intended grey-shirted subject; another actor performs squat motion. Generic demonstrator reference can be ambiguous; source-wide activity label cannot disambiguate intended person.",
+  "status": "Concrete subject-grounding information loss between review evidence and training prompt; not proof of whole regression cause",
+  "second_example": "P-yaD24bUE8-40-44:woman left demonstrates squat early,then stands;male coach right remains standing. Intended subject and temporal scope should be explicit.",
+  "frozen_data_policy": "Do not change current experiment mid-run; no new training branch this cycle",
+  "next_specific_check": "On same existing IU video,neutral explicit clothing/position subject IDs versus genericdemonstrator prompt,with no activity words in subject descriptors; conditional expected activity fromreview. No sealed data."
+}

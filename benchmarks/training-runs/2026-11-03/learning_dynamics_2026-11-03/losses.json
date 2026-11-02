@@ -1,0 +1,706 @@
+[
+  {
+    "model": "step152",
+    "index": 0,
+    "id": "8uoaYwS6iFM-20-24-movement_coaching",
+    "kind": "new",
+    "target": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "prompt": "Inspect only these ordered video frames. Focus on the demonstrator,not reflections or another coach. Selected task: ordinary_bodyweight. Requested intent: movement_coaching. Return ONLY JSON with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. Give at most one applicable general teaching cue for the selected drill when movement evidence supports it. A deliberate pause/hold is not an error. Do not invent left/right asymmetry,knee lifting,3D rotation,spinal curvature,pressure ratios or injury risk. A general teaching cue is not a verified necessary correction. If visibility or context is insufficient,abstain. Write cue and unknown in English.",
+    "sampling": {
+      "frames": 16,
+      "duration": 4,
+      "fps": 4.0,
+      "width": 384,
+      "height": 216,
+      "nominal_source_times": [
+        20.125,
+        20.375,
+        20.625,
+        20.875,
+        21.125,
+        21.375,
+        21.625,
+        21.875,
+        22.125,
+        22.375,
+        22.625,
+        22.875,
+        23.125,
+        23.375,
+        23.625,
+        23.875
+      ]
+    },
+    "completion_tokens": 26,
+    "completion_nll": 0.12430715560913086,
+    "fields": {
+      "activity": {
+        "tokens": 1,
+        "mean_nll": 0.25284847617149353
+      },
+      "cue": {
+        "tokens": 1,
+        "mean_nll": 0.3495979309082031
+      },
+      "unknown": {
+        "tokens": 7,
+        "mean_nll": 0.33142074942588806
+      }
+    }
+  },
+  {
+    "model": "step152",
+    "index": 5,
+    "id": "P-yaD24bUE8-0-4-setup_instruction",
+    "kind": "new",
+    "target": {
+      "activity": "standing",
+      "cue": "Use a slightly wider than hip-width stance with slightly outward toes for this demonstration.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "prompt": "Inspect only these ordered video frames. Focus on the demonstrator,not reflections or another coach. Selected task: ordinary_bodyweight. Requested intent: setup_instruction. Return ONLY JSON with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. Setup instruction is explicitly requested;one general stance/setup suggestion may be appropriate even while standing. A deliberate pause/hold is not an error. Do not invent left/right asymmetry,knee lifting,3D rotation,spinal curvature,pressure ratios or injury risk. A general teaching cue is not a verified necessary correction. If visibility or context is insufficient,abstain. Write cue and unknown in English.",
+    "sampling": {
+      "frames": 16,
+      "duration": 4,
+      "fps": 4.0,
+      "width": 384,
+      "height": 216,
+      "nominal_source_times": [
+        0.125,
+        0.375,
+        0.625,
+        0.875,
+        1.125,
+        1.375,
+        1.625,
+        1.875,
+        2.125,
+        2.375,
+        2.625,
+        2.875,
+        3.125,
+        3.375,
+        3.625,
+        3.875
+      ]
+    },
+    "completion_tokens": 40,
+    "completion_nll": 1.9581855535507202,
+    "fields": {
+      "activity": {
+        "tokens": 1,
+        "mean_nll": 0.02346566691994667
+      },
+      "cue": {
+        "tokens": 16,
+        "mean_nll": 4.519218921661377
+      },
+      "unknown": {
+        "tokens": 7,
+        "mean_nll": 0.36481210589408875
+      }
+    }
+  },
+  {
+    "model": "step152",
+    "index": 9,
+    "id": "P-yaD24bUE8-40-44-movement_coaching",
+    "kind": "new",
+    "target": {
+      "activity": "squat",
+      "cue": "Lower the hips into the squat.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "prompt": "Inspect only these ordered video frames. Focus on the demonstrator,not reflections or another coach. Selected task: ordinary_bodyweight. Requested intent: movement_coaching. Return ONLY JSON with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. Give at most one applicable general teaching cue for the selected drill when movement evidence supports it. A deliberate pause/hold is not an error. Do not invent left/right asymmetry,knee lifting,3D rotation,spinal curvature,pressure ratios or injury risk. A general teaching cue is not a verified necessary correction. If visibility or context is insufficient,abstain. Write cue and unknown in English.",
+    "sampling": {
+      "frames": 16,
+      "duration": 4,
+      "fps": 4.0,
+      "width": 384,
+      "height": 216,
+      "nominal_source_times": [
+        40.125,
+        40.375,
+        40.625,
+        40.875,
+        41.125,
+        41.375,
+        41.625,
+        41.875,
+        42.125,
+        42.375,
+        42.625,
+        42.875,
+        43.125,
+        43.375,
+        43.625,
+        43.875
+      ]
+    },
+    "completion_tokens": 32,
+    "completion_nll": 0.3053444027900696,
+    "fields": {
+      "activity": {
+        "tokens": 2,
+        "mean_nll": 0.8497998118400574
+      },
+      "cue": {
+        "tokens": 7,
+        "mean_nll": 0.5790491104125977
+      },
+      "unknown": {
+        "tokens": 7,
+        "mean_nll": 0.3856387436389923
+      }
+    }
+  },
+  {
+    "model": "step152",
+    "index": 32,
+    "id": "YaXPRqUwItQ-48-64-general_next_rep_instruction",
+    "kind": "new",
+    "target": {
+      "activity": "squat",
+      "cue": "On your next repetition, move the hips back as you lower.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "prompt": "Inspect only these ordered video frames. Focus on the demonstrator,not reflections or another coach. Selected task: ordinary_bodyweight. Requested intent: general_next_rep_instruction. Return ONLY JSON with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. Use the observed demonstration to give at most one supported general instruction for the next repetition,not a diagnosis of an error. A deliberate pause/hold is not an error. Do not invent left/right asymmetry,knee lifting,3D rotation,spinal curvature,pressure ratios or injury risk. A general teaching cue is not a verified necessary correction. If visibility or context is insufficient,abstain. Write cue and unknown in English.",
+    "sampling": {
+      "frames": 16,
+      "duration": 16,
+      "fps": 1.0,
+      "width": 384,
+      "height": 216,
+      "nominal_source_times": [
+        48.5,
+        49.5,
+        50.5,
+        51.5,
+        52.5,
+        53.5,
+        54.5,
+        55.5,
+        56.5,
+        57.5,
+        58.5,
+        59.5,
+        60.5,
+        61.5,
+        62.5,
+        63.5
+      ]
+    },
+    "completion_tokens": 38,
+    "completion_nll": 1.1771775484085083,
+    "fields": {
+      "activity": {
+        "tokens": 2,
+        "mean_nll": 0.5267825126647949
+      },
+      "cue": {
+        "tokens": 13,
+        "mean_nll": 2.917388677597046
+      },
+      "unknown": {
+        "tokens": 7,
+        "mean_nll": 0.6408586502075195
+      }
+    }
+  },
+  {
+    "model": "step152",
+    "index": 44,
+    "id": "_cejdPlc4qw-0-4-coach",
+    "kind": "replay",
+    "target": {
+      "activity": "squat",
+      "cue": "Lower the hips into the squat.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+    "sampling": {
+      "frames": 8,
+      "fps": 2,
+      "duration": 4
+    },
+    "completion_tokens": 32,
+    "completion_nll": 0.08591804653406143,
+    "fields": {
+      "activity": {
+        "tokens": 2,
+        "mean_nll": 0.45539331436157227
+      },
+      "cue": {
+        "tokens": 7,
+        "mean_nll": 0.22495736181735992
+      },
+      "unknown": {
+        "tokens": 7,
+        "mean_nll": 0.004431868903338909
+      }
+    }
+  },
+  {
+    "model": "step152",
+    "index": 50,
+    "id": "mqYI2gZwHdg-3-7-coach",
+    "kind": "replay",
+    "target": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: bodyweight squat finisher. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+    "sampling": {
+      "frames": 8,
+      "fps": 2,
+      "duration": 4
+    },
+    "completion_tokens": 26,
+    "completion_nll": 0.016831647604703903,
+    "fields": {
+      "activity": {
+        "tokens": 1,
+        "mean_nll": 0.29892727732658386
+      },
+      "cue": {
+        "tokens": 1,
+        "mean_nll": 0.0010606384603306651
+      },
+      "unknown": {
+        "tokens": 7,
+        "mean_nll": 0.003936311695724726
+      }
+    }
+  },
+  {
+    "model": "step152",
+    "index": 74,
+    "id": "FoQzGbnn9Cg-122-126-coach",
+    "kind": "replay",
+    "target": {
+      "activity": "squat",
+      "cue": "Flexiona las piernas y lleva la cadera hacia atr\u00e1s.",
+      "correction": null,
+      "unknown": "No se establece una correcci\u00f3n necesaria."
+    },
+    "prompt": "Inspect only these ordered video frames. source demonstrator Selected task: squat-hold teaching demonstration. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in Spanish.",
+    "sampling": {
+      "frames": 8,
+      "fps": 2,
+      "duration": 4
+    },
+    "completion_tokens": 55,
+    "completion_nll": 0.2679140865802765,
+    "fields": {
+      "activity": {
+        "tokens": 2,
+        "mean_nll": 0.47006455063819885
+      },
+      "cue": {
+        "tokens": 21,
+        "mean_nll": 0.6192009449005127
+      },
+      "unknown": {
+        "tokens": 16,
+        "mean_nll": 0.014342458918690681
+      }
+    }
+  },
+  {
+    "model": "step152",
+    "index": 80,
+    "id": "AO99m52vrTM-10-14-coach",
+    "kind": "replay",
+    "target": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "No se establece una correcci\u00f3n necesaria."
+    },
+    "prompt": "Inspect only these ordered video frames. foreground demonstrator;mirrorreflectionisnotindependentperson/repetition Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in Spanish.",
+    "sampling": {
+      "frames": 8,
+      "fps": 2,
+      "duration": 4
+    },
+    "completion_tokens": 35,
+    "completion_nll": 0.026827489957213402,
+    "fields": {
+      "activity": {
+        "tokens": 1,
+        "mean_nll": 0.30752310156822205
+      },
+      "cue": {
+        "tokens": 1,
+        "mean_nll": 0.0014209183864295483
+      },
+      "unknown": {
+        "tokens": 16,
+        "mean_nll": 0.03519143909215927
+      }
+    }
+  },
+  {
+    "model": "step304",
+    "index": 0,
+    "id": "8uoaYwS6iFM-20-24-movement_coaching",
+    "kind": "new",
+    "target": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "prompt": "Inspect only these ordered video frames. Focus on the demonstrator,not reflections or another coach. Selected task: ordinary_bodyweight. Requested intent: movement_coaching. Return ONLY JSON with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. Give at most one applicable general teaching cue for the selected drill when movement evidence supports it. A deliberate pause/hold is not an error. Do not invent left/right asymmetry,knee lifting,3D rotation,spinal curvature,pressure ratios or injury risk. A general teaching cue is not a verified necessary correction. If visibility or context is insufficient,abstain. Write cue and unknown in English.",
+    "sampling": {
+      "frames": 16,
+      "duration": 4,
+      "fps": 4.0,
+      "width": 384,
+      "height": 216,
+      "nominal_source_times": [
+        20.125,
+        20.375,
+        20.625,
+        20.875,
+        21.125,
+        21.375,
+        21.625,
+        21.875,
+        22.125,
+        22.375,
+        22.625,
+        22.875,
+        23.125,
+        23.375,
+        23.625,
+        23.875
+      ]
+    },
+    "completion_tokens": 26,
+    "completion_nll": 0.006310329772531986,
+    "fields": {
+      "activity": {
+        "tokens": 1,
+        "mean_nll": 0.029915643855929375
+      },
+      "cue": {
+        "tokens": 1,
+        "mean_nll": 0.0020638848654925823
+      },
+      "unknown": {
+        "tokens": 7,
+        "mean_nll": 0.012608533725142479
+      }
+    }
+  },
+  {
+    "model": "step304",
+    "index": 5,
+    "id": "P-yaD24bUE8-0-4-setup_instruction",
+    "kind": "new",
+    "target": {
+      "activity": "standing",
+      "cue": "Use a slightly wider than hip-width stance with slightly outward toes for this demonstration.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "prompt": "Inspect only these ordered video frames. Focus on the demonstrator,not reflections or another coach. Selected task: ordinary_bodyweight. Requested intent: setup_instruction. Return ONLY JSON with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. Setup instruction is explicitly requested;one general stance/setup suggestion may be appropriate even while standing. A deliberate pause/hold is not an error. Do not invent left/right asymmetry,knee lifting,3D rotation,spinal curvature,pressure ratios or injury risk. A general teaching cue is not a verified necessary correction. If visibility or context is insufficient,abstain. Write cue and unknown in English.",
+    "sampling": {
+      "frames": 16,
+      "duration": 4,
+      "fps": 4.0,
+      "width": 384,
+      "height": 216,
+      "nominal_source_times": [
+        0.125,
+        0.375,
+        0.625,
+        0.875,
+        1.125,
+        1.375,
+        1.625,
+        1.875,
+        2.125,
+        2.375,
+        2.625,
+        2.875,
+        3.125,
+        3.375,
+        3.625,
+        3.875
+      ]
+    },
+    "completion_tokens": 40,
+    "completion_nll": 1.3326826095581055,
+    "fields": {
+      "activity": {
+        "tokens": 1,
+        "mean_nll": 0.0068942527286708355
+      },
+      "cue": {
+        "tokens": 16,
+        "mean_nll": 3.2291016578674316
+      },
+      "unknown": {
+        "tokens": 7,
+        "mean_nll": 0.011453317478299141
+      }
+    }
+  },
+  {
+    "model": "step304",
+    "index": 9,
+    "id": "P-yaD24bUE8-40-44-movement_coaching",
+    "kind": "new",
+    "target": {
+      "activity": "squat",
+      "cue": "Lower the hips into the squat.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "prompt": "Inspect only these ordered video frames. Focus on the demonstrator,not reflections or another coach. Selected task: ordinary_bodyweight. Requested intent: movement_coaching. Return ONLY JSON with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. Give at most one applicable general teaching cue for the selected drill when movement evidence supports it. A deliberate pause/hold is not an error. Do not invent left/right asymmetry,knee lifting,3D rotation,spinal curvature,pressure ratios or injury risk. A general teaching cue is not a verified necessary correction. If visibility or context is insufficient,abstain. Write cue and unknown in English.",
+    "sampling": {
+      "frames": 16,
+      "duration": 4,
+      "fps": 4.0,
+      "width": 384,
+      "height": 216,
+      "nominal_source_times": [
+        40.125,
+        40.375,
+        40.625,
+        40.875,
+        41.125,
+        41.375,
+        41.625,
+        41.875,
+        42.125,
+        42.375,
+        42.625,
+        42.875,
+        43.125,
+        43.375,
+        43.625,
+        43.875
+      ]
+    },
+    "completion_tokens": 32,
+    "completion_nll": 0.39993566274642944,
+    "fields": {
+      "activity": {
+        "tokens": 2,
+        "mean_nll": 1.6942073106765747
+      },
+      "cue": {
+        "tokens": 7,
+        "mean_nll": 1.1554231643676758
+      },
+      "unknown": {
+        "tokens": 7,
+        "mean_nll": 0.008489096537232399
+      }
+    }
+  },
+  {
+    "model": "step304",
+    "index": 32,
+    "id": "YaXPRqUwItQ-48-64-general_next_rep_instruction",
+    "kind": "new",
+    "target": {
+      "activity": "squat",
+      "cue": "On your next repetition, move the hips back as you lower.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "prompt": "Inspect only these ordered video frames. Focus on the demonstrator,not reflections or another coach. Selected task: ordinary_bodyweight. Requested intent: general_next_rep_instruction. Return ONLY JSON with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. Use the observed demonstration to give at most one supported general instruction for the next repetition,not a diagnosis of an error. A deliberate pause/hold is not an error. Do not invent left/right asymmetry,knee lifting,3D rotation,spinal curvature,pressure ratios or injury risk. A general teaching cue is not a verified necessary correction. If visibility or context is insufficient,abstain. Write cue and unknown in English.",
+    "sampling": {
+      "frames": 16,
+      "duration": 16,
+      "fps": 1.0,
+      "width": 384,
+      "height": 216,
+      "nominal_source_times": [
+        48.5,
+        49.5,
+        50.5,
+        51.5,
+        52.5,
+        53.5,
+        54.5,
+        55.5,
+        56.5,
+        57.5,
+        58.5,
+        59.5,
+        60.5,
+        61.5,
+        62.5,
+        63.5
+      ]
+    },
+    "completion_tokens": 38,
+    "completion_nll": 0.5953314304351807,
+    "fields": {
+      "activity": {
+        "tokens": 2,
+        "mean_nll": 1.0412999391555786
+      },
+      "cue": {
+        "tokens": 13,
+        "mean_nll": 1.5499287843704224
+      },
+      "unknown": {
+        "tokens": 7,
+        "mean_nll": 0.009537577629089355
+      }
+    }
+  },
+  {
+    "model": "step304",
+    "index": 44,
+    "id": "_cejdPlc4qw-0-4-coach",
+    "kind": "replay",
+    "target": {
+      "activity": "squat",
+      "cue": "Lower the hips into the squat.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+    "sampling": {
+      "frames": 8,
+      "fps": 2,
+      "duration": 4
+    },
+    "completion_tokens": 32,
+    "completion_nll": 0.24616771936416626,
+    "fields": {
+      "activity": {
+        "tokens": 2,
+        "mean_nll": 0.6261100172996521
+      },
+      "cue": {
+        "tokens": 7,
+        "mean_nll": 0.8631411194801331
+      },
+      "unknown": {
+        "tokens": 7,
+        "mean_nll": 0.002699267351999879
+      }
+    }
+  },
+  {
+    "model": "step304",
+    "index": 50,
+    "id": "mqYI2gZwHdg-3-7-coach",
+    "kind": "replay",
+    "target": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: bodyweight squat finisher. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+    "sampling": {
+      "frames": 8,
+      "fps": 2,
+      "duration": 4
+    },
+    "completion_tokens": 26,
+    "completion_nll": 0.0026717865839600563,
+    "fields": {
+      "activity": {
+        "tokens": 1,
+        "mean_nll": 0.0050664134323596954
+      },
+      "cue": {
+        "tokens": 1,
+        "mean_nll": 0.00014673586701974273
+      },
+      "unknown": {
+        "tokens": 7,
+        "mean_nll": 0.00583826145157218
+      }
+    }
+  },
+  {
+    "model": "step304",
+    "index": 74,
+    "id": "FoQzGbnn9Cg-122-126-coach",
+    "kind": "replay",
+    "target": {
+      "activity": "squat",
+      "cue": "Flexiona las piernas y lleva la cadera hacia atr\u00e1s.",
+      "correction": null,
+      "unknown": "No se establece una correcci\u00f3n necesaria."
+    },
+    "prompt": "Inspect only these ordered video frames. source demonstrator Selected task: squat-hold teaching demonstration. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in Spanish.",
+    "sampling": {
+      "frames": 8,
+      "fps": 2,
+      "duration": 4
+    },
+    "completion_tokens": 55,
+    "completion_nll": 0.23226258158683777,
+    "fields": {
+      "activity": {
+        "tokens": 2,
+        "mean_nll": 1.184934139251709
+      },
+      "cue": {
+        "tokens": 21,
+        "mean_nll": 0.4292866885662079
+      },
+      "unknown": {
+        "tokens": 16,
+        "mean_nll": 0.01485406793653965
+      }
+    }
+  },
+  {
+    "model": "step304",
+    "index": 80,
+    "id": "AO99m52vrTM-10-14-coach",
+    "kind": "replay",
+    "target": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "No se establece una correcci\u00f3n necesaria."
+    },
+    "prompt": "Inspect only these ordered video frames. foreground demonstrator;mirrorreflectionisnotindependentperson/repetition Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in Spanish.",
+    "sampling": {
+      "frames": 8,
+      "fps": 2,
+      "duration": 4
+    },
+    "completion_tokens": 35,
+    "completion_nll": 0.019564572721719742,
+    "fields": {
+      "activity": {
+        "tokens": 1,
+        "mean_nll": 0.009752131067216396
+      },
+      "cue": {
+        "tokens": 1,
+        "mean_nll": 0.00019464982324279845
+      },
+      "unknown": {
+        "tokens": 16,
+        "mean_nll": 0.040011901408433914
+      }
+    }
+  }
+]

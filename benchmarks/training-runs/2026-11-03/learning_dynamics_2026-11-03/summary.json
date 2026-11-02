@@ -1,0 +1,178 @@
+{
+  "step152": {
+    "new": {
+      "n": 4,
+      "mean_completion_nll": 0.8912536650896072,
+      "activity_nll": 0.4132241168990731,
+      "cue_nll": 2.091313660144806
+    },
+    "replay": {
+      "n": 4,
+      "mean_completion_nll": 0.0993728176690638,
+      "activity_nll": 0.38297706097364426,
+      "cue_nll": 0.2116599658911582
+    },
+    "swap_results": [
+      {
+        "id": "mqYI2gZwHdg-3-7",
+        "template": "old",
+        "role": "training",
+        "expected": "standing",
+        "activity": "standing",
+        "schema_valid": true,
+        "activity_only_match": true
+      },
+      {
+        "id": "mqYI2gZwHdg-24-28",
+        "template": "old",
+        "role": "training",
+        "expected": "squat",
+        "activity": "transition",
+        "schema_valid": true,
+        "activity_only_match": false
+      },
+      {
+        "id": "mqYI2gZwHdg-3-7",
+        "template": "new",
+        "role": "training",
+        "expected": "standing",
+        "activity": "standing",
+        "schema_valid": true,
+        "activity_only_match": true
+      },
+      {
+        "id": "mqYI2gZwHdg-24-28",
+        "template": "new",
+        "role": "training",
+        "expected": "squat",
+        "activity": null,
+        "schema_valid": false,
+        "activity_only_match": false
+      },
+      {
+        "id": "xsjkOnpLuFg-3-7",
+        "template": "old",
+        "role": "development",
+        "expected": "standing",
+        "activity": "standing",
+        "schema_valid": true,
+        "activity_only_match": true
+      },
+      {
+        "id": "xsjkOnpLuFg-28-32",
+        "template": "old",
+        "role": "development",
+        "expected": "squat",
+        "activity": "squat",
+        "schema_valid": true,
+        "activity_only_match": true
+      },
+      {
+        "id": "xsjkOnpLuFg-3-7",
+        "template": "new",
+        "role": "development",
+        "expected": "standing",
+        "activity": "standing",
+        "schema_valid": true,
+        "activity_only_match": true
+      },
+      {
+        "id": "xsjkOnpLuFg-28-32",
+        "template": "new",
+        "role": "development",
+        "expected": "squat",
+        "activity": "squat",
+        "schema_valid": true,
+        "activity_only_match": true
+      }
+    ]
+  },
+  "step304": {
+    "new": {
+      "n": 4,
+      "mean_completion_nll": 0.5835650081280619,
+      "activity_nll": 0.6930792866041884,
+      "cue_nll": 1.4841293728677556
+    },
+    "replay": {
+      "n": 4,
+      "mean_completion_nll": 0.12516666506417096,
+      "activity_nll": 0.4564656752627343,
+      "cue_nll": 0.32319229843415087
+    },
+    "swap_results": [
+      {
+        "id": "mqYI2gZwHdg-3-7",
+        "template": "old",
+        "role": "training",
+        "expected": "standing",
+        "activity": "standing",
+        "schema_valid": true,
+        "activity_only_match": true
+      },
+      {
+        "id": "mqYI2gZwHdg-24-28",
+        "template": "old",
+        "role": "training",
+        "expected": "squat",
+        "activity": "squat",
+        "schema_valid": true,
+        "activity_only_match": true
+      },
+      {
+        "id": "mqYI2gZwHdg-3-7",
+        "template": "new",
+        "role": "training",
+        "expected": "standing",
+        "activity": "standing",
+        "schema_valid": true,
+        "activity_only_match": true
+      },
+      {
+        "id": "mqYI2gZwHdg-24-28",
+        "template": "new",
+        "role": "training",
+        "expected": "squat",
+        "activity": "squat",
+        "schema_valid": true,
+        "activity_only_match": true
+      },
+      {
+        "id": "xsjkOnpLuFg-3-7",
+        "template": "old",
+        "role": "development",
+        "expected": "standing",
+        "activity": "standing",
+        "schema_valid": true,
+        "activity_only_match": true
+      },
+      {
+        "id": "xsjkOnpLuFg-28-32",
+        "template": "old",
+        "role": "development",
+        "expected": "squat",
+        "activity": "standing",
+        "schema_valid": true,
+        "activity_only_match": false
+      },
+      {
+        "id": "xsjkOnpLuFg-3-7",
+        "template": "new",
+        "role": "development",
+        "expected": "standing",
+        "activity": "standing",
+        "schema_valid": true,
+        "activity_only_match": true
+      },
+      {
+        "id": "xsjkOnpLuFg-28-32",
+        "template": "new",
+        "role": "development",
+        "expected": "squat",
+        "activity": "standing",
+        "schema_valid": true,
+        "activity_only_match": false
+      }
+    ]
+  }
+}

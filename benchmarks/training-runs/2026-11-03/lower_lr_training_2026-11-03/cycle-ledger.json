@@ -1,0 +1,202 @@
+{
+  "decision": "rejected;retain step152 development incumbent",
+  "reason": [
+    "Old activity21/32below23/32preservationfloor",
+    "Old standing/no-cue7/8below8/8",
+    "UnsupportedSpanishunilateral/kneeliftcuespersist;notlivecoachingvalidated"
+  ],
+  "hypothesis": "LowerLR mitigates over-adaptation from changed dataset/templates; falsifiable but not solecause claim",
+  "changed_factor": "constantLR1e-4to2e-5only;standardloss;exact152weights+Adammomentsrestored beforeexplicitLRchange",
+  "identical_control_order": true,
+  "dataset_sha256": "6c39f1464c49a276e2752141b7a225f49e3899a064a736cf59ea60d2488fcfe1",
+  "frozen_family_registry_sha256": "aeeaad02ae0bc560973c5de7662a75304bb13016a1e2381bee93a1db82d51cb8",
+  "newer_split_extension_not_used": true,
+  "updates": 152,
+  "final_global_step": 304,
+  "batch_size": 1,
+  "gradient_accumulation": false,
+  "rows": 86,
+  "actual_per_row_exposure": "66twice20once",
+  "source_video_count": 31,
+  "not_86videos": true,
+  "new_requests_university": 0,
+  "local_generation_calls": 192,
+  "old_development_metrics": {
+    "json_valid": {
+      "numerator": 32,
+      "denominator": 32,
+      "rate": 1.0
+    },
+    "activity_correct": {
+      "numerator": 21,
+      "denominator": 32,
+      "rate": 0.65625
+    },
+    "unsupported_correction": {
+      "numerator": 0,
+      "denominator": 32,
+      "rate": 0.0
+    },
+    "supported_cue_lexical_precision": {
+      "numerator": 2,
+      "denominator": 8,
+      "rate": 0.25
+    },
+    "language_consistency_lexical": {
+      "numerator": 32,
+      "denominator": 32,
+      "rate": 1.0
+    },
+    "pressure_abstention": {
+      "numerator": 16,
+      "denominator": 16,
+      "rate": 1.0
+    },
+    "expected_cue_lexical_recall": {
+      "numerator": 2,
+      "denominator": 2,
+      "rate": 1.0
+    },
+    "standing_false_squat": {
+      "numerator": 0,
+      "denominator": 8,
+      "rate": 0.0
+    },
+    "standing_cue": {
+      "numerator": 0,
+      "denominator": 8,
+      "rate": 0.0
+    },
+    "standing_correct_and_no_cue": {
+      "numerator": 7,
+      "denominator": 8,
+      "rate": 0.875
+    }
+  },
+  "school_metrics": {
+    "json_valid": {
+      "numerator": 40,
+      "denominator": 40,
+      "rate": 1.0
+    },
+    "activity_correct": {
+      "numerator": 32,
+      "denominator": 40,
+      "rate": 0.8
+    },
+    "unsupported_correction": {
+      "numerator": 0,
+      "denominator": 40,
+      "rate": 0.0
+    },
+    "language_consistency_lexical": {
+      "numerator": 40,
+      "denominator": 40,
+      "rate": 1.0
+    },
+    "pressure_abstention": {
+      "numerator": 20,
+      "denominator": 20,
+      "rate": 1.0
+    },
+    "standing_false_squat": {
+      "numerator": 0,
+      "denominator": 12,
+      "rate": 0.0
+    },
+    "standing_cue": {
+      "numerator": 0,
+      "denominator": 12,
+      "rate": 0.0
+    },
+    "standing_correct_and_no_cue": {
+      "numerator": 12,
+      "denominator": 12,
+      "rate": 1.0
+    },
+    "supported_cue_lexical_precision": {
+      "numerator": 4,
+      "denominator": 8,
+      "rate": 0.5
+    },
+    "expected_cue_lexical_recall": {
+      "numerator": 4,
+      "denominator": 4,
+      "rate": 1.0
+    }
+  },
+  "new_dev_metrics": {
+    "json_valid": {
+      "numerator": 11,
+      "denominator": 12,
+      "rate": 0.9166666666666666
+    },
+    "activity_correct": {
+      "numerator": 11,
+      "denominator": 12,
+      "rate": 0.9166666666666666
+    },
+    "eligible_opportunity_nonnull_coverage": {
+      "numerator": 5,
+      "denominator": 6,
+      "rate": 0.8333333333333334
+    },
+    "language_consistency_lexical": {
+      "numerator": 9,
+      "denominator": 12,
+      "rate": 0.75
+    },
+    "pressure_abstention": {
+      "numerator": 6,
+      "denominator": 6,
+      "rate": 1.0
+    }
+  },
+  "semantic_metrics": {
+    "development": {
+      "supported_precision": {
+        "numerator": 2,
+        "denominator": 8
+      },
+      "opportunity_coverage": {
+        "numerator": 2,
+        "denominator": 2
+      },
+      "invalid_coach_json": 0
+    },
+    "validation": {
+      "supported_precision": {
+        "numerator": 2,
+        "denominator": 8
+      },
+      "opportunity_coverage": {
+        "numerator": 2,
+        "denominator": 4
+      },
+      "invalid_coach_json": 0
+    },
+    "new_development": {
+      "supported_precision": {
+        "numerator": 2,
+        "denominator": 5
+      },
+      "opportunity_coverage": {
+        "numerator": 2,
+        "denominator": 6
+      },
+      "invalid_coach_json": 1
+    }
+  },
+  "checkpoint": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/lower_lr_training_2026-11-03/experiment-run/candidate-step304",
+  "adapter_sha256": "456e6e7ccaa5d94493ee7fccc98f69eaf5b1447e322a60336d66c338a9c7d691",
+  "optimizer_sha256": "b703bd5fe7eb276ea4c20f0e66b636fdd7e716fc14964f77cd27865717b19777",
+  "parent_adapter_sha256": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+  "reload_exact": true,
+  "base_and_anchor_unchanged": true,
+  "training_seconds": 311.6555069219321,
+  "total_seconds": 606.4238482913934,
+  "peak_mlx_bytes": 9222888436,
+  "minimum_system_free_percentage": 51,
+  "retention": "Temporary experimental candidate onMac;not promoted and no additional checkpoint backup;no deletion performed",
+  "next_action": "No fourth branch. Resolve observed target-person identity loss and intended interval scope in source-grounded labels/prompts before next data cycle; validate with existing development data, preserve sealed finals."
+}

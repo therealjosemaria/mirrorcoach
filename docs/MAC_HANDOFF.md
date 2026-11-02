@@ -6,7 +6,7 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
 No training process active. Development incumbent: step 152; NOT a validated live
-coach. Both 152→304 continuations rejected. Source details and compact results:
+coach. All three 152→304 continuations rejected. Source details and compact results:
 `benchmarks/training-runs/2026-11-03/`. Old development activity: 23/32 incumbent,
 11/32 unweighted, 12/32 activity-weight4. School activity: 28/40,25/40,28/40.
 School usable cue precision: 1/6,0/2,1/6; opportunity coverage:1/4,0/4,1/4.
@@ -51,15 +51,30 @@ and foundation pretraining absence are unproven. No new teacher/student calls or
 training admission from this extension. Section extraction policy must explicitly
 upgrade its pinned authority hash before processing new training-pool sources.
 
+Latest corrective branch completed after frozen loss/swap diagnosis:standardloss,
+exact152weights+Adam,ONLY LR1e-4→2e-5,152updates→304. Oldactivity21/32vs23/32
+anchor;School32/40vs28/40,newdev11/12vs5/12;Schoolusablecue2/8precision,2/4
+coverage vsanchor1/6,1/4;newdevusable2/6. REJECTED dueoldcapabilityregression
+and persistentunsupportedSpanishcues. Keep152;no activeprocess;no fourthbranch.
+Runtime311.66soptimizer,606.42stotal,9.223GBpeak;reloadexact;baseunchanged.
+
+Loss/swapprobe found better newcompletionfit but worseactivity/replayfit at304;
+304still distinguishes opposingtrainingvideos,notOVRdevelopment pair underboth
+templates. Source-grounding gap:review namesgrey-shirtedtrainee,butnewtraining
+promptdrops identity whilecoachmoves. Next data cycle must preserve subject ID
+and intended intervalscope;this is concretefixcandidate,not provenwholecause.
+See learning_dynamics_2026-11-03/ and lower_lr_training_2026-11-03/ compactrecords.
+LowerLRcandidate remains temporarylocalMac artifact;no additionalcheckpointbackup
+or deletion. Existing152Pi backupremainsrestoreanchor.
+
 Latest frozen sampling diagnostic completed:20generations,5existingdevwindows,
 3publisherfamilies,zero updates. Step152 full/active5/5→5/5;unweighted3042/5→2/5.
 One moving-window recovery and one regression cancel; tighter crops are not a
 sufficient correction. Standing/null1/1both. Timestamp audits10/10 match actual
 selected-frame means. See active-phase-diagnostic/RESULTS.md and raw paired outputs.
 This is inference sensitivity, not a causal training ablation or new test.
-No active process, no further update. Before another run, discriminate remaining
-train/eval representation or phase-target ambiguity on matched development inputs;
-no automatic third LR branch. Keep152. docs/SECTION_TRANSFER.md describes future
+This diagnostic preceded the completed lower-LR branch above; it did not support
+a crop-only fix. No active process or fourth branch. Keep152. docs/SECTION_TRANSFER.md describes future
 section-only transfer.
 
 ## Latest new-video transfer — DC-030,1 November
