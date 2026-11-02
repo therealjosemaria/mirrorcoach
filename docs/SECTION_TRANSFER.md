@@ -27,3 +27,42 @@ Batch 17 contains eight storyboard-preview candidates, no full-video download or
 ## Git integration handoff
 
 The training/integration worker owns commits and pushes; this worker did not write Git. Suggested code deliverables from `runs/acquisition-100/`: `pi_section_transfer.py`, `transfer_sections_to_mac.py`, `test_pi_section_transfer.py`, `audit_family_exposure.py`, `acquisition_registry.py`, `acquire_registered_batch.py`, `test_acquisition_registry.py`, `preview_guarded_candidates.py`, `verify_registered_batch_content.py`. Review changed files against the existing repository before copying. Preserve unrelated edits. Track this handoff, policy schema and compact verification summaries as appropriate. Do not commit videos, preview images, model weights, credential files, large transcript/media caches or environment-specific secrets. Collection provenance and split manifests remain on Pi; retain durable code/documentation references in Git.
+
+## Current authority and Pi preprocessing handoff — 100-source milestone
+
+Authoritative accepted split:Pi project `runs/split-audit-2026-11-03/family-split-v4.json`,
+SHA256 `d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915`.
+There are70training-pool sources,6exposed diagnostics,9validation and15sealedfinal;
+monitoring totals15,not15cleanvalidation.100actualfilehashes and489171089bytes
+verified;95knownpublisher/relatedcomponents andzero cross-roleconflicts. Known
+components are not independently verified people or absent-from-pretraining sources.
+Source qualification is not automatic aligned training admission. Old authorities
+remain immutable;currentAusedv1. Update thePi policy's pinnedauthority explicitly.
+
+The acquisition/preparationworker owns all next preprocessing onPi. Use existing
+captions/ASR/review packets first and original source audio,not platform overdubs.
+Only70training-pool sources may enter new training preparation;do not ASR/teacher-
+label/decodefor-tuning the15sealedfinals or mix reused diagnostics into fresh tests.
+Do not duplicateMac preprocessing. Mac consumes hash-verified prepared data/sections
+forMLXtraining,with explicit source-relative and clip-relative timestamp mapping.
+Existing authorized universitytext assistance remains bounded and cached,no media
+uploads or copyingcredentials. Report real missingPiruntime requirements accurately.
+
+RunB requested packet:source-backed affirmative stance/feet,knee andtrunk instruction;
+armbalance secondary,without syntheticpressure tasks. Every example needs intended
+person,actual sourcebounds/phase,external support/load context,sourceinstruction
+support and speech act (general constructive instruction/affirmation versus claim
+ofobservederror). A normal demonstration neednot be defective to teach technique.
+English/Spanish must preserve action,bodypart,side,phase anddegree;no inventedleft/
+right or"more". Preserve topic/phase/support/language counts in sidecar,not token-heavy
+trainingboilerplate. Fill genuine source gaps;do not manufacture category ratios.
+A heldposition may support maintaining a position,not automatic"keep lowering".
+Drop/recut unresolved ambiguity ratherthan making everyuncertainty an abstentionrow.
+Assess visibility needed for the requested observablecomponent;visiblefootposition
+is useful even when force is unmeasured. Never infer force/3Dmechanics/injury risk
+from an unsupported view. Keep approved exercise/variation conditions explicit.
+
+Trainingworker waits for the actual frozenBpacket and its counts/hash to issue B's
+numericreport,then runsBsequentially afterA. A completed andwasrejected;its dataset
+andhistoricalscores remain unchanged. No separateuserapproval is needed for already
+authorizedB,butthe prereport and datapreparationchecks must actuallyoccur.

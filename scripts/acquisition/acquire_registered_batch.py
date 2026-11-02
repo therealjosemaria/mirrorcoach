@@ -41,6 +41,9 @@ def process(base,batch,execute=False):
             def size(f):return f.get('filesize') or f.get('filesize_approx') or (f.get('tbr') or f.get('abr') or 0)*duration*125
             vs=[f for f in m['formats'] if candidate_video(f)]
             aa=[f for f in m['formats'] if (f.get('acodec') or '').startswith('mp4a') and f.get('vcodec')=='none' and f.get('protocol')=='https']
+            original_aa=[f for f in aa if 'original' in (f.get('format_note') or '').lower()]
+            if original_aa:aa=original_aa
+            elif len({f.get('language') for f in aa if f.get('language')})>1:raise ValueError('original_audio_not_identified_preserve_source_language')
             pairs=[(v,a) for v in vs for a in aa if 0<size(v)+size(a)<24500000]
             if not pairs:raise ValueError('no_complete_video_audio_within_25MB')
             v,a=max(pairs,key=lambda x:(min(x[0]['height'],x[0]['width']),-size(x[1])))
@@ -58,7 +61,7 @@ def process(base,batch,execute=False):
                 results.append({'url':value,'result':'transfer_failed_no_automatic_retry'});continue
             probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_format','-show_streams','-of','json',str(target)]))
             dec=subprocess.run(['ffmpeg','-nostdin','-v','error','-i',str(target),'-f','null','-'],capture_output=True,timeout=120)
-            verification={'decode_ok':dec.returncode==0,'audio_ok':any(s['codec_type']=='audio' for s in probe['streams']),'duration_complete':abs(float(probe['format']['duration'])-duration)<3,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'duration':float(probe['format']['duration']),'audio':next((s.get('codec_name') for s in probe['streams'] if s['codec_type']=='audio'),None),'saved_context_verified':False,'local_path':str(target),'reservation':token,'url':value}
+            verification={'decode_ok':dec.returncode==0,'audio_ok':any(s['codec_type']=='audio' for s in probe['streams']),'duration_complete':abs(float(probe['format']['duration'])-duration)<3,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'duration':float(probe['format']['duration']),'audio':next((s.get('codec_name') for s in probe['streams'] if s['codec_type']=='audio'),None),'selected_audio_format_id':a.get('format_id'),'selected_audio_language':a.get('language'),'selected_audio_note':a.get('format_note'),'saved_context_verified':False,'local_path':str(target),'reservation':token,'url':value}
             if not all(verification[k] for k in ('decode_ok','audio_ok','duration_complete')):raise ValueError('decode_audio_duration_verification_failed')
             (base/(target.stem+'.pending-context-verification.json')).write_text(json.dumps(verification,indent=2))
             results.append({'url':value,'result':'transfer_complete_pending_actual_saved_context_review','verification':str(base/(target.stem+'.pending-context-verification.json'))})

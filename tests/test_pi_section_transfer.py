@@ -20,6 +20,15 @@ class Tests(unittest.TestCase):
   plan={'roles':[{'source_id':'train','source_family_id':'trainfamily','publisher':'Trainer','assigned_role':'training_pool'}]}
   self.assertEqual(check_partition({'source_id':'train'},plan),'training_pool')
   with self.assertRaises(ValueError):check_partition({'source_id':'unassigned'},plan)
+ def test_new_recording_in_training_family_still_needs_assignment(self):
+  plan={'roles':[{'source_id':'old','source_family_id':'trainfamily','publisher':'Trainer','assigned_role':'training_pool'}]}
+  with self.assertRaisesRegex(ValueError,'requires_versioned_split_assignment'):check_partition({'source_id':'new','source_family':'Trainer'},plan)
+ def test_authoritative_source_hash_mismatch_blocks(self):
+  plan={'roles':[{'source_id':'train','assigned_role':'training_pool','sha256':'expected'}]}
+  with self.assertRaisesRegex(ValueError,'source_hash_mismatch'):check_partition({'source_id':'train','sha256':'different'},plan)
+ def test_authoritative_source_hash_matches(self):
+  plan={'roles':[{'source_id':'train','assigned_role':'training_pool','sha256':'expected'}]}
+  self.assertEqual(check_partition({'source_id':'train','sha256':'expected'},plan),'training_pool')
  def test_teacher_cannot_invent_timestamps_or_support(self):
   packet={'segments':[{'id':'a','start':1,'end':2,'text':'knees follow toes'}]};teacher={'identity':{'packet':packet},'output':{'records':[{'segment_id':'a','start':1,'end':2,'support':'knees follow'}]}}
   self.assertEqual(len(check_selection(packet,teacher)),1);teacher['output']['records'][0]['start']=0

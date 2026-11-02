@@ -235,3 +235,12 @@ separate frozen nonobservable-claim regression check. Pressure is not visiblefoo
 position. The user's pressure-regression hypothesis needs controlledA,not assertion.
 Two requested runs execute sequentially onMac,withlightweightBprep inparallel;
 newnumericreports precede each actualtraining,without reneweduserapproval.
+
+
+Latest execution split:all NEXT preprocessing is Pi-owned (source/caption/ASR/
+section preparation and data manifests);Mac performsMLXtraining/evaluation.
+Acquisition/preparationworker ownsPi preprocessing;trainingworker coordinates
+through versioned packets,notduplicateMacprocessing. ExistingMacworking setmay
+finishcurrentruns. ExplicitlyreportmissingPiruntime/tools;do notsilentlyclaim
+MacMLXoramacOSvenvrunsonPi. Preserveexistingapproveduniversitytextassistance
+andcredentials boundaries;do notstartnewnetworkservicesorcopysecrets.

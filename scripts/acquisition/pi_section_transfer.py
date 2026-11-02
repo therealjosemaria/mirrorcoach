@@ -42,7 +42,14 @@ def check_partition(source,plan):
  if 'roles' in plan:
   names={str(source.get(k)) for k in ['source_family','channel','channel_id','source_family_channel_id','split_family'] if source.get(k)}
   matches=[r for r in plan['roles'] if r['source_id']==sid]
-  if not matches:matches=[r for r in plan['roles'] if r.get('source_family_id') in names or r.get('publisher') in names]
+  if not matches:
+   related=[r for r in plan['roles'] if r.get('source_family_id') in names or r.get('publisher') in names]
+   inherited={r['assigned_role'] for r in related}
+   if inherited=={'training_pool'}:raise ValueError('new_source_requires_versioned_split_assignment')
+   raise ValueError('authoritative_split_blocks_training_section_'+','.join(sorted(inherited or {'unassigned'})))
+  for r in matches:
+   expected=r.get('sha256') or r.get('source_sha256')
+   if expected and source.get('sha256') and expected!=source['sha256']:raise ValueError('authoritative_source_hash_mismatch')
   roles={r['assigned_role'] for r in matches}
   if roles!={'training_pool'}:raise ValueError('authoritative_split_blocks_training_section_'+','.join(sorted(roles or {'unassigned'})))
   return 'training_pool'

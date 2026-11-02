@@ -1,0 +1,324 @@
+{
+  "decision": "rejected;retain152developmentincumbent",
+  "hypothesis_result": "RemovingadditionalpressureupdatesdidnotrepairSchoolcuefailures;causalhypothesisnotsupportedforaddedpressuregradientsinthissetting.Doesnotundoorexcludeeffectsofpressuretrainingalreadyinherited152.",
+  "intervention": "49pressureupdatesremoved;exact103coachsequence/targets/exposureunchanged",
+  "additional_updates": 103,
+  "global_step": 255,
+  "rows": 46,
+  "source_videos": 26,
+  "windows": 43,
+  "new_updates": 53,
+  "replay_coach_updates": 50,
+  "hold_updates": 7,
+  "per_row_exposure": {
+    "twice": 35,
+    "thrice": 11
+  },
+  "control_run": "subject_scope_training_2026-11-03",
+  "dataset_sha256": "6dc0b6d9bbeca244440cc60ebb680dbaa58d35e4f4c98d71d8daa489a3eb6ea6",
+  "actual_order_matches_control_filter": true,
+  "adapter_sha256": "1203409fb438dd22f0f08463cbbc8cc50b8bd81a3a033986a6c474fec0c5e0ee",
+  "optimizer_sha256": "0eb44a8b2c5320a6ab2715393dac8bb6515ac2ccbed2fbbb3e00c0b5a09d6205",
+  "parent_adapter_sha256": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+  "source_registry_v1_unchanged": true,
+  "primary_metrics": {
+    "anchor": {
+      "development": {
+        "json_valid": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "activity_correct": {
+          "numerator": 12,
+          "denominator": 16,
+          "rate": 0.75
+        },
+        "unsupported_correction": {
+          "numerator": 0,
+          "denominator": 16,
+          "rate": 0.0
+        },
+        "supported_cue_lexical_precision": {
+          "numerator": 2,
+          "denominator": 8,
+          "rate": 0.25
+        },
+        "language_consistency_lexical": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "expected_cue_lexical_recall": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "standing_false_squat": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "standing_cue": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "standing_correct_and_no_cue": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        }
+      },
+      "validation": {
+        "json_valid": {
+          "numerator": 20,
+          "denominator": 20,
+          "rate": 1.0
+        },
+        "activity_correct": {
+          "numerator": 14,
+          "denominator": 20,
+          "rate": 0.7
+        },
+        "unsupported_correction": {
+          "numerator": 0,
+          "denominator": 20,
+          "rate": 0.0
+        },
+        "language_consistency_lexical": {
+          "numerator": 20,
+          "denominator": 20,
+          "rate": 1.0
+        },
+        "standing_false_squat": {
+          "numerator": 0,
+          "denominator": 6,
+          "rate": 0.0
+        },
+        "standing_cue": {
+          "numerator": 0,
+          "denominator": 6,
+          "rate": 0.0
+        },
+        "standing_correct_and_no_cue": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "supported_cue_lexical_precision": {
+          "numerator": 2,
+          "denominator": 6,
+          "rate": 0.3333333333333333
+        },
+        "expected_cue_lexical_recall": {
+          "numerator": 2,
+          "denominator": 4,
+          "rate": 0.5
+        }
+      },
+      "new_development": {
+        "json_valid": {
+          "numerator": 1,
+          "denominator": 6,
+          "rate": 0.16666666666666666
+        },
+        "activity_correct": {
+          "numerator": 1,
+          "denominator": 6,
+          "rate": 0.16666666666666666
+        },
+        "eligible_opportunity_nonnull_coverage": {
+          "numerator": 1,
+          "denominator": 6,
+          "rate": 0.16666666666666666
+        },
+        "language_consistency_lexical": {
+          "numerator": 1,
+          "denominator": 6,
+          "rate": 0.16666666666666666
+        }
+      }
+    },
+    "candidate": {
+      "development": {
+        "json_valid": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "activity_correct": {
+          "numerator": 12,
+          "denominator": 16,
+          "rate": 0.75
+        },
+        "unsupported_correction": {
+          "numerator": 0,
+          "denominator": 16,
+          "rate": 0.0
+        },
+        "supported_cue_lexical_precision": {
+          "numerator": 2,
+          "denominator": 10,
+          "rate": 0.2
+        },
+        "language_consistency_lexical": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "expected_cue_lexical_recall": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "standing_false_squat": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "standing_cue": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        },
+        "standing_correct_and_no_cue": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        }
+      },
+      "validation": {
+        "json_valid": {
+          "numerator": 20,
+          "denominator": 20,
+          "rate": 1.0
+        },
+        "activity_correct": {
+          "numerator": 16,
+          "denominator": 20,
+          "rate": 0.8
+        },
+        "unsupported_correction": {
+          "numerator": 0,
+          "denominator": 20,
+          "rate": 0.0
+        },
+        "language_consistency_lexical": {
+          "numerator": 20,
+          "denominator": 20,
+          "rate": 1.0
+        },
+        "standing_false_squat": {
+          "numerator": 0,
+          "denominator": 6,
+          "rate": 0.0
+        },
+        "standing_cue": {
+          "numerator": 0,
+          "denominator": 6,
+          "rate": 0.0
+        },
+        "standing_correct_and_no_cue": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "supported_cue_lexical_precision": {
+          "numerator": 4,
+          "denominator": 8,
+          "rate": 0.5
+        },
+        "expected_cue_lexical_recall": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0
+        }
+      },
+      "new_development": {
+        "json_valid": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "activity_correct": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "eligible_opportunity_nonnull_coverage": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0
+        },
+        "language_consistency_lexical": {
+          "numerator": 4,
+          "denominator": 6,
+          "rate": 0.6666666666666666
+        }
+      }
+    }
+  },
+  "semantic_metrics": {
+    "development": {
+      "usable_precision": {
+        "numerator": 2,
+        "denominator": 10
+      },
+      "opportunity_coverage": {
+        "numerator": 2,
+        "denominator": 2
+      }
+    },
+    "validation": {
+      "usable_precision": {
+        "numerator": 2,
+        "denominator": 8
+      },
+      "opportunity_coverage": {
+        "numerator": 2,
+        "denominator": 4
+      }
+    },
+    "new_development": {
+      "usable_precision": {
+        "numerator": 2,
+        "denominator": 6
+      },
+      "opportunity_coverage": {
+        "numerator": 2,
+        "denominator": 6
+      }
+    }
+  },
+  "secondary_limitation_regression": {
+    "anchor": {
+      "abstention": 8,
+      "denominator": 8,
+      "activity_not_a_primary_goal": true
+    },
+    "candidate": {
+      "abstention": 8,
+      "denominator": 8,
+      "activity_not_a_primary_goal": true
+    }
+  },
+  "teacher_requests": 0,
+  "new_local_generation_calls": 82,
+  "training_seconds": 219.28450738172978,
+  "total_seconds": 347.9222390418872,
+  "peak_mlx_bytes": 8821941410,
+  "min_system_free_percentage": 52,
+  "gradient_norm_min_median_max": [
+    0.23209309577941895,
+    1.6680629253387451,
+    6.419562816619873
+  ],
+  "clipping": null,
+  "reload_exact": true,
+  "base_and_anchor_unchanged": true,
+  "no_arbitrary_wall_time_guard": true,
+  "retention": "Ownrejectedexperimentalcheckpointpreservedlocally;notpromoted;nopermanentdeletion;noextraweightbackup",
+  "next": "Bsource-groundedprimarycuecontent,independent152start,nopressuretraining;preprocessingonPi,prereportactualfrozendatasetbeforeweights;noGPUoverlap",
+  "active_process": false
+}

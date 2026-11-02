@@ -1,0 +1,2948 @@
+{
+  "schema_version": 4,
+  "authoritative": true,
+  "proposal_only": false,
+  "parent_sha256": "d6419ffaa9a0b134862a47d9c728534731a8fc1be87c0839acb7955b2104004a",
+  "accepted_proposal_sha256": "16816e7b1f269a861f59bece499253e3d36ffdd77fb678c679cfcfb57e742c04",
+  "source_count": 100,
+  "total_recordings": 100,
+  "total_canonical_publisher_families": 95,
+  "total_known_related_components": 95,
+  "counts": {
+    "training_pool": {
+      "recordings": 70,
+      "families": 65,
+      "known_components": 65
+    },
+    "development_diagnostic": {
+      "recordings": 6,
+      "families": 6,
+      "known_components": 6
+    },
+    "validation": {
+      "recordings": 9,
+      "families": 9,
+      "known_components": 9
+    },
+    "final_test": {
+      "recordings": 15,
+      "families": 15,
+      "known_components": 15
+    }
+  },
+  "target_buckets": {
+    "training": 70,
+    "monitoring_including_exposed_diagnostics": 15,
+    "sealed_final_test": 15
+  },
+  "roles": [
+    {
+      "source_id": "551837",
+      "source_family_id": "USMC_FFI_2017_Holfinger",
+      "publisher": "USMC_FFI_2017_Holfinger",
+      "title": "Stationary Squat",
+      "sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/551837.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 27.285333,
+      "known_related_labels": [
+        "USMC_FFI_2017_Holfinger"
+      ],
+      "known_related_component_id": "component:551837"
+    },
+    {
+      "source_id": "AjS8ibRzTiU",
+      "source_family_id": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "publisher": "Get Strong with Emily",
+      "title": "How to do a Bodyweight Squat",
+      "sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/AjS8ibRzTiU-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 168.669751,
+      "known_related_labels": [
+        "UCH9eCeOdGCEzdcLT4_PgRMA",
+        "Get Strong with Emily"
+      ],
+      "known_related_component_id": "component:AjS8ibRzTiU"
+    },
+    {
+      "source_id": "zawXRtyOTuA",
+      "source_family_id": "UC70MtD0pYH8CznQZ8HUWsoQ",
+      "publisher": "David Kimmerle",
+      "title": "Squat Bodyweight",
+      "sha256": "ab79ee0edb7b7f4bcde1d842b17f1b8b2a6665c9705b6ce9d295a55b22f9ed66",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/zawXRtyOTuA-480p.mp4",
+      "assigned_role": "development_diagnostic",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": true,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "repeateddevelopment"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Alreadyexposedduringmodeldiagnosis;nevercalluntouchedtest",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 31.880998,
+      "known_related_labels": [
+        "UC70MtD0pYH8CznQZ8HUWsoQ",
+        "David Kimmerle"
+      ],
+      "known_related_component_id": "component:zawXRtyOTuA"
+    },
+    {
+      "source_id": "0KtrNQre5rQ",
+      "source_family_id": "UCKIPOflZbfGRM8-IehI775w",
+      "publisher": "School of Calisthenics",
+      "title": "Fix Your Squat | Correct Bodyweight Squat Technique // School of Calisthenics",
+      "sha256": "d8d348bbc6996c12cd5929d13204fa8827a988ae4e1ec4535cc66e435ef35145",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/0KtrNQre5rQ-480p.mp4",
+      "assigned_role": "validation",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": true,
+        "student_calls_before_split": "repeateddevelopment"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Schoolreusedplus3newprospectivevalidationfamilies;separateordinaryfromweighted/introcontext",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 243.066485,
+      "known_related_labels": [
+        "UCKIPOflZbfGRM8-IehI775w",
+        "School of Calisthenics"
+      ],
+      "known_related_component_id": "component:0KtrNQre5rQ"
+    },
+    {
+      "source_id": "mqYI2gZwHdg",
+      "source_family_id": "UCC21yx8sI8vV2lcgsKJs51g",
+      "publisher": "OMNIFUNCTION",
+      "title": "Air Squat: Bodyweight Finisher for Leg and Glute Workouts",
+      "sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/mqYI2gZwHdg-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 93.181678,
+      "known_related_labels": [
+        "UCC21yx8sI8vV2lcgsKJs51g",
+        "OMNIFUNCTION"
+      ],
+      "known_related_component_id": "component:mqYI2gZwHdg"
+    },
+    {
+      "source_id": "alMQkEhX0I8",
+      "source_family_id": "UCWkprE8kGlmh2Em4lgDh58A",
+      "publisher": "Lance Goyke",
+      "title": "Bodyweight Squat",
+      "sha256": "5aa3405d6fc2cccb77ca30beacf0cda72359da1d54f98781d473b2672fc0ab8d",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/alMQkEhX0I8-480p.mp4",
+      "assigned_role": "final_test",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "ExistingsealedLanceplus4newproject-heldoutpublisherfamilieswithclearordinarysquatandvariedsolo/two/groupfront/sidecontext",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 9.125442,
+      "known_related_labels": [
+        "UCWkprE8kGlmh2Em4lgDh58A",
+        "Lance Goyke"
+      ],
+      "known_related_component_id": "component:alMQkEhX0I8"
+    },
+    {
+      "source_id": "_cejdPlc4qw",
+      "source_family_id": "UCALHtFFTBZZzei2ODpGnJ5w",
+      "publisher": "Paul Sandburg Fitness",
+      "title": "Air Squats",
+      "sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/_cejdPlc4qw-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 44.326893,
+      "known_related_labels": [
+        "UCALHtFFTBZZzei2ODpGnJ5w",
+        "Paul Sandburg Fitness"
+      ],
+      "known_related_component_id": "component:_cejdPlc4qw"
+    },
+    {
+      "source_id": "B5qiRNa2BBM",
+      "source_family_id": "UCcf215MCeKPhNEzVlIjjp-w",
+      "publisher": "Nick Korderas",
+      "title": "c1 ex3 Air Squats",
+      "sha256": "5e17f606d7519d3c9c2f971d05a1a006685f3e09d962be14dbc7ae89ab839b1a",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/B5qiRNa2BBM-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 7.894785,
+      "known_related_labels": [
+        "UCcf215MCeKPhNEzVlIjjp-w",
+        "Nick Korderas"
+      ],
+      "known_related_component_id": "component:B5qiRNa2BBM"
+    },
+    {
+      "source_id": "3R2OsX6JMAs",
+      "source_family_id": "UCY-yLExd-G6XW7oM8cVhzIw",
+      "publisher": "Il Coach ti segue",
+      "title": "Air squat",
+      "sha256": "9cba4aca89f14436d67184f1d8e022e41bd0b19fed1bc62dae1a9c99859a3238",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3R2OsX6JMAs-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 8.266304,
+      "known_related_labels": [
+        "UCY-yLExd-G6XW7oM8cVhzIw",
+        "Il Coach ti segue"
+      ],
+      "known_related_component_id": "component:3R2OsX6JMAs"
+    },
+    {
+      "source_id": "MtCmspiA6Pc",
+      "source_family_id": "UCHScrkDLgGZQBX_89SYX4Uw",
+      "publisher": "Fitnessyard",
+      "title": "Hip Exercises - Bodyweight Squat",
+      "sha256": "cc269d9f000250490d482886e1f901725bea3b33e1ebaa70e50e1c3be300a960",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/MtCmspiA6Pc-480p.mp4",
+      "assigned_role": "development_diagnostic",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": true,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "repeateddevelopment"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Alreadyexposedduringmodeldiagnosis;nevercalluntouchedtest",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 16.579048,
+      "known_related_labels": [
+        "UCHScrkDLgGZQBX_89SYX4Uw",
+        "Fitnessyard"
+      ],
+      "known_related_component_id": "component:MtCmspiA6Pc"
+    },
+    {
+      "source_id": "9Jg8CGu0VHE",
+      "source_family_id": "UCen0PcgSmq0VRUpnFmKDFNw",
+      "publisher": "Get Fit Done (formerly This is Fit Workouts)",
+      "title": "Bodyweight Squats",
+      "sha256": "a54c7f4887980e3546b536e0840615e289b757d2d9206b578f9d593dfc9c35fe",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/9Jg8CGu0VHE-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 9.775601,
+      "known_related_labels": [
+        "UCen0PcgSmq0VRUpnFmKDFNw",
+        "Get Fit Done (formerly This is Fit Workouts)",
+        "Get Fit Done / This is Fit Workouts"
+      ],
+      "known_related_component_id": "component:9Jg8CGu0VHE"
+    },
+    {
+      "source_id": "aznbQpkS2Wc",
+      "source_family_id": "UCmUcStXNJDGeEtGh3H5_L9g",
+      "publisher": "Coach Misch",
+      "title": "Air Squats",
+      "sha256": "61f119561aeb668fe2bdaccaf50edaf2e9c6e28dd483e535f20a3d6e75964ff9",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/aznbQpkS2Wc-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 13.722993,
+      "known_related_labels": [
+        "UCmUcStXNJDGeEtGh3H5_L9g",
+        "Coach Misch",
+        "Coach Misch / Active Lifestyle and Performance"
+      ],
+      "known_related_component_id": "component:aznbQpkS2Wc"
+    },
+    {
+      "source_id": "YvTlg_gW4B4",
+      "source_family_id": "UCo4SAkSR7dpKUBmI4_HdGWg",
+      "publisher": "Inma Enrimon",
+      "title": "SENTADILLAS, COMO HACERLAS CORRECTAMENTE Y NO LESIONARTE",
+      "sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/YvTlg_gW4B4-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 185.597098,
+      "known_related_labels": [
+        "UCo4SAkSR7dpKUBmI4_HdGWg",
+        "Inma Enrimon"
+      ],
+      "known_related_component_id": "component:YvTlg_gW4B4"
+    },
+    {
+      "source_id": "AO99m52vrTM",
+      "source_family_id": "UCztZqjnY6Lr_vJZENqJmLfQ",
+      "publisher": "DavidSebas LC",
+      "title": "Sentadillas libre sin peso y levantando brazos frontal",
+      "sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/AO99m52vrTM-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 59.930703,
+      "known_related_labels": [
+        "UCztZqjnY6Lr_vJZENqJmLfQ",
+        "DavidSebas LC"
+      ],
+      "known_related_component_id": "component:AO99m52vrTM"
+    },
+    {
+      "source_id": "FoQzGbnn9Cg",
+      "source_family_id": "UCu_cu1jydm-RMCpOhmzmEDw",
+      "publisher": "KineSaludTV",
+      "title": "\ud83c\udfcb SENTADILLAS BIEN HECHAS! Aprenda la t\u00e9cnica apropiada antes de hacer sentadillas. Marque Gl\u00fateos.",
+      "sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/FoQzGbnn9Cg-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 344.537687,
+      "known_related_labels": [
+        "UCu_cu1jydm-RMCpOhmzmEDw",
+        "KineSaludTV",
+        "KineSaludTV / Fernando Soutullo PT"
+      ],
+      "known_related_component_id": "component:FoQzGbnn9Cg"
+    },
+    {
+      "source_id": "xsjkOnpLuFg",
+      "source_family_id": "UC2f2ItdaZK4X4r4SWJBHD1A",
+      "publisher": "OVR Performance",
+      "title": "How To Do Bodyweight Squats | OVR Force",
+      "sha256": "73d5c2e1d2a145139edf82b483afd4d921864a1232406f31ed5fdf94591f1819",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/xsjkOnpLuFg-480p.mp4",
+      "assigned_role": "development_diagnostic",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": true,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "repeateddevelopment"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Alreadyexposedduringmodeldiagnosis;nevercalluntouchedtest",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 46.13805,
+      "known_related_labels": [
+        "UC2f2ItdaZK4X4r4SWJBHD1A",
+        "OVR Performance",
+        "OVR Performance / OVR Force"
+      ],
+      "known_related_component_id": "component:xsjkOnpLuFg"
+    },
+    {
+      "source_id": "mOAnotMbBls",
+      "source_family_id": "UC9UmAKhoPASFQJn1hJJcv1A",
+      "publisher": "Zanon Macedo",
+      "title": "Agachamento Depois dos 40 Anos: Como Fazer?",
+      "sha256": "a8c43a137401ae9fb0103746d6ac770290510f9368db63bb1295d1ecd73958da",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/mOAnotMbBls-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 134.466757,
+      "known_related_labels": [
+        "UC9UmAKhoPASFQJn1hJJcv1A",
+        "Zanon Macedo"
+      ],
+      "known_related_component_id": "component:mOAnotMbBls"
+    },
+    {
+      "source_id": "DlS-GAF8Edg",
+      "source_family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+      "publisher": "Get Healthy U - with Chris Freytag",
+      "title": "How To Do A Proper Squat (Bodyweight)",
+      "sha256": "763051690afa0b4550e8a333cf23ddf65ffb6aadd563cb37dee1ef95892ac214",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/DlS-GAF8Edg-registered.mp4",
+      "assigned_role": "validation",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Schoolreusedplus3newprospectivevalidationfamilies;separateordinaryfromweighted/introcontext",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 141.641723,
+      "known_related_labels": [
+        "UCLg_-2eODOn18V7LOOC9rNg",
+        "Get Healthy U - with Chris Freytag"
+      ],
+      "known_related_component_id": "component:DlS-GAF8Edg"
+    },
+    {
+      "source_id": "HFnSsLIB7a4",
+      "source_family_id": "UC9BNGVGr_lvbn3d23ckuVOA",
+      "publisher": "Strength Side",
+      "title": "Everyone should do this Basic Squat: Here's How",
+      "sha256": "1dd32773a2b03c018e6a258f1681dac36e8d8faf2aa38bba43b138a0d19d6148",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/HFnSsLIB7a4-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 371.504467,
+      "known_related_labels": [
+        "UC9BNGVGr_lvbn3d23ckuVOA",
+        "Strength Side"
+      ],
+      "known_related_component_id": "component:HFnSsLIB7a4"
+    },
+    {
+      "source_id": "JjI2zj6eSxI",
+      "source_family_id": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "publisher": "CrossFit",
+      "title": "CrossFit - Coaching the Air Squat with Adrian Bozman",
+      "sha256": "4151d9d2cd27b104f29105b6415b561af7799c401a4b5bbb0a6c3bdbb273f7e7",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/JjI2zj6eSxI-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 139.923447,
+      "known_related_labels": [
+        "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+        "CrossFit"
+      ],
+      "known_related_component_id": "component:C_VtOYc6j5c"
+    },
+    {
+      "source_id": "BMZiC83SpF8",
+      "source_family_id": "UCQfuVTFgdPvZzINuSsiDEAA",
+      "publisher": "Dr. Carl Baird",
+      "title": "How To Perform The Air Squat (For Beginners) | Strength Training For Beginners",
+      "sha256": "381a0e3c273ec80ef33b80962abcfab0418295451255ec438597a2cc34a95744",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/BMZiC83SpF8-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 262.757007,
+      "known_related_labels": [
+        "UCQfuVTFgdPvZzINuSsiDEAA",
+        "Dr. Carl Baird"
+      ],
+      "known_related_component_id": "component:BMZiC83SpF8"
+    },
+    {
+      "source_id": "Z4h17vtgH7k",
+      "source_family_id": "UCTfXYIfOhduKD7Mo9O_oKDA",
+      "publisher": "ACEfitness",
+      "title": "Mastering the Squat",
+      "sha256": "e296c8a1868cdb1cd26f49279e7c6e716f28b1535d5ccf78cbff2c64323e23a2",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/Z4h17vtgH7k-registered.mp4",
+      "assigned_role": "final_test",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "ExistingsealedLanceplus4newproject-heldoutpublisherfamilieswithclearordinarysquatandvariedsolo/two/groupfront/sidecontext",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 128.406349,
+      "known_related_labels": [
+        "UCTfXYIfOhduKD7Mo9O_oKDA",
+        "ACEfitness"
+      ],
+      "known_related_component_id": "component:Z4h17vtgH7k"
+    },
+    {
+      "source_id": "4FyUPiHoOm4",
+      "source_family_id": "UCIy1LT0ETbIBJ8pASCsjaVw",
+      "publisher": "The Chiropractic Domain",
+      "title": "How to Perform a Bodyweight Squat: A Chiropractor's Guide",
+      "sha256": "71688c69bcb8490e3c407d5cbc6e97abe9192b1a224143114619a8470b7984c4",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/4FyUPiHoOm4-registered.mp4",
+      "assigned_role": "validation",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Schoolreusedplus3newprospectivevalidationfamilies;separateordinaryfromweighted/introcontext",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 113.127619,
+      "known_related_labels": [
+        "UCIy1LT0ETbIBJ8pASCsjaVw",
+        "The Chiropractic Domain"
+      ],
+      "known_related_component_id": "component:4FyUPiHoOm4"
+    },
+    {
+      "source_id": "d6JniqUD92Y",
+      "source_family_id": "UCa46M147OvDWTr6ZkCB2PYw",
+      "publisher": "Fitness4Life Physical Therapy",
+      "title": "How To Do Body Weight Squats, Part 1",
+      "sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/d6JniqUD92Y-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 128.12771,
+      "known_related_labels": [
+        "UCa46M147OvDWTr6ZkCB2PYw",
+        "Fitness4Life Physical Therapy",
+        "FYZICAL THERAPY AND BALANCE CENTER"
+      ],
+      "known_related_component_id": "component:d6JniqUD92Y"
+    },
+    {
+      "source_id": "jMPYt0Vha9g",
+      "source_family_id": "UCQuheb03vPaywDPlOfqm3jA",
+      "publisher": "Rebound Physical Therapy Topeka",
+      "title": "Basic Body Squat",
+      "sha256": "52df45ae2578db42497244b82aba806de11e64acacbaff630c609663ea1f6412",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/jMPYt0Vha9g-registered.mp4",
+      "assigned_role": "final_test",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "ExistingsealedLanceplus4newproject-heldoutpublisherfamilieswithclearordinarysquatandvariedsolo/two/groupfront/sidecontext",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 48.901224,
+      "known_related_labels": [
+        "UCQuheb03vPaywDPlOfqm3jA",
+        "Rebound Physical Therapy Topeka"
+      ],
+      "known_related_component_id": "component:jMPYt0Vha9g"
+    },
+    {
+      "source_id": "IHApHfNA2Ag",
+      "source_family_id": "UCZ0l8OzzQvaG2eOMqiOiZjw",
+      "publisher": "Hinge Health",
+      "title": "How to Do a Deep Squat According to Physical Therapists",
+      "sha256": "99a089848bb9561936ee055acceab177db31c7531ded49c20ff97277698ec2c5",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/IHApHfNA2Ag-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 68.963265,
+      "known_related_labels": [
+        "UCZ0l8OzzQvaG2eOMqiOiZjw",
+        "Hinge Health"
+      ],
+      "known_related_component_id": "component:IHApHfNA2Ag"
+    },
+    {
+      "source_id": "Lk7l09-m1LU",
+      "source_family_id": "UCx0iVVV9Oj20rI_rrjyc5Dw",
+      "publisher": "Canberra Physio & Pilates Postnatal",
+      "title": "How to do: A body weight squat | Glute and leg exercise tutorial!",
+      "sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/Lk7l09-m1LU-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 61.2078,
+      "known_related_labels": [
+        "UCx0iVVV9Oj20rI_rrjyc5Dw",
+        "Canberra Physio & Pilates Postnatal",
+        "Lisa Louise Fitness",
+        "Lisa Louise Physio"
+      ],
+      "known_related_component_id": "component:Lk7l09-m1LU"
+    },
+    {
+      "source_id": "t_QsjDtqHN4",
+      "source_family_id": "UC3_26FatDlv_e6CyFYn9QHg",
+      "publisher": "Healthfx Physiotherapy",
+      "title": "Body Squat, a physiotherapy perspective",
+      "sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/t_QsjDtqHN4-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 109.691066,
+      "known_related_labels": [
+        "UC3_26FatDlv_e6CyFYn9QHg",
+        "Healthfx Physiotherapy"
+      ],
+      "known_related_component_id": "component:t_QsjDtqHN4"
+    },
+    {
+      "source_id": "MnPuHBh48bA",
+      "source_family_id": "UC_ruB7qtdk4KufASPRuWhZA",
+      "publisher": "GMB Fitness (Praxis)",
+      "title": "Fix Squat Knee Pain - 5 Bodyweight Squat Form Tips",
+      "sha256": "af618debf241aa3529de6741e2e329c6a8d6c61d8fa6905eafc3631f67ed0d41",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/MnPuHBh48bA-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 292.942948,
+      "known_related_labels": [
+        "UC_ruB7qtdk4KufASPRuWhZA",
+        "GMB Fitness (Praxis)"
+      ],
+      "known_related_component_id": "component:MnPuHBh48bA"
+    },
+    {
+      "source_id": "O_1-Ux2EXkQ",
+      "source_family_id": "UCFR6DPCyhnAkVv-RncP6y2Q",
+      "publisher": "Solo Prehab",
+      "title": "Body Weight Squats (BEGINNER)",
+      "sha256": "331adf46c2546a036d28d343cbd1d45344cb7ff496724225ff0d534cfdbefeed",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/O_1-Ux2EXkQ-registered.mp4",
+      "assigned_role": "validation",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Schoolreusedplus3newprospectivevalidationfamilies;separateordinaryfromweighted/introcontext",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 177.214694,
+      "known_related_labels": [
+        "UCFR6DPCyhnAkVv-RncP6y2Q",
+        "Solo Prehab"
+      ],
+      "known_related_component_id": "component:O_1-Ux2EXkQ"
+    },
+    {
+      "source_id": "LyidZ42Iy9Q",
+      "source_family_id": "UCF11Yrx9bAy2Q6j6lgo0JwQ",
+      "publisher": "Health",
+      "title": "How to Do a Body-Weight Squat | Health",
+      "sha256": "3aa9b6ba116b79dd8995d1cc6e25c1fb9b1571c5e84293bfdc80b248bc36ec48",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/LyidZ42Iy9Q-registered.mp4",
+      "assigned_role": "final_test",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "ExistingsealedLanceplus4newproject-heldoutpublisherfamilieswithclearordinarysquatandvariedsolo/two/groupfront/sidecontext",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 44.953832,
+      "known_related_labels": [
+        "UCF11Yrx9bAy2Q6j6lgo0JwQ",
+        "Health",
+        "Kristin McGee"
+      ],
+      "known_related_component_id": "component:LyidZ42Iy9Q"
+    },
+    {
+      "source_id": "otzWCWpuW-A",
+      "source_family_id": "UCy_cuwmA9gnABoe-YIT0tyQ",
+      "publisher": "Athlean-XX for Women",
+      "title": "How To Do SQUATS FOR BEGINNERS | Correct Form & Mechanics | STEP BY STEP GUIDE",
+      "sha256": "6dcb2c90098424fe3aa245456d805fe03d58388311b1f5f4be7953f77b6762b1",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/otzWCWpuW-A-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 468.485805,
+      "known_related_labels": [
+        "UCy_cuwmA9gnABoe-YIT0tyQ",
+        "Athlean-XX for Women",
+        "ATHLEAN-X publisher/domain; group related brands when encountered"
+      ],
+      "known_related_component_id": "component:otzWCWpuW-A"
+    },
+    {
+      "source_id": "cB0cOX7gePg",
+      "source_family_id": "UCGku32OWE9nnRKrJiA4UlKA",
+      "publisher": "Nerd Fitness",
+      "title": "How to Do a Proper Bodyweight Squat | Nerd Fitness",
+      "sha256": "4f7fa1f79fe7446c5808db0c6e189f5963d3b975b236bb167be16e066d606764",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/cB0cOX7gePg-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 360.693667,
+      "known_related_labels": [
+        "UCGku32OWE9nnRKrJiA4UlKA",
+        "Nerd Fitness"
+      ],
+      "known_related_component_id": "component:cB0cOX7gePg"
+    },
+    {
+      "source_id": "k3joOwL4cvg",
+      "source_family_id": "UCxIfAaGzy56yQWEX5mHARpw",
+      "publisher": "Girls Gone Strong | Women's Health & Fitness",
+      "title": "Bodyweight Squat - How To Do A Proper Squat",
+      "sha256": "2cd73f5ffbd706b63b1df9b3d9fd9b557caf09aa9cda0a90143f7d8578d7a9e1",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/k3joOwL4cvg-registered.mp4",
+      "assigned_role": "final_test",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "ExistingsealedLanceplus4newproject-heldoutpublisherfamilieswithclearordinarysquatandvariedsolo/two/groupfront/sidecontext",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 121.022404,
+      "known_related_labels": [
+        "UCxIfAaGzy56yQWEX5mHARpw",
+        "Girls Gone Strong | Women's Health & Fitness"
+      ],
+      "known_related_component_id": "component:k3joOwL4cvg"
+    },
+    {
+      "source_id": "8uoaYwS6iFM",
+      "source_family_id": "IUHealth_TavioHenson",
+      "publisher": "IUHealth_TavioHenson",
+      "title": "Squat (Bodyweight) | Fit for the 500",
+      "sha256": "e15c09f8411343326ac22e3533907520d650013ccb708f67da9ff7458ff9d16a",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/IUHealth-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 69.775964,
+      "known_related_labels": [
+        "IUHealth_TavioHenson"
+      ],
+      "known_related_component_id": "component:8uoaYwS6iFM"
+    },
+    {
+      "source_id": "P-yaD24bUE8",
+      "source_family_id": "UCIvSfdLy4M2v3EUHcw0_xaw",
+      "publisher": "Runna",
+      "title": "Bodyweight Squat Tutorial - Proper Form and Technique",
+      "sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/P-yaD24bUE8-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 46.811429,
+      "known_related_labels": [
+        "UCIvSfdLy4M2v3EUHcw0_xaw",
+        "Runna"
+      ],
+      "known_related_component_id": "component:P-yaD24bUE8"
+    },
+    {
+      "source_id": "2t3Ab7a2ZM4",
+      "source_family_id": "UC90wt9iHiKWtSUFf1fvIU1g",
+      "publisher": "Passion.io",
+      "title": "How To Squat Properly - The Perfect Form & Technique by Brittne Babe",
+      "sha256": "146734e0c73fcbaf124772bd564a1b0aa995ffdd19c5de32fa542ebd5faf79ce",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/2t3Ab7a2ZM4-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 120.209705,
+      "known_related_labels": [
+        "UC90wt9iHiKWtSUFf1fvIU1g",
+        "Passion.io"
+      ],
+      "known_related_component_id": "component:2t3Ab7a2ZM4"
+    },
+    {
+      "source_id": "xqvCmoLULNY",
+      "source_family_id": "UCM1Nde-9eorUhq-teaWlgUA",
+      "publisher": "XHIT Daily",
+      "title": "Exercise Tutorial - Squat",
+      "sha256": "b09d574027ae5a1538d994c963822f7fe96910016e5314a900fc5dc0298450e2",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/xqvCmoLULNY-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 48.320726,
+      "known_related_labels": [
+        "UCM1Nde-9eorUhq-teaWlgUA",
+        "XHIT Daily"
+      ],
+      "known_related_component_id": "component:xqvCmoLULNY"
+    },
+    {
+      "source_id": "l83R5PblSMA",
+      "source_family_id": "UCBbB-PR9CsGcMnswP04TbhQ",
+      "publisher": "PureGym",
+      "title": "Leg exercise - How to bodyweight squat",
+      "sha256": "7633b74e992de6f1e02efd990238f97d2012bb073e3886d30eaf6984ea308fcd",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/l83R5PblSMA-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 16.532608,
+      "known_related_labels": [
+        "UCBbB-PR9CsGcMnswP04TbhQ",
+        "PureGym"
+      ],
+      "known_related_component_id": "component:l83R5PblSMA"
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "source_family_id": "UCANHPTFjTMoL45WjQ2qaokg",
+      "publisher": "FITTR",
+      "title": "Bodyweight Squats | How To | Proper Form & Technique",
+      "sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/Ul2idJKmpAc-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 64.644354,
+      "known_related_labels": [
+        "UCANHPTFjTMoL45WjQ2qaokg",
+        "FITTR"
+      ],
+      "known_related_component_id": "component:Ul2idJKmpAc"
+    },
+    {
+      "source_id": "m0GcZ24pK6k",
+      "source_family_id": "UC4gDcpliWW_W3d09E3Ihp-Q",
+      "publisher": "Bupa Health",
+      "title": "How to do a body weight squat | Bupa Health",
+      "sha256": "02b520fd174f07a4fd1dd8be2f5c877d0c0b75da6f0fb494bfc00f46ff7e3606",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/m0GcZ24pK6k-480p.mp4",
+      "assigned_role": "development_diagnostic",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": true,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "repeateddevelopment"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Alreadyexposedduringmodeldiagnosis;nevercalluntouchedtest",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 37.082268,
+      "known_related_labels": [
+        "UC4gDcpliWW_W3d09E3Ihp-Q",
+        "Bupa Health"
+      ],
+      "known_related_component_id": "component:m0GcZ24pK6k"
+    },
+    {
+      "source_id": "H1H1WKSm5CU",
+      "source_family_id": "UCVGc6lazG7F15H1YUmpZLlQ",
+      "publisher": "Vast Fitness Academy",
+      "title": "PT TIPS: Correct technique for performing the squat",
+      "sha256": "fcd79039e2b623123d48a10230a1d8825707facd6f0058f5bb2c926fe3c29d52",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/H1H1WKSm5CU-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 179.44381,
+      "known_related_labels": [
+        "UCVGc6lazG7F15H1YUmpZLlQ",
+        "Vast Fitness Academy"
+      ],
+      "known_related_component_id": "component:H1H1WKSm5CU"
+    },
+    {
+      "source_id": "ckvHymGK3s0",
+      "source_family_id": "UCQfuVTFgdPvZzINuSsiDEAA",
+      "publisher": "Dr. Carl Baird",
+      "title": "The Air Squat | Beginner Bodyweight Squat Variation",
+      "sha256": "a551b8d48c31fcf8458c1dc257c9042bbfc1438e0279ac531794c4b0276b166d",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/ckvHymGK3s0-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 54.891973,
+      "known_related_labels": [
+        "UCQfuVTFgdPvZzINuSsiDEAA",
+        "Dr. Carl Baird"
+      ],
+      "known_related_component_id": "component:BMZiC83SpF8"
+    },
+    {
+      "source_id": "YaXPRqUwItQ",
+      "source_family_id": "UC8QZDYMwbYyjW71pWK30gog",
+      "publisher": "Mind Body Soul",
+      "title": "How To Do Perfect SQUAT | FITNESS SPECIAL | SQUATS For Beginners | WORKOUT VIDEO",
+      "sha256": "8918d6242cd084952572729b514c58988b8671e42b278bf471132779f071d7f0",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/YaXPRqUwItQ-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 161.889524,
+      "known_related_labels": [
+        "UC8QZDYMwbYyjW71pWK30gog",
+        "Mind Body Soul"
+      ],
+      "known_related_component_id": "component:YaXPRqUwItQ"
+    },
+    {
+      "source_id": "NGttLyYktTw",
+      "source_family_id": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+      "publisher": "wearecult",
+      "title": "Air Squat Tutorial | Proper Form & Benefits | Squat Workout at Home | cult fit | @cult.official",
+      "sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/NGttLyYktTw-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 55.309932,
+      "known_related_labels": [
+        "UCSE72IaHOL-1Tv-m3JHE4Cg",
+        "wearecult"
+      ],
+      "known_related_component_id": "component:NGttLyYktTw"
+    },
+    {
+      "source_id": "4KmY44Xsg2w",
+      "source_family_id": "UCW6EenBHb_KF-eaFRE3gXnA",
+      "publisher": "CORE Chiropractic",
+      "title": "The Basic Squat - Balance Exercise - CORE Chiropractic",
+      "sha256": "28441c6146dbe6818c6eb4e288c6910aed93009dd3869bba3e9b46ebfd8b61a3",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/4KmY44Xsg2w-480p.mp4",
+      "assigned_role": "development_diagnostic",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": true,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "repeateddevelopment"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Alreadyexposedduringmodeldiagnosis;nevercalluntouchedtest",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 172.501043,
+      "known_related_labels": [
+        "UCW6EenBHb_KF-eaFRE3gXnA",
+        "CORE Chiropractic"
+      ],
+      "known_related_component_id": "component:4KmY44Xsg2w"
+    },
+    {
+      "source_id": "RClKKQqsvXA",
+      "source_family_id": "UCndvbnArPZw7jHRmE9qBcFg",
+      "publisher": "Buff Dudes Workouts",
+      "title": "How to Perform the Bodyweight Squat - Exercise Tutorial",
+      "sha256": "309e03b622ed9b87f69311f548168313367838f08c28e5e5e0989fbbb358a519",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/RClKKQqsvXA-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 224.676281,
+      "known_related_labels": [
+        "UCndvbnArPZw7jHRmE9qBcFg",
+        "Buff Dudes Workouts"
+      ],
+      "known_related_component_id": "component:RClKKQqsvXA"
+    },
+    {
+      "source_id": "rMvwVtlqjTE",
+      "source_family_id": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "publisher": "CrossFit",
+      "title": "The Air Squat",
+      "sha256": "9a87d799ba27c1ea2a5b3600a68de1323f5a9412087913fceb975911fa255f63",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/rMvwVtlqjTE-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 60.116463,
+      "known_related_labels": [
+        "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+        "CrossFit"
+      ],
+      "known_related_component_id": "component:C_VtOYc6j5c"
+    },
+    {
+      "source_id": "BADXwVRkyO8",
+      "source_family_id": "UCCyANo4b8WOJJeI1AFcVgWw",
+      "publisher": "KJ - Support Team",
+      "title": "How to do Air Squats (Feat Coach Addie)",
+      "sha256": "39b7bcad62b0ec1e8dd29782eed13ae977bcc11cb47fee6f396aa22635ccb4ab",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/BADXwVRkyO8-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 63.854875,
+      "known_related_labels": [
+        "UCCyANo4b8WOJJeI1AFcVgWw",
+        "KJ - Support Team"
+      ],
+      "known_related_component_id": "component:BADXwVRkyO8"
+    },
+    {
+      "source_id": "3gqTBy0KlxM",
+      "source_family_id": "UC04l_YQ-hYSUfB-juDAYq8Q",
+      "publisher": "Wodstar",
+      "title": "How to Do an Air Squat by Wodstar",
+      "sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3gqTBy0KlxM-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 37.477007,
+      "known_related_labels": [
+        "UC04l_YQ-hYSUfB-juDAYq8Q",
+        "Wodstar"
+      ],
+      "known_related_component_id": "component:3gqTBy0KlxM"
+    },
+    {
+      "source_id": "MdUaeVJGyR0",
+      "source_family_id": "UCPDohXN6jIefij0p3hA_4vw",
+      "publisher": "Washington Park Chiropractic",
+      "title": "How to Perform a Squat / Part 3: The Air Squat",
+      "sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/MdUaeVJGyR0-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 49.412063,
+      "known_related_labels": [
+        "UCPDohXN6jIefij0p3hA_4vw",
+        "Washington Park Chiropractic"
+      ],
+      "known_related_component_id": "component:MdUaeVJGyR0"
+    },
+    {
+      "source_id": "iiKn5FiVUjI",
+      "source_family_id": "UCCgDGih2kSp0A6W_0cVYuaQ",
+      "publisher": "OPEX Fitness",
+      "title": "Air Squat - OPEX Exercise Library",
+      "sha256": "e7cd5b9f5c1e47877ce215d683e150096e29e34b02a764d311eed46e9b70f15c",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/iiKn5FiVUjI-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 9.98458,
+      "known_related_labels": [
+        "UCCgDGih2kSp0A6W_0cVYuaQ",
+        "OPEX Fitness"
+      ],
+      "known_related_component_id": "component:iiKn5FiVUjI"
+    },
+    {
+      "source_id": "TJ3Vdv0Acaw",
+      "source_family_id": "UCAsEmv7e4bcKbyVYcrDJxWA",
+      "publisher": "Form First",
+      "title": "Proper Air Squat Form Foot Placement and Depth FormFirst",
+      "sha256": "f99a084d28755b7b70ee633139b399db0a47b39705c45d07edfe8275a7343934",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/TJ3Vdv0Acaw-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 105.581134,
+      "known_related_labels": [
+        "UCAsEmv7e4bcKbyVYcrDJxWA",
+        "Form First"
+      ],
+      "known_related_component_id": "component:TJ3Vdv0Acaw"
+    },
+    {
+      "source_id": "zhGVm7IBPuY",
+      "source_family_id": "UCPpw6jRIL1B9nU0k7-GujOQ",
+      "publisher": "UCLA",
+      "title": "BHIP How to: Air Squat",
+      "sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/zhGVm7IBPuY-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 47.577687,
+      "known_related_labels": [
+        "UCPpw6jRIL1B9nU0k7-GujOQ",
+        "UCLA"
+      ],
+      "known_related_component_id": "component:zhGVm7IBPuY"
+    },
+    {
+      "source_id": "B1-PSPaVhFs",
+      "source_family_id": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+      "publisher": "We Lift You",
+      "title": "How to: Bodyweight Squats (Air squats)",
+      "sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/B1-PSPaVhFs-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 54.520454,
+      "known_related_labels": [
+        "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+        "We Lift You"
+      ],
+      "known_related_component_id": "component:B1-PSPaVhFs"
+    },
+    {
+      "source_id": "K8ovxSsUON0",
+      "source_family_id": "UClUvbX0fRNEQh1g3NzryrFg",
+      "publisher": "Plymouth Crossfit Lower Town",
+      "title": "Coaches Corner - Episode 1: Air Squats",
+      "sha256": "675d89ea5fb2578a60ea86331d2e1c8a97dfdc16cd82b78c87dce4c43e1607ff",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/K8ovxSsUON0-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 115.426395,
+      "known_related_labels": [
+        "UClUvbX0fRNEQh1g3NzryrFg",
+        "Plymouth Crossfit Lower Town"
+      ],
+      "known_related_component_id": "component:K8ovxSsUON0"
+    },
+    {
+      "source_id": "kLmOTbcqi1w",
+      "source_family_id": "UCqMqoIcwsxD4Jtloc05UuiA",
+      "publisher": "PFITtv",
+      "title": "Air Squat",
+      "sha256": "f925b7d624fb580f700ac119a3bb862ca7031f3715941590647a98d9d4ea9433",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/kLmOTbcqi1w-480p.mp4",
+      "assigned_role": "development_diagnostic",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": true,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "repeateddevelopment"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Alreadyexposedduringmodeldiagnosis;nevercalluntouchedtest",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 51.38576,
+      "known_related_labels": [
+        "UCqMqoIcwsxD4Jtloc05UuiA",
+        "PFITtv"
+      ],
+      "known_related_component_id": "component:kLmOTbcqi1w"
+    },
+    {
+      "source_id": "RoyfbpR5nmA",
+      "source_family_id": "UCqWBkQ0b8gEqK6E9dR0QNSQ",
+      "publisher": "Fitness by Vivi",
+      "sha256": "0040ba6d008682847560c90873606f6041ac5c0f5f2f7a1933918b4f6e3c0f46",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/RoyfbpR5nmA-registered.mp4",
+      "assigned_role": "final_test",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "known_related_component_labels": [
+        "UCqWBkQ0b8gEqK6E9dR0QNSQ",
+        "Fitness by Vivi"
+      ],
+      "split_reason": "Batch17 versioned reservation; known labels/hash noncollision; acquisition content/repost QA; person disjointness not established",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCqWBkQ0b8gEqK6E9dR0QNSQ",
+        "Fitness by Vivi"
+      ],
+      "known_related_component_id": "component:RoyfbpR5nmA"
+    },
+    {
+      "source_id": "vE6z5hARhKs",
+      "source_family_id": "UCKk_D7EWit8HUmM3l-49UqQ",
+      "publisher": "DeportesUncomo",
+      "sha256": "0ff1c79aef764f15d46d34d04173d183c1be4ee1688af11feb30921d3866ef91",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/vE6z5hARhKs-registered.mp4",
+      "assigned_role": "final_test",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "known_related_component_labels": [
+        "UCKk_D7EWit8HUmM3l-49UqQ",
+        "DeportesUncomo",
+        "Raul, DeportesUncomo trainer; surname not verified"
+      ],
+      "split_reason": "Batch17 versioned reservation; known labels/hash noncollision; acquisition content/repost QA; person disjointness not established",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCKk_D7EWit8HUmM3l-49UqQ",
+        "DeportesUncomo"
+      ],
+      "known_related_component_id": "component:vE6z5hARhKs"
+    },
+    {
+      "source_id": "oas5rJiC61w",
+      "source_family_id": "UC3ZcuTKcbBGq0SUwqkwWeEQ",
+      "publisher": "Cu\u00eddatePlus",
+      "sha256": "90210c28180ec3556f24e754bc85f1f1c30e0bfeafa660f9bea35ebdb1b7a84e",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/oas5rJiC61w-registered.mp4",
+      "assigned_role": "validation",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "known_related_component_labels": [
+        "UC3ZcuTKcbBGq0SUwqkwWeEQ",
+        "Cu\u00eddatePlus",
+        "Victor Tellez",
+        "vtellez_coach"
+      ],
+      "split_reason": "Batch17 versioned reservation; known labels/hash noncollision; acquisition content/repost QA; person disjointness not established",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UC3ZcuTKcbBGq0SUwqkwWeEQ",
+        "Cu\u00eddatePlus",
+        "Victor Tellez",
+        "vtellez_coach",
+        "CuidatePlus"
+      ],
+      "known_related_component_id": "component:oas5rJiC61w"
+    },
+    {
+      "source_id": "aUpuffoGm_A",
+      "source_family_id": "UCNt_Rs-4zNCcr0Tag-Tk9ng",
+      "publisher": "Seric Andr\u00e9s",
+      "sha256": "540d74975057777447959e183d84dbbb9bda581694e71f3edd682119d561e85b",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/aUpuffoGm_A-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "known_related_component_labels": [
+        "UCNt_Rs-4zNCcr0Tag-Tk9ng",
+        "Seric Andr\u00e9s"
+      ],
+      "split_reason": "Batch17 versioned reservation; known labels/hash noncollision; acquisition content/repost QA; person disjointness not established",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCNt_Rs-4zNCcr0Tag-Tk9ng",
+        "Seric Andr\u00e9s"
+      ],
+      "known_related_component_id": "component:aUpuffoGm_A"
+    },
+    {
+      "source_id": "IaInMN_WZDM",
+      "source_family_id": "UCjdxelARHGq3-3dN_neMOAQ",
+      "publisher": "AskDoctorJo",
+      "sha256": "392115b71f7652d5069821a6964afa21f931182cc922db6ced39ca6ccd57fa06",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/IaInMN_WZDM-registered.mp4",
+      "assigned_role": "final_test",
+      "known_related_component_labels": [
+        "UCjdxelARHGq3-3dN_neMOAQ",
+        "AskDoctorJo"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch18versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCjdxelARHGq3-3dN_neMOAQ",
+        "AskDoctorJo"
+      ],
+      "known_related_component_id": "component:IaInMN_WZDM"
+    },
+    {
+      "source_id": "iIIqHDGH0B8",
+      "source_family_id": "UCpXCrn_wGaA1XC0o91bmaHA",
+      "publisher": "Shapeshift Wellness",
+      "sha256": "db77bc543d0a4f0b6ff34d2072b10873437104cda5db0289c1f70ac9a522b8a3",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/iIIqHDGH0B8-registered.mp4",
+      "assigned_role": "training_pool",
+      "known_related_component_labels": [
+        "UCpXCrn_wGaA1XC0o91bmaHA",
+        "Shapeshift Wellness"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch18versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCpXCrn_wGaA1XC0o91bmaHA",
+        "Shapeshift Wellness"
+      ],
+      "known_related_component_id": "component:iIIqHDGH0B8"
+    },
+    {
+      "source_id": "oN0mB5oLXHY",
+      "source_family_id": "UCmVPDTBuR2S35eg6gOgDKxw",
+      "publisher": "Mathew Hawkes",
+      "sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/oN0mB5oLXHY-registered.mp4",
+      "assigned_role": "training_pool",
+      "known_related_component_labels": [
+        "UCmVPDTBuR2S35eg6gOgDKxw",
+        "Mathew Hawkes"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch18versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCmVPDTBuR2S35eg6gOgDKxw",
+        "Mathew Hawkes"
+      ],
+      "known_related_component_id": "component:oN0mB5oLXHY"
+    },
+    {
+      "source_id": "90zm6D6FHH0",
+      "source_family_id": "UCYl9AzsVwS_4Swt4VZ1dhuQ",
+      "publisher": "Barts Health NHS Trust",
+      "sha256": "5e554934cf73b585993869a10558c4dbc4c75648e510780e3255af7bfce9214a",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/90zm6D6FHH0-registered.mp4",
+      "assigned_role": "final_test",
+      "known_related_component_labels": [
+        "UCYl9AzsVwS_4Swt4VZ1dhuQ",
+        "Barts Health NHS Trust"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch18versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCYl9AzsVwS_4Swt4VZ1dhuQ",
+        "Barts Health NHS Trust"
+      ],
+      "known_related_component_id": "component:90zm6D6FHH0"
+    },
+    {
+      "source_id": "6NrRS08ZpIk",
+      "source_family_id": "UCiFio83cHZZPbHp8_ZHGCdw",
+      "publisher": "CHI Health",
+      "sha256": "40dfbc60ceadc4232c295769355f01cd136ea0eef5f55280fac4432e85881859",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/6NrRS08ZpIk-registered.mp4",
+      "assigned_role": "training_pool",
+      "known_related_component_labels": [
+        "UCiFio83cHZZPbHp8_ZHGCdw",
+        "CHI Health"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch18versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCiFio83cHZZPbHp8_ZHGCdw",
+        "CHI Health",
+        "Brant Loose"
+      ],
+      "known_related_component_id": "component:6NrRS08ZpIk"
+    },
+    {
+      "source_id": "GvrvBJYaOSM",
+      "source_family_id": "UCETjVynIKVaS0SHfbYK8t9g",
+      "publisher": "Nuffield Health",
+      "sha256": "c31083c8e5e757a297d9a647d6311b627198636bdef92e67cdced2fe4f528fa5",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/GvrvBJYaOSM-registered.mp4",
+      "assigned_role": "validation",
+      "known_related_component_labels": [
+        "UCETjVynIKVaS0SHfbYK8t9g",
+        "Nuffield Health"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch18versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCETjVynIKVaS0SHfbYK8t9g",
+        "Nuffield Health",
+        "Tan Quddus"
+      ],
+      "known_related_component_id": "component:GvrvBJYaOSM"
+    },
+    {
+      "source_id": "K6rQt3EgYa0",
+      "source_family_id": "UC7FZruxRdH9Y-3jMfgUDsLw",
+      "publisher": "BlenderBottle",
+      "sha256": "b0bd9a598804f6f58869e1c23181ef0d16ce5ca8735c0089e20d1d77420a4055",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/K6rQt3EgYa0-registered.mp4",
+      "assigned_role": "final_test",
+      "known_related_component_labels": [
+        "UC7FZruxRdH9Y-3jMfgUDsLw",
+        "BlenderBottle"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch18versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UC7FZruxRdH9Y-3jMfgUDsLw",
+        "BlenderBottle",
+        "Bobby Maximus"
+      ],
+      "known_related_component_id": "component:K6rQt3EgYa0"
+    },
+    {
+      "source_id": "WTaypN04omQ",
+      "source_family_id": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+      "publisher": "Athletic Expression",
+      "sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/WTaypN04omQ-registered.mp4",
+      "assigned_role": "training_pool",
+      "known_related_component_labels": [
+        "UC3UHwZ02ro0nOyt5WUPcgYQ",
+        "Athletic Expression"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch18versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UC3UHwZ02ro0nOyt5WUPcgYQ",
+        "Athletic Expression"
+      ],
+      "known_related_component_id": "component:WTaypN04omQ"
+    },
+    {
+      "source_id": "2CvBYklSOGo",
+      "source_family_id": "UCrOVRYVOhMwNeMNguzQrxfw",
+      "publisher": "Physio And Fitness Clinic",
+      "sha256": "9533991d91719df9b2ee9a5ab87a3cc983131056617a26500e6c47c6d66d1367",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/2CvBYklSOGo-registered.mp4",
+      "assigned_role": "validation",
+      "known_related_component_labels": [
+        "UCrOVRYVOhMwNeMNguzQrxfw",
+        "Physio And Fitness Clinic"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch19versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCrOVRYVOhMwNeMNguzQrxfw",
+        "Physio And Fitness Clinic"
+      ],
+      "known_related_component_id": "component:2CvBYklSOGo"
+    },
+    {
+      "source_id": "slGZIAdS4ks",
+      "source_family_id": "UCDyedB6ASAAaLSl8z8wpUQw",
+      "publisher": "Physio First Phuket ",
+      "sha256": "9fd7bd84f7f5824ff56104b384df0da399dd7ba3e73bb25973725d9811a74819",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/slGZIAdS4ks-registered.mp4",
+      "assigned_role": "final_test",
+      "known_related_component_labels": [
+        "UCDyedB6ASAAaLSl8z8wpUQw",
+        "Physio First Phuket "
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch19versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCDyedB6ASAAaLSl8z8wpUQw",
+        "Physio First Phuket "
+      ],
+      "known_related_component_id": "component:slGZIAdS4ks"
+    },
+    {
+      "source_id": "UXJrBgI2RxA",
+      "source_family_id": "UCSpVHeDGr9UbREhRca0qwsA",
+      "publisher": "Howcast",
+      "sha256": "f2a328285c7654e6aa7278c61fe82cf703a31f6499b9c105de127705113c64aa",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/UXJrBgI2RxA-registered.mp4",
+      "assigned_role": "training_pool",
+      "known_related_component_labels": [
+        "UCSpVHeDGr9UbREhRca0qwsA",
+        "Howcast"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch19versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCSpVHeDGr9UbREhRca0qwsA",
+        "Howcast"
+      ],
+      "known_related_component_id": "component:UXJrBgI2RxA"
+    },
+    {
+      "source_id": "jGQ8_IMPQOY",
+      "source_family_id": "UCSpVHeDGr9UbREhRca0qwsA",
+      "publisher": "Howcast",
+      "sha256": "b5ae10c123af949d899d0c24257a81952acdd493b08585d6f685604d12893bab",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/jGQ8_IMPQOY-registered.mp4",
+      "assigned_role": "training_pool",
+      "known_related_component_labels": [
+        "UCSpVHeDGr9UbREhRca0qwsA",
+        "Howcast"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch19versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCSpVHeDGr9UbREhRca0qwsA",
+        "Howcast",
+        "Layla Luciano"
+      ],
+      "known_related_component_id": "component:UXJrBgI2RxA"
+    },
+    {
+      "source_id": "EnsHHTYU7no",
+      "source_family_id": "UCWsYQMu3Yt96kS-oYYso8jA",
+      "publisher": "RUSTER FITNESS TV",
+      "sha256": "a504bda98bbbe1fff6aa886550117b4097273a850e85ac497ccaf2303a4d19f2",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/EnsHHTYU7no-registered.mp4",
+      "assigned_role": "final_test",
+      "known_related_component_labels": [
+        "UCWsYQMu3Yt96kS-oYYso8jA",
+        "RUSTER FITNESS TV"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch19versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCWsYQMu3Yt96kS-oYYso8jA",
+        "RUSTER FITNESS TV"
+      ],
+      "known_related_component_id": "component:EnsHHTYU7no"
+    },
+    {
+      "source_id": "nMLe0iv77Mw",
+      "source_family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+      "publisher": "ClubsDiR",
+      "sha256": "638e9cb445d27fad6c751d905dd922591f9e9c81c900d3e578d5c7ece20f3bd8",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/nMLe0iv77Mw-registered.mp4",
+      "assigned_role": "validation",
+      "known_related_component_labels": [
+        "UCmGKSd-m_3xB_8xHAMargeg",
+        "ClubsDiR"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch19versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCmGKSd-m_3xB_8xHAMargeg",
+        "ClubsDiR"
+      ],
+      "known_related_component_id": "component:nMLe0iv77Mw"
+    },
+    {
+      "source_id": "lNwH67XzjVM",
+      "source_family_id": "UC-4T81Cn4j7wW8sBLE3yaZw",
+      "publisher": "Gaby Arias Madero",
+      "sha256": "e774c44fb902e981b83f70eea1656dff5577bbaf55dc060d075aae9ad45f0f59",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/lNwH67XzjVM-registered.mp4",
+      "assigned_role": "final_test",
+      "known_related_component_labels": [
+        "UC-4T81Cn4j7wW8sBLE3yaZw",
+        "Gaby Arias Madero"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch19versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UC-4T81Cn4j7wW8sBLE3yaZw",
+        "Gaby Arias Madero"
+      ],
+      "known_related_component_id": "component:lNwH67XzjVM"
+    },
+    {
+      "source_id": "hkbGJH0FG-w",
+      "source_family_id": "UCkIGrE5QHJlrLb9YeWpCWyg",
+      "publisher": "Kranos Calistenia",
+      "sha256": "2f24d6a2294f8676b52ada7595b9d96b6a9e5f64eeb96e496b35213de2c081af",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/hkbGJH0FG-w-registered.mp4",
+      "assigned_role": "training_pool",
+      "known_related_component_labels": [
+        "UCkIGrE5QHJlrLb9YeWpCWyg",
+        "Kranos Calistenia"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch19versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UCkIGrE5QHJlrLb9YeWpCWyg",
+        "Kranos Calistenia",
+        "Salvador Pino",
+        "Calistenia en Espanol"
+      ],
+      "known_related_component_id": "component:hkbGJH0FG-w"
+    },
+    {
+      "source_id": "wwBLDi9ohfs",
+      "source_family_id": "UCegdlL7OY2hqKEZyVT3Xd4w",
+      "publisher": "Projeto inFluir",
+      "sha256": "ee9016856029b6d0cbe5998130a945936432b874173cff13c0bacb0d4f5bf530",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/wwBLDi9ohfs-registered.mp4",
+      "assigned_role": "final_test",
+      "title": "Exerc\u00edcios e Fisioterapia - Agachamento sem pesos - exerc\u00edcio para pernas e gl\u00fateos",
+      "source_duration": 81.037642,
+      "known_related_labels": [
+        "UCegdlL7OY2hqKEZyVT3Xd4w",
+        "Projeto inFluir",
+        "Fisio Job",
+        "Lucas Job"
+      ],
+      "known_related_component_id": "component:wwBLDi9ohfs",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "s7i94Okznns",
+      "source_family_id": "UCHyG8OOEKeI7LzL35u-0PMw",
+      "publisher": "Rodrigo Zago Treinador",
+      "sha256": "94daafcb1f57341f9c7b6c96f6f8bcb2370307c5f0b692cd7dc74f8e9562b33f",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/s7i94Okznns-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Dicas para aplicar o agachamento correto",
+      "source_duration": 101.517642,
+      "known_related_labels": [
+        "UCHyG8OOEKeI7LzL35u-0PMw",
+        "Rodrigo Zago Treinador"
+      ],
+      "known_related_component_id": "component:s7i94Okznns",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "1Tdm1czsrRc",
+      "source_family_id": "UCfc5d3a0c_a2LdU_PVHm89g",
+      "publisher": "Meu Personal Online",
+      "sha256": "12e282a2fa896f0cf52c772f2f40854d61bb2e5740b33714eb2207323a366da8",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/1Tdm1czsrRc-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Agachamento Livre",
+      "source_duration": 40.216961,
+      "known_related_labels": [
+        "UCfc5d3a0c_a2LdU_PVHm89g",
+        "Meu Personal Online"
+      ],
+      "known_related_component_id": "component:1Tdm1czsrRc",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "BfVfYHp-XwI",
+      "source_family_id": "UC8l55a9htW9_ErUnASKpYHw",
+      "publisher": "Dra. Mari Rabello",
+      "sha256": "b94401cf7bb5d9d9e5b945d9db075ef5dced04bff7af5f1cb9e561721c8af7b4",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/BfVfYHp-XwI-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Como fazer Agachamento SEM  SENTIR DOR",
+      "source_duration": 63.994195,
+      "known_related_labels": [
+        "UC8l55a9htW9_ErUnASKpYHw",
+        "Dra. Mari Rabello"
+      ],
+      "known_related_component_id": "component:BfVfYHp-XwI",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "-m7Fw3hWNW0",
+      "source_family_id": "UCWkBQwn_KudkwTtVl5XvZ5w",
+      "publisher": "Studio AD",
+      "sha256": "94d7734bdae8ca91afe9e315d9d1fd0fb57e8d8fd9e3288c4915ce021b1061cf",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/-m7Fw3hWNW0-registered.mp4",
+      "assigned_role": "final_test",
+      "title": "T\u00e9cnica do Agachamento Livre",
+      "source_duration": 158.452971,
+      "known_related_labels": [
+        "UCWkBQwn_KudkwTtVl5XvZ5w",
+        "Studio AD",
+        "Paraiba Esporte",
+        "Andre Maranhao (on-screen source credit; not independent credential verification)",
+        "Andre Maranhao"
+      ],
+      "known_related_component_id": "component:-m7Fw3hWNW0",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "C9aaOKVs33o",
+      "source_family_id": "UC5ub5QoESoA3ly_pnqZVsqA",
+      "publisher": "Sara Bento",
+      "sha256": "de851ec1b6b8d259436588eac45398e465fdddc06ec61cca04cc41e6d8583247",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/C9aaOKVs33o-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Agachamento com peso do corpo",
+      "source_duration": 121.347483,
+      "known_related_labels": [
+        "UC5ub5QoESoA3ly_pnqZVsqA",
+        "Sara Bento"
+      ],
+      "known_related_component_id": "component:C9aaOKVs33o",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "LI4VnIgwkG8",
+      "source_family_id": "UCRKk-Vqbj4Uhe1SQSREFFrw",
+      "publisher": "University Orthopedics",
+      "sha256": "b865e41e46ac00046ea0b189e3bb23cb9bcbdeef02b721451f2137aff7d121af",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/LI4VnIgwkG8-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Physical Therapy: Squat Pattern Progressions",
+      "source_duration": 207.911474,
+      "known_related_labels": [
+        "UCRKk-Vqbj4Uhe1SQSREFFrw",
+        "University Orthopedics"
+      ],
+      "known_related_component_id": "component:LI4VnIgwkG8",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "wj1B_AuIBFU",
+      "source_family_id": "UC7Q8UwUfkyXVjNy22o8ntNQ",
+      "publisher": "Studio Chiropratico Atlas",
+      "sha256": "b678f981beaf773e8b8ad47ce6d33db63497a294a46d720b3829a75fbfdffe38",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/wj1B_AuIBFU-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Squat Libero",
+      "source_duration": 43.885714,
+      "known_related_labels": [
+        "UC7Q8UwUfkyXVjNy22o8ntNQ",
+        "Studio Chiropratico Atlas"
+      ],
+      "known_related_component_id": "component:wj1B_AuIBFU",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "r0kHBKP02y0",
+      "source_family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+      "publisher": "Keep It Moving Physical Therapy & Wellness",
+      "sha256": "4f41f6dada3765a1291e0fef79f3bafd13d4d8b549765954eb9af42c73e58a55",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/r0kHBKP02y0-registered.mp4",
+      "assigned_role": "validation",
+      "title": "Bodyweight Squat",
+      "source_duration": 42.910476,
+      "known_related_labels": [
+        "UCJHhI0LA2vVOE-V9GtC13JA",
+        "Keep It Moving Physical Therapy & Wellness"
+      ],
+      "known_related_component_id": "component:r0kHBKP02y0",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "VlBAp3zchVM",
+      "source_family_id": "UCcgvgLgtPf0SikgS6pOTupw",
+      "publisher": "iPhysio Perth",
+      "sha256": "bf5704a233a30fa4d916f0eb879c0a3dd11d2db52162d87a804e3e14107658bf",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/VlBAp3zchVM-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Perth Physiotherapy - Squat Progressions - i Physio Perth",
+      "source_duration": 46.439909,
+      "known_related_labels": [
+        "UCcgvgLgtPf0SikgS6pOTupw",
+        "iPhysio Perth"
+      ],
+      "known_related_component_id": "component:VlBAp3zchVM",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "OMsKuGqWZuA",
+      "source_family_id": "UCT9CgZo1Olw_kBbP-7uceKw",
+      "publisher": "Nicole Sifuentes",
+      "sha256": "553694fc77989e1fc58e5bed18149326b5f764ee317522cc537f2165c5ca26a3",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/OMsKuGqWZuA-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Bodyweight Squat",
+      "source_duration": 34.133333,
+      "known_related_labels": [
+        "UCT9CgZo1Olw_kBbP-7uceKw",
+        "Nicole Sifuentes",
+        "Sifuentes Coaching LLC"
+      ],
+      "known_related_component_id": "component:OMsKuGqWZuA",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "TzeD7vRnThs",
+      "source_family_id": "UCIwQwvTTa4vMmRB3Aa26B1Q",
+      "publisher": "Todd Jarratt",
+      "sha256": "0a3bf8d7cd1fc06cef403f5634333feb587c943e6185ca61e0aa55aa80efef9c",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/TzeD7vRnThs-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Strength - Bodyweight Squat",
+      "source_duration": 98.313288,
+      "known_related_labels": [
+        "UCIwQwvTTa4vMmRB3Aa26B1Q",
+        "Todd Jarratt"
+      ],
+      "known_related_component_id": "component:TzeD7vRnThs",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "a_fb6Kz7FQg",
+      "source_family_id": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "publisher": "CrossFit",
+      "sha256": "e0ed737a06537be49aff270a7fff7e178ab5e34a59368d2243d834e47f078566",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/a_fb6Kz7FQg-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Air Squat with Chris Spealler",
+      "source_duration": 32.600816,
+      "known_related_labels": [
+        "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+        "CrossFit",
+        "Chris Spealler"
+      ],
+      "known_related_component_id": "component:C_VtOYc6j5c",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "9jzO-mRvLok",
+      "source_family_id": "UC0c1gOh_U3TaONypVyMWvdg",
+      "publisher": "Royal Navy",
+      "sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/9jzO-mRvLok-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "2. Air Squat",
+      "source_duration": 40.216961,
+      "known_related_labels": [
+        "UC0c1gOh_U3TaONypVyMWvdg",
+        "Royal Navy",
+        "Frontline Fitness"
+      ],
+      "known_related_component_id": "component:9jzO-mRvLok",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "jQr-Zo4m0os",
+      "source_family_id": "UCEtMRF1ywKMc4sf3EXYyDzw",
+      "publisher": "ScottHermanFitness",
+      "sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/jQr-Zo4m0os-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "How To: Air Squat",
+      "source_duration": 142.616961,
+      "known_related_labels": [
+        "UCEtMRF1ywKMc4sf3EXYyDzw",
+        "ScottHermanFitness",
+        "Scott Herman"
+      ],
+      "known_related_component_id": "component:jQr-Zo4m0os",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "iczbNSZEGIU",
+      "source_family_id": "UCNRMF4aKRFUCdzvJVBEMFdQ",
+      "publisher": "WODprep",
+      "sha256": "d05b31d36b155706da597d65cfdfcbe6993be33fec959d14413fa13361bda633",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/iczbNSZEGIU-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Air Squats for CrossFit\u00ae Beginners (Learn To Squat The Right Way!)",
+      "source_duration": 468.201067,
+      "known_related_labels": [
+        "UCNRMF4aKRFUCdzvJVBEMFdQ",
+        "WODprep",
+        "Ben Dziwulski"
+      ],
+      "known_related_component_id": "component:iczbNSZEGIU",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "xuf1czJv-XI",
+      "source_family_id": "UCPEAYzwc7QJg4DL5x6U3AEQ",
+      "publisher": "Babylon",
+      "sha256": "9c7c3a8cf2295c48d80b38284fe62d12f5c4fdda2345f77340be362cb8b64313",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/xuf1czJv-XI-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "How to Do Squats Correctly [Exercise At Home]",
+      "source_duration": 85.124354,
+      "known_related_labels": [
+        "UCPEAYzwc7QJg4DL5x6U3AEQ",
+        "Babylon"
+      ],
+      "known_related_component_id": "component:xuf1czJv-XI",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "qHpnfBfNglc",
+      "source_family_id": "UCx3OuVURpwh-UYamOrw-b4A",
+      "publisher": "Milwaukee Journal Sentinel",
+      "sha256": "36f996d82f16830df77543f979d49556d37abc11def432a4d23416891066a82a",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/qHpnfBfNglc-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "In Motion: Tabata Air Squat",
+      "source_duration": 212.091066,
+      "known_related_labels": [
+        "UCx3OuVURpwh-UYamOrw-b4A",
+        "Milwaukee Journal Sentinel",
+        "Marcela Perea",
+        "CrossFit 100",
+        "Paul Ralston",
+        "HealthWise Chiropractic"
+      ],
+      "known_related_component_id": "component:qHpnfBfNglc",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "C_VtOYc6j5c",
+      "source_family_id": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "publisher": "CrossFit",
+      "sha256": "b8aab144eba8ad976f470818826a654c0a6667e1717fdbbaee33b47299f84058",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/C_VtOYc6j5c-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "The Air Squat: CrossFit Foundational Movement",
+      "source_duration": 41.470839,
+      "known_related_labels": [
+        "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+        "CrossFit",
+        "James Hobart"
+      ],
+      "known_related_component_id": "component:C_VtOYc6j5c",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "1kuST7SGrfY",
+      "source_family_id": "UCaUpUfTpXzbuHCUC1eVNcRQ",
+      "publisher": "Treinador Lucas Pereira",
+      "sha256": "3e58330b74b1902fde50acde5c99217b9c60124bfe866b7c460a2a983a2eee3a",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/1kuST7SGrfY-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Agachamento Livre Sem Peso",
+      "source_duration": 22.430476,
+      "known_related_labels": [
+        "UCaUpUfTpXzbuHCUC1eVNcRQ",
+        "Treinador Lucas Pereira",
+        "VidaFit",
+        "Personal VidaFit"
+      ],
+      "known_related_component_id": "component:1kuST7SGrfY",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "d8KXVntvekw",
+      "source_family_id": "UCC6hmRFRy2VP2VyZRNB-lwQ",
+      "publisher": "Biblioteca dos exerc\u00edcios",
+      "sha256": "6add2d275a50dfd7853ee98847e96cf7248400a237d9d1557bf826cdf77684dd",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/d8KXVntvekw-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Agachamento sem carga",
+      "source_duration": 18.901043,
+      "known_related_labels": [
+        "UCC6hmRFRy2VP2VyZRNB-lwQ",
+        "Biblioteca dos exerc\u00edcios",
+        "Biblioteca dos exercicios",
+        "Forca Movimento",
+        "somosmovimentos"
+      ],
+      "known_related_component_id": "component:d8KXVntvekw",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "FU-52jZsvFc",
+      "source_family_id": "UCCpKbXGaAyPdA-CL7UvO5Zg",
+      "publisher": "Italo Sousa",
+      "sha256": "521529f7bb088619e7674e0efcbb8223fb0cd08c3d28debea54bb3866c5118e0",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/FU-52jZsvFc-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Agachamento livre com o peso do corpo",
+      "source_duration": 40.449161,
+      "known_related_labels": [
+        "UCCpKbXGaAyPdA-CL7UvO5Zg",
+        "Italo Sousa"
+      ],
+      "known_related_component_id": "component:FU-52jZsvFc",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    },
+    {
+      "source_id": "3fWITYtl3Ws",
+      "source_family_id": "UC3JD6MuajsM_VcYUnW_zXfQ",
+      "publisher": "Julio Tomaz - Biblioteca de Muscula\u00e7\u00e3o Online",
+      "sha256": "ff9c54a2788d3603684462fcefd09c5c9b61494c3a8b60fa39a9cd2f410b4e18",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3fWITYtl3Ws-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "Agachamento peso corporal",
+      "source_duration": 17.461406,
+      "known_related_labels": [
+        "UC3JD6MuajsM_VcYUnW_zXfQ",
+        "Julio Tomaz - Biblioteca de Muscula\u00e7\u00e3o Online"
+      ],
+      "known_related_component_id": "component:3fWITYtl3Ws",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    }
+  ],
+  "limits": [
+    "Known labels/credits only; not verified person-disjointness or independent professional credential certification.",
+    "Foundation-model pretraining exposure of public footage is unknown.",
+    "Source qualification is not aligned-window or fitting admission; narration does not imply visible squat motion.",
+    "No new student/teacher call in this acquisition track; canonical role extension must be accepted by integration owner first."
+  ],
+  "final_test_policy": "NoASR/teacherlabel/studentinferenceorreview-for-tuningofnewfinalfamiliesuntilcandidateandscoringprotocolfrozen.Finalruntooccuronce,reportfailureswithouttuningonsamefinalset.",
+  "frozen_prior_versions_unchanged": true,
+  "current_experiments_still_pin_v1": true,
+  "source_qualification_not_training_admission": true
+}

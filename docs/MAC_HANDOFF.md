@@ -5,17 +5,22 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
-NextA PREPAREDNOTSTARTED:remove ONLY49pressureupdates from completedcontrol,
-keep103coachupdates/46rows/43windows/26videos in identicalcoachorder/exposure.
-Parent must present ten settings before launch; no extrauserapproval required.
-Start152+Adam,same2e-5/rank8/scale2/standardloss;finalstep255. Do not resample
-to152coachupdates. Numericproposal and testedfilterin pressure-task-audit/.
-Primaryevalunchangedcoachsubsetold16/School20/new6;limitationcheck8separate.
-Historicaloldcoachactivity12/16→12/16:reported23/32→21/32dropwasauxiliarypressure
-activity,notcoachingactivity. UnsupportedSpanish/holdcuesstillpreventpromotion.
-BrequestedsequentiallyafterA,source-groundedprimarycuecontent/no pressuretasks;
-preparelightlywhileAruns,prereportactualdata/settingsbeforeBweights.Noconcurrent
-MLXtrainingjobs. Noarbitrarywallcap;keepmeasurablestop/resourceguards.
+Acompleted103updates→global255,zeroadditionalpressuretraining,exactcoachexposure
+fromcontrol. Oldcoachactivity12/16,School16/20,new6/6;Schoolusable2/8precision,
+2/4coverage,unwantedheldcues4/4persist;newusable2/6vscontrol3/6.8/8smallpressure
+limitationabstentionretainedwithoutauxtraining. REJECTED;best152unchanged.
+219.28soptimizer/347.92stotal,8.822GBpeak;reloadexact/baseunchanged.NoactiveGPU
+process. Pressurehypothesisnotestablishedasadditionaltrainingfailurecause.
+NextBcontentpreprocessingonPi,Mactrainingonly,sequentiallyaftersourcechecksand
+itsnumericreport.Noextrauserapprovalneeded;noarbitrarywallcap.No checkpointpurge.
+
+Authoritative100sourcesplitv4publishedonPi at runs/split-audit-2026-11-03/
+family-split-v4.json SHA d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915.
+70trainpool/6diagnostics/9validation/15sealedfinal;monitoring15includes6exposed
+diagnostics.95knownrelatedcomponents,crossroleconflicts0;100actualhashesverified,
+489171089bytes.Noheldoutmediaopened;qualificationnotalignedtrainingadmission.
+Olderfrozenversionsandcurrentexperimentsunchanged;Piworkerexplicitlypinsv4
+fornewtrainingpreparationonly. AllnextpreprocessingonPi;MacperformsMLXtraining.
 
 Subject/scope datarepair completed and REJECTED.152updates from152+Adam,
 unchanged2e-5/rank8/standardloss,68rows/43windows/26videos. Finaloldactivity21/32

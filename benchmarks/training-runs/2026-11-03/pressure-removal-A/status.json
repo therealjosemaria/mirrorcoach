@@ -1,0 +1,187 @@
+{
+  "status": "succeeded",
+  "events": [
+    {
+      "event": "started",
+      "elapsed": 0.01526816701516509
+    },
+    {
+      "event": "optimizer_restored",
+      "elapsed": 3.0034708329476416
+    },
+    {
+      "event": "training_prepared",
+      "elapsed": 11.398339999839664
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 54.97279237490147
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 98.20734829176217
+    },
+    {
+      "event": "old_evaluation_progress",
+      "elapsed": 118.93042095797136
+    },
+    {
+      "event": "old_evaluation_complete",
+      "elapsed": 118.93075916683301
+    },
+    {
+      "event": "interim_activity",
+      "elapsed": 118.93184212502092
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 161.1476634168066
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 203.02682629181072
+    },
+    {
+      "event": "old_evaluation_progress",
+      "elapsed": 223.5414867918007
+    },
+    {
+      "event": "old_evaluation_complete",
+      "elapsed": 223.54188058292493
+    },
+    {
+      "event": "interim_activity",
+      "elapsed": 223.54296741681173
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 269.03827358270064
+    },
+    {
+      "event": "new_development_complete",
+      "elapsed": 290.2368919579312
+    },
+    {
+      "event": "old_evaluation_progress",
+      "elapsed": 310.8952665827237
+    },
+    {
+      "event": "old_evaluation_complete",
+      "elapsed": 310.8957073749043
+    },
+    {
+      "event": "old_evaluation_progress",
+      "elapsed": 331.2966240416281
+    },
+    {
+      "event": "old_evaluation_complete",
+      "elapsed": 336.7199309580028
+    },
+    {
+      "event": "completed",
+      "elapsed": 347.9325582496822
+    }
+  ],
+  "plan": {
+    "anchor": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152",
+    "anchor_global_step": 152,
+    "additional_updates": 103,
+    "final_global_step": 255,
+    "optimizer": "Restore compatible Adam1e-4 state;no reset intended",
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0,
+    "vision_and_base_frozen": true,
+    "new_train_examples": 24,
+    "replay_windows": 22,
+    "replay_task_examples": 22,
+    "total_training_examples": 46,
+    "training_publisher_groups": 26,
+    "new_development_examples": 3,
+    "new_development_families": [
+      "UC4gDcpliWW_W3d09E3Ihp-Q",
+      "UCW6EenBHb_KF-eaFRE3gXnA",
+      "UCqMqoIcwsxD4Jtloc05UuiA"
+    ],
+    "new_development_source_ids": [
+      "4KmY44Xsg2w",
+      "kLmOTbcqi1w",
+      "m0GcZ24pK6k"
+    ],
+    "new_holdout_claim": "familyexcludedfromthisfit;sourceprepared/teacherassistedlabels,notuntouchedfinaltest;fixedbeforestudentgeneration",
+    "old_development": "8windows32responses,identicaloldprompt/8frames;reusecached152anchoroutputs",
+    "school": "10windows40responses,reusedmonitoringvalidation,notnewtest;no fit",
+    "lance": "sealed,neveraccessed",
+    "sampling": {
+      "new_ranges": "16framesuniformoverfulladmittedrange,maxside384;no first4s truncation",
+      "old_replay": "8frames2fpsunchanged",
+      "evaluation_new": "same16frameinputsforanchorandcandidate"
+    },
+    "seed": 20261103,
+    "max_runtime_seconds": null,
+    "epochs": "Not a newepochshuffle:filteractualcontrol152order;35coachrowstwice11thrice;103updates",
+    "memory_stop": "freepercent<20 ornonfinite or6GiBMLXlimit",
+    "selection": "Nopromotionwithoutoldcapabilityfloorandgroundedcue/hold/languagechecks;no live-readinessclaim",
+    "qwen_requests": 0,
+    "primary_hypothesis": "Removingadditionalpressureauxiliarygradientsimprovesactualmovementcoaching;notproven;initial152stillcontainspriorpressurelearning",
+    "changed_factor": "Omitpressuretrainingupdatesonly;keepremainingcoachingrows/targets/prompts/framesandexposure/orderexactlyascompletedsubjectscopecontrol.",
+    "learning_rate": 2e-05,
+    "loss": "standardunweightedunchanged",
+    "early_stop": "After40and80updates:stopontwoconsecutiveoldcoachingactivity<=10/16 (>=2netdropvs12baseline),orunsupportedcorrection/pressurecue,nonfinite/resourceproblem. No arbitrarywallcutoff.",
+    "acceptance": {
+      "old_coaching_activity_min": 12,
+      "school_coaching_activity_min": 16,
+      "new_coaching_activity_min": 6,
+      "school_usable_coverage_min": 2,
+      "school_usable_precision_min": 0.5,
+      "school_unwanted_held_demo_cues_max": 1,
+      "school_unsupported_unilateral_cues_max": 0,
+      "new_usable_coverage_min": 3,
+      "old_standing_no_cue_preserve": true,
+      "pressure_limitation_abstention_min": 8
+    },
+    "promotion": "Developmentcandidateonlyifallpreservationcriteriaandactualnewcuegain;notlivecoach,sourcefamiliesevaluationnotsealedfinal",
+    "not_started": true,
+    "reporting_protocol_commit": "1f02c605f177811468d62772bfce690042675442",
+    "family_registry": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/split_audit_2026-11-03/family-split-v1.json",
+    "family_registry_sha256": "aeeaad02ae0bc560973c5de7662a75304bb13016a1e2381bee93a1db82d51cb8",
+    "repaired_overlay": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/data_repair_2026-11-03/repair-overlay-v2.json",
+    "order_file": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/pressure_removal_training_2026-11-03/matched-coaching-order.json",
+    "control_run": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/subject_scope_training_2026-11-03",
+    "primary_evaluation": "Unchangedcoaching-tasksubset:old8windows\u00d72langs=16,School10\u00d72=20,new3\u00d72=6;historicalfulltasktotalsnotrewritten",
+    "pressure_evaluation": "Only4fixedexistingdevwindows\u00d72langs=8secondarylimitationchecks;notmovementaccuracyobjective",
+    "preparation_note": "Userrequiresprereportbeforeweightupdates;twoGPUjobswillrunsequentially,notconcurrently."
+  },
+  "memory_before": 72,
+  "swap_before": "vm.swapusage: total = 6144.00M  used = 5112.94M  free = 1031.06M  (encrypted)",
+  "event": "completed",
+  "optimizer_restore_exact_before_explicit_lr_change": true,
+  "effective_learning_rate": 1.9999999494757503e-05,
+  "initial_global_step": 152,
+  "adapter_parameters": 229376,
+  "anchor_adapter_sha256": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+  "examples": 46,
+  "new_examples": 24,
+  "replay_examples": 22,
+  "additional_updates": 103,
+  "global_step": 252,
+  "last_loss": 0.053849540650844574,
+  "model": "candidate",
+  "split": "validation",
+  "responses": 20,
+  "correct": 12,
+  "parse_failures": 0,
+  "consecutive_regressions": 0,
+  "final_global_step": 255,
+  "optimizer_restore_exact": true,
+  "adapter_reload_exact": true,
+  "base_unchanged": true,
+  "anchor_unchanged": true,
+  "training_seconds": 219.28450738172978,
+  "mean_warm_step_seconds": 2.0988311914699427,
+  "peak_mlx_bytes": 8821941410,
+  "total_seconds": 347.9222390418872,
+  "swap_after": "vm.swapusage: total = 8192.00M  used = 7111.75M  free = 1080.25M  (encrypted)",
+  "checkpoint": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/pressure_removal_training_2026-11-03/experiment-run/candidate-step255",
+  "active_process": false
+}

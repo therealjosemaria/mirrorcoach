@@ -474,3 +474,15 @@ multifactor content work,not a second pure pressure-causality result. Prereport
 its actual frozen data/configuration before launching;report is not another user
 approval gate. Continue useful work within the Mac access window without arbitrary
 wall-time stops or automatic epoch extensions.
+
+
+## Latest preprocessing placement — user instruction
+
+Next data preprocessing is onPi;Mac is forMLXtraining/evaluation. ThePiworker
+ownssource originals,caption/ASR packets,reviewed section extraction andprepared
+versionedtrainingexamples. Trainingworker consumesverifiedpackets anddoesnot
+duplicateheavyprocessingonMac. Existingworkingdata mayfinisharunalreadyunderway.
+Keepuniversity assistance bounded/text-only throughauthorizedconnection;do not
+copycredentialstoPiormakenewservices/securitychanges. If aPiASR/runtimecomponent
+isactuallymissing,reportthe exact installedcapability andneededstep ratherthan
+claimingunavailabletoolsworkorblockingexistingcaption-basedpreparation.
