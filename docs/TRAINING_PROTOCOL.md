@@ -486,3 +486,17 @@ Keepuniversity assistance bounded/text-only throughauthorizedconnection;do not
 copycredentialstoPiormakenewservices/securitychanges. If aPiASR/runtimecomponent
 isactuallymissing,reportthe exact installedcapability andneededstep ratherthan
 claimingunavailabletoolsworkorblockingexistingcaption-basedpreparation.
+
+
+## Initial output language — latest user scope
+
+Run B uses English-only instructions and supervised responses. Retain Spanish
+source narration/transcripts as provenance and admit their useful evidence through
+checked faithful English translations; source language is not output language.
+Do not duplicate rows into Spanish-output tasks at this stage. Primary evaluation
+compares step152 and B on identical English development inputs. Historical bilingual
+metrics remain intact and separately reported; dropping a language denominator is
+not a model improvement. Earlier Spanish diagnostics remain historical evidence,
+not the current promotion gate. Preserve action/bodypart/side/phase/degree and
+instruction-versus-observed-error meaning during translation. No B training has
+started merely because this scope has been recorded.

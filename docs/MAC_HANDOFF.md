@@ -5,6 +5,13 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
+Latest Bscope:English-only prompts/targets/output;Spanish sources may contribute
+checked English translations with original provenance. Compare identical English
+dev inputs152vsB;do not present dropping Spanish denominators as model gain.
+Historical bilingual scores unchanged;no Bweights/packet received yet. Parent
+reports Pi authentication approved and8university responses;remaining dependency
+is the Pi worker's admitted packet and section receipts.
+
 
 Frozen bottleneck diagnostic completed:80generations,zero weight updates,127.47s,
 peak2.701GB. Eight exposed windows/three publisher families,two ambiguous low-pose
