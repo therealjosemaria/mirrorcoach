@@ -5,6 +5,22 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
+Prepared next cycle only — subject/scope data repair. NOT STARTED. Mandatory
+numericreportprotocolcommitted1f02c60;pre-run-settings.jsonmustbepresentedbefore
+newweights. Read benchmarks/training-runs/2026-11-03/data-repair-v2/RESULTS.md.
+68rows/43windows/26videos (24new+44replay);22uncertainrowsexcluded,2oldholdwindows
+restored as4taskrows;no deletion. All68frozenfamilygates pass;exact reconstruction
+verified;300tests pass. No cleantransitionexample claimed. Fullcorrecteddata SHA
+e1be6b8001be4341a844fc5620994293ac34e430d784a4426f1735510b8cff74.
+Subjectidentityandscopeareexplicit;unsupportedexactphaseclaimsremoved.
+Proposedfrom152+Adam,unchanged2e-5optimizer,152updatesmax,68+68+16rowpasses.
+Modelbehaviorhasnotyetbeenmeasuredonthisrepair. No activeprocess.
+
+Sourceauthorityv3metadataappendsbatches18/19:77videos,50trainpool,6diagnostics,
+8validation,13sealedfinal (monitoring14);deficits20/1/2to70/15/15. Howcast2videos
+stayonegroup. Parentv2andfrozenv1unchanged;repairstillpinsv1. No newreserved-source
+ASR/teacher/studentcalls. V3SHA d6419ffaa9a0b134862a47d9c728534731a8fc1be87c0839acb7955b2104004a.
+
 No training process active. Development incumbent: step 152; NOT a validated live
 coach. All three 152→304 continuations rejected. Source details and compact results:
 `benchmarks/training-runs/2026-11-03/`. Old development activity: 23/32 incumbent,

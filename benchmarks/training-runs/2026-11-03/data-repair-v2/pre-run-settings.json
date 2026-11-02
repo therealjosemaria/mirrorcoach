@@ -1,0 +1,81 @@
+{
+  "status": "Preparedonly;no newupdates;sendparent/userbeforerun",
+  "details": [
+    {
+      "setting": "Base and resume",
+      "previous": "SameQwen3VL2B4bitMLX;step152adapter+Adam",
+      "proposed": "Same;resume152,notrejected304;adapterc3014d...,Adam1affe1...",
+      "why": "Bestdevelopmentincumbent;keepinitialweightsidenticaltocontrolledLRbranch",
+      "status": "Evidence-backedcheckpointchoice;notlivevalidated",
+      "base_repository": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+      "base_revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+      "base_weights_sha256": "4750d95a2162829e127a94e83ac350d498d02070aab216c4687da48804a06ffb",
+      "parent_adapter_sha256": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+      "parent_optimizer_sha256": "1affe19a413637349e02e96ac2394430357c1fa2ab00ed92a2fa3bbac056a56a",
+      "starting_global_step": 152
+    },
+    {
+      "setting": "Dataset and replay",
+      "previous": "31videos/31groups,60windows,86rows:44new+42replay/21oldwindows;12Spanishrows;no oldholds",
+      "proposed": "26videos/26groups,43windows,68rows:24new+44replay/22oldwindows;restore2holds/4taskrows;exclude22uncertainrows;neutralperson+scope;52English/16Spanishrows",
+      "why": "Fixobservedgrounding/labelambiguityandbehaviorcoverage;compounddatarepairnotpureperson-onlyablation",
+      "status": "Reviewedcuration;notprovenoptimalquantity"
+    },
+    {
+      "setting": "Batch and accumulation",
+      "previous": "Microbatch1,noaccumulation",
+      "proposed": "Unchanged:1example/update,noaccumulation;16or8framesinsideeachvideoexample",
+      "why": "Keepmemory/runtimecomparable",
+      "status": "Measuredfeasibleheuristic"
+    },
+    {
+      "setting": "Budget and sampler",
+      "previous": "152updates=86+66rows;66twice20once;76new76replayupdates",
+      "proposed": "152updates=68+68+16;52rowstwice16thrice;planned53new99replayupdates,11holdupdates;seed20261103reshufflewithoutreplacementeachpass",
+      "why": "Matchedoptimizerbudget;moreoldreplayafterqualityexclusions;notclaimed2epochsoroptimal",
+      "status": "Exactplannedordercomputed;budgetheuristic"
+    },
+    {
+      "setting": "Optimizer",
+      "previous": "LR2e-5constant (olderincumbentwas1e-4),Adam(.9,.999),eps1e-8,bias_correctionFalse",
+      "proposed": "Unchanged2e-5constant;restoremomentsat152thenexplicitLRset;no scheduler",
+      "why": "IsolatedatasetrepairagainstlastlowerLRcontrol;lowerLRmitigatedoldregressionbutwasnotenoughtopromote",
+      "status": "Evidence-backedcontrolchoice;notprovenoptimum"
+    },
+    {
+      "setting": "Gradient clipping and norms",
+      "previous": "No clipping;measuredL2min/median/max=(0.1306675225496292, 1.3506039381027222, 6.115320682525635)",
+      "proposed": "No clipping;logactualnormeachupdate,stopnonfinite;do notskipupdatesbasedonpositivegradient",
+      "why": "Nooptimizerconfound;measurednormsarenotfabricatedtargets",
+      "status": "Measuredpriornorms;nooptimumclaim"
+    },
+    {
+      "setting": "Trainable modules",
+      "previous": "rank8,alpha16\u2192actualscale2,dropout0;q/vlayers24\u201327;229376trainableparams;base/visionfrozen,4bitaffinegroup64",
+      "proposed": "Unchanged",
+      "why": "Holdarchitecturefixed",
+      "status": "Runtimeverified"
+    },
+    {
+      "setting": "Loss and inputs",
+      "previous": "Standardcompletion-onlyCE;allsemanticfieldsweight1;new16framesrange5.5\u201321smaxside384,replay8frames/2fps/4s",
+      "proposed": "Sameweight1/mask/sampling;newretainedrange4\u201319s (exactrangesinmanifest);addneutralperson/scopeonlytotrainingprompts;coarsephaseclaims;evalpromptunchanged",
+      "why": "Preservegroundinginsteadoflossweightorarchitecturechange;noansweractivityinpersondescriptors",
+      "status": "Bounds/decode/reviewchecks;notcontinuousmotionorbiomechanicsvalidation"
+    },
+    {
+      "setting": "Evaluation and promotion",
+      "previous": "Oldactivity>=23/32,School>=28/40;priorlowerLRfailed21/32andunsafeSpanishcues",
+      "proposed": "Samefrozenold8windows/32responses,School10/40,newdev3/12;old>=23,School>=28;standing8/8and12/12;pressure20/20;Schoolusable>=2/4precision>=.5;holdfalse<=1/4;unsupportedunilateral0;newusable>=3/6,language>=9/12;finalsealed",
+      "why": "Requireoldpreservationandusefulgroundedbehavior;strongerexplicitcuegatesvspriorpilot",
+      "status": "Preregisteredacceptance,noguarantee"
+    },
+    {
+      "setting": "Stop and resources",
+      "previous": "Max152updates;checks40/80/120;last606.4s/9.223GBpeak;best152plusunclearedrejectedtemps",
+      "proposed": "Same152max/30min,stoprepeated>=4netoldactivitylossorunsupportedcorrection/pressurecue;freepercent<20/nonfinite;zero universityrequests;onecandidate,noextraepoch/automaticbranch",
+      "why": "Boundriskandcost;noautomaticpromotion/deletion",
+      "status": "Heuristicbudgetwithmeasuredresourcebaseline"
+    }
+  ]
+}

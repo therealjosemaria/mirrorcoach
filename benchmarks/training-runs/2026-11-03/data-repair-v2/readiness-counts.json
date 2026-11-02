@@ -1,0 +1,25 @@
+{
+  "input_original_rows": 86,
+  "input_review_windows": 62,
+  "restored_hold_windows": 2,
+  "restored_hold_task_rows": 4,
+  "rows_before_exclusions": 90,
+  "admitted_rows": 68,
+  "excluded_rows": 22,
+  "unique_source_videos": 26,
+  "source_families": 26,
+  "unique_windows": 43,
+  "new_task_rows": 24,
+  "replay_task_rows": 44,
+  "phase_kind_counts": {
+    "upright_setup_only": 23,
+    "movement_episode": 38,
+    "held_pose_only": 5,
+    "limited_visibility_only": 2
+  },
+  "dataset_sha256": "e1be6b8001be4341a844fc5620994293ac34e430d784a4426f1735510b8cff74",
+  "original_dataset_sha256": "6c39f1464c49a276e2752141b7a225f49e3899a064a736cf59ea60d2488fcfe1",
+  "frozen_split_sha256": "aeeaad02ae0bc560973c5de7662a75304bb13016a1e2381bee93a1db82d51cb8",
+  "known_gap": "No unambiguous transition-class window admitted from these reviewed ranges;do not claim transition learning coverage. Edited views are not continuous timing evidence.",
+  "phase_policy": "Original exact phase strings retained only as provenance,not validated phase labels;repaired record.phase matches reviewed coarse kind"
+}
