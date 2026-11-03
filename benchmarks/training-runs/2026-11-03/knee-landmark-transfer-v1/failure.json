@@ -1,0 +1,24 @@
+{
+  "status": "inconclusive_runtime_initialization_failure",
+  "detection_process_calls": 0,
+  "successful_detections": 0,
+  "failed_initializations": 1,
+  "attempted_stages": [
+    "a"
+  ],
+  "stage_b_attempted": false,
+  "selection_locked": false,
+  "model_comparison_pass": null,
+  "training_updates": 0,
+  "new_downloads": 0,
+  "paid_compute": 0,
+  "language_model_calls": 0,
+  "exception": "RuntimeError: Service kGpuService required by posedetectioncpu__ImageToTensorCalculator could not be created: Could not create an NSOpenGLPixelFormat",
+  "failure_location": "mp.solutions.pose.Pose constructor at graph.start_run; detector.process was not reached",
+  "execution_context": "Restricted terminal sandbox",
+  "cause": "Runtime context initialization failed; sandbox/display-access cause suspected but not independently established",
+  "stopped_without_retry": true,
+  "completed_at_utc": "2026-11-03T08:16:46.274890+00:00",
+  "elapsed_seconds_since_card_freeze": 115.694438,
+  "within_reserved_execution_budget": true
+}

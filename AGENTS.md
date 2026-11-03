@@ -127,6 +127,13 @@ locked forB; overlays support pair consistency and greater bend inB(160.6to92.0
 projected degrees). Read knee-landmark-inspection-v1/RESULTS.md under the same
 training-runs date directory. No anatomical calibration, continuous tracking or
 coaching validation claimed; no training or automatic next source follows.
+User then approved one different existing recording under the same two-detection/
+30-minute cap. Athletic side-view squat transfer attempt failed in the Pose
+constructor (NSOpenGLPixelFormat/kGpuService), before any detector.process call.
+No retry or stageB; zero detections and no accuracy verdict. Read
+knee-landmark-transfer-v1/RESULTS.md under the same date. Original positive
+Healthfx result unchanged. Runtime initialization must be checked before a future
+separately authorized inference attempt; no training or new acquisition follows.
 The36update isolation proposal and broader model-comparison/coaching plans are
 on hold. This protocol edit authorizes no model call, training or new acquisition.
 
@@ -145,7 +152,7 @@ commit afterward. Git history and compact reproducibility records are durable
 project memory. Never claim an unverified push succeeded.
 
 Run `.venv/bin/python -m pytest -q` after meaningful Python changes. Integration
-tests require loopback permission. Latest development suite:390tests plus four
+tests require loopback permission. Latest development suite:392tests plus four
 subtests (archival348), with one pre-existing configuration warning. These are engineering
 tests, not a neural quality benchmark. Do not install new dependencies, incur
 compute costs, upload media, change production defaults or alter security settings

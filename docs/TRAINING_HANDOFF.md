@@ -7,6 +7,19 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 3 November
 
+**Different-recording knee transfer check ended inconclusive before detection.**
+User approved one existing recording, two detections,30minutes and no training.
+Athletic side-view squat (grey top and maroon trousers), WTaypN04omQ, fixed
+23.100s/24.800s full-body images; pre-inference review expects greater bend inB.
+Frozen packet/card and model asset checks passed. Pose graph initialization failed
+with kGpuService/NSOpenGLPixelFormat in the restricted sandbox before process();
+zero detections, no side selection/angles, no stageB or retry. This is an execution
+block, not failed perception. Read knee-landmark-transfer-v1/RESULTS.md under the
+same training-runs date. Runner now accepts hash-bound named image packets;
+392tests+four subtests pass, one existing warning. Original Healthfx result and
+all checkpoint/source roles preserved. Future attempt needs runtime-initialization
+preflight before the same frozen pair; no automatic retry or training.
+
 **Two-image fixed-chain pose inspection completed after user approval.** Read
 `../benchmarks/training-runs/2026-11-03/knee-landmark-inspection-v1/RESULTS.md`.
 Existing MediaPipeFull, unchanged HealthfxA/Bimages. Selected model-left23/25/27

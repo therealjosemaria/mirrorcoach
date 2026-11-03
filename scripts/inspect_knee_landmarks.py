@@ -15,6 +15,17 @@ CHAINS={'left':(23,25,27),'right':(24,26,28)}
 def sha(path): return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def load_spec(path):
+    packet=json.loads(Path(path).read_text());images=packet['images']
+    if set(images)!={'A','B'}: raise ValueError('Exactly two fixed images A and B required')
+    if images['A']['sha256']==images['B']['sha256']: raise ValueError('Distinct image pair required')
+    for info in images.values():
+        if not math.isfinite(info['source_pts_seconds']) or info['source_pts_seconds']<0:
+            raise ValueError('Finite nonnegative source time required')
+        if sha(info['path'])!=info['sha256']: raise ValueError('Fixed image changed')
+    return images,packet.get('clip_name','Healthfx side-view squat')
+
+
 def projected_angle(points,width,height,side):
     if side not in CHAINS: raise ValueError('Explicit fixed model side required')
     selected=[points[i] for i in CHAINS[side]]
@@ -51,12 +62,13 @@ def plot(image,points,sides,path,title):
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--stage',choices=['a','b'],required=True)
     p.add_argument('--side',choices=CHAINS);p.add_argument('--output',type=Path,required=True)
+    p.add_argument('--spec',type=Path,help='Frozen two-image packet; defaults to historical Healthfx pair')
     args=p.parse_args();repo=Path(__file__).resolve().parents[1];out=args.output
     if args.stage=='a' and out.exists(): raise FileExistsError('No repeated inference or overwrite')
     if args.stage=='b' and (not args.side or not (out/'A.json').exists() or (out/'selection.json').exists()):
         raise ValueError('StageA inspection and a first locked side are required')
-    spec=json.loads((repo/'benchmarks/training-runs/2026-11-03/knee-pair-probe-v1/declaration.json').read_text())['images']
-    if any(sha(info['path'])!=info['sha256'] for info in spec.values()): raise ValueError('Fixed image changed')
+    spec_path=args.spec or repo/'benchmarks/training-runs/2026-11-03/knee-pair-probe-v1/declaration.json'
+    spec,clip_name=load_spec(spec_path);spec_hash=sha(spec_path)
     import mediapipe as mp
     from PIL import Image
     import numpy as np
@@ -71,10 +83,13 @@ def main():
     if args.stage=='a':
         out.mkdir(parents=True)
         (out/'contract.json').write_text(json.dumps(dict(images=spec,assets=assets,configuration=config,maximum_detections=2,
+               clip_name=clip_name,spec_sha256=spec_hash,runner_sha256=sha(Path(__file__)),
                side_selection='Visual review of A only, lock before B; no per-frame side switching',training_updates=0),indent=2)+'\n')
     else:
         saved=json.loads((out/'contract.json').read_text())
-        if saved['images']!=spec or saved['assets']!=assets or saved['configuration']!=config: raise ValueError('Stage contract changed')
+        if (saved['images']!=spec or saved['assets']!=assets or saved['configuration']!=config
+            or saved['spec_sha256']!=spec_hash or saved['runner_sha256']!=sha(Path(__file__))):
+            raise ValueError('Stage contract changed')
         (out/'selection.json').write_text(json.dumps(dict(side=args.side,indices=CHAINS[args.side],selected_from='A visual inspection before B inference',physical_identity='Requires final overlay review; model labels are not independent anatomical truth'),indent=2)+'\n')
     os.environ.setdefault('MPLCONFIGDIR',str(out/'matplotlib-cache'))
     label=args.stage.upper();im=Image.open(spec[label]['path']).convert('RGB');start=time.perf_counter()
@@ -85,7 +100,7 @@ def main():
     (out/(label+'.json')).write_text(json.dumps(dict(label=label,source=spec[label],image_size=im.size,points=points,
                 detection_seconds=time.perf_counter()-start),indent=2)+'\n')
     if label=='A':
-        plot(spec['A']['path'],points,['left','right'],out/'A-selection-preview.png','Healthfx side-view squat | A: source64.600s | candidate chains')
+        plot(spec['A']['path'],points,['left','right'],out/'A-selection-preview.png',f"{clip_name} | A: source{spec['A']['source_pts_seconds']:.3f}s | candidate chains")
         print('A detected once; inspect preview and lock a visible chain before stageB.')
     else:
         rows=[]
@@ -94,7 +109,7 @@ def main():
             angle=projected_angle(r['points'],w,h,args.side)
             rows.append(dict(image=name,side=args.side,indices=CHAINS[args.side],projected_internal_angle_degrees=angle,
                         minimum_visibility=min(r['points'][i][3] for i in CHAINS[args.side])))
-            plot(spec[name]['path'],r['points'],[args.side],out/(name+'-selected.png'),f"Healthfx side-view squat | {name}: source{spec[name]['source_pts_seconds']:.3f}s | fixed model-{args.side} chain")
+            plot(spec[name]['path'],r['points'],[args.side],out/(name+'-selected.png'),f"{clip_name} | {name}: source{spec[name]['source_pts_seconds']:.3f}s | fixed model-{args.side} chain")
         summary=dict(rows=rows,two_independent_still_detections=True,continuous_tracking_tested=False,training_updates=0,
                      geometry_ready=all(r['projected_internal_angle_degrees'] is not None for r in rows),
                      physical_identity_verified=False,limits='Projected image geometry only; fixed model label is not proof of physical leg identity or anatomical 3D accuracy. No form verdict.')

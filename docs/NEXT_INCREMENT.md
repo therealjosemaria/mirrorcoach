@@ -1,5 +1,15 @@
 # Next increment: one visible knee-bend observation
 
+Latest different-recording follow-up: user approved the Athletic side-view squat
+(grey top and maroon trousers), fixed existing images23.100s/24.800s, two detections,
+30minutes, no training. Runtime failed during the Pose constructor before any
+image was processed (NSOpenGLPixelFormat/kGpuService). No retry, selected leg or
+angle; result inconclusive, not a perception failure. Read
+`../benchmarks/training-runs/2026-11-03/knee-landmark-transfer-v1/RESULTS.md`.
+The original Healthfx pair's positive result remains unchanged. A future attempt
+should verify constructor-only runtime access before inference on the same frozen
+pair; no automatic retry, new recording, training or coaching follows.
+
 Latest authorized follow-up completed: two MediaPipe still detections on these
 same images, model-left23/25/27selected fromAand locked forB. Overlays support
 the same foreground leg and a projected angle change160.6to92.0degrees, matching

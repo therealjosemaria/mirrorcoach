@@ -1,0 +1,27 @@
+{
+  "question": "Does the unchanged Full pose mechanism plausibly locate one fixed leg and report greater knee bend in B on one different existing recording?",
+  "expected": "B has visibly greater knee bend than A",
+  "expected_frozen_before_inference": true,
+  "selection": "Same eligible side-view recording chosen from prior audit before any detections; frames01/03 fixed; no result-driven replacement",
+  "pass_criteria": [
+    "Both detections return hip/knee/ankle in frame with minimum visibility >=0.6",
+    "Select chain from A overlay only before B detection; same fixed chain plausibly aligns the same visible leg in B",
+    "Projected internal angle B < A, agreeing with the pre-inference visible comparison"
+  ],
+  "inconclusive": "Occluded or ambiguous physical leg, absent pose or low visibility; no retry or substitute",
+  "failure": "Visibly wrong landmarks or opposite bend ordering despite adequate visibility",
+  "limits": {
+    "maximum_detections": 2,
+    "maximum_active_minutes": 30,
+    "maximum_recordings": 1,
+    "training_updates": 0,
+    "new_downloads": 0,
+    "paid_compute": 0,
+    "language_model_calls": 0
+  },
+  "preparation_budget_reserved_minutes": 10,
+  "remaining_deadline_utc": "2026-11-03T08:34:50.580106+00:00",
+  "frozen_at_utc": "2026-11-03T08:14:50.580452+00:00",
+  "protected": "Existing checkpoint files/previous results/source roles unchanged; raw media and weights excluded from Git",
+  "next": "No automatic third detection, video tracking, coaching or training"
+}
