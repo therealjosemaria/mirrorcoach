@@ -19,6 +19,41 @@ It must not overwrite the original rubric, score199again to rescue it, or claim
 frozen routing alone establishes useful posture or new-view recognition accuracy.
 The original protocol is preserved in `history/` for historical interpretation.
 
+## Smallest useful increment: risk and effort control
+
+Prefer slower, demonstrated gains to rapid expansion without useful improvement.
+Minimize expected wasted effort, compute and regression risk; zero risk or a
+positive result on every experiment cannot be guaranteed. A small negative result
+can answer a question, but must not be reported as improved coaching.
+
+Before each experiment write a short increment card, reusing existing evidence:
+
+1. **One question:** one directly observable behavior and its product relevance.
+   Separate prerequisites such as perception from actual coaching competence.
+2. **Smallest scope:** one exercise/view/component/model initially, and the
+   minimum examples needed to answer this question. Name exclusions explicitly.
+3. **Loss budget:** numeric caps for active effort, source sections, model calls,
+   updates and paid compute as applicable. Start with zero new training/downloads
+   when existing assets can answer the question. No automatic budget extension.
+4. **Earliest evidence:** baseline and a useful behavior check before a long run;
+   record quality early enough that a regression stop does not hide it. Loss,
+   formatting and engineering tests do not substitute for behavior.
+5. **Decisions:** predeclare success, failure, uncertainty and immediate stops;
+   protect known capabilities and source roles. Expand only after demonstrated
+   utility at this scope, then test a different recording before generalizing.
+6. **Review:** record the result and keep/change/stop decision briefly. A failed
+   test needs a distinct hypothesis before another attempt. Reuse checked assets,
+   code and receipts; do not add research, models or infrastructure without a
+   specific blocker. Keep protocol overhead proportional to the increment.
+
+These are bounded experiment budgets, not an arbitrary project-wide deadline.
+Time/effort caps must stop scope expansion and trigger a status/decision, not
+silently relax criteria, abandon authorized verification or corrupt an active run.
+Existing training declarations, preservation gates, sealed-source rules and
+publication requirements still apply. Current increment: [NEXT_INCREMENT.md](NEXT_INCREMENT.md).
+The36update isolation proposal and broad qualification/coaching-loop plans remain
+historical unexecuted proposals on hold; do not treat them as current run authority.
+
 ## 1. Start from the actual state
 
 Inspect Git status, branch, remote and current running processes before commands

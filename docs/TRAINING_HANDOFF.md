@@ -7,6 +7,15 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 3 November
 
+**Scope reduced and risk/effort protocol updated at Jose's request.** Follow
+`NEXT_INCREMENT.md` and the smallest-useful-increment section of TRAINING_PROTOCOL.md.
+Next proposed question is one visible knee's relative bend in a same-person,
+same-view image pair, not technique correctness or coaching. One existing model,
+one existing exposed source, four diagnostic order/control conditions, no training.
+The36update isolation proposal and broader model comparisons are on hold. This
+documentation change ran no inference, acquisition or optimization. Expand only
+after an evidenced small result; preserve uncertainty, source roles and old results.
+
 **Retention analysis and next settings proposal, without model execution.** Read
 `../benchmarks/training-runs/2026-11-03/retention-isolation-proposal-v1/ANALYSIS.md`
 and PROPOSED_SETTINGS.md. Saved evidence localizes the observed flip to checks

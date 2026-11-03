@@ -106,6 +106,21 @@ validated rollback is claimed.
 
 ## Work and reporting protocol
 
+Prefer the smallest useful increment: one observable behavior, one explicit
+question and one planned change. Set effort/data/model-call/compute caps, an early
+behavioral check, success/stop criteria and protected capabilities before execution.
+Reuse verified assets; expand only after a demonstrated useful result on the
+current scope. Separate perception evidence from coaching quality and generalization.
+Negative results are bounded learning, not positive product progress; do not repeat
+failed work without a distinct evidence-backed hypothesis. Minimize expected loss
+of effort while keeping sufficient evidence and honest uncertainty. Avoid both
+unbounded execution and repeated speculative planning. Read the smallest-increment
+section of docs/TRAINING_PROTOCOL.md and docs/NEXT_INCREMENT.md.
+
+Current next scope is the narrow observation probe in docs/NEXT_INCREMENT.md.
+The36update isolation proposal and broader model-comparison/coaching plans are
+on hold. This protocol edit authorizes no model call, training or new acquisition.
+
 Before a future authorized training run, provide 6–10 numeric settings with
 previous versus proposed values and reasons. Wait until the parent confirms that
 settings were relayed when working through a parent thread. This is a reporting

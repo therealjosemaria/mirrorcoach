@@ -1,0 +1,52 @@
+# Next increment: one visible knee-bend observation
+
+Status: proposed, not executed. This card supersedes broader pending next actions;
+it does not authorize inference or training by itself.
+
+**Question:** Can the retained model distinguish which of two same-person,
+same-view images shows the visible knee more bent? This checks one perception
+prerequisite; it is not a correct-form judgment, measured 3D angle or coaching gain.
+
+**Assets:** Reuse the already visually reviewed Healthfx side-view demonstration,
+source `t_QsjDtqHN4`, historical unit `back-healthfx-side-cycle`. Select the existing
+full-body samples at native source times 64.600 s and 67.300 s, after verifying exact hashes,
+visibility and the audit's observation. Keep native clocks; no new manual timestamps.
+This is an exposed local diagnostic source, never fresh validation or new training.
+If either knee view is ambiguous, stop as insufficient evidence; do not shop for
+a successful pair during the same test.
+
+**One model:** Exact step 152 and its checked base; no candidate 199, new model,
+adapter architecture or fine-tuning. The paired-still request is an untrained
+diagnostic interface: failure does not establish an incapable vision encoder.
+
+**Four fixed conditions:** A=less-bent sample,B=more-bent sample. Show A/B, B/A,
+A/A and B/B under the same neutral request. Expected answers: second, first,
+similar, similar. Never supply those answers, source identity or transcript in
+the request. Same-image controls test relative comparison, not independent people.
+
+Fixed request: "Compare the visible knee bend of the same foreground person in
+images 1 and 2. Which image shows more knee bend? Reply first, second, similar, or
+uncertain. Do not judge exercise form." Freeze the final rendered request before
+the first call; do not rewrite it in response to results.
+
+**Budget and first check:** At most two existing images from one recording,
+four model responses total, zero updates/downloads/teacher calls/paid compute,
+and 30 minutes active effort. Inspect the first answer immediately; finish only
+the four predeclared cases if inputs and output remain valid. Stop on changed
+assets, ambiguous visibility, resource failure or exhausted effort budget. Do not
+retry prompts, add candidates or extend scope to manufacture a pass.
+
+**Decision:** Four supported comparisons out of four are a local diagnostic pass;
+record raw outputs and visible evidence. Uncertainty is not an incorrect confident
+claim, but does not pass this visible-pair test. Any wrong/invalid answer means
+revise; a label/visibility problem means inconclusive. No confidence interval or
+generalization claim from four dependent conditions on one image pair.
+
+**Next only after passing:** Propose one different eligible recording with the
+same observation/view task. Preserve source-family roles. Only after transferable
+observation evidence should we add a single source-supported teaching instruction;
+that later step must demonstrate useful feedback separately. No automatic next run.
+
+Deferred: knee-foot alignment, fault diagnosis, other body parts/views, tempo/count
+improvements, new adapters, multi-model research, full coaching episodes and live
+integration. Keep activity recognition and existing checkpoint files unchanged.
