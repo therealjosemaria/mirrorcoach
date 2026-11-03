@@ -275,3 +275,24 @@ without preservation regression,continue the next cycle from the improved stated
 capability checkpoint. If negative or no clear gain,retain the best checkpoint and
 try the separate foot-positioning packet next. Do not repeat endless back trials
 or LR sweeps. Commit/push each finished cycle;keep source media/weights external.
+
+
+## Current authorized torso/context pilot — 3 November 2026
+
+The user has now explicitly authorized a new back/torso representation pilot,
+superseding the historical back-then-foot sequence as the next action. Pi prepares
+synchronized full-body and torso views of the SAME actor and source timestamps;
+Mac compares full+full duplicate control against full+torso. Four unique times,
+two streams of four 384x192 aspect-preserving frames each give a measured288
+merged visual tokens with this installed processor. Neither stream is another
+independent example. Preserve shoulders/pelvis and movement context; review both
+views for readable answer leakage. No weight updates until actual packet counts,
+hashes and numeric settings have reached the parent for user presentation.
+
+Separate visible torso observation from source-grounded affirmative/maintenance
+instruction and from an observed defect. Positive examples do not prove defect
+detection or spinal anatomy/safety. Measure training-input learning, visual
+conditioning and family-separated development performance separately. Proposed
+Healthfx/AthleticExpression/Scott holdouts remain officially training-pool sources,
+locally excluded from fitting; no change to the70/6exposed/9validation/15sealed
+allocation. Do not treat publisher groups as verified unique people.

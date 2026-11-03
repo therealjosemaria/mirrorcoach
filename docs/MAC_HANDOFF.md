@@ -5,6 +5,20 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
+**Current action: paired torso/context pilot preparation, not training.** The
+user authorized revisiting back/torso with synchronized context and closer views.
+See `benchmarks/training-runs/2026-11-03/paired-torso-v1/PREPARATION.md`. Two-video
+no-update compatibility passed:4unique times×2streams,288visualtokens,finite
+forward loss,3.13s,2.70GBpeak. Step152 adapter/Adam unchanged. Official training-
+pool Healthfx/AthleticExpression/Scott are pilot-development holdouts only; zero
+overlap with actual76row step152 supervision/11families and no later B/back/foot
+row use found. Prior source preparation is known; do not claim pristine finaltest.
+Pi paired packet/no-cue reviews and exact counts are pending. Numeric settings
+must be relayed before updates. New preflight17tests,full346+4subtests pass;these
+check engineering/metadata,not visual coaching accuracy. Historical notes below
+are retained; their old next-action instructions are superseded by this paragraph.
+
+
 
 Timingfieldguideappended:historicaloriginal_spoken_instruction_segmentsmayhold
 visualspans;useoriginal_instruction_windows/rawASRfornativespeech. Actualstudent

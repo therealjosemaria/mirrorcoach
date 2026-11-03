@@ -539,3 +539,41 @@ the inherited model still hallucinated stance. Future data should isolate foot
 visibility from requested intent and wholebody activity using normal framing
 contrasts,with source-grouped derivations. This is a bounded grounding diagnostic,
 not proof of foot posture correctness or a substitute framing-only product.
+
+
+## Paired torso pilot protocol — 3 November 2026
+
+The user has now explicitly authorized a new back/torso representation pilot,
+superseding the historical back-then-foot sequence as the next action. Pi prepares
+synchronized full-body and torso views of the SAME actor and source timestamps;
+Mac compares full+full duplicate control against full+torso. Four unique times,
+two streams of four 384x192 aspect-preserving frames each give a measured288
+merged visual tokens with this installed processor. Neither stream is another
+independent example. Preserve shoulders/pelvis and movement context; review both
+views for readable answer leakage. No weight updates until actual packet counts,
+hashes and numeric settings have reached the parent for user presentation.
+
+Separate visible torso observation from source-grounded affirmative/maintenance
+instruction and from an observed defect. Positive examples do not prove defect
+detection or spinal anatomy/safety. Measure training-input learning, visual
+conditioning and family-separated development performance separately. Proposed
+Healthfx/AthleticExpression/Scott holdouts remain officially training-pool sources,
+locally excluded from fitting; no change to the70/6exposed/9validation/15sealed
+allocation. Do not treat publisher groups as verified unique people.
+
+Both arms must restore identical step152 adapter and Adam hashes, seed, sample
+order, per-row exposure, English prompt/targets, completion mask and optimizer.
+Keep actual postprocessor token counts, per-unit raw observation/cue outputs and
+the exact six previously correct old-development cases. Aggregate6/8 alone may
+hide swapped wins/losses. Preserve both previously correct standing/no-cue cases.
+Use native original_instruction_windows/rawASR for spoken support, explicit
+source-frame timestamps for visual alignment. Duplicated control changes the
+comparison from single-video packaging; scale/background/padding differences in
+the ROI remain confounds, not proof of anatomical understanding.
+
+The small-fit check uses the same declared training examples, not an extra hidden
+pretraining stage. Track a fixed clear subset at exposure checkpoints; report fit
+as fit. Freeze held-out rubric before generation and use holdout baseline/terminal
+only. A separate neutral observation prompt may measure torso visibility and gross
+visible motion, not precise spinal curvature. Do not feed gold observations to the
+deployed student or use gold reviews to sanitize its raw generated outputs.

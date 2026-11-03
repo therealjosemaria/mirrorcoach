@@ -1,0 +1,117 @@
+{
+  "kind": "proposed_pilot_development_holdouts_not_official_validation",
+  "official_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "step152_lineage": {
+    "global_step": 152,
+    "base": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/base/qwen3-vl-2b-4bit",
+    "adapter_sha256": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+    "optimizer_state_sha256": "1affe19a413637349e02e96ac2394430357c1fa2ab00ed92a2fa3bbac056a56a",
+    "parent_checkpoint": null,
+    "initialization": "clean frozen base,fresh Adam;not step31",
+    "metadata_correction": "generic save helper initially populated unused CP constant;corrected to reflect actual clean initialization"
+  },
+  "sources": [
+    {
+      "source_id": "t_QsjDtqHN4",
+      "source_family_id": "UC3_26FatDlv_e6CyFYn9QHg",
+      "publisher": "Healthfx Physiotherapy",
+      "title": "Body Squat, a physiotherapy perspective",
+      "sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/t_QsjDtqHN4-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 109.691066,
+      "known_related_labels": [
+        "UC3_26FatDlv_e6CyFYn9QHg",
+        "Healthfx Physiotherapy"
+      ],
+      "known_related_component_id": "component:t_QsjDtqHN4"
+    },
+    {
+      "source_id": "WTaypN04omQ",
+      "source_family_id": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+      "publisher": "Athletic Expression",
+      "sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/WTaypN04omQ-registered.mp4",
+      "assigned_role": "training_pool",
+      "known_related_component_labels": [
+        "UC3UHwZ02ro0nOyt5WUPcgYQ",
+        "Athletic Expression"
+      ],
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "split_reason": "Batch18versioned reservation;knownrelatedgroupinheritsrole;no modeladmission",
+      "eligibility_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "known_related_labels": [
+        "UC3UHwZ02ro0nOyt5WUPcgYQ",
+        "Athletic Expression"
+      ],
+      "known_related_component_id": "component:WTaypN04omQ"
+    },
+    {
+      "source_id": "jQr-Zo4m0os",
+      "source_family_id": "UCEtMRF1ywKMc4sf3EXYyDzw",
+      "publisher": "ScottHermanFitness",
+      "sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/jQr-Zo4m0os-registered.mp4",
+      "assigned_role": "training_pool",
+      "title": "How To: Air Squat",
+      "source_duration": 142.616961,
+      "known_related_labels": [
+        "UCEtMRF1ywKMc4sf3EXYyDzw",
+        "ScottHermanFitness",
+        "Scott Herman"
+      ],
+      "known_related_component_id": "component:jQr-Zo4m0os",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+    }
+  ],
+  "step152_rows_with_any_candidate_id": [],
+  "later_experiment_row_files_scanned": [
+    "primary_cue_training_2026-11-03/examples-v1.json",
+    "back_posture_training_2026-11-03/examples-v1.json",
+    "foot_position_training_2026-11-03/examples-v1.json"
+  ],
+  "limits": [
+    "No guarantee of identity-disjoint people from publisher labels.",
+    "Foundation-model pretraining exposure unknown.",
+    "Prepared/source-inspected, not blind to the experiment designer.",
+    "Back-v2 packet was prepared and available; no recorded student training/inference on these sections found in named pilot data."
+  ],
+  "actual_step152_supervision_audit": {
+    "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/training-targets-mask-audit.json",
+    "sha256": "6c9f6ff447fe420f6375188677c7665c289e88a7fe60961e9a84858ae2bfb8b0",
+    "rows": 76,
+    "source_families": 11,
+    "candidate_family_overlap": []
+  }
+}
