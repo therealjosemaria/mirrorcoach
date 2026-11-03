@@ -46,6 +46,10 @@ Before each experiment write a short increment card, reusing existing evidence:
    code and receipts; do not add research, models or infrastructure without a
    specific blocker. Keep protocol overhead proportional to the increment.
 
+For frame-limited pose probes, verify the unchanged runtime can initialise and
+close in the intended execution context before image inference. Record zero
+processed images for that preflight; keep it distinct from the detection budget.
+
 These are bounded experiment budgets, not an arbitrary project-wide deadline.
 Time/effort caps must stop scope expansion and trigger a status/decision, not
 silently relax criteria, abandon authorized verification or corrupt an active run.

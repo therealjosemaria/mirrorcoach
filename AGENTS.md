@@ -134,6 +134,13 @@ No retry or stageB; zero detections and no accuracy verdict. Read
 knee-landmark-transfer-v1/RESULTS.md under the same date. Original positive
 Healthfx result unchanged. Runtime initialization must be checked before a future
 separately authorized inference attempt; no training or new acquisition follows.
+Subsequent user-authorized runtime repair passed constructor-only preflight in
+the approved unsandboxed context (zero images/process calls), unchanged assets.
+Same Athletic pair then processed exactly twice: A plausible foreground leg,
+166.3projected degrees,min visibility0.960; B returned no pose. No retry/training;
+comparison inconclusive, not passing. Read knee-landmark-transfer-v2/RESULTS.md.
+Next proposed single change is identical side-padding removal retaining the
+whole person in both images; unexecuted and not automatically authorized.
 The36update isolation proposal and broader model-comparison/coaching plans are
 on hold. This protocol edit authorizes no model call, training or new acquisition.
 

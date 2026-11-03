@@ -1,0 +1,48 @@
+{
+  "status": "inconclusive_no_pose_B",
+  "passed": false,
+  "pose_detections_processed": 2,
+  "usable_pose_outputs": 1,
+  "constructor_only_preflights": 1,
+  "preflight_process_calls": 0,
+  "runtime_initialization_passed": true,
+  "rows": [
+    {
+      "image": "A",
+      "source_seconds": 23.1,
+      "pose_found": true,
+      "side": "left",
+      "indices": [
+        23,
+        25,
+        27
+      ],
+      "minimum_visibility": 0.9603818655014038,
+      "projected_internal_angle_degrees": 166.28354744535608
+    },
+    {
+      "image": "B",
+      "source_seconds": 24.8,
+      "pose_found": false,
+      "side": "left",
+      "indices": [
+        23,
+        25,
+        27
+      ],
+      "minimum_visibility": null,
+      "projected_internal_angle_degrees": null,
+      "error": "ValueError: No pose; stop without retry"
+    }
+  ],
+  "comparison_measured": false,
+  "continuous_tracking_tested": false,
+  "physical_identity_verified": false,
+  "training_updates": 0,
+  "retries": 0,
+  "new_downloads": 0,
+  "paid_compute": 0,
+  "completed_at_utc": "2026-11-03T08:34:38.529728+00:00",
+  "elapsed_seconds_since_card_freeze": 102.725613,
+  "limits": "A angle is projected image geometry, not calibrated anatomy. No B landmarks, pair-identity judgement, form verdict or coaching quality measurement."
+}

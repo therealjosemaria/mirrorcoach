@@ -1,5 +1,16 @@
 # Next increment: one visible knee-bend observation
 
+Latest authorized runtime repair and same-pair test completed: constructor-only
+preflight passed outside the sandbox with zero images/process calls. Exactly two
+Athletic detections: A foreground model-left chain plausible (166.3projected
+degrees,minimum visibility0.960); B returned no pose. Comparison inconclusive,
+not passing; no retry/training. Read
+`../benchmarks/training-runs/2026-11-03/knee-landmark-transfer-v2/RESULTS.md`.
+Next proposed: identical fixed removal of black side padding from the same pair,
+retaining head-to-feet, same model and at most two detections. Not run/authorized;
+framing is a hypothesis, not an established cause. Runtime preflight before any
+frame-limited inference. No automatic training or scope expansion.
+
 Latest different-recording follow-up: user approved the Athletic side-view squat
 (grey top and maroon trousers), fixed existing images23.100s/24.800s, two detections,
 30minutes, no training. Runtime failed during the Pose constructor before any

@@ -7,6 +7,19 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 3 November
 
+**Runtime verified; same frozen Athletic pair still has incomplete coverage.**
+User authorized initialization repair and the same pair under two detections/
+30minutes,no training. Approved unsandboxed constructor-only preflight passed
+in0.214s with process()blocked/zero calls and unchanged model hashes. Two still
+detections: A plausible foreground model-left23/25/27,min visibility0.960,
+projected angle166.3degrees; B no pose. No retry; pair comparison inconclusive,
+not a pass or an observed incorrect-angle judgement. Read
+`../benchmarks/training-runs/2026-11-03/knee-landmark-transfer-v2/RESULTS.md`.
+392tests+four subtests pass, existing warning; runner unchanged. Next proposed
+single change is identical padding removal in both existing images while retaining
+full-person context; not run or automatically authorized. No training, downloads,
+new sources, checkpoints or security settings. Historical v1 failure retained.
+
 **Different-recording knee transfer check ended inconclusive before detection.**
 User approved one existing recording, two detections,30minutes and no training.
 Athletic side-view squat (grey top and maroon trousers), WTaypN04omQ, fixed
