@@ -1,0 +1,54 @@
+{
+  "question": "Compare the visible knee bend of the same foreground person in images 1 and 2. Which image shows more knee bend? Reply first, second, similar, or uncertain. Do not judge exercise form.",
+  "question_sha256": "82b495c9ce81fa7b594a7cc6d3dac7bc8180bf9983e2e26599e998c36188dc8c",
+  "cases": [
+    [
+      "A/B",
+      "A",
+      "B",
+      "second"
+    ],
+    [
+      "B/A",
+      "B",
+      "A",
+      "first"
+    ],
+    [
+      "A/A",
+      "A",
+      "A",
+      "similar"
+    ],
+    [
+      "B/B",
+      "B",
+      "B",
+      "similar"
+    ]
+  ],
+  "images": {
+    "A": {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-healthfx-side-cycle/full_body-01.jpg",
+      "sha256": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f",
+      "source_pts_seconds": 64.6
+    },
+    "B": {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-healthfx-side-cycle/full_body-03.jpg",
+      "sha256": "0873ef581a18c0c796f04041553e7d0045c9c4a9e8d876ae5365df6fb619f39a",
+      "source_pts_seconds": 67.3
+    }
+  },
+  "anchors": {
+    "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/base/qwen3-vl-2b-4bit/model.safetensors": "4750d95a2162829e127a94e83ac350d498d02070aab216c4687da48804a06ffb",
+    "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152/adapters.safetensors": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+    "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152/optimizer_state.safetensors": "1affe19a413637349e02e96ac2394430357c1fa2ab00ed92a2fa3bbac056a56a"
+  },
+  "max_calls": 4,
+  "temperature": 0,
+  "max_new_tokens": 16,
+  "active_run_seconds_cap": 1800,
+  "training_updates": 0,
+  "runner_sha256": "4cfd165ccf0266a7db7d64eb5277f12549d8304473efe8c557c0317f5103613e",
+  "scoring": "Whitespace/case and one final period normalized; otherwise only exact allowed labels. Invalid output stops; uncertainty is valid but not passing."
+}

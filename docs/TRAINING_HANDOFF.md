@@ -7,6 +7,16 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 3 November
 
+**Narrow knee comparison executed and stopped at the first invalid answer.**
+User authorized the fixed four-case probe, but A/B returned "First, second,
+similar, or uncertain." No single choice was selected. The invalid-output stop
+ended the run after one response; B/A,A/A,B/B are unmeasured. Zero training,
+retries, new sources or changed parameters/checkpoint files. This is an untrained
+paired-still interface failure, not evidence that knee perception is impossible.
+Read `../benchmarks/training-runs/2026-11-03/knee-pair-probe-v1/RESULTS.md` and raw
+responses.json.387engineering tests plus four subtests passed. No automatic
+prompt change, second recording or further model call follows this result.
+
 **Scope reduced and risk/effort protocol updated at Jose's request.** Follow
 `NEXT_INCREMENT.md` and the smallest-useful-increment section of TRAINING_PROTOCOL.md.
 Next proposed question is one visible knee's relative bend in a same-person,

@@ -1,7 +1,10 @@
 # Next increment: one visible knee-bend observation
 
-Status: proposed, not executed. This card supersedes broader pending next actions;
-it does not authorize inference or training by itself.
+Status: executed after user approval; stopped on the first invalid answer. A/B
+returned "First, second, similar, or uncertain." rather than one choice. One call,
+zero passes; other three conditions unmeasured. No training or retries. Read
+`../benchmarks/training-runs/2026-11-03/knee-pair-probe-v1/RESULTS.md`.
+This card remains the historical fixed specification, not authority for a rerun.
 
 **Question:** Can the retained model distinguish which of two same-person,
 same-view images shows the visible knee more bent? This checks one perception
