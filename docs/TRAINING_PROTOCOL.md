@@ -23,6 +23,13 @@ The original protocol is preserved in `history/` for historical interpretation.
 
 ### Coaching milestone first; diagnostics stay subordinate
 
+For temporal coaching,score raw movement-state quality separately from emitted
+instructions:repeat suppression must not hide incorrect states. Show the selected
+target when an instruction asks the user to match a reference. Report source-clock
+replay timing separately from measured live audible latency;prerecorded adjustment
+does not establish that advice caused improvement. Keep ambiguous transition
+windows explicit rather than manufacturing exact completion timestamps.
+
 For source verification,separate asset identity,instruction fidelity,publisher
 provenance and presenter qualification. State which are verified and how;cached
 ASR or a publisher label is not independent audio/credential verification. An

@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "frames": 80,
+  "cue_events": [
+    {
+      "index": 2,
+      "source_pts_seconds": 11.7117,
+      "image_sha256": "d74c97869a444161f25077e20f7233870c2940d4df6efb36293a338ac555b456",
+      "measurement": {
+        "observable": true,
+        "shoulder_span_pixels": 85.05765104293823,
+        "ankle_span_pixels": 50.391459584236145,
+        "ratio": 0.5924388807633292,
+        "minimum_visibility": 0.9051196575164795
+      },
+      "prediction": {
+        "relationship": "narrower",
+        "observation": "The visible feet are closer together relative to the shoulders than in the selected reference.",
+        "action": "widen",
+        "cue": "Move your feet a little farther apart to match this stance.",
+        "relative_ratio": 0.5997589607206888
+      },
+      "emitted_cue": "Move your feet a little farther apart to match this stance.",
+      "process_seconds": 0.02707737497985363
+    }
+  ],
+  "pose_calls": 80
+}

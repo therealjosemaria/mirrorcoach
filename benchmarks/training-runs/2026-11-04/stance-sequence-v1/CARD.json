@@ -1,0 +1,95 @@
+{
+  "clip_name": "UCLA — BHIP How to: Air Squat — white UCLA shirt — setup sequence11.512–19.486s",
+  "source_id": "zhGVm7IBPuY",
+  "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+  "official_role": "training_pool",
+  "exposure": "Previously exposed preparation/transfer source;not fresh validation.",
+  "packet_path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet",
+  "manifest_sha256": "aa88280344ac3444aa03eed0c7926f08bb639517e3b2e0f7606a656b6436eff4",
+  "intervals": {
+    "clearly_narrow": [
+      11.5115,
+      13.013
+    ],
+    "adjusting_or_unscored_transition": [
+      13.013,
+      17.017
+    ],
+    "settled": [
+      17.017,
+      19.4194
+    ]
+  },
+  "interval_basis": "Manual qualitative review of native-frame sheet,conservative ranges;not precise onset ground truth or user-supplied timestamps. No model outputs used.",
+  "reference_measurement_path": "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-04/stance-transfer-v1/reference.json",
+  "reference_measurement_sha256": "d8528d60582ca199bb4d73a705bffa347f109527902f1746f8bc897b2fd83b5a",
+  "reference_image": {
+    "sha256": "7cd7e6f2729a5e6d186ef19717f2df7e98a91b7f56d0895d90c0dd5e47b2e1a8",
+    "pixel_sha256": "1b7b2bbe1525026753f59bf986bb2e08a6a1810acce90ff631afebcb478f8549",
+    "source_pts_seconds": 17.217,
+    "view": "delivered_source_frame",
+    "width": 854,
+    "height": 470,
+    "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-stance/frames/frame-06.jpg",
+    "bundle_member": "ucla-stance/frame-06.jpg",
+    "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-transfer-v1/reference.jpg"
+  },
+  "reference_context": "Previously selected reference is preloaded;not learned by reading future sequence observations.",
+  "rules": {
+    "minimum_visibility": 0.6,
+    "minimum_shoulder_span_pixels": 20,
+    "minimum_ankle_span_pixels": 10,
+    "relative_match_tolerance": 0.1
+  },
+  "configuration": {
+    "static_image_mode": true,
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "enable_segmentation": false,
+    "min_detection_confidence": 0.5
+  },
+  "mediapipe": "0.10.21",
+  "model_assets": {
+    "modules/pose_landmark/pose_landmark_full.tflite": {
+      "sha256": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+      "bytes": 6440512
+    },
+    "modules/pose_detection/pose_detection.tflite": {
+      "sha256": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c",
+      "bytes": 2959046
+    }
+  },
+  "stance_method_sha256": "de067092ca55e0fb8a2e071f2d5c229768a813f1ced107676e776e660e8e801a",
+  "gate": {
+    "consecutive_narrow_frames": 3,
+    "maximum_gap_seconds": 0.15,
+    "maximum_events_per_setup": 1
+  },
+  "budget": {
+    "authorized": "User approved short UCLA chronological setup replay with one cue and no retuning/training.",
+    "started_at_utc": "2026-11-03T16:58:32.984914+00:00",
+    "budget_minutes": 60,
+    "maximum_new_pose_calls": 81,
+    "source": "UCLA BHIP How to: Air Squat;white UCLA shirt;11.512–19.486s",
+    "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+    "scope": "Setup width cue timing/repeat suppression only;no exercise tempo correction."
+  },
+  "maximum_new_pose_calls": 81,
+  "planned_new_pose_calls": 80,
+  "training_updates": 0,
+  "new_acquisition": 0,
+  "retuning": 0,
+  "retries": 0,
+  "pass": [
+    "Exactly one cue event,inside clearly narrow interval and before adjustment completes.",
+    "All clearly narrow evaluated samples classify narrower.",
+    "All settled evaluated samples classify matches;no cue event there.",
+    "Missing visibility emits no adjustment;each raw classification and final event retained separately.",
+    "All80frames handled chronologically,using no future observations for decisions.",
+    "Required overlays reviewed;annotated sampled replay/audio rendered only after behavior pass."
+  ],
+  "stop": "Stop on implausible first-frame landmarks,wrong clear-window relation,unsupported/wider comparison,invalid/mistimed/repeated cue,runtime or budget failure;no retries,threshold change or extra source.",
+  "new_scope_only": "Timing/repeat suppression around the existing setup cue. No exercise tempo,count,body-part expansion or custom training.",
+  "geometry": "Native video/frame854x470;old transfer report854x480was a documentation error. Earlier exact bytes and scores unchanged. PNG video-decode frames here differ in encoding from old selected JPEGs;no spatial resize/crop.",
+  "frozen_before_pose_inference": true
+}

@@ -1,18 +1,20 @@
 # Mirror PT: current agent instructions
 
-Latest authorized unchanged-method stance transfer passed2/2comparison cases on
-one different existing recording:UCLA,white UCLA shirt. Read
-benchmarks/training-runs/2026-11-04/stance-transfer-v1/RESULTS.md and SUMMARY.json.
-Reference17.217s,narrower11.512s,nonidentical matched19.486s,all distinct native
-frames. Three detections,zero-image preflight,reference/T1visual gates. Relative
-widths0.59334/1.03690correctly select approved cue/no cue under unchanged10%band.
-No observed landmark,comparison or instruction failure;no training/retuning.
-Core stance method hash unchanged;transfer runner only added,417tests+four
-subtests pass. Prior Royal Navy3/3and earlier failures preserved. This is exposed
-local transfer with each recording's own reference,not cross-person-reference,
-clinical,tempo or live validation. No new acquisition or automatic next run.
+Latest authorized UCLA chronological setup replay passed one timely spoken cue,
+no repeats,and correct settled raw states. Read
+benchmarks/training-runs/2026-11-04/stance-sequence-v1/RESULTS.md and SUMMARY.json.
+80native sampled frames,80pose calls;16/16clearly narrow and25/25settled matched;
+39transition frames unscored. Cue event replay0.2002s,one localTTSutterance,
+no active audio in settled interval. Preselected target shown beside review video.
+Original stance method/model/thresholds unchanged;only causal gate/replay delivery
+added. Five new engineering tests;422tests+four subtests pass,two skips,existing
+warning. No training,retuning,extra source or inference retries. Prior results
+preserved. Sampled offline setup replay only,not live audible latency,exercise
+tempo,full squat quality or demonstrated user response to coaching. No dynamic
+occlusion occurred. No next experiment automatically authorized. Keep raw state
+quality separate from cue suppression;show the target for reference-based cues.
 Runtime:/private/tmp/mirrorpt-pose-0.10.21/bin/python;verify package/assets before
-future budgets. Read the result before choosing a named remaining limitation.
+future budgets. Source native854x470;earlier854x480report wording was incorrect.
 
 This file and `docs/TRAINING_HANDOFF.md` supersede historical next-action notes.
 Read the handoff, `docs/TRAINING_PROTOCOL.md`, and the latest committed cycle
@@ -206,7 +208,7 @@ commit afterward. Git history and compact reproducibility records are durable
 project memory. Never claim an unverified push succeeded.
 
 Run `.venv/bin/python -m pytest -q` after meaningful Python changes. Integration
-tests require loopback permission. Latest development suite:417tests plus four
+tests require loopback permission. Latest development suite:422tests plus four
 subtests and two optional Pillow tests skipped there but passed in the existing
 image environment (archival348), with one pre-existing configuration warning. These are engineering
 tests, not a neural quality benchmark. Do not install new dependencies, incur

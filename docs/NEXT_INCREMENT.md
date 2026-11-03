@@ -1,3 +1,23 @@
+# Current result: one timely setup cue in chronological UCLA replay
+
+Read `../benchmarks/training-runs/2026-11-04/stance-sequence-v1/RESULTS.md`.
+User authorized the short existing UCLA setup replay,chronological decisions,one
+spoken cue and repeat suppression.80sampled frames/pose calls,16/16narrow and25/25
+settled matched;39transition frames not scored. One cue at replay0.2002s,no repeats
+or active audio when settled. Reference-visible annotated review video retained.
+Unchanged stance method/thresholds;new causal gate only. No training/retuning or
+extra source.422engineering tests+four subtests pass. Raw pose/state evidence and
+final events retained separately;silence cannot conceal settled perception errors.
+
+This is one exposed offline setup sequence,not tempo feedback or live glasses
+latency. Actor adjustment was prerecorded,not demonstrated advice efficacy.
+Missing-visibility gating has unit/prior-static coverage;no real occlusion occurred
+here. Next task undecided and not automatically authorized. Preserve this component
+and evaluate one named remaining limitation before more execution. Do not repeat
+clock tests or mix failed cross-view geometry into speed advice by default.
+
+## Earlier results and proposals (historical)
+
 # Current result: unchanged stance method passes a different-recording transfer
 
 Read `../benchmarks/training-runs/2026-11-04/stance-transfer-v1/RESULTS.md`.

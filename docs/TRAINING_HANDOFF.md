@@ -7,6 +7,16 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 4 November
 
+**UCLA chronological setup replay passes one timely,nonrepeating spoken cue.**
+Read `../benchmarks/training-runs/2026-11-04/stance-sequence-v1/RESULTS.md`.
+80native10Hzsamples,80pose calls;16/16clearly narrow and25/25settled raw states
+correct;39transition samples unscored. Event at replay0.2002s;Samantha voice active
+0.20–3.18s,settled begins5.5055s. Target shown beside sampled replay. No repeat,
+training,threshold change or new source. Original stance/model preserved;causal
+gate added.422tests+four subtests pass,two skips,existing warning. Completed within
+original60-minute budget. Offline source-clock result,not live latency,tempo or
+causal evidence the advice changed a person's movement. No automatic next run.
+
 **Unchanged stance transfer passes2/2on UCLA,including nonidentical match.**
 Read `../benchmarks/training-runs/2026-11-04/stance-transfer-v1/RESULTS.md`.
 Native11.512/17.217/19.486sframes,reference and two distinct queries. Relative
