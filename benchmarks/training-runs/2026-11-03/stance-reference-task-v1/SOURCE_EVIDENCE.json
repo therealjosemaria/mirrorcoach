@@ -1,0 +1,100 @@
+{
+  "selected_relationship": "Visible lateral foot separation relative to the same frontal body/reference; reference-specific setup matching, not calibrated shoulder width.",
+  "video": {
+    "source_id": "9jzO-mRvLok",
+    "source_family_id": "UC0c1gOh_U3TaONypVyMWvdg",
+    "publisher": "Royal Navy",
+    "sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+    "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/9jzO-mRvLok-registered.mp4",
+    "assigned_role": "training_pool",
+    "title": "2. Air Squat",
+    "source_duration": 40.216961,
+    "known_related_labels": [
+      "UC0c1gOh_U3TaONypVyMWvdg",
+      "Royal Navy",
+      "Frontline Fitness"
+    ],
+    "known_related_component_id": "component:9jzO-mRvLok",
+    "model_exposure": {
+      "any_weight_updates": false,
+      "student_calls": false
+    },
+    "preparation_exposure": {
+      "acquisition_relevance_review": true,
+      "asr_or_teacher": false
+    },
+    "eligibility_scope": "Source preparation only;reviewed aligned segments required before fitting;final assets remain sealed"
+  },
+  "source_video_pi_hash_reverified": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+  "raw_asr_pi_hash_reverified": "7f1f860673ce2164c78fa63cec0f4c1a765888059fcfaa1b32e6bbbd29c59884",
+  "native_asr_spans": [
+    {
+      "id": 3,
+      "start": 13.18,
+      "end": 14.559,
+      "text": "shoulder-width apart with the toe"
+    },
+    {
+      "id": 5,
+      "start": 14.559,
+      "end": 16.81,
+      "text": "slightly turned out keep the eyes"
+    }
+  ],
+  "asr_limit": "Not independently heard. Cached segments contain original_timing as well as adjusted boundaries. Neither is movement timing truth.",
+  "official_written_corroboration": {
+    "url": "https://www.royalnavy.mod.uk/careers/joining-process/get-fit-to-join/exercises/squats",
+    "title": "How to do a Royal Navy squat",
+    "verified_text": "Start with your feet shoulder width a part, and flat on the floor.",
+    "verified_at_utc": "2026-11-03T12:10:56.863339+00:00",
+    "use": "Institutional instruction supports stance-width setup; no injury/safety guarantees adopted."
+  },
+  "video_attribution": "Royal Navy, 2. Air Squat, source/channel identities from existing split/acquisition packet; direct YouTube page could not be fetched live. Institutional written corroboration verified; individual presenter qualification unverified.",
+  "publisher_video_url": "https://www.youtube.com/watch?v=9jzO-mRvLok",
+  "frames": {
+    "narrower_setup": {
+      "sha256": "2da9f03032537412473cdb58bc669ed0dcb23e74373c01c1477e409dedca9ad7",
+      "pixel_sha256": "f6a895556c4e636d7e526c02f8fd17faa2868e331372b40532474f7138f89674",
+      "source_pts_seconds": 13.2,
+      "view": "delivered_source_frame",
+      "width": 640,
+      "height": 360,
+      "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/navy-stance/frames/frame-01.jpg",
+      "bundle_member": "navy-stance/frame-01.jpg",
+      "local_review_path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-source-review-v1/navy-frame-01.jpg",
+      "source_id": "9jzO-mRvLok",
+      "source_sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+      "official_role": "training_pool"
+    },
+    "selected_reference": {
+      "sha256": "dadad7e7be0ff67701c4574695aa5a3f9034465d679a6033d78691a51e103ee2",
+      "pixel_sha256": "2dc67aa51489a045ef40546bdae08f5099e5c4dd6e00f2fa35c4c375b3d673a1",
+      "source_pts_seconds": 14.76,
+      "view": "delivered_source_frame",
+      "width": 640,
+      "height": 360,
+      "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/navy-stance/frames/frame-04.jpg",
+      "bundle_member": "navy-stance/frame-04.jpg",
+      "local_review_path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-source-review-v1/navy-frame-04.jpg",
+      "source_id": "9jzO-mRvLok",
+      "source_sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+      "official_role": "training_pool"
+    },
+    "insufficient_view": {
+      "sha256": "a5a4bd6eff51e4d3b6113992a7cf01cb37a96cd325a12e323fe2abf4cfa52d49",
+      "pixel_sha256": "b4425fc73672def9923f57440fdd33d4efe2b82d7b9aaf220f785cf6b7c84ad6",
+      "source_pts_seconds": 118.1,
+      "view": "full_body",
+      "width": 384,
+      "height": 192,
+      "original_packet_path": "scott-incomplete-pelvis-outro/full_body-01.jpg",
+      "bundle_member": null,
+      "local_review_path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-source-review-v1/scott-feet-not-visible.jpg",
+      "source_id": "jQr-Zo4m0os",
+      "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "official_role": "training_pool"
+    }
+  },
+  "qualitative_review": "13.20s feet closer together;14.76s feet farther apart,shoulders/feet visible and framing stable.16.80s later zoom is excluded. Narrower setup is not a fault label. No exact anatomical width or 3D distance inferred.",
+  "reuse": "Existing source frames,source roles and audit; no footage acquisition,model,ASR or pose call."
+}

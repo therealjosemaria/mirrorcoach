@@ -1,17 +1,18 @@
 # Mirror PT: current agent instructions
 
-Latest user-authorized applicability/recalibration review is recorded in
-benchmarks/training-runs/2026-11-03/posture-recalibration-v1/RESULTS.md.
-Original ten-case corrective panel remains frozen/not admitted:0/6supported
-needed corrections. Positive-maintenance alternative already exists in the
-repaired task;do not rebuild it under a new name. One matched base-only generation
-on Washington failed format/content;standing control not run under first-failure
-stop. No training;weights unchanged;412tests+four subtests pass. No useful coaching
-gain claimed. Next proposed milestone is one complete offline positive-reference
-state-to-action coaching event,not another isolated proxy or automatic run.
-Read the introspection before proposing a distinct hypothesis and bounded task.
-No further model calls,training,new acquisition or diagnostic chain automatically
-follows. Existing positive-learning principles remain intact.
+Current source-verification planning cycle:stance-reference-task-v1 under
+benchmarks/training-runs/2026-11-03. Read JUSTIFICATION.md,TASK.json and FREEZE.json.
+Selected relationship is visible stance width relative to a chosen positive
+reference:Royal Navy13.20s narrower setup versus14.76s wider reference,and an
+existing feet-not-visible control. Official Royal Navy written setup guidance
+corroborates the instruction;individual presenter credentials/direct live video
+page attribution are not verified. Exact Pi video/ASR and frame hashes checked.
+Task and3-case pass criteria frozen;no implementation,inference or training.
+Await user authorization before execution. Do not substitute a generic reminder,
+descending/standing classifier,exact anatomical width or universal form verdict.
+Original failed knee panel and all historical scores stay unchanged. Previous
+posture-recalibration-v1 review remains required context;412tests is historical,
+not a new result from this document-only cycle.
 
 This file and `docs/TRAINING_HANDOFF.md` supersede historical next-action notes.
 Read the handoff, `docs/TRAINING_PROTOCOL.md`, and the latest committed cycle

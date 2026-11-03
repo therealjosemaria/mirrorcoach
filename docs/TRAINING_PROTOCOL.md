@@ -23,6 +23,13 @@ The original protocol is preserved in `history/` for historical interpretation.
 
 ### Coaching milestone first; diagnostics stay subordinate
 
+For source verification,separate asset identity,instruction fidelity,publisher
+provenance and presenter qualification. State which are verified and how;cached
+ASR or a publisher label is not independent audio/credential verification. An
+official written source may corroborate instructional meaning without proving
+that a current person needs correction. Reference matching is an explicit task,
+not a universal correctness label;freeze the reference and action semantics.
+
 Before building a quota-sized panel, first establish one supported action example
 and one contrast from the available assets. Do not create six or ten unsupported
 slots and treat filling the form as progress. Instruction,affirmative maintenance

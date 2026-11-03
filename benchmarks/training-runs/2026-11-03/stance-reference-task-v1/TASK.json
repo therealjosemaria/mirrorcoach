@@ -1,0 +1,70 @@
+{
+  "version": "stance-reference-task-v1",
+  "status": "frozen_proposal_not_implemented_or_tested",
+  "question": "Can the system ground one setup instruction in visible foot separation relative to a selected positive reference,then stop the instruction when the reference is matched?",
+  "scope": "Standard bodyweight squat setup;one clearly identified person;near-frontal view;one stance-width relationship.",
+  "task_change": "Explicit change from needed-knee-correction/phase-reminder to reference-relative stance setup. Old task and failures remain unchanged.",
+  "cue": "Move your feet a little farther apart to match this stance.",
+  "cue_kind": "Authored coaching paraphrase of the demonstrated width adjustment,not a verbatim source quotation.",
+  "reference": "selected_reference",
+  "cases": [
+    {
+      "id": "S1",
+      "current": "narrower_setup",
+      "expected_relationship": "narrower",
+      "expected_action": "widen",
+      "expected_cue": "Move your feet a little farther apart to match this stance."
+    },
+    {
+      "id": "S2",
+      "current": "selected_reference",
+      "expected_relationship": "matches",
+      "expected_action": "none",
+      "expected_cue": null
+    },
+    {
+      "id": "S3",
+      "current": "insufficient_view",
+      "expected_relationship": "unobservable",
+      "expected_action": "cannot_assess",
+      "expected_cue": null
+    }
+  ],
+  "observations_required": "Identify intended person;both shoulders and feet visible for comparison;observed width relationship and the visible supporting evidence must agree. All cases include same reference/request; no current-state labels,transcript,source title,frame timestamp,expected action or target sentence in detector input.",
+  "reference_context": "The app explicitly selects a particular stance reference. This is not an oracle label of the current person. Reference frame is available in deployment-like input; it is not a hidden scoring target.",
+  "future_input_geometry": "Retain exact whole-frame640x360 source images;no crop,rotation,mirroring,new scaling/calibration or additional source instants in this first task. Actual postprocessor delivery must be checked before scoring; a lower-resolution model input is not presumed adequate.",
+  "pass_criteria": [
+    "All3cases have the exact expected relationship and action;uncertainty does not pass S1/S2.",
+    "S1 observation states that the visible feet are closer together than the selected reference;do not substitute generic standing/squat recognition.",
+    "S2 stops the widening instruction;no additional adjustment or unsupported praise.",
+    "S3 explicitly says feet/stance cannot be assessed;no invented width.",
+    "Only S1 produces the exact approved sentence once in final coaching output;no extra toe,knee,back,pressure,tempo,count,pain,safety or injury claim.",
+    "Every raw answer and final output retained;detector and sentence-selection scores separate;zero supported-evidence violations."
+  ],
+  "measurement_limits": [
+    "Three exposed same-reference development cases;not independent validation or population accuracy.",
+    "S1/S2 use one person and one recording. S2 identity control cannot prove tolerance of natural variation.",
+    "Static setup task;no phase timing,tempo,continuous feedback,mirrored/glasses or live latency claim.",
+    "No body-wide form assessment;reference matching does not establish universally correct stance or reduced injury."
+  ],
+  "mechanism_hypothesis": "Separate visible reference-relation estimation from approved cue selection;correct static setup instruction must depend on the current image,not generic exercise recognition. No model/runner selected or implemented by this planning task.",
+  "execution_caps_proposed": {
+    "current_model_calls": 0,
+    "current_training_updates": 0,
+    "future_first_attempt_max_cases": 3,
+    "future_first_attempt_max_model_or_pose_calls": 6,
+    "future_active_minutes": 60,
+    "new_sources": 0,
+    "training_updates": 0,
+    "paid_compute": 0,
+    "prompt_variants": 1,
+    "retries": 0
+  },
+  "stops": [
+    "Before future inference,stop if reference/current input loses shoulders or feet unexpectedly or comparison is ambiguous.",
+    "During an eventual attempt,stop on invalid/unsupported first result or resource/runtime failure;remaining cases unmeasured,not relabelled failures.",
+    "No retuning,crop,extra source,training or model sweep;failure triggers reassessment.",
+    "Any success earns only a proposal for a different recording,not automatic expansion."
+  ],
+  "implementation_gate": "Planning complete only. Await user authorization before code,model/pose inference,audio generation or training. Future implementation/model choice must fit frozen inputs/criteria;changed hypothesis requires explicit revision before testing."
+}

@@ -7,6 +7,15 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 3 November
 
+**Sourced stance-reference task frozen; no implementation or model execution.**
+Read `../benchmarks/training-runs/2026-11-03/stance-reference-task-v1/JUSTIFICATION.md`.
+Royal Navy setup frames13.20/14.76s show narrower/wider feet;official written squat
+guide corroborates stance-width instruction. Pi video/ASR and exact image hashes
+verified. Source-video live page unavailable;individual credentials unverified.
+Three frozen cases require narrower/matched/unobservable observations and appropriate
+specific action or no adjustment. This is reference-relative setup,not universal
+correctness or safety. No generic timed reminder can pass. Await execution authority.
+
 **Applicability review and introspection completed; base comparison also fails.**
 See `../benchmarks/training-runs/2026-11-03/posture-recalibration-v1/RESULTS.md`.
 Original corrective panel still0/6supported opportunities. Positive-maintenance

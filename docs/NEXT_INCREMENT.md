@@ -1,3 +1,20 @@
+# Frozen proposal: one reference-relative squat setup instruction
+
+Read `../benchmarks/training-runs/2026-11-03/stance-reference-task-v1/JUSTIFICATION.md`
+and TASK.json/FREEZE.json. User requested source verification and frozen criteria
+before implementation/training. Selected Royal Navy reference has visible narrower
+and wider setups;official written guide corroborates stance placement. S1requires
+observing narrower feet and an action to match the selected reference;S2matches
+and needs no adjustment;S3has no visible feet and requires uncertainty. No generic
+reminder,phase-only trigger or exact anatomical-width claim can pass.
+
+No model/pose call,implementation or training has run. Future caps and3-case
+criteria are proposals,not execution authority. Await user authorization. This
+explicit task change preserves the failed knee benchmark and old scores;it is
+reference-specific setup guidance,not a universal form or safety judgement.
+
+## Prior recalibration and historical notes (preserved)
+
 # Current decision: recalibrate around one complete offline coaching event
 
 Latest continuation: applicability reinspection did not admit the corrective panel.
