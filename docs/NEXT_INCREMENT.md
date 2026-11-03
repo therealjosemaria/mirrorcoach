@@ -1,3 +1,22 @@
+# Current result: unchanged stance-reference task passes3/3locally
+
+Read `../benchmarks/training-runs/2026-11-04/stance-reference-run-v2/RESULTS.md`.
+User authorized runtime restoration/verification and unchanged test. Isolated
+MediaPipe0.10.21runtime matches both model hashes;dependency/constructor checks
+passed before images. Three pose calls,no training,retries or retuning. Narrower
+setup gives the approved instruction;matched reference gives none;missing feet
+gets cannot-assess. Native overlays reviewed. All historical freezes preserved.
+
+Next proposed step,not an automatic run:find/admit one different existing frontal
+setup recording with a supported reference/current width contrast and a nonidentical
+matched-stance control,then propose frozen cases using unchanged method/rules.
+This pass is one-person/exposed local feasibility;identity control does not prove
+natural variation or cross-person coaching. No new acquisition,training or hardware
+integration is justified automatically. Runtime interpreter and dependency manifest
+are in the run record. Earlier import failure remains historical below.
+
+## Prior stopped attempt and frozen proposal (preserved)
+
 # Current blocker: pose runtime availability before stance evaluation
 
 The authorized implementation is tested,but the one attempt stopped before pose

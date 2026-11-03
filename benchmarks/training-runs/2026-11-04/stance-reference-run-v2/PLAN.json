@@ -1,0 +1,42 @@
+{
+  "started_at_utc": "2026-11-03T15:31:28.056825+00:00",
+  "authority": "User explicitly authorized runtime location/restoration,verification,and unchanged three-case test;no training or scope changes.",
+  "parent_freeze_sha256": "c18aa5c035152a0906ced5b844f5be355c51c2d60ac90ae44d1aa48fbaae894e",
+  "model": "Existing MediaPipe0.10.21Full pose,static image,complexity1,smoothing/segmentation off,min_detection_confidence0.5;existing asset hashes required.",
+  "measurement": "Absolute image-x ankle separation27/28 divided by absolute image-x shoulder separation11/12. Uncalibrated projected ankle-centre stance proxy; no shoulder-width anatomical standard.",
+  "rules": {
+    "minimum_visibility": 0.6,
+    "minimum_shoulder_span_pixels": 20,
+    "minimum_ankle_span_pixels": 10,
+    "relative_match_tolerance": 0.1
+  },
+  "rule_basis": "Predeclared engineering heuristics,not source-derived clinical thresholds;no tuning on these test results.",
+  "required_points": [
+    11,
+    12,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "visibility": "All required points finite/inbounds and visibility>=0.6;heels/toe tips gate foot visibility only,not pressure/rotation.",
+  "geometry_erratum": "Original TASK future_input_geometry says640x360 for all;source evidence defines Royal640x360 and Scott384x192. Preserve exact hash-bound native images;no resize,crop or identity/criterion change. Original freeze remains unchanged.",
+  "processing_order": [
+    "selected_reference",
+    "narrower_setup",
+    "insufficient_view"
+  ],
+  "execution": "Zero-image constructor preflight;reference detection+overlay review before S1;then S1andS2score using cached reference;then S3only if no earlier failure. Three unique detections max;no second call for S2 identity.",
+  "budget": {
+    "max_detections": 3,
+    "maximum_active_minutes": 60,
+    "training_updates": 0,
+    "new_sources": 0,
+    "paid_compute": 0,
+    "retries": 0
+  },
+  "stops": "Stop on unusable reference,S1/S2wrong/unsupported result,visually implausible required joints,runtime/resource failure;no retries/retuning. S3missing legs is expected unobservable,not a reference preflight error.",
+  "output": "Separate raw pose/measurement,relation,grounded observation,action and approved text. Emit cue only for narrower;source labels/expected cases never enter detector/policy. No audio/live claim."
+}

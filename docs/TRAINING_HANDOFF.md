@@ -7,6 +7,17 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 4 November
 
+**Runtime restored; unchanged stance-reference task passes3/3locally.**
+Read `../benchmarks/training-runs/2026-11-04/stance-reference-run-v2/RESULTS.md`.
+Isolated /private/tmp/mirrorpt-pose-0.10.21 restored exact package and model hashes;
+resolved dependency versions recorded,not assumed identical to old environment.
+Pip consistency and zero-image constructor checks passed before3pose calls.
+S1narrower emits approved cue;S2reference match is silent;S3missing feet rejects
+stance measurement. Required overlays reviewed;no training,retries or code/threshold
+changes. Same-person reference task only,no live/tempo/generalization claim.
+Next proposed existing-recording transfer/nonidentity control requires admission
+and bounded authorization;not automatically executed. Earlier stop preserved.
+
 **Stance implementation tested; runtime preflight stopped before inference.**
 Read `../benchmarks/training-runs/2026-11-04/stance-reference-run-v1/RESULTS.md`.
 Agent selected MLX Python without MediaPipe;import failed before constructor or

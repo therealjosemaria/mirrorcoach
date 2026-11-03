@@ -1,0 +1,35 @@
+[
+  {
+    "id": "S1",
+    "prediction": {
+      "relationship": "narrower",
+      "observation": "The visible feet are closer together relative to the shoulders than in the selected reference.",
+      "action": "widen",
+      "cue": "Move your feet a little farther apart to match this stance.",
+      "relative_ratio": 0.6618108088560269
+    },
+    "passed": true
+  },
+  {
+    "id": "S2",
+    "prediction": {
+      "relationship": "matches",
+      "observation": "The measured stance matches the selected reference within the declared tolerance.",
+      "action": "none",
+      "cue": null,
+      "relative_ratio": 1.0
+    },
+    "passed": true
+  },
+  {
+    "id": "S3",
+    "prediction": {
+      "relationship": "unobservable",
+      "observation": "The feet/stance cannot be assessed from this view.",
+      "action": "cannot_assess",
+      "cue": null,
+      "reason": "Shoulders or feet not sufficiently visible/in frame"
+    },
+    "passed": true
+  }
+]

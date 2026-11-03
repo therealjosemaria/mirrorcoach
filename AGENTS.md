@@ -1,17 +1,20 @@
 # Mirror PT: current agent instructions
 
-Latest authorized stance implementation/attempt:see
-benchmarks/training-runs/2026-11-04/stance-reference-run-v1/RESULTS.md.
-Frozen3-case stance task and source images remain unchanged. Implemented projected
-ankle/shoulder stance proxy plus cue policy;415tests+four subtests pass,not coaching
-accuracy. Runtime import failed before constructor/detection because the agent
-selected MLX Python without MediaPipe. Zero images processed;S1/S2/S3unmeasured.
-No runtime retry,training,package install or new acquisition. Existing matching
-pose environment not found in bounded project/tmp search;global absence unproven.
-Next proposal is runtime recovery only,not a new model/data/threshold experiment.
-Locate and verify interpreter/package/assets BEFORE another bounded attempt.
-Do not automatically install dependencies or restart. See original stance task
-under2026-11-03and its source-verification limits;no universal stance/safety claim.
+Latest user-authorized runtime restoration and unchanged stance test passed3/3.
+Read benchmarks/training-runs/2026-11-04/stance-reference-run-v2/RESULTS.md.
+Isolated runtime:/private/tmp/mirrorpt-pose-0.10.21/bin/python;exact MediaPipe0.10.21
+and both recorded model hashes verified,pip check and zero-image constructor pass.
+Full historical dependency equivalence not claimed;RUNTIME.json and restored
+requirements pin this environment. Three pose calls:no training,retries,threshold,
+code or data changes. S1narrower gives approved width instruction;S2matched is
+silent;S3feet absent gives cannot-assess. Native overlays visually reviewed.
+This is local reference-relative setup feasibility,not general squat coaching,
+independent-person validation,tempo or live speech. No new application code this
+recovery cycle;415tests+four subtests is the earlier v1engineering result.
+Next proposal only:admit one different existing recording and nonidentical matched
+control,unchanged method. No automatic next run,acquisition or training. Previous
+v1import failure and original task freeze remain preserved. Verify runtime path,
+package and model assets before future attempt budgets.
 
 This file and `docs/TRAINING_HANDOFF.md` supersede historical next-action notes.
 Read the handoff, `docs/TRAINING_PROTOCOL.md`, and the latest committed cycle
