@@ -1,0 +1,41 @@
+{
+  "question": "Does removing identical black side padding, preserving all person pixels, restore pose detection and a supported fixed-leg knee comparison on the frozen Athletic pair?",
+  "expected": "B has visibly greater knee bend than A",
+  "pass_criteria": [
+    "Both detections return hip/knee/ankle in frame with minimum visibility >=0.6",
+    "Select chain from A overlay only before B detection; same fixed chain plausibly aligns the same visible leg in B",
+    "Projected internal angle B < A, agreeing with the pre-inference visible comparison"
+  ],
+  "inconclusive": "Occluded or ambiguous physical leg, absent pose or low visibility; no retry or substitute",
+  "failure": "Visibly wrong landmarks or opposite bend ordering despite adequate visibility",
+  "limits": {
+    "maximum_detections": 2,
+    "maximum_active_minutes": 30,
+    "maximum_recordings": 1,
+    "training_updates": 0,
+    "new_downloads": 0,
+    "paid_compute": 0,
+    "language_model_calls": 0
+  },
+  "frozen_at_utc": "2026-11-03T08:42:15.050438+00:00",
+  "deadline_utc": "2026-11-03T09:10:15.050438+00:00",
+  "preparation_reserve_minutes": 2,
+  "constructor_only_preflight_limit": 1,
+  "execution_context": "Approved unsandboxed terminal; no security setting changes",
+  "packet_path": "benchmarks/training-runs/2026-11-03/knee-landmark-transfer-v1/packet.json",
+  "packet_sha256": "f698fd38dc3140836f9a213c67ec65f27bd9822a4694cce33f02b76a91392ed3",
+  "runner_sha256": "6b1ee23835dde40ed2af32aa6dc41ca7a23728ca82a484e251189f9a870cd3b5",
+  "expected_frozen_before_inference": true,
+  "authorization": "User authorized identical black-padding removal on same frozen Athletic images, two detections,30minutes,no training",
+  "stop": "Stop on preflight failure, changed identities, ambiguous visibility, incorrect comparison, exhausted budget; no inference retry or substitute",
+  "historical_v1_unchanged": true,
+  "crop_rectangle_xyxy": [
+    136,
+    0,
+    248,
+    192
+  ],
+  "crop_policy": "Full-height fixed rectangle; preserve pixels without resizing; removed columns must have all RGB channels <=16",
+  "baseline_path": "benchmarks/training-runs/2026-11-03/knee-landmark-transfer-v2/outcome.json",
+  "side_policy": "Keep previously selected model-left23/25/27; inspect A before B and do not switch sides"
+}

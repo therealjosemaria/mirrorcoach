@@ -1,0 +1,19 @@
+{
+  "initialized_and_closed": true,
+  "detector_process_calls": 0,
+  "images_loaded_during_preflight": 0,
+  "configuration": {
+    "static_image_mode": true,
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "enable_segmentation": false,
+    "min_detection_confidence": 0.5
+  },
+  "assets": {
+    "modules/pose_landmark/pose_landmark_full.tflite": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+    "modules/pose_detection/pose_detection.tflite": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c"
+  },
+  "mediapipe": "0.10.21",
+  "elapsed_seconds": 0.2698893751949072,
+  "execution_context": "Approved unsandboxed terminal"
+}

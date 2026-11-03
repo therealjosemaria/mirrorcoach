@@ -7,6 +7,20 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 3 November
 
+**Same Athletic pair passes after identical pure-black padding removal.**
+Read `../benchmarks/training-runs/2026-11-03/knee-padding-probe-v1/RESULTS.md`.
+User authorized this one input change,two detections,30minutes,no training.
+Frozen full-height crop[136,0,248,192]on both original384x192images yields112x192;
+only RGB0columns removed, retained pixels exact, whole person visible. Same
+MediaPipeFull/settings/assets and model-left23/25/27chain. A/Boverlays plausible;
+161.8/72.3projected degrees,min visibility0.948/0.961. Baseline had A166.3degrees
+and no Bpose. Local coverage improves1/2to2/2, but angle shifts show framing
+sensitivity, not anatomical calibration or general accuracy. One zero-image
+preflight passed; two detections,no retries/training/downloads. Main392tests+four
+subtests pass,two optional crop tests skipped there and passed separately in the
+existing Pillow environment. Next proposed short-sequence temporal check has not
+run and needs its own small budget; no automatic scope expansion.
+
 **Runtime verified; same frozen Athletic pair still has incomplete coverage.**
 User authorized initialization repair and the same pair under two detections/
 30minutes,no training. Approved unsandboxed constructor-only preflight passed

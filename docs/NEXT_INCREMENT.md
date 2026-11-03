@@ -1,5 +1,15 @@
 # Next increment: one visible knee-bend observation
 
+Latest authorized padding probe passed locally: same AthleticA/Bimages, identical
+full-height crop[136,0,248,192], only pure-black columns removed, retained RGB
+pixels exact. Two detections: fixed model-left chain plausible in both,
+161.8to72.3projected degrees,min visibility0.948/0.961. Baseline B had no pose;
+cropped B now has pose. Read
+`../benchmarks/training-runs/2026-11-03/knee-padding-probe-v1/RESULTS.md`.
+No training/retries/generalization/coaching claim. Proposed next: short fixed
+sequence for temporal leg consistency and descent/ascent timing, with a separately
+declared small budget. No automatic inference or training follows this pair pass.
+
 Latest authorized runtime repair and same-pair test completed: constructor-only
 preflight passed outside the sandbox with zero images/process calls. Exactly two
 Athletic detections: A foreground model-left chain plausible (166.3projected

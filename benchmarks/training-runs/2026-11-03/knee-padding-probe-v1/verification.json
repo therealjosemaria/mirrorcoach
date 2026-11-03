@@ -1,0 +1,16 @@
+{
+  "main_suite_passed": 392,
+  "main_suite_subtests_passed": 4,
+  "main_suite_optional_crop_tests_skipped": 2,
+  "main_suite_preexisting_warnings": 1,
+  "crop_tests_run_in_existing_research_environment": 2,
+  "crop_tests_passed": 2,
+  "crop_test_warning": "Pillow getdata deprecation; no test failure",
+  "initial_collection_issue": "Main environment lacked Pillow; tests made optional there and both actually run with unittest in existing Pillow environment; no installation",
+  "code_hashes": {
+    "scripts/crop_pose_padding.py": "3ed627298bbd384b811578a94185106f7a60e1b707c49db783dc2d4b17c46bd3",
+    "tests/test_crop_pose_padding.py": "125dd42a7eef29052c5b739a898b9457fa4d310ed97980d660e3c7bd935d1e31",
+    "scripts/inspect_knee_landmarks.py": "6b1ee23835dde40ed2af32aa6dc41ca7a23728ca82a484e251189f9a870cd3b5"
+  },
+  "raw_media_and_weights_excluded": true
+}

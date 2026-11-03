@@ -141,6 +141,13 @@ Same Athletic pair then processed exactly twice: A plausible foreground leg,
 comparison inconclusive, not passing. Read knee-landmark-transfer-v2/RESULTS.md.
 Next proposed single change is identical side-padding removal retaining the
 whole person in both images; unexecuted and not automatically authorized.
+That single padding change was subsequently user-authorized and passed locally.
+Same pair,crop[136,0,248,192],only pure-black columns removed, retained pixels
+losslessly preserved. Exactly two detections,model-left23/25/27plausible in both:
+161.8to72.3projected degrees,min visibility0.948/0.961. Baseline Bno-pose becomes
+usable; no generalization,calibration,continuous tracking or coaching claim.
+Read knee-padding-probe-v1/RESULTS.md. No training or retries. Proposed next is a
+small fixed sequence to check temporal consistency/timing,not an authorized run.
 The36update isolation proposal and broader model-comparison/coaching plans are
 on hold. This protocol edit authorizes no model call, training or new acquisition.
 
@@ -160,7 +167,8 @@ project memory. Never claim an unverified push succeeded.
 
 Run `.venv/bin/python -m pytest -q` after meaningful Python changes. Integration
 tests require loopback permission. Latest development suite:392tests plus four
-subtests (archival348), with one pre-existing configuration warning. These are engineering
+subtests and two optional Pillow tests skipped there but passed in the existing
+image environment (archival348), with one pre-existing configuration warning. These are engineering
 tests, not a neural quality benchmark. Do not install new dependencies, incur
 compute costs, upload media, change production defaults or alter security settings
 without the relevant authorization. The latest pilot used only existing local assets.
