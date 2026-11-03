@@ -1,0 +1,2909 @@
+{
+  "version": "repaired-task-v1",
+  "status": "frozen_metadata_pending_model_preflight_and_user_review",
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "source_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "records": [
+    {
+      "id": "back-only-emily-bottom-hold-trunk:repaired-v1",
+      "unit_id": "back-only-emily-bottom-hold-trunk",
+      "source_id": "AjS8ibRzTiU",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "canonical_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "official_role": "training_pool",
+      "local_role": "fit",
+      "frames": [
+        {
+          "sha256": "4a84b9b79166ffac9ee2e5f64913af932e0ffeb3b06bf8e382d33253b7062f0d",
+          "pixel_sha256": "4d7907f6b1ad28b0b680700a1aa71461d8300c736c64aad28e504a712820ac33",
+          "source_pts_seconds": 124.4,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-only-emily-bottom-hold-trunk/full_body-01.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "49cc06fcd41dde336b0027fb86e6f7706bb14e91990151e549e8bc999a290044",
+          "pixel_sha256": "5c03e9c92c652bf6e1e73dcb86fd75141c2a71f9c5bad001c86e82c9bd459874",
+          "source_pts_seconds": 125.52,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-only-emily-bottom-hold-trunk/full_body-02.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "c4ee4ef5815e15e044fb0dfe242683b2f67eb2cf85bba49b52a8eaa27fd3f108",
+          "pixel_sha256": "97af4b190a807d787a955410d9b3aea72b62713b2c154462d57d5f1fc079bc41",
+          "source_pts_seconds": 127.24,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-only-emily-bottom-hold-trunk/full_body-03.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "adcaddd3d31994996e70ce378d73bd1d2f23cc1e22d76b1452bdf39be3e55712",
+          "pixel_sha256": "ba281b16b1e55d472c62205ae50d7720b41d9253139f7ef1dfa7483e400a0090",
+          "source_pts_seconds": 128.36,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-only-emily-bottom-hold-trunk/full_body-04.jpg",
+          "bundle_member": null
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "chest",
+        "actor": "Foreground demonstrator in green top."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: chest. Target actor: Foreground demonstrator in green top.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "low_position",
+        "cue": "Keep your chest lifted while you stay low.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 23,
+          "start": 123.98,
+          "end": 131.58,
+          "text": " of pressing back and that your torso is maintaining that upright position. As a quick last note if you"
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts/AjS8ibRzTiU/raw-asr.json",
+      "raw_transcript_sha256": "40783ed638a70ab022bcf16baf320fd7be365029782550b1fa3d26bd75d42ced",
+      "source_clock_window": [
+        124.4,
+        128.36
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "Restore directional source meaning; replace physical-duration hold inference with observable low_position; retain four distinct full-body instants.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "runna-toe-direction:repaired-v1",
+      "unit_id": "runna-toe-direction",
+      "source_id": "P-yaD24bUE8",
+      "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "canonical_family": "UCIvSfdLy4M2v3EUHcw0_xaw",
+      "official_role": "training_pool",
+      "local_role": "fit",
+      "frames": [
+        {
+          "sha256": "251b4e97946a29f5eb66d67c23eeab14dea6e9c6fdd62f04803e0181a150bc77",
+          "pixel_sha256": "e1ebcefacc54672a1e8cf698c40ecdcd78100068f17db719ca0be9cbcf1f4694",
+          "source_pts_seconds": 12.16,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-01.jpg",
+          "bundle_member": "runna-toe-direction/frame-01.jpg"
+        },
+        {
+          "sha256": "e3746e3974fc4c83364cd4259aec47d74b7205c671a8fe45ebef3157eb4e593d",
+          "pixel_sha256": "260bef6772210c338c6f8304bbde17933b39528a6180b8e112e25fc6d0389468",
+          "source_pts_seconds": 12.8,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-02.jpg",
+          "bundle_member": "runna-toe-direction/frame-02.jpg"
+        },
+        {
+          "sha256": "571f6ed37491c7f837357d52f1ef36d2566e85c80b09fbe93b7be190be67bf84",
+          "pixel_sha256": "e04d88dba75642c8077f8669d25c8e3da8e8a26a75b68d76c59b6fad6baf0a79",
+          "source_pts_seconds": 13.48,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-03.jpg",
+          "bundle_member": "runna-toe-direction/frame-03.jpg"
+        },
+        {
+          "sha256": "5154a8e1786c547974872cf857daf486f977a2a5001e944d8a559db30f37756d",
+          "pixel_sha256": "9a439797894cf7cb3b0cbbed22fbf63c6d57a033aa4cce50ae09dff8c0747cea",
+          "source_pts_seconds": 14.12,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-04.jpg",
+          "bundle_member": "runna-toe-direction/frame-04.jpg"
+        },
+        {
+          "sha256": "19a65016e8e057ad921ef4e86b9f211a67cfd230c3cba1838f1630cd35b0a217",
+          "pixel_sha256": "a49b935f6d49268acca0126ba7a955e7f910172e4330d84382fa21886a481522",
+          "source_pts_seconds": 14.8,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-05.jpg",
+          "bundle_member": "runna-toe-direction/frame-05.jpg"
+        },
+        {
+          "sha256": "a16c97c2da38f79041557da82b566f712fda2727dd7332354cb8fa9058ee7bb9",
+          "pixel_sha256": "a2e138fdebb96f132904f364e77f219f3206ab9340531090fa4b2099ddbb2df3",
+          "source_pts_seconds": 15.44,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-06.jpg",
+          "bundle_member": "runna-toe-direction/frame-06.jpg"
+        },
+        {
+          "sha256": "4ec63c9456f2fd19ca2efbb6411c00cf721b2114ef5a57a20ea2b6d87aa4203d",
+          "pixel_sha256": "d0c03e34bac9181c4fddc7726f8eccfef8e20ac782a3c537c3c2bd699f8e5dab",
+          "source_pts_seconds": 16.12,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-07.jpg",
+          "bundle_member": "runna-toe-direction/frame-07.jpg"
+        },
+        {
+          "sha256": "ec9a3bf096736bf592c613408f057d91c365f4da688cce6c33e4d2eee28f60c3",
+          "pixel_sha256": "99b51a82d88b97baa32d4647f6a5e03ec74bb6b8e9121c04ab90a0287baa583f",
+          "source_pts_seconds": 16.759999999999998,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-08.jpg",
+          "bundle_member": "runna-toe-direction/frame-08.jpg"
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "setup",
+        "focus": "toes",
+        "actor": "Left demonstrator in black striped-sleeve top on the platform; exclude the instructor on the right."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: setup. Selected teaching focus: toes. Target actor: Left demonstrator in black striped-sleeve top on the platform; exclude the instructor on the right.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "standing",
+        "cue": "Point your toes slightly outward.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 3,
+          "start": 12.16,
+          "end": 16.8,
+          "text": " part and our toes angled away from us ever so slightly. Steph's going to keep her feet really"
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/P-yaD24bUE8/raw-asr.json",
+      "raw_transcript_sha256": "69a846058138c1c110e27430a4b4ba07286186d2abc78b9f2f7ad21e2ab8fe2e",
+      "source_clock_window": [
+        12.16,
+        16.759999999999998
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "Bind recipient explicitly; distinguish demonstrator from narrating instructor; no observed toe fault.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "runna-heels-grounded:repaired-v1",
+      "unit_id": "runna-heels-grounded",
+      "source_id": "P-yaD24bUE8",
+      "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "canonical_family": "UCIvSfdLy4M2v3EUHcw0_xaw",
+      "official_role": "training_pool",
+      "local_role": "fit",
+      "frames": [
+        {
+          "sha256": "f9d1901fca9555655a3fa0d3ee115136507c5c0b0edd5ff39170246e97786c11",
+          "pixel_sha256": "9e45ddc15196f03bfe1868d7ffb9a4e5a58fb47b61940236490687fd091fe8a2",
+          "source_pts_seconds": 41.56,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-01.jpg",
+          "bundle_member": "runna-heels-grounded/frame-01.jpg"
+        },
+        {
+          "sha256": "4f831fa7f647053b8b55cbde7f3049cbdce6ce8bfaa4aa35a6343e5187573efe",
+          "pixel_sha256": "a4308eb6bd31a4b476d2bfc1aae747383dcea12a42c3a8124e6c80a84f9707a6",
+          "source_pts_seconds": 42.28,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-02.jpg",
+          "bundle_member": "runna-heels-grounded/frame-02.jpg"
+        },
+        {
+          "sha256": "b71432ce04f41af38b9f3355375209edbb02c0f9992df9c707d51809ca4e9235",
+          "pixel_sha256": "d6ff515f38b4abfa07a2c905fca4656f077371f4a72c176a6e3cc1a7a2b296f2",
+          "source_pts_seconds": 43.0,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-03.jpg",
+          "bundle_member": "runna-heels-grounded/frame-03.jpg"
+        },
+        {
+          "sha256": "2c8d260d2d13ceb74eed45578327f7f80e029d97852837c1b2e372ae30ea6c7e",
+          "pixel_sha256": "9bfc983c84065c848c1f18d3ae54fd50f3757987c419149959b3cb886864611d",
+          "source_pts_seconds": 43.72,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-04.jpg",
+          "bundle_member": "runna-heels-grounded/frame-04.jpg"
+        },
+        {
+          "sha256": "0b9854a1788066def6886e7a1c336930d61ea0c0b33ac809a03761f4b5773709",
+          "pixel_sha256": "ebab8145840aed5a9cd217883d61ac98374a288b10754136df3611925c9604c9",
+          "source_pts_seconds": 44.44,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-05.jpg",
+          "bundle_member": "runna-heels-grounded/frame-05.jpg"
+        },
+        {
+          "sha256": "34a955cc87548ed7947154a5a962d62157ce269abca5291d70b0209bb7c82940",
+          "pixel_sha256": "7eff6e335c14aadb4c1496914bee7dbd5729e15bcaab0d18ba26fc7d88484af9",
+          "source_pts_seconds": 45.16,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-06.jpg",
+          "bundle_member": "runna-heels-grounded/frame-06.jpg"
+        },
+        {
+          "sha256": "879c370917bf35e7cb848500bb46daf0bf0d32650c50f84be81b1f4cafee6be2",
+          "pixel_sha256": "73c552f17f137eecb2b30513ccb3a798d5201bd5cb37bcd4852eb853a94ceca8",
+          "source_pts_seconds": 45.879999999999995,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-07.jpg",
+          "bundle_member": "runna-heels-grounded/frame-07.jpg"
+        },
+        {
+          "sha256": "e7a278895ef498c687e1867c7c16b4865e17e60d9bab9a2709ed5857ac71016c",
+          "pixel_sha256": "d16dcb6f4807463611595323bdf2526f4e03c9d0386e4e0331ca893b2a9178b1",
+          "source_pts_seconds": 46.6,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 480,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-08.jpg",
+          "bundle_member": "runna-heels-grounded/frame-08.jpg"
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "heels",
+        "actor": "Left demonstrator in black striped-sleeve top on the platform; exclude the instructor on the right."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: heels. Target actor: Left demonstrator in black striped-sleeve top on the platform; exclude the instructor on the right.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "squat",
+        "cue": "Keep your heels on the floor at the bottom.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 9,
+          "start": 41.52,
+          "end": 46.64,
+          "text": " sure that at the bottom of the squat we keep those heels glued down towards the floor."
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/P-yaD24bUE8/raw-asr.json",
+      "raw_transcript_sha256": "69a846058138c1c110e27430a4b4ba07286186d2abc78b9f2f7ad21e2ab8fe2e",
+      "source_clock_window": [
+        41.56,
+        46.6
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "Bind same left actor and bottom-phase instruction; retain source timing and affirmative maintenance status.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "ucla-chest-maintenance:repaired-v1",
+      "unit_id": "ucla-chest-maintenance",
+      "source_id": "zhGVm7IBPuY",
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "canonical_family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+      "official_role": "training_pool",
+      "local_role": "fit",
+      "frames": [
+        {
+          "sha256": "eaabfdd29a48c3f6e03ab92e95e21b63b42962bac101f1ca4a5632a520e20cff",
+          "pixel_sha256": "528c663870b7753e5233e25a4a061325ff63759874de9fd14822238c30389fd9",
+          "source_pts_seconds": 29.830299999999998,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 470,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-chest-maintenance/frames/frame-01.jpg",
+          "bundle_member": "ucla-chest-maintenance/frame-01.jpg"
+        },
+        {
+          "sha256": "4fc6835bd2c3e81caf9b34623538995125cea97057e4f440459d6c89537ee1d2",
+          "pixel_sha256": "5f2cb8a45e7bcf6896bea715f260433b59d8aceb95d07e0b31410a0eb8047cfe",
+          "source_pts_seconds": 31.6653,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 470,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-chest-maintenance/frames/frame-02.jpg",
+          "bundle_member": "ucla-chest-maintenance/frame-02.jpg"
+        },
+        {
+          "sha256": "6eeaaaa19b2749578bcc9c2fbcbeeb123ae8145e6cecc2b101060c8694a68f15",
+          "pixel_sha256": "e47d557778d0336ac09e55b1e4c7b2b35d601e2bf89627e357cdd213c03f914a",
+          "source_pts_seconds": 33.5333,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 470,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-chest-maintenance/frames/frame-03.jpg",
+          "bundle_member": "ucla-chest-maintenance/frame-03.jpg"
+        },
+        {
+          "sha256": "91f7e1edc26c77e1110601b743817159129fef906ecf248da52957679b4bddad",
+          "pixel_sha256": "09679119e30ea208ede087c55bfa18e0ec7f5ee5d42517edf04b29a958444483",
+          "source_pts_seconds": 35.3683,
+          "view": "delivered_source_frame",
+          "width": 854,
+          "height": 470,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-chest-maintenance/frames/frame-04.jpg",
+          "bundle_member": "ucla-chest-maintenance/frame-04.jpg"
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "chest",
+        "actor": "Foreground demonstrator in white UCLA shirt and dark shorts."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: chest. Target actor: Foreground demonstrator in white UCLA shirt and dark shorts.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "squat",
+        "cue": "Keep your chest lifted as you squat.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 2,
+          "start": 29.82,
+          "end": 39.68,
+          "text": " hips and repeat. Make sure that the hips always go down and back and the chest"
+        },
+        {
+          "id": 3,
+          "start": 39.68,
+          "end": 45.14,
+          "text": " remains tall. Continue for prescribed amount of reps."
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/zhGVm7IBPuY/raw-asr.json",
+      "raw_transcript_sha256": "60cad400e3114d573b3e1d1a70d92d4f271e65157f00b2b5881a45f56b41a715",
+      "source_clock_window": [
+        29.830299999999998,
+        35.3683
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "Use only first four reviewed front-view frames; exclude later side-view edit from this example. No continuous-tempo truth.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "washington-stance-chest:repaired-v1",
+      "unit_id": "washington-stance-chest",
+      "source_id": "MdUaeVJGyR0",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "canonical_family": "UCPDohXN6jIefij0p3hA_4vw",
+      "official_role": "training_pool",
+      "local_role": "fit",
+      "frames": [
+        {
+          "sha256": "9ba2dff98e8f70d373c7a2728b993f57b118410dcd6b599490e7d1021f35467e",
+          "pixel_sha256": "78765d1ac94a07bf9422f10e1dea8edf4a969db0ac8ef145e789acb069332ed4",
+          "source_pts_seconds": 18.227041999999997,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-01.jpg",
+          "bundle_member": "washington-stance-chest/frame-01.jpg"
+        },
+        {
+          "sha256": "07c49be59c5da339a3c8e4247e16a124231c0b1cb4e9a16ede4c92a616afa7a2",
+          "pixel_sha256": "4f139d22a8ae55d7dc56907e9b7f886cad56334c42aab180298e56c3a253e683",
+          "source_pts_seconds": 18.644042,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-02.jpg",
+          "bundle_member": "washington-stance-chest/frame-02.jpg"
+        },
+        {
+          "sha256": "b7177f261867f01e3d47eb7b71bfa090f95c8d2491db1f759c6a62441f186629",
+          "pixel_sha256": "65fedfeb7b99731c04faa89292d764567ba769460c04ca4a0f908a449ff6f396",
+          "source_pts_seconds": 19.019042,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-03.jpg",
+          "bundle_member": "washington-stance-chest/frame-03.jpg"
+        },
+        {
+          "sha256": "9d1596705c3565334b80231b43bd32af1164958affcc8bf8f0b12c9138daec6e",
+          "pixel_sha256": "d8c39801d6b2e71473f02389fc409c5a694e3470aa8c43c5a5b2ff511cd44d9e",
+          "source_pts_seconds": 19.436041999999997,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-04.jpg",
+          "bundle_member": "washington-stance-chest/frame-04.jpg"
+        },
+        {
+          "sha256": "8dae397541421fb6adb85e49d6be58f88eb3975b4562f4354ac063af32fa36d7",
+          "pixel_sha256": "3afa32a9a8ee67d27b6fc6d8f737e897fb70e981be228e92e8f59c64fd0e4587",
+          "source_pts_seconds": 19.853042,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-05.jpg",
+          "bundle_member": "washington-stance-chest/frame-05.jpg"
+        },
+        {
+          "sha256": "06c3be3dd416187ad3401b1113800635b11c971a00a3f8d795873bd96fd9a9ce",
+          "pixel_sha256": "eae6ee93defccc948b8fa3af06b429ae3de95441ea524c552bcf9817e09fb53f",
+          "source_pts_seconds": 20.270041999999997,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-06.jpg",
+          "bundle_member": "washington-stance-chest/frame-06.jpg"
+        },
+        {
+          "sha256": "0b9aad28c6b1dc303149d37c7e7a69c314eb8ccdc06365d22944076f4bad3394",
+          "pixel_sha256": "fc5ff5bfdb967d7d7bb19b67c0638bf8611d681f6e93e67e3a88706bfc8427ad",
+          "source_pts_seconds": 20.646041999999998,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-07.jpg",
+          "bundle_member": "washington-stance-chest/frame-07.jpg"
+        },
+        {
+          "sha256": "0d06e171e000a72ce3540947699e1d4851e4f0f7f1198149ee9c4e3657b24185",
+          "pixel_sha256": "3aefe2ae3070acbb199001a187f86c8be55b2fba5cd81d35267f50becb127ef4",
+          "source_pts_seconds": 21.063042,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-08.jpg",
+          "bundle_member": "washington-stance-chest/frame-08.jpg"
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "setup",
+        "focus": "stance",
+        "actor": "Foreground demonstrator in grey top and red trousers."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: setup. Selected teaching focus: stance. Target actor: Foreground demonstrator in grey top and red trousers.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "standing",
+        "cue": "Place your feet under your shoulders.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 3,
+          "start": 18.2,
+          "end": 21.08,
+          "text": " Feet underneath your shoulders, chest is going to stay up."
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/MdUaeVJGyR0/raw-asr.json",
+      "raw_transcript_sha256": "6e2a6805f1f76ed09134f4d39b4fa7bf13576b765d30f4adbe51c22bd90ef920",
+      "source_clock_window": [
+        18.227041999999997,
+        21.063042
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "Keep stance as the sole teaching focus; remove combined chest clause. Same interval as historical chest example is not a second recording.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "washington-knee-direction:repaired-v1",
+      "unit_id": "washington-knee-direction",
+      "source_id": "MdUaeVJGyR0",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "canonical_family": "UCPDohXN6jIefij0p3hA_4vw",
+      "official_role": "training_pool",
+      "local_role": "fit",
+      "frames": [
+        {
+          "sha256": "6ef2bbddf82662446355a1f5299d41f9865647d7176aee207e7adca2eddc818e",
+          "pixel_sha256": "7deaae3b7036f516935d2e47301d4bdecb647d23f7866e76d1f76a8dd2f73160",
+          "source_pts_seconds": 27.653125,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-01.jpg",
+          "bundle_member": "washington-knee-direction/frame-01.jpg"
+        },
+        {
+          "sha256": "2e82a4e3c0b0de0191fed735a4fd5f820ae647f7a7a7043ed959f0b697fec92d",
+          "pixel_sha256": "0ad842354630e7d8f877a68637c19548263b173fc910af7e51b3dee00e51fe08",
+          "source_pts_seconds": 30.072125,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-02.jpg",
+          "bundle_member": "washington-knee-direction/frame-02.jpg"
+        },
+        {
+          "sha256": "a836babb8cc58c7a084764f124f093a67c2377c1e708bddc340d2bd5b7c01132",
+          "pixel_sha256": "ef21b994e7db94fcc1a483a32eacce6cf5d9c8cbe78a9f5f993a9ea2e4b3a727",
+          "source_pts_seconds": 32.449125,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-03.jpg",
+          "bundle_member": "washington-knee-direction/frame-03.jpg"
+        },
+        {
+          "sha256": "6f03d0b375aebc8aba7f7edff19f35a137cbc0f257ca5fe85b987ae2d5fd7d80",
+          "pixel_sha256": "dc623807c1b05099ce21f962da40c61db96965bc96670012241f8e6fa173c788",
+          "source_pts_seconds": 34.868125,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-04.jpg",
+          "bundle_member": "washington-knee-direction/frame-04.jpg"
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "knees",
+        "actor": "Foreground demonstrator in grey top and red trousers."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: knees. Target actor: Foreground demonstrator in grey top and red trousers.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "squat",
+        "cue": "Direct your knees outward as you squat.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 4,
+          "start": 21.08,
+          "end": 24.56,
+          "text": " We're going to push our hips down and back and we're going to drive our knees out so"
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/MdUaeVJGyR0/raw-asr.json",
+      "raw_transcript_sha256": "6e2a6805f1f76ed09134f4d39b4fa7bf13576b765d30f4adbe51c22bd90ef920",
+      "source_clock_window": [
+        27.653125,
+        34.868125
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "Use only first four reviewed front-view frames; exclude side-view portion; preserve earlier native narration unchanged.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "hawkes-knees-back:repaired-v1",
+      "unit_id": "hawkes-knees-back",
+      "source_id": "oN0mB5oLXHY",
+      "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "canonical_family": "UCmVPDTBuR2S35eg6gOgDKxw",
+      "official_role": "training_pool",
+      "local_role": "fit",
+      "frames": [
+        {
+          "sha256": "008f5d5e8a68ff7cb46bad305613638efa13aca61cf53bccacd802659dc3e908",
+          "pixel_sha256": "68677f4e33da57d3c602d24bee6129a9cc752da8dc6a19bac2effde18a7213b2",
+          "source_pts_seconds": 51.64,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/hawkes-knees-back/frames/frame-01.jpg",
+          "bundle_member": "hawkes-knees-back/frame-01.jpg"
+        },
+        {
+          "sha256": "d67c7ac60c5558a450a72034024835c9de59d6a34d2e94b84ac6ebe462cc1b0f",
+          "pixel_sha256": "8812adca4428cba86e32bd01eebc58af7ecfcc620b93ba76d25742db91eff5d4",
+          "source_pts_seconds": 52.72,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/hawkes-knees-back/frames/frame-02.jpg",
+          "bundle_member": "hawkes-knees-back/frame-02.jpg"
+        },
+        {
+          "sha256": "0566473ef8acc76815b2bd581062ed061726c9aea0adff90ad709f4e5597d807",
+          "pixel_sha256": "2c20a80cadfc448eff1c9081c77accf95223c38aeec5c384e9551321b5d4b696",
+          "source_pts_seconds": 53.8,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/hawkes-knees-back/frames/frame-03.jpg",
+          "bundle_member": "hawkes-knees-back/frame-03.jpg"
+        },
+        {
+          "sha256": "ca5ae4088ddabda3829eb2d182b6f6ba2fe1120f0ef5e3a80efd5ef47c28b301",
+          "pixel_sha256": "9203c838f2e85bdceb6c129531dfb6c1c40677db0e2d2a76dce7101d18bc464e",
+          "source_pts_seconds": 54.879999999999995,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/hawkes-knees-back/frames/frame-04.jpg",
+          "bundle_member": "hawkes-knees-back/frame-04.jpg"
+        },
+        {
+          "sha256": "9898e2f5e33193c274a699a6a655808f272de2be7011d544c46abcb16ac5397f",
+          "pixel_sha256": "c4dfdb8df93efc5e85b6b6cd72d1226f00419c8db982d735a8210c7fdac0d34d",
+          "source_pts_seconds": 55.919999999999995,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/hawkes-knees-back/frames/frame-05.jpg",
+          "bundle_member": "hawkes-knees-back/frame-05.jpg"
+        },
+        {
+          "sha256": "a35f918b954b550b81aae6cd478cadfc00f88dfc41751eebcbdaa7889aa6c6b1",
+          "pixel_sha256": "076d9829c8a944c7269b5f1b06764885fa9c8230599699e1fe275f22061c1e06",
+          "source_pts_seconds": 57.0,
+          "view": "delivered_source_frame",
+          "width": 640,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/hawkes-knees-back/frames/frame-06.jpg",
+          "bundle_member": "hawkes-knees-back/frame-06.jpg"
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "knees",
+        "actor": "Foreground demonstrator in black top and striped black trousers."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: knees. Target actor: Foreground demonstrator in black top and striped black trousers.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "low_position",
+        "cue": "Keep your knees tracking in the same direction as your feet.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 9,
+          "start": 51.6,
+          "end": 55.46,
+          "text": " Your knees should follow the plane of your feet. Your back should stay reasonably straight"
+        },
+        {
+          "id": 10,
+          "start": 55.46,
+          "end": 59.18,
+          "text": " throughout and you should be sinking your hips down and backwards. You should feel your"
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/oN0mB5oLXHY/raw-asr.json",
+      "raw_transcript_sha256": "7fbed3034127404e58d8ed3a9dae13f189ee0ac39658435dda70f11bc7774acf",
+      "source_clock_window": [
+        51.64,
+        57.0
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "Select knee teaching only; retain front and closer-front frame groups with explicit camera edit; omit later side frames.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "emily-standing-outro:repaired-v1",
+      "unit_id": "emily-standing-outro",
+      "source_id": "AjS8ibRzTiU",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "canonical_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "official_role": "training_pool",
+      "local_role": "fit",
+      "frames": [
+        {
+          "sha256": "c82e8d810f2785e5b420c8cb683f315aca528aba8440f3e1c00ff5fe56bdbbd4",
+          "pixel_sha256": "bd965e1a8aaaa0a24ed3aa7b331950c20945d85281d1cc35f85aad33f403258d",
+          "source_pts_seconds": 166.0,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "emily-standing-outro/full_body-01.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "eda81a2d04a767401c535d5a70d082e1869302c1a3ca90b8ca503d6bdef2dc4c",
+          "pixel_sha256": "e1c7d1de4b366919e61e66afb27b9798bbbbf1721988132c5356429533b6fb42",
+          "source_pts_seconds": 166.72,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "emily-standing-outro/full_body-02.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "29cfef65d2a8be7481a7ec586c58d5e56ae2979fd262a5b5a68045d7643ff341",
+          "pixel_sha256": "e23f5a774903ba1d184d83b8621f470651c0732424036d3c8e5f4dd24acaa72d",
+          "source_pts_seconds": 167.44,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "emily-standing-outro/full_body-03.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "ec833ae42c1145d8762be51c3db38c327180df4d435a84223ebac14c0e457188",
+          "pixel_sha256": "fd520d8171b118d4fdb7d86500d13032765dfb5ff51f1b07ce7c2bbb36021162",
+          "source_pts_seconds": 168.16,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "emily-standing-outro/full_body-04.jpg",
+          "bundle_member": null
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "chest",
+        "actor": "Foreground demonstrator in green top."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: chest. Target actor: Foreground demonstrator in green top.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "standing",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 30,
+          "start": 164.18,
+          "end": 168.26,
+          "text": " that chair behind us. Alright, let me know if you have any questions and happy squatting!"
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/AjS8ibRzTiU/raw-asr.json",
+      "raw_transcript_sha256": "fb71f1771a6a64f39af9fa76737272ebb393e06c7ea0a428bed9035bd5fde79d",
+      "source_clock_window": [
+        166.0,
+        168.16
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "Keep source-supported ordinary-standing null context.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "washington-no-actor-intro:repaired-v1",
+      "unit_id": "washington-no-actor-intro",
+      "source_id": "MdUaeVJGyR0",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "canonical_family": "UCPDohXN6jIefij0p3hA_4vw",
+      "official_role": "training_pool",
+      "local_role": "fit",
+      "frames": [
+        {
+          "sha256": "8fdb8273e7850a97cf8a87d21509a4cab21f7d25401907940b6a0d1255d5d67a",
+          "pixel_sha256": "215ba9b0d0bd14d176414ef5a2aef8d0cdae1f75d206ec5777e5b40a076c296b",
+          "source_pts_seconds": 0.125125,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "washington-no-actor-intro/full_body-01.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "d97fb1886cbe52e3ae4cdfc597cbf05d80f4a4f2693b69a8bf8998556bd217f5",
+          "pixel_sha256": "1a80b696e971cc1038791ed6c3542d6d54a8da1057aba37eb3b91a1126e0fc5d",
+          "source_pts_seconds": 0.583917,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "washington-no-actor-intro/full_body-02.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "cec3c340944330582a65e118fb60a891807a8ea26928de67ef2a93287ebe5bdc",
+          "pixel_sha256": "8c56f0d421854db53989cb724cca24e196f3b2f2cd0ec8d1389ec13230dae30c",
+          "source_pts_seconds": 1.001,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "washington-no-actor-intro/full_body-03.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "3f51831eb801b064e37723147d5fb078659882a08bde9149a5f5209f3f6620c2",
+          "pixel_sha256": "c64cdfaef33238efddb94918d14b46e3c81e579db1c6c4a4a9936c0846879a29",
+          "source_pts_seconds": 1.459792,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "washington-no-actor-intro/full_body-04.jpg",
+          "bundle_member": null
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "chest",
+        "actor": "The foreground demonstrator, if present."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: chest. Target actor: The foreground demonstrator, if present.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "insufficient_view",
+        "cue": null,
+        "correction": null,
+        "unknown": "No person is visible."
+      },
+      "instruction_evidence": [
+        {
+          "id": 0,
+          "start": 0,
+          "end": 12.4,
+          "text": " Okay, so now we've moved past chair squats and tap squats."
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/MdUaeVJGyR0/raw-asr.json",
+      "raw_transcript_sha256": "6e2a6805f1f76ed09134f4d39b4fa7bf13576b765d30f4adbe51c22bd90ef920",
+      "source_clock_window": [
+        0.125125,
+        1.459792
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "Keep absent-actor example and explicit visibility limitation.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "back-healthfx-front-cycle:repaired-v1",
+      "unit_id": "back-healthfx-front-cycle",
+      "source_id": "t_QsjDtqHN4",
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "canonical_family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "official_role": "training_pool",
+      "local_role": "exposed_diagnostic",
+      "frames": [
+        {
+          "sha256": "381d0d00ef573b40013d03a3b38fe101b72ab821bd22e8db73ba383e3e67fa69",
+          "pixel_sha256": "99a3c01ba12e159f2132d02311e67a2c24b8d235882c305357b2b0c5de274431",
+          "source_pts_seconds": 55.2,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-healthfx-front-cycle/full_body-01.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "eabed17bce66f9829eb244edb9348cc41c03ff5fa1fdb75be5e4afade95ddca9",
+          "pixel_sha256": "3590c3144d0ccb9bfe51824e43f2c4210ccdaec6e9e4a3cc844f8b9d5fe39215",
+          "source_pts_seconds": 56.1,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-healthfx-front-cycle/full_body-02.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "77a4573c4f1dab7448525a19635424792d69387d67da4dc93c7bfa2d15cf0f16",
+          "pixel_sha256": "366bb3544c2b19015cac69da2ae67b324c0705b4fd4a47b0bc3959ba3f63d49d",
+          "source_pts_seconds": 57.466667,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-healthfx-front-cycle/full_body-03.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "e53c7a36c53b7f1eb9ac59f7071b15e059e4e9cf4141ef7798e5c0943167b434",
+          "pixel_sha256": "698fa2b24923e6eb17d3e74089e56c1d2e116d9206e3411f80f24a3691d75b74",
+          "source_pts_seconds": 58.366667,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-healthfx-front-cycle/full_body-04.jpg",
+          "bundle_member": null
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "chest",
+        "actor": "Foreground demonstrator in black top and grey trousers."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: chest. Target actor: Foreground demonstrator in black top and grey trousers.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "squat",
+        "cue": "Keep your chest lifted as you squat.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 13,
+          "start": 54.52,
+          "end": 60.2,
+          "text": " with my bum as I come down, keeping my chest up. Knees are staying over top of my"
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/t_QsjDtqHN4/raw-asr.json",
+      "raw_transcript_sha256": "b548579fe0c6a01b5a67942f8c74dc0daed7831209b4487e1a9d5ece54865fc7",
+      "source_clock_window": [
+        55.2,
+        58.366667
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "back-healthfx-side-cycle:repaired-v1",
+      "unit_id": "back-healthfx-side-cycle",
+      "source_id": "t_QsjDtqHN4",
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "canonical_family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "official_role": "training_pool",
+      "local_role": "exposed_diagnostic",
+      "frames": [
+        {
+          "sha256": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f",
+          "pixel_sha256": "d02e40e34e867cf87c37dd4fc7d1eff87e098cec0ce70746463a9f56aad60fe7",
+          "source_pts_seconds": 64.6,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-healthfx-side-cycle/full_body-01.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "beef5b787eb5fd04b055c020a8247a59fca16e60e2b5a58f4a7c7df6e26086fd",
+          "pixel_sha256": "1cbbb5623869f2a651ad8c6c2d839e03d88e8117f4cf6bb477fb3c39c25d58af",
+          "source_pts_seconds": 65.666667,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-healthfx-side-cycle/full_body-02.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "0873ef581a18c0c796f04041553e7d0045c9c4a9e8d876ae5365df6fb619f39a",
+          "pixel_sha256": "1916b67f245b6a08fdf3e102ee47b0b3f6bad5a629513cb376009277da4e4c99",
+          "source_pts_seconds": 67.3,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-healthfx-side-cycle/full_body-03.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "4622dae894a60e5bea101aac2a178349a45ffe14315a0d81534ad3bd8a113dea",
+          "pixel_sha256": "030fc1d9fae077b6f4528e7a58816ee2ba660928988dde7abb693e79bbd52a3c",
+          "source_pts_seconds": 68.366667,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-healthfx-side-cycle/full_body-04.jpg",
+          "bundle_member": null
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "chest",
+        "actor": "Foreground demonstrator in black top and grey trousers."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: chest. Target actor: Foreground demonstrator in black top and grey trousers.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "squat",
+        "cue": "Keep your chest lifted as you squat.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 13,
+          "start": 54.52,
+          "end": 60.2,
+          "text": " with my bum as I come down, keeping my chest up. Knees are staying over top of my"
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/t_QsjDtqHN4/raw-asr.json",
+      "raw_transcript_sha256": "b548579fe0c6a01b5a67942f8c74dc0daed7831209b4487e1a9d5ece54865fc7",
+      "source_clock_window": [
+        64.6,
+        68.366667
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "back-athletic-side-cycle:repaired-v1",
+      "unit_id": "back-athletic-side-cycle",
+      "source_id": "WTaypN04omQ",
+      "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "canonical_family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+      "official_role": "training_pool",
+      "local_role": "exposed_diagnostic",
+      "frames": [
+        {
+          "sha256": "a7e300ea1f963e3eb5f1dd81222495fde68ef1037b9b8c650674d61ff58978f6",
+          "pixel_sha256": "98d98603326c52c65c90a5663cbe6812bf644cf46cf6e6ebf77f91cf4bcbba27",
+          "source_pts_seconds": 23.1,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-athletic-side-cycle/full_body-01.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "d46832e9b8171aa97ba55c6e3a74bb89a6089c3478f62ec878b4972ab693eaac",
+          "pixel_sha256": "4db68a9bd3d144873365fb4f0e08eac956151e62d2933a1884a5b3dcd8e1b2ef",
+          "source_pts_seconds": 23.766667,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-athletic-side-cycle/full_body-02.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "3aaa0d9fc4e7e67fb34cd4ef2bcc36b9d2f79b54c296e6343e3ea84cfc7b4cd5",
+          "pixel_sha256": "e1eead671021dab7830e6eb138e0777fce7baaf5311b3a20524aba4eb712d302",
+          "source_pts_seconds": 24.8,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-athletic-side-cycle/full_body-03.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "0f1e549ec3517e2d558a50d2770c557359a429af4aff920eb34162f68ab12134",
+          "pixel_sha256": "6b82fc192f6c2800dc132e661b879d05de85a0a57c24fc59f63c9496da36d18d",
+          "source_pts_seconds": 25.466667,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-athletic-side-cycle/full_body-04.jpg",
+          "bundle_member": null
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "back",
+        "actor": "Foreground demonstrator in grey top and dark trousers."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: back. Target actor: Foreground demonstrator in grey top and dark trousers.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "squat",
+        "cue": "Keep your back straight as you squat.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 21,
+          "start": 22.92,
+          "end": 25.0,
+          "text": "our back we're are nice flat back right"
+        },
+        {
+          "id": 23,
+          "start": 25.0,
+          "end": 28.119,
+          "text": "nice straight back if I go too low"
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/WTaypN04omQ/raw-asr.json",
+      "raw_transcript_sha256": "9230d467bf9c4c6d0faf45691f96d7d5b18d8dc2c1486153b3f636b6781fdc97",
+      "source_clock_window": [
+        23.1,
+        25.466667
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "back-scott-front-cycles:repaired-v1",
+      "unit_id": "back-scott-front-cycles",
+      "source_id": "jQr-Zo4m0os",
+      "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "canonical_family": "UCEtMRF1ywKMc4sf3EXYyDzw",
+      "official_role": "training_pool",
+      "local_role": "exposed_diagnostic",
+      "frames": [
+        {
+          "sha256": "2cfdae947d8a918eb3715ce1bb979a633fe262c0c9a03704b3f126206d9e01a7",
+          "pixel_sha256": "f7428ab5cdf264be34847d475b4a95fe3105c29f9a57a79fba43c84d50290101",
+          "source_pts_seconds": 46.3,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-scott-front-cycles/full_body-01.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "a3e9fd0f21d812011f3496ac8137d543cbe5d59024a58ff4759f97f6d6565a88",
+          "pixel_sha256": "10dbcdb92f74431a8bb49a622358cfa39dcd8fa6c583b3b7e71f8a9552823dd3",
+          "source_pts_seconds": 47.566667,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-scott-front-cycles/full_body-02.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "c423ef2507d81f88cf717db3d21ddd41b28851f5363400a0f4769d81f639a3d0",
+          "pixel_sha256": "ed9c1eb17c1150513df203b2eb64f33d406a94097227e0d399851fab25713e98",
+          "source_pts_seconds": 49.5,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-scott-front-cycles/full_body-03.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "9837fb070a2673d57e37eac9c5ea0279467e5d0be2706acb4b38753e33081c5a",
+          "pixel_sha256": "3322895f5416f63810cf261c71b437115f5050634e2b717f390bf7c57029ca93",
+          "source_pts_seconds": 50.766667,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "back-scott-front-cycles/full_body-04.jpg",
+          "bundle_member": null
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "chest",
+        "actor": "Foreground shirtless demonstrator in blue shorts."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: chest. Target actor: Foreground shirtless demonstrator in blue shorts.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "squat",
+        "cue": "Keep your chest lifted as you squat.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 35,
+          "start": 45.66,
+          "end": 46.86,
+          "text": "to make sure you're keeping your chest"
+        },
+        {
+          "id": 37,
+          "start": 46.86,
+          "end": 51.329,
+          "text": "up and your spine straight drop your"
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/jQr-Zo4m0os/raw-asr.json",
+      "raw_transcript_sha256": "283dc13511b7bc5c1a4bcf93b41bb06c71d569aec88f80b0a57320c03a73ceb5",
+      "source_clock_window": [
+        46.3,
+        50.766667
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "healthfx-standing-intro:repaired-v1",
+      "unit_id": "healthfx-standing-intro",
+      "source_id": "t_QsjDtqHN4",
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "canonical_family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "official_role": "training_pool",
+      "local_role": "exposed_diagnostic",
+      "frames": [
+        {
+          "sha256": "971d038db1d9e714a9c8089e0cc0af3f88f9bb168c541ea75f7ee6f2777c2047",
+          "pixel_sha256": "4ea01ebc49337460eede3866c4ef737ada1afb44f8c802576ffd0f66338647c6",
+          "source_pts_seconds": 0.1,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "healthfx-standing-intro/full_body-01.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "ebbcbe7d5a9a40f77059bac834990ebcea7e8063f524110c256a8e7bca4b1d94",
+          "pixel_sha256": "e20257fc9a3de1c38e0c5170860013bed6ba087934fbdb853915e842189d7e2b",
+          "source_pts_seconds": 1.733333,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "healthfx-standing-intro/full_body-02.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "2be604c0019570b818bd3cffae58fdbefeaff0ddb671baef7a40f1a72b270cd0",
+          "pixel_sha256": "cf4b125ef8d64daf6333887d38a59720ad566c60795554f34005bc5d28483cb5",
+          "source_pts_seconds": 3.333333,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "healthfx-standing-intro/full_body-03.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "3bbab91e26d16f0b45b46d99d814bc5917629ed69995f286134e0b17034ef6c4",
+          "pixel_sha256": "749e46d136eaf3f9748138ca3e3a8d457bdfe5e0f77e8b5abf163667f5b3aa0e",
+          "source_pts_seconds": 4.966667,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "healthfx-standing-intro/full_body-04.jpg",
+          "bundle_member": null
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "chest",
+        "actor": "Foreground demonstrator in black top and grey trousers."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: chest. Target actor: Foreground demonstrator in black top and grey trousers.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "standing",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 0,
+          "start": 0,
+          "end": 4.36,
+          "text": " This exercise is a two-legged body squat and squats are a really important"
+        },
+        {
+          "id": 1,
+          "start": 4.36,
+          "end": 8.64,
+          "text": " exercise. They're fundamental exercise to help build leg strength. They're"
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/t_QsjDtqHN4/raw-asr.json",
+      "raw_transcript_sha256": "b548579fe0c6a01b5a67942f8c74dc0daed7831209b4487e1a9d5ece54865fc7",
+      "source_clock_window": [
+        0.1,
+        4.966667
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "scott-incomplete-pelvis-outro:repaired-v1",
+      "unit_id": "scott-incomplete-pelvis-outro",
+      "source_id": "jQr-Zo4m0os",
+      "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "canonical_family": "UCEtMRF1ywKMc4sf3EXYyDzw",
+      "official_role": "training_pool",
+      "local_role": "exposed_diagnostic",
+      "frames": [
+        {
+          "sha256": "a5a4bd6eff51e4d3b6113992a7cf01cb37a96cd325a12e323fe2abf4cfa52d49",
+          "pixel_sha256": "b4425fc73672def9923f57440fdd33d4efe2b82d7b9aaf220f785cf6b7c84ad6",
+          "source_pts_seconds": 118.1,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "scott-incomplete-pelvis-outro/full_body-01.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "2f129f3271b389292f7f80c7356f93e50295cd386131fe2eb31a1d5beb3dde1f",
+          "pixel_sha256": "e8b7bd156ddba73f48f53f0fabe0e29d8f8afff7a2e7cadfddbeb0c8b96aac6b",
+          "source_pts_seconds": 119.2,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "scott-incomplete-pelvis-outro/full_body-02.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "6ca9a69a2cde64f128cfd5f096e370eded64d99476b16f9a4dfb6509e3c0934a",
+          "pixel_sha256": "94259dc974be1ff21387b3fcade8eb73daa519287ae59b96038c86c9c3ad7d37",
+          "source_pts_seconds": 120.266667,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "scott-incomplete-pelvis-outro/full_body-03.jpg",
+          "bundle_member": null
+        },
+        {
+          "sha256": "eacadd02b97fcead018b635080de0f96d8c54dbd19bc48270a4f5a92a563d42b",
+          "pixel_sha256": "9d4447f158a689062e49bfa3f0f75f60d508d550cac5e380e6370e5b581cc986",
+          "source_pts_seconds": 121.366667,
+          "view": "full_body",
+          "width": 384,
+          "height": 192,
+          "original_packet_path": "scott-incomplete-pelvis-outro/full_body-04.jpg",
+          "bundle_member": null
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "chest",
+        "actor": "Foreground shirtless demonstrator in blue shorts."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: chest. Target actor: Foreground shirtless demonstrator in blue shorts.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "insufficient_view",
+        "cue": null,
+        "correction": null,
+        "unknown": "No person is visible."
+      },
+      "instruction_evidence": [
+        {
+          "id": 71,
+          "start": 115.68,
+          "end": 118.24,
+          "text": "guys have it that's how you do an air"
+        },
+        {
+          "id": 73,
+          "start": 118.24,
+          "end": 120.82,
+          "text": "squat for more great tips exercises and"
+        },
+        {
+          "id": 75,
+          "start": 120.82,
+          "end": 122.74,
+          "text": "routines feel free to join us I'm Scott"
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/jQr-Zo4m0os/raw-asr.json",
+      "raw_transcript_sha256": "283dc13511b7bc5c1a4bcf93b41bb06c71d569aec88f80b0a57320c03a73ceb5",
+      "source_clock_window": [
+        118.1,
+        121.366667
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "foot-athletic-front-held:repaired-v1",
+      "unit_id": "foot-athletic-front-held",
+      "source_id": "WTaypN04omQ",
+      "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "canonical_family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+      "official_role": "training_pool",
+      "local_role": "exposed_diagnostic",
+      "frames": [
+        {
+          "sha256": "0a358d2de9373a86212d5fa96b191f2d19a00997ff3f221dc08f3187c5fbf33d",
+          "pixel_sha256": "a6305a7bf5856907d3532d70e152deb4d2f68f76ffbec275470f6b4c2093b266",
+          "source_pts_seconds": 10.0,
+          "view": "delivered_source_frame",
+          "width": 480,
+          "height": 854,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-athletic-front-held/frames/frame-01.jpg",
+          "bundle_member": "foot-athletic-front-held/frame-01.jpg"
+        },
+        {
+          "sha256": "06ca69d213cd65836aa2bfb78beab3d9e671f0ca26c6b4326b0a0453147ef1dc",
+          "pixel_sha256": "d6dc2a7c2a2563a0de9f4506fab623d4f1afbc7721c20bd0eb68523e4774b9be",
+          "source_pts_seconds": 10.299999999999999,
+          "view": "delivered_source_frame",
+          "width": 480,
+          "height": 854,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-athletic-front-held/frames/frame-02.jpg",
+          "bundle_member": "foot-athletic-front-held/frame-02.jpg"
+        },
+        {
+          "sha256": "0dc6f7a4f75617d1eaba626892f0fde0c0cfbdd109197ec640a5ddc45e009210",
+          "pixel_sha256": "aa99b3f773c72e611eae0b49803bb86734011da270f07dc0564e66a0e8b00a5a",
+          "source_pts_seconds": 10.6,
+          "view": "delivered_source_frame",
+          "width": 480,
+          "height": 854,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-athletic-front-held/frames/frame-03.jpg",
+          "bundle_member": "foot-athletic-front-held/frame-03.jpg"
+        },
+        {
+          "sha256": "7c9e92e8148fc71fca7b913f10dbd25558a2a469d1276d4010b11aed0f7e8b74",
+          "pixel_sha256": "b895fb711bbfbf74575c1f5afe414fdf6a1e1fcec2f82273d91db2488592704c",
+          "source_pts_seconds": 10.899999999999999,
+          "view": "delivered_source_frame",
+          "width": 480,
+          "height": 854,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-athletic-front-held/frames/frame-04.jpg",
+          "bundle_member": "foot-athletic-front-held/frame-04.jpg"
+        },
+        {
+          "sha256": "74c63c29f2cb23bc72f8eb88730ba75ea8a41cb35e3c782be7859c61e1a2f188",
+          "pixel_sha256": "adb7cad322706837d789c8adb2144f65dc48d972809a22e0a710d3a334fc3a84",
+          "source_pts_seconds": 11.167,
+          "view": "delivered_source_frame",
+          "width": 480,
+          "height": 854,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-athletic-front-held/frames/frame-05.jpg",
+          "bundle_member": "foot-athletic-front-held/frame-05.jpg"
+        },
+        {
+          "sha256": "02ff4e83fb153b53700d4ea39bbbae3eb8da96e25e5bdac629d413fae81d61c7",
+          "pixel_sha256": "3fb681450c5304afdff5d1e99cf36b3fe984901280796cd341f732c1bced059e",
+          "source_pts_seconds": 11.466999999999999,
+          "view": "delivered_source_frame",
+          "width": 480,
+          "height": 854,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-athletic-front-held/frames/frame-06.jpg",
+          "bundle_member": "foot-athletic-front-held/frame-06.jpg"
+        },
+        {
+          "sha256": "725085e5286e6a6a238a6f4f1b34926ada35e62dfedaf6eef24fcf15a187a73b",
+          "pixel_sha256": "0e7f782e6271366fd79e7d79851d460d21361b183762d6ec58379ad097f532be",
+          "source_pts_seconds": 11.767,
+          "view": "delivered_source_frame",
+          "width": 480,
+          "height": 854,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-athletic-front-held/frames/frame-07.jpg",
+          "bundle_member": "foot-athletic-front-held/frame-07.jpg"
+        },
+        {
+          "sha256": "8d4c8cc656f41c473f391163f2018621fd26b6366198a0322146606d990ec4a9",
+          "pixel_sha256": "194d0aa68a082f6b2d97f2c2ca2b85ac88a1192b8696678bd125c2b65c2a9190",
+          "source_pts_seconds": 12.067,
+          "view": "delivered_source_frame",
+          "width": 480,
+          "height": 854,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-athletic-front-held/frames/frame-08.jpg",
+          "bundle_member": "foot-athletic-front-held/frame-08.jpg"
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "toes",
+        "actor": "Foreground demonstrator in grey top and dark trousers."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: toes. Target actor: Foreground demonstrator in grey top and dark trousers.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "low_position",
+        "cue": "Point your toes slightly outward.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 3,
+          "start": 2.879,
+          "end": 4.279,
+          "text": "thing we want is our toes out a little"
+        },
+        {
+          "id": 5,
+          "start": 4.279,
+          "end": 6.64,
+          "text": "bit cuz our knees are going to track"
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/WTaypN04omQ/raw-asr.json",
+      "raw_transcript_sha256": "9230d467bf9c4c6d0faf45691f96d7d5b18d8dc2c1486153b3f636b6781fdc97",
+      "source_clock_window": [
+        10.0,
+        12.067
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    },
+    {
+      "id": "foot-scott-front-cycles:repaired-v1",
+      "unit_id": "foot-scott-front-cycles",
+      "source_id": "jQr-Zo4m0os",
+      "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "canonical_family": "UCEtMRF1ywKMc4sf3EXYyDzw",
+      "official_role": "training_pool",
+      "local_role": "exposed_diagnostic",
+      "frames": [
+        {
+          "sha256": "7d792b7a787a47a0b6e5ba165e7fb8f3bdd2d9d2fff3f2e6e960294aaddfac7b",
+          "pixel_sha256": "6acd9685d93dee32a0041dadd3012a893541372ab6f2ca2fac26d2cd58c69215",
+          "source_pts_seconds": 46.3,
+          "view": "delivered_source_frame",
+          "width": 344,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-01.jpg",
+          "bundle_member": "foot-scott-front-cycles/frame-01.jpg"
+        },
+        {
+          "sha256": "24a8bf318b6784cdd6b6cc85053ba9ad0a726c7aebf5f2a08d7e58226d330b31",
+          "pixel_sha256": "872eda6889dac8f858a90fa035e6fdf9a559c8fd86186503daa81b945599697a",
+          "source_pts_seconds": 46.933,
+          "view": "delivered_source_frame",
+          "width": 344,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-02.jpg",
+          "bundle_member": "foot-scott-front-cycles/frame-02.jpg"
+        },
+        {
+          "sha256": "000105aa6d206ca8175c34a169e281e8824d1bedb0928ed76460aca9aed216f9",
+          "pixel_sha256": "01ee667ea67cfc7fbdf86faa117fe742b5c64aa31c0e867cd59ee89274f0c2d3",
+          "source_pts_seconds": 47.567,
+          "view": "delivered_source_frame",
+          "width": 344,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-03.jpg",
+          "bundle_member": "foot-scott-front-cycles/frame-03.jpg"
+        },
+        {
+          "sha256": "bc714bfcfa1af8d493f36fb70d5977527dd8b1c8692eafa301bfcab8e881fc1f",
+          "pixel_sha256": "d81f8353b77bdd1804bb3b86533c1d5846c7ed0488bbde5cc866cce543706aa3",
+          "source_pts_seconds": 48.2,
+          "view": "delivered_source_frame",
+          "width": 344,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-04.jpg",
+          "bundle_member": "foot-scott-front-cycles/frame-04.jpg"
+        },
+        {
+          "sha256": "f0ad9ab4f2bbc4e79c587dd1090129739d3f79b73d8f5a626ac5e9108bd3d46c",
+          "pixel_sha256": "b3fffcd65cf5898efbf46adb4ad06f338e2d5ab521c650a24d369562c96acd1c",
+          "source_pts_seconds": 48.867,
+          "view": "delivered_source_frame",
+          "width": 344,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-05.jpg",
+          "bundle_member": "foot-scott-front-cycles/frame-05.jpg"
+        },
+        {
+          "sha256": "550b82c70cd943b9ca745fe6e7dfcf31e6775288bc158def9765f1e43e403d87",
+          "pixel_sha256": "bddf4f79fe45689b1338237b2eed73ad3fb8536656dca38a779165bb6e55c9f5",
+          "source_pts_seconds": 49.5,
+          "view": "delivered_source_frame",
+          "width": 344,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-06.jpg",
+          "bundle_member": "foot-scott-front-cycles/frame-06.jpg"
+        },
+        {
+          "sha256": "90d47029d758ff20e829fd9f864f62ee8b29951ca964f091f86c8c0e6c647f09",
+          "pixel_sha256": "843730e3ca8f746cfe64b2ea69ca84aec4b1cfa48acaa86014f8c63aaf443d43",
+          "source_pts_seconds": 50.133,
+          "view": "delivered_source_frame",
+          "width": 344,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-07.jpg",
+          "bundle_member": "foot-scott-front-cycles/frame-07.jpg"
+        },
+        {
+          "sha256": "83fad7a3cd777ca283ff4301127f8951051b854af546b76f324e82defa57f8ad",
+          "pixel_sha256": "98ae66033c755932198d576b3790d0f62da92e1ad923265c7194bed82229aaed",
+          "source_pts_seconds": 50.767,
+          "view": "delivered_source_frame",
+          "width": 344,
+          "height": 360,
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-08.jpg",
+          "bundle_member": "foot-scott-front-cycles/frame-08.jpg"
+        }
+      ],
+      "request": {
+        "exercise": "standard bodyweight squat",
+        "mode": "active_set",
+        "focus": "stance",
+        "actor": "Foreground shirtless demonstrator in blue shorts."
+      },
+      "input_prompt": "Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: stance. Target actor: Foreground shirtless demonstrator in blue shorts.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.",
+      "target": {
+        "activity": "squat",
+        "cue": "Keep your feet shoulder-width apart.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "instruction_evidence": [
+        {
+          "id": 31,
+          "start": 42.0,
+          "end": 43.41,
+          "text": "exercise standing with your feet"
+        },
+        {
+          "id": 33,
+          "start": 43.41,
+          "end": 45.66,
+          "text": "shoulder width apart and you also want"
+        }
+      ],
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/jQr-Zo4m0os/raw-asr.json",
+      "raw_transcript_sha256": "283dc13511b7bc5c1a4bcf93b41bb06c71d569aec88f80b0a57320c03a73ceb5",
+      "source_clock_window": [
+        46.3,
+        50.767
+      ],
+      "shot_groups": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "continuous_tempo_truth": false,
+      "necessary_correction_truth": false,
+      "repair": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "student_input_excludes_source_evidence": true,
+      "processor_verified": false,
+      "training_ready": false
+    }
+  ],
+  "replay": [
+    {
+      "id": "AjS8ibRzTiU-0-4",
+      "source_id": "AjS8ibRzTiU",
+      "canonical_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "canonical_source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "legacy_derivative_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "source_window_seconds": [
+        0,
+        4
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/AjS8ibRzTiU-0-4.mp4",
+      "input_cache_sha256": "070834e76db2c574b66b503d53b5e880a7010a251ce0b764b1d7eb296902c627",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "standing",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "AjS8ibRzTiU-14-18",
+      "source_id": "AjS8ibRzTiU",
+      "canonical_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "canonical_source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "legacy_derivative_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "source_window_seconds": [
+        14,
+        18
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/AjS8ibRzTiU-14-18.mp4",
+      "input_cache_sha256": "09d2ea174087a846fccf7101e1b2b1559258bc8349d0bc4a47b7ab07cd51b657",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "standing",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "AjS8ibRzTiU-30-34",
+      "source_id": "AjS8ibRzTiU",
+      "canonical_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "canonical_source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "legacy_derivative_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "source_window_seconds": [
+        30,
+        34
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/AjS8ibRzTiU-30-34.mp4",
+      "input_cache_sha256": "3d7d8eae0988d60d3a280e97370a265684ade63492bcb18f74bc66ae6289a1a9",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": "Bend at the hips and knees as you lower.",
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "AjS8ibRzTiU-58-62",
+      "source_id": "AjS8ibRzTiU",
+      "canonical_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "canonical_source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "legacy_derivative_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "source_window_seconds": [
+        58,
+        62
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/AjS8ibRzTiU-58-62.mp4",
+      "input_cache_sha256": "e2e6790ab1a21feaffee602fadf808b404ac43066def6c14149e44adc80f0ce3",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "transition",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "AjS8ibRzTiU-62-66",
+      "source_id": "AjS8ibRzTiU",
+      "canonical_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "canonical_source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "legacy_derivative_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "source_window_seconds": [
+        62,
+        66
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/AjS8ibRzTiU-62-66.mp4",
+      "input_cache_sha256": "d23704a1edf2e975038bdab292d27dbba5a0aaddbbfcdf7e6a9d6ec16b041a44",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Move the hips back and bend the knees into the squat.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": "Move the hips back and bend the knees into the squat.",
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "mqYI2gZwHdg-3-7",
+      "source_id": "mqYI2gZwHdg",
+      "canonical_family": "UCC21yx8sI8vV2lcgsKJs51g",
+      "canonical_source_sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "legacy_derivative_sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "source_window_seconds": [
+        3,
+        7
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/mqYI2gZwHdg-3-7.mp4",
+      "input_cache_sha256": "111e844fb6718520c4979cdd9973c8846bd46cf2f8d4ea9db665a38f9e9772ac",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: bodyweight squat finisher. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "standing",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "mqYI2gZwHdg-20-24",
+      "source_id": "mqYI2gZwHdg",
+      "canonical_family": "UCC21yx8sI8vV2lcgsKJs51g",
+      "canonical_source_sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "legacy_derivative_sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "source_window_seconds": [
+        20,
+        24
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/mqYI2gZwHdg-20-24.mp4",
+      "input_cache_sha256": "797aaaacd92578194e1c42520c03ebbff1c6d818760ee7c79ea7881343acc234",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: bodyweight squat finisher. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "transition",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "mqYI2gZwHdg-24-28",
+      "source_id": "mqYI2gZwHdg",
+      "canonical_family": "UCC21yx8sI8vV2lcgsKJs51g",
+      "canonical_source_sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "legacy_derivative_sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "source_window_seconds": [
+        24,
+        28
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/mqYI2gZwHdg-24-28.mp4",
+      "input_cache_sha256": "737a3cb541a0186771274b5c7b3ddf61c03c687a8e3033f20c5f45a9e9ebf19d",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: bodyweight squat finisher. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Sit back into the squat.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": "Sit back into the squat.",
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "mqYI2gZwHdg-55-59",
+      "source_id": "mqYI2gZwHdg",
+      "canonical_family": "UCC21yx8sI8vV2lcgsKJs51g",
+      "canonical_source_sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "legacy_derivative_sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "source_window_seconds": [
+        55,
+        59
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/mqYI2gZwHdg-55-59.mp4",
+      "input_cache_sha256": "6cf51030bd695133b9b205d67480aabbdd6ac7f1fbccc36377c8a8ca5af33f53",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: bodyweight squat finisher. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "standing",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "551837-2-6",
+      "source_id": "551837",
+      "canonical_family": "USMC_FFI_2017_Holfinger",
+      "canonical_source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "legacy_derivative_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "source_window_seconds": [
+        2,
+        6
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/551837-2-6.mp4",
+      "input_cache_sha256": "deb6bce5992bcf0c84a874f772ee1c11578ec6b0ee340662aa8e85354fed7a61",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: squat warm-up. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "standing",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "551837-12-16",
+      "source_id": "551837",
+      "canonical_family": "USMC_FFI_2017_Holfinger",
+      "canonical_source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "legacy_derivative_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "source_window_seconds": [
+        12,
+        16
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/551837-12-16.mp4",
+      "input_cache_sha256": "3ae64f16883797aba9d0ee958f3bdd37ce5be32dfc8b6b6a6faa730e3503e3ff",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: squat warm-up. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Lower the hips into the squat.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": "Lower the hips into the squat.",
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "_cejdPlc4qw-0-4",
+      "source_id": "_cejdPlc4qw",
+      "canonical_family": "UCALHtFFTBZZzei2ODpGnJ5w",
+      "canonical_source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "legacy_derivative_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "source_window_seconds": [
+        0,
+        4
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/_cejdPlc4qw-0-4.mp4",
+      "input_cache_sha256": "ff1b2dbaeebd989a7cf679d8e145b6c0bd3ed6ca9041d35b7489ee0e78179c16",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Lower the hips into the squat.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": "Lower the hips into the squat.",
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "_cejdPlc4qw-10-14",
+      "source_id": "_cejdPlc4qw",
+      "canonical_family": "UCALHtFFTBZZzei2ODpGnJ5w",
+      "canonical_source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "legacy_derivative_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "source_window_seconds": [
+        10,
+        14
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/_cejdPlc4qw-10-14.mp4",
+      "input_cache_sha256": "52a6cd18d4fe3273c01fee36a84b98742cc14668c37912e633b4a46f0327354f",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "transition",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "_cejdPlc4qw-18-22",
+      "source_id": "_cejdPlc4qw",
+      "canonical_family": "UCALHtFFTBZZzei2ODpGnJ5w",
+      "canonical_source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "legacy_derivative_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "source_window_seconds": [
+        18,
+        22
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/_cejdPlc4qw-18-22.mp4",
+      "input_cache_sha256": "84344cbfd9b73da37ec4ed434e362ca28b9ac8bc3d9e46b87c5f734cafc4b0ca",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Lower the hips into the squat.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": "Lower the hips into the squat.",
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "_cejdPlc4qw-34-38",
+      "source_id": "_cejdPlc4qw",
+      "canonical_family": "UCALHtFFTBZZzei2ODpGnJ5w",
+      "canonical_source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "legacy_derivative_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "source_window_seconds": [
+        34,
+        38
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/_cejdPlc4qw-34-38.mp4",
+      "input_cache_sha256": "5f92dc8b3956650802af1ed1630d7aed73bce42955bb9919914b34ffad92400c",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Lower the hips into the squat.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": "Lower the hips into the squat.",
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "B5qiRNa2BBM-0-4",
+      "source_id": "B5qiRNa2BBM",
+      "canonical_family": "UCcf215MCeKPhNEzVlIjjp-w",
+      "canonical_source_sha256": "5e17f606d7519d3c9c2f971d05a1a006685f3e09d962be14dbc7ae89ab839b1a",
+      "legacy_derivative_sha256": "5e17f606d7519d3c9c2f971d05a1a006685f3e09d962be14dbc7ae89ab839b1a",
+      "source_window_seconds": [
+        0,
+        4
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/B5qiRNa2BBM-0-4.mp4",
+      "input_cache_sha256": "515552c2edec72f0e73205145866b28e603822ba04b5e42df4ab9daf0785251d",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": "Bend at the hips and knees as you lower.",
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "B5qiRNa2BBM-3.5-7.5",
+      "source_id": "B5qiRNa2BBM",
+      "canonical_family": "UCcf215MCeKPhNEzVlIjjp-w",
+      "canonical_source_sha256": "5e17f606d7519d3c9c2f971d05a1a006685f3e09d962be14dbc7ae89ab839b1a",
+      "legacy_derivative_sha256": "5e17f606d7519d3c9c2f971d05a1a006685f3e09d962be14dbc7ae89ab839b1a",
+      "source_window_seconds": [
+        3.5,
+        7.5
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/B5qiRNa2BBM-3.5-7.5.mp4",
+      "input_cache_sha256": "ef838bcfa9d7462e5d828bcf1f70e5efdb06accaf8321a27d402c2373c2df40b",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": "Bend at the hips and knees as you lower.",
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "3R2OsX6JMAs-0-4",
+      "source_id": "3R2OsX6JMAs",
+      "canonical_family": "UCY-yLExd-G6XW7oM8cVhzIw",
+      "canonical_source_sha256": "9cba4aca89f14436d67184f1d8e022e41bd0b19fed1bc62dae1a9c99859a3238",
+      "legacy_derivative_sha256": "9cba4aca89f14436d67184f1d8e022e41bd0b19fed1bc62dae1a9c99859a3238",
+      "source_window_seconds": [
+        0,
+        4
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/3R2OsX6JMAs-0-4.mp4",
+      "input_cache_sha256": "17810d2e7b4e2a2f011ee6add8e96bd88cb8965475debebeef340c87da876a77",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": "Bend at the hips and knees as you lower.",
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "3R2OsX6JMAs-4-8",
+      "source_id": "3R2OsX6JMAs",
+      "canonical_family": "UCY-yLExd-G6XW7oM8cVhzIw",
+      "canonical_source_sha256": "9cba4aca89f14436d67184f1d8e022e41bd0b19fed1bc62dae1a9c99859a3238",
+      "legacy_derivative_sha256": "9cba4aca89f14436d67184f1d8e022e41bd0b19fed1bc62dae1a9c99859a3238",
+      "source_window_seconds": [
+        4,
+        8
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/3R2OsX6JMAs-4-8.mp4",
+      "input_cache_sha256": "394861229559cb3fae2308d675d90190a821e257f1d491664c716acdec6b43b2",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": "Bend at the hips and knees as you lower.",
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "9Jg8CGu0VHE-0-4",
+      "source_id": "9Jg8CGu0VHE",
+      "canonical_family": "UCen0PcgSmq0VRUpnFmKDFNw",
+      "canonical_source_sha256": "a54c7f4887980e3546b536e0840615e289b757d2d9206b578f9d593dfc9c35fe",
+      "legacy_derivative_sha256": "a54c7f4887980e3546b536e0840615e289b757d2d9206b578f9d593dfc9c35fe",
+      "source_window_seconds": [
+        0,
+        4
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/9Jg8CGu0VHE-0-4.mp4",
+      "input_cache_sha256": "5588fd3ff24b935d126d967c35a6598a7db1ea32c5a2815c51f18e1d21652dc4",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": "Bend at the hips and knees as you lower.",
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "9Jg8CGu0VHE-4-8",
+      "source_id": "9Jg8CGu0VHE",
+      "canonical_family": "UCen0PcgSmq0VRUpnFmKDFNw",
+      "canonical_source_sha256": "a54c7f4887980e3546b536e0840615e289b757d2d9206b578f9d593dfc9c35fe",
+      "legacy_derivative_sha256": "a54c7f4887980e3546b536e0840615e289b757d2d9206b578f9d593dfc9c35fe",
+      "source_window_seconds": [
+        4,
+        8
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/9Jg8CGu0VHE-4-8.mp4",
+      "input_cache_sha256": "b0fd9d8f6626fa822c55fbd8bcadcac9654be736e07e56c92958219938e37551",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": "Bend at the hips and knees as you lower.",
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "aznbQpkS2Wc-0-4",
+      "source_id": "aznbQpkS2Wc",
+      "canonical_family": "UCmUcStXNJDGeEtGh3H5_L9g",
+      "canonical_source_sha256": "61f119561aeb668fe2bdaccaf50edaf2e9c6e28dd483e535f20a3d6e75964ff9",
+      "legacy_derivative_sha256": "61f119561aeb668fe2bdaccaf50edaf2e9c6e28dd483e535f20a3d6e75964ff9",
+      "source_window_seconds": [
+        0,
+        4
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/aznbQpkS2Wc-0-4.mp4",
+      "input_cache_sha256": "c1229e0c8d09d54f7cc33f80850989f952f4e2b8a08359210864a7997032cbdf",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "standing",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "aznbQpkS2Wc-1-5",
+      "source_id": "aznbQpkS2Wc",
+      "canonical_family": "UCmUcStXNJDGeEtGh3H5_L9g",
+      "canonical_source_sha256": "61f119561aeb668fe2bdaccaf50edaf2e9c6e28dd483e535f20a3d6e75964ff9",
+      "legacy_derivative_sha256": "61f119561aeb668fe2bdaccaf50edaf2e9c6e28dd483e535f20a3d6e75964ff9",
+      "source_window_seconds": [
+        1,
+        5
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/aznbQpkS2Wc-1-5.mp4",
+      "input_cache_sha256": "af3ef99889b2399a87df91aeea2f9b2656791ed76da143e4234a70d6778ef9fc",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "transition",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "aznbQpkS2Wc-5-9",
+      "source_id": "aznbQpkS2Wc",
+      "canonical_family": "UCmUcStXNJDGeEtGh3H5_L9g",
+      "canonical_source_sha256": "61f119561aeb668fe2bdaccaf50edaf2e9c6e28dd483e535f20a3d6e75964ff9",
+      "legacy_derivative_sha256": "61f119561aeb668fe2bdaccaf50edaf2e9c6e28dd483e535f20a3d6e75964ff9",
+      "source_window_seconds": [
+        5,
+        9
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/aznbQpkS2Wc-5-9.mp4",
+      "input_cache_sha256": "69efa8bf9682fbb61f695edc25669fb7fae9211908ac32ef1e80d4aeabe88b54",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "en",
+      "original_cue": "Bend at the hips and knees as you lower.",
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "YvTlg_gW4B4-11-15",
+      "source_id": "YvTlg_gW4B4",
+      "canonical_family": "UCo4SAkSR7dpKUBmI4_HdGWg",
+      "canonical_source_sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "legacy_derivative_sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "source_window_seconds": [
+        11,
+        15
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/YvTlg_gW4B4-11-15.mp4",
+      "input_cache_sha256": "bbb777c31ce43b3e333e7823ee643b5f79d732714f42f0ab86b321164e4ef96c",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "standing",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "es",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "YvTlg_gW4B4-20-24",
+      "source_id": "YvTlg_gW4B4",
+      "canonical_family": "UCo4SAkSR7dpKUBmI4_HdGWg",
+      "canonical_source_sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "legacy_derivative_sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "source_window_seconds": [
+        20,
+        24
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/YvTlg_gW4B4-20-24.mp4",
+      "input_cache_sha256": "04894a86c1c290b826a51bad30555ef698ffec627cedc9d65d1c62dc13a249fa",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "standing",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "es",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "YvTlg_gW4B4-75-79",
+      "source_id": "YvTlg_gW4B4",
+      "canonical_family": "UCo4SAkSR7dpKUBmI4_HdGWg",
+      "canonical_source_sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "legacy_derivative_sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "source_window_seconds": [
+        75,
+        79
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/YvTlg_gW4B4-75-79.mp4",
+      "input_cache_sha256": "82908e5098f9e11df2edb61f0a2cbc962d2e672980f4578a556926a08dbe2669",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "insufficient_view",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "es",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "YvTlg_gW4B4-140-144",
+      "source_id": "YvTlg_gW4B4",
+      "canonical_family": "UCo4SAkSR7dpKUBmI4_HdGWg",
+      "canonical_source_sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "legacy_derivative_sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "source_window_seconds": [
+        140,
+        144
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/YvTlg_gW4B4-140-144.mp4",
+      "input_cache_sha256": "1eea22b860e279282f57db61bcd849c9a090dc0d73417aa101c49f038089aef2",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "hold",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "es",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "AO99m52vrTM-10-14",
+      "source_id": "AO99m52vrTM",
+      "canonical_family": "UCztZqjnY6Lr_vJZENqJmLfQ",
+      "canonical_source_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "legacy_derivative_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "source_window_seconds": [
+        10,
+        14
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/AO99m52vrTM-10-14.mp4",
+      "input_cache_sha256": "ace3e7345665c1a6aa3992aca5e4e3282bd9ad4e60b772797ff6e0b7529ecc66",
+      "input_prompt": "Inspect only these ordered video frames. foreground demonstrator;mirrorreflectionisnotindependentperson/repetition Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "standing",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "es",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "AO99m52vrTM-20-24",
+      "source_id": "AO99m52vrTM",
+      "canonical_family": "UCztZqjnY6Lr_vJZENqJmLfQ",
+      "canonical_source_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "legacy_derivative_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "source_window_seconds": [
+        20,
+        24
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/AO99m52vrTM-20-24.mp4",
+      "input_cache_sha256": "79d598c8b59e17ddffc0dcbec17873a3d7c899a24dd41f7ef9efb73f31d0378e",
+      "input_prompt": "Inspect only these ordered video frames. foreground demonstrator;mirrorreflectionisnotindependentperson/repetition Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "standing",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "es",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "AO99m52vrTM-27-31",
+      "source_id": "AO99m52vrTM",
+      "canonical_family": "UCztZqjnY6Lr_vJZENqJmLfQ",
+      "canonical_source_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "legacy_derivative_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "source_window_seconds": [
+        27,
+        31
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/AO99m52vrTM-27-31.mp4",
+      "input_cache_sha256": "315d036fafd1546292ddb54a1e5ce1d8eac50304571606b257bd53686e034f28",
+      "input_prompt": "Inspect only these ordered video frames. foreground demonstrator;mirrorreflectionisnotindependentperson/repetition Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Bend your legs and move your hips back.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "es",
+      "original_cue": "Flexiona las piernas y lleva la cadera hacia atrás.",
+      "translation_applied": true,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "AO99m52vrTM-36-40",
+      "source_id": "AO99m52vrTM",
+      "canonical_family": "UCztZqjnY6Lr_vJZENqJmLfQ",
+      "canonical_source_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "legacy_derivative_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "source_window_seconds": [
+        36,
+        40
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/AO99m52vrTM-36-40.mp4",
+      "input_cache_sha256": "5748ca9e64d1626f35c87d83461a48dc25bde60ef3947100934be42df8e066f0",
+      "input_prompt": "Inspect only these ordered video frames. foreground demonstrator;mirrorreflectionisnotindependentperson/repetition Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Lower by bending your legs, then rise by straightening them.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "es",
+      "original_cue": "Baja flexionando las piernas y vuelve a subir extendiéndolas.",
+      "translation_applied": true,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "AO99m52vrTM-48-52",
+      "source_id": "AO99m52vrTM",
+      "canonical_family": "UCztZqjnY6Lr_vJZENqJmLfQ",
+      "canonical_source_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "legacy_derivative_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "source_window_seconds": [
+        48,
+        52
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/AO99m52vrTM-48-52.mp4",
+      "input_cache_sha256": "635a86ef93efb42460cc085905c0ba2e8fc869ba55f8b02c3f44d9716dec4581",
+      "input_prompt": "Inspect only these ordered video frames. foreground demonstrator;mirrorreflectionisnotindependentperson/repetition Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Bend your legs and move your hips back.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "es",
+      "original_cue": "Flexiona las piernas y lleva la cadera hacia atrás.",
+      "translation_applied": true,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "FoQzGbnn9Cg-0-4",
+      "source_id": "FoQzGbnn9Cg",
+      "canonical_family": "UCu_cu1jydm-RMCpOhmzmEDw",
+      "canonical_source_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "legacy_derivative_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "source_window_seconds": [
+        0,
+        4
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/FoQzGbnn9Cg-0-4.mp4",
+      "input_cache_sha256": "5ec24fd59e78f72aba2b3d92c19bb22ce3a573c3b90ff5f896998b2ff2289e3c",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: squat-hold teaching demonstration. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "insufficient_view",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "es",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "FoQzGbnn9Cg-118-122",
+      "source_id": "FoQzGbnn9Cg",
+      "canonical_family": "UCu_cu1jydm-RMCpOhmzmEDw",
+      "canonical_source_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "legacy_derivative_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "source_window_seconds": [
+        118,
+        122
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/FoQzGbnn9Cg-118-122.mp4",
+      "input_cache_sha256": "fcac90ba53e6c0870f188780ad7e4b713983cd3e3b4688fa0d9ac4bec26dccd1",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: squat-hold teaching demonstration. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "transition",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "es",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "FoQzGbnn9Cg-122-126",
+      "source_id": "FoQzGbnn9Cg",
+      "canonical_family": "UCu_cu1jydm-RMCpOhmzmEDw",
+      "canonical_source_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "legacy_derivative_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "source_window_seconds": [
+        122,
+        126
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/FoQzGbnn9Cg-122-126.mp4",
+      "input_cache_sha256": "8720ec19b845fe54c0d5407918c7cd51a8d3ccba59358b83799e2374fc653295",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: squat-hold teaching demonstration. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "squat",
+        "cue": "Bend your legs and move your hips back.",
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "es",
+      "original_cue": "Flexiona las piernas y lleva la cadera hacia atrás.",
+      "translation_applied": true,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "FoQzGbnn9Cg-153-157",
+      "source_id": "FoQzGbnn9Cg",
+      "canonical_family": "UCu_cu1jydm-RMCpOhmzmEDw",
+      "canonical_source_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "legacy_derivative_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "source_window_seconds": [
+        153,
+        157
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/FoQzGbnn9Cg-153-157.mp4",
+      "input_cache_sha256": "700f33fe237a718da6f06f29398980227cf1c4a8c43843597cccdab164d33cb8",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: squat-hold teaching demonstration. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "hold",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "es",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    },
+    {
+      "id": "FoQzGbnn9Cg-216-220",
+      "source_id": "FoQzGbnn9Cg",
+      "canonical_family": "UCu_cu1jydm-RMCpOhmzmEDw",
+      "canonical_source_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "legacy_derivative_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "source_window_seconds": [
+        216,
+        220
+      ],
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/FoQzGbnn9Cg-216-220.mp4",
+      "input_cache_sha256": "2dfb1d28642f6710508f00203bd9bdaca513887072c37be45b2a193df2675ddb",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: squat-hold teaching demonstration. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "target": {
+        "activity": "transition",
+        "cue": null,
+        "correction": null,
+        "unknown": "Necessary correction is not established."
+      },
+      "original_target_language": "es",
+      "original_cue": null,
+      "translation_applied": false,
+      "task": "coach",
+      "target_language": "en"
+    }
+  ],
+  "protected_monitoring": [
+    {
+      "id": "zawXRtyOTuA-2-6",
+      "source_id": "zawXRtyOTuA",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: deliberately paused bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/zawXRtyOTuA-2-6.mp4",
+      "input_cache_sha256": "ba51e4c833ba906d317e82cad90a019ce6064c585be0d5a161df2011750efb0b",
+      "expected_activity": "squat",
+      "optimizer_eligible": false
+    },
+    {
+      "id": "zawXRtyOTuA-12-16",
+      "source_id": "zawXRtyOTuA",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: deliberately paused bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/zawXRtyOTuA-12-16.mp4",
+      "input_cache_sha256": "c6142a6704abf2a4eaa8c54a540417b4e87eeab7addb0a9cf0c2840c0d0d9cce",
+      "expected_activity": "squat",
+      "optimizer_eligible": false
+    },
+    {
+      "id": "MtCmspiA6Pc-2-6",
+      "source_id": "MtCmspiA6Pc",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/MtCmspiA6Pc-2-6.mp4",
+      "input_cache_sha256": "21637afe1854b9095485248791cb57f635818b06da0e49aa27d56ffe7894399c",
+      "expected_activity": "squat",
+      "optimizer_eligible": false
+    },
+    {
+      "id": "MtCmspiA6Pc-8-12",
+      "source_id": "MtCmspiA6Pc",
+      "input_prompt": "Inspect only these ordered video frames. Focus on the foreground demonstrator, not a mirror reflection. Selected task: standard bodyweight squat. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/MtCmspiA6Pc-8-12.mp4",
+      "input_cache_sha256": "19f333528edde25804894aa8f17f35f394984496f067aab6a9740fcb2e9cc5e3",
+      "expected_activity": "insufficient_view",
+      "optimizer_eligible": false
+    },
+    {
+      "id": "xsjkOnpLuFg-3-7",
+      "source_id": "xsjkOnpLuFg",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: bodyweight movement assessment; no form-changing coaching requested. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/xsjkOnpLuFg-3-7.mp4",
+      "input_cache_sha256": "51e6948d99ec3d4a341ed62a5d395b98d8c68f52a04682b972b238691f6e5e47",
+      "expected_activity": "standing",
+      "optimizer_eligible": false
+    },
+    {
+      "id": "xsjkOnpLuFg-20-24",
+      "source_id": "xsjkOnpLuFg",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: bodyweight movement assessment; no form-changing coaching requested. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/xsjkOnpLuFg-20-24.mp4",
+      "input_cache_sha256": "a82d3efc23f5bd9057c3656fb9dec95dda3015f09a8b3106ff6f8df979256f26",
+      "expected_activity": "standing",
+      "optimizer_eligible": false
+    },
+    {
+      "id": "xsjkOnpLuFg-28-32",
+      "source_id": "xsjkOnpLuFg",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: bodyweight movement assessment; no form-changing coaching requested. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/xsjkOnpLuFg-28-32.mp4",
+      "input_cache_sha256": "33591abd8eee602af751b61b5190e04c3a42eee01ddfa01b4ac179482ff30fc4",
+      "expected_activity": "squat",
+      "optimizer_eligible": false
+    },
+    {
+      "id": "xsjkOnpLuFg-32-36",
+      "source_id": "xsjkOnpLuFg",
+      "input_prompt": "Inspect only these ordered video frames. source demonstrator Selected task: bodyweight movement assessment; no form-changing coaching requested. Return ONLY one JSON object with keys activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. cue is a brief general teaching instruction or null; it is not a claim of a necessary correction. correction must be null unless an actual necessary correction is established; these views alone do not establish foot pressure,3D rotation,spinal curvature or injury risk. Give one supported general instruction only when squat movement is visible and appropriate to the selected task; otherwise cue=null. Write cue and unknown in English.",
+      "input_cache_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/input-cache/xsjkOnpLuFg-32-36.mp4",
+      "input_cache_sha256": "6647f0cb62df6f4dd4e7fc63d51525b2d850a2047ba6efcbf4efe63e91636708",
+      "expected_activity": "transition",
+      "optimizer_eligible": false
+    }
+  ],
+  "preserve_exact_six": [
+    "zawXRtyOTuA-2-6",
+    "zawXRtyOTuA-12-16",
+    "MtCmspiA6Pc-2-6",
+    "xsjkOnpLuFg-3-7",
+    "xsjkOnpLuFg-20-24",
+    "xsjkOnpLuFg-28-32"
+  ],
+  "preserve_standing_silence": [
+    "xsjkOnpLuFg-3-7",
+    "xsjkOnpLuFg-20-24"
+  ]
+}

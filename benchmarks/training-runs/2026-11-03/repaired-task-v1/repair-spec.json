@@ -1,0 +1,420 @@
+{
+  "version": "repair-spec-v1",
+  "repairs": [
+    {
+      "unit_id": "back-only-emily-bottom-hold-trunk",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mode": "active_set",
+      "focus": "chest",
+      "actor": "Foreground demonstrator in green top.",
+      "activity": "low_position",
+      "cue": "Keep your chest lifted while you stay low.",
+      "accepted_cues": [
+        "Keep your chest lifted while you stay low.",
+        "Keep your torso upright while you stay low."
+      ],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Maintain an upright/lifted torso in the visible low squat; no exact torso angle or hold duration.",
+      "change": "Restore directional source meaning; replace physical-duration hold inference with observable low_position; retain four distinct full-body instants.",
+      "role": "fit"
+    },
+    {
+      "unit_id": "runna-toe-direction",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "mode": "setup",
+      "focus": "toes",
+      "actor": "Left demonstrator in black striped-sleeve top on the platform; exclude the instructor on the right.",
+      "activity": "standing",
+      "cue": "Point your toes slightly outward.",
+      "accepted_cues": [
+        "Point your toes slightly outward.",
+        "Angle your toes slightly outward."
+      ],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Slight outward toe orientation for the selected left demonstrator in setup.",
+      "change": "Bind recipient explicitly; distinguish demonstrator from narrating instructor; no observed toe fault.",
+      "role": "fit"
+    },
+    {
+      "unit_id": "runna-heels-grounded",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "mode": "active_set",
+      "focus": "heels",
+      "actor": "Left demonstrator in black striped-sleeve top on the platform; exclude the instructor on the right.",
+      "activity": "squat",
+      "cue": "Keep your heels on the floor at the bottom.",
+      "accepted_cues": [
+        "Keep your heels on the floor at the bottom.",
+        "Keep your heels down at the bottom of the squat."
+      ],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Maintain visible heel-floor contact at the bottom, without diagnosing lift or pressure.",
+      "change": "Bind same left actor and bottom-phase instruction; retain source timing and affirmative maintenance status.",
+      "role": "fit"
+    },
+    {
+      "unit_id": "ucla-chest-maintenance",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mode": "active_set",
+      "focus": "chest",
+      "actor": "Foreground demonstrator in white UCLA shirt and dark shorts.",
+      "activity": "squat",
+      "cue": "Keep your chest lifted as you squat.",
+      "accepted_cues": [
+        "Keep your chest lifted as you squat.",
+        "Keep your chest tall as you squat.",
+        "Keep your chest up as you squat."
+      ],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Chest lifted during the selected front-view squat demonstration.",
+      "change": "Use only first four reviewed front-view frames; exclude later side-view edit from this example. No continuous-tempo truth.",
+      "role": "fit"
+    },
+    {
+      "unit_id": "washington-stance-chest",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "mode": "setup",
+      "focus": "stance",
+      "actor": "Foreground demonstrator in grey top and red trousers.",
+      "activity": "standing",
+      "cue": "Place your feet under your shoulders.",
+      "accepted_cues": [
+        "Place your feet under your shoulders.",
+        "Position your feet underneath your shoulders."
+      ],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Feet positioned underneath shoulders for this source-specific setup.",
+      "change": "Keep stance as the sole teaching focus; remove combined chest clause. Same interval as historical chest example is not a second recording.",
+      "role": "fit"
+    },
+    {
+      "unit_id": "washington-knee-direction",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mode": "active_set",
+      "focus": "knees",
+      "actor": "Foreground demonstrator in grey top and red trousers.",
+      "activity": "squat",
+      "cue": "Direct your knees outward as you squat.",
+      "accepted_cues": [
+        "Direct your knees outward as you squat.",
+        "Keep your knees pointing outward as you squat."
+      ],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Outward knee direction in the selected front-view demonstration; no joint angle, force or collapse diagnosis.",
+      "change": "Use only first four reviewed front-view frames; exclude side-view portion; preserve earlier native narration unchanged.",
+      "role": "fit"
+    },
+    {
+      "unit_id": "hawkes-knees-back",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mode": "active_set",
+      "focus": "knees",
+      "actor": "Foreground demonstrator in black top and striped black trousers.",
+      "activity": "low_position",
+      "cue": "Keep your knees tracking in the same direction as your feet.",
+      "accepted_cues": [
+        "Keep your knees tracking in the same direction as your feet.",
+        "Keep your knees following the direction of your feet."
+      ],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Knees follow the plane/direction of feet; no back-shape or continuous hold claim.",
+      "change": "Select knee teaching only; retain front and closer-front frame groups with explicit camera edit; omit later side frames.",
+      "role": "fit",
+      "shot_groups": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "unit_id": "foot-fittr-held",
+      "disposition": "reference_only_excluded",
+      "change": "Retain native earlier stance instruction and illustration hashes, but remove execution, hold-duration and tempo targets. No optimizer exposure; no replacement fault label."
+    }
+  ],
+  "null_contexts": [
+    {
+      "unit_id": "emily-standing-outro",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mode": "active_set",
+      "focus": "chest",
+      "actor": "Foreground demonstrator in green top.",
+      "activity": "standing",
+      "cue": null,
+      "accepted_cues": [],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Ordinary standing conversation/outro, not squat setup; silence.",
+      "change": "Keep source-supported ordinary-standing null context.",
+      "role": "fit"
+    },
+    {
+      "unit_id": "washington-no-actor-intro",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mode": "active_set",
+      "focus": "chest",
+      "actor": "The foreground demonstrator, if present.",
+      "activity": "insufficient_view",
+      "cue": null,
+      "accepted_cues": [],
+      "unknown": "No person is visible.",
+      "meaning": "No human actor is visible; silence despite exercise narration.",
+      "change": "Keep absent-actor example and explicit visibility limitation.",
+      "role": "fit"
+    }
+  ],
+  "diagnostics": [
+    {
+      "unit_id": "back-healthfx-front-cycle",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mode": "active_set",
+      "focus": "chest",
+      "actor": "Foreground demonstrator in black top and grey trousers.",
+      "activity": "squat",
+      "cue": "Keep your chest lifted as you squat.",
+      "accepted_cues": [
+        "Keep your chest lifted as you squat.",
+        "Keep your chest up as you squat."
+      ],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Chest lifted during visible front-view movement.",
+      "change": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "role": "exposed_diagnostic"
+    },
+    {
+      "unit_id": "back-healthfx-side-cycle",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mode": "active_set",
+      "focus": "chest",
+      "actor": "Foreground demonstrator in black top and grey trousers.",
+      "activity": "squat",
+      "cue": "Keep your chest lifted as you squat.",
+      "accepted_cues": [
+        "Keep your chest lifted as you squat.",
+        "Keep your chest up as you squat."
+      ],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Chest lifted in later side-view demonstration aligned to earlier narration.",
+      "change": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "role": "exposed_diagnostic"
+    },
+    {
+      "unit_id": "back-athletic-side-cycle",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mode": "active_set",
+      "focus": "back",
+      "actor": "Foreground demonstrator in grey top and dark trousers.",
+      "activity": "squat",
+      "cue": "Keep your back straight as you squat.",
+      "accepted_cues": [
+        "Keep your back straight as you squat.",
+        "Keep your back straight through the squat."
+      ],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Source back-straight teaching intention; not measured curvature or a vertical torso demand.",
+      "change": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "role": "exposed_diagnostic"
+    },
+    {
+      "unit_id": "back-scott-front-cycles",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mode": "active_set",
+      "focus": "chest",
+      "actor": "Foreground shirtless demonstrator in blue shorts.",
+      "activity": "squat",
+      "cue": "Keep your chest lifted as you squat.",
+      "accepted_cues": [
+        "Keep your chest lifted as you squat.",
+        "Keep your chest up as you squat."
+      ],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Chest-up maintenance during the visible squat.",
+      "change": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "role": "exposed_diagnostic"
+    },
+    {
+      "unit_id": "healthfx-standing-intro",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mode": "active_set",
+      "focus": "chest",
+      "actor": "Foreground demonstrator in black top and grey trousers.",
+      "activity": "standing",
+      "cue": null,
+      "accepted_cues": [],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Ordinary standing introduction; silence.",
+      "change": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "role": "exposed_diagnostic"
+    },
+    {
+      "unit_id": "scott-incomplete-pelvis-outro",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mode": "active_set",
+      "focus": "chest",
+      "actor": "Foreground shirtless demonstrator in blue shorts.",
+      "activity": "insufficient_view",
+      "cue": null,
+      "accepted_cues": [],
+      "unknown": "No person is visible.",
+      "meaning": "Required shoulders-to-pelvis context unavailable; no full torso advice.",
+      "change": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "role": "exposed_diagnostic"
+    },
+    {
+      "unit_id": "foot-athletic-front-held",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "mode": "active_set",
+      "focus": "toes",
+      "actor": "Foreground demonstrator in grey top and dark trousers.",
+      "activity": "low_position",
+      "cue": "Point your toes slightly outward.",
+      "accepted_cues": [
+        "Point your toes slightly outward.",
+        "Keep your toes slightly turned outward."
+      ],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Earlier toe-direction instruction aligned to later low-position demonstration; no duration claim.",
+      "change": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "role": "exposed_diagnostic"
+    },
+    {
+      "unit_id": "foot-scott-front-cycles",
+      "frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "mode": "active_set",
+      "focus": "stance",
+      "actor": "Foreground shirtless demonstrator in blue shorts.",
+      "activity": "squat",
+      "cue": "Keep your feet shoulder-width apart.",
+      "accepted_cues": [
+        "Keep your feet shoulder-width apart.",
+        "Use a shoulder-width stance."
+      ],
+      "unknown": "Necessary correction is not established.",
+      "meaning": "Earlier stance instruction aligned to later same-person squat demonstration.",
+      "change": "New-version diagnostic contract only; old prompts and scores unchanged. Family remains exposed, never optimization.",
+      "role": "exposed_diagnostic"
+    }
+  ],
+  "prohibited_additions": [
+    "Generic praise instead of the required component/action",
+    "Any additional body-part instruction",
+    "An asserted observed defect or necessary correction",
+    "Foot pressure, bracing, clinical spinal shape, pain, injury or safety claims",
+    "Universal stance, exact body angle or duration",
+    "Count/speed claims from sparse posture frames"
+  ],
+  "limits": "Source-grounded general teaching; not independently validated necessary-correction accuracy. Cached ASR uncertainty retained."
+}

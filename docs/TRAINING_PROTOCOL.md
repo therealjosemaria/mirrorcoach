@@ -7,6 +7,10 @@ The subsequent no-training pipeline audit is recorded in
 `../benchmarks/training-runs/2026-11-03/pipeline-audit-v1/RESULTS.md`.
 Its prospective task/packet contract must be resolved before another run; it does
 not retroactively change historical labels, prompts or checkpoint acceptance.
+That repair is now frozen in `../benchmarks/training-runs/2026-11-03/repaired-task-v1/`.
+Read CONTRACT.md, EVALUATION_LOCK.json and PROPOSED_SETTINGS.md. The user requested
+settings review before any model run; no processor preflight or optimization is
+authorized by the freeze itself. The future consuming runner is not yet implemented.
 The original protocol is preserved in `history/` for historical interpretation.
 
 ## 1. Start from the actual state

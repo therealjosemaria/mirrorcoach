@@ -1,0 +1,31 @@
+{
+  "actual_model_calls": 0,
+  "actual_model_processor_calls": 0,
+  "actual_teacher_requests": 0,
+  "actual_optimizer_updates": 0,
+  "new_source_downloads": 0,
+  "new_asr_runs": 0,
+  "official_split_changed": false,
+  "historical_scores_changed": false,
+  "checkpoint_promoted": false,
+  "tests": {
+    "passed": 378,
+    "subtests_passed": 4,
+    "new_contract_tests": 13,
+    "warnings": 1,
+    "warning": "Pre-existing unknown asyncio_default_fixture_loop_scope"
+  },
+  "archive": {
+    "mapped_references_checked": 2173,
+    "distinct_repository_files": 1909,
+    "intentional_external_exclusions": 798,
+    "errors": []
+  },
+  "reproduction": {
+    "files_compared": 6,
+    "byte_identical": true
+  },
+  "cached_legacy_inputs_hash_verified": 46,
+  "training_status": "not_started; settings review and actual consuming runner/preflight pending",
+  "publication": "Scoped commit and exact remote verification reported at closure"
+}

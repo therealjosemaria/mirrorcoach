@@ -7,6 +7,23 @@ latest field-balanced pilot completed and rejected. Incumbent remains step152.
 
 ## Latest continuation on 3 November
 
+**Repaired task and criteria now frozen for Jose's settings review.** Read
+`../benchmarks/training-runs/2026-11-03/repaired-task-v1/CONTRACT.md` and
+`PROPOSED_SETTINGS.md` before the earlier notes below. The eight audit flags are
+resolved: seven specific posture targets and a retained reference-only Fittr
+illustration excluded from execution training. Proposed fit data:9new/context
+rows plus38English coach replay rows across15recordings/families, two passes and
+94maximum updates. Eight protected old monitoring rows and eight exposed coaching
+diagnostics stay out of optimization. The exact order, source/frame identities,
+rubric and tempo contract are hash-bound. Six packet files reproduce byte-for-byte.
+Tempo uses the exposed approved Marine pace with explicit uncertainty/context
+criteria, not fabricated slow/fast neural labels. No source acquisition, new ASR,
+teacher/student/model-processor call or optimizer update ran. Step152 is unchanged.
+The new packet's consuming runner and actual model processor/mask receipts remain
+pending. Jose explicitly requested the settings before any model run; stop here
+for that review. Validation:378tests plus four subtests, existing warning, and no
+archive-reference errors. This preparation cycle measures no neural quality gain.
+
 **Pipeline/task audit completed after the rejected field-balanced pilot.** Read
 `../benchmarks/training-runs/2026-11-03/pipeline-audit-v1/RESULTS.md` and its
 `TASK_CONTRACT.md` first. Thirty sections from sixteen training-pool recordings

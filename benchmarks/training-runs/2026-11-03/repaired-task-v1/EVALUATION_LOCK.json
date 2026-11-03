@@ -1,0 +1,17 @@
+{
+  "version": "evaluation-freeze-v1",
+  "files": {
+    "CONTRACT.md": "905f3317a89df664adbc90bb4b60988aca0bda86841d9536d0558553065ea465",
+    "PROPOSED_SETTINGS.md": "c94e47b534abe935943ec1d960cc12e5a15a7b34ff8a71a5938de2da47f1cf85",
+    "PROPOSED_SETTINGS.json": "71f7402a9b6b877ca1c6c82f0eb848f836fca7fb64bf985daeb82de0afc35726",
+    "tempo-contract.json": "c05a3a57e311bcf827ea51de2f1d25da3df989cd40b9d86d8444375989ad413a",
+    "repair-spec.json": "1a3f9c8a08099ddddcc8fb5c3f7f610a46ed211d9abbd27eef981783d3b2b7ad",
+    "frozen/freeze-lock.json": "d7bc77f875b770c429e128a05fb3d003afc095cb6361d40ad3c85c39d440342f",
+    "frozen/posture-rubric.json": "04b09ac00683bb33acfdc80e2a9351f1b05cb28d454d1a552031245df7828b68",
+    "frozen/packet.json": "4395515f42b974414a0024f4608d36f25773ec52af5e7d89060ac0316006f47f",
+    "frozen/training-order.json": "a980089d4ea6f44ab76c10ce3cc400eb06943265b010705b611e79a3a91423c1"
+  },
+  "rule": "No candidate-rescuing edits after model output. Any change requires a new version and declaration.",
+  "model_calls_before_freeze": 0,
+  "optimizer_updates_before_freeze": 0
+}

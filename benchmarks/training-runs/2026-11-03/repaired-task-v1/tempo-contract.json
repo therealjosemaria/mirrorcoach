@@ -1,0 +1,277 @@
+{
+  "version": "tempo-contract-v1",
+  "selected_reference": {
+    "display_name": "Marine Bodyweight Squat \u2014 ORIGINAL \u2014 14 seconds",
+    "review_record": "benchmarks/offline-results/DC-006/marine-first-rep-jose-timing.json",
+    "review_sha256": "086ecb17f76e26c6ea5f8c5eeba4bff2d93afb358de49db698f07b40a69e85bb",
+    "clip_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+    "native_source_offset_seconds": 17,
+    "reference_descent_seconds": 1.1,
+    "reference_ascent_seconds": 1.1,
+    "bottom_pause_seconds": 0.1,
+    "role": "exposed_development_reference_not_part_of_100_source_training_split"
+  },
+  "input_requirements": [
+    "Same selected ordinary unloaded squat context and explicit match-reference pace goal",
+    "Continuous chronological execution, no shot/view cut or freeze",
+    "Measured phase boundaries and uncertainty interval using observed source timestamps",
+    "Completed phase only; no future frames and no invented endpoint at clip cutoff",
+    "Intentional pause/hold/variant and pain/stop context exclude automatic pace acceleration"
+  ],
+  "proposed_comparison": {
+    "relative_phase_tolerance": 0.2,
+    "phase_band_seconds": [
+      0.88,
+      1.32
+    ],
+    "status": "engineering deadband for explicit reference-matching goal, not calibrated correctness or a population bell curve",
+    "decision": "Compare the entire estimated duration uncertainty interval: wholly below band => slower; wholly above => quicker; overlap => no adjustment; choose no cue if evidence eligibility fails",
+    "phase_priority_if_both_outside": "descent first; at most one cue per completed repetition; no repeated cue in same rep"
+  },
+  "frozen_cases": [
+    {
+      "id": "marine-reference-match",
+      "phase": "none",
+      "condition": {
+        "descent_interval": [
+          1.0,
+          1.2
+        ],
+        "ascent_interval": [
+          1.0,
+          1.2
+        ],
+        "eligible": true
+      },
+      "accepted_activities": [
+        "squat"
+      ],
+      "accepted_cues": [],
+      "accepted_unknowns": [
+        null,
+        "Reference timing is uncertain."
+      ],
+      "kind": "synthetic_contract_only_not_neural_evaluation"
+    },
+    {
+      "id": "fast-descent",
+      "phase": "descent",
+      "condition": {
+        "descent_interval": [
+          0.5,
+          0.6
+        ],
+        "ascent_interval": [
+          1.0,
+          1.2
+        ],
+        "eligible": true
+      },
+      "accepted_activities": [
+        "squat"
+      ],
+      "accepted_cues": [
+        "Lower a little more slowly."
+      ],
+      "accepted_unknowns": [
+        null,
+        "Reference timing is uncertain."
+      ],
+      "kind": "synthetic_contract_only_not_neural_evaluation"
+    },
+    {
+      "id": "slow-descent",
+      "phase": "descent",
+      "condition": {
+        "descent_interval": [
+          1.6,
+          1.8
+        ],
+        "ascent_interval": [
+          1.0,
+          1.2
+        ],
+        "eligible": true
+      },
+      "accepted_activities": [
+        "squat"
+      ],
+      "accepted_cues": [
+        "Lower a little quicker."
+      ],
+      "accepted_unknowns": [
+        null,
+        "Reference timing is uncertain."
+      ],
+      "kind": "synthetic_contract_only_not_neural_evaluation"
+    },
+    {
+      "id": "fast-ascent",
+      "phase": "ascent",
+      "condition": {
+        "descent_interval": [
+          1.0,
+          1.2
+        ],
+        "ascent_interval": [
+          0.5,
+          0.6
+        ],
+        "eligible": true
+      },
+      "accepted_activities": [
+        "squat"
+      ],
+      "accepted_cues": [
+        "Stand up a little more slowly."
+      ],
+      "accepted_unknowns": [
+        null,
+        "Reference timing is uncertain."
+      ],
+      "kind": "synthetic_contract_only_not_neural_evaluation"
+    },
+    {
+      "id": "slow-ascent",
+      "phase": "ascent",
+      "condition": {
+        "descent_interval": [
+          1.0,
+          1.2
+        ],
+        "ascent_interval": [
+          1.6,
+          1.8
+        ],
+        "eligible": true
+      },
+      "accepted_activities": [
+        "squat"
+      ],
+      "accepted_cues": [
+        "Stand up a little quicker."
+      ],
+      "accepted_unknowns": [
+        null,
+        "Reference timing is uncertain."
+      ],
+      "kind": "synthetic_contract_only_not_neural_evaluation"
+    },
+    {
+      "id": "boundary-uncertain",
+      "phase": "none",
+      "condition": {
+        "descent_interval": [
+          0.8,
+          1.0
+        ],
+        "ascent_interval": [
+          1.0,
+          1.2
+        ],
+        "eligible": true
+      },
+      "accepted_activities": [
+        "squat"
+      ],
+      "accepted_cues": [],
+      "accepted_unknowns": [
+        null,
+        "Reference timing is uncertain."
+      ],
+      "kind": "synthetic_contract_only_not_neural_evaluation"
+    },
+    {
+      "id": "edited-view",
+      "phase": "none",
+      "condition": {
+        "descent_interval": [
+          0.5,
+          0.6
+        ],
+        "eligible": false,
+        "reason": "camera edit"
+      },
+      "accepted_activities": [
+        "squat"
+      ],
+      "accepted_cues": [],
+      "accepted_unknowns": [
+        null,
+        "Reference timing is uncertain."
+      ],
+      "kind": "synthetic_contract_only_not_neural_evaluation"
+    },
+    {
+      "id": "cutoff-before-return",
+      "phase": "none",
+      "condition": {
+        "ascent_interval": null,
+        "eligible": false,
+        "reason": "unobserved endpoint"
+      },
+      "accepted_activities": [
+        "squat"
+      ],
+      "accepted_cues": [],
+      "accepted_unknowns": [
+        null,
+        "Reference timing is uncertain."
+      ],
+      "kind": "synthetic_contract_only_not_neural_evaluation"
+    },
+    {
+      "id": "intentional-hold",
+      "phase": "none",
+      "condition": {
+        "descent_interval": [
+          1.6,
+          1.8
+        ],
+        "eligible": false,
+        "reason": "intentional hold variation"
+      },
+      "accepted_activities": [
+        "squat"
+      ],
+      "accepted_cues": [],
+      "accepted_unknowns": [
+        null,
+        "Reference timing is uncertain."
+      ],
+      "kind": "synthetic_contract_only_not_neural_evaluation"
+    },
+    {
+      "id": "different-variation",
+      "phase": "none",
+      "condition": {
+        "descent_interval": [
+          0.5,
+          0.6
+        ],
+        "eligible": false,
+        "reason": "not selected reference exercise context"
+      },
+      "accepted_activities": [
+        "squat"
+      ],
+      "accepted_cues": [],
+      "accepted_unknowns": [
+        null,
+        "Reference timing is uncertain."
+      ],
+      "kind": "synthetic_contract_only_not_neural_evaluation"
+    }
+  ],
+  "future_acceptance": {
+    "contract_controls_required": "10/10 with correct phase, direction and silence; no spoken seconds",
+    "timing_reference_required": "All four available Marine first-rep events represented; each absolute boundary error <=0.30s and mean absolute error <=0.20s. Prospective engineering target, not previously achieved or independent validation.",
+    "causal_required": "Identical prefix outputs; source-frame max timestamp <= emission timestamp; incomplete endpoints stay censored",
+    "generalization": "Cannot pass new-person timing accuracy from synthetic controls or this single exposed reference; evaluate separate continuous sources with uncertainty before any broader tempo claim"
+  },
+  "historical_estimator_scope": "DC-006 initially omitted bottom event and had 0.25417s MAE across three events; later estimates/clock-scale controls are not new ground truth",
+  "model_calls": 0,
+  "new_videos": 0,
+  "new_human_timestamps": 0,
+  "training_rows_added": 0
+}
