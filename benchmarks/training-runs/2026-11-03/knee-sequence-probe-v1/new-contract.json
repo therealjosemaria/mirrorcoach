@@ -1,0 +1,31 @@
+{
+  "images": {
+    "A": {
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/knee-sequence-probe-v1/02.png",
+      "sha256": "5cc0242c11d7da4fd9071ca95aa08b2dd2d058ce4ae6a15aab9288b6069bccfc",
+      "source_pts_seconds": 23.766667
+    },
+    "B": {
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/knee-sequence-probe-v1/04.png",
+      "sha256": "141c8e13c586f46f453ef28a6ae4b9dd6231d6d26e7b776d7edb38bc797a40a1",
+      "source_pts_seconds": 25.466667
+    }
+  },
+  "assets": {
+    "modules/pose_landmark/pose_landmark_full.tflite": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+    "modules/pose_detection/pose_detection.tflite": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c"
+  },
+  "configuration": {
+    "static_image_mode": true,
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "enable_segmentation": false,
+    "min_detection_confidence": 0.5
+  },
+  "maximum_detections": 2,
+  "clip_name": "Athletic side-view squat \u2014 grey top and maroon trousers",
+  "spec_sha256": "76dd1812836e6591c54349d0144aaa3eaa2e8e866450da856c6317a2f8254f30",
+  "runner_sha256": "6b1ee23835dde40ed2af32aa6dc41ca7a23728ca82a484e251189f9a870cd3b5",
+  "side_selection": "Visual review of A only, lock before B; no per-frame side switching",
+  "training_updates": 0
+}

@@ -1,0 +1,49 @@
+{
+  "question": "Does the fixed foreground leg remain visually consistent over four predefined upright-low-low-upright Athletic samples, with the expected bend/unbend ordering?",
+  "clip_name": "Athletic side-view squat \u2014 grey top and maroon trousers",
+  "source_id": "WTaypN04omQ",
+  "source_times_seconds": [
+    23.1,
+    23.766667,
+    24.8,
+    25.466667
+  ],
+  "source_role": "training_pool; historically exposed development diagnostic",
+  "crop_rectangle_xyxy": [
+    136,
+    0,
+    248,
+    192
+  ],
+  "side": "left",
+  "indices": [
+    23,
+    25,
+    27
+  ],
+  "expected": "Endpoints straighter than both middle low-squat samples; do not require ordering between middle samples",
+  "pass_criteria": [
+    "All four sampled chains in frame with minimum visibility >=0.6",
+    "Overlays plausibly follow the same foreground leg at all four samples",
+    "Both middle projected angles smaller than both endpoint angles"
+  ],
+  "timing_criteria": "Report source-timestamp sampling gaps and observation span; do not report exact phase durations, bottom dwell, full repetition duration or acceptable tempo from four sparse samples",
+  "precise_tempo_accuracy_measured": false,
+  "limits": {
+    "maximum_sample_positions": 4,
+    "maximum_new_detections": 2,
+    "maximum_cached_pose_results": 2,
+    "constructor_only_preflights": 1,
+    "maximum_active_minutes": 30,
+    "training_updates": 0,
+    "new_downloads": 0,
+    "paid_compute": 0
+  },
+  "cache_reuse": "Reuse exact prior padding-probe A at23.1/B at24.8 only after input/model/config hashes match; two independent still detections for remaining positions",
+  "stop": "No retries, substitutions, model/settings changes or extra samples; stop on missing pose, low visibility, wrong placement, resource/budget failure",
+  "frozen_at_utc": "2026-11-03T08:50:37.511066+00:00",
+  "deadline_utc": "2026-11-03T09:18:37.511066+00:00",
+  "preparation_reserve_minutes": 2,
+  "runner_sha256": "6b1ee23835dde40ed2af32aa6dc41ca7a23728ca82a484e251189f9a870cd3b5",
+  "prior_outcome_sha256": "e5cfe47e1774b0042069b2ad8cb8a23edbc3cc6e7650d03e11373043d806880b"
+}

@@ -1,0 +1,65 @@
+{
+  "frames": [
+    {
+      "index": 1,
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/knee-sequence-probe-v1/01.png",
+      "sha256": "b14488e8e789d26d0fe82c4bdd138e69bbed1c899f1b8acc52c214b033749b44",
+      "source_pts_seconds": 23.1,
+      "original_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-athletic-side-cycle/full_body-01.jpg",
+      "original_sha256": "a7e300ea1f963e3eb5f1dd81222495fde68ef1037b9b8c650674d61ff58978f6",
+      "removed_maximum_channel_value": 0,
+      "origin": "cached_prior_static_detection",
+      "cache_path": "benchmarks/training-runs/2026-11-03/knee-padding-probe-v1/A.json",
+      "cache_sha256": "25156e768bcf168c2525d71454e4ed1a5b22a2610eb2caaf42cc080e12727e5d"
+    },
+    {
+      "index": 2,
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/knee-sequence-probe-v1/02.png",
+      "sha256": "5cc0242c11d7da4fd9071ca95aa08b2dd2d058ce4ae6a15aab9288b6069bccfc",
+      "source_pts_seconds": 23.766667,
+      "original_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-athletic-side-cycle/full_body-02.jpg",
+      "original_sha256": "d46832e9b8171aa97ba55c6e3a74bb89a6089c3478f62ec878b4972ab693eaac",
+      "removed_maximum_channel_value": 0,
+      "origin": "planned_new_static_detection"
+    },
+    {
+      "index": 3,
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/knee-sequence-probe-v1/03.png",
+      "sha256": "22dde2ff0588bbe0f19fbebbb621987ebb885b9af7fc7330b023e4b572eaa777",
+      "source_pts_seconds": 24.8,
+      "original_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-athletic-side-cycle/full_body-03.jpg",
+      "original_sha256": "3aaa0d9fc4e7e67fb34cd4ef2bcc36b9d2f79b54c296e6343e3ea84cfc7b4cd5",
+      "removed_maximum_channel_value": 0,
+      "origin": "cached_prior_static_detection",
+      "cache_path": "benchmarks/training-runs/2026-11-03/knee-padding-probe-v1/B.json",
+      "cache_sha256": "4ecb82433935d6cac9d8d436c374ebc8a58e3c39ed02b1e724e86cf741a84b6d"
+    },
+    {
+      "index": 4,
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/knee-sequence-probe-v1/04.png",
+      "sha256": "141c8e13c586f46f453ef28a6ae4b9dd6231d6d26e7b776d7edb38bc797a40a1",
+      "source_pts_seconds": 25.466667,
+      "original_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-athletic-side-cycle/full_body-04.jpg",
+      "original_sha256": "0f1e549ec3517e2d558a50d2770c557359a429af4aff920eb34162f68ab12134",
+      "removed_maximum_channel_value": 0,
+      "origin": "planned_new_static_detection"
+    }
+  ],
+  "crop_rectangle_xyxy": [
+    136,
+    0,
+    248,
+    192
+  ],
+  "model_assets": {
+    "modules/pose_landmark/pose_landmark_full.tflite": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+    "modules/pose_detection/pose_detection.tflite": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c"
+  },
+  "configuration": {
+    "static_image_mode": true,
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "enable_segmentation": false,
+    "min_detection_confidence": 0.5
+  }
+}

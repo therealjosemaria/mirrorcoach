@@ -148,6 +148,12 @@ losslessly preserved. Exactly two detections,model-left23/25/27plausible in both
 usable; no generalization,calibration,continuous tracking or coaching claim.
 Read knee-padding-probe-v1/RESULTS.md. No training or retries. Proposed next is a
 small fixed sequence to check temporal consistency/timing,not an authorized run.
+That sequence was user-authorized and completed with four fixed existing samples,
+two exact cached results and two new detections. Same crop/chain plausible at all
+four; angles161.8/88.9/72.3/170.4support sampled bend/unbend ordering. Read
+knee-sequence-probe-v1/RESULTS.md. Precise tempo and continuous tracking unmeasured;
+2.367s is only sample-window span. Proposed next is a denser Pi-prepared same-section
+packet and bounded timing check; unexecuted,no automatic training/acquisition.
 The36update isolation proposal and broader model-comparison/coaching plans are
 on hold. This protocol edit authorizes no model call, training or new acquisition.
 
@@ -166,7 +172,7 @@ commit afterward. Git history and compact reproducibility records are durable
 project memory. Never claim an unverified push succeeded.
 
 Run `.venv/bin/python -m pytest -q` after meaningful Python changes. Integration
-tests require loopback permission. Latest development suite:392tests plus four
+tests require loopback permission. Latest development suite:394tests plus four
 subtests and two optional Pillow tests skipped there but passed in the existing
 image environment (archival348), with one pre-existing configuration warning. These are engineering
 tests, not a neural quality benchmark. Do not install new dependencies, incur

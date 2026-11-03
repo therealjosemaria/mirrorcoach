@@ -7,6 +7,18 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 3 November
 
+**Four sampled Athletic positions pass consistency/order; accurate tempo open.**
+Read `../benchmarks/training-runs/2026-11-03/knee-sequence-probe-v1/RESULTS.md`.
+Same crop/model-left chain, four native times23.100/23.767/24.800/25.467s;
+angles161.8/88.9/72.3/170.4,min visibility0.923or higher. Overlays plausible on
+same foreground leg in all four. Reused two hash-checked prior detections; only
+two new detections,zero retries/training. Sampled ordering pass,not continuous
+tracking or independent anatomy. Observation span2.367s; gaps0.667/1.033/0.667s
+leave phase durations/precise tempo unmeasured,null. Do not claim a full rep time
+or suitable speed.394tests+four subtests pass,two optional Pillow checks skipped,
+existing warning. Next proposed dense packet from the Pi targets phase timing;
+not executed or automatically authorized. No new sources/models/checkpoints.
+
 **Same Athletic pair passes after identical pure-black padding removal.**
 Read `../benchmarks/training-runs/2026-11-03/knee-padding-probe-v1/RESULTS.md`.
 User authorized this one input change,two detections,30minutes,no training.
@@ -790,3 +802,31 @@ credentials and some newer backup copies are external dependencies.
 Final verification records, including current connection checks and archive scan,
 are linked here: [archive verification and coverage record](archives/2026-11-03/FINAL_VERIFICATION.json) and [Pi audit](archives/2026-11-03/pi-audit/PIPELINE_HANDOFF.md). Publication is complete only
 after the final scoped commit is pushed and its exact remote SHA is verified.
+
+
+## VPN readiness diagnostic — offline evidence, not a deployed fix
+
+The later readiness audit found that the previous trial could keep a login dialog
+visible after its owning NetworkManager request had ended. Upstream NetworkManager
+1.52.1 uses a 120,000 ms secret-agent call deadline; the reviewed timeout-completion
+path can unlink the call without sending CancelGetSecrets. This is consistent
+with the observed stale dialog. The installed downstream patch set was not diffed,
+and this does not explain the gateway TLS push error or prove bad credentials.
+
+A fail-closed readiness controller, narrow owned-dialog identity checks, and a
+read-only adapter for public ActiveConnection properties were developed and tested
+offline. The stock adapter cannot establish a live pending secret request or
+same-client verified TLS viability, so it cannot honestly assert READY. A separate
+secret-free event contract was also tested: 34 synthetic tests pass in total.
+No real client/process was signaled by these tests, and no VPN or authentication
+was started during this archival verification.
+
+Reliable positive instrumentation would require changes in both the native daemon
+request lifecycle and the owning TLS client, with trusted correlation, review and
+a recovery/rollback plan. This is a design finding, not an installed patch. No
+daemon, library, service, route, profile, policy, credentials or persistent access
+was replaced or changed. Direct Pi VPN access remains unresolved. Do not restart
+old activation helpers or trial scripts from this archive.
+
+See [readiness diagnostic](VPN_READINESS_DIAGNOSTIC.md) and
+[archived code/evidence](archives/2026-11-03/network-readiness-v1/RESULT.md).

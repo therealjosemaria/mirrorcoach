@@ -1,5 +1,15 @@
 # Next increment: one visible knee-bend observation
 
+Latest authorized sparse sequence passed sampled leg consistency/order: Athletic
+23.100/23.767/24.800/25.467s, same crop/fixed model-left chain, projected angles
+161.8/88.9/72.3/170.4degrees. Two exact cached outputs reused,two new detections.
+Read `../benchmarks/training-runs/2026-11-03/knee-sequence-probe-v1/RESULTS.md`.
+Precise tempo remains unmeasured:2.367s is the observation span, not repetition
+duration; gaps0.667/1.033/0.667s cannot establish phase boundaries. No continuous
+tracking or coaching claim. Next proposed: denser Pi-prepared timestamped packet
+of the same section and a modest frozen phase-timing test. Not run/automatically
+authorized; no training or new source acquisition follows.
+
 Latest authorized padding probe passed locally: same AthleticA/Bimages, identical
 full-height crop[136,0,248,192], only pure-black columns removed, retained RGB
 pixels exact. Two detections: fixed model-left chain plausible in both,
