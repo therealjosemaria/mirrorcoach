@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-03T03:37:28.131354+00:00",
+  "command_flags_without_secret_values": [
+    "/usr/sbin/openconnect",
+    "--protocol=anyconnect",
+    "--authgroup=cloud_idp",
+    "--no-passwd",
+    "--non-inter",
+    "--external-browser=/usr/bin/python3 /home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/portable-pipeline-handoff-2026-11-03/network-followthrough/native-sso-probe-2026-11-03/probe_native_sso.py browser",
+    "--authenticate",
+    "https://vpn.sydney.edu.au"
+  ],
+  "exit_code": 1,
+  "timed_out": false,
+  "signals": {
+    "noninteractive_input_required": false,
+    "authentication_failed": true,
+    "certificate_warning": false,
+    "sso_handler_error": false,
+    "sso_mentioned": false,
+    "password_form_mentioned": true
+  },
+  "method": {
+    "native_browser_handler_invoked": false
+  },
+  "credentials_submitted": false,
+  "auth_stdout_stderr_discarded_not_logged": true,
+  "tunnel_or_routes_created": false,
+  "authenticated_api_request": false,
+  "no_retry": true
+}

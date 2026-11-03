@@ -80,7 +80,8 @@ Mac ASR environment `/tmp/mirrorpt-asr-venv`: Python 3.12.0, mlx-whisper 0.4.3,
 MLX 0.32.4. Project tests use `/Users/josemosciaro/meta_pt/.venv`. Temporary
 `/tmp` environments can disappear. Preserve version information, not an assumption
 that a virtual environment will survive or run on another architecture. No packages
-were installed for this handoff.
+were installed for the initial archive. The separately authorized network
+follow-through installed Pi OpenConnect 9.12, as recorded in section 4.
 
 ## 4. Locations, connections and access dependencies
 
@@ -121,7 +122,7 @@ ssh -o BatchMode=yes -o StrictHostKeyChecking=yes \
 
 No new credentials were created. The pin is a public host-key record, not a private
 key. Do not disable host checking or treat a changed host key as permission to
-trust a different machine. Current network rechecks: Mac-to-university TCP succeeds and HEAD returns HTTP 405; direct Pi-to-university TCP times out. The Mac Cisco client is connected; Pi Tailscale is online. No authentication or routing changes were made. See [verified connection guide](archives/2026-11-03/pi-audit/CONNECTIONS.md). A new SSH shell does not inherit the gateway API key; use cached preparation or the existing securely provisioned Mac gateway. Direct Pi university VPN access is not established..
+trust a different machine. Current network rechecks: Mac-to-university TCP succeeds and HEAD returns HTTP 405; direct Pi-to-university TCP times out. The Mac Cisco client is connected; Pi Tailscale is online. No authentication or routing changes were made. See [current connection guide](CONNECTIONS.md). A new SSH shell does not inherit the gateway API key; use cached preparation or the existing securely provisioned Mac gateway. Direct Pi university VPN access is not established..
 
 Tailscale SSH can expire and require normal user approval of a login link. Preserve
 state and request the normal approval; do not alter ACLs, keys or network settings.
@@ -133,6 +134,21 @@ unavailable, demonstrating that dependency.
 Cloning Git restores code and evidence, not source media, weights, caches, private
 keys, signing assets or university credentials. Do not create persistent access or
 copy secrets into Git to remove that dependency.
+
+### Network follow-through after archive commit 24da05f
+
+OpenConnect 9.12 was installed on the Pi under separate user authorization. Two
+terminal trials did not authenticate. A later credential-free external-browser
+probe returned authentication failure without invoking a browser handler or
+submitting credentials. No browser/login URL or authenticated Qwen request was
+established. Existing SSH rejected X11 forwarding; no running remote desktop
+service provided a user-visible Pi browser. Password failure was not proven.
+
+Final checks at 03:39:06 UTC found no VPN client/tunnel, with default route, DNS
+and Tailscale unchanged. Direct Pi-to-university access remains unresolved; the
+Mac-assisted route is verified for transport only. No more VPN attempts are
+requested. See `CONNECTIONS.md` and the hash-bound follow-through receipts.
+No speed improvement or Mac-independent working Qwen pipeline is claimed.
 
 ## 5. Base model and exact incumbent identity
 

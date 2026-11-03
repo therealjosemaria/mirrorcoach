@@ -106,3 +106,10 @@ without the relevant authorization. The current archival task needs none of thos
 Historical guidance is retained in `docs/history/` and Git history. Its old pending
 runs, bilingual objectives, reviewer gates and setup instructions are historical,
 not current instructions. User instructions received later take precedence.
+
+
+Network follow-through ended without direct Pi university authentication.
+OpenConnect 9.12 remains installed, but no client/tunnel is running and routes/DNS/
+Tailscale are unchanged. Do not restart credential attempts. Pi-to-Mac SSH and
+university transport through Mac work; authenticated inference was not re-proven
+in this network task. Read `docs/CONNECTIONS.md` before any new access work.

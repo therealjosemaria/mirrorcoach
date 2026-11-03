@@ -1,0 +1,22 @@
+{
+  "utc": "2026-11-03T03:10:53.859482+00:00",
+  "installation": "completed",
+  "packages": [
+    "openconnect 9.12-3+deb13u2",
+    "vpnc-scripts 0.1~git20220510-1"
+  ],
+  "official_source": "Debian trixie main arm64 from existing signed APT configuration",
+  "approved_dependency_plan": {
+    "new_packages": 20,
+    "upgrades": 0,
+    "removals": 0
+  },
+  "install_log_sha256": "1f3e271f92735fd30d93572c33f596a1293303a4392958e533ef565417601f2e",
+  "login_surface": "Mac native Terminal running one foreground SSH session; credentials never captured or logged by supervisor",
+  "script_hashes": {
+    "vpn_guard.py": "cc23dbe5d0d9b208815f3dad9825a5de66ca72932266f4840d0c18746b74dc19",
+    "vpn_trial.py": "a59783e094a46b3c94a9263f72929f106bcf8d387cab8132eb6fe54705058804"
+  },
+  "route_scope": "10.167.60.148/32 onusyd0 only if explicit server split allows; reject default and Tailscale conflict; no DNS changes",
+  "autostart_or_saved_credentials": false
+}

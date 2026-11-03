@@ -37,6 +37,10 @@ def verify(repo: Path) -> dict:
             excluded += 1
     for row in json.loads((folder / 'pi-audit/DELIVERY_INDEX.json').read_text()):
         checks.append(('pi-audit/DELIVERY_INDEX.json', row['path'], row['source_sha256']))
+    network = folder / 'NETWORK_FOLLOWTHROUGH_INDEX.json'
+    if network.exists():
+        for row in json.loads(network.read_text())['files']:
+            checks.append(('NETWORK_FOLLOWTHROUGH_INDEX.json', row['repository_path'], row['sha256']))
     errors = []
     for manifest, path, expected in checks:
         if reason := verify_record(repo, path, expected):
