@@ -154,6 +154,13 @@ four; angles161.8/88.9/72.3/170.4support sampled bend/unbend ordering. Read
 knee-sequence-probe-v1/RESULTS.md. Precise tempo and continuous tracking unmeasured;
 2.367s is only sample-window span. Proposed next is a denser Pi-prepared same-section
 packet and bounded timing check; unexecuted,no automatic training/acquisition.
+That dense same-section test was then user-authorized and passed locally:
+31Pi-prepared native10Hzframes,1.2MBpacket,unchanged crop/model/leg,31usable poses,
+min visibility0.9196. Frozen reference-band crossings bracketed within0.1s.
+Band-to-band lower0.6–0.8s,lower-region0.9–1.1s,rise0.4–0.6s are operational
+intervals,not full phases,stationary pause or independently verified timing error.
+Read knee-dense-timing-v1/RESULTS.md.31detections,no retries/training. Next proposed
+reference/known-tempo-change check before speed advice is not automatically authorized.
 The36update isolation proposal and broader model-comparison/coaching plans are
 on hold. This protocol edit authorizes no model call, training or new acquisition.
 
@@ -172,7 +179,7 @@ commit afterward. Git history and compact reproducibility records are durable
 project memory. Never claim an unverified push succeeded.
 
 Run `.venv/bin/python -m pytest -q` after meaningful Python changes. Integration
-tests require loopback permission. Latest development suite:394tests plus four
+tests require loopback permission. Latest development suite:398tests plus four
 subtests and two optional Pillow tests skipped there but passed in the existing
 image environment (archival348), with one pre-existing configuration warning. These are engineering
 tests, not a neural quality benchmark. Do not install new dependencies, incur

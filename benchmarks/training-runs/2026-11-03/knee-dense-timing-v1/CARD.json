@@ -1,0 +1,44 @@
+{
+  "question": "Can fixed-leg cropped pose samples bracket one descent, bottom-region interval and ascent on the same short Athletic section?",
+  "clip_name": "Athletic side-view squat \u2014 grey top and maroon trousers",
+  "source_id": "WTaypN04omQ",
+  "source_role": "training_pool; exposed development diagnostic",
+  "sampling": {
+    "start": 22.8,
+    "end": 25.8,
+    "target_interval_seconds": 0.1,
+    "frames": 31,
+    "maximum_native_offset_seconds": 0.02
+  },
+  "limits": {
+    "maximum_detections": 31,
+    "maximum_minutes": 30,
+    "constructor_preflights": 1,
+    "downloads": 0,
+    "training_updates": 0,
+    "paid_compute": 0,
+    "packet_bytes": 2097152
+  },
+  "side": "left",
+  "indices": [
+    23,
+    25,
+    27
+  ],
+  "reference_high_angle": 166.10113110108307,
+  "reference_low_angle": 72.31159430552376,
+  "reference_origin": "Previous exposed sparse packet; operational calibration, not ground-truth anatomy",
+  "standing_progress_threshold": 0.1,
+  "low_progress_threshold": 0.9,
+  "maximum_crossing_bracket_width_seconds": 0.101,
+  "pass_criteria": [
+    "All31fixed-leg samples in frame with minimum visibility>=0.6 and overlays plausibly same foreground leg",
+    "Single ordered standing->low->standing operational crossing sequence, with each transition bracket<=0.101s",
+    "Crossing overlays visually compatible with lowering/bottom-region/rising sequence; report interval bounds, not exact anatomical event times"
+  ],
+  "stop": "No inference retry, new source/model/settings or extra frames; stop on absent pose, low confidence, ambiguity or deadline; partial results retained",
+  "timing_limit": "Operational10/90reference-band intervals only; no independent human timing accuracy or suitable-speed judgement",
+  "frozen_at_utc": "2026-11-03T09:01:11.937237+00:00",
+  "deadline_utc": "2026-11-03T09:26:11.937237+00:00",
+  "preparation_reserve_minutes": 5
+}

@@ -7,6 +7,18 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 3 November
 
+**Dense Athletic coverage/reference-band timing passes locally; no speed advice.**
+Read `../benchmarks/training-runs/2026-11-03/knee-dense-timing-v1/RESULTS.md`.
+Pi source hash matched;31native10Hzsamples22.8–25.8s,1.2MBpacket only transferred.
+Same full-person geometry/crop/model-left chain,31/31usable,min visibility0.9196,
+overlays plausible. Zero-image preflight and first-frame gate passed. Frozen
+10/90prior-reference bands yield0.1scrossing brackets: lower between bands
+0.6–0.8s,lower region0.9–1.1s,rise0.4–0.6s. Not full descent/ascent times or
+stationary pause;0.1s is sampling resolution,not independently verified event
+accuracy. No appropriate-tempo/form judgement.31detections,no retries/training/
+downloads/security changes;398tests+four subtests pass,two optional checks skipped,
+existing warning. Proposed reference/known-tempo-change evaluation has not run.
+
 **Four sampled Athletic positions pass consistency/order; accurate tempo open.**
 Read `../benchmarks/training-runs/2026-11-03/knee-sequence-probe-v1/RESULTS.md`.
 Same crop/model-left chain, four native times23.100/23.767/24.800/25.467s;

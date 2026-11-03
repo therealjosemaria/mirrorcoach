@@ -1,5 +1,15 @@
 # Next increment: one visible knee-bend observation
 
+Latest authorized dense timing cycle passes its local operational check:
+31native samples22.8–25.8s,Pi-prepared1.2MBpacket,same crop/model/leg. All31usable,
+min visibility0.9196,overlays plausible. Frozen reference-band crossings each
+bracketed within0.1s; lowering0.6–0.8s,lower-region0.9–1.1s,rising0.4–0.6s.
+These are band-to-band intervals,not full phase durations or a stationary pause;
+independent event accuracy and suitable-speed judgement remain unmeasured. Read
+`../benchmarks/training-runs/2026-11-03/knee-dense-timing-v1/RESULTS.md`.
+Proposed next: approved-reference/known-tempo-change evaluation before speed
+advice. No automatic experiment,training,new acquisition or posture expansion.
+
 Latest authorized sparse sequence passed sampled leg consistency/order: Athletic
 23.100/23.767/24.800/25.467s, same crop/fixed model-left chain, projected angles
 161.8/88.9/72.3/170.4degrees. Two exact cached outputs reused,two new detections.
