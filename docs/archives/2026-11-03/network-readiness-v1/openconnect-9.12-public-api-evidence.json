@@ -1,0 +1,115 @@
+{
+  "source": "https://deb.debian.org/debian/pool/main/o/openconnect/openconnect_9.12.orig.tar.gz",
+  "sha256": "a2bedce3aa4dfe75e36e407e48e8e8bc91d46def5335ac9564fbf91bd4b2413e",
+  "header": "openconnect-9.12/openconnect.h",
+  "relevant_lines": [
+    {
+      "line": 82,
+      "text": " *  - Add openconnect_get_peer_cert_chain() and"
+    },
+    {
+      "line": 83,
+      "text": " *        openconnect_free_peer_cert_chain()."
+    },
+    {
+      "line": 97,
+      "text": " *  - Remove OPENCONNECT_X509 and openconnect_get_peer_cert()."
+    },
+    {
+      "line": 98,
+      "text": " *  - Change openconnect_get_cert_der() to openconnect_get_peer_cert_DER() etc."
+    },
+    {
+      "line": 99,
+      "text": " *  - Add openconnect_check_peer_cert_hash()."
+    },
+    {
+      "line": 128,
+      "text": " *    openconnect_make_cstp_connection(), openconnect_set_server_cert_sha1(),"
+    },
+    {
+      "line": 422,
+      "text": " * matched with openconnect_check_peer_cert_hash(), you should store"
+    },
+    {
+      "line": 425,
+      "text": "const char *openconnect_get_peer_cert_hash(struct openconnect_info *vpninfo);"
+    },
+    {
+      "line": 428,
+      "text": " * obtained from openconect_get_peer_cert_hash(). Clients should not"
+    },
+    {
+      "line": 430,
+      "text": " * openconnect_get_peer_cert_hash() because it might use"
+    },
+    {
+      "line": 433,
+      "text": "int openconnect_check_peer_cert_hash(struct openconnect_info *vpninfo,"
+    },
+    {
+      "line": 438,
+      "text": "char *openconnect_get_peer_cert_details(struct openconnect_info *vpninfo);"
+    },
+    {
+      "line": 442,
+      "text": "int openconnect_get_peer_cert_DER(struct openconnect_info *vpninfo,"
+    },
+    {
+      "line": 449,
+      "text": "   validate_peer_cert callback. The caller should free the chain,"
+    },
+    {
+      "line": 451,
+      "text": "int openconnect_get_peer_cert_chain(struct openconnect_info *vpninfo,"
+    },
+    {
+      "line": 453,
+      "text": "void openconnect_free_peer_cert_chain(struct openconnect_info *vpninfo,"
+    },
+    {
+      "line": 473,
+      "text": "int openconnect_obtain_cookie(struct openconnect_info *vpninfo);"
+    },
+    {
+      "line": 573,
+      "text": " * intended to be used by the validate_peer_cert callback to check that"
+    },
+    {
+      "line": 681,
+      "text": "/* If this is set, then openconnect_obtain_cookie() will abort and return"
+    },
+    {
+      "line": 686,
+      "text": "   running openconnect_obtain_cookie() in a separate thread since it blocks)"
+    },
+    {
+      "line": 706,
+      "text": "int openconnect_make_cstp_connection(struct openconnect_info *vpninfo);"
+    },
+    {
+      "line": 745,
+      "text": "typedef int (*openconnect_validate_peer_cert_vfn) (void *privdata,"
+    },
+    {
+      "line": 762,
+      "text": "typedef int (*openconnect_process_auth_form_vfn) (void *privdata,"
+    },
+    {
+      "line": 766,
+      "text": "\t\t(*openconnect_progress_vfn) (void *privdata, int level,"
+    },
+    {
+      "line": 769,
+      "text": "\t\t\t\t\t\t openconnect_validate_peer_cert_vfn,"
+    },
+    {
+      "line": 771,
+      "text": "\t\t\t\t\t\t openconnect_process_auth_form_vfn,"
+    },
+    {
+      "line": 772,
+      "text": "\t\t\t\t\t\t openconnect_progress_vfn,"
+    }
+  ]
+}

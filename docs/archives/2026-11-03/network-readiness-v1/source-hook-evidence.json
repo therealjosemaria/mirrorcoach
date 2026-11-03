@@ -1,0 +1,46 @@
+{
+  "official_sources_only": true,
+  "files": [
+    {
+      "path": "source-review/gnutls.c",
+      "sha256": "13b978d50d7364f3a72e8e104c616a2bdd7f6a1b09dcd9c101ffc55fd20a3704",
+      "bytes": 98667
+    },
+    {
+      "path": "source-review/nm-agent-manager.c",
+      "sha256": "5606c0ee8281e388890db9fa1f40c94dcddd8a71b60d09c49813fae2ce25c040",
+      "bytes": 59252
+    },
+    {
+      "path": "source-review/nm-secret-agent.c",
+      "sha256": "129490e7f52b49dfc22e885dffd58af245334bda3a42008f48dcfd23c549c346",
+      "bytes": 30315
+    },
+    {
+      "path": "source-review/openconnect-internal.h",
+      "sha256": "6b99999ded52306bdd3020a085058d4fb9d35196cf12ffe20255ce31b173026b",
+      "bytes": 59527
+    },
+    {
+      "path": "source-review/ssl.c",
+      "sha256": "04a42d30bda4c6a2684c5c08921a0ba3f6415d1be1d82ed8c2fb2840e04c37d4",
+      "bytes": 34244
+    }
+  ],
+  "hook_locations": {
+    "nm-secret-agent.c": [
+      "183-218 callback completion/unlink/free",
+      "362-385 normal async completion",
+      "417-435 queue and120000ms deadline",
+      "475-523 explicit cancellation sends CancelGetSecrets"
+    ],
+    "gnutls.c": [
+      "92-223 TLS read/write helpers",
+      "228 onward line-read helper",
+      "2126-2230 peer verification",
+      "2251 onward HTTPS open",
+      "2491 onward handshake",
+      "2559 onward HTTPS close"
+    ]
+  }
+}

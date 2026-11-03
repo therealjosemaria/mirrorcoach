@@ -842,3 +842,27 @@ old activation helpers or trial scripts from this archive.
 
 See [readiness diagnostic](VPN_READINESS_DIAGNOSTIC.md) and
 [archived code/evidence](archives/2026-11-03/network-readiness-v1/RESULT.md).
+
+
+## Operational decision after trial 12
+
+Jose has stopped direct Pi VPN efforts and chosen to retain the existing
+**Pi → Mac → university Qwen** route. Direct Pi access remains unresolved and is
+not an ongoing task. Do not start another direct VPN trial, credential attempt,
+client replacement or custom instrumentation effort from these archived notes.
+
+Trial 12 used a fresh isolated stock-client request and the corrected GUI monitor
+scan. It ended at the conservative 120-second cap without confirmed VPN access.
+The user saw no visible response after Login; this does not establish password
+rejection or a particular gateway response. Monitor/isolation/cleanup worked:
+the trial profile and viewer exited, the normal panel returned, and default
+route, DNS and Tailscale matched the baseline. No direct Qwen result was observed.
+The proposed daemon/TLS-client instrumentation was not deployed.
+
+The retained route depends on the Mac being awake, reachable through existing
+SSH/Tailscale access and connected to its university VPN. Gateway requests also
+need their existing securely provisioned API authentication; a fresh SSH shell
+does not automatically inherit it. The latest route check verified transport
+only, not a fresh authenticated inference. Cached preparation remains usable.
+
+See the [trial 12 result](archives/2026-11-03/network-readiness-v1/TRIAL12_RESULT.md).
