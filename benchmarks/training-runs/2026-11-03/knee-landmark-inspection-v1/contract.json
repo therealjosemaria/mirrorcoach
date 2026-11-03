@@ -1,0 +1,28 @@
+{
+  "images": {
+    "A": {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-healthfx-side-cycle/full_body-01.jpg",
+      "sha256": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f",
+      "source_pts_seconds": 64.6
+    },
+    "B": {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-healthfx-side-cycle/full_body-03.jpg",
+      "sha256": "0873ef581a18c0c796f04041553e7d0045c9c4a9e8d876ae5365df6fb619f39a",
+      "source_pts_seconds": 67.3
+    }
+  },
+  "assets": {
+    "modules/pose_landmark/pose_landmark_full.tflite": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+    "modules/pose_detection/pose_detection.tflite": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c"
+  },
+  "configuration": {
+    "static_image_mode": true,
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "enable_segmentation": false,
+    "min_detection_confidence": 0.5
+  },
+  "maximum_detections": 2,
+  "side_selection": "Visual review of A only, lock before B; no per-frame side switching",
+  "training_updates": 0
+}

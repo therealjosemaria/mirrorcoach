@@ -121,6 +121,12 @@ The narrow observation probe in docs/NEXT_INCREMENT.md ran after user approval.
 It stopped after one invalid echoed-choice answer; three cases were not run.
 Read benchmarks/training-runs/2026-11-03/knee-pair-probe-v1/RESULTS.md. No training
 or checkpoint change. No visual-capability conclusion or automatic rerun follows.
+Subsequent user-authorized landmark inspection used the same two images and the
+existing Full pose model, two detections only. Model-left23/25/27selected inAand
+locked forB; overlays support pair consistency and greater bend inB(160.6to92.0
+projected degrees). Read knee-landmark-inspection-v1/RESULTS.md under the same
+training-runs date directory. No anatomical calibration, continuous tracking or
+coaching validation claimed; no training or automatic next source follows.
 The36update isolation proposal and broader model-comparison/coaching plans are
 on hold. This protocol edit authorizes no model call, training or new acquisition.
 
@@ -139,7 +145,7 @@ commit afterward. Git history and compact reproducibility records are durable
 project memory. Never claim an unverified push succeeded.
 
 Run `.venv/bin/python -m pytest -q` after meaningful Python changes. Integration
-tests require loopback permission. Latest development suite:387tests plus four
+tests require loopback permission. Latest development suite:390tests plus four
 subtests (archival348), with one pre-existing configuration warning. These are engineering
 tests, not a neural quality benchmark. Do not install new dependencies, incur
 compute costs, upload media, change production defaults or alter security settings

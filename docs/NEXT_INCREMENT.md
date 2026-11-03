@@ -1,5 +1,15 @@
 # Next increment: one visible knee-bend observation
 
+Latest authorized follow-up completed: two MediaPipe still detections on these
+same images, model-left23/25/27selected fromAand locked forB. Overlays support
+the same foreground leg and a projected angle change160.6to92.0degrees, matching
+visibly greater bend. Input images unchanged; zooms for inspection only. This is
+one-pair geometry evidence, not anatomical calibration or continuous tracking.
+See `../benchmarks/training-runs/2026-11-03/knee-landmark-inspection-v1/RESULTS.md`.
+No next recording, training or coaching step is automatically authorized.
+
+The prior language-probe specification and failure below remain historical.
+
 Status: executed after user approval; stopped on the first invalid answer. A/B
 returned "First, second, similar, or uncertain." rather than one choice. One call,
 zero passes; other three conditions unmeasured. No training or retries. Read

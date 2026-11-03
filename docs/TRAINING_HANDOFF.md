@@ -7,6 +7,16 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 3 November
 
+**Two-image fixed-chain pose inspection completed after user approval.** Read
+`../benchmarks/training-runs/2026-11-03/knee-landmark-inspection-v1/RESULTS.md`.
+Existing MediaPipeFull, unchanged HealthfxA/Bimages. Selected model-left23/25/27
+fromAoverlay beforeBinference; same chain plausibly aligns the foreground leg in
+both. Projected internal angle160.6to92.0degrees agrees with greater visible bend.
+Two still detections only; no language-model call/training/download/new images.
+Local ignored overlays show full context and inspection-only enlarged hip-to-foot
+views.390tests+four subtests pass. Treat as one-pair observation evidence, not
+anatomical accuracy, correct squat form, continuous identity tracking or coaching.
+
 **Narrow knee comparison executed and stopped at the first invalid answer.**
 User authorized the fixed four-case probe, but A/B returned "First, second,
 similar, or uncertain." No single choice was selected. The invalid-output stop

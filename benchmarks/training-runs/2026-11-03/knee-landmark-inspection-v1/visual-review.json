@@ -1,0 +1,27 @@
+{
+  "selection_basis": "A only: cyan/model-left chain aligns with larger foreground leg and has visible knee/ankle; orange opposite chain largely occluded. Selection recorded before B inference.",
+  "visual_pair_consistency_supported": true,
+  "anatomical_left_identity_independently_verified": false,
+  "continuous_tracking_verified": false,
+  "observation": "Selected hip/knee/ankle points plausibly align with the foreground leg in both images; B is more bent.",
+  "precision": "No pixel-error annotation or anatomical calibration; model visibility is not an accuracy probability.",
+  "detections": 2,
+  "training_updates": 0,
+  "source_images_changed": false,
+  "display_crop_only": true,
+  "runtime_warning": "MediaPipe logged NORM_RECT without IMAGE_DIMENSIONS projection warning; recorded as a precision limitation, overlays visually inspected.",
+  "plots": {
+    "A-selection-preview.png": {
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/knee-landmark-inspection-v1/A-selection-preview.png",
+      "sha256": "2d30e2f548198d14dee403723b6d9d3f7a0cc34a0fc9c766891350bbfb7db75c"
+    },
+    "A-selected.png": {
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/knee-landmark-inspection-v1/A-selected.png",
+      "sha256": "2d7ec270b30e7238a5e33e76a3e14ac81b19c3c7d23e3bd43c0e6cd740b11635"
+    },
+    "B-selected.png": {
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/knee-landmark-inspection-v1/B-selected.png",
+      "sha256": "a53cee0005b2eab50889d1639c5f50b56f29245eea578502d30d1a32f5e7c92f"
+    }
+  }
+}
