@@ -1,0 +1,73 @@
+{
+  "calibration": {
+    "reference_high_angle": 174.5824092479091,
+    "reference_low_angle": 58.03506509332491,
+    "standing_progress_threshold": 0.1,
+    "low_progress_threshold": 0.9,
+    "maximum_crossing_bracket_width_seconds": 0.101,
+    "calibration": "mean endpoint angle and minimum observed angle; offline empirical anchors, not anatomical event truth"
+  },
+  "timing": {
+    "events": {
+      "leave_upper": {
+        "sample_indices": [
+          3,
+          4
+        ],
+        "time_interval_seconds": [
+          23.1,
+          23.2
+        ]
+      },
+      "enter_lower": {
+        "sample_indices": [
+          11,
+          12
+        ],
+        "time_interval_seconds": [
+          23.9,
+          24.0
+        ]
+      },
+      "leave_lower": {
+        "sample_indices": [
+          19,
+          20
+        ],
+        "time_interval_seconds": [
+          24.7,
+          24.8
+        ]
+      },
+      "return_upper": {
+        "sample_indices": [
+          26,
+          27
+        ],
+        "time_interval_seconds": [
+          25.4,
+          25.5
+        ]
+      }
+    },
+    "descent_between_bands_seconds": [
+      0.6999999999999993,
+      0.8999999999999986
+    ],
+    "lower_band_region_seconds": [
+      0.6999999999999993,
+      0.9000000000000021
+    ],
+    "ascent_between_bands_seconds": [
+      0.5999999999999979,
+      0.8000000000000007
+    ],
+    "reference_band_cycle_seconds": [
+      2.1999999999999993,
+      2.3999999999999986
+    ],
+    "independent_timing_accuracy_measured": false,
+    "limits": "Intervals bracket reference-band crossings only; lower-band residence is not a proven stationary pause. No suitable-speed or form verdict."
+  },
+  "historical_results_unchanged": true
+}

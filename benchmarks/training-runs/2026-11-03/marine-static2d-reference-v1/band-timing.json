@@ -1,0 +1,62 @@
+{
+  "events": {
+    "leave_upper": {
+      "sample_indices": [
+        3,
+        4
+      ],
+      "time_interval_seconds": [
+        0.1875,
+        0.25
+      ]
+    },
+    "enter_lower": {
+      "sample_indices": [
+        21,
+        22
+      ],
+      "time_interval_seconds": [
+        1.3125,
+        1.375
+      ]
+    },
+    "leave_lower": {
+      "sample_indices": [
+        25,
+        26
+      ],
+      "time_interval_seconds": [
+        1.5625,
+        1.625
+      ]
+    },
+    "return_upper": {
+      "sample_indices": [
+        31,
+        32
+      ],
+      "time_interval_seconds": [
+        1.9375,
+        2.0
+      ]
+    }
+  },
+  "descent_between_bands_seconds": [
+    1.0625,
+    1.1875
+  ],
+  "lower_band_region_seconds": [
+    0.1875,
+    0.3125
+  ],
+  "ascent_between_bands_seconds": [
+    0.3125,
+    0.4375
+  ],
+  "reference_band_cycle_seconds": [
+    1.6875,
+    1.8125
+  ],
+  "independent_timing_accuracy_measured": false,
+  "limits": "Intervals bracket reference-band crossings only; lower-band residence is not a proven stationary pause. No suitable-speed or form verdict."
+}

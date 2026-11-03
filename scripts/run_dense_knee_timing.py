@@ -3,9 +3,32 @@ import argparse
 import datetime
 import hashlib
 import json
+import math
 from pathlib import Path
 
 from scripts.inspect_knee_landmarks import projected_angle, plot
+
+
+def calibrated_bands(rows, *, maximum_gap=.101):
+    angles=[r['projected_internal_angle_degrees'] for r in rows]
+    if not angles or any(a is None or not math.isfinite(a) for a in angles):raise ValueError('Complete finite angle samples required')
+    high=(angles[0]+angles[-1])/2
+    low=min(angles)
+    if high-low<20:raise ValueError('Insufficient observed range for calibration')
+    return dict(reference_high_angle=high,reference_low_angle=low,
+                standing_progress_threshold=.1,low_progress_threshold=.9,
+                maximum_crossing_bracket_width_seconds=maximum_gap,
+                calibration='mean endpoint angle and minimum observed angle; offline empirical anchors, not anatomical event truth')
+
+
+def planned_frame_indices(stage, count, rows):
+    if not 1<=count<=45:raise ValueError('Frame budget exceeded')
+    if stage=='first':
+        if rows:raise ValueError('First stage must be empty')
+        return [0]
+    if stage!='rest' or len(rows)!=1 or not rows[0].get('usable'):
+        raise ValueError('One successful first sample required')
+    return range(1,count)
 
 
 def band_intervals(rows, card):
@@ -44,10 +67,13 @@ def band_intervals(rows, card):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--stage',choices=['first','rest'],required=True)
-    args=parser.parse_args();root=Path('benchmarks/training-runs/2026-11-03/knee-dense-timing-v1')
-    private=Path('benchmarks/private/knee-dense-timing-v1');packet=private/'packet'
+    parser.add_argument('--root',type=Path,default=Path('benchmarks/training-runs/2026-11-03/knee-dense-timing-v1'))
+    parser.add_argument('--private',type=Path,default=Path('benchmarks/private/knee-dense-timing-v1'))
+    args=parser.parse_args();root=args.root
+    private=args.private;packet=private/'packet'
     card=json.loads((root/'CARD.json').read_text());manifest=json.loads((packet/'manifest.json').read_text());runtime=json.loads((root/'runtime-preflight.json').read_text())
-    assert len(manifest['frames'])==31 and runtime['initialized_and_closed']
+    count=card.get('frame_count',31);side=card.get('side','left')
+    assert len(manifest['frames'])==count and runtime['initialized_and_closed']
     def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
     def write(name,value):(root/name).write_text(json.dumps(value,indent=2,allow_nan=False)+'\n')
     def guard():
@@ -57,12 +83,12 @@ def main():
     identity=dict(runner_sha256=sha(__file__),card_sha256=sha(root/'CARD.json'),manifest_sha256=sha(packet/'manifest.json'),configuration=runtime['configuration'],assets=runtime['assets'])
     if args.stage=='first':
         if (root/'runner-contract.json').exists():raise FileExistsError('No repeated run')
-        write('runner-contract.json',identity);rows=[];indices=[0]
+        write('runner-contract.json',identity);rows=[]
     else:
         if json.loads((root/'runner-contract.json').read_text())!=identity:raise ValueError('Runner/input contract changed')
         rows=json.loads((root/'observations.json').read_text())
         if len(rows)!=1 or not rows[0].get('usable') or (root/'inference-stop.json').exists():raise ValueError('Not a first successful stage')
-        indices=range(1,31)
+    indices=planned_frame_indices(args.stage,count,rows)
     import mediapipe as mp
     import numpy as np
     from PIL import Image
@@ -78,14 +104,17 @@ def main():
             if not result.pose_landmarks:
                 row.update(status='no_pose',usable=False);write('observations.json',rows);write('inference-stop.json',dict(reason='no_pose',index=i));return
             pts=[[float(p.x),float(p.y),float(p.z),float(p.visibility)] for p in result.pose_landmarks.landmark]
-            angle=projected_angle(pts,*im.size,'left');minimum=min(pts[j][3] for j in [23,25,27])
+            chain={'left':[23,25,27],'right':[24,26,28]}[side]
+            angle=projected_angle(pts,*im.size,side);minimum=min(pts[j][3] for j in chain)
             row.update(status='completed',usable=angle is not None,points=pts,minimum_visibility=minimum,projected_internal_angle_degrees=angle)
             write('observations.json',rows)
             if angle is None:write('inference-stop.json',dict(reason='unusable_fixed_leg',index=i));return
     if args.stage=='first':
-        plot(packet/manifest['frames'][0]['file'],rows[0]['points'],['left'],private/'first-overlay.png','Athletic dense timing | first fixed-leg check |22.800s')
+        plot(packet/manifest['frames'][0]['file'],rows[0]['points'],[side],private/'first-overlay.png',card.get('clip_name','Athletic dense timing')+' | first fixed-leg check')
     else:
-        try:write('band-timing.json',band_intervals(rows,card))
+        settings=calibrated_bands(rows) if card.get('calibration_mode')=='endpoint_min_v1' else card
+        if card.get('calibration_mode')=='endpoint_min_v1':write('derived-calibration.json',settings)
+        try:write('band-timing.json',band_intervals(rows,settings))
         except ValueError as e:write('timing-stop.json',dict(reason=str(e)))
 
 

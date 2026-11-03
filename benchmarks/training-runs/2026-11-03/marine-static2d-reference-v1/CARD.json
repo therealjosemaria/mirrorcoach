@@ -1,0 +1,41 @@
+{
+  "question": "Can the approved Marine first repetition yield usable fixed-leg projected2D timing with the same pose settings and a shared band definition for cached Athletic?",
+  "clip_name": "Marine Bodyweight Squat \u2014 ORIGINAL \u2014 14 seconds | first repetition",
+  "frame_count": 45,
+  "side": "right",
+  "indices": [
+    24,
+    26,
+    28
+  ],
+  "calibration_mode": "endpoint_min_v1",
+  "calibration_rule": "Upper=mean first/last angle; lower=minimum observed angle; frozen10/90progress bands; same rule recomputed separately on saved Athletic",
+  "metric_id": "mediapipe-0.10.21-full-static/projected-image-knee-internal-angle/aspect-correct/endpoint-min-normalized/10-90/v1",
+  "same_extractor_as_Athletic": true,
+  "sampling": {
+    "start": 0.0,
+    "end": 2.75,
+    "native_fps": 16,
+    "original_playback_offset": 17
+  },
+  "limits": {
+    "maximum_detections": 45,
+    "maximum_minutes": 30,
+    "maximum_packet_bytes": 8388608,
+    "training_updates": 0,
+    "new_sources": 0,
+    "paid_compute": 0,
+    "constructor_preflights": 1
+  },
+  "pass_criteria": [
+    "All45fixed-right-leg samples in frame with minimum visibility>=0.6; first and dense overlays plausible",
+    "One ordered upper/lower reference-band cycle,all crossing brackets<=0.101s",
+    "Shared2Dmetric/config and normalization rule match cached Athletic; report viewpoint/context limits without claiming universal correctness"
+  ],
+  "stop": "No retries,other leg/model,extra frames or threshold retuning; stop on missing/unusable pose,wrong placement,ambiguous crossings or deadline",
+  "comparison_scope": "Descriptive offline matched-metric interval comparison only; different people/viewpoints remain; no actual training instruction or live cue",
+  "frozen_at_utc": "2026-11-03T09:37:10.048683+00:00",
+  "deadline_utc": "2026-11-03T10:02:10.048683+00:00",
+  "preparation_reserve_minutes": 5,
+  "source_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086"
+}

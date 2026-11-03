@@ -1,5 +1,14 @@
 # Next increment: one visible knee-bend observation
 
+Latest authorized Marine static2Dextraction completed45/45poses,but tempo reference
+not accepted. Dense low-squat review found projected hip–knee span6–8pixels and
+132→150→131degree adjacent jumps despite visibility about0.99. Shared static2D
+settings/calibration compute bands,but do not establish reliable cross-view timing.
+Read `../benchmarks/training-runs/2026-11-03/marine-static2d-reference-v1/RESULTS.md`.
+No advice/training/retries;user recovered disk space,no agent deletion. Proposed
+next is cached pelvis-relative-to-ankle vertical motion for timing,using existing
+reviewed marks/clock controls,zero new pose calls. Not run or automatically authorized.
+
 Latest authorized reference/tempo-response probe passed5/5known phase-clock
 replays plus10/10unchanged synthetic contract controls. Marine first-rep cached
 features reused,zero new pose/model calls or training. Specific slower/quicker

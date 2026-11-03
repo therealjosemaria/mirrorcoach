@@ -167,6 +167,13 @@ training. Specific slower/quicker phase wording and silence are tested offline.
 Read tempo-feedback-probe-v1/RESULTS.md. Legacy Marine cache is smoothed world-space,
 Athletic uses static2D; do not mix their timing calibrations. Proposed next is a
 compatible static2DMarine reference extraction,not an automatically authorized run.
+That extraction was user-authorized and completed45/45poses,minimum visibility
+0.991,but reference suitability failed dense review:near-bottom projected hip–knee
+span6–8pixels and132→150→131degree jumps. Shared2Dextractor/bands alone do not
+establish reliable cross-view tempo advice. Read marine-static2d-reference-v1/
+RESULTS.md. No advice/training/retries/deletion;user resolved storage personally.
+Proposed next:cached pelvis-to-ankle vertical motion timing with existing reviewed
+events/clock controls,zero new pose calls. Not automatically authorized.
 The36update isolation proposal and broader model-comparison/coaching plans are
 on hold. This protocol edit authorizes no model call, training or new acquisition.
 
@@ -185,7 +192,7 @@ commit afterward. Git history and compact reproducibility records are durable
 project memory. Never claim an unverified push succeeded.
 
 Run `.venv/bin/python -m pytest -q` after meaningful Python changes. Integration
-tests require loopback permission. Latest development suite:402tests plus four
+tests require loopback permission. Latest development suite:406tests plus four
 subtests and two optional Pillow tests skipped there but passed in the existing
 image environment (archival348), with one pre-existing configuration warning. These are engineering
 tests, not a neural quality benchmark. Do not install new dependencies, incur

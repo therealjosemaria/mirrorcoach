@@ -1,0 +1,16 @@
+{
+  "runner_sha256": "5f7165524ced88a54dcc2ab3782fb1280aa0161549677e5cafabbc21d29b9102",
+  "card_sha256": "394e18edbe330f14c738533a09bdf17c887380b2dacd9c55fc784abf90401396",
+  "manifest_sha256": "25e13ca2c14c41e4fb72d607e79c9997f4ec56ca24afaa9c8900bb9019553995",
+  "configuration": {
+    "static_image_mode": true,
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "enable_segmentation": false,
+    "min_detection_confidence": 0.5
+  },
+  "assets": {
+    "modules/pose_landmark/pose_landmark_full.tflite": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+    "modules/pose_detection/pose_detection.tflite": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c"
+  }
+}

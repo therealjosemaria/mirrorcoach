@@ -7,6 +7,17 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 3 November
 
+**Marine static2Dcompleted; projected-knee tempo reference not accepted.**
+Read `../benchmarks/training-runs/2026-11-03/marine-static2d-reference-v1/RESULTS.md`.
+Same Athletic staticFull/settings,45nativefirst-rep frames,45poses,min visibility
+0.991. First overlay plausible;low-position projected hip–knee span6–8pixels and
+132→150→131degree adjacent jumps make dense timing reference unreliable. Shared
+endpoint/minimum10/90rule computed on both recordings;historical outputs unchanged.
+Arithmetic passes,visual reference suitability does not;no speed advice. User
+freed disk space personally;agent deleted nothing. Completed within original
+deadline/no retries/training.406tests+four subtests pass,two optional tests skipped,
+existing warning. Proposed cached pelvis-to-ankle motion timing test has not run.
+
 **Marine reference/tempo-response controls pass offline; pipeline transfer open.**
 Read `../benchmarks/training-runs/2026-11-03/tempo-feedback-probe-v1/RESULTS.md`.
 Verified existing clip/features on Pi;45numeric rows transferred,zero new model

@@ -1,0 +1,46 @@
+{
+  "estimator_space_and_configuration_match": true,
+  "all45poses_returned": true,
+  "first_overlay_plausible": true,
+  "dense_reference_accepted": false,
+  "physical_leg_identity_independently_verified": false,
+  "review": "Near low squat, projected hip-to-knee segment is very short; adjacent-frame shifts produce a sharp angle jump despite high visibility. Placement/foreshortening cannot be disentangled as independent anatomy from these images. Do not accept this signal as a cross-view tempo reference.",
+  "examples": [
+    {
+      "index": 0,
+      "clip_seconds": 0.0,
+      "angle": 175.81317658185253,
+      "projected_hip_knee_pixels": 35.998585044594385,
+      "minimum_visibility": 0.9955405592918396
+    },
+    {
+      "index": 17,
+      "clip_seconds": 1.0625,
+      "angle": 131.75937292562662,
+      "projected_hip_knee_pixels": 7.43785502435796,
+      "minimum_visibility": 0.9929870963096619
+    },
+    {
+      "index": 18,
+      "clip_seconds": 1.125,
+      "angle": 149.52914003306574,
+      "projected_hip_knee_pixels": 6.299937698666507,
+      "minimum_visibility": 0.9930803179740906
+    },
+    {
+      "index": 19,
+      "clip_seconds": 1.1875,
+      "angle": 130.90990710862434,
+      "projected_hip_knee_pixels": 7.748589451501068,
+      "minimum_visibility": 0.9915246367454529
+    },
+    {
+      "index": 24,
+      "clip_seconds": 1.5,
+      "angle": 125.3066010074082,
+      "projected_hip_knee_pixels": 14.642282258620437,
+      "minimum_visibility": 0.9939948916435242
+    }
+  ],
+  "model_visibility_is_not_accuracy_probability": true
+}
