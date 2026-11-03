@@ -1,7 +1,8 @@
 # Training and development protocol
 
-Current scope: finish the archive and handoff; no new experiment is authorized
-by this document. See `TRAINING_HANDOFF.md` for the actual state, assets and results.
+Current scope: Jose resumed bounded development after the archive on3November.
+The authorized field-balanced pilot completed and was rejected. This document
+does not authorize automatic extra epochs or new acquisition. See `TRAINING_HANDOFF.md` for the actual state, assets and results.
 The original protocol is preserved in `history/` for historical interpretation.
 
 ## 1. Start from the actual state

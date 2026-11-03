@@ -2,7 +2,32 @@
 
 **Archive date:** 3 November 2026 (UTC).
 **Repository:** `therealjosemaria/mirrorcoach`, private, branch `main`.
-**Current task:** archive the work and stop experiments so development can continue elsewhere.
+**Current task:** bounded development resumed by Jose after the archive;
+latest field-balanced pilot completed and rejected. Incumbent remains step152.
+
+## Latest continuation on 3 November
+
+Read `../benchmarks/training-runs/2026-11-03/field-balanced-v1/RESULTS.md` before
+using older proposed next actions. The previously proposed equal mean-per-field
+objective has now been TESTED: same six fit inputs, full+duplicate-full views,
+step152 adapter/Adam start, same order and Adam2e-5. Activity/cue value losses
+receive0.5each; other completion tokens receive no deliberate loss. One branch
+stopped after12updates at step164, before48, because same-case activity retention
+fell6/6→3/6. Positive fit instruction support0/4; complete fit null contexts1/2,
+although null-cue silence2/2. Held-specific target failed. Development scores are
+unmeasured/null because the fit gate failed; final15sources remain sealed.
+
+Reject field-balanced164; keep152. Parent/frozen-base checks and terminal reload
+passed. Optimizer19.56s,total100.22s,peakMLX5.13GB (notRSS).356tests and4subtests
+pass with the existing warning. No source acquisition, teacher call, dependency,
+paid compute, deployment or checkpoint deletion. Candidate tensors are local
+ignored assets; only metadata and compact evidence are published. The historical
+24-directory inventory does not include this new separate candidate.
+
+Next work needs a justified data/retention or representation hypothesis, not an
+automatic loss-weight/LR/epoch sweep. Deliver numeric settings before a new run.
+The archive sections below preserve the earlier state and proposal as history.
+
 
 This is the current entry point. Read `../AGENTS.md` and `TRAINING_PROTOCOL.md`
 after this document. Earlier “not started,” “setup next,” bilingual and proposed
@@ -18,10 +43,11 @@ coach yet.** Step 152 is the retained development incumbent for improved activit
 structured output and uncertainty behavior. Its useful coaching cues remain weak.
 No later candidate passed the declared coaching and preservation criteria.
 
-The latest paired torso experiment completed two independent 48-update branches
+The archived paired torso experiment completed two independent 48-update branches
 from step 152. Both reached their own global step 200 and were rejected. Neither
-branch replaces the incumbent. No more training, acquisition, university inference
-or deployment is requested as part of this archival task. The Mac audit found no
+branch replaces the incumbent. No training, acquisition, university inference
+or deployment was requested as part of that archival task; the later authorized
+continuation is recorded above. The Mac audit found no
 active project training job. Historical interrupted statuses are retained as evidence.
 
 ## 2. Governing product and learning direction

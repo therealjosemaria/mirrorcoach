@@ -1,0 +1,165 @@
+{
+  "status": "complete",
+  "events": [
+    {
+      "event": "started",
+      "elapsed": 0.007093333173543215,
+      "branch": "field-balanced-v1",
+      "parent_hashes": {
+        "adapters.safetensors": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+        "optimizer_state.safetensors": "1affe19a413637349e02e96ac2394430357c1fa2ab00ed92a2fa3bbac056a56a"
+      },
+      "packet_sha256": "52f921e03b8b38a90efd04c1de39e089d83738d6dc5237fd179fca411108b619",
+      "helper_sha256": "97f679fe126b26795ffa23dbb8cc1927010490f4defa566956ab4d21b294e2dc",
+      "objective": "0.5*meanCE(activity_value)+0.5*meanCE(cue_value)",
+      "runtime": {
+        "mlx": "0.32.4",
+        "mlx-vlm": "0.7.11",
+        "numpy": "2.5.4",
+        "transformers": "5.22.1"
+      }
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 11.796722708269954,
+      "arm": "control",
+      "label": "baseline-fit",
+      "complete": 0,
+      "total": 6,
+      "supported": 0
+    },
+    {
+      "event": "retention",
+      "elapsed": 21.750450749881566,
+      "arm": "control",
+      "label": "baseline",
+      "same_six_preserved": true,
+      "correct": 6
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 46.39968162495643,
+      "arm": "control",
+      "label": "fit-after-6",
+      "complete": 1,
+      "total": 6,
+      "supported": 0
+    },
+    {
+      "event": "retention",
+      "elapsed": 63.315517500042915,
+      "arm": "control",
+      "label": "after-6",
+      "same_six_preserved": true,
+      "correct": 6
+    },
+    {
+      "event": "learning_check",
+      "elapsed": 63.31579154217616,
+      "updates": 6,
+      "same_six_preserved": true,
+      "latest_loss": 1.252347707748413
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 80.69994762493297,
+      "arm": "control",
+      "label": "fit-after-12",
+      "complete": 1,
+      "total": 6,
+      "supported": 0
+    },
+    {
+      "event": "retention",
+      "elapsed": 97.82028354192153,
+      "arm": "control",
+      "label": "after-12",
+      "same_six_preserved": false,
+      "correct": 3
+    },
+    {
+      "event": "learning_check",
+      "elapsed": 97.82052433304489,
+      "updates": 12,
+      "same_six_preserved": false,
+      "latest_loss": 1.3064370155334473
+    },
+    {
+      "event": "complete",
+      "elapsed": 100.21675758296624,
+      "result": {
+        "branch": "field-balanced-v1",
+        "updates": 12,
+        "global_step": 164,
+        "stop_reason": "same_case_retention_regression",
+        "fit_null_complete": 1,
+        "fit_null_total": 2,
+        "held_specific_complete": false,
+        "same_six_preserved": false,
+        "fit_gate_passed": false,
+        "development_evaluated": false,
+        "development_complete": 0,
+        "development_supported": 0,
+        "development_unsupported": 0,
+        "frozen_base_unchanged": true,
+        "parent_unchanged": true,
+        "changed_adapter_tensors": 16,
+        "optimizer_seconds": 19.55696645891294,
+        "peak_mlx_bytes": 5129333568,
+        "incumbent": "step152",
+        "product_accepted": false,
+        "reload_exact": true,
+        "total_seconds": 100.21641562506557
+      },
+      "status": "complete"
+    }
+  ],
+  "branch": "field-balanced-v1",
+  "parent_hashes": {
+    "adapters.safetensors": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+    "optimizer_state.safetensors": "1affe19a413637349e02e96ac2394430357c1fa2ab00ed92a2fa3bbac056a56a"
+  },
+  "packet_sha256": "52f921e03b8b38a90efd04c1de39e089d83738d6dc5237fd179fca411108b619",
+  "helper_sha256": "97f679fe126b26795ffa23dbb8cc1927010490f4defa566956ab4d21b294e2dc",
+  "objective": "0.5*meanCE(activity_value)+0.5*meanCE(cue_value)",
+  "runtime": {
+    "mlx": "0.32.4",
+    "mlx-vlm": "0.7.11",
+    "numpy": "2.5.4",
+    "transformers": "5.22.1"
+  },
+  "event": "complete",
+  "arm": "control",
+  "label": "after-12",
+  "complete": 1,
+  "total": 6,
+  "supported": 0,
+  "same_six_preserved": false,
+  "correct": 3,
+  "updates": 12,
+  "latest_loss": 1.3064370155334473,
+  "result": {
+    "branch": "field-balanced-v1",
+    "updates": 12,
+    "global_step": 164,
+    "stop_reason": "same_case_retention_regression",
+    "fit_null_complete": 1,
+    "fit_null_total": 2,
+    "held_specific_complete": false,
+    "same_six_preserved": false,
+    "fit_gate_passed": false,
+    "development_evaluated": false,
+    "development_complete": 0,
+    "development_supported": 0,
+    "development_unsupported": 0,
+    "frozen_base_unchanged": true,
+    "parent_unchanged": true,
+    "changed_adapter_tensors": 16,
+    "optimizer_seconds": 19.55696645891294,
+    "peak_mlx_bytes": 5129333568,
+    "incumbent": "step152",
+    "product_accepted": false,
+    "reload_exact": true,
+    "total_seconds": 100.21641562506557
+  }
+}

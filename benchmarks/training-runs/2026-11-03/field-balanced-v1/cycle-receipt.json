@@ -1,0 +1,45 @@
+{
+  "decision": "reject",
+  "incumbent": "step152",
+  "candidate_branch": "field-balanced-v1",
+  "candidate_step": 164,
+  "updates": 12,
+  "old_correct_before": 6,
+  "old_correct_after": 3,
+  "lost_exact_cases": [
+    "zawXRtyOTuA-2-6",
+    "zawXRtyOTuA-12-16",
+    "xsjkOnpLuFg-28-32"
+  ],
+  "fit_complete_before": 0,
+  "fit_complete_after": 1,
+  "fit_null_cue_abstention": 2,
+  "fit_null_complete_responses": 1,
+  "fit_positive_cue_support": 0,
+  "development_metrics": null,
+  "development_skip_reason": "Declared fit/retention gate failed; not zero measured accuracy",
+  "sealed_final_processed": false,
+  "uniform_control_same_update_reference": {
+    "fit-after-12.json": {
+      "sha256": "954862e2678608e752a555469ceae6263b5d73bc04741b34636e284c0cb39914",
+      "activity_correct": 3,
+      "complete": 0
+    },
+    "after-12-retention.json": {
+      "sha256": "359d6949e45b43cafbabae06d3409d35b89b5d0efc0adcb660884573adae338e",
+      "activity_correct": 6,
+      "complete": 0
+    }
+  },
+  "new_candidate_backup": "Local ignored directory only; no second-copy assertion",
+  "candidate_checkpoint_metadata": "evidence/control/terminal-checkpoint/checkpoint.json",
+  "engineering_tests": 356,
+  "engineering_subtests": 4,
+  "engineering_warning": "pre-existing pytest config warning",
+  "optimizer_seconds": 19.55696645891294,
+  "total_seconds": 100.21641562506557,
+  "peak_mlx_bytes": 5129333568,
+  "peak_metric": "MLX allocator, not RSS/system RAM",
+  "parent_base_unchanged": true,
+  "reload_exact": true
+}
