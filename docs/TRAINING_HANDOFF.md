@@ -7,6 +7,16 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 4 November
 
+**Unchanged stance transfer passes2/2on UCLA,including nonidentical match.**
+Read `../benchmarks/training-runs/2026-11-04/stance-transfer-v1/RESULTS.md`.
+Native11.512/17.217/19.486sframes,reference and two distinct queries. Relative
+widths0.59334/1.03690give specific widening cue/no cue under unchanged method and
+10%band. Three pose calls,preflight/visual gates,zero retries/training/retuning.
+No observed placement/comparison/action failure;no learnable gap established.
+417tests+four subtests pass,two skips,existing warning. One additional exposed
+recording with its own reference only;not general or live validation. No further
+experiment automatically authorized;preserve the working component and scope.
+
 **Runtime restored; unchanged stance-reference task passes3/3locally.**
 Read `../benchmarks/training-runs/2026-11-04/stance-reference-run-v2/RESULTS.md`.
 Isolated /private/tmp/mirrorpt-pose-0.10.21 restored exact package and model hashes;

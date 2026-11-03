@@ -1,3 +1,20 @@
+# Current result: unchanged stance method passes a different-recording transfer
+
+Read `../benchmarks/training-runs/2026-11-04/stance-transfer-v1/RESULTS.md`.
+User authorized the additional recording,nonidentical matched control and layer-wise
+failure analysis. UCLA narrower case and genuinely different matched frame both
+passed;three pose calls,unchanged method/rules,no training/retries. No observed
+placement,comparison or cue-selection failure.417tests+four subtests pass.
+
+No new training is justified to fix these successful cases. Preserve this bounded
+working component. Next task is undecided and not automatically authorized;name
+one remaining limitation and coaching outcome before more execution. This is
+same-person reference comparison within each exposed source,not general squat
+assessment,cross-person reference matching,tempo or live speech. No new acquisition,
+model sweep or old training restart follows. Prior guidance preserved below.
+
+## Earlier results and proposals (historical)
+
 # Current result: unchanged stance-reference task passes3/3locally
 
 Read `../benchmarks/training-runs/2026-11-04/stance-reference-run-v2/RESULTS.md`.

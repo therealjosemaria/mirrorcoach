@@ -1,0 +1,17 @@
+{
+  "status": "unchanged_method_transfer_pass",
+  "cases_passed": 2,
+  "cases_required": 2,
+  "nonidentical_matched_control_passed": true,
+  "pose_calls": 3,
+  "training_updates": 0,
+  "method_or_threshold_changes": 0,
+  "retries": 0,
+  "failure_analysis": {
+    "landmark_placement": "No visible placement failure in required joints;qualitative review only.",
+    "comparison": "No observed failure;T1relative0.59334,T2relative1.03690 within frozen10%match band.",
+    "instruction_selection": "No observed failure;approved cue only T1,no cue T2."
+  },
+  "generalization_claim": "One additional exposed recording with its own same-person reference;not population accuracy or cross-person reference transfer.",
+  "completed_at_utc": "2026-11-03T16:44:06.820633+00:00"
+}

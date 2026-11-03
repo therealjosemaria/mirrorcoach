@@ -1,20 +1,18 @@
 # Mirror PT: current agent instructions
 
-Latest user-authorized runtime restoration and unchanged stance test passed3/3.
-Read benchmarks/training-runs/2026-11-04/stance-reference-run-v2/RESULTS.md.
-Isolated runtime:/private/tmp/mirrorpt-pose-0.10.21/bin/python;exact MediaPipe0.10.21
-and both recorded model hashes verified,pip check and zero-image constructor pass.
-Full historical dependency equivalence not claimed;RUNTIME.json and restored
-requirements pin this environment. Three pose calls:no training,retries,threshold,
-code or data changes. S1narrower gives approved width instruction;S2matched is
-silent;S3feet absent gives cannot-assess. Native overlays visually reviewed.
-This is local reference-relative setup feasibility,not general squat coaching,
-independent-person validation,tempo or live speech. No new application code this
-recovery cycle;415tests+four subtests is the earlier v1engineering result.
-Next proposal only:admit one different existing recording and nonidentical matched
-control,unchanged method. No automatic next run,acquisition or training. Previous
-v1import failure and original task freeze remain preserved. Verify runtime path,
-package and model assets before future attempt budgets.
+Latest authorized unchanged-method stance transfer passed2/2comparison cases on
+one different existing recording:UCLA,white UCLA shirt. Read
+benchmarks/training-runs/2026-11-04/stance-transfer-v1/RESULTS.md and SUMMARY.json.
+Reference17.217s,narrower11.512s,nonidentical matched19.486s,all distinct native
+frames. Three detections,zero-image preflight,reference/T1visual gates. Relative
+widths0.59334/1.03690correctly select approved cue/no cue under unchanged10%band.
+No observed landmark,comparison or instruction failure;no training/retuning.
+Core stance method hash unchanged;transfer runner only added,417tests+four
+subtests pass. Prior Royal Navy3/3and earlier failures preserved. This is exposed
+local transfer with each recording's own reference,not cross-person-reference,
+clinical,tempo or live validation. No new acquisition or automatic next run.
+Runtime:/private/tmp/mirrorpt-pose-0.10.21/bin/python;verify package/assets before
+future budgets. Read the result before choosing a named remaining limitation.
 
 This file and `docs/TRAINING_HANDOFF.md` supersede historical next-action notes.
 Read the handoff, `docs/TRAINING_PROTOCOL.md`, and the latest committed cycle
@@ -208,7 +206,7 @@ commit afterward. Git history and compact reproducibility records are durable
 project memory. Never claim an unverified push succeeded.
 
 Run `.venv/bin/python -m pytest -q` after meaningful Python changes. Integration
-tests require loopback permission. Latest development suite:415tests plus four
+tests require loopback permission. Latest development suite:417tests plus four
 subtests and two optional Pillow tests skipped there but passed in the existing
 image environment (archival348), with one pre-existing configuration warning. These are engineering
 tests, not a neural quality benchmark. Do not install new dependencies, incur

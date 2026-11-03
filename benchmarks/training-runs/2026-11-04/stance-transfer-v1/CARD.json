@@ -1,0 +1,145 @@
+{
+  "question": "Does the unchanged reference-relative stance method transfer to one different existing recording,including a nonidentical matched control?",
+  "clip_name": "UCLA — BHIP How to: Air Squat — white UCLA shirt",
+  "source": {
+    "source_id": "zhGVm7IBPuY",
+    "source_family_id": "UCPpw6jRIL1B9nU0k7-GujOQ",
+    "publisher": "UCLA",
+    "title": "BHIP How to: Air Squat",
+    "sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+    "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/zhGVm7IBPuY-480p.mp4",
+    "assigned_role": "training_pool",
+    "model_exposure": {
+      "step152_weight_updates": false,
+      "step304_weight_updates": true,
+      "any_trained_family": true,
+      "old_development_evaluation": false,
+      "step304_new_development_evaluation": false,
+      "school_reused_evaluation": false,
+      "student_calls_before_split": "trainingonly"
+    },
+    "preparation_exposure": {
+      "training_worker_alignment_or_asr": true,
+      "university_candidate_request": true,
+      "acquisition_relevance_review": true
+    },
+    "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+    "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+    "source_duration": 47.577687,
+    "known_related_labels": [
+      "UCPpw6jRIL1B9nU0k7-GujOQ",
+      "UCLA"
+    ],
+    "known_related_component_id": "component:zhGVm7IBPuY"
+  },
+  "source_audit_unit": "ucla-stance",
+  "instruction": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 19.88,
+      "text": " to perform the air squat, place your feet shoulder with a part, chest lifted, shoulders"
+    }
+  ],
+  "source_limits": "Cached source attribution/ASR;not independently heard. Source illustrates widening setup,not a fault or universal anatomical-width truth. Previously exposed training-pool recording;not sealed validation.",
+  "images": {
+    "narrower": {
+      "sha256": "d7d41e6740bdb2f0e5833ec0bfd28675df55969df5e7b8b785353c2465ddabda",
+      "pixel_sha256": "8fb9b8d8d23087912fd74cbbf3796a14b6e7b1c2ab75cbde1df5c29732d27ecd",
+      "source_pts_seconds": 11.512,
+      "view": "delivered_source_frame",
+      "width": 854,
+      "height": 470,
+      "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-stance/frames/frame-01.jpg",
+      "bundle_member": "ucla-stance/frame-01.jpg",
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-transfer-v1/narrower.jpg"
+    },
+    "reference": {
+      "sha256": "7cd7e6f2729a5e6d186ef19717f2df7e98a91b7f56d0895d90c0dd5e47b2e1a8",
+      "pixel_sha256": "1b7b2bbe1525026753f59bf986bb2e08a6a1810acce90ff631afebcb478f8549",
+      "source_pts_seconds": 17.217,
+      "view": "delivered_source_frame",
+      "width": 854,
+      "height": 470,
+      "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-stance/frames/frame-06.jpg",
+      "bundle_member": "ucla-stance/frame-06.jpg",
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-transfer-v1/reference.jpg"
+    },
+    "matched": {
+      "sha256": "15df4c63032c222e73bdfd73515c8e7e1e466f9cf75ba24ea574727f7c7d7acb",
+      "pixel_sha256": "5e42cae870919782165258f2d5539b262e7b310a77c907d0fee6b083b2b10f7b",
+      "source_pts_seconds": 19.486,
+      "view": "delivered_source_frame",
+      "width": 854,
+      "height": 470,
+      "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-stance/frames/frame-08.jpg",
+      "bundle_member": "ucla-stance/frame-08.jpg",
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-transfer-v1/matched.jpg"
+    }
+  },
+  "cases": [
+    {
+      "id": "T1",
+      "current": "narrower",
+      "expected_relationship": "narrower",
+      "expected_action": "widen",
+      "expected_cue": "Move your feet a little farther apart to match this stance."
+    },
+    {
+      "id": "T2",
+      "current": "matched",
+      "expected_relationship": "matches",
+      "expected_action": "none",
+      "expected_cue": null
+    }
+  ],
+  "reference": "reference",
+  "rules": {
+    "minimum_visibility": 0.6,
+    "minimum_shoulder_span_pixels": 20,
+    "minimum_ankle_span_pixels": 10,
+    "relative_match_tolerance": 0.1
+  },
+  "required_points": [
+    11,
+    12,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "configuration": {
+    "static_image_mode": true,
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "enable_segmentation": false,
+    "min_detection_confidence": 0.5
+  },
+  "mediapipe": "0.10.21",
+  "model_assets": {
+    "modules/pose_landmark/pose_landmark_full.tflite": {
+      "sha256": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+      "bytes": 6440512
+    },
+    "modules/pose_detection/pose_detection.tflite": {
+      "sha256": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c",
+      "bytes": 2959046
+    }
+  },
+  "method_sha256": "de067092ca55e0fb8a2e071f2d5c229768a813f1ced107676e776e660e8e801a",
+  "frozen_at_utc": "2026-11-03T16:39:40.545841+00:00",
+  "caps": {
+    "max_detections": 3,
+    "max_minutes": 60,
+    "new_sources": 0,
+    "training_updates": 0,
+    "retuning": 0,
+    "retries": 0
+  },
+  "pass": "Both real nonidentical comparison cases must match expected relationship/action/cue;required landmark placement visually plausible. No fixed cue or identity shortcut. All outputs kept.",
+  "stop": "Reference unusable,implausible joints,wrong/unsupported first case,runtime/resource failure;stop without retries/retuning;unrun case stays unmeasured.",
+  "failure_attribution": "Separate landmark visibility/placement,proxy comparison despite plausible landmarks,and downstream cue/action mapping. Report uncertainty;no causal certainty from a single pair.",
+  "visual_admission": "Native source sheets show foot widening and later stable stance without camera cut/zoom. Ref/current actor same within this source;ref/current images all different hashes. Native exact frames inspected before inference;no labels from detector."
+}
