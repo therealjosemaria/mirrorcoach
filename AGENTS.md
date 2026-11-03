@@ -7,6 +7,13 @@ archive on3November. The field-balanced pilot has completed and was rejected.
 Read its results before declaring another run; no automatic budget extension,
 new acquisition or restart of rejected weights follows.
 
+Latest continuation: pipeline-audit-v1 completed without model calls or updates.
+Read benchmarks/training-runs/2026-11-03/pipeline-audit-v1/RESULTS.md and
+TASK_CONTRACT.md before proposing further training. Thirty existing sections from
+sixteen recordings were visually/source-text reviewed:22contextual candidates,
+8requiring revision;none automatically training-ready. Preserve exposed families.
+This audit authorizes no optimizer run, acquisition or historical rescoring.
+
 ## Product and learning contract
 
 Build an offline-tested personal trainer for standard bodyweight squats, eventually
@@ -103,7 +110,7 @@ commit afterward. Git history and compact reproducibility records are durable
 project memory. Never claim an unverified push succeeded.
 
 Run `.venv/bin/python -m pytest -q` after meaningful Python changes. Integration
-tests require loopback permission. Latest development suite:356tests plus four
+tests require loopback permission. Latest development suite:365tests plus four
 subtests (archival348), with one pre-existing configuration warning. These are engineering
 tests, not a neural quality benchmark. Do not install new dependencies, incur
 compute costs, upload media, change production defaults or alter security settings

@@ -7,6 +7,19 @@ latest field-balanced pilot completed and rejected. Incumbent remains step152.
 
 ## Latest continuation on 3 November
 
+**Pipeline/task audit completed after the rejected field-balanced pilot.** Read
+`../benchmarks/training-runs/2026-11-03/pipeline-audit-v1/RESULTS.md` and its
+`TASK_CONTRACT.md` first. Thirty sections from sixteen training-pool recordings
+were reviewed using existing checked frames and hash-verified cached native ASR.
+Twenty-two are contextual candidates and eight require revision; all remain
+not training-ready. Eight records belong to previously exposed diagnostic families.
+No model calls, optimizer updates, acquisition, split changes or historical
+rescoring occurred. Step152 remains incumbent. Next work is an explicit task,
+component-specific semantic rubric and packet repair, followed by a separately
+declared bounded fit test; no automatic retraining follows this audit.
+Validation:365tests plus four subtests pass, with the existing configuration
+warning; archive verifier reports2,173mapped references and no errors.
+
 Read `../benchmarks/training-runs/2026-11-03/field-balanced-v1/RESULTS.md` before
 using older proposed next actions. The previously proposed equal mean-per-field
 objective has now been TESTED: same six fit inputs, full+duplicate-full views,

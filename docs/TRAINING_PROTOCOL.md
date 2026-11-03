@@ -3,6 +3,10 @@
 Current scope: Jose resumed bounded development after the archive on3November.
 The authorized field-balanced pilot completed and was rejected. This document
 does not authorize automatic extra epochs or new acquisition. See `TRAINING_HANDOFF.md` for the actual state, assets and results.
+The subsequent no-training pipeline audit is recorded in
+`../benchmarks/training-runs/2026-11-03/pipeline-audit-v1/RESULTS.md`.
+Its prospective task/packet contract must be resolved before another run; it does
+not retroactively change historical labels, prompts or checkpoint acceptance.
 The original protocol is preserved in `history/` for historical interpretation.
 
 ## 1. Start from the actual state

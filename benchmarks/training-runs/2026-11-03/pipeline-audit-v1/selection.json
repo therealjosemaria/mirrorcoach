@@ -1,0 +1,64 @@
+{
+  "authority_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "packets": [
+    {
+      "id": "torso",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/back-dual-view-pilot-v1-delivery/packet.json",
+      "sha256": "52f921e03b8b38a90efd04c1de39e089d83738d6dc5237fd179fca411108b619",
+      "unit_ids": [
+        "back-only-wodstar-chest-maintenance",
+        "back-only-marine-chest-feet",
+        "back-only-emily-bottom-hold-trunk",
+        "back-only-washington-stance-chest",
+        "back-healthfx-front-cycle",
+        "back-healthfx-side-cycle",
+        "back-athletic-side-cycle",
+        "back-scott-front-cycles",
+        "emily-standing-outro",
+        "healthfx-standing-intro",
+        "washington-no-actor-intro",
+        "scott-incomplete-pelvis-outro"
+      ],
+      "input_status": "executed_control_full_plus_duplicate_full",
+      "frame_root": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames"
+    },
+    {
+      "id": "broader",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/checked-b-v2-delivery/packet.json",
+      "sha256": "27424825c82b6c3c1af2ff214bc2ad0ab0f34764056dceca12d76bcb56e91f1c",
+      "unit_ids": [
+        "navy-stance",
+        "runna-toe-direction",
+        "runna-heels-grounded",
+        "ucla-stance",
+        "ucla-chest-maintenance",
+        "welift-stance",
+        "welift-knee-direction",
+        "canberra-chest-maintenance",
+        "canberra-knee-direction",
+        "washington-stance-chest",
+        "washington-knee-direction",
+        "hawkes-stance",
+        "hawkes-knees-back",
+        "seric-stance-translated"
+      ],
+      "input_status": "prepared_source_frames_not_executed_student_inputs",
+      "frame_bundle": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/checked-b-v2-delivery/checked-training-frame-bundle.tar",
+      "frame_bundle_sha256": "795720664df42605c73aa09f181839be075767dd185e888dd82b8cf99dc42622"
+    },
+    {
+      "id": "feet",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/foot-only-v2-delivery/packet.json",
+      "sha256": "fe35d00476e1e0d9d6af89b12d1838deb15a7907e556f3cdd48f09a3ca531d40",
+      "unit_ids": [
+        "foot-fittr-held",
+        "foot-formfirst-cycle",
+        "foot-athletic-front-held",
+        "foot-scott-front-cycles"
+      ],
+      "input_status": "prepared_source_frames_not_executed_student_inputs",
+      "frame_bundle": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/foot-only-v2-delivery/checked-foot-v2-additions-frame-bundle.tar",
+      "frame_bundle_sha256": "3771fe3b18db04297eb9f9b28e669a74df6d54e81f0b833faaba024f03f2bbbc"
+    }
+  ]
+}

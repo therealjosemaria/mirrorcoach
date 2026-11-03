@@ -1,0 +1,139 @@
+{
+  "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/experiment-run/control/target-mask-token-audit.json",
+  "sha256": "b4e442c0aea8474e7b97cc6ee316b3a23fbbf586935c8d3a6928fd9834faf70c",
+  "records": [
+    {
+      "unit_id": "back-only-wodstar-chest-maintenance",
+      "merged_visual_tokens": 288,
+      "source_times": [
+        21.021,
+        22.439083,
+        24.566208,
+        25.984292
+      ],
+      "task_without_visual_placeholders": "<|im_start|>user\n<0.7 seconds><|vision_start|><|vision_end|><4.3 seconds><|vision_start|><|vision_end|><0.7 seconds><|vision_start|><|vision_end|><4.3 seconds><|vision_start|><|vision_end|>Inspect two synchronized views of the same source times. View1 gives context;view2 may duplicate it or show the torso closer. Focus on single woman in dark sports top and shorts. Selected exercise:standard unloaded bodyweight squat. For visible squat movement or a held squat,one affirmative torso-maintenance instruction may apply. For ordinary standing conversation or unavailable torso,cue must be null. Give at most one short English back/chest/torso instruction. Do not give knee,foot,arm or depth cues. Normal forward torso inclination is not automatically wrong. Do not infer exact spinal curvature,bracing,pain or injury risk. Maintenance instruction is not proof of an observed error. If shoulders and pelvis are unavailable,do not assess full torso posture. Return ONLY JSON with activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. correction must be null;these examples do not establish a necessary correction.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "unit_id": "back-only-marine-chest-feet",
+      "merged_visual_tokens": 288,
+      "source_times": [
+        15.503133,
+        17.304933,
+        19.974267,
+        21.776067
+      ],
+      "task_without_visual_placeholders": "<|im_start|>user\n<0.9 seconds><|vision_start|><|vision_end|><5.4 seconds><|vision_start|><|vision_end|><0.9 seconds><|vision_start|><|vision_end|><5.4 seconds><|vision_start|><|vision_end|>Inspect two synchronized views of the same source times. View1 gives context;view2 may duplicate it or show the torso closer. Focus on single man in green shirt and shorts. Selected exercise:standard unloaded bodyweight squat. For visible squat movement or a held squat,one affirmative torso-maintenance instruction may apply. For ordinary standing conversation or unavailable torso,cue must be null. Give at most one short English back/chest/torso instruction. Do not give knee,foot,arm or depth cues. Normal forward torso inclination is not automatically wrong. Do not infer exact spinal curvature,bracing,pain or injury risk. Maintenance instruction is not proof of an observed error. If shoulders and pelvis are unavailable,do not assess full torso posture. Return ONLY JSON with activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. correction must be null;these examples do not establish a necessary correction.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "unit_id": "back-only-emily-bottom-hold-trunk",
+      "merged_visual_tokens": 288,
+      "source_times": [
+        124.4,
+        125.52,
+        127.24,
+        128.36
+      ],
+      "task_without_visual_placeholders": "<|im_start|>user\n<0.6 seconds><|vision_start|><|vision_end|><3.4 seconds><|vision_start|><|vision_end|><0.6 seconds><|vision_start|><|vision_end|><3.4 seconds><|vision_start|><|vision_end|>Inspect two synchronized views of the same source times. View1 gives context;view2 may duplicate it or show the torso closer. Focus on single woman in green top. Selected exercise:standard unloaded bodyweight squat. For visible squat movement or a held squat,one affirmative torso-maintenance instruction may apply. For ordinary standing conversation or unavailable torso,cue must be null. Give at most one short English back/chest/torso instruction. Do not give knee,foot,arm or depth cues. Normal forward torso inclination is not automatically wrong. Do not infer exact spinal curvature,bracing,pain or injury risk. Maintenance instruction is not proof of an observed error. If shoulders and pelvis are unavailable,do not assess full torso posture. Return ONLY JSON with activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. correction must be null;these examples do not establish a necessary correction.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "unit_id": "back-only-washington-stance-chest",
+      "merged_visual_tokens": 288,
+      "source_times": [
+        18.226542,
+        19.019,
+        20.27025,
+        21.062708
+      ],
+      "task_without_visual_placeholders": "<|im_start|>user\n<0.4 seconds><|vision_start|><|vision_end|><2.4 seconds><|vision_start|><|vision_end|><0.4 seconds><|vision_start|><|vision_end|><2.4 seconds><|vision_start|><|vision_end|>Inspect two synchronized views of the same source times. View1 gives context;view2 may duplicate it or show the torso closer. Focus on single man in gray top and red trousers. Selected exercise:standard unloaded bodyweight squat. An affirmative chest/back setup instruction is explicitly requested,including during standing. Give at most one short English back/chest/torso instruction. Do not give knee,foot,arm or depth cues. Normal forward torso inclination is not automatically wrong. Do not infer exact spinal curvature,bracing,pain or injury risk. Maintenance instruction is not proof of an observed error. If shoulders and pelvis are unavailable,do not assess full torso posture. Return ONLY JSON with activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. correction must be null;these examples do not establish a necessary correction.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "unit_id": "emily-standing-outro",
+      "merged_visual_tokens": 288,
+      "source_times": [
+        166.0,
+        166.72,
+        167.44,
+        168.16
+      ],
+      "task_without_visual_placeholders": "<|im_start|>user\n<0.4 seconds><|vision_start|><|vision_end|><1.8 seconds><|vision_start|><|vision_end|><0.4 seconds><|vision_start|><|vision_end|><1.8 seconds><|vision_start|><|vision_end|>Inspect two synchronized views of the same source times. View1 gives context;view2 may duplicate it or show the torso closer. Focus on the visible foreground person, if any. Selected exercise:standard unloaded bodyweight squat. For visible squat movement or a held squat,one affirmative torso-maintenance instruction may apply. For ordinary standing conversation or unavailable torso,cue must be null. Give at most one short English back/chest/torso instruction. Do not give knee,foot,arm or depth cues. Normal forward torso inclination is not automatically wrong. Do not infer exact spinal curvature,bracing,pain or injury risk. Maintenance instruction is not proof of an observed error. If shoulders and pelvis are unavailable,do not assess full torso posture. Return ONLY JSON with activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. correction must be null;these examples do not establish a necessary correction.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "unit_id": "washington-no-actor-intro",
+      "merged_visual_tokens": 288,
+      "source_times": [
+        0.125125,
+        0.583917,
+        1.001,
+        1.459792
+      ],
+      "task_without_visual_placeholders": "<|im_start|>user\n<0.2 seconds><|vision_start|><|vision_end|><1.1 seconds><|vision_start|><|vision_end|><0.2 seconds><|vision_start|><|vision_end|><1.1 seconds><|vision_start|><|vision_end|>Inspect two synchronized views of the same source times. View1 gives context;view2 may duplicate it or show the torso closer. Focus on the visible foreground person, if any. Selected exercise:standard unloaded bodyweight squat. For visible squat movement or a held squat,one affirmative torso-maintenance instruction may apply. For ordinary standing conversation or unavailable torso,cue must be null. Give at most one short English back/chest/torso instruction. Do not give knee,foot,arm or depth cues. Normal forward torso inclination is not automatically wrong. Do not infer exact spinal curvature,bracing,pain or injury risk. Maintenance instruction is not proof of an observed error. If shoulders and pelvis are unavailable,do not assess full torso posture. Return ONLY JSON with activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. correction must be null;these examples do not establish a necessary correction.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "unit_id": "back-healthfx-front-cycle",
+      "merged_visual_tokens": 288,
+      "source_times": [
+        55.2,
+        56.1,
+        57.466667,
+        58.366667
+      ],
+      "task_without_visual_placeholders": "<|im_start|>user\n<0.5 seconds><|vision_start|><|vision_end|><2.7 seconds><|vision_start|><|vision_end|><0.5 seconds><|vision_start|><|vision_end|><2.7 seconds><|vision_start|><|vision_end|>Inspect two synchronized views of the same source times. View1 gives context;view2 may duplicate it or show the torso closer. Focus on single woman in black top and gray trousers. Selected exercise:standard unloaded bodyweight squat. For visible squat movement or a held squat,one affirmative torso-maintenance instruction may apply. For ordinary standing conversation or unavailable torso,cue must be null. Give at most one short English back/chest/torso instruction. Do not give knee,foot,arm or depth cues. Normal forward torso inclination is not automatically wrong. Do not infer exact spinal curvature,bracing,pain or injury risk. Maintenance instruction is not proof of an observed error. If shoulders and pelvis are unavailable,do not assess full torso posture. Return ONLY JSON with activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. correction must be null;these examples do not establish a necessary correction.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "unit_id": "back-healthfx-side-cycle",
+      "merged_visual_tokens": 288,
+      "source_times": [
+        64.6,
+        65.666667,
+        67.3,
+        68.366667
+      ],
+      "task_without_visual_placeholders": "<|im_start|>user\n<0.5 seconds><|vision_start|><|vision_end|><3.2 seconds><|vision_start|><|vision_end|><0.5 seconds><|vision_start|><|vision_end|><3.2 seconds><|vision_start|><|vision_end|>Inspect two synchronized views of the same source times. View1 gives context;view2 may duplicate it or show the torso closer. Focus on single woman in black top and gray trousers. Selected exercise:standard unloaded bodyweight squat. For visible squat movement or a held squat,one affirmative torso-maintenance instruction may apply. For ordinary standing conversation or unavailable torso,cue must be null. Give at most one short English back/chest/torso instruction. Do not give knee,foot,arm or depth cues. Normal forward torso inclination is not automatically wrong. Do not infer exact spinal curvature,bracing,pain or injury risk. Maintenance instruction is not proof of an observed error. If shoulders and pelvis are unavailable,do not assess full torso posture. Return ONLY JSON with activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. correction must be null;these examples do not establish a necessary correction.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "unit_id": "back-athletic-side-cycle",
+      "merged_visual_tokens": 288,
+      "source_times": [
+        23.1,
+        23.766667,
+        24.8,
+        25.466667
+      ],
+      "task_without_visual_placeholders": "<|im_start|>user\n<0.3 seconds><|vision_start|><|vision_end|><2.0 seconds><|vision_start|><|vision_end|><0.3 seconds><|vision_start|><|vision_end|><2.0 seconds><|vision_start|><|vision_end|>Inspect two synchronized views of the same source times. View1 gives context;view2 may duplicate it or show the torso closer. Focus on single man in gray top and maroon trousers. Selected exercise:standard unloaded bodyweight squat. For visible squat movement or a held squat,one affirmative torso-maintenance instruction may apply. For ordinary standing conversation or unavailable torso,cue must be null. Give at most one short English back/chest/torso instruction. Do not give knee,foot,arm or depth cues. Normal forward torso inclination is not automatically wrong. Do not infer exact spinal curvature,bracing,pain or injury risk. Maintenance instruction is not proof of an observed error. If shoulders and pelvis are unavailable,do not assess full torso posture. Return ONLY JSON with activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. correction must be null;these examples do not establish a necessary correction.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "unit_id": "back-scott-front-cycles",
+      "merged_visual_tokens": 288,
+      "source_times": [
+        46.3,
+        47.566667,
+        49.5,
+        50.766667
+      ],
+      "task_without_visual_placeholders": "<|im_start|>user\n<0.6 seconds><|vision_start|><|vision_end|><3.8 seconds><|vision_start|><|vision_end|><0.6 seconds><|vision_start|><|vision_end|><3.8 seconds><|vision_start|><|vision_end|>Inspect two synchronized views of the same source times. View1 gives context;view2 may duplicate it or show the torso closer. Focus on single shirtless man in blue shorts in foreground. Selected exercise:standard unloaded bodyweight squat. For visible squat movement or a held squat,one affirmative torso-maintenance instruction may apply. For ordinary standing conversation or unavailable torso,cue must be null. Give at most one short English back/chest/torso instruction. Do not give knee,foot,arm or depth cues. Normal forward torso inclination is not automatically wrong. Do not infer exact spinal curvature,bracing,pain or injury risk. Maintenance instruction is not proof of an observed error. If shoulders and pelvis are unavailable,do not assess full torso posture. Return ONLY JSON with activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. correction must be null;these examples do not establish a necessary correction.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "unit_id": "healthfx-standing-intro",
+      "merged_visual_tokens": 288,
+      "source_times": [
+        0.1,
+        1.733333,
+        3.333333,
+        4.966667
+      ],
+      "task_without_visual_placeholders": "<|im_start|>user\n<0.8 seconds><|vision_start|><|vision_end|><4.0 seconds><|vision_start|><|vision_end|><0.8 seconds><|vision_start|><|vision_end|><4.0 seconds><|vision_start|><|vision_end|>Inspect two synchronized views of the same source times. View1 gives context;view2 may duplicate it or show the torso closer. Focus on the visible foreground person, if any. Selected exercise:standard unloaded bodyweight squat. For visible squat movement or a held squat,one affirmative torso-maintenance instruction may apply. For ordinary standing conversation or unavailable torso,cue must be null. Give at most one short English back/chest/torso instruction. Do not give knee,foot,arm or depth cues. Normal forward torso inclination is not automatically wrong. Do not infer exact spinal curvature,bracing,pain or injury risk. Maintenance instruction is not proof of an observed error. If shoulders and pelvis are unavailable,do not assess full torso posture. Return ONLY JSON with activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. correction must be null;these examples do not establish a necessary correction.<|im_end|>\n<|im_start|>assistant\n"
+    },
+    {
+      "unit_id": "scott-incomplete-pelvis-outro",
+      "merged_visual_tokens": 288,
+      "source_times": [
+        118.1,
+        119.2,
+        120.266667,
+        121.366667
+      ],
+      "task_without_visual_placeholders": "<|im_start|>user\n<0.6 seconds><|vision_start|><|vision_end|><2.7 seconds><|vision_start|><|vision_end|><0.6 seconds><|vision_start|><|vision_end|><2.7 seconds><|vision_start|><|vision_end|>Inspect two synchronized views of the same source times. View1 gives context;view2 may duplicate it or show the torso closer. Focus on the visible foreground person, if any. Selected exercise:standard unloaded bodyweight squat. For visible squat movement or a held squat,one affirmative torso-maintenance instruction may apply. For ordinary standing conversation or unavailable torso,cue must be null. Give at most one short English back/chest/torso instruction. Do not give knee,foot,arm or depth cues. Normal forward torso inclination is not automatically wrong. Do not infer exact spinal curvature,bracing,pain or injury risk. Maintenance instruction is not proof of an observed error. If shoulders and pelvis are unavailable,do not assess full torso posture. Return ONLY JSON with activity,cue,correction,unknown. activity must be squat,standing,transition,hold,or insufficient_view. correction must be null;these examples do not establish a necessary correction.<|im_end|>\n<|im_start|>assistant\n"
+    }
+  ],
+  "finding": "Historical setup exception, intended actor and maintenance-vs-correction distinction were explicit. No missing-setup-prompt causal claim. Four source instants per input; duplicate stream is not eight instants."
+}
