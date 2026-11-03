@@ -7,6 +7,18 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 3 November
 
+**Applicability review and introspection completed; base comparison also fails.**
+See `../benchmarks/training-runs/2026-11-03/posture-recalibration-v1/RESULTS.md`.
+Original corrective panel still0/6supported opportunities. Positive-maintenance
+teaching already exists in the repaired task. Frozen two-case base-vs-cached152
+probe processed exact historical Washington inputs;one base generation produced
+fenced JSON and off-focus/additional stance,spine,bracing advice. Stopped immediately;
+Emily standing not run. No retry/training;parameter fingerprint unchanged.
+412tests+four subtests pass,two skips,existing warning. Full process reassessment
+separates task drift,duplicate work,late posture checks and engineering proxies
+from product progress. Next proposed complete positive-reference coaching event
+requires a distinct hypothesis/freeze;no further model run automatically authorized.
+
 **Posture decision panel frozen; evidence admission blocks model testing.**
 User approved ten existing-footage cases,one useful posture decision and protocol
 anti-drift update,no training. Knee direction chosen from existing trainer sources.

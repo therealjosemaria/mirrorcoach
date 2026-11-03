@@ -23,6 +23,20 @@ The original protocol is preserved in `history/` for historical interpretation.
 
 ### Coaching milestone first; diagnostics stay subordinate
 
+Before building a quota-sized panel, first establish one supported action example
+and one contrast from the available assets. Do not create six or ten unsupported
+slots and treat filling the form as progress. Instruction,affirmative maintenance
+and needed correction are different tasks;switches must be explicit/versioned,
+with historical failures preserved. Check whether the alternative already exists.
+
+At closure record supported complete coaching events,protected regressions,total
+effort/model calls and the evidence that changes the next decision. Evaluate the
+perceived movement state separately from the final sentence. A fixed cue library
+or valid JSON can help delivery but does not establish posture understanding.
+Do not strip away content errors or count a generic cue plus correct activity as
+useful coaching. An invalid first answer with semantic errors needs a new
+mechanism hypothesis,not repeated formatting/prompt retries.
+
 Each product milestone must name an observable coaching improvement on real
 footage: the intended person, exercise context, one decision/action and an
 evaluation panel. A new joint measurement, test count, transcript receipt,

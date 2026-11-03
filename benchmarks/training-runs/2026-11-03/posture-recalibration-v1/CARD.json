@@ -1,0 +1,35 @@
+{
+  "question": "Does the unchanged pretrained base give a supported positive knee instruction where step152 abstained, without inventing a cue on the existing standing control?",
+  "scope": "Two-case matched base-vs-cached152 diagnostic; NOT the failed corrective panel or general coaching validation.",
+  "cases": [
+    "washington-knee-direction:repaired-v1",
+    "emily-standing-outro:repaired-v1"
+  ],
+  "reference_baseline": "repaired-task-run-v1/evidence/baseline-fit.json",
+  "rubric": "repaired-task-v1/frozen/posture-rubric.json",
+  "input_packet": "repaired-task-v1/frozen/packet.json",
+  "max_new_generations": 2,
+  "training_updates": 0,
+  "new_sources": 0,
+  "paid_compute": 0,
+  "max_active_seconds": 1800,
+  "temperature": 0,
+  "max_tokens": 110,
+  "seed": 42,
+  "mlx_memory_bytes": 6442450944,
+  "cache_bytes": 268435456,
+  "minimum_memory_free_percent": 20,
+  "pass": "Both cases complete under unchanged historical scorer. Report raw responses and semantic limits even if exact wording fails.",
+  "stop": "No retry, prompt/rubric change, new model/download or training. Stop on changed inputs, runtime/resource failure, invalid output or unsupported added action. A valid silence on the positive may still be followed by the one fixed standing control.",
+  "limits": "Base/cached-adapter contrast is descriptive; historical software/environment matching and all input receipts must be checked. It cannot establish independent new-video generalization, adaptive correction or live usefulness.",
+  "frozen_at_utc": "2026-11-03T11:01:09.805371+00:00",
+  "anchors": {
+    "scripts/training/run_repaired_task.py": "28bd0c18d19c04de192ebc80137eef8142820edb07ad6be49702cfe928a6e603",
+    "scripts/training/run_paired_torso_pilot.py": "97f679fe126b26795ffa23dbb8cc1927010490f4defa566956ab4d21b294e2dc",
+    "mirrorcoach/packet_contract.py": "1b6ce604cbc49e84153a64a92917de0594b015c71af5b341ef438b22b58ad320",
+    "benchmarks/training-runs/2026-11-03/repaired-task-v1/frozen/packet.json": "4395515f42b974414a0024f4608d36f25773ec52af5e7d89060ac0316006f47f",
+    "benchmarks/training-runs/2026-11-03/repaired-task-v1/frozen/posture-rubric.json": "04b09ac00683bb33acfdc80e2a9351f1b05cb28d454d1a552031245df7828b68",
+    "benchmarks/training-runs/2026-11-03/repaired-task-run-v1/evidence/baseline-fit.json": "8501eacd03660e40870ec89746619581d71541cde4d028aa38ab90d26f8cff76",
+    "benchmarks/training-runs/2026-11-03/repaired-task-run-v1/evidence/processor-mask-receipts.compact.json": "ec2ca1a2dbcc527b5e97989544bacfd96dd6dd157f0613e5adcd9f13a68a070a"
+  }
+}

@@ -1,4 +1,20 @@
-# Current milestone: one grounded squat-posture coaching decision
+# Current decision: recalibrate around one complete offline coaching event
+
+Latest continuation: applicability reinspection did not admit the corrective panel.
+The positive-maintenance alternative was already in repaired-posture-v1. A new
+matched base-only diagnostic used one generation and stopped on invalid/off-focus
+output;the frozen standing control was not run. No training or useful coaching
+gain. Read `../benchmarks/training-runs/2026-11-03/posture-recalibration-v1/RESULTS.md`
+for the full introspection and exact raw comparison.
+
+Proposed next scope: one complete positive-reference state/phase-to-specific-action
+event plus a standing contrast,then a different eligible recording only after
+useful first evidence. Separate state accuracy from sentence delivery. This is a
+proposal,not an executed event or automatic model/training authorization. Choose a
+distinct mechanism hypothesis;reuse earlier evidence and do not restart the
+failed free-form probe,old corrective panel or36-update proposal automatically.
+
+## Previous panel outcome (preserved)
 
 The user approved building a ten-case panel and updating the anti-drift protocol,
 without training. The current target is one knee-direction correction, not another

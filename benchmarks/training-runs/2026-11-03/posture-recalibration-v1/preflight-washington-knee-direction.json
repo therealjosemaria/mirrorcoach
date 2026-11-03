@@ -1,0 +1,52 @@
+{
+  "id": "washington-knee-direction:repaired-v1",
+  "kind": "repaired",
+  "grid": [
+    [
+      2,
+      12,
+      24
+    ]
+  ],
+  "merged_visual_tokens": 144,
+  "frame_receipts": [
+    {
+      "source_sha256": "6ef2bbddf82662446355a1f5299d41f9865647d7176aee207e7adca2eddc818e",
+      "canvas_rgb_sha256": "296c2c2def668feb07cc3a748eabb1df404587ebdc0a0994e0714ecf0a3b2305",
+      "source_pts_seconds": 27.653125
+    },
+    {
+      "source_sha256": "2e82a4e3c0b0de0191fed735a4fd5f820ae647f7a7a7043ed959f0b697fec92d",
+      "canvas_rgb_sha256": "532833bbb487f3ea2078d8cce2bd56a9f517d9887fc027cdefec7a3c5744e3f9",
+      "source_pts_seconds": 30.072125
+    },
+    {
+      "source_sha256": "a836babb8cc58c7a084764f124f093a67c2377c1e708bddc340d2bd5b7c01132",
+      "canvas_rgb_sha256": "ee85f8c956414a390c0a486f0bd81c2d020ccdc12d36bfd8282f151949e5c954",
+      "source_pts_seconds": 32.449125
+    },
+    {
+      "source_sha256": "6f03d0b375aebc8aba7f7edff19f35a137cbc0f257ca5fe85b987ae2d5fd7d80",
+      "canvas_rgb_sha256": "769e6b9d799b2ef6fe8eec0bd56b15fc39310c23c2d08fc95ced23bcf116fea4",
+      "source_pts_seconds": 34.868125
+    }
+  ],
+  "source_ticks": [
+    0,
+    2419000,
+    4796000,
+    7215000
+  ],
+  "timebase": "microseconds relative to first selected source PTS; not native FPS",
+  "temporal_centers_seconds": [
+    1.2,
+    6.0
+  ],
+  "expected_centers_seconds": [
+    1.2095,
+    6.0055
+  ],
+  "pixel_inverse_max_error": 0.0,
+  "prompt_sha256": "c43ff40d033d150d6d6039c4dc1ff85f92b1e57f8542dcc26bd8e892c1ee33c8",
+  "decoded_prefix": "<|im_start|>user\n<1.2 seconds><|vision_start|><|vision_end|><6.0 seconds><|vision_start|><|vision_end|>Task version: repaired-posture-v1. Inspect this ordered frame sequence. Selected exercise: standard bodyweight squat. Application mode: active_set. Selected teaching focus: knees. Target actor: Foreground demonstrator in grey top and red trousers.. Give at most one specific English instruction for the selected component when visible and applicable. Setup instruction is allowed in setup mode. In active_set mode, use affirmative maintenance for visible squat movement or a demonstrated low squat position; ordinary conversation or absent actor gets no cue. A low position alone does not prove a physical hold duration. Source-independent motion and visibility must come from the frames, not the selected mode. Forward torso inclination alone is not a fault. Do not infer foot pressure, clinical spinal curvature, bracing, pain, injury or a necessary correction. Do not give speed, count or duration advice from these sparse frames. Return ONLY JSON with activity,cue,correction,unknown. activity must be standing,squat,transition,low_position,or insufficient_view. cue is a brief specific instruction or null. correction must be null. unknown is a brief English limitation or null. No generic praise or additional body-part instructions.<|im_end|>\n<|im_start|>assistant\n"
+}
