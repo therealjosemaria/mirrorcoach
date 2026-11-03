@@ -1,0 +1,75 @@
+{
+  "baseline": {
+    "events": {
+      "leave_upper": {
+        "sample_indices": [
+          6,
+          7
+        ],
+        "time_interval_seconds": [
+          0.375,
+          0.4375
+        ]
+      },
+      "enter_lower": {
+        "sample_indices": [
+          16,
+          17
+        ],
+        "time_interval_seconds": [
+          1.0,
+          1.0625
+        ]
+      },
+      "leave_lower": {
+        "sample_indices": [
+          23,
+          24
+        ],
+        "time_interval_seconds": [
+          1.4375,
+          1.5
+        ]
+      },
+      "return_upper": {
+        "sample_indices": [
+          32,
+          33
+        ],
+        "time_interval_seconds": [
+          2.0,
+          2.0625
+        ]
+      }
+    },
+    "descent_between_bands_seconds": [
+      0.5625,
+      0.6875
+    ],
+    "lower_band_region_seconds": [
+      0.375,
+      0.5
+    ],
+    "ascent_between_bands_seconds": [
+      0.5,
+      0.625
+    ],
+    "reference_band_cycle_seconds": [
+      1.5625,
+      1.6875
+    ],
+    "independent_timing_accuracy_measured": false,
+    "limits": "Intervals bracket reference-band crossings only; lower-band residence is not a proven stationary pause. No suitable-speed or form verdict."
+  },
+  "target_bands": {
+    "descent": [
+      0.45,
+      0.825
+    ],
+    "ascent": [
+      0.4,
+      0.75
+    ]
+  },
+  "scope": "Same-geometry cached reference bands; not reviewed full-phase seconds"
+}

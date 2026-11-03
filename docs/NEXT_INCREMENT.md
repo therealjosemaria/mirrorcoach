@@ -1,5 +1,15 @@
 # Next increment: one visible knee-bend observation
 
+Latest authorized reference/tempo-response probe passed5/5known phase-clock
+replays plus10/10unchanged synthetic contract controls. Marine first-rep cached
+features reused,zero new pose/model calls or training. Specific slower/quicker
+descent/ascent text and original/uncertainty/eligibility silence pass. Read
+`../benchmarks/training-runs/2026-11-03/tempo-feedback-probe-v1/RESULTS.md`.
+This is offline comparator evidence,not new video accuracy or live coaching.
+Legacy Marine cache is smoothed world-space;Athletic is static projected2D.
+Next proposed: same static2D Marine extraction for a compatible metric before
+cross-recording/reference advice. No automatic extraction or training follows.
+
 Latest authorized dense timing cycle passes its local operational check:
 31native samples22.8–25.8s,Pi-prepared1.2MBpacket,same crop/model/leg. All31usable,
 min visibility0.9196,overlays plausible. Frozen reference-band crossings each

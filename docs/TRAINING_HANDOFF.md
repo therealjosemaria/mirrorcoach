@@ -7,6 +7,17 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 3 November
 
+**Marine reference/tempo-response controls pass offline; pipeline transfer open.**
+Read `../benchmarks/training-runs/2026-11-03/tempo-feedback-probe-v1/RESULTS.md`.
+Verified existing clip/features on Pi;45numeric rows transferred,zero new model
+calls/training. Five frozen phase-clock replays pass with specific descent/ascent
+slower/quicker wording and original silence;ten existing contract controls pass.
+Band-to-band durations compared only with same-metric reference bands,not reviewed
+full-phase1.1svalues.402tests+four subtests pass,two optional tests skipped,existing
+warning. Legacy Marine features are smoothed world-space,not Athletic static2D;
+no cross-pipeline accuracy,independent timing or live coaching claim. Proposed
+compatible static2Dreference extraction has not run and is not automatic.
+
 **Dense Athletic coverage/reference-band timing passes locally; no speed advice.**
 Read `../benchmarks/training-runs/2026-11-03/knee-dense-timing-v1/RESULTS.md`.
 Pi source hash matched;31native10Hzsamples22.8–25.8s,1.2MBpacket only transferred.

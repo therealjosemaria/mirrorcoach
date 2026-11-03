@@ -161,6 +161,12 @@ Band-to-band lower0.6–0.8s,lower-region0.9–1.1s,rise0.4–0.6s are operation
 intervals,not full phases,stationary pause or independently verified timing error.
 Read knee-dense-timing-v1/RESULTS.md.31detections,no retries/training. Next proposed
 reference/known-tempo-change check before speed advice is not automatically authorized.
+That reference/tempo-response probe was user-authorized and passed5/5synthetic
+phase-clock replays plus10/10protected contract controls,zero new model calls or
+training. Specific slower/quicker phase wording and silence are tested offline.
+Read tempo-feedback-probe-v1/RESULTS.md. Legacy Marine cache is smoothed world-space,
+Athletic uses static2D; do not mix their timing calibrations. Proposed next is a
+compatible static2DMarine reference extraction,not an automatically authorized run.
 The36update isolation proposal and broader model-comparison/coaching plans are
 on hold. This protocol edit authorizes no model call, training or new acquisition.
 
@@ -179,7 +185,7 @@ commit afterward. Git history and compact reproducibility records are durable
 project memory. Never claim an unverified push succeeded.
 
 Run `.venv/bin/python -m pytest -q` after meaningful Python changes. Integration
-tests require loopback permission. Latest development suite:398tests plus four
+tests require loopback permission. Latest development suite:402tests plus four
 subtests and two optional Pillow tests skipped there but passed in the existing
 image environment (archival348), with one pre-existing configuration warning. These are engineering
 tests, not a neural quality benchmark. Do not install new dependencies, incur

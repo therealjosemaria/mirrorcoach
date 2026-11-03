@@ -1,0 +1,83 @@
+{
+  "question": "Does uncertainty-aware reference timing produce the correct specific phase/direction on known clock changes while preserving reference-match and uncertainty silence?",
+  "clip_name": "Marine Bodyweight Squat \u2014 ORIGINAL \u2014 14 seconds",
+  "reference_review": "benchmarks/offline-results/DC-006/marine-first-rep-jose-timing.json",
+  "feature_sha256": "97e777d5e20d51f1675630611d586194587c1939e6b0465a160979edaf3e9c51",
+  "video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+  "sample_window": [
+    0.0,
+    2.75
+  ],
+  "sample_count": 45,
+  "source_native_offset_seconds": 17,
+  "cached_feature_mode": "Historical MediaPipe0.10.21Full smoothed world-space angle estimates; not new Athletic static2D inference",
+  "reference_high_angle": 170.72311315809594,
+  "reference_low_angle": 67.01073116693429,
+  "standing_progress_threshold": 0.1,
+  "low_progress_threshold": 0.9,
+  "maximum_crossing_bracket_width_seconds": 0.101,
+  "relative_tolerance": 0.2,
+  "comparison_rule": "Same-measurement query interval entirely below0.8*reference_lower=>slower cue; entirely above1.2*reference_upper=>quicker cue; overlap=>silence",
+  "phase_warps_use_existing_review_bounds": {
+    "descent": [
+      0.1,
+      1.2
+    ],
+    "ascent": [
+      1.3,
+      2.4
+    ]
+  },
+  "cases": [
+    {
+      "id": "original",
+      "phase": null,
+      "factor": 1.0,
+      "expected_cue": null
+    },
+    {
+      "id": "faster-descent",
+      "phase": "descent",
+      "factor": 0.5,
+      "expected_cue": "Lower a little more slowly."
+    },
+    {
+      "id": "slower-descent",
+      "phase": "descent",
+      "factor": 2.0,
+      "expected_cue": "Lower a little quicker."
+    },
+    {
+      "id": "faster-ascent",
+      "phase": "ascent",
+      "factor": 0.5,
+      "expected_cue": "Stand up a little more slowly."
+    },
+    {
+      "id": "slower-ascent",
+      "phase": "ascent",
+      "factor": 2.0,
+      "expected_cue": "Stand up a little quicker."
+    }
+  ],
+  "protected_contract": "benchmarks/training-runs/2026-11-03/repaired-task-v1/tempo-contract.json",
+  "pass_criteria": [
+    "Five replay responses match frozen expected phase/direction including unchanged silence",
+    "All10existing synthetic contract controls preserved including eligibility and uncertainty silence",
+    "Measurement kinds never mixed; no full-phase accuracy or live causality claim"
+  ],
+  "limits": {
+    "new_pose_calls": 0,
+    "new_videos": 0,
+    "training_updates": 0,
+    "paid_compute": 0,
+    "maximum_minutes": 30,
+    "maximum_variants": 5,
+    "maximum_cached_rows": 45
+  },
+  "stop": "Stop on cache/hash mismatch, absent/ambiguous band crossings, wrong direction or contract regression; no retuning or extra cases",
+  "frozen_at_utc": "2026-11-03T09:23:22.002321+00:00",
+  "deadline_utc": "2026-11-03T09:38:22.002321+00:00",
+  "preparation_reserve_minutes": 15,
+  "warped_bracket_limit_rule": "Base0.101s multiplied by max(1,clock factor); scale expected sample spacing without changing event criteria"
+}

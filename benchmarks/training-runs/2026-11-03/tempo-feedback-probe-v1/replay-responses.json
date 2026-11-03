@@ -1,0 +1,392 @@
+[
+  {
+    "case": {
+      "id": "original",
+      "phase": null,
+      "factor": 1.0,
+      "expected_cue": null
+    },
+    "actual": {
+      "phase": null,
+      "direction": null,
+      "cue": null,
+      "reason": "reference_overlap_or_match"
+    },
+    "timing": {
+      "events": {
+        "leave_upper": {
+          "sample_indices": [
+            6,
+            7
+          ],
+          "time_interval_seconds": [
+            0.375,
+            0.4375
+          ]
+        },
+        "enter_lower": {
+          "sample_indices": [
+            16,
+            17
+          ],
+          "time_interval_seconds": [
+            1.0,
+            1.0625
+          ]
+        },
+        "leave_lower": {
+          "sample_indices": [
+            23,
+            24
+          ],
+          "time_interval_seconds": [
+            1.4375,
+            1.5
+          ]
+        },
+        "return_upper": {
+          "sample_indices": [
+            32,
+            33
+          ],
+          "time_interval_seconds": [
+            2.0,
+            2.0625
+          ]
+        }
+      },
+      "descent_between_bands_seconds": [
+        0.5625,
+        0.6875
+      ],
+      "lower_band_region_seconds": [
+        0.375,
+        0.5
+      ],
+      "ascent_between_bands_seconds": [
+        0.5,
+        0.625
+      ],
+      "reference_band_cycle_seconds": [
+        1.5625,
+        1.6875
+      ],
+      "independent_timing_accuracy_measured": false,
+      "limits": "Intervals bracket reference-band crossings only; lower-band residence is not a proven stationary pause. No suitable-speed or form verdict."
+    },
+    "passed": true,
+    "kind": "Synthetic timestamp replay of cached observed geometry; no new physical/video-speed accuracy evidence"
+  },
+  {
+    "case": {
+      "id": "faster-descent",
+      "phase": "descent",
+      "factor": 0.5,
+      "expected_cue": "Lower a little more slowly."
+    },
+    "actual": {
+      "phase": "descent",
+      "direction": "faster",
+      "cue": "Lower a little more slowly.",
+      "reason": "outside_explicit_reference_band"
+    },
+    "timing": {
+      "events": {
+        "leave_upper": {
+          "sample_indices": [
+            6,
+            7
+          ],
+          "time_interval_seconds": [
+            0.23750000000000002,
+            0.26875000000000004
+          ]
+        },
+        "enter_lower": {
+          "sample_indices": [
+            16,
+            17
+          ],
+          "time_interval_seconds": [
+            0.55,
+            0.58125
+          ]
+        },
+        "leave_lower": {
+          "sample_indices": [
+            23,
+            24
+          ],
+          "time_interval_seconds": [
+            0.8875000000000001,
+            0.9500000000000001
+          ]
+        },
+        "return_upper": {
+          "sample_indices": [
+            32,
+            33
+          ],
+          "time_interval_seconds": [
+            1.4500000000000002,
+            1.5125000000000002
+          ]
+        }
+      },
+      "descent_between_bands_seconds": [
+        0.28125,
+        0.34375
+      ],
+      "lower_band_region_seconds": [
+        0.30625,
+        0.4
+      ],
+      "ascent_between_bands_seconds": [
+        0.5000000000000001,
+        0.6250000000000001
+      ],
+      "reference_band_cycle_seconds": [
+        1.1812500000000001,
+        1.2750000000000001
+      ],
+      "independent_timing_accuracy_measured": false,
+      "limits": "Intervals bracket reference-band crossings only; lower-band residence is not a proven stationary pause. No suitable-speed or form verdict."
+    },
+    "passed": true,
+    "kind": "Synthetic timestamp replay of cached observed geometry; no new physical/video-speed accuracy evidence"
+  },
+  {
+    "case": {
+      "id": "slower-descent",
+      "phase": "descent",
+      "factor": 2.0,
+      "expected_cue": "Lower a little quicker."
+    },
+    "actual": {
+      "phase": "descent",
+      "direction": "slower",
+      "cue": "Lower a little quicker.",
+      "reason": "outside_explicit_reference_band"
+    },
+    "timing": {
+      "events": {
+        "leave_upper": {
+          "sample_indices": [
+            6,
+            7
+          ],
+          "time_interval_seconds": [
+            0.65,
+            0.775
+          ]
+        },
+        "enter_lower": {
+          "sample_indices": [
+            16,
+            17
+          ],
+          "time_interval_seconds": [
+            1.9000000000000001,
+            2.025
+          ]
+        },
+        "leave_lower": {
+          "sample_indices": [
+            23,
+            24
+          ],
+          "time_interval_seconds": [
+            2.5374999999999996,
+            2.5999999999999996
+          ]
+        },
+        "return_upper": {
+          "sample_indices": [
+            32,
+            33
+          ],
+          "time_interval_seconds": [
+            3.0999999999999996,
+            3.1624999999999996
+          ]
+        }
+      },
+      "descent_between_bands_seconds": [
+        1.125,
+        1.375
+      ],
+      "lower_band_region_seconds": [
+        0.5124999999999997,
+        0.6999999999999995
+      ],
+      "ascent_between_bands_seconds": [
+        0.5,
+        0.625
+      ],
+      "reference_band_cycle_seconds": [
+        2.3249999999999997,
+        2.5124999999999997
+      ],
+      "independent_timing_accuracy_measured": false,
+      "limits": "Intervals bracket reference-band crossings only; lower-band residence is not a proven stationary pause. No suitable-speed or form verdict."
+    },
+    "passed": true,
+    "kind": "Synthetic timestamp replay of cached observed geometry; no new physical/video-speed accuracy evidence"
+  },
+  {
+    "case": {
+      "id": "faster-ascent",
+      "phase": "ascent",
+      "factor": 0.5,
+      "expected_cue": "Stand up a little more slowly."
+    },
+    "actual": {
+      "phase": "ascent",
+      "direction": "faster",
+      "cue": "Stand up a little more slowly.",
+      "reason": "outside_explicit_reference_band"
+    },
+    "timing": {
+      "events": {
+        "leave_upper": {
+          "sample_indices": [
+            6,
+            7
+          ],
+          "time_interval_seconds": [
+            0.375,
+            0.4375
+          ]
+        },
+        "enter_lower": {
+          "sample_indices": [
+            16,
+            17
+          ],
+          "time_interval_seconds": [
+            1.0,
+            1.0625
+          ]
+        },
+        "leave_lower": {
+          "sample_indices": [
+            23,
+            24
+          ],
+          "time_interval_seconds": [
+            1.36875,
+            1.4
+          ]
+        },
+        "return_upper": {
+          "sample_indices": [
+            32,
+            33
+          ],
+          "time_interval_seconds": [
+            1.65,
+            1.68125
+          ]
+        }
+      },
+      "descent_between_bands_seconds": [
+        0.5625,
+        0.6875
+      ],
+      "lower_band_region_seconds": [
+        0.3062499999999999,
+        0.3999999999999999
+      ],
+      "ascent_between_bands_seconds": [
+        0.25,
+        0.3125
+      ],
+      "reference_band_cycle_seconds": [
+        1.2125,
+        1.30625
+      ],
+      "independent_timing_accuracy_measured": false,
+      "limits": "Intervals bracket reference-band crossings only; lower-band residence is not a proven stationary pause. No suitable-speed or form verdict."
+    },
+    "passed": true,
+    "kind": "Synthetic timestamp replay of cached observed geometry; no new physical/video-speed accuracy evidence"
+  },
+  {
+    "case": {
+      "id": "slower-ascent",
+      "phase": "ascent",
+      "factor": 2.0,
+      "expected_cue": "Stand up a little quicker."
+    },
+    "actual": {
+      "phase": "ascent",
+      "direction": "slower",
+      "cue": "Stand up a little quicker.",
+      "reason": "outside_explicit_reference_band"
+    },
+    "timing": {
+      "events": {
+        "leave_upper": {
+          "sample_indices": [
+            6,
+            7
+          ],
+          "time_interval_seconds": [
+            0.375,
+            0.4375
+          ]
+        },
+        "enter_lower": {
+          "sample_indices": [
+            16,
+            17
+          ],
+          "time_interval_seconds": [
+            1.0,
+            1.0625
+          ]
+        },
+        "leave_lower": {
+          "sample_indices": [
+            23,
+            24
+          ],
+          "time_interval_seconds": [
+            1.575,
+            1.7
+          ]
+        },
+        "return_upper": {
+          "sample_indices": [
+            32,
+            33
+          ],
+          "time_interval_seconds": [
+            2.7,
+            2.825
+          ]
+        }
+      },
+      "descent_between_bands_seconds": [
+        0.5625,
+        0.6875
+      ],
+      "lower_band_region_seconds": [
+        0.5125,
+        0.7
+      ],
+      "ascent_between_bands_seconds": [
+        1.0000000000000002,
+        1.2500000000000002
+      ],
+      "reference_band_cycle_seconds": [
+        2.2625,
+        2.45
+      ],
+      "independent_timing_accuracy_measured": false,
+      "limits": "Intervals bracket reference-band crossings only; lower-band residence is not a proven stationary pause. No suitable-speed or form verdict."
+    },
+    "passed": true,
+    "kind": "Synthetic timestamp replay of cached observed geometry; no new physical/video-speed accuracy evidence"
+  }
+]

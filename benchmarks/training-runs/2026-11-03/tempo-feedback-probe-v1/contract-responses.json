@@ -1,0 +1,112 @@
+[
+  {
+    "id": "marine-reference-match",
+    "actual": {
+      "phase": null,
+      "direction": null,
+      "cue": null,
+      "reason": "reference_overlap_or_match"
+    },
+    "passed": true,
+    "kind": "synthetic_contract_only_not_neural_evaluation"
+  },
+  {
+    "id": "fast-descent",
+    "actual": {
+      "phase": "descent",
+      "direction": "faster",
+      "cue": "Lower a little more slowly.",
+      "reason": "outside_explicit_reference_band"
+    },
+    "passed": true,
+    "kind": "synthetic_contract_only_not_neural_evaluation"
+  },
+  {
+    "id": "slow-descent",
+    "actual": {
+      "phase": "descent",
+      "direction": "slower",
+      "cue": "Lower a little quicker.",
+      "reason": "outside_explicit_reference_band"
+    },
+    "passed": true,
+    "kind": "synthetic_contract_only_not_neural_evaluation"
+  },
+  {
+    "id": "fast-ascent",
+    "actual": {
+      "phase": "ascent",
+      "direction": "faster",
+      "cue": "Stand up a little more slowly.",
+      "reason": "outside_explicit_reference_band"
+    },
+    "passed": true,
+    "kind": "synthetic_contract_only_not_neural_evaluation"
+  },
+  {
+    "id": "slow-ascent",
+    "actual": {
+      "phase": "ascent",
+      "direction": "slower",
+      "cue": "Stand up a little quicker.",
+      "reason": "outside_explicit_reference_band"
+    },
+    "passed": true,
+    "kind": "synthetic_contract_only_not_neural_evaluation"
+  },
+  {
+    "id": "boundary-uncertain",
+    "actual": {
+      "phase": null,
+      "direction": null,
+      "cue": null,
+      "reason": "reference_overlap_or_match"
+    },
+    "passed": true,
+    "kind": "synthetic_contract_only_not_neural_evaluation"
+  },
+  {
+    "id": "edited-view",
+    "actual": {
+      "phase": null,
+      "direction": null,
+      "cue": null,
+      "reason": "ineligible_or_incomplete"
+    },
+    "passed": true,
+    "kind": "synthetic_contract_only_not_neural_evaluation"
+  },
+  {
+    "id": "cutoff-before-return",
+    "actual": {
+      "phase": null,
+      "direction": null,
+      "cue": null,
+      "reason": "ineligible_or_incomplete"
+    },
+    "passed": true,
+    "kind": "synthetic_contract_only_not_neural_evaluation"
+  },
+  {
+    "id": "intentional-hold",
+    "actual": {
+      "phase": null,
+      "direction": null,
+      "cue": null,
+      "reason": "ineligible_or_incomplete"
+    },
+    "passed": true,
+    "kind": "synthetic_contract_only_not_neural_evaluation"
+  },
+  {
+    "id": "different-variation",
+    "actual": {
+      "phase": null,
+      "direction": null,
+      "cue": null,
+      "reason": "ineligible_or_incomplete"
+    },
+    "passed": true,
+    "kind": "synthetic_contract_only_not_neural_evaluation"
+  }
+]
