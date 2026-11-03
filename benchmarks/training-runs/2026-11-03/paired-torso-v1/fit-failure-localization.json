@@ -1,0 +1,135 @@
+{
+  "no_new_model_calls": true,
+  "no_new_training": true,
+  "exact_target_counts": {
+    "Keep your chest up.": 2,
+    "Keep your chest lifted.": 1,
+    "Keep your torso steady in this hold.": 1,
+    "null": 2
+  },
+  "chest_theme_rows": 3,
+  "all_rows": 6,
+  "nonnull_cue_rows": 4,
+  "chest_theme_fraction_all": 0.5,
+  "chest_theme_fraction_nonnull": 0.75,
+  "per_row_updates": 8,
+  "fit": {
+    "control": {
+      "fit_rows": 6,
+      "valid_four_field_json": 6,
+      "activity_correct": 3,
+      "cue_correct": 3,
+      "correction_null": 6,
+      "unknown_exact": 5,
+      "null_fit_rows_learned": 0,
+      "null_fit_rows": 2,
+      "all_fit_predictions_same_cue": true,
+      "errors": [
+        {
+          "id": "back-only-emily-bottom-hold-trunk",
+          "expected": {
+            "activity": "hold",
+            "cue": "Keep your torso steady in this hold.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "prediction": {
+            "activity": "squat",
+            "cue": "Keep your chest up.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          }
+        },
+        {
+          "id": "emily-standing-outro",
+          "expected": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "prediction": {
+            "activity": "hold",
+            "cue": "Keep your chest up.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          }
+        },
+        {
+          "id": "washington-no-actor-intro",
+          "expected": {
+            "activity": "insufficient_view",
+            "cue": null,
+            "correction": null,
+            "unknown": "The full torso is not visible."
+          },
+          "prediction": {
+            "activity": "standing",
+            "cue": "Keep your chest up.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          }
+        }
+      ]
+    },
+    "paired": {
+      "fit_rows": 6,
+      "valid_four_field_json": 6,
+      "activity_correct": 3,
+      "cue_correct": 3,
+      "correction_null": 6,
+      "unknown_exact": 5,
+      "null_fit_rows_learned": 0,
+      "null_fit_rows": 2,
+      "all_fit_predictions_same_cue": true,
+      "errors": [
+        {
+          "id": "back-only-emily-bottom-hold-trunk",
+          "expected": {
+            "activity": "hold",
+            "cue": "Keep your torso steady in this hold.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "prediction": {
+            "activity": "squat",
+            "cue": "Keep your chest up.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          }
+        },
+        {
+          "id": "emily-standing-outro",
+          "expected": {
+            "activity": "standing",
+            "cue": null,
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          },
+          "prediction": {
+            "activity": "hold",
+            "cue": "Keep your chest up.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          }
+        },
+        {
+          "id": "washington-no-actor-intro",
+          "expected": {
+            "activity": "insufficient_view",
+            "cue": null,
+            "correction": null,
+            "unknown": "The full torso is not visible."
+          },
+          "prediction": {
+            "activity": "standing",
+            "cue": "Keep your chest up.",
+            "correction": null,
+            "unknown": "Necessary correction is not established."
+          }
+        }
+      ]
+    }
+  },
+  "loss_attribution": "No saved per-field cross-entropy or gradient contribution;token counts cannot prove loss dominance."
+}

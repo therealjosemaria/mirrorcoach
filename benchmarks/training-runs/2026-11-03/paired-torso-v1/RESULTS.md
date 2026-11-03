@@ -117,3 +117,13 @@ pass. This needs a new numeric pre-run report and frozen criteria;it is a propos
 objective/data intervention,not something executed here. No new human timestamp
 annotation or catalogue of bad form is required. Avoid another blind LR/epoch
 sweep or additional zoom variants without evidence.
+
+
+### Follow-up qualification
+
+Read POSTMORTEM.md:the neutral moving→held probe uses an untrained free-sentence
+interface;all4moving cases are correctunder the trainedJSONinterface. It is prompt
+sensitivity,not established general temporal inability. Both nullFITrowsalsofail
+after48updates. Chestthemeis50%ofalltargets/75%ofnonnull,not a strictall-row
+majority. Tokenallocation is measured;per-fieldlosscausation is NOT. No newmodel
+calls/training inthisfollow-up.

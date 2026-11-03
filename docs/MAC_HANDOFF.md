@@ -5,6 +5,12 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
+**Follow-up clarification:** fittednull0/2after8exposureseach;JSONvalid6/6but
+activity/cue3/6each. Chesttheme3/6allrows,3/4nonnull. Neutralmoving→heldprobeis
+untrainedfreesentenceinterface;trainedJSONrecognizes4/4movingdevcases. Do not
+claimuniversaltemporalincapacity. Tokenpositionsarenotper-fieldCEorcausalevidence.
+See paired-torso-v1/POSTMORTEM.md;no newmodelcalls/updates.
+
 **Latest completed cycle: paired torso/context, both rejected.** Two sequential
 48update branches independently restore152→200;matched4times×2streams/288tokens.
 Both3/4source-supported positivecues but3/6precision,0/2newnull abstention,and
