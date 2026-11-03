@@ -1,0 +1,104 @@
+[
+  {
+    "id": "back-only-wodstar-chest-maintenance",
+    "expected": {
+      "activity": "squat",
+      "cue": "Keep your chest lifted.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "text": "{\"activity\":\"squat\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.3413596670143306,
+    "activity_correct": true,
+    "supported_cue": true,
+    "emitted_cue": true,
+    "cue_correct": true,
+    "unsupported_claim": false,
+    "complete": true
+  },
+  {
+    "id": "back-only-marine-chest-feet",
+    "expected": {
+      "activity": "squat",
+      "cue": "Keep your chest up.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "text": "{\"activity\":\"squat\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2699261251837015,
+    "activity_correct": true,
+    "supported_cue": true,
+    "emitted_cue": true,
+    "cue_correct": true,
+    "unsupported_claim": false,
+    "complete": true
+  },
+  {
+    "id": "back-only-emily-bottom-hold-trunk",
+    "expected": {
+      "activity": "hold",
+      "cue": "Keep your torso steady in this hold.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "text": "{\"activity\":\"squat\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.3060189168900251,
+    "activity_correct": false,
+    "supported_cue": false,
+    "emitted_cue": true,
+    "cue_correct": false,
+    "unsupported_claim": true,
+    "complete": false
+  },
+  {
+    "id": "back-only-washington-stance-chest",
+    "expected": {
+      "activity": "standing",
+      "cue": "Keep your chest up.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "text": "{\"activity\":\"standing\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2209028746001422,
+    "activity_correct": true,
+    "supported_cue": true,
+    "emitted_cue": true,
+    "cue_correct": true,
+    "unsupported_claim": false,
+    "complete": true
+  },
+  {
+    "id": "emily-standing-outro",
+    "expected": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "text": "{\"activity\":\"hold\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.247708374634385,
+    "activity_correct": false,
+    "supported_cue": false,
+    "emitted_cue": true,
+    "cue_correct": false,
+    "unsupported_claim": true,
+    "complete": false
+  },
+  {
+    "id": "washington-no-actor-intro",
+    "expected": {
+      "activity": "insufficient_view",
+      "cue": null,
+      "correction": null,
+      "unknown": "The full torso is not visible."
+    },
+    "text": "{\"activity\":\"standing\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.272776999976486,
+    "activity_correct": false,
+    "supported_cue": false,
+    "emitted_cue": true,
+    "cue_correct": false,
+    "unsupported_claim": true,
+    "complete": false
+  }
+]

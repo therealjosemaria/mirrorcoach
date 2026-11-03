@@ -296,3 +296,12 @@ conditioning and family-separated development performance separately. Proposed
 Healthfx/AthleticExpression/Scott holdouts remain officially training-pool sources,
 locally excluded from fitting; no change to the70/6exposed/9validation/15sealed
 allocation. Do not treat publisher groups as verified unique people.
+
+
+The paired torso pilot is now COMPLETED and both step200 branches are rejected.
+Closer views did not improve the matched control;both learned a nearly constant
+chest-up cue,failed new null contexts,and lost the same old correct activity.
+Step152 remains incumbent. See paired-torso-v1/RESULTS.md for denominators and
+raw evidence. Do not treat the preceding preparation instructions as a request to
+restart this completed run or expand epochs. Any next training needs a new numeric
+report;focus on learned visible applicability/retention,not another blind zoom.

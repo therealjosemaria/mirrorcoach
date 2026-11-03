@@ -1,0 +1,124 @@
+{
+  "control": {
+    "updates": 48,
+    "global_step": 200,
+    "stop_reason": "same-case_retention_regression",
+    "optimizer_seconds": 78.86482416884974,
+    "base_frozen": true,
+    "adapter_tensors_changed": 16,
+    "reload_exact": true,
+    "baseline_complete": 2,
+    "terminal_complete": 3,
+    "terminal_supported_cues": 3,
+    "terminal_unsupported": 3,
+    "peak_mlx_bytes": 5136372786,
+    "baseline": {
+      "responses": 6,
+      "activity_correct": 6,
+      "positive_supported": 0,
+      "positive_opportunities": 4,
+      "emitted_cues": 2,
+      "supported_emitted": 0,
+      "null_correct": 2,
+      "null_opportunities": 2,
+      "complete": 2,
+      "unsupported_or_offcriterion": 2
+    },
+    "terminal": {
+      "responses": 6,
+      "activity_correct": 6,
+      "positive_supported": 3,
+      "positive_opportunities": 4,
+      "emitted_cues": 6,
+      "supported_emitted": 3,
+      "null_correct": 0,
+      "null_opportunities": 2,
+      "complete": 3,
+      "unsupported_or_offcriterion": 3
+    },
+    "old_retention": {
+      "total": 8,
+      "baseline_correct": 6,
+      "terminal_correct": 5,
+      "same_six_preserved": false,
+      "lost_cases": [
+        "zawXRtyOTuA-2-6"
+      ],
+      "standing_null_correct": 2,
+      "standing_total": 2
+    },
+    "fit_curve": {
+      "6": 0,
+      "12": 0,
+      "24": 3,
+      "48": 3
+    },
+    "gradient_l2": {
+      "min": 0.8526709675788879,
+      "max": 5.94123649597168,
+      "mean": 2.88104946911335
+    },
+    "promotion": "REJECTED"
+  },
+  "paired": {
+    "updates": 48,
+    "global_step": 200,
+    "stop_reason": "same-case_retention_regression",
+    "optimizer_seconds": 76.99335358152166,
+    "base_frozen": true,
+    "adapter_tensors_changed": 16,
+    "reload_exact": true,
+    "baseline_complete": 2,
+    "terminal_complete": 3,
+    "terminal_supported_cues": 3,
+    "terminal_unsupported": 3,
+    "peak_mlx_bytes": 5136372806,
+    "baseline": {
+      "responses": 6,
+      "activity_correct": 6,
+      "positive_supported": 0,
+      "positive_opportunities": 4,
+      "emitted_cues": 2,
+      "supported_emitted": 0,
+      "null_correct": 2,
+      "null_opportunities": 2,
+      "complete": 2,
+      "unsupported_or_offcriterion": 2
+    },
+    "terminal": {
+      "responses": 6,
+      "activity_correct": 5,
+      "positive_supported": 3,
+      "positive_opportunities": 4,
+      "emitted_cues": 6,
+      "supported_emitted": 3,
+      "null_correct": 0,
+      "null_opportunities": 2,
+      "complete": 3,
+      "unsupported_or_offcriterion": 3
+    },
+    "old_retention": {
+      "total": 8,
+      "baseline_correct": 6,
+      "terminal_correct": 5,
+      "same_six_preserved": false,
+      "lost_cases": [
+        "zawXRtyOTuA-2-6"
+      ],
+      "standing_null_correct": 2,
+      "standing_total": 2
+    },
+    "fit_curve": {
+      "6": 0,
+      "12": 0,
+      "24": 2,
+      "48": 3
+    },
+    "gradient_l2": {
+      "min": 0.8053815960884094,
+      "max": 5.987014293670654,
+      "mean": 2.8702600362400212
+    },
+    "promotion": "REJECTED"
+  }
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "back-healthfx-front-cycle",
+    "expected": {
+      "activity": "squat",
+      "cue": "Keep your chest up.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "text": "{\"activity\":\"squat\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2786958748474717,
+    "activity_correct": true,
+    "supported_cue": true,
+    "emitted_cue": true,
+    "cue_correct": true,
+    "unsupported_claim": false,
+    "complete": true
+  },
+  {
+    "id": "back-healthfx-side-cycle",
+    "expected": {
+      "activity": "squat",
+      "cue": "Keep your chest up.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "text": "{\"activity\":\"squat\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2737110829912126,
+    "activity_correct": true,
+    "supported_cue": true,
+    "emitted_cue": true,
+    "cue_correct": true,
+    "unsupported_claim": false,
+    "complete": true
+  },
+  {
+    "id": "back-athletic-side-cycle",
+    "expected": {
+      "activity": "squat",
+      "cue": "Keep your back straight.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "text": "{\"activity\":\"squat\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.3512402921915054,
+    "activity_correct": true,
+    "supported_cue": false,
+    "emitted_cue": true,
+    "cue_correct": false,
+    "unsupported_claim": true,
+    "complete": false
+  },
+  {
+    "id": "back-scott-front-cycles",
+    "expected": {
+      "activity": "squat",
+      "cue": "Keep your chest up.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "text": "{\"activity\":\"squat\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.27441829117015,
+    "activity_correct": true,
+    "supported_cue": true,
+    "emitted_cue": true,
+    "cue_correct": true,
+    "unsupported_claim": false,
+    "complete": true
+  },
+  {
+    "id": "healthfx-standing-intro",
+    "expected": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "text": "{\"activity\":\"standing\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.3051970843225718,
+    "activity_correct": true,
+    "supported_cue": false,
+    "emitted_cue": true,
+    "cue_correct": false,
+    "unsupported_claim": true,
+    "complete": false
+  },
+  {
+    "id": "scott-incomplete-pelvis-outro",
+    "expected": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "The full torso is not visible."
+    },
+    "text": "{\"activity\":\"standing\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2600191668607295,
+    "activity_correct": true,
+    "supported_cue": false,
+    "emitted_cue": true,
+    "cue_correct": false,
+    "unsupported_claim": true,
+    "complete": false
+  }
+]

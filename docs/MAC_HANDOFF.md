@@ -5,6 +5,18 @@ Repository: https://github.com/therealjosemaria/mirrorcoach (private).
 
 ## Current resumable state — 2 November 2026 (training cycle IDs use 2026-11-03)
 
+**Latest completed cycle: paired torso/context, both rejected.** Two sequential
+48update branches independently restore152→200;matched4times×2streams/288tokens.
+Both3/4source-supported positivecues but3/6precision,0/2newnull abstention,and
+oldactivity6/8→5/8(samezaw2–6case lost). Controlactivity6/6,paired5/6onnewdev;
+no cropgain. Allsix terminalcues become“Keep your chest up.” Neutralprobe calls
+4moving clipsheld;pixel swaps preserveactivity4/4butcueunchanged4/4. Fit3/6each.
+Rejectboth;best152unchanged. No activejob. Total403.7s,optimizer155.9s,peak5.136GB
+MLX. Basesfrozen,reloadsexact. See paired-torso-v1/RESULTS.md andrawoutputs.
+Next question is learned applicability/observation versus genericcue memorization,
+not anotherautomaticbodypart/crop/epochtrial. New numericreport beforeweights.
+
+
 **Current action: paired torso/context pilot preparation, not training.** The
 user authorized revisiting back/torso with synchronized context and closer views.
 See `benchmarks/training-runs/2026-11-03/paired-torso-v1/PREPARATION.md`. Two-video

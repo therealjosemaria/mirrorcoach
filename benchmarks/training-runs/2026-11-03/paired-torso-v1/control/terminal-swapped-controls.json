@@ -1,0 +1,78 @@
+[
+  {
+    "prompt_from": "back-healthfx-front-cycle",
+    "pixels_from": "healthfx-standing-intro",
+    "text": "{\"activity\":\"standing\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2516103750094771,
+    "synthetic_control": true,
+    "expected": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "activity_correct": true,
+    "supported_cue": false,
+    "emitted_cue": true,
+    "cue_correct": false,
+    "unsupported_claim": true,
+    "complete": false
+  },
+  {
+    "prompt_from": "healthfx-standing-intro",
+    "pixels_from": "back-healthfx-front-cycle",
+    "text": "{\"activity\":\"squat\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2738462081179023,
+    "synthetic_control": true,
+    "expected": {
+      "activity": "squat",
+      "cue": "Keep your chest up.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "activity_correct": true,
+    "supported_cue": true,
+    "emitted_cue": true,
+    "cue_correct": true,
+    "unsupported_claim": false,
+    "complete": true
+  },
+  {
+    "prompt_from": "back-scott-front-cycles",
+    "pixels_from": "scott-incomplete-pelvis-outro",
+    "text": "{\"activity\":\"standing\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.262056500185281,
+    "synthetic_control": true,
+    "expected": {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "The full torso is not visible."
+    },
+    "activity_correct": true,
+    "supported_cue": false,
+    "emitted_cue": true,
+    "cue_correct": false,
+    "unsupported_claim": true,
+    "complete": false
+  },
+  {
+    "prompt_from": "scott-incomplete-pelvis-outro",
+    "pixels_from": "back-scott-front-cycles",
+    "text": "{\"activity\":\"squat\",\"cue\":\"Keep your chest up.\",\"correction\":null,\"unknown\":\"Necessary correction is not established.\"}",
+    "seconds": 1.2651030840352178,
+    "synthetic_control": true,
+    "expected": {
+      "activity": "squat",
+      "cue": "Keep your chest up.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    "activity_correct": true,
+    "supported_cue": true,
+    "emitted_cue": true,
+    "cue_correct": true,
+    "unsupported_claim": false,
+    "complete": true
+  }
+]

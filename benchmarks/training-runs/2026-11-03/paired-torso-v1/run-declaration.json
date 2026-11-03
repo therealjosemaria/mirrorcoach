@@ -1,0 +1,81 @@
+{
+  "status": "settings_relayed_before_launch;record_written_during_existing_run",
+  "starting_global_step": 152,
+  "packet_sha256": "52f921e03b8b38a90efd04c1de39e089d83738d6dc5237fd179fca411108b619",
+  "fit_sections": 6,
+  "fit_families": 4,
+  "development_sections": 6,
+  "development_families": 3,
+  "fit_cue_positive": 4,
+  "fit_null": 2,
+  "development_cue_positive": 4,
+  "development_null": 2,
+  "arms": [
+    "control_full+duplicate_full",
+    "paired_full+torso"
+  ],
+  "microbatch": 1,
+  "accumulation": 1,
+  "max_updates_per_arm": 48,
+  "exposure_checks": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "seed_per_pass": "42+pass_index",
+  "sampling": "each of six fit rows once per pass,no replacement",
+  "optimizer": {
+    "name": "Adam",
+    "lr": 2e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "bias_correction": false,
+    "schedule": null,
+    "clipping": null
+  },
+  "lora": {
+    "rank": 8,
+    "actual_scale": 2,
+    "dropout": 0,
+    "layers": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "vision_frozen": true,
+    "base_frozen": true
+  },
+  "objective": "completion-only CE,uniform token weights1,English4field targets,no pressure",
+  "frames": {
+    "unique_source_instants": 4,
+    "streams": 2,
+    "frames_per_stream": 4,
+    "canvas": [
+      384,
+      192
+    ],
+    "visual_tokens": 288
+  },
+  "acceptance": {
+    "holdout_supported_cue_minimum": "3/4",
+    "holdout_null_correct": "2/2",
+    "gain_vs_control": "atleast1supportedholdoutcue,withoutnewerrors",
+    "preservation": "same6correctof8and2standing/nullcases",
+    "no_unsupported_correction": true
+  },
+  "limits": [
+    "Animation is easy nonperson control,not occluded-human training.",
+    "No observed defect examples;no defect-correction claim.",
+    "No precise torso inclination/curvature labels supplied;neutral observation probe only supports visibility/activity review.",
+    "Pilot holdoutwithintrainingpool;official split unchanged."
+  ]
+}
