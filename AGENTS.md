@@ -3,21 +3,19 @@
 This file and `docs/TRAINING_HANDOFF.md` supersede historical next-action notes.
 Read the handoff, `docs/TRAINING_PROTOCOL.md`, and the latest committed cycle
 results before changing the project. Jose resumed bounded development after the
-archive on3November. The field-balanced pilot has completed and was rejected.
+archive on3November. The latest repaired-task run completed and was rejected.
 Read its results before declaring another run; no automatic budget extension,
 new acquisition or restart of rejected weights follows.
 
-Latest continuation: repaired-task-v1 resolved the eight audit flags as seven
-specific posture examples plus one retained reference-only exclusion. Read
-benchmarks/training-runs/2026-11-03/repaired-task-v1/CONTRACT.md, its frozen packet,
-EVALUATION_LOCK.json and PROPOSED_SETTINGS.md before further work. Nine new/context
-fit rows plus38English coach replay rows are proposed for two passes/94updates;
-protected monitoring and exposed families stay out of optimization. Tempo has a
-separate measured-reference contract, not invented sparse-frame training labels.
-No model calls or optimizer updates occurred. Jose requested settings for review
-before any model run. A new consuming runner and actual processor/mask preflight
-are pending; frozen metadata is not a runnable or validated coach. Preserve the
-preceding pipeline-audit-v1 and historical scores without rescoring rejected runs.
+Latest continuation: Jose approved repaired-task-v1 settings and conditional
+training. Runner implemented/tested; actual input/mask and baseline preflight
+passed. Run stopped at47of94maximum updates when same old correct activity cases
+fell6/6to5/6(zawXRtyOTuA-2-6:squat to insufficient_view).12/24checks passed.
+Candidate branch199is rejected;152remains incumbent. No post-regression fit or
+exposed diagnostic inference ran; terminal posture improvement is unmeasured.
+Read benchmarks/training-runs/2026-11-03/repaired-task-run-v1/RESULTS.md first,
+then the unchanged repaired-task-v1/CONTRACT.md,EVALUATION_LOCK.json and settings.
+No automatic extension or restart. Preserve exposed roles and historical scores.
 
 ## Product and learning contract
 
@@ -42,12 +40,12 @@ maintenance, rest/transition and insufficient-view examples. Preserve raw source
 language and ASR uncertainty; new student instructions and outputs are English only.
 Do not manufacture spinal curvature, bracing, foot pressure, pain or injury labels.
 
-Latest experiment: field-balanced-v1 (same full-body control inputs, equal mean
+Earlier experiment: field-balanced-v1 (same full-body control inputs, equal mean
 activity/cue value loss) stopped after12updates at branch164: same old correct
 cases6/6→3/6,positive fit instructions0/4. Development inference skipped at failed
 fit gate. Read benchmarks/training-runs/2026-11-03/field-balanced-v1/RESULTS.md.
 Earlier torso48-update branches also rejected. Step152 remains the narrow
-incumbent, not a validated coach. Do not resume rejected164,188,200,206,255,264
+incumbent, not a validated coach. Do not resume rejected164,188,199,200,206,255,264
 or304 branches by step number; verify lineage and hashes.
 
 ## Architecture and ownership
@@ -95,7 +93,7 @@ candidate. That cleanup was not implemented: the audited Mac workspace contains
 passed general coaching validation, and there is no established validated coaching
 rollback. Preserve the actual inventory; do not claim the requested retention
 count or delete checkpoints without exact authorization. A new field-balanced
-candidate is retained separately in ignored Mac storage; no new Pi backup or
+candidate and the rejected repaired199candidate are retained separately in ignored Mac storage; no new Pi backup or
 validated rollback is claimed.
 
 ## Work and reporting protocol
@@ -115,7 +113,7 @@ commit afterward. Git history and compact reproducibility records are durable
 project memory. Never claim an unverified push succeeded.
 
 Run `.venv/bin/python -m pytest -q` after meaningful Python changes. Integration
-tests require loopback permission. Latest development suite:378tests plus four
+tests require loopback permission. Latest development suite:384tests plus four
 subtests (archival348), with one pre-existing configuration warning. These are engineering
 tests, not a neural quality benchmark. Do not install new dependencies, incur
 compute costs, upload media, change production defaults or alter security settings

@@ -1,0 +1,46 @@
+{
+  "approved_update_ceiling": 94,
+  "actual_updates": 47,
+  "actual_passes": 1,
+  "source_split_changed": false,
+  "processor_preflight_passed": true,
+  "training_input_rows": 47,
+  "evaluation_input_rows": 16,
+  "retention": [
+    {
+      "update": 0,
+      "same_correct_cases": 6,
+      "required": 6,
+      "standing_silences": 2,
+      "standing_required": 2
+    },
+    {
+      "update": 12,
+      "same_correct_cases": 6,
+      "required": 6,
+      "standing_silences": 2,
+      "standing_required": 2
+    },
+    {
+      "update": 24,
+      "same_correct_cases": 6,
+      "required": 6,
+      "standing_silences": 2,
+      "standing_required": 2
+    },
+    {
+      "update": 47,
+      "same_correct_cases": 5,
+      "required": 6,
+      "standing_silences": 2,
+      "standing_required": 2
+    }
+  ],
+  "terminal_posture_score": null,
+  "terminal_positive_cue_count": null,
+  "terminal_exposed_score": null,
+  "reason_unmeasured": "Immediate preservation stop ran before update47fit and exposed panels.",
+  "raw_counter_note": "Raw summary exposed_complete=0 is an empty-list counter guarded by development_evaluated=false, not an evaluated score.",
+  "candidate_rejected": true,
+  "incumbent": "step152"
+}

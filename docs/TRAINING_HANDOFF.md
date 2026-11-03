@@ -3,9 +3,26 @@
 **Archive date:** 3 November 2026 (UTC).
 **Repository:** `therealjosemaria/mirrorcoach`, private, branch `main`.
 **Current task:** bounded development resumed by Jose after the archive;
-latest field-balanced pilot completed and rejected. Incumbent remains step152.
+latest repaired-task run stopped at47updates and was rejected. Incumbent remains step152.
 
 ## Latest continuation on 3 November
+
+**Approved repaired-task execution completed and rejected at preservation stop.**
+Read `../benchmarks/training-runs/2026-11-03/repaired-task-run-v1/RESULTS.md` first.
+The consuming runner passed actual pixel/grid/time/mask preflight for47training
+and16evaluation inputs and reproduced the same six old correct cases before updates.
+Adam/LoRA/settings/criteria unchanged from the approved freeze.12/24update gates
+passed; at47the preserved School case zawXRtyOTuA-2-6 changed squat to
+insufficient_view,6/6to5/6. Training stopped before a second pass and before47fit
+generation. Candidate branch199is rejected;152retained. Terminal posture and
+exposed coaching performance are unmeasured, not zero or improved. All47rows
+seen once;16adapter tensors changed,base/parent unchanged,exact saved reload.
+Optimizer61.00s,total130.50s,peakMLX5.69GB(notRSS);41generations.384tests plus
+four subtests pass with the existing warning. Private candidate/raw receipts are
+in benchmarks/private/repaired-task-2026-11-03/run-01; no new Pi backup claimed.
+No criteria/role changes, downloads, paid compute, teacher/ASR call or deployment.
+No automatic continuation, post-hoc rescoring or restart of199. Next proposal must
+address retention and useful posture measurement, not merely add epochs or data.
 
 **Repaired task and criteria now frozen for Jose's settings review.** Read
 `../benchmarks/training-runs/2026-11-03/repaired-task-v1/CONTRACT.md` and

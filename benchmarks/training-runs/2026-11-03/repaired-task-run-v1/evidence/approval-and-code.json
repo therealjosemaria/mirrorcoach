@@ -1,0 +1,20 @@
+{
+  "user_approved_settings": true,
+  "train_if_preflight_passes": true,
+  "settings_sha256": "71f7402a9b6b877ca1c6c82f0eb848f836fca7fb64bf985daeb82de0afc35726",
+  "evaluation_lock_sha256": "cb46f77518169a8ddd21e17e1d8da23d9e3dafa10e3ff7fe0df6a2920cc46be4",
+  "runner_sha256": "28bd0c18d19c04de192ebc80137eef8142820edb07ad6be49702cfe928a6e603",
+  "mechanics_sha256": "97f679fe126b26795ffa23dbb8cc1927010490f4defa566956ab4d21b294e2dc",
+  "base_sha256": "4750d95a2162829e127a94e83ac350d498d02070aab216c4687da48804a06ffb",
+  "parent_hashes": {
+    "adapters.safetensors": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+    "optimizer_state.safetensors": "1affe19a413637349e02e96ac2394430357c1fa2ab00ed92a2fa3bbac056a56a"
+  },
+  "runtime": {
+    "mlx": "0.32.4",
+    "mlx-vlm": "0.7.11",
+    "numpy": "2.5.4",
+    "transformers": "5.22.1"
+  },
+  "start_swap": "vm.swapusage: total = 8192.00M  used = 7451.50M  free = 740.50M  (encrypted)"
+}
