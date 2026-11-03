@@ -1,0 +1,153 @@
+{
+  "reviews": [
+    {
+      "id": "marine",
+      "components": [
+        "knee_range",
+        "posture",
+        "feet",
+        "tempo"
+      ],
+      "knee_state": "reference_range_reinforcement",
+      "measurement_status": "ready",
+      "mean_knee_excursion": 100.00461554220959,
+      "tempo": {
+        "descent": 1.125,
+        "bottom_hold": 0.125,
+        "ascent": 1.125,
+        "total": 2.375
+      },
+      "evidence_available_at": 2.4375,
+      "actual_standing_at": 2.4375,
+      "narration": "Good range. Keep that knee bend controlled on your next squat. Keep your chest steady and let your hips and knees move together. Both feet look planted on the same flat surface. Keep that base steady. That was about 1.1 seconds down and 1.1 up. For the Marine pace, aim for 1.1 seconds down and 1.1 up.",
+      "visual_posture_state": "controlled",
+      "visual_parse_errors": {},
+      "source_boundary_status": "supported",
+      "foot_contact": {
+        "image_left_contact": "appears_planted",
+        "image_right_contact": "appears_planted",
+        "same_surface": "appears_same",
+        "surface_geometry": "appears_flat_continuous"
+      }
+    },
+    {
+      "id": "w16",
+      "components": [
+        "knee_range",
+        "posture",
+        "feet",
+        "tempo"
+      ],
+      "knee_state": "reference_range_reinforcement",
+      "measurement_status": "ready",
+      "mean_knee_excursion": 77.73156379392165,
+      "tempo": {
+        "descent": 1.375,
+        "bottom_hold": 0.0,
+        "ascent": 1.25,
+        "total": 2.625
+      },
+      "evidence_available_at": 3.1875,
+      "actual_standing_at": 3.125,
+      "narration": "Good range. Keep that knee bend controlled on your next squat. Keep your chest steady and let your hips and knees move together. Keep both shoes and the floor in view so I can check your foot contact. That was about 1.4 seconds down and 1.2 up. For the Marine pace, aim for 1.1 seconds down and 1.1 up.",
+      "visual_posture_state": "controlled",
+      "visual_parse_errors": {},
+      "source_boundary_status": "unsupported",
+      "foot_contact": {
+        "image_left_contact": "unclear",
+        "image_right_contact": "unclear",
+        "same_surface": "unclear",
+        "surface_geometry": "unclear"
+      }
+    },
+    {
+      "id": "w20",
+      "components": [
+        "knee_range",
+        "posture",
+        "feet",
+        "tempo"
+      ],
+      "knee_state": "reference_range_reinforcement",
+      "measurement_status": "ready",
+      "mean_knee_excursion": 96.4681783503094,
+      "tempo": {
+        "descent": 1.0,
+        "bottom_hold": 0.0625,
+        "ascent": 1.0,
+        "total": 2.0625
+      },
+      "evidence_available_at": 2.5,
+      "actual_standing_at": 2.5,
+      "narration": "Good range. Keep that knee bend controlled on your next squat. Keep your chest steady and let your hips and knees move together. Both feet look planted on the same flat surface. Keep that base steady. That was about 1.0 seconds down and 1.0 up. For the Marine pace, aim for 1.1 seconds down and 1.1 up.",
+      "visual_posture_state": "controlled",
+      "visual_parse_errors": {},
+      "source_boundary_status": "supported",
+      "foot_contact": {
+        "image_left_contact": "appears_planted",
+        "image_right_contact": "appears_planted",
+        "same_surface": "appears_same",
+        "surface_geometry": "appears_flat_continuous"
+      }
+    },
+    {
+      "id": "w16-later",
+      "components": [
+        "knee_range",
+        "posture",
+        "feet",
+        "tempo"
+      ],
+      "knee_state": "reference_range_reinforcement",
+      "measurement_status": "ready",
+      "mean_knee_excursion": 83.54542814262682,
+      "tempo": {
+        "descent": 0.625,
+        "bottom_hold": 0.0,
+        "ascent": 1.0,
+        "total": 1.625
+      },
+      "evidence_available_at": 13.9375,
+      "actual_standing_at": 13.9375,
+      "narration": "Good range. Keep that knee bend controlled on your next squat. Keep your chest steady and let your hips and knees move together. Keep both shoes and the floor in view so I can check your foot contact. That was about 0.6 seconds down and 1.0 up. For the Marine pace, aim for 1.1 seconds down and 1.1 up.",
+      "visual_posture_state": "controlled",
+      "visual_parse_errors": {},
+      "source_boundary_status": "unsupported",
+      "foot_contact": {
+        "image_left_contact": "unclear",
+        "image_right_contact": "unclear",
+        "same_surface": "unclear",
+        "surface_geometry": "unclear"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "id": "floor",
+      "passed": true
+    },
+    {
+      "id": "cdc",
+      "passed": true
+    },
+    {
+      "id": "w13-hidden",
+      "passed": true
+    }
+  ],
+  "approved_first_rep_complete_components": 3,
+  "approved_first_rep_sources": 3,
+  "primary_success": false,
+  "all_numeric_cycle_plans": 24,
+  "new_vision_jobs": 3,
+  "reused_visual_reports": 1,
+  "limits": "Known accepted sources; independent corrective accuracy remains unmeasured. Later rep same recording is not another person.",
+  "original_candidate_contact_failure": true,
+  "delivery_guard": "Source-boundary audit overrides unsupported contact/stance; numeric coverage retained. Original candidate failure archived, not relabelled as model success.",
+  "supported_contact_first_reference_sources": 2,
+  "unknown_contact_first_reference_sources": 1,
+  "unchanged_reports_reused_during_delivery_guard": 4,
+  "numeric_assembly_success": true,
+  "full_multicomponent_acceptance": false,
+  "reason": "Numeric coverage recovered; original foot-contact observer failed visual QA. Delivery guard withholds unsupported contact/stance, not a corrected or validated visual model."
+}

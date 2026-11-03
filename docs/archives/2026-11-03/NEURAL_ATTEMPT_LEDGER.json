@@ -1,0 +1,244 @@
+{
+  "chronology_note": "Run labels use historicalworkspace dates;globalsteps belong tobranches,notonegrowingmodel",
+  "attempts": [
+    {
+      "id": "smoke-attempt-01",
+      "kind": "preflight_failure",
+      "parent": "clean base",
+      "actual_updates": 0,
+      "final_global_step": null,
+      "data": "2MMFit examples",
+      "decision": "failed;no updates",
+      "evidence": "archive/mac-workspace/training_smoke_2026-11-02/adapter-run/status.json",
+      "intervention_or_reason": "Installed set_memory_limit did not accept relaxed keyword"
+    },
+    {
+      "id": "smoke-attempt-02",
+      "kind": "preflight_failure",
+      "parent": "clean base",
+      "actual_updates": 0,
+      "final_global_step": null,
+      "data": "2MMFit examples",
+      "decision": "failed;no updates",
+      "evidence": "archive/mac-workspace/training_smoke_2026-11-02/adapter-run-02/status.json",
+      "intervention_or_reason": "bfloat16 memoryview hash unsupported;fixed byte-view hashing"
+    },
+    {
+      "id": "smoke-step20",
+      "kind": "mechanics_training",
+      "parent": "clean base",
+      "actual_updates": 20,
+      "final_global_step": 20,
+      "data": "2MMFit positive movement descriptions;4nativeframes;Adam1e-4",
+      "decision": "mechanics success;not coach",
+      "evidence": "archive/mac-workspace/training_smoke_2026-11-02/TRAINING_SMOKE_RESULTS.md",
+      "intervention_or_reason": "Prove actual backward/update/frozenbase/save/reload"
+    },
+    {
+      "id": "resume-step21",
+      "kind": "optimizer_resume_mechanics",
+      "parent": "smoke20",
+      "actual_updates": 1,
+      "final_global_step": 21,
+      "data": "same tiny inputs;controlled uninterrupted continuation",
+      "decision": "exact adapter+Adam equivalence",
+      "evidence": "archive/mac-workspace/training_smoke_2026-11-02/resume_representative_2026-11-02/RESULTS.json",
+      "intervention_or_reason": "Prove resumption,not newquality"
+    },
+    {
+      "id": "representative-step31",
+      "kind": "representative_training_mechanics",
+      "parent": "resumed21",
+      "actual_updates": 10,
+      "final_global_step": 31,
+      "data": "2examples;8frames;546tokens;91supervisedtokens",
+      "decision": "mechanics success;not coach",
+      "evidence": "archive/mac-workspace/training_smoke_2026-11-02/resume_representative_2026-11-02/RESULTS.json",
+      "intervention_or_reason": "Representative memory/time profile"
+    },
+    {
+      "id": "teacher-step51",
+      "kind": "teacher_to_student",
+      "parent": "31",
+      "actual_updates": 20,
+      "final_global_step": 51,
+      "data": "4MMFit tasks,2clips;Qwen authored-observation targets",
+      "decision": "rejected:armfixation/no usefulcue",
+      "evidence": "archive/mac-workspace/teacher_student_2026-11-02/RESULTS.md",
+      "intervention_or_reason": "Test realteacher-generatedtargets into neuralupdates"
+    },
+    {
+      "id": "clean-teacher-step60",
+      "kind": "teacher_to_student",
+      "parent": "clean pretrained base",
+      "actual_updates": 60,
+      "final_global_step": 60,
+      "data": "12examples4MMFit recordings/conservativeonefamily;recognition/teaching/pressure",
+      "decision": "rejected:standing falselysquat",
+      "evidence": "archive/mac-workspace/corrective_teacher_student_2026-11-02/RESULTS.md",
+      "intervention_or_reason": "Clean initialization justified by contaminated mechanics adapters;changedmultiple recipefactors"
+    },
+    {
+      "id": "activity-original-disconnected",
+      "kind": "interrupted_training",
+      "parent": "clean pretrained base",
+      "actual_updates": "atleast100logged;no savedadapter",
+      "final_global_step": null,
+      "data": "76examples/38windows/11families",
+      "decision": "interrupted;no usablecheckpoint",
+      "evidence": "archive/mac-workspace/activity_training_2026-11-02/recovery-receipt.json",
+      "intervention_or_reason": "Connection loss;do not fabricate completedweights"
+    },
+    {
+      "id": "activity-detached-recovery",
+      "kind": "unsuccessful_recovery_launch",
+      "parent": "clean pretrained base",
+      "actual_updates": "no saved optimizer progress confirmed",
+      "final_global_step": null,
+      "data": "same frozenactivitydataset",
+      "decision": "stale prepared status;not a runningprocess",
+      "evidence": "archive/mac-workspace/activity_training_2026-11-02/recovery-run/status.json",
+      "intervention_or_reason": "Detached recovery did not persist"
+    },
+    {
+      "id": "activity-step152",
+      "kind": "activity_and_general_cue_training",
+      "parent": "clean pretrained base",
+      "actual_updates": 152,
+      "final_global_step": 152,
+      "data": "76rows38windows11videos/families;48EN28ES;coach+pressure;2passes",
+      "decision": "retained development incumbent only;not livecoach",
+      "evidence": "archive/mac-workspace/activity_training_2026-11-02/RESULTS.md",
+      "intervention_or_reason": "Recover exactsamefrozenrecipe;freshAdam1e-4;23/32oldactivity,1/6Schoolcueprecision"
+    },
+    {
+      "id": "continuation-step304",
+      "kind": "continued_training",
+      "parent": "152+Adam",
+      "actual_updates": 152,
+      "final_global_step": 304,
+      "data": "86rows44new42replay,60windows31videos/families;new16frames/replay8",
+      "decision": "rejected:oldactivity11/32",
+      "evidence": "benchmarks/training-runs/2026-11-03/continued_training_2026-11-03/RESULTS.md",
+      "intervention_or_reason": "Continueweightsnotreset;interrupted232 restored andremaining72updates completed"
+    },
+    {
+      "id": "activity-weight4-step304",
+      "kind": "single_factor_loss_branch",
+      "parent": "152+Adam",
+      "actual_updates": 152,
+      "final_global_step": 304,
+      "data": "same86rows/order/frames",
+      "decision": "rejected:oldactivity12/32",
+      "evidence": "benchmarks/training-runs/2026-11-03/weighted_activity_training_2026-11-03/RESULTS.md",
+      "intervention_or_reason": "Activity-token weight1\u21924;LR1e-4unchanged"
+    },
+    {
+      "id": "lower-lr-step304",
+      "kind": "single_factor_optimizer_branch",
+      "parent": "152+Adam",
+      "actual_updates": 152,
+      "final_global_step": 304,
+      "data": "same86rows/order/frames",
+      "decision": "rejected:21/32oldactivity,Schoolholdcues4/4",
+      "evidence": "benchmarks/training-runs/2026-11-03/lower_lr_training_2026-11-03/RESULTS.md",
+      "intervention_or_reason": "LR1e-4\u21922e-5;uniformlossunchanged"
+    },
+    {
+      "id": "subject-scope-step304",
+      "kind": "bundled_data_repair",
+      "parent": "152+Adam",
+      "actual_updates": 152,
+      "final_global_step": 304,
+      "data": "68rows24new44replay,43windows26videos;52EN16ES;holdsrestored",
+      "decision": "rejected:21/32oldactivity,Schoolunsupportedcues",
+      "evidence": "benchmarks/training-runs/2026-11-03/subject-scope-run/RESULTS.md",
+      "intervention_or_reason": "Repair intendedperson/temporal scope andholdcoverage;notonecomponentcausaltest"
+    },
+    {
+      "id": "pressure-removal-A255",
+      "kind": "single_factor_task_removal",
+      "parent": "152+Adam",
+      "actual_updates": 103,
+      "final_global_step": 255,
+      "data": "46coachrows;43windows26videos;35rowstwice11thrice;38EN8ES",
+      "decision": "rejected:cuefailures unchanged",
+      "evidence": "benchmarks/training-runs/2026-11-03/pressure-removal-A/RESULTS.md",
+      "intervention_or_reason": "Remove49pressureupdates fromactual152stepcontrol;do notreplacewith49extra coachupdates"
+    },
+    {
+      "id": "B-preflight-failed",
+      "kind": "preflight_failure",
+      "parent": "152",
+      "actual_updates": 0,
+      "final_global_step": 152,
+      "data": "planned27Englishrows",
+      "decision": "failedbeforeupdates;preserved",
+      "evidence": "benchmarks/training-runs/2026-11-03/primary-cue-B-v1/preflight-failed-01/status.json",
+      "intervention_or_reason": "Inspect savedfailure;do not countas training"
+    },
+    {
+      "id": "B206",
+      "kind": "English_primary_cues",
+      "parent": "152+Adam",
+      "actual_updates": 54,
+      "final_global_step": 206,
+      "data": "27rows5new22replay;27ranges12videos;2passes",
+      "decision": "rejected:0/5newtopic fit;Schoolprecision2/5",
+      "evidence": "benchmarks/training-runs/2026-11-03/primary-cue-B-v1/RESULTS.md",
+      "intervention_or_reason": "Englishonly;no pressure;faithful translations;multi-topicpilot"
+    },
+    {
+      "id": "back188",
+      "kind": "focused_back",
+      "parent": "152+Adam",
+      "actual_updates": 36,
+      "final_global_step": 188,
+      "data": "9rows4cue5context;8ranges6families;5devwindows3excludedfamilies",
+      "decision": "rejected:retention6/8\u21924/8",
+      "evidence": "benchmarks/training-runs/2026-11-03/back-posture-v1/RESULTS.md",
+      "intervention_or_reason": "Stoppedat4exposures underpreservationgate;not144plannedmaximum"
+    },
+    {
+      "id": "foot264",
+      "kind": "focused_foot",
+      "parent": "152+Adam",
+      "actual_updates": 112,
+      "final_global_step": 264,
+      "data": "14rows9cue5context;11ranges7families;7devresponses4windows3families",
+      "decision": "rejected:retention6/8\u21924/8",
+      "evidence": "benchmarks/training-runs/2026-11-03/foot-position-v1/RESULTS.md",
+      "intervention_or_reason": "Stoppedat8exposures;invisiblefootcasecorrectlynulltargetedbuthallucinated"
+    },
+    {
+      "id": "torso-control200",
+      "kind": "matched_multiview_branch",
+      "parent": "152+Adam",
+      "actual_updates": 48,
+      "final_global_step": 200,
+      "data": "6fitsections4families,6devsections3families;4timestamps2streams288visualtokens",
+      "decision": "rejected:retention6/8\u21925/8,null0/2;cueconstant",
+      "evidence": "benchmarks/training-runs/2026-11-03/paired-torso-v1/RESULTS.md",
+      "intervention_or_reason": "full+full"
+    },
+    {
+      "id": "torso-paired200",
+      "kind": "matched_multiview_branch",
+      "parent": "152+Adam",
+      "actual_updates": 48,
+      "final_global_step": 200,
+      "data": "6fitsections4families,6devsections3families;4timestamps2streams288visualtokens",
+      "decision": "rejected:retention6/8\u21925/8,null0/2;cueconstant",
+      "evidence": "benchmarks/training-runs/2026-11-03/paired-torso-v1/RESULTS.md",
+      "intervention_or_reason": "full+torso;samebudget/order/targets"
+    }
+  ],
+  "additional_harness_artifacts": [
+    {
+      "path": "archive/mac-workspace/training_smoke_2026-11-02/resume_representative_2026-11-02/resume_benchmark_attempt01.py",
+      "syntax_error": "line78: n=8 if representative else4",
+      "execution_status": "No invocation log recovered;do not invent an executed training attempt",
+      "interpretation": "This exact revision cannot execute;successful corrected resume_benchmark.py is separately archived"
+    }
+  ]
+}

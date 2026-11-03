@@ -1,0 +1,941 @@
+{
+  "model": "FitCoach fitness encoder/classifier; frozen weights",
+  "source_revision": "a573ee0b98938b81c1b3e19f94c5fab5d1856f26",
+  "checkpoint_sha256": "81354a5a074e5fabeb17271462aa644afb6fe4a91371dc426ef9f4406a96aef5",
+  "label_sha256": "721e0b155fcc3211cdba84a804b59e483c2f615d35a693a90360b4f5b5b5a741",
+  "original_checkpoint_bytes": 157515969,
+  "inference_checkpoint_bytes": 73231597,
+  "inference_checkpoint_sha256": "b4e9c89f2683f107f60cd91672060ad1de07edc86ce9b70a4082d2d245bd2d7e",
+  "loaded_tensors": 184,
+  "excluded_detector_tensors": [
+    "module.cnn_detector_bloc.0.conv.bias",
+    "module.cnn_detector_bloc.0.conv.weight",
+    "module.cnn_detector_bloc.1.conv.bias",
+    "module.cnn_detector_bloc.1.conv.weight",
+    "module.cnn_detector_bloc.2.conv.bias",
+    "module.cnn_detector_bloc.2.conv.weight",
+    "module.cnn_detector_bloc.3.conv.bias",
+    "module.cnn_detector_bloc.3.conv.weight",
+    "module.cnn_detector_bloc.4.conv.bias",
+    "module.cnn_detector_bloc.4.conv.weight",
+    "module.detector_1.0.conv.bias",
+    "module.detector_1.0.conv.weight",
+    "module.detector_1.1.conv.bias",
+    "module.detector_1.1.conv.weight",
+    "module.detector_2.0.conv.bias",
+    "module.detector_2.0.conv.weight",
+    "module.detector_2.1.conv.bias",
+    "module.detector_2.1.conv.weight",
+    "module.upsampler.0.conv.bias",
+    "module.upsampler.0.conv.weight"
+  ],
+  "parameter_count": 18293087,
+  "class_count": 3031,
+  "curl_labels": [],
+  "torch": "2.15.0",
+  "host": "macOS-26.6.1-arm64-arm-64bit",
+  "device": "cpu",
+  "threads": 4,
+  "results": [
+    {
+      "video": "benchmarks/private/offline/videos/12minuteathlete-air-squat.mp4",
+      "video_sha256": "57aaca165e94c4a8c328670a7b2104ee65d4b89c4abf40690b5dc48253470644",
+      "horizontal_flip": false,
+      "sample_fps": 16,
+      "sampled_frames": 640,
+      "prediction_steps": 160,
+      "processed_video_seconds": 40.00663333333333,
+      "elapsed_seconds": 191.99348791711964,
+      "sampled_frames_per_wall_second": 3.3334463941624795,
+      "frame_call_ms_median": 0.29597897082567215,
+      "frame_call_ms_p95": 1201.8442252301609,
+      "top_mean_labels": [
+        {
+          "label": "standing",
+          "mean_sigmoid_score": 0.9882816076278687
+        },
+        {
+          "label": "fully_visible",
+          "mean_sigmoid_score": 0.8039652109146118
+        },
+        {
+          "label": "user_too_close",
+          "mean_sigmoid_score": 0.4583755433559418
+        },
+        {
+          "label": "fully_visible_not_h_centered",
+          "mean_sigmoid_score": 0.11476041376590729
+        },
+        {
+          "label": "fully_visible_not_v_centered",
+          "mean_sigmoid_score": 0.1103305071592331
+        },
+        {
+          "label": "counting - background",
+          "mean_sigmoid_score": 0.07359819114208221
+        },
+        {
+          "label": "user_too_far",
+          "mean_sigmoid_score": 0.03168374300003052
+        },
+        {
+          "label": "head_not_visible",
+          "mean_sigmoid_score": 0.023938218131661415
+        },
+        {
+          "label": "feet_not_visible",
+          "mean_sigmoid_score": 0.006599402520805597
+        },
+        {
+          "label": "right_not_visible_upright",
+          "mean_sigmoid_score": 0.00310290209017694
+        }
+      ],
+      "top_label_families": [
+        {
+          "label_family": "standing",
+          "mean_max_variant_score": 0.9882816076278687
+        },
+        {
+          "label_family": "fully_visible",
+          "mean_max_variant_score": 0.8039652109146118
+        },
+        {
+          "label_family": "user_too_close",
+          "mean_max_variant_score": 0.4583755433559418
+        },
+        {
+          "label_family": "fully_visible_not_h_centered",
+          "mean_max_variant_score": 0.11476042121648788
+        },
+        {
+          "label_family": "fully_visible_not_v_centered",
+          "mean_max_variant_score": 0.1103304997086525
+        },
+        {
+          "label_family": "counting",
+          "mean_max_variant_score": 0.07360031455755234
+        },
+        {
+          "label_family": "user_too_far",
+          "mean_max_variant_score": 0.03168373554944992
+        },
+        {
+          "label_family": "head_not_visible",
+          "mean_max_variant_score": 0.023938225582242012
+        },
+        {
+          "label_family": "feet_not_visible",
+          "mean_max_variant_score": 0.006599402986466885
+        },
+        {
+          "label_family": "right_not_visible_upright",
+          "mean_max_variant_score": 0.0031029018573462963
+        }
+      ],
+      "timeline": [
+        {
+          "seconds": 0.20020000000000002,
+          "top_label": "standing",
+          "sigmoid_score": 0.9963394403457642
+        },
+        {
+          "seconds": 0.46713333333333334,
+          "top_label": "standing",
+          "sigmoid_score": 0.9744490385055542
+        },
+        {
+          "seconds": 0.7007,
+          "top_label": "standing",
+          "sigmoid_score": 0.9795209765434265
+        },
+        {
+          "seconds": 0.9676333333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9248150587081909
+        },
+        {
+          "seconds": 1.2012,
+          "top_label": "standing",
+          "sigmoid_score": 0.9726118445396423
+        },
+        {
+          "seconds": 1.4681333333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9184564352035522
+        },
+        {
+          "seconds": 1.7017,
+          "top_label": "standing",
+          "sigmoid_score": 0.9307622909545898
+        },
+        {
+          "seconds": 1.9686333333333335,
+          "top_label": "standing",
+          "sigmoid_score": 0.9786679148674011
+        },
+        {
+          "seconds": 2.2022,
+          "top_label": "standing",
+          "sigmoid_score": 0.9818861484527588
+        },
+        {
+          "seconds": 2.469133333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.992052435874939
+        },
+        {
+          "seconds": 2.7027,
+          "top_label": "standing",
+          "sigmoid_score": 0.9944164752960205
+        },
+        {
+          "seconds": 2.9696333333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9903299808502197
+        },
+        {
+          "seconds": 3.2032000000000003,
+          "top_label": "standing",
+          "sigmoid_score": 0.9831125140190125
+        },
+        {
+          "seconds": 3.4701333333333335,
+          "top_label": "standing",
+          "sigmoid_score": 0.988341748714447
+        },
+        {
+          "seconds": 3.7037,
+          "top_label": "standing",
+          "sigmoid_score": 0.9934428930282593
+        },
+        {
+          "seconds": 3.9706333333333332,
+          "top_label": "standing",
+          "sigmoid_score": 0.97855544090271
+        },
+        {
+          "seconds": 4.2042,
+          "top_label": "standing",
+          "sigmoid_score": 0.9962072372436523
+        },
+        {
+          "seconds": 4.437766666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9984021782875061
+        },
+        {
+          "seconds": 4.7047,
+          "top_label": "standing",
+          "sigmoid_score": 0.9986909031867981
+        },
+        {
+          "seconds": 4.938266666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9985036849975586
+        },
+        {
+          "seconds": 5.2052000000000005,
+          "top_label": "standing",
+          "sigmoid_score": 0.9990358352661133
+        },
+        {
+          "seconds": 5.438766666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9991751313209534
+        },
+        {
+          "seconds": 5.7057,
+          "top_label": "standing",
+          "sigmoid_score": 0.9995456337928772
+        },
+        {
+          "seconds": 5.939266666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9993727803230286
+        },
+        {
+          "seconds": 6.2062,
+          "top_label": "standing",
+          "sigmoid_score": 0.9987442493438721
+        },
+        {
+          "seconds": 6.439766666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9993798732757568
+        },
+        {
+          "seconds": 6.7067000000000005,
+          "top_label": "standing",
+          "sigmoid_score": 0.997481644153595
+        },
+        {
+          "seconds": 6.940266666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9970685839653015
+        },
+        {
+          "seconds": 7.2072,
+          "top_label": "standing",
+          "sigmoid_score": 0.9981290698051453
+        },
+        {
+          "seconds": 7.440766666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.996512234210968
+        },
+        {
+          "seconds": 7.7077,
+          "top_label": "standing",
+          "sigmoid_score": 0.9953580498695374
+        },
+        {
+          "seconds": 7.9412666666666665,
+          "top_label": "standing",
+          "sigmoid_score": 0.9965816140174866
+        },
+        {
+          "seconds": 8.2082,
+          "top_label": "standing",
+          "sigmoid_score": 0.9952735304832458
+        },
+        {
+          "seconds": 8.441766666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9958257675170898
+        },
+        {
+          "seconds": 8.7087,
+          "top_label": "standing",
+          "sigmoid_score": 0.99029541015625
+        },
+        {
+          "seconds": 8.942266666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9892750382423401
+        },
+        {
+          "seconds": 9.209200000000001,
+          "top_label": "standing",
+          "sigmoid_score": 0.9866036176681519
+        },
+        {
+          "seconds": 9.442766666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9836903214454651
+        },
+        {
+          "seconds": 9.7097,
+          "top_label": "standing",
+          "sigmoid_score": 0.9812604188919067
+        },
+        {
+          "seconds": 9.943266666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9878520965576172
+        },
+        {
+          "seconds": 10.2102,
+          "top_label": "standing",
+          "sigmoid_score": 0.9930920600891113
+        },
+        {
+          "seconds": 10.443766666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.987877368927002
+        },
+        {
+          "seconds": 10.710700000000001,
+          "top_label": "standing",
+          "sigmoid_score": 0.9876383543014526
+        },
+        {
+          "seconds": 10.944266666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9898796081542969
+        },
+        {
+          "seconds": 11.2112,
+          "top_label": "standing",
+          "sigmoid_score": 0.9883019328117371
+        },
+        {
+          "seconds": 11.444766666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9838345050811768
+        },
+        {
+          "seconds": 11.7117,
+          "top_label": "standing",
+          "sigmoid_score": 0.9911426305770874
+        },
+        {
+          "seconds": 11.945266666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9883440732955933
+        },
+        {
+          "seconds": 12.212200000000001,
+          "top_label": "standing",
+          "sigmoid_score": 0.9882786273956299
+        },
+        {
+          "seconds": 12.445766666666668,
+          "top_label": "standing",
+          "sigmoid_score": 0.9919604659080505
+        },
+        {
+          "seconds": 12.7127,
+          "top_label": "standing",
+          "sigmoid_score": 0.9910621643066406
+        },
+        {
+          "seconds": 12.946266666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9864408373832703
+        },
+        {
+          "seconds": 13.2132,
+          "top_label": "standing",
+          "sigmoid_score": 0.9940752983093262
+        },
+        {
+          "seconds": 13.446766666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9915974736213684
+        },
+        {
+          "seconds": 13.713700000000001,
+          "top_label": "standing",
+          "sigmoid_score": 0.9961236119270325
+        },
+        {
+          "seconds": 13.947266666666668,
+          "top_label": "standing",
+          "sigmoid_score": 0.9897511601448059
+        },
+        {
+          "seconds": 14.2142,
+          "top_label": "standing",
+          "sigmoid_score": 0.9896867871284485
+        },
+        {
+          "seconds": 14.447766666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9901732206344604
+        },
+        {
+          "seconds": 14.7147,
+          "top_label": "standing",
+          "sigmoid_score": 0.9884446859359741
+        },
+        {
+          "seconds": 14.948266666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9838765263557434
+        },
+        {
+          "seconds": 15.2152,
+          "top_label": "standing",
+          "sigmoid_score": 0.9848125576972961
+        },
+        {
+          "seconds": 15.448766666666668,
+          "top_label": "standing",
+          "sigmoid_score": 0.9913318157196045
+        },
+        {
+          "seconds": 15.7157,
+          "top_label": "standing",
+          "sigmoid_score": 0.9914206266403198
+        },
+        {
+          "seconds": 15.949266666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9816159009933472
+        },
+        {
+          "seconds": 16.2162,
+          "top_label": "standing",
+          "sigmoid_score": 0.9802556037902832
+        },
+        {
+          "seconds": 16.449766666666665,
+          "top_label": "standing",
+          "sigmoid_score": 0.986419141292572
+        },
+        {
+          "seconds": 16.7167,
+          "top_label": "standing",
+          "sigmoid_score": 0.982003390789032
+        },
+        {
+          "seconds": 16.950266666666668,
+          "top_label": "standing",
+          "sigmoid_score": 0.9802147150039673
+        },
+        {
+          "seconds": 17.217200000000002,
+          "top_label": "standing",
+          "sigmoid_score": 0.9937523007392883
+        },
+        {
+          "seconds": 17.450766666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9906613230705261
+        },
+        {
+          "seconds": 17.7177,
+          "top_label": "standing",
+          "sigmoid_score": 0.9909508228302002
+        },
+        {
+          "seconds": 17.951266666666665,
+          "top_label": "standing",
+          "sigmoid_score": 0.9894461035728455
+        },
+        {
+          "seconds": 18.2182,
+          "top_label": "standing",
+          "sigmoid_score": 0.9878795742988586
+        },
+        {
+          "seconds": 18.451766666666668,
+          "top_label": "standing",
+          "sigmoid_score": 0.9856545329093933
+        },
+        {
+          "seconds": 18.718700000000002,
+          "top_label": "standing",
+          "sigmoid_score": 0.9872051477432251
+        },
+        {
+          "seconds": 18.952266666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9913090467453003
+        },
+        {
+          "seconds": 19.2192,
+          "top_label": "standing",
+          "sigmoid_score": 0.9924362301826477
+        },
+        {
+          "seconds": 19.452766666666665,
+          "top_label": "standing",
+          "sigmoid_score": 0.9910953044891357
+        },
+        {
+          "seconds": 19.7197,
+          "top_label": "standing",
+          "sigmoid_score": 0.9886639714241028
+        },
+        {
+          "seconds": 19.953266666666668,
+          "top_label": "standing",
+          "sigmoid_score": 0.9923163652420044
+        },
+        {
+          "seconds": 20.220200000000002,
+          "top_label": "standing",
+          "sigmoid_score": 0.9839361906051636
+        },
+        {
+          "seconds": 20.453766666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9877276420593262
+        },
+        {
+          "seconds": 20.7207,
+          "top_label": "standing",
+          "sigmoid_score": 0.9885560870170593
+        },
+        {
+          "seconds": 20.954266666666665,
+          "top_label": "standing",
+          "sigmoid_score": 0.9891815781593323
+        },
+        {
+          "seconds": 21.187833333333334,
+          "top_label": "standing",
+          "sigmoid_score": 0.9898350834846497
+        },
+        {
+          "seconds": 21.454766666666668,
+          "top_label": "standing",
+          "sigmoid_score": 0.9924351572990417
+        },
+        {
+          "seconds": 21.688333333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9932855367660522
+        },
+        {
+          "seconds": 21.955266666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9879725575447083
+        },
+        {
+          "seconds": 22.188833333333335,
+          "top_label": "standing",
+          "sigmoid_score": 0.98993319272995
+        },
+        {
+          "seconds": 22.455766666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9926062822341919
+        },
+        {
+          "seconds": 22.689333333333334,
+          "top_label": "standing",
+          "sigmoid_score": 0.991313636302948
+        },
+        {
+          "seconds": 22.956266666666668,
+          "top_label": "standing",
+          "sigmoid_score": 0.9911134839057922
+        },
+        {
+          "seconds": 23.189833333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9928336143493652
+        },
+        {
+          "seconds": 23.456766666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9938744902610779
+        },
+        {
+          "seconds": 23.690333333333335,
+          "top_label": "standing",
+          "sigmoid_score": 0.9928101301193237
+        },
+        {
+          "seconds": 23.957266666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9943357110023499
+        },
+        {
+          "seconds": 24.190833333333334,
+          "top_label": "standing",
+          "sigmoid_score": 0.9939646124839783
+        },
+        {
+          "seconds": 24.457766666666668,
+          "top_label": "standing",
+          "sigmoid_score": 0.9951375126838684
+        },
+        {
+          "seconds": 24.691333333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9964397549629211
+        },
+        {
+          "seconds": 24.958266666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9962144494056702
+        },
+        {
+          "seconds": 25.191833333333335,
+          "top_label": "standing",
+          "sigmoid_score": 0.9969111084938049
+        },
+        {
+          "seconds": 25.458766666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9976658821105957
+        },
+        {
+          "seconds": 25.692333333333334,
+          "top_label": "standing",
+          "sigmoid_score": 0.9970824122428894
+        },
+        {
+          "seconds": 25.959266666666668,
+          "top_label": "standing",
+          "sigmoid_score": 0.9955228567123413
+        },
+        {
+          "seconds": 26.192833333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9972531199455261
+        },
+        {
+          "seconds": 26.459766666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.997585654258728
+        },
+        {
+          "seconds": 26.693333333333335,
+          "top_label": "standing",
+          "sigmoid_score": 0.9980878233909607
+        },
+        {
+          "seconds": 26.960266666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9982209801673889
+        },
+        {
+          "seconds": 27.193833333333334,
+          "top_label": "standing",
+          "sigmoid_score": 0.9976361989974976
+        },
+        {
+          "seconds": 27.460766666666668,
+          "top_label": "standing",
+          "sigmoid_score": 0.9976213574409485
+        },
+        {
+          "seconds": 27.694333333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9967283010482788
+        },
+        {
+          "seconds": 27.961266666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9948264956474304
+        },
+        {
+          "seconds": 28.194833333333335,
+          "top_label": "standing",
+          "sigmoid_score": 0.9942737221717834
+        },
+        {
+          "seconds": 28.461766666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9929490089416504
+        },
+        {
+          "seconds": 28.695333333333334,
+          "top_label": "standing",
+          "sigmoid_score": 0.9949843883514404
+        },
+        {
+          "seconds": 28.962266666666668,
+          "top_label": "standing",
+          "sigmoid_score": 0.9947010278701782
+        },
+        {
+          "seconds": 29.195833333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9952548742294312
+        },
+        {
+          "seconds": 29.462766666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9941720366477966
+        },
+        {
+          "seconds": 29.696333333333335,
+          "top_label": "standing",
+          "sigmoid_score": 0.9910264611244202
+        },
+        {
+          "seconds": 29.963266666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9901793003082275
+        },
+        {
+          "seconds": 30.196833333333334,
+          "top_label": "standing",
+          "sigmoid_score": 0.9795169830322266
+        },
+        {
+          "seconds": 30.463766666666668,
+          "top_label": "standing",
+          "sigmoid_score": 0.9846899509429932
+        },
+        {
+          "seconds": 30.697333333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.988839328289032
+        },
+        {
+          "seconds": 30.964266666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9900017976760864
+        },
+        {
+          "seconds": 31.197833333333335,
+          "top_label": "standing",
+          "sigmoid_score": 0.9809415340423584
+        },
+        {
+          "seconds": 31.464766666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9621403217315674
+        },
+        {
+          "seconds": 31.698333333333334,
+          "top_label": "standing",
+          "sigmoid_score": 0.9592114090919495
+        },
+        {
+          "seconds": 31.96526666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9643357396125793
+        },
+        {
+          "seconds": 32.19883333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9652591943740845
+        },
+        {
+          "seconds": 32.46576666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9793197512626648
+        },
+        {
+          "seconds": 32.699333333333335,
+          "top_label": "standing",
+          "sigmoid_score": 0.9876411557197571
+        },
+        {
+          "seconds": 32.96626666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.985195517539978
+        },
+        {
+          "seconds": 33.19983333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.987947404384613
+        },
+        {
+          "seconds": 33.466766666666665,
+          "top_label": "standing",
+          "sigmoid_score": 0.9788826107978821
+        },
+        {
+          "seconds": 33.70033333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9786690473556519
+        },
+        {
+          "seconds": 33.96726666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9794636964797974
+        },
+        {
+          "seconds": 34.200833333333335,
+          "top_label": "standing",
+          "sigmoid_score": 0.9808341860771179
+        },
+        {
+          "seconds": 34.46776666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.990929901599884
+        },
+        {
+          "seconds": 34.70133333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9915033578872681
+        },
+        {
+          "seconds": 34.968266666666665,
+          "top_label": "standing",
+          "sigmoid_score": 0.986078143119812
+        },
+        {
+          "seconds": 35.20183333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9717005491256714
+        },
+        {
+          "seconds": 35.46876666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9448769092559814
+        },
+        {
+          "seconds": 35.702333333333335,
+          "top_label": "standing",
+          "sigmoid_score": 0.9615197777748108
+        },
+        {
+          "seconds": 35.96926666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9905574321746826
+        },
+        {
+          "seconds": 36.20283333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9930598735809326
+        },
+        {
+          "seconds": 36.469766666666665,
+          "top_label": "standing",
+          "sigmoid_score": 0.9920005798339844
+        },
+        {
+          "seconds": 36.70333333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9944777488708496
+        },
+        {
+          "seconds": 36.97026666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.994274914264679
+        },
+        {
+          "seconds": 37.203833333333336,
+          "top_label": "standing",
+          "sigmoid_score": 0.9954557418823242
+        },
+        {
+          "seconds": 37.47076666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.997244119644165
+        },
+        {
+          "seconds": 37.70433333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9926592707633972
+        },
+        {
+          "seconds": 37.9379,
+          "top_label": "standing",
+          "sigmoid_score": 0.9961835741996765
+        },
+        {
+          "seconds": 38.20483333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9981245398521423
+        },
+        {
+          "seconds": 38.4384,
+          "top_label": "standing",
+          "sigmoid_score": 0.996938943862915
+        },
+        {
+          "seconds": 38.705333333333336,
+          "top_label": "standing",
+          "sigmoid_score": 0.9923585057258606
+        },
+        {
+          "seconds": 38.938900000000004,
+          "top_label": "standing",
+          "sigmoid_score": 0.9951751232147217
+        },
+        {
+          "seconds": 39.20583333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9935095906257629
+        },
+        {
+          "seconds": 39.4394,
+          "top_label": "standing",
+          "sigmoid_score": 0.9884122014045715
+        },
+        {
+          "seconds": 39.70633333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9892455339431763
+        },
+        {
+          "seconds": 39.9399,
+          "top_label": "standing",
+          "sigmoid_score": 0.9926508069038391
+        }
+      ],
+      "limits": "Uncalibrated scores; no expert form labels, rep counts or Pi/audio latency measurement."
+    }
+  ]
+}

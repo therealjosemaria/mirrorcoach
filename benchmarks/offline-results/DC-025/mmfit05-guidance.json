@@ -1,0 +1,138 @@
+{
+  "title": "MM-Fit Workout 05 - Black T-shirt and Grey Shorts Squats - 6 seconds - new evaluation",
+  "video_sha256": "631d88ab49f695af71bfdf380339a7d3b1c251a63de6d18ac12be31af91d80c3",
+  "guidance_model_sha256": "619a7e255719325138d0de3742aa370e5828517ba1e0f85440bbc3a4e22275bc",
+  "component_report_sha256": "06dfe2f2ad2e7f3120b3f9a6133e6115deb9d1cbe09a471932c78a9cdbb70fd4",
+  "prefix_checks_passed": true,
+  "corrective_candidates": 0,
+  "reinforcement_candidates": 1,
+  "candidate_texts": [
+    "Keep that overall knee-bend range consistent on your next repetition."
+  ],
+  "cycles": [
+    {
+      "generated_at": 3.4375,
+      "measurement": null,
+      "guidance": {
+        "candidate_text": null,
+        "corrective": false,
+        "validation_status": "research_draft_not_independently_validated",
+        "not_assessed": [
+          "foot loading",
+          "knee tracking",
+          "spinal shape",
+          "pain or mobility"
+        ],
+        "status": "insufficient_cycle_evidence"
+      },
+      "tempo_seconds": null
+    },
+    {
+      "generated_at": 5.0,
+      "measurement": {
+        "features_degrees": {
+          "left_knee_bend": 85.76454944731293,
+          "left_hip_minus_knee": 4.826407755170578,
+          "right_knee_bend": 93.19153693173615,
+          "right_hip_minus_knee": 12.430127458997731
+        },
+        "support_window_spans_degrees": {
+          "left_knee_bend": 13.707316851131637,
+          "left_hip_minus_knee": 34.71668905112047,
+          "right_knee_bend": 6.4392661439521675,
+          "right_hip_minus_knee": 26.705379227752275
+        },
+        "neutral_angles_degrees": {
+          "left_knee_degrees": 153.78724408617092,
+          "right_knee_degrees": 159.63652880559707,
+          "left_hip_degrees": 159.12001986671814,
+          "right_hip_degrees": 164.45120649567613
+        },
+        "bottom_angles_degrees": {
+          "left_knee_degrees": 68.02269463885798,
+          "right_knee_degrees": 66.44499187386091,
+          "left_hip_degrees": 68.52906266423463,
+          "right_hip_degrees": 58.82954210494225
+        },
+        "neutral_frame_times": [
+          4.875,
+          4.9375,
+          5.0
+        ],
+        "bottom_frame_times": [
+          4.0625,
+          4.125,
+          4.1875,
+          4.25
+        ],
+        "generated_at": 5.0,
+        "standing_reached": 5.0,
+        "limits": "Relative estimated angles, not calibrated anatomy. Standing and bottom events are inferred; window spans are not calibrated pose uncertainty."
+      },
+      "guidance": {
+        "candidate_text": "Keep that overall knee-bend range consistent on your next repetition.",
+        "corrective": false,
+        "validation_status": "research_draft_not_independently_validated",
+        "not_assessed": [
+          "foot loading",
+          "knee tracking",
+          "spinal shape",
+          "pain or mobility",
+          "true left-right symmetry"
+        ],
+        "reference_source_id": "mmfit-w16",
+        "comparison_orientation": "direct",
+        "measured_features_degrees": {
+          "left_knee_bend": 85.76454944731293,
+          "left_hip_minus_knee": 4.826407755170578,
+          "right_knee_bend": 93.19153693173615,
+          "right_hip_minus_knee": 12.430127458997731
+        },
+        "reference_limits_degrees": {
+          "left_hip_minus_knee": {
+            "maximum": 20.94640219079419,
+            "measurement_margin": 21.012820735080965,
+            "minimum": 2.557901294177711
+          },
+          "left_knee_bend": {
+            "maximum": 84.41768641859353,
+            "measurement_margin": 9.727281013782118,
+            "minimum": 74.09146146254123
+          },
+          "right_hip_minus_knee": {
+            "maximum": 13.675647865523757,
+            "measurement_margin": 17.81368401865278,
+            "minimum": -1.3460589637907105
+          },
+          "right_knee_bend": {
+            "maximum": 87.46444489409846,
+            "measurement_margin": 10.533778064240565,
+            "minimum": 77.73537908444004
+          }
+        },
+        "outside_direction": {
+          "left_knee_bend": 0,
+          "right_knee_bend": 0,
+          "left_hip_minus_knee": 0,
+          "right_hip_minus_knee": 0
+        },
+        "supported_component": "mean knee-bend excursion",
+        "hip_pattern_assessment": "unresolved unless both sides exceed all knee-compatible references",
+        "knee_mean_reference_limits": {
+          "maximum": 85.32656355958338,
+          "measurement_margin": 8.552401253734985,
+          "minimum": 76.08716969599993
+        },
+        "estimated_side_difference_limit": 26.019727589045473,
+        "status": "reference_range_reinforcement"
+      },
+      "tempo_seconds": {
+        "descent": 0.6875,
+        "bottom_hold": 0.0625,
+        "ascent": 0.8125,
+        "total": 1.5625
+      }
+    }
+  ],
+  "limits": "Offline draft posture feedback in supplied squat context, not automatic activity recognition. No expert cue-usefulness/safety validation; only listed posture features assessed. No live speech."
+}

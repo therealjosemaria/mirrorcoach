@@ -1,0 +1,1790 @@
+{
+  "events": [
+    {
+      "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+      "available_at_seconds": 2.0,
+      "cycle_id": "mmfit-w02-cycle-0",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.625,
+          "refined_seconds": 0.875,
+          "algorithm_agreement_envelope_seconds": [
+            0.5,
+            1.0
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.625,
+            "refined_seconds": 0.875,
+            "algorithm_agreement_envelope_seconds": [
+              0.5,
+              1.0
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+        "available_at_seconds": 2.0,
+        "measured_complete_cycles": 1,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 1
+        },
+        "estimated_speech_busy_until_seconds": -1.0,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+      "available_at_seconds": 3.9375,
+      "cycle_id": "mmfit-w02-cycle-1",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.4375,
+          "refined_seconds": 0.5625,
+          "algorithm_agreement_envelope_seconds": [
+            0.3125,
+            0.6875
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.4375,
+            "refined_seconds": 0.5625,
+            "algorithm_agreement_envelope_seconds": [
+              0.3125,
+              0.6875
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+        "available_at_seconds": 3.9375,
+        "measured_complete_cycles": 2,
+        "new_measured_cycle": true,
+        "pt_cues": [
+          {
+            "component": "selected_drill_timing",
+            "action_id": "benchmark-selected-lowering:descent:short",
+            "text": "For this drill, lower more slowly.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": {
+              "causal_seconds": 0.4375,
+              "refined_seconds": 0.5625,
+              "algorithm_agreement_envelope_seconds": [
+                0.3125,
+                0.6875
+              ],
+              "selected_target_seconds": [
+                1.75,
+                2.25
+              ],
+              "direction": "short",
+              "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+            },
+            "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+            "anatomical_correctness_claim": false
+          }
+        ],
+        "narration": "For this drill, lower more slowly.",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 2
+        },
+        "estimated_speech_busy_until_seconds": 6.494642857142857,
+        "status": "specific_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "selected_drill_adjustment",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+      "available_at_seconds": 6.0625,
+      "cycle_id": "mmfit-w02-cycle-2",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.5,
+          "refined_seconds": 0.625,
+          "algorithm_agreement_envelope_seconds": [
+            0.375,
+            0.75
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.5,
+            "refined_seconds": 0.625,
+            "algorithm_agreement_envelope_seconds": [
+              0.375,
+              0.75
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+        "available_at_seconds": 6.0625,
+        "measured_complete_cycles": 3,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 3
+        },
+        "estimated_speech_busy_until_seconds": 6.494642857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+      "available_at_seconds": 8.1875,
+      "cycle_id": "mmfit-w02-cycle-3",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.5,
+          "refined_seconds": 0.6875,
+          "algorithm_agreement_envelope_seconds": [
+            0.375,
+            0.8125
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.5,
+            "refined_seconds": 0.6875,
+            "algorithm_agreement_envelope_seconds": [
+              0.375,
+              0.8125
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+        "available_at_seconds": 8.1875,
+        "measured_complete_cycles": 4,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 4
+        },
+        "estimated_speech_busy_until_seconds": 6.494642857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+      "available_at_seconds": 10.3125,
+      "cycle_id": "mmfit-w02-cycle-4",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.4375,
+          "refined_seconds": 0.5625,
+          "algorithm_agreement_envelope_seconds": [
+            0.3125,
+            0.6875
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.4375,
+            "refined_seconds": 0.5625,
+            "algorithm_agreement_envelope_seconds": [
+              0.3125,
+              0.6875
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+        "available_at_seconds": 10.3125,
+        "measured_complete_cycles": 5,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 5
+        },
+        "estimated_speech_busy_until_seconds": 6.494642857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+      "available_at_seconds": 2.375,
+      "cycle_id": "mmfit-w19-cycle-0",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.625,
+          "refined_seconds": 0.875,
+          "algorithm_agreement_envelope_seconds": [
+            0.5,
+            1.0
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.625,
+            "refined_seconds": 0.875,
+            "algorithm_agreement_envelope_seconds": [
+              0.5,
+              1.0
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "available_at_seconds": 2.375,
+        "measured_complete_cycles": 1,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 1
+        },
+        "estimated_speech_busy_until_seconds": -1.0,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+      "available_at_seconds": 4.0625,
+      "cycle_id": "mmfit-w19-cycle-1",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.5,
+          "refined_seconds": 0.75,
+          "algorithm_agreement_envelope_seconds": [
+            0.375,
+            0.875
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.5,
+            "refined_seconds": 0.75,
+            "algorithm_agreement_envelope_seconds": [
+              0.375,
+              0.875
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "available_at_seconds": 4.0625,
+        "measured_complete_cycles": 2,
+        "new_measured_cycle": true,
+        "pt_cues": [
+          {
+            "component": "selected_drill_timing",
+            "action_id": "benchmark-selected-lowering:descent:short",
+            "text": "For this drill, lower more slowly.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": {
+              "causal_seconds": 0.5,
+              "refined_seconds": 0.75,
+              "algorithm_agreement_envelope_seconds": [
+                0.375,
+                0.875
+              ],
+              "selected_target_seconds": [
+                1.75,
+                2.25
+              ],
+              "direction": "short",
+              "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+            },
+            "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+            "anatomical_correctness_claim": false
+          }
+        ],
+        "narration": "For this drill, lower more slowly.",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 2
+        },
+        "estimated_speech_busy_until_seconds": 6.619642857142857,
+        "status": "specific_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "selected_drill_adjustment",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+      "available_at_seconds": 5.75,
+      "cycle_id": "mmfit-w19-cycle-2",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.5625,
+          "refined_seconds": 0.75,
+          "algorithm_agreement_envelope_seconds": [
+            0.4375,
+            0.875
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.5625,
+            "refined_seconds": 0.75,
+            "algorithm_agreement_envelope_seconds": [
+              0.4375,
+              0.875
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "available_at_seconds": 5.75,
+        "measured_complete_cycles": 3,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 3
+        },
+        "estimated_speech_busy_until_seconds": 6.619642857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+      "available_at_seconds": 7.375,
+      "cycle_id": "mmfit-w19-cycle-3",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.5,
+          "refined_seconds": 0.5625,
+          "algorithm_agreement_envelope_seconds": [
+            0.375,
+            0.6875
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.5,
+            "refined_seconds": 0.5625,
+            "algorithm_agreement_envelope_seconds": [
+              0.375,
+              0.6875
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "available_at_seconds": 7.375,
+        "measured_complete_cycles": 4,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 4
+        },
+        "estimated_speech_busy_until_seconds": 6.619642857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+      "available_at_seconds": 8.9375,
+      "cycle_id": "mmfit-w19-cycle-4",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.5,
+          "refined_seconds": 0.75,
+          "algorithm_agreement_envelope_seconds": [
+            0.375,
+            0.875
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.5,
+            "refined_seconds": 0.75,
+            "algorithm_agreement_envelope_seconds": [
+              0.375,
+              0.875
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "available_at_seconds": 8.9375,
+        "measured_complete_cycles": 5,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 5
+        },
+        "estimated_speech_busy_until_seconds": 6.619642857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+      "available_at_seconds": 10.625,
+      "cycle_id": "mmfit-w19-cycle-5",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.5,
+          "refined_seconds": 0.75,
+          "algorithm_agreement_envelope_seconds": [
+            0.375,
+            0.875
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.5,
+            "refined_seconds": 0.75,
+            "algorithm_agreement_envelope_seconds": [
+              0.375,
+              0.875
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "available_at_seconds": 10.625,
+        "measured_complete_cycles": 6,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 6
+        },
+        "estimated_speech_busy_until_seconds": 6.619642857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+      "available_at_seconds": 2.4375,
+      "cycle_id": "marine-bodyweight-cycle-0",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.875,
+          "refined_seconds": 1.125,
+          "algorithm_agreement_envelope_seconds": [
+            0.75,
+            1.25
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.875,
+            "refined_seconds": 1.125,
+            "algorithm_agreement_envelope_seconds": [
+              0.75,
+              1.25
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+        "available_at_seconds": 2.4375,
+        "measured_complete_cycles": 1,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 1
+        },
+        "estimated_speech_busy_until_seconds": -1.0,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+      "available_at_seconds": 5.5,
+      "cycle_id": "marine-bodyweight-cycle-1",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.875,
+          "refined_seconds": 1.1875,
+          "algorithm_agreement_envelope_seconds": [
+            0.75,
+            1.3125
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.875,
+            "refined_seconds": 1.1875,
+            "algorithm_agreement_envelope_seconds": [
+              0.75,
+              1.3125
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+        "available_at_seconds": 5.5,
+        "measured_complete_cycles": 2,
+        "new_measured_cycle": true,
+        "pt_cues": [
+          {
+            "component": "selected_drill_timing",
+            "action_id": "benchmark-selected-lowering:descent:short",
+            "text": "For this drill, lower more slowly.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": {
+              "causal_seconds": 0.875,
+              "refined_seconds": 1.1875,
+              "algorithm_agreement_envelope_seconds": [
+                0.75,
+                1.3125
+              ],
+              "selected_target_seconds": [
+                1.75,
+                2.25
+              ],
+              "direction": "short",
+              "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+            },
+            "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+            "anatomical_correctness_claim": false
+          }
+        ],
+        "narration": "For this drill, lower more slowly.",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 2
+        },
+        "estimated_speech_busy_until_seconds": 8.057142857142857,
+        "status": "specific_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "selected_drill_adjustment",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+      "available_at_seconds": 8.5,
+      "cycle_id": "marine-bodyweight-cycle-2",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.75,
+          "refined_seconds": 1.125,
+          "algorithm_agreement_envelope_seconds": [
+            0.625,
+            1.25
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.75,
+            "refined_seconds": 1.125,
+            "algorithm_agreement_envelope_seconds": [
+              0.625,
+              1.25
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+        "available_at_seconds": 8.5,
+        "measured_complete_cycles": 3,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 3
+        },
+        "estimated_speech_busy_until_seconds": 8.057142857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+      "available_at_seconds": 11.5,
+      "cycle_id": "marine-bodyweight-cycle-3",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.9375,
+          "refined_seconds": 1.1875,
+          "algorithm_agreement_envelope_seconds": [
+            0.8125,
+            1.3125
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.9375,
+            "refined_seconds": 1.1875,
+            "algorithm_agreement_envelope_seconds": [
+              0.8125,
+              1.3125
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+        "available_at_seconds": 11.5,
+        "measured_complete_cycles": 4,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 4
+        },
+        "estimated_speech_busy_until_seconds": 8.057142857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "available_at_seconds": 3.1875,
+      "cycle_id": "mmfit-w16-cycle-0",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 1.0,
+          "refined_seconds": 1.375,
+          "algorithm_agreement_envelope_seconds": [
+            0.875,
+            1.5
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 1.0,
+            "refined_seconds": 1.375,
+            "algorithm_agreement_envelope_seconds": [
+              0.875,
+              1.5
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+        "available_at_seconds": 3.1875,
+        "measured_complete_cycles": 1,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 1
+        },
+        "estimated_speech_busy_until_seconds": -1.0,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "available_at_seconds": 5.5,
+      "cycle_id": "mmfit-w16-cycle-1",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 1.0,
+          "refined_seconds": 1.0,
+          "algorithm_agreement_envelope_seconds": [
+            0.875,
+            1.125
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 1.0,
+            "refined_seconds": 1.0,
+            "algorithm_agreement_envelope_seconds": [
+              0.875,
+              1.125
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+        "available_at_seconds": 5.5,
+        "measured_complete_cycles": 2,
+        "new_measured_cycle": true,
+        "pt_cues": [
+          {
+            "component": "selected_drill_timing",
+            "action_id": "benchmark-selected-lowering:descent:short",
+            "text": "For this drill, lower more slowly.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": {
+              "causal_seconds": 1.0,
+              "refined_seconds": 1.0,
+              "algorithm_agreement_envelope_seconds": [
+                0.875,
+                1.125
+              ],
+              "selected_target_seconds": [
+                1.75,
+                2.25
+              ],
+              "direction": "short",
+              "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+            },
+            "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+            "anatomical_correctness_claim": false
+          }
+        ],
+        "narration": "For this drill, lower more slowly.",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 2
+        },
+        "estimated_speech_busy_until_seconds": 8.057142857142857,
+        "status": "specific_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "selected_drill_adjustment",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "available_at_seconds": 7.5625,
+      "cycle_id": "mmfit-w16-cycle-2",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.75,
+          "refined_seconds": 0.875,
+          "algorithm_agreement_envelope_seconds": [
+            0.625,
+            1.0
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.75,
+            "refined_seconds": 0.875,
+            "algorithm_agreement_envelope_seconds": [
+              0.625,
+              1.0
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+        "available_at_seconds": 7.5625,
+        "measured_complete_cycles": 3,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 3
+        },
+        "estimated_speech_busy_until_seconds": 8.057142857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "available_at_seconds": 9.8125,
+      "cycle_id": "mmfit-w16-cycle-3",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.75,
+          "refined_seconds": 0.875,
+          "algorithm_agreement_envelope_seconds": [
+            0.625,
+            1.0
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.75,
+            "refined_seconds": 0.875,
+            "algorithm_agreement_envelope_seconds": [
+              0.625,
+              1.0
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+        "available_at_seconds": 9.8125,
+        "measured_complete_cycles": 4,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 4
+        },
+        "estimated_speech_busy_until_seconds": 8.057142857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "available_at_seconds": 11.9375,
+      "cycle_id": "mmfit-w16-cycle-4",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.6875,
+          "refined_seconds": 0.6875,
+          "algorithm_agreement_envelope_seconds": [
+            0.5625,
+            0.8125
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.6875,
+            "refined_seconds": 0.6875,
+            "algorithm_agreement_envelope_seconds": [
+              0.5625,
+              0.8125
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+        "available_at_seconds": 11.9375,
+        "measured_complete_cycles": 5,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 5
+        },
+        "estimated_speech_busy_until_seconds": 8.057142857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "available_at_seconds": 13.9375,
+      "cycle_id": "mmfit-w16-cycle-5",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.625,
+          "refined_seconds": 0.625,
+          "algorithm_agreement_envelope_seconds": [
+            0.5,
+            0.75
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.625,
+            "refined_seconds": 0.625,
+            "algorithm_agreement_envelope_seconds": [
+              0.5,
+              0.75
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+        "available_at_seconds": 13.9375,
+        "measured_complete_cycles": 6,
+        "new_measured_cycle": true,
+        "pt_cues": [
+          {
+            "component": "selected_drill_timing",
+            "action_id": "benchmark-selected-lowering:descent:short",
+            "text": "For this drill, lower more slowly.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": {
+              "causal_seconds": 0.625,
+              "refined_seconds": 0.625,
+              "algorithm_agreement_envelope_seconds": [
+                0.5,
+                0.75
+              ],
+              "selected_target_seconds": [
+                1.75,
+                2.25
+              ],
+              "direction": "short",
+              "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+            },
+            "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+            "anatomical_correctness_claim": false
+          }
+        ],
+        "narration": "For this drill, lower more slowly.",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 6
+        },
+        "estimated_speech_busy_until_seconds": 16.494642857142857,
+        "status": "specific_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "selected_drill_adjustment",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "available_at_seconds": 16.25,
+      "cycle_id": "mmfit-w16-cycle-6",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.6875,
+          "refined_seconds": 0.9375,
+          "algorithm_agreement_envelope_seconds": [
+            0.5625,
+            1.0625
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.6875,
+            "refined_seconds": 0.9375,
+            "algorithm_agreement_envelope_seconds": [
+              0.5625,
+              1.0625
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+        "available_at_seconds": 16.25,
+        "measured_complete_cycles": 7,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 7
+        },
+        "estimated_speech_busy_until_seconds": 16.494642857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "available_at_seconds": 18.1875,
+      "cycle_id": "mmfit-w16-cycle-7",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.625,
+          "refined_seconds": 0.875,
+          "algorithm_agreement_envelope_seconds": [
+            0.5,
+            1.0
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.625,
+            "refined_seconds": 0.875,
+            "algorithm_agreement_envelope_seconds": [
+              0.5,
+              1.0
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+        "available_at_seconds": 18.1875,
+        "measured_complete_cycles": 8,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 8
+        },
+        "estimated_speech_busy_until_seconds": 16.494642857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "available_at_seconds": 20.4375,
+      "cycle_id": "mmfit-w16-cycle-8",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.625,
+          "refined_seconds": 0.8125,
+          "algorithm_agreement_envelope_seconds": [
+            0.5,
+            0.9375
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.625,
+            "refined_seconds": 0.8125,
+            "algorithm_agreement_envelope_seconds": [
+              0.5,
+              0.9375
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+        "available_at_seconds": 20.4375,
+        "measured_complete_cycles": 9,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 9
+        },
+        "estimated_speech_busy_until_seconds": 16.494642857142857,
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "no_supported_new_action",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    },
+    {
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "available_at_seconds": 22.6875,
+      "cycle_id": "mmfit-w16-cycle-9",
+      "selected_drill": "benchmark-selected-lowering",
+      "decision_reason": "persistent_action_candidate",
+      "phase_evidence": {
+        "descent": {
+          "causal_seconds": 0.6875,
+          "refined_seconds": 0.9375,
+          "algorithm_agreement_envelope_seconds": [
+            0.5625,
+            1.0625
+          ],
+          "selected_target_seconds": [
+            1.75,
+            2.25
+          ],
+          "direction": "short",
+          "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+        }
+      },
+      "action_candidates": [
+        {
+          "component": "selected_drill_timing",
+          "action_id": "benchmark-selected-lowering:descent:short",
+          "text": "For this drill, lower more slowly.",
+          "priority": 80,
+          "kind": "reference_pace_adjustment",
+          "evidence": {
+            "causal_seconds": 0.6875,
+            "refined_seconds": 0.9375,
+            "algorithm_agreement_envelope_seconds": [
+              0.5625,
+              1.0625
+            ],
+            "selected_target_seconds": [
+              1.75,
+              2.25
+            ],
+            "direction": "short",
+            "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+          },
+          "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+          "anatomical_correctness_claim": false
+        }
+      ],
+      "session": {
+        "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+        "available_at_seconds": 22.6875,
+        "measured_complete_cycles": 10,
+        "new_measured_cycle": true,
+        "pt_cues": [
+          {
+            "component": "selected_drill_timing",
+            "action_id": "benchmark-selected-lowering:descent:short",
+            "text": "For this drill, lower more slowly.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": {
+              "causal_seconds": 0.6875,
+              "refined_seconds": 0.9375,
+              "algorithm_agreement_envelope_seconds": [
+                0.5625,
+                1.0625
+              ],
+              "selected_target_seconds": [
+                1.75,
+                2.25
+              ],
+              "direction": "short",
+              "uncertainty_status": "two_estimators_plus_two_frames_not_calibrated_error_bounds"
+            },
+            "intent_source": "DC037 predeclared research intent scenario, NOT Jose session prescription or universal correct tempo",
+            "anatomical_correctness_claim": false
+          }
+        ],
+        "narration": "For this drill, lower more slowly.",
+        "candidate_streaks": {
+          "benchmark-selected-lowering:descent:short": 10
+        },
+        "estimated_speech_busy_until_seconds": 25.244642857142857,
+        "status": "specific_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      },
+      "status": "selected_drill_adjustment",
+      "anatomical_correctness_claim": false,
+      "limits": "Explicit drill timing only; generated phase uncertainty not calibrated. No normality-to-fault inference, pressure/load diagnosis or learned-coach accuracy. Offline speech occupancy is estimated."
+    }
+  ],
+  "summary": {
+    "input_cycles": 25,
+    "recordings": 4,
+    "selected_drill": "benchmark-selected-lowering",
+    "spoken_action_events": 6,
+    "action_ids": {
+      "benchmark-selected-lowering:descent:short": 6
+    },
+    "decision_reasons": {
+      "persistent_action_candidate": 25
+    },
+    "anatomical_corrective_accuracy": null,
+    "user_intent_is_benchmark_scenario": true
+  },
+  "scope": "Explicit selected-drill timing mechanics on development data; no learned-coach accuracy claim.",
+  "evidence_sha256": "548b49f429c1824dda813d5c18f73fb4852300486afa8d684ad33226fc6d9f25",
+  "selected_drill_sha256": "ab33f3b9ede0e8daf457cebdda43cf85db897f5a374bc90a503e27f896f9da77"
+}

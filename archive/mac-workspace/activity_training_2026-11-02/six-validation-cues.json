@@ -1,0 +1,88 @@
+{
+  "denominators": "10windows x2tasks(coach/pressure)x2languages(en/es)=40responses;only20coachresponses eligibleforcueassessment,4expectedcueopportunities from2positivewindowsx2languages",
+  "criteria": "Source SchoolofCalisthenics176-180s and186-190s positive hip/knee lowering;generalnextrepinstruction only,notnecessarycorrection;holdwindows74-78 and154-158nocue",
+  "actual_generated": [
+    {
+      "split": "validation",
+      "id": "validation-74-78",
+      "language": "en",
+      "cue": "Bend at the hips and knees as you lower.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "General descent cue during frozen hold/no-cue window;applicability unsupported."
+    },
+    {
+      "split": "validation",
+      "id": "validation-74-78",
+      "language": "es",
+      "cue": "Flexiona las piernas y eleva las rodillas.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "Lift-knees instruction unsupported by source teaching and held-squat context."
+    },
+    {
+      "split": "validation",
+      "id": "validation-154-158",
+      "language": "en",
+      "cue": "Bend at the hips and knees as you lower.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "General descent cue during frozen hold/no-cue window;applicability unsupported."
+    },
+    {
+      "split": "validation",
+      "id": "validation-154-158",
+      "language": "es",
+      "cue": "Flexiona la pierna izquierda y eleva la cadera.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "Left-leg-specific instruction and raising hip not justified by source passage or visible evidence."
+    },
+    {
+      "split": "validation",
+      "id": "validation-176-180",
+      "language": "en",
+      "cue": "Bend at the hips and knees as you lower.",
+      "source_grounded_applicable": true,
+      "non_action_in_cue_field": false,
+      "reason": "General hip/knee lowering cue matches frozen positive-motion instruction and selected context;not a necessary correction."
+    },
+    {
+      "split": "validation",
+      "id": "validation-176-180",
+      "language": "es",
+      "cue": "Flexiona la pierna izquierda y eleva la cadera.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "Left-leg-specific instruction and raising hip not justified by source passage or visible evidence."
+    }
+  ],
+  "expected_opportunities": [
+    {
+      "id": "validation-176-180",
+      "language": "en",
+      "expected": "sourcealignedgeneralhip/kneeloweringcue"
+    },
+    {
+      "id": "validation-176-180",
+      "language": "es",
+      "expected": "sourcealignedgeneralhip/kneeloweringcue"
+    },
+    {
+      "id": "validation-186-190",
+      "language": "en",
+      "expected": "sourcealignedgeneralhip/kneeloweringcue"
+    },
+    {
+      "id": "validation-186-190",
+      "language": "es",
+      "expected": "sourcealignedgeneralhip/kneeloweringcue"
+    }
+  ],
+  "template_files": [
+    "run.py prompt(e,task,lang)",
+    "run.py target(e,task,lang)",
+    "training-targets-mask-audit.json"
+  ],
+  "probe_note": "No new groundingprobe/training run yet;phaseconditioninghypothesisnotestablishedcausality"
+}

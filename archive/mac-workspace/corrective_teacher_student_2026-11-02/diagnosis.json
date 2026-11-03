@@ -1,0 +1,45 @@
+{
+  "diagnostic_counts": {
+    "untuned-base": {
+      "complete_JSON_after_wrapper_removal": 6,
+      "responses_with_arm_text": 1,
+      "repeated_field_values": [
+        "marine-0-4:recognition",
+        "marine-0-4:pressure",
+        "marine-5-9:recognition",
+        "marine-5-9:pressure"
+      ],
+      "total": 6
+    },
+    "step31": {
+      "complete_JSON_after_wrapper_removal": 5,
+      "responses_with_arm_text": 0,
+      "repeated_field_values": [
+        "marine-0-4:teaching",
+        "marine-0-4:pressure",
+        "marine-5-9:recognition",
+        "marine-5-9:teaching",
+        "marine-5-9:pressure"
+      ],
+      "total": 6
+    },
+    "step51": {
+      "complete_JSON_after_wrapper_removal": 6,
+      "responses_with_arm_text": 6,
+      "repeated_field_values": [
+        "marine-0-4:recognition",
+        "marine-0-4:teaching",
+        "marine-0-4:pressure",
+        "marine-5-9:recognition",
+        "marine-5-9:teaching",
+        "marine-5-9:pressure"
+      ],
+      "total": 6
+    }
+  },
+  "old_targets_with_arm_text": 4,
+  "old_target_count": 4,
+  "mask_findings": "All12newcompletionmasks decoded exactlytointendedassistanttargets; shiftedmasklossimplementation inspected; no offbyoneevidence found",
+  "initialization": "cleanbaseadapterzeroB/freshAdamstep0verifiedduringrun; oldstep31alreadyrepetitiveoncommondevelopmentset",
+  "causal_limit": "multipleoldrecipeissues; no single-factorcausationproven. Newrunchangesinitialization,data,taskbalance,targetschemaandupdatecounttogether; not a causalablation."
+}

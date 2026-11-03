@@ -1,0 +1,59 @@
+{
+  "cycle": "DC-031",
+  "closed_at_utc": "2026-11-01T13:09:25.209317+00:00",
+  "counts": {
+    "sources": 5,
+    "segments": 65,
+    "words": 775,
+    "flagged_segments": 0,
+    "source_hash_pass": 5,
+    "audio_hash_pass": 5,
+    "segment_clock_pass": 5,
+    "word_clock_pass": 5,
+    "alignment_hash_and_bounds_pass": 15
+  },
+  "asr_reported_seconds": 19.60874562477693,
+  "evidence_frames": 51,
+  "moment_proposals": 15,
+  "verified_correction_events": 0,
+  "training_ready_examples": 0,
+  "instructor_groups": 1,
+  "data_split": "all_development_one_conservative_group",
+  "human_manual_timestamps_requested": 0,
+  "new_dependency_installs": 0,
+  "model_weight_downloads": 0,
+  "exercise_model_training_runs": 0,
+  "cloud_spend": 0,
+  "provider_uploads": 0,
+  "versions": {
+    "mlx-whisper": "0.4.3",
+    "mlx": "0.32.4",
+    "numpy": "2.5.4"
+  },
+  "model_receipt_sha256": "e8596cc6108a8373758e98cc03d9e75159ce65c1f85b686b81f6a73848015d0f",
+  "transcription_script_sha256": "6fcd623ceb2d1b7266181bd0f072aaad34fcbd925be6a7e8f3d2ff841de488d4",
+  "wall_seconds_since_cycle_card_creation": 713.9589042663574,
+  "derivative_bytes": 10449958,
+  "tests": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m pytest -q -p no:cacheprovider tests/test_instruction_transcript.py tests/test_instruction_download.py",
+    "passed": 10,
+    "warnings": "Existing unknown pytest option asyncio_default_fixture_loop_scope"
+  },
+  "limits": [
+    "No subjective audio/negation/anatomy validation; zero ASR flags does not establish correctness",
+    "No independent expert fault, phase or count labels",
+    "Edited playback is not physical execution tempo",
+    "Instagram training rights unresolved",
+    "Single instructor group; no independent evaluation",
+    "Training/production model unchanged"
+  ],
+  "private_evidence": "benchmarks/private/offline/dc031",
+  "source_ids": [
+    "DfAkTgjPGXK",
+    "DYsLoK2sfNe",
+    "DbbqBZzyE84",
+    "DaqSbicsxFn",
+    "DahHSgWsqeB"
+  ],
+  "decision": "keep_contextual_curation_proposals_withheld_from_fit_pending_rights_and_review"
+}

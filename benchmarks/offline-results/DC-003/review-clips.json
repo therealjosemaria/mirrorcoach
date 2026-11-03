@@ -1,0 +1,62 @@
+[
+  {
+    "id": "marine-bodyweight",
+    "source_id": "dvids-548443",
+    "source_start_seconds": 17,
+    "source_end_seconds": 31,
+    "path": "benchmarks/private/offline/dc003/review/marine-bodyweight.mp4",
+    "sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+    "bytes": 441632,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 512,
+          "height": 288,
+          "avg_frame_rate": "16/1",
+          "nb_frames": "224"
+        }
+      ],
+      "format": {
+        "duration": "14.000000"
+      }
+    },
+    "review_context": "Continuous bodyweight demonstration. Form, count and tempo labels remain pending reviewer judgement.",
+    "transform": "Trim, CFR 16fps, H264 CRF20, audio removed, native 512x288 retained; no playback speed change",
+    "source_clock_limit": "Offsets refer to downloaded public playback rendition; not frame-verified against original master",
+    "form_review": "pending",
+    "rep_review": "pending",
+    "timing_review": "pending"
+  },
+  {
+    "id": "marine-held-analysis",
+    "source_id": "dvids-737860",
+    "source_start_seconds": 39,
+    "source_end_seconds": 50,
+    "path": "benchmarks/private/offline/dc003/review/marine-held-analysis.mp4",
+    "sha256": "a71120412eeff649ce3d124031aacda58b51ce6dc0107841ce1c8d0f25479e5a",
+    "bytes": 138525,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 512,
+          "height": 288,
+          "avg_frame_rate": "16/1",
+          "nb_frames": "176"
+        }
+      ],
+      "format": {
+        "duration": "11.000000"
+      }
+    },
+    "review_context": "Tutorial with prolonged hold and graphic overlays. Exclude natural-tempo training until edit/time validity is resolved. Do not infer a fault from a deliberate teaching pose.",
+    "transform": "Trim, CFR 16fps, H264 CRF20, audio removed, native 512x288 retained; no playback speed change",
+    "source_clock_limit": "Offsets refer to downloaded public playback rendition; not frame-verified against original master",
+    "form_review": "pending",
+    "rep_review": "pending",
+    "timing_review": "pending"
+  }
+]

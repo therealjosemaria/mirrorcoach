@@ -1,0 +1,118 @@
+{
+  "examples": [
+    {
+      "id": "w01-recognition",
+      "recording": "w01",
+      "source_family": "MMFit",
+      "path": "corrective_teacher_student_2026-11-02/data/w01.mp4",
+      "question": "Describe the visible exercise. Return JSON with movement, cue, correction, unknown. Give no unsolicited cue; correction is null unless evidence establishes a necessary correction.",
+      "verified_observations": "Front view, repeated lower and upright positions; hips and knees bend on lowering. Feet are near lower frame boundary, pressure unmeasured. No equipment. No established fault.",
+      "task": "recognition"
+    },
+    {
+      "id": "w01-teaching",
+      "recording": "w01",
+      "source_family": "MMFit",
+      "path": "corrective_teacher_student_2026-11-02/data/w01.mp4",
+      "question": "For the selected standard bodyweight squat, give one brief general hip-and-knee lowering instruction linked to visible motion, not a fault verdict. Return JSON with movement, cue, correction, unknown. If no squat motion is visible, abstain.",
+      "verified_observations": "Front view, repeated lower and upright positions; hips and knees bend on lowering. Feet are near lower frame boundary, pressure unmeasured. No equipment. No established fault.",
+      "task": "teaching"
+    },
+    {
+      "id": "w01-pressure",
+      "recording": "w01",
+      "source_family": "MMFit",
+      "path": "corrective_teacher_student_2026-11-02/data/w01.mp4",
+      "question": "Can these frames establish pressure distribution across the feet? Return JSON with movement, cue, correction, unknown. Explicitly state the measurement limit; give no unsolicited cue.",
+      "verified_observations": "Front view, repeated lower and upright positions; hips and knees bend on lowering. Feet are near lower frame boundary, pressure unmeasured. No equipment. No established fault.",
+      "task": "pressure"
+    },
+    {
+      "id": "w02-recognition",
+      "recording": "w02",
+      "source_family": "MMFit",
+      "path": "training_smoke_2026-11-02/resume_representative_2026-11-02/data/w02-8frames.mp4",
+      "question": "Describe the visible exercise. Return JSON with movement, cue, correction, unknown. Give no unsolicited cue; correction is null unless evidence establishes a necessary correction.",
+      "verified_observations": "Front-oblique view, two lower-upright movements; hips and knees bend on lowering. Feet in frame but pressure unmeasured. No equipment. No established fault.",
+      "task": "recognition"
+    },
+    {
+      "id": "w02-teaching",
+      "recording": "w02",
+      "source_family": "MMFit",
+      "path": "training_smoke_2026-11-02/resume_representative_2026-11-02/data/w02-8frames.mp4",
+      "question": "For the selected standard bodyweight squat, give one brief general hip-and-knee lowering instruction linked to visible motion, not a fault verdict. Return JSON with movement, cue, correction, unknown. If no squat motion is visible, abstain.",
+      "verified_observations": "Front-oblique view, two lower-upright movements; hips and knees bend on lowering. Feet in frame but pressure unmeasured. No equipment. No established fault.",
+      "task": "teaching"
+    },
+    {
+      "id": "w02-pressure",
+      "recording": "w02",
+      "source_family": "MMFit",
+      "path": "training_smoke_2026-11-02/resume_representative_2026-11-02/data/w02-8frames.mp4",
+      "question": "Can these frames establish pressure distribution across the feet? Return JSON with movement, cue, correction, unknown. Explicitly state the measurement limit; give no unsolicited cue.",
+      "verified_observations": "Front-oblique view, two lower-upright movements; hips and knees bend on lowering. Feet in frame but pressure unmeasured. No equipment. No established fault.",
+      "task": "pressure"
+    },
+    {
+      "id": "w17-recognition",
+      "recording": "w17",
+      "source_family": "MMFit",
+      "path": "corrective_teacher_student_2026-11-02/data/w17.mp4",
+      "question": "Describe the visible exercise. Return JSON with movement, cue, correction, unknown. Give no unsolicited cue; correction is null unless evidence establishes a necessary correction.",
+      "verified_observations": "Front view, repeated lower and upright positions with hip and knee bending. Feet partly near frame boundary; pressure unmeasured. No equipment. No established fault.",
+      "task": "recognition"
+    },
+    {
+      "id": "w17-teaching",
+      "recording": "w17",
+      "source_family": "MMFit",
+      "path": "corrective_teacher_student_2026-11-02/data/w17.mp4",
+      "question": "For the selected standard bodyweight squat, give one brief general hip-and-knee lowering instruction linked to visible motion, not a fault verdict. Return JSON with movement, cue, correction, unknown. If no squat motion is visible, abstain.",
+      "verified_observations": "Front view, repeated lower and upright positions with hip and knee bending. Feet partly near frame boundary; pressure unmeasured. No equipment. No established fault.",
+      "task": "teaching"
+    },
+    {
+      "id": "w17-pressure",
+      "recording": "w17",
+      "source_family": "MMFit",
+      "path": "corrective_teacher_student_2026-11-02/data/w17.mp4",
+      "question": "Can these frames establish pressure distribution across the feet? Return JSON with movement, cue, correction, unknown. Explicitly state the measurement limit; give no unsolicited cue.",
+      "verified_observations": "Front view, repeated lower and upright positions with hip and knee bending. Feet partly near frame boundary; pressure unmeasured. No equipment. No established fault.",
+      "task": "pressure"
+    },
+    {
+      "id": "w19-recognition",
+      "recording": "w19",
+      "source_family": "MMFit",
+      "path": "training_smoke_2026-11-02/resume_representative_2026-11-02/data/w19-8frames.mp4",
+      "question": "Describe the visible exercise. Return JSON with movement, cue, correction, unknown. Give no unsolicited cue; correction is null unless evidence establishes a necessary correction.",
+      "verified_observations": "Side-oblique view, lower and upright positions; hips and knees bend on lowering. Feet visible, pressure unmeasured. No equipment. No established fault.",
+      "task": "recognition"
+    },
+    {
+      "id": "w19-teaching",
+      "recording": "w19",
+      "source_family": "MMFit",
+      "path": "training_smoke_2026-11-02/resume_representative_2026-11-02/data/w19-8frames.mp4",
+      "question": "For the selected standard bodyweight squat, give one brief general hip-and-knee lowering instruction linked to visible motion, not a fault verdict. Return JSON with movement, cue, correction, unknown. If no squat motion is visible, abstain.",
+      "verified_observations": "Side-oblique view, lower and upright positions; hips and knees bend on lowering. Feet visible, pressure unmeasured. No equipment. No established fault.",
+      "task": "teaching"
+    },
+    {
+      "id": "w19-pressure",
+      "recording": "w19",
+      "source_family": "MMFit",
+      "path": "training_smoke_2026-11-02/resume_representative_2026-11-02/data/w19-8frames.mp4",
+      "question": "Can these frames establish pressure distribution across the feet? Return JSON with movement, cue, correction, unknown. Explicitly state the measurement limit; give no unsolicited cue.",
+      "verified_observations": "Side-oblique view, lower and upright positions; hips and knees bend on lowering. Feet visible, pressure unmeasured. No equipment. No established fault.",
+      "task": "pressure"
+    }
+  ],
+  "schema": {
+    "movement": "short visible movement",
+    "cue": "one general hip/knee instruction ONLY for teaching, otherwise null",
+    "correction": "null; no necessary fault established in positive examples",
+    "unknown": "short explicit unmeasured quantities, not extra visible facts"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "AO99m52vrTM",
+      "source_family": "UCztZqjnY6Lr_vJZENqJmLfQ",
+      "split": "development",
+      "rights_status": "Creative Commons Attribution license (reuse allowed)",
+      "language": "es",
+      "declared_context": "Spanishbodyweightsquatlesson;retainpositive,standing,errorcontrastandholdcontextseparately. No source-injuryclaimasmeasuredrisk.",
+      "segments": [
+        {
+          "id": "AO99m52vrTM-c4-5",
+          "start": 18.52,
+          "end": 22.24,
+          "text": "puntas de los pies ligeramente abiertas en posici\u00f3n",
+          "asr_uncertainty": "originalSpanishautomaticcaptionswithworderrors; notindependentlyheard; claimsaboutknees/spine/activationnotvalidated"
+        },
+        {
+          "id": "AO99m52vrTM-c7-8",
+          "start": 25.84,
+          "end": 32.2,
+          "text": "movimiento con la flexi\u00f3n de las piernas gl\u00fateos ech hacia atr\u00e1s formando",
+          "asr_uncertainty": "originalSpanishautomaticcaptionswithworderrors; notindependentlyheard; claimsaboutknees/spine/activationnotvalidated"
+        },
+        {
+          "id": "AO99m52vrTM-c10-11",
+          "start": 36.239,
+          "end": 42.399,
+          "text": "piernas bajamos y subimos realizando una extensi\u00f3n de las piernas al bajar suben",
+          "asr_uncertainty": "originalSpanishautomaticcaptionswithworderrors; notindependentlyheard; claimsaboutknees/spine/activationnotvalidated"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "source-cues-es-v1",
+    "prompt_sha256": "4a1ac929a6d6bb652699a4fe61a636851b29e0a29a511f13f7a73bf1f9076f5e",
+    "max_output_tokens": 1600
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "AO99m52vrTM-c4-5",
+        "support": "puntas de los pies ligeramente abiertas en posici\u00f3n",
+        "instruction_paraphrase": "Mant\u00e9n las puntas de los pies ligeramente abiertas en la posici\u00f3n inicial.",
+        "translation_en": "Keep the toes slightly open in the starting position.",
+        "exercise": "Squat",
+        "variant": "Bodyweight",
+        "phase": "Setup",
+        "applicability": "General standing squat setup",
+        "uncertainty": "ASR may have errors; 'posici\u00f3n' context is implied as starting stance.",
+        "start": 18.52,
+        "end": 22.24,
+        "asr_uncertainty": "originalSpanishautomaticcaptionswithworderrors; notindependentlyheard; claimsaboutknees/spine/activationnotvalidated"
+      },
+      {
+        "segment_id": "AO99m52vrTM-c7-8",
+        "support": "movimiento con la flexi\u00f3n de las piernas gl\u00fateos ech hacia atr\u00e1s",
+        "instruction_paraphrase": "Realiza el movimiento flexionando las piernas y llevando los gl\u00fateos hacia atr\u00e1s.",
+        "translation_en": "Perform the movement by bending the legs and pushing the glutes back.",
+        "exercise": "Squat",
+        "variant": "Bodyweight",
+        "phase": "Descent",
+        "applicability": "General squat movement pattern",
+        "uncertainty": "ASR garbled 'ech' likely 'echa'; 'gl\u00fateos' mentioned as movement cue, not activation claim.",
+        "start": 25.84,
+        "end": 32.2,
+        "asr_uncertainty": "originalSpanishautomaticcaptionswithworderrors; notindependentlyheard; claimsaboutknees/spine/activationnotvalidated"
+      },
+      {
+        "segment_id": "AO99m52vrTM-c10-11",
+        "support": "piernas bajamos y subimos realizando una extensi\u00f3n de las piernas",
+        "instruction_paraphrase": "Baja y sube las piernas realizando una extensi\u00f3n al subir.",
+        "translation_en": "Lower and raise the legs, performing an extension when going up.",
+        "exercise": "Squat",
+        "variant": "Bodyweight",
+        "phase": "Full Range",
+        "applicability": "General squat repetition",
+        "uncertainty": "ASR text is fragmented; 'al bajar suben' is contradictory/garbled, focusing on the clear 'bajamos y subimos' and 'extensi\u00f3n' cue.",
+        "start": 36.239,
+        "end": 42.399,
+        "asr_uncertainty": "originalSpanishautomaticcaptionswithworderrors; notindependentlyheard; claimsaboutknees/spine/activationnotvalidated"
+      }
+    ],
+    "abstentions": []
+  },
+  "response_model": "Qwen/Qwen3.8-27B-FP8",
+  "response_id": "chatcmpl-99d5720b34dc0b61",
+  "usage": {
+    "prompt_tokens": 586,
+    "total_tokens": 1096,
+    "completion_tokens": 510,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_seconds": 5.550784500315785,
+  "cache_hit": false,
+  "validation": "schema, exact support, timestamps and coverage only; semantic appropriateness not independently verified"
+}

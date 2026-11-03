@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "9jzO-mRvLok",
+  "source_sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+  "source_bytes": 1973870,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/9jzO-mRvLok-registered.mp4",
+  "source_family": "Royal Navy",
+  "source_context": "Royal Navy ordinary unsupported bodyweight air squat instruction, fullbody front standing and flexed feet,knees,trunk visible; no hand support,box or load. Title/branding/disclaimer separate; preserve source-specific shallower depth and tempo.",
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/9jzO-mRvLok/raw-asr.json",
+    "sha256": "7f1f860673ce2164c78fa63cec0f4c1a765888059fcfaa1b32e6bbbd29c59884"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/9jzO-mRvLok/packet.json",
+    "packet_sha256": "ba5f2152ad823c3139d82aa0ab883488eb5e452b29d124337936597ddff7a2b2",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/9jzO-mRvLok/validated-source-selection.json",
+    "selection_sha256": "1d40f5e9cb994011f47ded6fb8e95ed5b07437a53bc4aa0455f14ae542acdd78",
+    "response_model": null,
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 1,
+  "context_padding_seconds": 1.5,
+  "merged_section_count": 1,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+        "start_us": 11680000,
+        "end_us": 18320000,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+      },
+      "source_id": "9jzO-mRvLok",
+      "source_sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+      "source_url": "https://www.youtube.com/watch?v=9jzO-mRvLok",
+      "source_family": "Royal Navy",
+      "source_start": 11.68,
+      "source_end": 18.32,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/9jzO-mRvLok/cache/211e53fafe7dfa472070e083c3042c6c7f587f8bf6711f942f8cf7fb58c43a89.mkv",
+      "section_sha256": "a7b46719988dc9db7c0651cabb81f155e652c55ad9e4bd7b2033f8e4f32ea67d",
+      "bytes": 1409806,
+      "duration_seconds": 6.64,
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 166,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 11.68,
+        "max_frame_mapping_error_seconds": 3.552713678800501e-15,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 11.68,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 1.2087316690012813,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "cache_hit": true,
+      "selection_ids": [
+        "navy-stance"
+      ],
+      "transcript_links": [
+        {
+          "id": 1,
+          "source_start": 9.9,
+          "source_end": 13.18,
+          "included_source_start": 11.68,
+          "included_source_end": 13.18,
+          "text": "air squat place the fee is",
+          "section_audio_start": 0,
+          "section_audio_end": 1.5,
+          "section_video_start": 0,
+          "section_video_end": 1.5,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 3,
+          "source_start": 13.18,
+          "source_end": 14.559,
+          "included_source_start": 13.18,
+          "included_source_end": 14.559,
+          "text": "shoulder-width apart with the toe",
+          "section_audio_start": 1.5,
+          "section_audio_end": 2.8789999999999996,
+          "section_video_start": 1.5,
+          "section_video_end": 2.8789999999999996,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 5,
+          "source_start": 14.559,
+          "source_end": 16.81,
+          "included_source_start": 14.559,
+          "included_source_end": 16.81,
+          "text": "slightly turned out keep the eyes",
+          "section_audio_start": 2.8789999999999996,
+          "section_audio_end": 5.129999999999999,
+          "section_video_start": 2.8789999999999996,
+          "section_video_end": 5.129999999999999,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 7,
+          "source_start": 16.81,
+          "source_end": 18.49,
+          "included_source_start": 16.81,
+          "included_source_end": 18.32,
+          "text": "looking forward and maintain lumbar",
+          "section_audio_start": 5.129999999999999,
+          "section_audio_end": 6.64,
+          "section_video_start": 5.129999999999999,
+          "section_video_end": 6.64,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        }
+      ]
+    }
+  ],
+  "section_payload_bytes": 1409806,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/9jzO-mRvLok/cache/211e53fafe7dfa472070e083c3042c6c7f587f8bf6711f942f8cf7fb58c43a89.mkv",
+      "sha256": "a7b46719988dc9db7c0651cabb81f155e652c55ad9e4bd7b2033f8e4f32ea67d",
+      "bytes": 1409806,
+      "source_sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+      "source_start": 11.68,
+      "source_end": 18.32
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "authoritative_family_split_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "assigned_role": "training_pool"
+  },
+  "transcript_link_count": 4,
+  "payload_reduction_bytes": 564064,
+  "payload_reduction_percent": 28.576552660509556
+}

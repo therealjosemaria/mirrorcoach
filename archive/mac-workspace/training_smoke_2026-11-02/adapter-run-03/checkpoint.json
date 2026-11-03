@@ -1,0 +1,24 @@
+{
+  "completed_steps": 20,
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "rank": 8,
+  "targets": [
+    "language_model.model.layers.24.self_attn.q_proj",
+    "language_model.model.layers.24.self_attn.v_proj",
+    "language_model.model.layers.25.self_attn.q_proj",
+    "language_model.model.layers.25.self_attn.v_proj",
+    "language_model.model.layers.26.self_attn.q_proj",
+    "language_model.model.layers.26.self_attn.v_proj",
+    "language_model.model.layers.27.self_attn.q_proj",
+    "language_model.model.layers.27.self_attn.v_proj"
+  ],
+  "seed": 42,
+  "batch_size": 1,
+  "gradient_accumulation": 1,
+  "base_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/base/qwen3-vl-2b-4bit",
+  "native_video": true,
+  "base_frozen_hash": "950731696990be883a63d5169c728c449990853e2984955d640a4baa4785098d",
+  "adapters_sha256": "b85d16f74695e36842b0000fe990c155cbfa89b62cc3f13b3faa949f8ab7e78d",
+  "optimizer_state_sha256": "2cb48d74fd193de976cbdeac3cab29a27114300e004806cd5a2893263c5dd759"
+}

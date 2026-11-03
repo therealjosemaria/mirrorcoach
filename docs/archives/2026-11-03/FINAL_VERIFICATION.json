@@ -1,0 +1,60 @@
+{
+  "scope": "Requested comprehensive Pi/Mac/university training archive;no experiments",
+  "base_commit": "2106bb74d93798ed67c21f678608f4c2254951b2",
+  "tests": {
+    "passed": 348,
+    "subtests": 4,
+    "existing_warnings": 1
+  },
+  "archive_integrity": {
+    "mapped_references_checked": 2164,
+    "distinct_repository_files": 1900,
+    "intentional_external_exclusions": 798,
+    "errors": [],
+    "no_external_assets_or_network_required": true
+  },
+  "numbered_cycles": 44,
+  "neural_attempt_stage_records": 21,
+  "historical_syntax_exception": [
+    {
+      "path": "archive/mac-workspace/training_smoke_2026-11-02/resume_representative_2026-11-02/resume_benchmark_attempt01.py",
+      "line": 78,
+      "message": "expected 'else' after 'if' expression"
+    }
+  ],
+  "checkpoint_retention_actual": {
+    "mac_directories": 24,
+    "mac_tensor_files": 48,
+    "mac_tensor_bytes": 66206592,
+    "policy_cleanup_applied": false
+  },
+  "pi_sources": {
+    "verified_hashes": 100,
+    "failures": 0,
+    "bytes": 489171089
+  },
+  "teacher_cache_verified": 26,
+  "connections": {
+    "mac_to_pi": "verified",
+    "pi_to_mac": "verified_existingSSH_withindependentpublichostpin",
+    "mac_to_university": "TCPsuccess_HEAD405",
+    "pi_via_mac_to_university": "HEAD405",
+    "pi_direct_to_university": "timeout;notconfigured"
+  },
+  "no_active_pipeline_jobs": true,
+  "no_new_inference_training_installs_security_changes_or_deletions": true,
+  "excluded_payloads": [
+    "credentialvalues",
+    "privatesshkeys",
+    "rawmedia",
+    "tensorweights",
+    "optimizertensors",
+    "fullASRcaptioncaches",
+    "largerepeatedarrays"
+  ],
+  "original_teacher_relay_runner": "notrecovered;inlinehistoricaltransport",
+  "missing_original_DC043_main_plan": true,
+  "git_publication": "Finalcommitandremotematchverifiedseparately;no selfreferentialcommitSHAembedded",
+  "full_scope_review": "STAGED_SCOPE_REVIEW.json",
+  "pi_final_receipt": "pi-audit/handoff-package-receipt.json"
+}

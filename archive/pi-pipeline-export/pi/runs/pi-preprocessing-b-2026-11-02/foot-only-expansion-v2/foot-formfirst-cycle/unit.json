@@ -1,0 +1,242 @@
+{
+  "unit_id": "foot-formfirst-cycle",
+  "source_id": "TJ3Vdv0Acaw",
+  "family": "UCAsEmv7e4bcKbyVYcrDJxWA",
+  "publisher": "Form First",
+  "source_sha256": "f99a084d28755b7b70ee633139b399db0a47b39705c45d07edfe8275a7343934",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "target": {
+    "activity": "squat",
+    "phase": "squat_cycle_with_bottom_pause",
+    "cue": "Keep your feet about shoulder-width apart with toes slightly turned outward."
+  },
+  "supports": [
+    {
+      "segment_id": 4,
+      "source_context_segment_ids": [
+        "4"
+      ],
+      "source_quote": "setting up with his feet just about shoulder width",
+      "English_support": "setting up with his feet just about shoulder width",
+      "raw_teacher_cue": "Set feet shoulder-width apart",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    },
+    {
+      "segment_id": 5,
+      "source_context_segment_ids": [
+        "5"
+      ],
+      "source_quote": "He's going to have his toes slightly turned out",
+      "English_support": "He's going to have his toes slightly turned out",
+      "raw_teacher_cue": "Turn toes slightly out",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    30.7,
+    35.2
+  ],
+  "speech_act": "maintenance_instruction",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/TJ3Vdv0Acaw.response.json",
+  "raw_teacher_sha256": "98be82536598fc9e73d05060b0999de48c4d74bf5069c885b6406a77a292040c",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/TJ3Vdv0Acaw/raw-asr.json",
+  "raw_transcript_sha256": "635f1c75f967f85aa6eabe7f0d12ccc12762e25d5e64d571e49442e6146da98b",
+  "original_instruction_windows": [
+    {
+      "id": 4,
+      "start": 22.24,
+      "end": 26.36,
+      "text": " So Reese here is going to demonstrate by setting up with his feet just about shoulder width."
+    },
+    {
+      "id": 5,
+      "start": 26.36,
+      "end": 31.92,
+      "text": " He's going to have his toes slightly turned out, and the first thing he's going to do is send his butt back as he drives down to the bottom."
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Same-source demonstrated stance persists into selected moving/held context; initial spoken instruction times retained separately",
+  "readiness": "checked_foot_only_unit_ready_for_training_owner_schema_mapping",
+  "training_input": {
+    "task": "For demonstrator in black shirt and shorts on image left; blue-shirted coach is not the target, describe the visible activity and phase, then give one foot-positioning cue in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-formfirst-cycle/frames/frame-01.jpg",
+        "sha256": "dfab58885aab5ae03ba12dcb6657300b41f658f5ac1eb25abe5e66790e67e21e",
+        "section_pts_seconds": 0.292,
+        "source_pts_seconds": 30.708667000000002
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-formfirst-cycle/frames/frame-02.jpg",
+        "sha256": "a04a5fa9af981eec3fc265630deaa01cb43bc956b7ce073f6403ae22394953fd",
+        "section_pts_seconds": 0.917,
+        "source_pts_seconds": 31.333667000000002
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-formfirst-cycle/frames/frame-03.jpg",
+        "sha256": "582be85e911adee2a152b795efd6bade2229e54662cc622bdbf62c1a2be7fc39",
+        "section_pts_seconds": 1.583,
+        "source_pts_seconds": 31.999667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-formfirst-cycle/frames/frame-04.jpg",
+        "sha256": "c554f635cd15aebfb2c9e6f0d3cf6d187c6f1b78690ad013cbc3dbc66bf708bc",
+        "section_pts_seconds": 2.208,
+        "source_pts_seconds": 32.624667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-formfirst-cycle/frames/frame-05.jpg",
+        "sha256": "9a08f6d4a226d9795cdf0c815da20fdfebb340b02461e40986ae1ae3be6cad34",
+        "section_pts_seconds": 2.833,
+        "source_pts_seconds": 33.249667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-formfirst-cycle/frames/frame-06.jpg",
+        "sha256": "2e8ed612a26dc882bb062e739631387fafd5b8e576a86d806838a431ccfd8f27",
+        "section_pts_seconds": 3.458,
+        "source_pts_seconds": 33.874667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-formfirst-cycle/frames/frame-07.jpg",
+        "sha256": "ddda97393ce916b9802ad8cde35659b6eda21f41a0596ab1de58c2f793500dd9",
+        "section_pts_seconds": 4.125,
+        "source_pts_seconds": 34.541667000000004
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-formfirst-cycle/frames/frame-08.jpg",
+        "sha256": "44652f17225d5f84de873c878cc02b2dad496f7a6c938a55d8dcaf91028d7e60",
+        "section_pts_seconds": 4.75,
+        "source_pts_seconds": 35.166667000000004
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "f99a084d28755b7b70ee633139b399db0a47b39705c45d07edfe8275a7343934",
+      "start_us": 30416667,
+      "end_us": 35500000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop": {
+        "x": 70,
+        "y": 0,
+        "width": 332,
+        "height": 360
+      }
+    },
+    "source_id": "TJ3Vdv0Acaw",
+    "source_sha256": "f99a084d28755b7b70ee633139b399db0a47b39705c45d07edfe8275a7343934",
+    "source_url": "https://www.youtube.com/watch?v=TJ3Vdv0Acaw",
+    "source_family": "UCAsEmv7e4bcKbyVYcrDJxWA",
+    "source_start": 30.416667,
+    "source_end": 35.5,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/foot-only-v2-sections-2026-11-02/TJ3Vdv0Acaw/cache/89310e0ed6c8060f915753b72b875685591d3f2fa6993a8a63eed9dce112e56b.mkv",
+    "section_sha256": "3e72c93b7ce612a1cb02053d66e3d4eea5f39f089a240d05cd6321b878cc23a1",
+    "bytes": 548239,
+    "duration_seconds": 5.083823129251701,
+    "container_duration_seconds": 5.084,
+    "decoded_audio_end_seconds": 5.083823129251701,
+    "decoded_video_end_seconds": 5.083666999999997,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 122,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 30.416667,
+      "max_frame_mapping_error_seconds": 0.0003340000000022769,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 30.41668934240363,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.1990186283364892,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": {
+      "x": 70,
+      "y": 0,
+      "width": 332,
+      "height": 360
+    },
+    "cache_hit": false,
+    "selection_ids": [
+      "foot-formfirst-cycle"
+    ],
+    "transcript_links": [
+      {
+        "id": 5,
+        "source_start": 26.36,
+        "source_end": 31.92,
+        "included_source_start": 30.416667,
+        "included_source_end": 31.92,
+        "text": " He's going to have his toes slightly turned out, and the first thing he's going to do is send his butt back as he drives down to the bottom.",
+        "section_audio_start": 0,
+        "section_audio_end": 1.5033106575963728,
+        "section_video_start": 0,
+        "section_video_end": 1.5033330000000014,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 6,
+        "source_start": 31.92,
+        "source_end": 37.56,
+        "included_source_start": 31.92,
+        "included_source_end": 35.5,
+        "text": " So you'll see his chest is nice and flat, he'll stand up at the top, and Reese is just going to hammer out a couple of Air Squats here.",
+        "section_audio_start": 1.5033106575963728,
+        "section_audio_end": 5.083310657596371,
+        "section_video_start": 1.5033330000000014,
+        "section_video_end": 5.083333,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": 4,
+      "start": 22.24,
+      "end": 26.36,
+      "text": " So Reese here is going to demonstrate by setting up with his feet just about shoulder width."
+    },
+    {
+      "id": 5,
+      "start": 26.36,
+      "end": 31.92,
+      "text": " He's going to have his toes slightly turned out, and the first thing he's going to do is send his butt back as he drives down to the bottom."
+    }
+  ],
+  "parent_candidate_unit_id": "foot-formfirst-cycle",
+  "source_alignment_packet_visual_segments": [
+    {
+      "id": "foot-formfirst-cycle",
+      "start": 30.7,
+      "end": 35.2,
+      "text": "So Reese here is going to demonstrate by setting up with his feet just about shoulder width. He's going to have his toes slightly turned out, and the first thing he's going to do is send his butt back as he drives down to the bottom.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ],
+  "instruction_to_visual_alignment": "Original prescribed stance/angle clause is separate from this same-source visible demonstration window; no stance change within the selected window.",
+  "intended_person": "demonstrator in black shirt and shorts on image left; blue-shirted coach is not the target",
+  "variant": "ordinary_unloaded_bodyweight_squat",
+  "posture_correctness_label": "Not asserted: source-prescribed foot position, not a universal foot-angle criterion, measured pressure or detected defect.",
+  "visual_alignment_evidence": "All8actualframes show descent, bottom pause and return to standing with both feet visible and planted in the same stance. Full-person crop retains shoulders for stance-width reference. Slight turnout/about-shoulder-width wording is source-specific, not an observed defect.",
+  "support_load": "unsupported_unloaded_bodyweight",
+  "applicability": "Conditional instruction for this source demonstration; not a universal stance/range rule or assessment of a current defect.",
+  "framing": "Target body region visible; 2D views do not establish hidden pressure, muscle activation or clinical/3D spinal correctness.",
+  "source_language_evidence": "Source-bound machine transcript with native quote; language metadata and semantic quality reviewed for these selected instructions.",
+  "model_input_language": "English task and actual image frames only; native source quotes remain sidecar evidence.",
+  "selected_frames_reviewed": 8
+}

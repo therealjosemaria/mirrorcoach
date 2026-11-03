@@ -1,0 +1,80 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "YvTlg_gW4B4",
+      "source_family": "UCo4SAkSR7dpKUBmI4_HdGWg",
+      "split": "development",
+      "rights_status": "Creative Commons Attribution license (reuse allowed)",
+      "language": "es",
+      "declared_context": "Spanishbodyweightsquatlesson;retainpositive,standing,errorcontrastandholdcontextseparately. No source-injuryclaimasmeasuredrisk.",
+      "segments": [
+        {
+          "id": "YvTlg_gW4B4-c19-25",
+          "start": 56.95,
+          "end": 71.67,
+          "text": "la sentadilla tiene que quedar las rodillas m\u00e1s o menos a la altura de su tobillo la altura de tu tobillo o compren a m\u00e1s adelantado pero que nunca sobrepase la rodilla cuando hagan las sentadillas que no sobrepase la punta del pie porque",
+          "asr_uncertainty": "originalSpanishautomaticcaptionswithworderrors; notindependentlyheard; claimsaboutknees/spine/activationnotvalidated"
+        },
+        {
+          "id": "YvTlg_gW4B4-c40-41",
+          "start": 117.81,
+          "end": 124.64,
+          "text": "lumbar la zona lumbar tiene que estar en l\u00ednea recta sin forzarla",
+          "asr_uncertainty": "originalSpanishautomaticcaptionswithworderrors; notindependentlyheard; claimsaboutknees/spine/activationnotvalidated"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "source-cues-es-v1",
+    "prompt_sha256": "4a1ac929a6d6bb652699a4fe61a636851b29e0a29a511f13f7a73bf1f9076f5e",
+    "max_output_tokens": 1600
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "YvTlg_gW4B4-c19-25",
+        "support": "la sentadilla tiene que quedar las rodillas m\u00e1s o menos a la altura de su tobillo",
+        "instruction_paraphrase": "Mant\u00e9n las rodillas aproximadamente a la altura del tobillo.",
+        "translation_en": "Keep your knees approximately at ankle height.",
+        "exercise": "sentadilla",
+        "variant": "bodyweight",
+        "phase": "execution",
+        "applicability": "general",
+        "uncertainty": "ASR errors present; specific depth cue may be misinterpreted due to garbled text about toe overhang.",
+        "start": 56.95,
+        "end": 71.67,
+        "asr_uncertainty": "originalSpanishautomaticcaptionswithworderrors; notindependentlyheard; claimsaboutknees/spine/activationnotvalidated"
+      },
+      {
+        "segment_id": "YvTlg_gW4B4-c40-41",
+        "support": "la zona lumbar tiene que estar en l\u00ednea recta sin forzarla",
+        "instruction_paraphrase": "Mant\u00e9n la zona lumbar en l\u00ednea recta sin forzarla.",
+        "translation_en": "Keep the lumbar area in a straight line without forcing it.",
+        "exercise": "sentadilla",
+        "variant": "bodyweight",
+        "phase": "execution",
+        "applicability": "general",
+        "uncertainty": "None significant; clear instruction on spinal alignment.",
+        "start": 117.81,
+        "end": 124.64,
+        "asr_uncertainty": "originalSpanishautomaticcaptionswithworderrors; notindependentlyheard; claimsaboutknees/spine/activationnotvalidated"
+      }
+    ],
+    "abstentions": []
+  },
+  "response_model": "Qwen/Qwen3.8-27B-FP8",
+  "response_id": "chatcmpl-a2de47e4dd278f92",
+  "usage": {
+    "prompt_tokens": 557,
+    "total_tokens": 886,
+    "completion_tokens": 329,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_seconds": 3.6639912077225745,
+  "cache_hit": false,
+  "validation": "schema, exact support, timestamps and coverage only; semantic appropriateness not independently verified"
+}

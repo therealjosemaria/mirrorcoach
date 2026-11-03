@@ -1,0 +1,48 @@
+{
+  "source_id": "MdUaeVJGyR0",
+  "request_cache_key": "a93950e0874a377edd93d2ba6946997f4159fb613512866a5f2f676999c1ebc2",
+  "raw_response": {
+    "id": "chatcmpl-8ebdc6947da6555e",
+    "object": "chat.completion",
+    "created": 1793638197,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"MdUaeVJGyR0\",\n  \"records\": [\n    {\n      \"segment_id\": 3,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"Feet underneath your shoulders\",\n      \"support_english\": \"Feet underneath your shoulders\",\n      \"cue_en\": \"Position feet under shoulders\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"unloaded_squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 3,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"chest is going to stay up\",\n      \"support_english\": \"chest is going to stay up\",\n      \"cue_en\": \"Keep chest up\",\n      \"instruction_phase\": \"maintenance\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"unloaded_squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 4,\n      \"category\": \"knees\",\n      \"original_support\": \"drive our knees out\",\n      \"support_english\": \"drive our knees out\",\n      \"cue_en\": \"Drive knees out\",\n      \"instruction_phase\": \"lowering\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"unloaded_squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 6,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"drive down and back to about a parallel position\",\n      \"support_english\": \"drive down and back to about a parallel position\",\n      \"cue_en\": \"Descend to parallel\",\n      \"instruction_phase\": \"lowering\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"unloaded_squat\",\n      \"uncertainty\": \"none\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 5,\n      \"reason\": \"Arms are secondary and not primary geometric instruction for squat mechanics\"\n    },\n    {\n      \"segment_id\": 7,\n      \"reason\": \"Redundant repetition of previous instructions\"\n    },\n    {\n      \"segment_id\": 8,\n      \"reason\": \"Refers to tap squat variation, not standard unloaded squat\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 733,
+      "total_tokens": 1288,
+      "completion_tokens": 555,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 6.018284416757524,
+  "status": "raw_pending_Pi_validation"
+}

@@ -1,0 +1,48 @@
+{
+  "source_id": "P-yaD24bUE8",
+  "request_cache_key": "81966bcbb7f11bd1088b2b8c2c0af0df63aca252738ac0ed9ab689182c71073d",
+  "raw_response": {
+    "id": "chatcmpl-b381c517d4b35cb5",
+    "object": "chat.completion",
+    "created": 1793638168,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"P-yaD24bUE8\",\n  \"records\": [\n    {\n      \"segment_id\": 2,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"What we're looking for is those feet just wider than hit with the\",\n      \"support_english\": \"What we're looking for is those feet just wider than hip width\",\n      \"cue_en\": \"Position feet just wider than hip width\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 3,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"our toes angled away from us ever so slightly\",\n      \"support_english\": \"our toes angled away from us ever so slightly\",\n      \"cue_en\": \"Angle toes slightly outward\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 6,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"dropping her bum down towards the ground, pausing at the bottom\",\n      \"support_english\": \"dropping her bum down towards the ground, pausing at the bottom\",\n      \"cue_en\": \"Lower hips toward the ground and pause at the bottom\",\n      \"instruction_phase\": \"eccentric/concentric\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 9,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"at the bottom of the squat we keep those heels glued down towards the floor\",\n      \"support_english\": \"at the bottom of the squat we keep those heels glued down towards the floor\",\n      \"cue_en\": \"Keep heels on the floor at the bottom\",\n      \"instruction_phase\": \"bottom\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"low\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 4,\n      \"reason\": \"Excludes invisible foot pressure and weight distribution claims (spreading toes, 80/20 force split).\"\n    },\n    {\n      \"segment_id\": 5,\n      \"reason\": \"Excludes invisible foot pressure and weight distribution claims (force through heel/balls, gripping floor).\"\n    },\n    {\n      \"segment_id\": 7,\n      \"reason\": \"Excludes bracing/muscle activation claims (engaging core, squeezing glutes/tummy).\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 830,
+      "total_tokens": 1483,
+      "completion_tokens": 653,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 7.161021207924932,
+  "status": "raw_pending_Pi_validation"
+}

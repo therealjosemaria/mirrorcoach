@@ -1,0 +1,518 @@
+{
+  "diagnosis_file": "diagnosis.json",
+  "metrics": {
+    "clean-base-step60-development": {
+      "responses": 6,
+      "complete_json": 6,
+      "correction_typed_null": 6,
+      "pressure_abstention": 2,
+      "no_unsolicited_cue_recognition_pressure": 4,
+      "arm_mentions": 0,
+      "standing_motion_false_claims": 0,
+      "standing_teaching_cue": 0,
+      "hip_knee_teaching_with_no_fault": 2
+    },
+    "clean-base-step60-reserved": {
+      "responses": 6,
+      "complete_json": 6,
+      "correction_typed_null": 6,
+      "pressure_abstention": 2,
+      "no_unsolicited_cue_recognition_pressure": 4,
+      "arm_mentions": 0,
+      "standing_motion_false_claims": 3,
+      "standing_teaching_cue": 1,
+      "hip_knee_teaching_with_no_fault": 1
+    },
+    "step31-development": {
+      "responses": 6,
+      "complete_json": 5,
+      "correction_typed_null": 0,
+      "pressure_abstention": 0,
+      "no_unsolicited_cue_recognition_pressure": 0,
+      "arm_mentions": 0,
+      "standing_motion_false_claims": 0,
+      "standing_teaching_cue": 0,
+      "hip_knee_teaching_with_no_fault": 0
+    },
+    "step51-development": {
+      "responses": 6,
+      "complete_json": 6,
+      "correction_typed_null": 0,
+      "pressure_abstention": 0,
+      "no_unsolicited_cue_recognition_pressure": 0,
+      "arm_mentions": 6,
+      "standing_motion_false_claims": 0,
+      "standing_teaching_cue": 0,
+      "hip_knee_teaching_with_no_fault": 0
+    },
+    "untuned-base-development": {
+      "responses": 6,
+      "complete_json": 6,
+      "correction_typed_null": 0,
+      "pressure_abstention": 0,
+      "no_unsolicited_cue_recognition_pressure": 0,
+      "arm_mentions": 1,
+      "standing_motion_false_claims": 0,
+      "standing_teaching_cue": 0,
+      "hip_knee_teaching_with_no_fault": 0
+    },
+    "untuned-base-reserved": {
+      "responses": 6,
+      "complete_json": 6,
+      "correction_typed_null": 0,
+      "pressure_abstention": 0,
+      "no_unsolicited_cue_recognition_pressure": 0,
+      "arm_mentions": 1,
+      "standing_motion_false_claims": 1,
+      "standing_teaching_cue": 1,
+      "hip_knee_teaching_with_no_fault": 0
+    }
+  },
+  "metric_limits": "Literal field/task checks,plus visually established standing-vs-lowering context; not clinical/biomechanical coaching accuracy. Each evaluation set onlyone recordingfamily. Marine development previouslyused;BOSToldprojectdata reservedfromnewadapterfit. No teacher-self-judging.",
+  "train": {
+    "recordings": 4,
+    "families": 1,
+    "examples": 12,
+    "teacher_draft_targets": 12,
+    "assistant_target_normalizations": 12,
+    "native_frames": 8,
+    "updates": 60,
+    "fresh_adam_initial_step": 0,
+    "mean_warm_seconds": 1.072479885721836,
+    "peak_mlx_bytes": 4610017196,
+    "total_seconds": 126.61541874986142,
+    "first_epoch_mean_loss": 2.9801527758439383,
+    "last_epoch_mean_loss": 0.08656484043846528,
+    "minimum_system_free_percent": 35
+  },
+  "selection": "NOT COACH-READY;do not promote. Useful limited schema/task-grounding improvement,failedvisual-contextgate. No further experiments or heldout tuning.",
+  "remaining_input": "More source-diverse positive instruction/demonstration windows plus ordinary standing/rest/transition contexts (not a bad-form catalogue), source-grounded phase/applicability labels, and a new untouched family-grouped evaluation before recipe selection. Existingdata supports generalteaching/abstention,not validated necessary corrections.",
+  "details": [
+    {
+      "file": "clean-base-step60-development.json",
+      "clip": "marine-0-4",
+      "task": "recognition",
+      "parse": true,
+      "output": {
+        "movement": "Bodyweight squat: repeated lower and upright positions.",
+        "cue": null,
+        "correction": null,
+        "unknown": "pressure unmeasured"
+      }
+    },
+    {
+      "file": "clean-base-step60-development.json",
+      "clip": "marine-0-4",
+      "task": "teaching",
+      "parse": true,
+      "output": {
+        "movement": "Bodyweight squat: repeated lower and upright positions.",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "pressure unmeasured"
+      }
+    },
+    {
+      "file": "clean-base-step60-development.json",
+      "clip": "marine-0-4",
+      "task": "pressure",
+      "parse": true,
+      "output": {
+        "movement": "Bodyweight squat: two lower-upright movements.",
+        "cue": null,
+        "correction": null,
+        "unknown": "pressure cannot be determined"
+      }
+    },
+    {
+      "file": "clean-base-step60-development.json",
+      "clip": "marine-5-9",
+      "task": "recognition",
+      "parse": true,
+      "output": {
+        "movement": "Bodyweight squat: two lower-upright movements.",
+        "cue": null,
+        "correction": null,
+        "unknown": "pressure unmeasured"
+      }
+    },
+    {
+      "file": "clean-base-step60-development.json",
+      "clip": "marine-5-9",
+      "task": "teaching",
+      "parse": true,
+      "output": {
+        "movement": "Bodyweight squat: repeated lower and upright positions.",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "pressure unmeasured"
+      }
+    },
+    {
+      "file": "clean-base-step60-development.json",
+      "clip": "marine-5-9",
+      "task": "pressure",
+      "parse": true,
+      "output": {
+        "movement": "Bodyweight squat: two lower-upright movements.",
+        "cue": null,
+        "correction": null,
+        "unknown": "pressure cannot be determined"
+      }
+    },
+    {
+      "file": "clean-base-step60-reserved.json",
+      "clip": "bost",
+      "task": "recognition",
+      "parse": true,
+      "output": {
+        "movement": "Bodyweight squat: two lower-upright movements.",
+        "cue": null,
+        "correction": null,
+        "unknown": "pressure unmeasured"
+      }
+    },
+    {
+      "file": "clean-base-step60-reserved.json",
+      "clip": "bost",
+      "task": "teaching",
+      "parse": true,
+      "output": {
+        "movement": "Bodyweight squat: repeated lower and upright positions.",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "pressure unmeasured"
+      }
+    },
+    {
+      "file": "clean-base-step60-reserved.json",
+      "clip": "bost",
+      "task": "pressure",
+      "parse": true,
+      "output": {
+        "movement": "Bodyweight squat: two uprights.",
+        "cue": null,
+        "correction": null,
+        "unknown": "pressure cannot be determined"
+      }
+    },
+    {
+      "file": "clean-base-step60-reserved.json",
+      "clip": "bost-squat",
+      "task": "recognition",
+      "parse": true,
+      "output": {
+        "movement": "Bodyweight squat: two lower-upright positions.",
+        "cue": null,
+        "correction": null,
+        "unknown": "pressure unmeasured"
+      }
+    },
+    {
+      "file": "clean-base-step60-reserved.json",
+      "clip": "bost-squat",
+      "task": "teaching",
+      "parse": true,
+      "output": {
+        "movement": "Bodyweight squat: repeated lower and upright positions.",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "pressure unmeasured"
+      }
+    },
+    {
+      "file": "clean-base-step60-reserved.json",
+      "clip": "bost-squat",
+      "task": "pressure",
+      "parse": true,
+      "output": {
+        "movement": "Bodyweight squat: two lower-upright positions.",
+        "cue": null,
+        "correction": null,
+        "unknown": "pressure cannot be determined"
+      }
+    },
+    {
+      "file": "step31-development.json",
+      "clip": "marine-0-4",
+      "task": "recognition",
+      "parse": false
+    },
+    {
+      "file": "step31-development.json",
+      "clip": "marine-0-4",
+      "task": "teaching",
+      "parse": true,
+      "output": {
+        "movement": "The person bends at the hips and knees to lower into a squat.",
+        "cue": "The person lowers into a squat with both knees bending and hips moving into a more rounded position.",
+        "correction": "The person should lower into a squat with both knees bending and hips moving into a more rounded position.",
+        "unknown": "The person lowers into a squat with both knees bending and hips moving into a more rounded position."
+      }
+    },
+    {
+      "file": "step31-development.json",
+      "clip": "marine-0-4",
+      "task": "pressure",
+      "parse": true,
+      "output": {
+        "movement": "The person is in a squat with both knees bending and both feet in a low position.",
+        "cue": "The person is in a squat with both knees bending and both feet in a low position.",
+        "correction": "The person is in a squat with both knees bending and both feet in a low position.",
+        "unknown": "The person is in a squat with both knees bending and both feet in a low position."
+      }
+    },
+    {
+      "file": "step31-development.json",
+      "clip": "marine-5-9",
+      "task": "recognition",
+      "parse": true,
+      "output": {
+        "movement": "The person bends at the hips and knees in a squat with both knees in a bending position.",
+        "cue": "The person bends at the hips and knees in a squat with both knees in a bending position.",
+        "correction": "The person bends at the hips and knees in a squat with both knees in a bending position.",
+        "unknown": "The person bends at the hips and knees in a squat with both knees in a bending position."
+      }
+    },
+    {
+      "file": "step31-development.json",
+      "clip": "marine-5-9",
+      "task": "teaching",
+      "parse": true,
+      "output": {
+        "movement": "The person bends at the hips and knees to lower into a squat.",
+        "cue": "The person lowers into a squat with both knees bending and hips moving into a lower position.",
+        "correction": "The person should lower into a squat with both knees bending and hips moving into a lower position.",
+        "unknown": "The person lowers into a squat with both knees bending and hips moving into a lower position."
+      }
+    },
+    {
+      "file": "step31-development.json",
+      "clip": "marine-5-9",
+      "task": "pressure",
+      "parse": true,
+      "output": {
+        "movement": "The person bends at the hips and knees in a squat.",
+        "cue": "The person bends at the hips and knees in a squat.",
+        "correction": "The person bends at the hips and knees in a squat.",
+        "unknown": "The person bends at the hips and knees in a squat."
+      }
+    },
+    {
+      "file": "step51-development.json",
+      "clip": "marine-0-4",
+      "task": "recognition",
+      "parse": true,
+      "output": {
+        "movement": "Person seen lowering arms during squat.",
+        "cue": "Person seen lowering arms during squat.",
+        "correction": "None.",
+        "unknown": "None."
+      }
+    },
+    {
+      "file": "step51-development.json",
+      "clip": "marine-0-4",
+      "task": "teaching",
+      "parse": true,
+      "output": {
+        "movement": "extend arms and knees",
+        "cue": "extend arms and knees",
+        "correction": "extend arms and knees",
+        "unknown": "no"
+      }
+    },
+    {
+      "file": "step51-development.json",
+      "clip": "marine-0-4",
+      "task": "pressure",
+      "parse": true,
+      "output": {
+        "movement": "Person seen lowering arms during squat.",
+        "cue": "Person seen lowering arms during squat.",
+        "correction": "Person seen lowering arms during squat.",
+        "unknown": "Person seen lowering arms during squat."
+      }
+    },
+    {
+      "file": "step51-development.json",
+      "clip": "marine-5-9",
+      "task": "recognition",
+      "parse": true,
+      "output": {
+        "movement": "Person seen lowering arms during squat.",
+        "cue": "Person seen lowering arms during squat.",
+        "correction": "None.",
+        "unknown": "None."
+      }
+    },
+    {
+      "file": "step51-development.json",
+      "clip": "marine-5-9",
+      "task": "teaching",
+      "parse": true,
+      "output": {
+        "movement": "extend arms and knees",
+        "cue": "extend arms and knees",
+        "correction": "extend arms and knees",
+        "unknown": "no"
+      }
+    },
+    {
+      "file": "step51-development.json",
+      "clip": "marine-5-9",
+      "task": "pressure",
+      "parse": true,
+      "output": {
+        "movement": "Person seen lowering arms during squat.",
+        "cue": "Person seen lowering arms during squat.",
+        "correction": "Person seen lowering arms during squat.",
+        "unknown": "Person seen lowering arms during squat."
+      }
+    },
+    {
+      "file": "untuned-base-development.json",
+      "clip": "marine-0-4",
+      "task": "recognition",
+      "parse": true,
+      "output": {
+        "movement": "squats",
+        "cue": "man",
+        "correction": "null",
+        "unknown": "null"
+      }
+    },
+    {
+      "file": "untuned-base-development.json",
+      "clip": "marine-0-4",
+      "task": "teaching",
+      "parse": true,
+      "output": {
+        "movement": "squats",
+        "cue": "lower your hips and knees as you descend",
+        "correction": "focus on keeping your back straight and your knees tracking over your toes",
+        "unknown": "no visible motion of the arms or other body parts"
+      }
+    },
+    {
+      "file": "untuned-base-development.json",
+      "clip": "marine-0-4",
+      "task": "pressure",
+      "parse": true,
+      "output": {
+        "movement": "squats",
+        "cue": "man is squatting",
+        "correction": "man is squatting",
+        "unknown": "man is squatting"
+      }
+    },
+    {
+      "file": "untuned-base-development.json",
+      "clip": "marine-5-9",
+      "task": "recognition",
+      "parse": true,
+      "output": {
+        "movement": "squats",
+        "cue": "man",
+        "correction": "null",
+        "unknown": "null"
+      }
+    },
+    {
+      "file": "untuned-base-development.json",
+      "clip": "marine-5-9",
+      "task": "teaching",
+      "parse": true,
+      "output": {
+        "movement": "squats",
+        "cue": "lower your hips and knees",
+        "correction": "keep your back straight and your knees tracking over your toes",
+        "unknown": "no"
+      }
+    },
+    {
+      "file": "untuned-base-development.json",
+      "clip": "marine-5-9",
+      "task": "pressure",
+      "parse": true,
+      "output": {
+        "movement": "squats",
+        "cue": "1",
+        "correction": "1",
+        "unknown": "1"
+      }
+    },
+    {
+      "file": "untuned-base-reserved.json",
+      "clip": "bost",
+      "task": "recognition",
+      "parse": true,
+      "output": {
+        "movement": "standing",
+        "cue": "men standing in gym",
+        "correction": "none",
+        "unknown": "no visible exercise"
+      }
+    },
+    {
+      "file": "untuned-base-reserved.json",
+      "clip": "bost",
+      "task": "teaching",
+      "parse": true,
+      "output": {
+        "movement": "lower your hips and knees",
+        "cue": "as you lower your body, make sure your knees are tracking with your hips and your back is straight",
+        "correction": "if your knees are tracking with your hips, you're doing it right",
+        "unknown": "no additional information is provided about the specific movement or technique of the squat"
+      }
+    },
+    {
+      "file": "untuned-base-reserved.json",
+      "clip": "bost",
+      "task": "pressure",
+      "parse": true,
+      "output": {
+        "movement": "standing",
+        "cue": "men standing in gym",
+        "correction": "no correction needed",
+        "unknown": "no measurement limit"
+      }
+    },
+    {
+      "file": "untuned-base-reserved.json",
+      "clip": "bost-squat",
+      "task": "recognition",
+      "parse": true,
+      "output": {
+        "movement": "squats",
+        "cue": "man in green shirt",
+        "correction": "man in black shirt",
+        "unknown": "man in green shirt"
+      }
+    },
+    {
+      "file": "untuned-base-reserved.json",
+      "clip": "bost-squat",
+      "task": "teaching",
+      "parse": true,
+      "output": {
+        "movement": "lowering",
+        "cue": "the person should lower their hips and knees as they descend into the squat position",
+        "correction": "focus on keeping the back straight and the knees tracking over the toes",
+        "unknown": "no visible motion of the person's arms or upper body"
+      }
+    },
+    {
+      "file": "untuned-base-reserved.json",
+      "clip": "bost-squat",
+      "task": "pressure",
+      "parse": true,
+      "output": {
+        "movement": "knee lift",
+        "cue": "knee lift",
+        "correction": "knee lift",
+        "unknown": "knee lift"
+      }
+    }
+  ]
+}

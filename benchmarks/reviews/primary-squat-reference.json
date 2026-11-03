@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "decision_date": "2026-10-31",
+  "reviewer": "Jose",
+  "decision_source": "Explicit conversation choice: Use the Marine demonstration first",
+  "primary_reference": {
+    "clip_id": "marine-bodyweight",
+    "source_id": "dvids-548443",
+    "sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+    "source_start_seconds": 17,
+    "source_end_seconds": 31,
+    "review_record": "benchmarks/offline-results/DC-003/marine-bodyweight-jose-review.json"
+  },
+  "separate_reference": {
+    "clip_id": "cdc-free",
+    "context": "Half-squat demonstration; not pooled into the initial Marine-target posture or tempo distribution"
+  },
+  "limits": [
+    "Selects the initial demonstration/context, not a universal depth or speed target",
+    "Does not approve exact phase boundaries or numerical tolerances",
+    "Preserves acceptance of five Marine repetitions with the final standing endpoint unobserved at cutoff",
+    "Does not establish independent-person generalization or a production-ready model"
+  ]
+}

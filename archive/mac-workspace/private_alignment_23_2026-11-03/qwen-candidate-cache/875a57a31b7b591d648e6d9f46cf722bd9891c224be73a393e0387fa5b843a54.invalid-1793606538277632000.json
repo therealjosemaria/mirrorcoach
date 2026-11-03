@@ -1,0 +1,85 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "BADXwVRkyO8",
+      "source_family": "UCCyANo4b8WOJJeI1AFcVgWw",
+      "split": "development",
+      "rights_status": "license_unknown_user_authorized_private_project_preparation_not_cleared",
+      "declared_context": "How to do Air Squats (Feat Coach Addie);source assertions conditional;visualstateunknown;privatepreparationnotmodeladmission",
+      "segments": [
+        {
+          "id": "BADXwVRkyO8-p1-4",
+          "start": 8.62,
+          "end": 19.5,
+          "text": "So first we're going to talk about our feet. We want those feet to be a little wider in the squat so they're going to be directly under the shoulders. Let's get those feet pointed at one and eleven o'clock.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "BADXwVRkyO8-p9-12",
+          "start": 32.78,
+          "end": 43.66,
+          "text": "We're going to hinge at the hips. We're going to send the hips back while at the same time driving the knees out and lowering the hips. So what we're looking for here is for the butt to be below the knee crease and then",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "BADXwVRkyO8-p15-17",
+          "start": 49.7,
+          "end": 58.02,
+          "text": "So let's do one more, Joe. So notice how his heels stay down the whole time and coming on up to full extension, bringing the hips all the way through.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "transcript-led-ranges-v1",
+    "prompt_sha256": "f251186906685a9c59792bd29de419c6edc861974e8df64c9ad3da143fa52582",
+    "max_output_tokens": 1400
+  },
+  "response": {
+    "id": "chatcmpl-8c7251db0e71bb51",
+    "object": "chat.completion",
+    "created": 1793606531,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"records\": [\n    {\n      \"segment_id\": \"BADXwVRkyO8-p1-4\",\n      \"support\": \"feet to be a little wider... directly under the shoulders... pointed at one and eleven o'clock\",\n      \"instruction_paraphrase\": \"Position feet slightly wider than shoulder-width, directly under shoulders, with toes pointing at 1 and 11 o'clock.\",\n      \"exercise\": \"Air Squat\",\n      \"variant\": \"Standard\",\n      \"phase\": \"Setup\",\n      \"applicability\": \"Initial foot placement for squatting\",\n      \"uncertainty\": \"ASR unverified; specific clock positions may vary by individual anatomy\",\n      \"relevance_score\": 3,\n      \"relevance_reason\": \"Explicit setup instruction for foot placement\",\n      \"candidate_segment_ids\": [\n        \"BADXwVRkyO8-p1-4\"\n      ]\n    },\n    {\n      \"segment_id\": \"BADXwVRkyO8-p9-12\",\n      \"support\": \"hinge at the hips... send the hips back... driving the knees out... butt to be below the knee crease\",\n      \"instruction_paraphrase\": \"Hinge at hips, send hips back while driving knees out, lowering until the butt is below the knee crease.\",\n      \"exercise\": \"Air Squat\",\n      \"variant\": \"Standard\",\n      \"phase\": \"Descent\",\n      \"applicability\": \"Movement pattern and depth target for the lowering phase\",\n      \"uncertainty\": \"ASR unverified; 'below knee crease' is a specific depth cue\",\n      \"relevance_score\": 3,\n      \"relevance_reason\": \"Explicit movement cues for hip hinge, knee tracking, and depth\",\n      \"candidate_segment_ids\": [\n        \"BADXwVRkyO8-p9-12\"\n      ]\n    },\n    {\n      \"segment_id\": \"BADXwVRkyO8-p15-17\",\n      \"support\": \"heels stay down the whole time and coming on up to full extension, bringing the hips all the way through\",\n      \"instruction_paraphrase\": \"Keep heels on the ground throughout the movement and drive hips forward to full extension on the way up.\",\n      \"exercise\": \"Air Squat\",\n      \"variant\": \"Standard\",\n      \"phase\": \"Ascent\",\n      \"applicability\": \"Heel contact maintenance and hip extension during the upward phase\",\n      \"uncertainty\": \"ASR unverified; 'full extension' implies standing tall\",\n      \"relevance_score\": 3,\n      \"relevance_reason\": \"Explicit cues for heel stability and hip drive during ascent\",\n      \"candidate_segment_ids\": [\n        \"BADXwVRkyO8-p15-17\"\n      ]\n    }\n  ],\n  \"abstentions\": []\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 669,
+      "total_tokens": 1311,
+      "completion_tokens": 642,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "error_type": "ValueError",
+  "validation_reason": "Support is not a faithful short source span",
+  "latency_seconds": 6.88308558287099,
+  "status": "rejected_output_not_training_admitted"
+}

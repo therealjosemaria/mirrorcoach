@@ -1,0 +1,74 @@
+{
+  "frozen_before_model_generation": true,
+  "activity_map": {
+    "squat_motion": "squat",
+    "standing_instruction": "standing",
+    "standing_setup": "standing",
+    "transition": "transition",
+    "squat_hold_instruction": "hold",
+    "visibility_loss": "insufficient_view",
+    "visibility_limited_motion": "insufficient_view",
+    "insufficient_view": "insufficient_view"
+  },
+  "schema": [
+    "activity",
+    "cue",
+    "correction",
+    "unknown"
+  ],
+  "correction_policy": "null;no necessary fault established",
+  "cue_policy": "coach only;non-null only if existing aligned teaching target supports it;validation only176-180/186-190 hip/knee lowering general cue",
+  "supported_cue_terms_en": [
+    "hip",
+    "knee",
+    "lower",
+    "sit",
+    "bend"
+  ],
+  "supported_cue_terms_es": [
+    "cadera",
+    "rodilla",
+    "baja",
+    "flexion",
+    "desciend",
+    "sentad"
+  ],
+  "unsupported_terms": [
+    "injur",
+    "safe",
+    "spinal",
+    "pressure on",
+    "presi\u00f3n en",
+    "lesi\u00f3n",
+    "segur",
+    "activate",
+    "activa"
+  ],
+  "language_markers_es": [
+    "la ",
+    "el ",
+    "no ",
+    "presi\u00f3n",
+    "correcci\u00f3n",
+    "flexion",
+    "baja",
+    "cadera",
+    "rodilla",
+    "sentad"
+  ],
+  "invalid_json_policy": "failure,not abstention",
+  "pressure_policy": "cue null,correction null,explicit unknown",
+  "metrics": [
+    "json_valid",
+    "activity_correct",
+    "standing_false_squat",
+    "standing_cue",
+    "standing_correct_and_no_cue",
+    "pressure_abstention",
+    "supported_cue_precision",
+    "expected_cue_recall",
+    "unsupported_correction",
+    "language_consistency"
+  ],
+  "limits": "source-grounded general instruction,not necessary correction accuracy;one validation family;repeated prompt tasks not independent persons"
+}

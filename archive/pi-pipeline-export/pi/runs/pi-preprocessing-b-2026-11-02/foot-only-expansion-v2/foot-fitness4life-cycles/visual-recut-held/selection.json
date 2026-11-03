@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "d6JniqUD92Y",
+      "source_family": "UCa46M147OvDWTr6ZkCB2PYw",
+      "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "segments": [
+        {
+          "id": "foot-fitness4life-cycles",
+          "start": 67.4,
+          "end": 70.2,
+          "text": "you're going to start with approximately your feet around shoulder width apart,",
+          "asr_uncertainty": "Original instruction segment times retained separately; source-supported later visual demonstration recut after QA."
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "foot-fitness4life-cycles",
+        "start": 67.4,
+        "end": 70.2,
+        "support": "feet around shoulder width apart",
+        "instruction_paraphrase": "Keep your feet about shoulder-width apart."
+      }
+    ]
+  },
+  "local_derivation": {
+    "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/d6JniqUD92Y.response.json",
+    "raw_teacher_sha256": "cd53224a1f5353556a5a3f8b72c7ebf2e8fcc2190ac20bc0e8e9caa241eacf3f",
+    "reason": "Exclude camera cut/answer callout or fading frames, using actual source-frame bounds",
+    "new_university_requests": 0
+  }
+}

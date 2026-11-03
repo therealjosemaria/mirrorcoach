@@ -1,0 +1,14 @@
+{
+  "posture_sha256": "bf02d929a55f4c401d9d1a0bf31e6ae473fe0750f5d575909edd3092e4aa1bbe",
+  "tempo_sha256": "54ed18596836cf464477c30e4fd4c60fe598566e2848c41966fd6206e71206fe",
+  "candidate_count": 1,
+  "training": [
+    "marine-bodyweight",
+    "mmfit-w16"
+  ],
+  "evaluation": [
+    "mmfit-w20"
+  ],
+  "role": "Fixed follow-up on previously inspected recording; no further tuning",
+  "serialization_rerun": "Added training provenance; posture artifact reproduced byte-for-byte before evaluation."
+}

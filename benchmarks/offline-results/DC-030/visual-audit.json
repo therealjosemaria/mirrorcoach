@@ -1,0 +1,32 @@
+{
+  "reviewer": "Codex visual inspection; NOT Jose/expert approval",
+  "model_status": "rejected_for_posture_delivery",
+  "observations": [
+    {
+      "source": "w02",
+      "finding": "Substantial visible knee bend; repeated model shortfall is not an established need for deeper squat. View/model bias remains a hypothesis.",
+      "label": "questionable_depth_correction"
+    },
+    {
+      "source": "w19",
+      "finding": "Inspected support frames do not clearly substantiate claimed heel lift; reject presenting heel-down cue as accepted advice.",
+      "label": "unsupported_contact_correction"
+    },
+    {
+      "source": "w17",
+      "finding": "Ascent estimates repeatedly quicker than selected reference; stand-slower is a phase-specific reference-pace candidate, not universal tempo truth. Activity unconfirmed on two later squat sheets.",
+      "label": "tempo_candidate_and_activity_failure"
+    },
+    {
+      "source": "w01",
+      "finding": "Original image cuts part of shoes/floor; mixed heel detections, five invalid schemas; guard appropriately withholds contact instruction.",
+      "label": "coverage_and_schema_failure"
+    }
+  ],
+  "skeleton_archive_decision": {
+    "acquired": false,
+    "reason": "Authors describe OpenPose 2D plus Martinez RGB-to-3D lifted estimates, not independent mocap truth. Not an automatic solution to model/view bias.",
+    "primary_source": "https://vradu.uk/publications/UbiComp2020.pdf"
+  },
+  "speech_repair": "Preserve first frozen result separately. A deterministic post-test busy-until repair prevents distinct cues from talking over each other. Same-video replay after repair is regression, not a new independent evaluation."
+}

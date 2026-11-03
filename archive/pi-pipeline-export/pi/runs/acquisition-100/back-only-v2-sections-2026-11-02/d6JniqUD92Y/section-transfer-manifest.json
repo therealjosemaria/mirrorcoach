@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "d6JniqUD92Y",
+  "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+  "source_bytes": 5747384,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/d6JniqUD92Y-registered.mp4",
+  "source_family": "Fitness4Life Physical Therapy",
+  "source_context": "Standard unsupported bodyweight squat with crossed/forward arms, frontal and side fullbody demonstration and standing instruction. Preserve all original audio and rest/transitions.",
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/d6JniqUD92Y/raw-asr.json",
+    "sha256": "b75cb8dad16fb5c01c607c72418c9e02fddaf3024888dd454de2f21a54e635a1"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/d6JniqUD92Y/packet.json",
+    "packet_sha256": "ea59802af399b5fd50e4970b711b43c87bbf35f7f7f3deb658b6791bc2050b04",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/d6JniqUD92Y/validated-source-selection.json",
+    "selection_sha256": "24f769e845547a8748bbba6e8bbccda6d70e9588b2d98105482ef750ad4dd0e0",
+    "response_model": null,
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 1,
+  "context_padding_seconds": 1.5,
+  "merged_section_count": 1,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+        "start_us": 63530133,
+        "end_us": 75008267,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+      },
+      "source_id": "d6JniqUD92Y",
+      "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "source_url": "https://www.youtube.com/watch?v=d6JniqUD92Y",
+      "source_family": "Fitness4Life Physical Therapy",
+      "source_start": 63.530133,
+      "source_end": 75.008267,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/d6JniqUD92Y/cache/c964dc3a22bdca9f1739e0dfcd1a48496c591f4f0ee866c4e2d8cf6034bc3607.mkv",
+      "section_sha256": "517597aeddee18e31c83759de1d2ad8a7ddd2ccc23e0384f43aeab55561ef811",
+      "bytes": 2159941,
+      "duration_seconds": 11.478366999999999,
+      "container_duration_seconds": 11.478,
+      "decoded_audio_end_seconds": 11.47775283446712,
+      "decoded_video_end_seconds": 11.478366999999999,
+      "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 344,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 63.530133,
+        "max_frame_mapping_error_seconds": 0.0005000000000023874,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 63.53013605442177,
+        "audio_boundary_uncertainty_seconds": 0.001,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 2.925354190170765,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop_from_original": null,
+      "cache_hit": false,
+      "selection_ids": [
+        "back-fitness4life-cycles"
+      ],
+      "transcript_links": [
+        {
+          "id": 13,
+          "source_start": 62.0,
+          "source_end": 68.0,
+          "included_source_start": 63.530133,
+          "included_source_end": 68.0,
+          "text": " but your knees come apart, so make sure your knees are tracking over the middle of your foot,",
+          "section_audio_start": 0,
+          "section_audio_end": 4.469863945578233,
+          "section_video_start": 0,
+          "section_video_end": 4.469867000000001,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 14,
+          "source_start": 68.0,
+          "source_end": 72.0,
+          "included_source_start": 68.0,
+          "included_source_end": 72.0,
+          "text": " coming down without letting your back round and back up,",
+          "section_audio_start": 4.469863945578233,
+          "section_audio_end": 8.469863945578233,
+          "section_video_start": 4.469867000000001,
+          "section_video_end": 8.469867,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 15,
+          "source_start": 72.0,
+          "source_end": 78.0,
+          "included_source_start": 72.0,
+          "included_source_end": 75.008267,
+          "text": " and developing a good pace with this, up and down, just like this.",
+          "section_audio_start": 8.469863945578233,
+          "section_audio_end": 11.478130945578236,
+          "section_video_start": 8.469867,
+          "section_video_end": 11.478134000000004,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        }
+      ]
+    }
+  ],
+  "section_payload_bytes": 2159941,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/d6JniqUD92Y/cache/c964dc3a22bdca9f1739e0dfcd1a48496c591f4f0ee866c4e2d8cf6034bc3607.mkv",
+      "sha256": "517597aeddee18e31c83759de1d2ad8a7ddd2ccc23e0384f43aeab55561ef811",
+      "bytes": 2159941,
+      "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "source_start": 63.530133,
+      "source_end": 75.008267
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "authoritative_family_split_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "assigned_role": "training_pool"
+  },
+  "transcript_link_count": 3,
+  "payload_reduction_bytes": 3587443,
+  "payload_reduction_percent": 62.41871084305486
+}

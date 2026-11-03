@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "BADXwVRkyO8",
+      "source_family": "UCCyANo4b8WOJJeI1AFcVgWw",
+      "split": "training_pool",
+      "source_sha256": "39b7bcad62b0ec1e8dd29782eed13ae977bcc11cb47fee6f396aa22635ccb4ab",
+      "segments": [
+        {
+          "id": "foot-kj-held",
+          "start": 40.0,
+          "end": 42.5,
+          "text": "Let's get those feet pointed at one and eleven o'clock, from here most important part,",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "foot-kj-held",
+        "start": 40.0,
+        "end": 42.5,
+        "support": "Let's get those feet pointed at one and eleven o'clock",
+        "instruction_paraphrase": "Keep your toes turned outward.",
+        "phase": "requires_visual_review"
+      }
+    ]
+  },
+  "local_derivation": {
+    "raw_response_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/BADXwVRkyO8.response.json",
+    "raw_response_sha256": "87a7c3023c0b2a08703a14ca09003773dd48b0247f0657b8b8bf051ef46bf9be",
+    "kind": "exact native support validated; multiple clauses combined or visibly geometric clause narrowed; English targets",
+    "new_teacher_requests": false
+  }
+}

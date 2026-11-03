@@ -1,0 +1,79 @@
+{
+  "dataset_doi": "10.5281/zenodo.17558630",
+  "creator": "Christopher Teng",
+  "license": "CC-BY-4.0",
+  "labels": [
+    "Good",
+    "Bad Back",
+    "Bad Heel"
+  ],
+  "seed": 42,
+  "epochs": 150,
+  "pretrained_component": "MediaPipe Pose full 0.10.21, frozen",
+  "trained_component": "Original 99-32-3 MLP form head; not fine-tuned PoseRAC",
+  "parameters": 3299,
+  "checkpoint_sha256": "e8a9f54478a4d168eb7836f370b0b2f40f5fd447b961994bfe5cf8b16ce47680",
+  "checkpoint_bytes": 17289,
+  "reload_predictions_identical": true,
+  "pose_extraction_seconds": 4.6719678749796,
+  "training_seconds": 0.08908745786175132,
+  "initial_loss": 1.1529697179794312,
+  "final_loss": 0.008849521167576313,
+  "exact_train_test_duplicates": 0,
+  "metrics": {
+    "train": {
+      "n": 108,
+      "accuracy": 1.0,
+      "confusion_true_rows_predicted_columns": [
+        [
+          36,
+          0,
+          0
+        ],
+        [
+          0,
+          36,
+          0
+        ],
+        [
+          0,
+          0,
+          36
+        ]
+      ]
+    },
+    "test": {
+      "n": 36,
+      "accuracy": 0.9722222089767456,
+      "confusion_true_rows_predicted_columns": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          1,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    }
+  },
+  "rejected_images": [],
+  "class_counts": {
+    "Bad Back": 48,
+    "Bad Heel": 48,
+    "Good": 48
+  },
+  "limits": [
+    "Exploratory image labels, supplied split; subject/recording independence unknown.",
+    "No exercise recognition, rep-event labels, temporal training or mirror validation.",
+    "No live feedback release. Form labels and landmark correctness not independently verified.",
+    "Test split used for reporting only; fixed training duration, no test-driven tuning."
+  ]
+}

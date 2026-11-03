@@ -1,0 +1,50 @@
+{
+  "title": "MM-Fit Workout 05 - Black T-shirt and Grey Shorts Squats - 6 seconds - new evaluation",
+  "video_sha256": "631d88ab49f695af71bfdf380339a7d3b1c251a63de6d18ac12be31af91d80c3",
+  "query_feature_sha256": "cbf681be914ce6110d3dc4fc4b9bd61ac026e4c74dd35a0d57ade5cd842e5ac8",
+  "input_transform": "identity",
+  "evaluation_role": "reserved_recording_probe",
+  "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01",
+  "posture_model_sha256": "bf02d929a55f4c401d9d1a0bf31e6ae473fe0750f5d575909edd3092e4aa1bbe",
+  "tempo_model_sha256": "ceb7c19dbec70fd9668a5a722b05f92dbcfbe2277a4d547d3e9903dcfe6f0423",
+  "frames": 96,
+  "completed_bounded_cycles": 2,
+  "prefix_checks_passed": true,
+  "combined_component_wall_seconds_excluding_pose_extraction": 0.03215695871040225,
+  "first_rep_development_refined_errors_seconds": null,
+  "first_rep_development_refined_mae_seconds": null,
+  "partial_at_stream_end": {
+    "generated_at": 5.9375,
+    "causal_detected_boundaries": {
+      "ascent_start": null,
+      "bottom_reached": 5.9375,
+      "descent_start": 5.3125,
+      "standing_reached": null
+    },
+    "causal_durations_seconds": {
+      "descent": 0.625,
+      "bottom_hold": null,
+      "ascent": null,
+      "total": null
+    },
+    "fully_bounded_cycle": false,
+    "status": "stream_end_censored",
+    "top_pause_before_seconds": null,
+    "causal_top_pause_before_seconds": 0.3125,
+    "refined_boundaries": null,
+    "refined_durations_seconds": null
+  },
+  "limits": "Past-only post-rep summaries, not instantaneous phase truth or capture-to-audible latency. Posture distances/tempo ratios are uncalibrated research outputs, not correct/incorrect judgements. See evaluation role; no technique-quality accuracy without independent labels.",
+  "pose_coverage": {
+    "left_knee": 96,
+    "right_knee": 96,
+    "left_hip": 96,
+    "right_hip": 96
+  },
+  "phase_frames": {
+    "ascent": 52,
+    "descent": 29,
+    "standing": 12,
+    "bottom_hold": 3
+  }
+}

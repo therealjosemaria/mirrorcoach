@@ -1,0 +1,48 @@
+{
+  "source_id": "NGttLyYktTw",
+  "request_cache_key": "dcc0c072e54786e9d3285eb3320ede66eace81b67899a6717e6bc8f0cf6f4446",
+  "raw_response": {
+    "id": "chatcmpl-ae3391b85a99cff4",
+    "object": "chat.completion",
+    "created": 1793639831,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"NGttLyYktTw\",\n  \"records\": [\n    {\n      \"segment_id\": 2,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"Start with your feet shoulder width apart.\",\n      \"support_english\": \"Start with your feet shoulder width apart.\",\n      \"cue_en\": \"Position feet shoulder-width apart.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 3,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"Keep your chest upright in the entire move.\",\n      \"support_english\": \"Keep your chest upright in the entire move.\",\n      \"cue_en\": \"Keep chest upright throughout the movement.\",\n      \"instruction_phase\": \"execution\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 4,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"Hinge your hips back and lower down till your hips are below your knees.\",\n      \"support_english\": \"Hinge your hips back and lower down till your hips are below your knees.\",\n      \"cue_en\": \"Hinge hips back and lower until hips are below knees.\",\n      \"instruction_phase\": \"lowering\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"none\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 0,\n      \"reason\": \"General exercise description, no specific geometric instruction.\"\n    },\n    {\n      \"segment_id\": 1,\n      \"reason\": \"General benefits description, no specific geometric instruction.\"\n    },\n    {\n      \"segment_id\": 5,\n      \"reason\": \"Mentions 'neutral spine' (geometric) but mixes with 'weight is on your heels' (invisible foot pressure/weight distribution). The prompt requires excluding invisible foot pressure. While 'neutral spine' is geometric, the segment is mixed. However, looking at segment 3, 'chest upright' covers trunk. Segment 5's 'neutral spine' is redundant with 'chest upright' or less specific. More importantly, the instruction says 'If a segment mixes these with visible geometry, quote only the exact geometric clause.' The clause 'Maintain a neutral spine' is geometric. But 'ensure that all of your weight is on your heels' is explicitly excluded. Can I extract just 'Maintain a neutral spine'? The prompt says 'quote only the exact geometric clause'. 'Maintain a neutral spine' is a contiguous substring. Is it useful? Yes. Is it redundant with segment 3? 'Chest upright' and 'neutral spine' are similar but distinct cues. However, segment 5 is primarily about weight distribution which is excluded. Let's look at the rejection criteria: 'Exclude invisible foot pressure... If a segment mixes these with visible geometry, quote only the exact geometric clause.' So I *should* extract 'Maintain a neutral spine' if it's distinct. But 'chest upright' (seg 3) is already selected. 'Neutral spine' is a common cue. Is it redundant? 'Chest upright' implies a certain trunk position. 'Neutral spine' is more specific to the back. However, often 'chest up' and 'neutral spine' are treated as the same trunk alignment cue in basic coaching. Given the constraint to avoid redundant instructions, and that segment 3 already covers trunk alignment ('chest upright'), segment 5's 'neutral spine' might be considered redundant or less distinct. Furthermore, the segment is heavily weighted towards the excluded 'weight on heels' cue. To be safe and avoid potential redundancy with segment 3, and because the primary focus of segment 5 is the excluded weight distribution, I will reject it as mixed/redundant. Alternatively, if I accept it, I must quote only 'Maintain a neutral spine'. Let's check if 'neutral spine' is distinct enough. In many contexts, 'chest up' is the cue for the upper back, 'neutral spine' for the whole back. But for a basic air squat, they are often synonymous. I will reject it to avoid redundancy with segment 3 and because the segment is dominated by excluded content.\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 595,
+      "total_tokens": 1583,
+      "completion_tokens": 988,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 10.473303750157356,
+  "status": "raw_pending_Pi_validation"
+}

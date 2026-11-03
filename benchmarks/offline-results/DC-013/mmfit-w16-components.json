@@ -1,0 +1,456 @@
+{
+  "title": "MM-Fit Workout 16 - Bodyweight Squat Set - 24 seconds, boundary uncertainty",
+  "video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+  "motion_model_sha256": "73b6bbff01ccfae3bc5a9e2f12047080c219f415c2ba652c7a48f56d9405161d",
+  "posture_model_sha256": "d6ccc7f91453f2bd07fbdd6b8a7c24dc26d5e8df269a823d5b2c4c19eac63938",
+  "frames": 384,
+  "completed_bounded_cycles": 10,
+  "prefix_checks_passed": true,
+  "combined_component_wall_seconds_excluding_pose_extraction": 0.08742862497456372,
+  "first_rep_development_refined_errors_seconds": null,
+  "first_rep_development_refined_mae_seconds": null,
+  "records": [
+    {
+      "generated_at": 3.125,
+      "causal_detected_boundaries": {
+        "ascent_start": 2.0,
+        "bottom_reached": 1.8125,
+        "descent_start": 0.8125,
+        "standing_reached": 3.125
+      },
+      "causal_durations_seconds": {
+        "descent": 1.0,
+        "bottom_hold": 0.1875,
+        "ascent": 1.125,
+        "total": 2.3125
+      },
+      "fully_bounded_cycle": true,
+      "status": "completed_with_past_only_refinement",
+      "top_pause_before_seconds": null,
+      "causal_top_pause_before_seconds": null,
+      "refined_boundaries": {
+        "ascent_start": 1.875,
+        "bottom_reached": 1.875,
+        "descent_start": 0.5,
+        "standing_reached": 3.125
+      },
+      "refined_durations_seconds": {
+        "descent": 1.375,
+        "bottom_hold": 0.0,
+        "ascent": 1.25,
+        "total": 2.625
+      },
+      "alignment_mean_squared_distance": 0.013702022450496313,
+      "source_frame_time_max": 3.125,
+      "posture_reference_distance_summary": {
+        "median": 2.7965165238249243,
+        "maximum": 4.896390915691828,
+        "status": "uncalibrated_difference_not_form_judgement"
+      },
+      "tempo_ratio_to_reviewed_reference": {
+        "descent": 1.2500000000000002,
+        "bottom_hold": 0.0,
+        "ascent": 1.1363636363636365,
+        "total": 1.1413043478260871
+      }
+    },
+    {
+      "generated_at": 5.4375,
+      "causal_detected_boundaries": {
+        "ascent_start": 4.5,
+        "bottom_reached": 4.4375,
+        "descent_start": 3.4375,
+        "standing_reached": 5.4375
+      },
+      "causal_durations_seconds": {
+        "descent": 1.0,
+        "bottom_hold": 0.0625,
+        "ascent": 0.9375,
+        "total": 2.0
+      },
+      "fully_bounded_cycle": true,
+      "status": "completed_with_past_only_refinement",
+      "top_pause_before_seconds": 0.25,
+      "causal_top_pause_before_seconds": 0.3125,
+      "refined_boundaries": {
+        "ascent_start": 4.375,
+        "bottom_reached": 4.375,
+        "descent_start": 3.375,
+        "standing_reached": 5.375
+      },
+      "refined_durations_seconds": {
+        "descent": 1.0,
+        "bottom_hold": 0.0,
+        "ascent": 1.0,
+        "total": 2.0
+      },
+      "alignment_mean_squared_distance": 0.018896838954136054,
+      "source_frame_time_max": 5.4375,
+      "posture_reference_distance_summary": {
+        "median": 3.079908523022237,
+        "maximum": 6.534619927526632,
+        "status": "uncalibrated_difference_not_form_judgement"
+      },
+      "tempo_ratio_to_reviewed_reference": {
+        "descent": 0.9090909090909092,
+        "bottom_hold": 0.0,
+        "ascent": 0.9090909090909092,
+        "total": 0.8695652173913044
+      }
+    },
+    {
+      "generated_at": 7.625,
+      "causal_detected_boundaries": {
+        "ascent_start": 6.6875,
+        "bottom_reached": 6.625,
+        "descent_start": 5.875,
+        "standing_reached": 7.625
+      },
+      "causal_durations_seconds": {
+        "descent": 0.75,
+        "bottom_hold": 0.0625,
+        "ascent": 0.9375,
+        "total": 1.75
+      },
+      "fully_bounded_cycle": true,
+      "status": "completed_with_past_only_refinement",
+      "top_pause_before_seconds": 0.3125,
+      "causal_top_pause_before_seconds": 0.4375,
+      "refined_boundaries": {
+        "ascent_start": 6.5625,
+        "bottom_reached": 6.5625,
+        "descent_start": 5.6875,
+        "standing_reached": 7.625
+      },
+      "refined_durations_seconds": {
+        "descent": 0.875,
+        "bottom_hold": 0.0,
+        "ascent": 1.0625,
+        "total": 1.9375
+      },
+      "alignment_mean_squared_distance": 0.01692039431230403,
+      "source_frame_time_max": 7.625,
+      "posture_reference_distance_summary": {
+        "median": 3.281667088888328,
+        "maximum": 6.339117235016282,
+        "status": "uncalibrated_difference_not_form_judgement"
+      },
+      "tempo_ratio_to_reviewed_reference": {
+        "descent": 0.7954545454545455,
+        "bottom_hold": 0.0,
+        "ascent": 0.965909090909091,
+        "total": 0.8423913043478262
+      }
+    },
+    {
+      "generated_at": 9.875,
+      "causal_detected_boundaries": {
+        "ascent_start": 8.9375,
+        "bottom_reached": 8.875,
+        "descent_start": 8.125,
+        "standing_reached": 9.875
+      },
+      "causal_durations_seconds": {
+        "descent": 0.75,
+        "bottom_hold": 0.0625,
+        "ascent": 0.9375,
+        "total": 1.75
+      },
+      "fully_bounded_cycle": true,
+      "status": "completed_with_past_only_refinement",
+      "top_pause_before_seconds": 0.3125,
+      "causal_top_pause_before_seconds": 0.5,
+      "refined_boundaries": {
+        "ascent_start": 8.8125,
+        "bottom_reached": 8.8125,
+        "descent_start": 7.9375,
+        "standing_reached": 9.75
+      },
+      "refined_durations_seconds": {
+        "descent": 0.875,
+        "bottom_hold": 0.0,
+        "ascent": 0.9375,
+        "total": 1.8125
+      },
+      "alignment_mean_squared_distance": 0.015614613892542078,
+      "source_frame_time_max": 9.875,
+      "posture_reference_distance_summary": {
+        "median": 3.2961980210241117,
+        "maximum": 6.562228554271592,
+        "status": "uncalibrated_difference_not_form_judgement"
+      },
+      "tempo_ratio_to_reviewed_reference": {
+        "descent": 0.7954545454545455,
+        "bottom_hold": 0.0,
+        "ascent": 0.8522727272727274,
+        "total": 0.7880434782608696
+      }
+    },
+    {
+      "generated_at": 12.0,
+      "causal_detected_boundaries": {
+        "ascent_start": 11.0625,
+        "bottom_reached": 10.9375,
+        "descent_start": 10.25,
+        "standing_reached": 12.0
+      },
+      "causal_durations_seconds": {
+        "descent": 0.6875,
+        "bottom_hold": 0.125,
+        "ascent": 0.9375,
+        "total": 1.75
+      },
+      "fully_bounded_cycle": true,
+      "status": "completed_with_past_only_refinement",
+      "top_pause_before_seconds": 0.4375,
+      "causal_top_pause_before_seconds": 0.375,
+      "refined_boundaries": {
+        "ascent_start": 10.875,
+        "bottom_reached": 10.875,
+        "descent_start": 10.1875,
+        "standing_reached": 11.8125
+      },
+      "refined_durations_seconds": {
+        "descent": 0.6875,
+        "bottom_hold": 0.0,
+        "ascent": 0.9375,
+        "total": 1.625
+      },
+      "alignment_mean_squared_distance": 0.011361800545250924,
+      "source_frame_time_max": 12.0,
+      "posture_reference_distance_summary": {
+        "median": 3.1854633259851552,
+        "maximum": 6.312790036771381,
+        "status": "uncalibrated_difference_not_form_judgement"
+      },
+      "tempo_ratio_to_reviewed_reference": {
+        "descent": 0.6250000000000001,
+        "bottom_hold": 0.0,
+        "ascent": 0.8522727272727274,
+        "total": 0.7065217391304348
+      }
+    },
+    {
+      "generated_at": 14.0625,
+      "causal_detected_boundaries": {
+        "ascent_start": 13.125,
+        "bottom_reached": 13.0,
+        "descent_start": 12.375,
+        "standing_reached": 14.0625
+      },
+      "causal_durations_seconds": {
+        "descent": 0.625,
+        "bottom_hold": 0.125,
+        "ascent": 0.9375,
+        "total": 1.6875
+      },
+      "fully_bounded_cycle": true,
+      "status": "completed_with_past_only_refinement",
+      "top_pause_before_seconds": 0.5,
+      "causal_top_pause_before_seconds": 0.375,
+      "refined_boundaries": {
+        "ascent_start": 12.9375,
+        "bottom_reached": 12.9375,
+        "descent_start": 12.3125,
+        "standing_reached": 14.0625
+      },
+      "refined_durations_seconds": {
+        "descent": 0.625,
+        "bottom_hold": 0.0,
+        "ascent": 1.125,
+        "total": 1.75
+      },
+      "alignment_mean_squared_distance": 0.013401273180047328,
+      "source_frame_time_max": 14.0625,
+      "posture_reference_distance_summary": {
+        "median": 3.4672256623199944,
+        "maximum": 6.647159004812495,
+        "status": "uncalibrated_difference_not_form_judgement"
+      },
+      "tempo_ratio_to_reviewed_reference": {
+        "descent": 0.5681818181818182,
+        "bottom_hold": 0.0,
+        "ascent": 1.022727272727273,
+        "total": 0.7608695652173914
+      }
+    },
+    {
+      "generated_at": 16.3125,
+      "causal_detected_boundaries": {
+        "ascent_start": 15.3125,
+        "bottom_reached": 15.1875,
+        "descent_start": 14.5,
+        "standing_reached": 16.3125
+      },
+      "causal_durations_seconds": {
+        "descent": 0.6875,
+        "bottom_hold": 0.125,
+        "ascent": 1.0,
+        "total": 1.8125
+      },
+      "fully_bounded_cycle": true,
+      "status": "completed_with_past_only_refinement",
+      "top_pause_before_seconds": 0.125,
+      "causal_top_pause_before_seconds": 0.4375,
+      "refined_boundaries": {
+        "ascent_start": 15.125,
+        "bottom_reached": 15.125,
+        "descent_start": 14.1875,
+        "standing_reached": 16.3125
+      },
+      "refined_durations_seconds": {
+        "descent": 0.9375,
+        "bottom_hold": 0.0,
+        "ascent": 1.1875,
+        "total": 2.125
+      },
+      "alignment_mean_squared_distance": 0.013820746701042535,
+      "source_frame_time_max": 16.3125,
+      "posture_reference_distance_summary": {
+        "median": 3.332911031329272,
+        "maximum": 6.376382798799332,
+        "status": "uncalibrated_difference_not_form_judgement"
+      },
+      "tempo_ratio_to_reviewed_reference": {
+        "descent": 0.8522727272727274,
+        "bottom_hold": 0.0,
+        "ascent": 1.0795454545454546,
+        "total": 0.923913043478261
+      }
+    },
+    {
+      "generated_at": 18.3125,
+      "causal_detected_boundaries": {
+        "ascent_start": 17.375,
+        "bottom_reached": 17.3125,
+        "descent_start": 16.6875,
+        "standing_reached": 18.3125
+      },
+      "causal_durations_seconds": {
+        "descent": 0.625,
+        "bottom_hold": 0.0625,
+        "ascent": 0.9375,
+        "total": 1.625
+      },
+      "fully_bounded_cycle": true,
+      "status": "completed_with_past_only_refinement",
+      "top_pause_before_seconds": 0.0625,
+      "causal_top_pause_before_seconds": 0.375,
+      "refined_boundaries": {
+        "ascent_start": 17.25,
+        "bottom_reached": 17.25,
+        "descent_start": 16.375,
+        "standing_reached": 18.3125
+      },
+      "refined_durations_seconds": {
+        "descent": 0.875,
+        "bottom_hold": 0.0,
+        "ascent": 1.0625,
+        "total": 1.9375
+      },
+      "alignment_mean_squared_distance": 0.011195448374033008,
+      "source_frame_time_max": 18.3125,
+      "posture_reference_distance_summary": {
+        "median": 3.255396018747919,
+        "maximum": 6.467057721300495,
+        "status": "uncalibrated_difference_not_form_judgement"
+      },
+      "tempo_ratio_to_reviewed_reference": {
+        "descent": 0.7954545454545455,
+        "bottom_hold": 0.0,
+        "ascent": 0.965909090909091,
+        "total": 0.8423913043478262
+      }
+    },
+    {
+      "generated_at": 20.5625,
+      "causal_detected_boundaries": {
+        "ascent_start": 19.5625,
+        "bottom_reached": 19.4375,
+        "descent_start": 18.8125,
+        "standing_reached": 20.5625
+      },
+      "causal_durations_seconds": {
+        "descent": 0.625,
+        "bottom_hold": 0.125,
+        "ascent": 1.0,
+        "total": 1.75
+      },
+      "fully_bounded_cycle": true,
+      "status": "completed_with_past_only_refinement",
+      "top_pause_before_seconds": 0.375,
+      "causal_top_pause_before_seconds": 0.5,
+      "refined_boundaries": {
+        "ascent_start": 19.5,
+        "bottom_reached": 19.5,
+        "descent_start": 18.6875,
+        "standing_reached": 20.4375
+      },
+      "refined_durations_seconds": {
+        "descent": 0.8125,
+        "bottom_hold": 0.0,
+        "ascent": 0.9375,
+        "total": 1.75
+      },
+      "alignment_mean_squared_distance": 0.011193114056838937,
+      "source_frame_time_max": 20.5625,
+      "posture_reference_distance_summary": {
+        "median": 3.3788472135353413,
+        "maximum": 5.661360348010793,
+        "status": "uncalibrated_difference_not_form_judgement"
+      },
+      "tempo_ratio_to_reviewed_reference": {
+        "descent": 0.7386363636363638,
+        "bottom_hold": 0.0,
+        "ascent": 0.8522727272727274,
+        "total": 0.7608695652173914
+      }
+    },
+    {
+      "generated_at": 22.75,
+      "causal_detected_boundaries": {
+        "ascent_start": 21.8125,
+        "bottom_reached": 21.6875,
+        "descent_start": 21.0,
+        "standing_reached": 22.75
+      },
+      "causal_durations_seconds": {
+        "descent": 0.6875,
+        "bottom_hold": 0.125,
+        "ascent": 0.9375,
+        "total": 1.75
+      },
+      "fully_bounded_cycle": true,
+      "status": "completed_with_past_only_refinement",
+      "top_pause_before_seconds": 0.3125,
+      "causal_top_pause_before_seconds": 0.4375,
+      "refined_boundaries": {
+        "ascent_start": 21.6875,
+        "bottom_reached": 21.6875,
+        "descent_start": 20.75,
+        "standing_reached": 22.6875
+      },
+      "refined_durations_seconds": {
+        "descent": 0.9375,
+        "bottom_hold": 0.0,
+        "ascent": 1.0,
+        "total": 1.9375
+      },
+      "alignment_mean_squared_distance": 0.012864912256525994,
+      "source_frame_time_max": 22.75,
+      "posture_reference_distance_summary": {
+        "median": 3.12969405893468,
+        "maximum": 6.295542215141518,
+        "status": "uncalibrated_difference_not_form_judgement"
+      },
+      "tempo_ratio_to_reviewed_reference": {
+        "descent": 0.8522727272727274,
+        "bottom_hold": 0.0,
+        "ascent": 0.9090909090909092,
+        "total": 0.8423913043478262
+      }
+    }
+  ],
+  "partial_at_stream_end": null,
+  "limits": "Past-only post-rep summaries, not instantaneous phase truth or capture-to-audible latency. Posture distances/tempo ratios are uncalibrated research outputs, not correct/incorrect judgements. Marine is training source, w16 development; no held-out coaching accuracy."
+}

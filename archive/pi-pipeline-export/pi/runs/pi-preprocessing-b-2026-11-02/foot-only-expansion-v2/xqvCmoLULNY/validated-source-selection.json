@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "xqvCmoLULNY",
+      "source_family": "UCM1Nde-9eorUhq-teaWlgUA",
+      "split": "training_pool",
+      "source_sha256": "b09d574027ae5a1538d994c963822f7fe96910016e5314a900fc5dc0298450e2",
+      "segments": [
+        {
+          "id": "foot-xhit-wide-transition",
+          "start": 26.8,
+          "end": 28.3,
+          "text": "Start with your feet slightly wider than shoulder width apart.",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "foot-xhit-wide-transition",
+        "start": 26.8,
+        "end": 28.3,
+        "support": "Start with your feet slightly wider than shoulder width apart.",
+        "instruction_paraphrase": "Keep your feet slightly wider than shoulder-width.",
+        "phase": "requires_visual_review"
+      }
+    ]
+  },
+  "local_derivation": {
+    "raw_response_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/xqvCmoLULNY.response.json",
+    "raw_response_sha256": "f8c5a383744efbed452d6044cff594425e4c36e4f9a13a3f1bdc84c0721d691e",
+    "kind": "exact native support validated; multiple clauses combined or visibly geometric clause narrowed; English targets",
+    "new_teacher_requests": false
+  }
+}

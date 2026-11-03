@@ -1,0 +1,184 @@
+{
+  "unit_id": "seric-stance-translated",
+  "source_id": "aUpuffoGm_A",
+  "family": "UCNt_Rs-4zNCcr0Tag-Tk9ng",
+  "publisher": "Seric Andr\u00e9s",
+  "source_sha256": "540d74975057777447959e183d84dbbb9bda581694e71f3edd682119d561e85b",
+  "assigned_role": "training_pool",
+  "source_language": "es",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Place your feet wider than hip-width."
+  },
+  "supports": [
+    {
+      "segment_id": 0,
+      "source_context_segment_ids": [
+        "0"
+      ],
+      "source_quote": "colocar los pies a una distancia superior a la cadera",
+      "English_support": "place the feet at a distance wider than the hips",
+      "raw_teacher_cue": "Place feet wider than hip-width.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    0,
+    6.3
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/aUpuffoGm_A.response.json",
+  "raw_teacher_sha256": "61e5f6119b056348daf0a97bc4b80b4e209ddff0826fc784122c5cc2ab21cd7e",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/aUpuffoGm_A/raw-asr.json",
+  "raw_transcript_sha256": "41e87fcef3cf38198cb9e333c172cb432859ff53f0ad3d6450a3e54d19fa1dc8",
+  "original_instruction_windows": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 6.3,
+      "text": " Centadillas a 90 grados vamos a colocar los pies a una distancia superior a la cadera rodillas"
+    }
+  ],
+  "visual_recut": false,
+  "visual_recut_reason": null,
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/seric-stance-translated/frames/frame-01.jpg",
+        "sha256": "acc9cdaeccd84242417215162ecfc97151f4c9e08e0737471deccfe1da81c7df",
+        "section_pts_seconds": 0.0,
+        "source_pts_seconds": 0.0
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/seric-stance-translated/frames/frame-02.jpg",
+        "sha256": "dc93655dfa8dcd77aa6f42ba88bdbc68ee10518ac8b2d2ed7b8506841cbc8619",
+        "section_pts_seconds": 0.9,
+        "source_pts_seconds": 0.9
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/seric-stance-translated/frames/frame-03.jpg",
+        "sha256": "1ba76cb39913c73a45dabc704afa551e5a77d920f5ca9a7262440eb489f4b547",
+        "section_pts_seconds": 1.8,
+        "source_pts_seconds": 1.8
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/seric-stance-translated/frames/frame-04.jpg",
+        "sha256": "666b97a5f974c8a8a330bd900eefcd4552cf8bca0683f85c63b8489651646055",
+        "section_pts_seconds": 2.7,
+        "source_pts_seconds": 2.7
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/seric-stance-translated/frames/frame-05.jpg",
+        "sha256": "c13164ce3cb3e018b1494cd6615c87c45e5dc6223c50d7a66da96b84a217f976",
+        "section_pts_seconds": 3.567,
+        "source_pts_seconds": 3.567
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/seric-stance-translated/frames/frame-06.jpg",
+        "sha256": "a25607d41e23a7c0bf11e8863075a263a77abff132c8e39cb623cdece902d790",
+        "section_pts_seconds": 4.467,
+        "source_pts_seconds": 4.467
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/seric-stance-translated/frames/frame-07.jpg",
+        "sha256": "398f4211560e4745afbcf89d9688db352cac6d9ead16b3694e10cb2809c0b5e1",
+        "section_pts_seconds": 5.367,
+        "source_pts_seconds": 5.367
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/seric-stance-translated/frames/frame-08.jpg",
+        "sha256": "9275af6a67d1fc3dcb654e2293f42178ea3c389f9a73377defab45c986ae54f7",
+        "section_pts_seconds": 6.267,
+        "source_pts_seconds": 6.267
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "540d74975057777447959e183d84dbbb9bda581694e71f3edd682119d561e85b",
+      "start_us": 0,
+      "end_us": 7800000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "aUpuffoGm_A",
+    "source_sha256": "540d74975057777447959e183d84dbbb9bda581694e71f3edd682119d561e85b",
+    "source_url": "https://www.youtube.com/watch?v=aUpuffoGm_A",
+    "source_family": "Seric Andr\u00e9s",
+    "source_start": 0.0,
+    "source_end": 7.8,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/aUpuffoGm_A/cache/37f507ac0c5414bd6884ca5d85e5ca2f57e3d5a2bbad1c2b2110b0badb1152ee.mkv",
+    "section_sha256": "f7eddbe666cd58d025cfe2ed0225b2b58567cc5c1ad81bd308926b2dec98a31b",
+    "bytes": 2394410,
+    "duration_seconds": 7.8,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 234,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 0.0,
+      "max_frame_mapping_error_seconds": 0.0003330000000003608,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 0.0,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 2.459630194120109,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "cache_hit": true,
+    "selection_ids": [
+      "seric-stance-translated"
+    ],
+    "transcript_links": [
+      {
+        "id": 0,
+        "source_start": 0,
+        "source_end": 6.3,
+        "included_source_start": 0.0,
+        "included_source_end": 6.3,
+        "text": " Centadillas a 90 grados vamos a colocar los pies a una distancia superior a la cadera rodillas",
+        "section_audio_start": 0,
+        "section_audio_end": 6.3,
+        "section_video_start": 0,
+        "section_video_end": 6.3,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 1,
+        "source_start": 6.3,
+        "source_end": 13.16,
+        "included_source_start": 6.3,
+        "included_source_end": 7.8,
+        "text": " apuntando hacia el tercer dedo y procedemos a bajar cadera a 90 grados a nivel de la rodilla",
+        "section_audio_start": 6.3,
+        "section_audio_end": 7.8,
+        "section_video_start": 6.3,
+        "section_video_end": 7.8,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "seric-stance-translated",
+      "start": 0,
+      "end": 6.3,
+      "text": "Centadillas a 90 grados vamos a colocar los pies a una distancia superior a la cadera rodillas",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

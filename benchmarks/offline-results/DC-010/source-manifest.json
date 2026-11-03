@@ -1,0 +1,62 @@
+{
+  "dataset": "MM-Fit RGB workout videos v2",
+  "doi": "10.5281/zenodo.7672767",
+  "creators": [
+    "David Str\u00f6mb\u00e4ck",
+    "Sangxia Huang",
+    "Valentin Radu"
+  ],
+  "license": "cc-by-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_record_url": "https://zenodo.org/records/7672767",
+  "workout_id": "w16",
+  "person_group": "w16-source-recording; cross-session person mapping unaudited",
+  "source_interval_seconds": [
+    125,
+    149
+  ],
+  "dataset_label": {
+    "start_frame": 3772,
+    "end_frame": 4438,
+    "repetitions": 10,
+    "activity": "squats",
+    "clock_assumption": "30fps camera source; visual sequence consistent, exact annotation precision not established"
+  },
+  "download": {
+    "source_url": "https://zenodo.org/api/records/7672767/files/w16_rgb.mp4/content",
+    "source_bytes": 693408886,
+    "requested_start_seconds": 125.0,
+    "requested_duration_seconds": 24.0,
+    "upstream_payload_bytes": 9046790,
+    "max_upstream_payload_bytes": 30000000,
+    "output_bytes": 4514579,
+    "sha256": "4b89571359faeac9a76e677e2e307eb297eaed0ca5cd0c8d4c7ad3fe9ce17e77",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "16/1",
+          "nb_frames": "384"
+        }
+      ],
+      "format": {
+        "duration": "24.000000"
+      }
+    },
+    "wall_seconds": 34.39192033279687,
+    "proxy_errors": [],
+    "transform": "Accurate-seek trim, CFR16fps, max width960 preserving aspect, H264 CRF20, audio removed; no speed change",
+    "limits": "Upstream response payload budget, not TCP/TLS overhead. Source clock/frame-offset assumptions require visual verification."
+  },
+  "crop": {
+    "sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+    "bytes": 2203422,
+    "transform": "crop x280 y0 width400 height540; no resize; H264 CRF20; retains visible torso/hands/feet, head partly out of original camera frame"
+  },
+  "review_status": "not reviewed by Jose; title/activity label is not form truth",
+  "timing_status": "automatically inferred or proposed; no expert per-rep timestamps",
+  "visual_audit": "Exact frame-index contact supersedes low-rate FPS-filter sheet, which shifted representative frames. Begins upright; no claim first rep is censored from preliminary contact."
+}

@@ -1,0 +1,48 @@
+{
+  "source_id": "2t3Ab7a2ZM4",
+  "request_cache_key": "cf8dec2fc2689aad4936ec4f7f2650aa333082fee434adf6c7a2cf0f9d4a1f99",
+  "raw_response": {
+    "id": "chatcmpl-96d5a346350c0337",
+    "object": "chat.completion",
+    "created": 1793635920,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"2t3Ab7a2ZM4\",\n  \"records\": [\n    {\n      \"segment_id\": 8,\n      \"category\": \"stance_feet\",\n      \"support\": \"your feet should be short of length apart, so they should come out\",\n      \"cue_en\": \"Feet shoulder-width apart, toes pointing out\",\n      \"cue_es\": \"Pies a la anchura de los hombros, puntas hacia afuera\",\n      \"spoken_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 15,\n      \"category\": \"stance_feet\",\n      \"support\": \"feet, short of length apart, okay, out, not in\",\n      \"cue_en\": \"Feet shoulder-width apart, toes out not in\",\n      \"cue_es\": \"Pies a la anchura de los hombros, puntas hacia afuera no hacia adentro\",\n      \"spoken_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 17,\n      \"category\": \"trunk_back\",\n      \"support\": \"focus on sitting, don't focus on bending more so sitting, like you're sitting on a toilet\",\n      \"cue_en\": \"Focus on sitting back, like sitting on a toilet\",\n      \"cue_es\": \"Conc\u00e9ntrate en sentarte hacia atr\u00e1s, como si te sentaras en un inodoro\",\n      \"spoken_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 0,\n      \"reason\": \"Introduction, no specific form cue\"\n    },\n    {\n      \"segment_id\": 1,\n      \"reason\": \"General claim about knees, no form cue\"\n    },\n    {\n      \"segment_id\": 2,\n      \"reason\": \"General claim about knees, no form cue\"\n    },\n    {\n      \"segment_id\": 3,\n      \"reason\": \"General statement about form, no specific cue\"\n    },\n    {\n      \"segment_id\": 4,\n      \"reason\": \"General statement about improvement, no specific cue\"\n    },\n    {\n      \"segment_id\": 5,\n      \"reason\": \"Filler\"\n    },\n    {\n      \"segment_id\": 6,\n      \"reason\": \"Advice to video self, not a body part cue\"\n    },\n    {\n      \"segment_id\": 7,\n      \"reason\": \"General encouragement, no specific cue\"\n    },\n    {\n      \"segment_id\": 9,\n      \"reason\": \"Redundant with segment 8/15, visual demonstration reference\"\n    },\n    {\n      \"segment_id\": 10,\n      \"reason\": \"Describing common mistake, not a positive cue\"\n    },\n    {\n      \"segment_id\": 11,\n      \"reason\": \"Describing common mistake, not a positive cue\"\n    },\n    {\n      \"segment_id\": 12,\n      \"reason\": \"Personal anecdote about pain, not a cue\"\n    },\n    {\n      \"segment_id\": 13,\n      \"reason\": \"Personal anecdote about pain, not a cue\"\n    },\n    {\n      \"segment_id\": 14,\n      \"reason\": \"Personal anecdote about injury, not a cue\"\n    },\n    {\n      \"segment_id\": 16,\n      \"reason\": \"Redundant with segment 15\"\n    },\n    {\n      \"segment_id\": 18,\n      \"reason\": \"Redundant with segment 17\"\n    },\n    {\n      \"segment_id\": 19,\n      \"reason\": \"Demonstration/transition, 'hands out' is secondary and not primary category\"\n    },\n    {\n      \"segment_id\": 20,\n      \"reason\": \"Encouragement to try, no specific cue\"\n    },\n    {\n      \"segment_id\": 21,\n      \"reason\": \"Music\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 1254,
+      "total_tokens": 2266,
+      "completion_tokens": 1012,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 10.736542999744415,
+  "status": "raw_unvalidated_until_Pi_checks"
+}

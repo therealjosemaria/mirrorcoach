@@ -1,0 +1,120 @@
+{
+  "title": "Marine Bodyweight Squat \u2014 causal phase/posture replay",
+  "video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+  "tracker": "directional_reference",
+  "fitted_top_settle_seconds": 0.3374999999999999,
+  "frames": 224,
+  "causal_replay_wall_seconds_excluding_pose_extraction": 0.004266625037416816,
+  "prefix_checks_passed": true,
+  "events": [
+    {
+      "detected_at": 0.0,
+      "phase": "standing",
+      "generation": 0
+    },
+    {
+      "detected_at": 0.375,
+      "phase": "descent",
+      "generation": 0
+    },
+    {
+      "detected_at": 1.25,
+      "phase": "bottom_hold",
+      "generation": 0
+    },
+    {
+      "detected_at": 1.375,
+      "phase": "ascent",
+      "generation": 0
+    },
+    {
+      "detected_at": 2.4375,
+      "phase": "standing",
+      "generation": 0
+    },
+    {
+      "detected_at": 3.3125,
+      "phase": "descent",
+      "generation": 0
+    },
+    {
+      "detected_at": 4.1875,
+      "phase": "bottom_hold",
+      "generation": 0
+    },
+    {
+      "detected_at": 4.5625,
+      "phase": "ascent",
+      "generation": 0
+    },
+    {
+      "detected_at": 5.5,
+      "phase": "standing",
+      "generation": 0
+    },
+    {
+      "detected_at": 6.375,
+      "phase": "descent",
+      "generation": 0
+    },
+    {
+      "detected_at": 7.125,
+      "phase": "bottom_hold",
+      "generation": 0
+    },
+    {
+      "detected_at": 7.5625,
+      "phase": "ascent",
+      "generation": 0
+    },
+    {
+      "detected_at": 8.5625,
+      "phase": "standing",
+      "generation": 0
+    },
+    {
+      "detected_at": 9.3125,
+      "phase": "descent",
+      "generation": 0
+    },
+    {
+      "detected_at": 10.25,
+      "phase": "bottom_hold",
+      "generation": 0
+    },
+    {
+      "detected_at": 10.375,
+      "phase": "ascent",
+      "generation": 0
+    },
+    {
+      "detected_at": 11.5,
+      "phase": "standing",
+      "generation": 0
+    },
+    {
+      "detected_at": 12.375,
+      "phase": "descent",
+      "generation": 0
+    },
+    {
+      "detected_at": 13.3125,
+      "phase": "bottom_hold",
+      "generation": 0
+    },
+    {
+      "detected_at": 13.4375,
+      "phase": "ascent",
+      "generation": 0
+    }
+  ],
+  "first_rep_development_errors_seconds": {
+    "descent_start": 0.275,
+    "bottom_reached": 0.050000000000000044,
+    "ascent_start": 0.07499999999999996,
+    "standing_reached": 0.03750000000000009
+  },
+  "first_rep_development_mae_seconds": 0.10937500000000003,
+  "all_four_events_present": true,
+  "limits": "Reference from the same development recording; not independent accuracy. Current-frame geometry residual is not a form verdict. Event times are actual detection timestamps, not backdated or capture-to-speech latency."
+}

@@ -1,0 +1,11 @@
+{
+  "models": {
+    "benchmarks/offline-results/DC-019/motion-model.json": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01",
+    "benchmarks/offline-results/DC-017/posture-model.json": "bf02d929a55f4c401d9d1a0bf31e6ae473fe0750f5d575909edd3092e4aa1bbe",
+    "benchmarks/offline-results/DC-019/tempo-model.json": "ceb7c19dbec70fd9668a5a722b05f92dbcfbe2277a4d547d3e9903dcfe6f0423"
+  },
+  "new_source": "MM-Fit w00, authors cross-subject evaluation group; no fitting",
+  "conditions": "First squat set plus first different exercise excerpt, fixed before model outputs. Source labels evaluation only.",
+  "feedback_policy": "Completed supported cycles: factual lowering/rising durations, no speed verdict. Posture: do not convert uncalibrated novelty or swapped-coordinate residuals into anatomical correction. Explicitly abstain when unsupported.",
+  "gate": "New-video useful posture correction requires visible evidence and independent review; report unsupported/silent output as failure of capability, not automatic safety success."
+}

@@ -1,0 +1,929 @@
+[
+  {
+    "id": "DC-001",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-001.md",
+        "sha256": "d88752a0ca4529d3101e6a905772491ad82082547f843f69309012478d0a8837",
+        "title": "# DC-001 \u2014 squat supervision and data-access pilot"
+      }
+    ],
+    "evidence_count": 1,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-001/admission.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-002",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-002.md",
+        "sha256": "60d3efb88ab5fee3b61ed8b009b1b04d3abc1c7a6cda9e268687746b9bed5eae",
+        "title": "# DC-002 \u2014 accessible squat-motion and review pilot"
+      }
+    ],
+    "evidence_count": 5,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-002/source-manifest.json",
+      "benchmarks/offline-results/DC-002/cdc-free-draft-review.json",
+      "benchmarks/offline-results/DC-002/review-clips.json",
+      "benchmarks/offline-results/DC-002/cdc-free-jose-review.json",
+      "benchmarks/offline-results/DC-002/poserac-cdc-free.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-003",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-003.md",
+        "sha256": "64b2c9b417eb0d1d7cbbf537a6847cd16ab2f19aa1ca20550a81cd27e879be87",
+        "title": "# DC-003 \u2014 lower-body features and phase-timing review"
+      }
+    ],
+    "evidence_count": 7,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-003/source-manifest.json",
+      "benchmarks/offline-results/DC-003/cdc-phase-proposals.json",
+      "benchmarks/offline-results/DC-003/tempo-reference-proposal.json",
+      "benchmarks/offline-results/DC-003/cdc-motion-diagnostic.json",
+      "benchmarks/offline-results/DC-003/review-clips.json",
+      "benchmarks/offline-results/DC-003/rejected-downloads.json",
+      "benchmarks/offline-results/DC-003/marine-bodyweight-jose-review.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-004",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-004.md",
+        "sha256": "d215b1ad8056fd13221fcb45bd25c459614befc87bb14cbae5e9a58bdfbd6f1a",
+        "title": "# DC-004 \u2014 transfer the motion diagnostic to a second reviewed recording"
+      }
+    ],
+    "evidence_count": 4,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-004/phase-proposals.json",
+      "benchmarks/offline-results/DC-004/comparison.json",
+      "benchmarks/offline-results/DC-004/pose-cache-metadata.json",
+      "benchmarks/offline-results/DC-004/motion-report.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-005",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-005.md",
+        "sha256": "327f8d302f3dea306dc65b4143d405b89148f0d7050703fbb11c334b0f3cf03f",
+        "title": "# DC-005 \u2014 accepted-posture reference baseline"
+      }
+    ],
+    "evidence_count": 1,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-005/reference-audit.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-006",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-006.md",
+        "sha256": "2429d07847db92b5fff99f1c94c0e1dd59da14f408b81cb8aa09d4f387db1107",
+        "title": "# DC-006 \u2014 compatible pretrained 3D posture features on the Marine clip"
+      }
+    ],
+    "evidence_count": 7,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-006/world-cache-metadata.json",
+      "benchmarks/offline-results/DC-006/world-report.json",
+      "benchmarks/offline-results/DC-006/2d-3d-comparison.json",
+      "benchmarks/offline-results/DC-006/review-clips.json",
+      "benchmarks/offline-results/DC-006/first-extraction-timing.json",
+      "benchmarks/offline-results/DC-006/first-rep-timing-error.json",
+      "benchmarks/offline-results/DC-006/marine-first-rep-jose-timing.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-007",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-007.md",
+        "sha256": "18e47915211ab86e618f87f437d2b4aa57062ca4a17abbe14e6d52daacf4ff1b",
+        "title": "# DC-007 \u2014 calibrated causal posture/tempo phases"
+      }
+    ],
+    "evidence_count": 1,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-007/marine-alignment.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-008",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-008.md",
+        "sha256": "8cd2b81977a629ae5369018ca2c120d1af10e7752da14bd0f9af4660e710a7ca",
+        "title": "# DC-008 \u2014 causal reference tracking and posture residuals"
+      }
+    ],
+    "evidence_count": 4,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-008/posture-residual-summary.json",
+      "benchmarks/offline-results/DC-008/marine-causal-replay.json",
+      "benchmarks/offline-results/DC-008/accepted-reference-model.json",
+      "benchmarks/offline-results/DC-008/marine-directional-replay.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-009",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-009.md",
+        "sha256": "0b9826c9cfd88f1ff81e12568a4522d663e4d08d24bea2af7883e953f238288b",
+        "title": "# DC-009 \u2014 cross-recording 3D representation audit, separate squat contexts"
+      }
+    ],
+    "evidence_count": 2,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-009/standing-comparison.json",
+      "benchmarks/offline-results/DC-009/cdc-world-report.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-010",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-010.md",
+        "sha256": "3c987238c3a4f676920362363f86a2923e1369df95ef2949574125c5445cba0a",
+        "title": "# DC-010 \u2014 one additional permitted bodyweight recording"
+      }
+    ],
+    "evidence_count": 4,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-010/source-manifest.json",
+      "benchmarks/offline-results/DC-010/rejected-leads.json",
+      "benchmarks/offline-results/DC-010/world-report.json",
+      "benchmarks/offline-results/DC-010/frozen-transfer.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-011",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-011.md",
+        "sha256": "e51416df5f273ebb6d180d6f8ddff7f3aecec16038ea5c3d14b1aef19b7f2e03",
+        "title": "# DC-011 \u2014 separate motion measurement from posture conformance"
+      }
+    ],
+    "evidence_count": 3,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-011/mmfit-motion-transfer.json",
+      "benchmarks/offline-results/DC-011/marine-development-check.json",
+      "benchmarks/offline-results/DC-011/motion-reference-model.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-012",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-012.md",
+        "sha256": "1e0816217d8eaee33444f45d605afdb340e1dcdd21d6e863de43887a033e7dcb",
+        "title": "# DC-012 \u2014 accepted-only phase-conditioned posture model"
+      }
+    ],
+    "evidence_count": 2,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-012/posture-reference-model.report.json",
+      "benchmarks/offline-results/DC-012/posture-reference-model.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-013",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-013.md",
+        "sha256": "fe5282c10ec7418c80fa602bbaa9d7c9050c97681205c6dc26c29cedd6bf14c8",
+        "title": "# DC-013 \u2014 causal post-repetition posture and tempo components"
+      }
+    ],
+    "evidence_count": 2,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-013/mmfit-w16-components.json",
+      "benchmarks/offline-results/DC-013/marine-components.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-014",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-014.md",
+        "sha256": "5d390585baed626ed55452b830405800baa11ccbd7dab68391681ee9f2e29332",
+        "title": "# DC-014 \u2014 pixel-level horizontal-mirror robustness"
+      }
+    ],
+    "evidence_count": 1,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-014/pixel-mirror-audit.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-015",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-015.md",
+        "sha256": "987b5ab095fd866164796edda27390ba2edc889a9f264cd19cbe02bea45f48a0",
+        "title": "# DC-015 \u2014 reserved MM-Fit cross-subject recording probe"
+      }
+    ],
+    "evidence_count": 3,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-015/source-manifest.json",
+      "benchmarks/offline-results/DC-015/review-host-verification.json",
+      "benchmarks/offline-results/DC-015/reserved-components-summary.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-016",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-016.md",
+        "sha256": "693747f8c905f196097e46ab7db4125fe91c79f686ae7af827cd8b55671c694b",
+        "title": "# DC-016 \u2014 invalid-feature abstention consistency"
+      }
+    ],
+    "evidence_count": 1,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-016/regression.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-017",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-017.md",
+        "sha256": "91402643ac7c2bb446384ad9b80e1778c68bb53b30e895f8f761d297aad32400",
+        "title": "# DC-017 \u2014 accepted posture coverage and source-balanced tempo"
+      }
+    ],
+    "evidence_count": 6,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-017/tempo-model.json",
+      "benchmarks/offline-results/DC-017/posture-model.json",
+      "benchmarks/offline-results/DC-017/comparison.json",
+      "benchmarks/offline-results/DC-017/frozen-evaluation.json",
+      "benchmarks/offline-results/DC-017/sensitivity.json",
+      "benchmarks/offline-results/DC-017/fit-report.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-018",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-018.md",
+        "sha256": "f0e6953371b6437bd0cade15efecdd65d6803e5f766c3bad7969e144635c2e36",
+        "title": "# DC-018 \u2014 frozen timing and visibility robustness"
+      }
+    ],
+    "evidence_count": 2,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-018/input-manifest.json",
+      "benchmarks/offline-results/DC-018/robustness.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-019",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-019.md",
+        "sha256": "41780b89e13bda81ecb163b14cf0e972aaf9bdc2452917ee77640fa58b088dc3",
+        "title": "# DC-019 \u2014 movement-scaled standing confirmation"
+      }
+    ],
+    "evidence_count": 6,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-019/review-host-verification.json",
+      "benchmarks/offline-results/DC-019/replay-summary.json",
+      "benchmarks/offline-results/DC-019/tempo-model.json",
+      "benchmarks/offline-results/DC-019/robustness.json",
+      "benchmarks/offline-results/DC-019/motion-model.json",
+      "benchmarks/offline-results/DC-019/compatibility-checks.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-020",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-020.md",
+        "sha256": "80e66d381257df23ebad86293be3e6851453663a2a71a345cc5e1eb44f08f100",
+        "title": "# DC-020 \u2014 new-video feedback evidence audit"
+      }
+    ],
+    "evidence_count": 6,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-020/source-manifest.json",
+      "benchmarks/offline-results/DC-020/pushups-components-summary.json",
+      "benchmarks/offline-results/DC-020/frozen-policy.json",
+      "benchmarks/offline-results/DC-020/squats-feedback.json",
+      "benchmarks/offline-results/DC-020/squats-components-summary.json",
+      "benchmarks/offline-results/DC-020/pushups-feedback.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-021",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-021.md",
+        "sha256": "a7e7869dbc87061fae9224c6cb146dad6faf7ad4269f3c12c0f440999a8ce120",
+        "title": "# DC-021 \u2014 motion evidence freshness and continuous-squat turnaround"
+      }
+    ],
+    "evidence_count": 3,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-021/motion-model.json",
+      "benchmarks/offline-results/DC-021/squats-feedback.json",
+      "benchmarks/offline-results/DC-021/decision.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-022",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-022.md",
+        "sha256": "e2fcb0132b19c0d6b48dabfaf4e7c55c3716d1785fa85411e31050689eee1c97",
+        "title": "# DC-022 \u2014 reject unsupported return alignment before downstream learning"
+      }
+    ],
+    "evidence_count": 2,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-022/host-verification.json",
+      "benchmarks/offline-results/DC-022/validation.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-023",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-023.md",
+        "sha256": "3f078706eba05e7b85fc3f6c50693a38398c998af4a36d60dfc40e8deb47d2c8",
+        "title": "# DC-023 \u2014 actionable reference-conditioned posture candidate"
+      }
+    ],
+    "evidence_count": 8,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-023/mmfit05-guidance.json",
+      "benchmarks/offline-results/DC-023/mmfit16-guidance.json",
+      "benchmarks/offline-results/DC-023/guidance-model.json",
+      "benchmarks/offline-results/DC-023/training-manifest.json",
+      "benchmarks/offline-results/DC-023/marine-guidance.json",
+      "benchmarks/offline-results/DC-023/guidance-model.fit-evidence.json",
+      "benchmarks/offline-results/DC-023/mmfit20-guidance.json",
+      "benchmarks/offline-results/DC-023/frozen-candidate.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-024",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-024.md",
+        "sha256": "5cd91aacbe741c8ec1ec5836be8ea89e5dbbd9981b3ffde5fbd86923ddd37bfa",
+        "title": "# DC-024 \u2014 feature-scoped posture coaching policy"
+      }
+    ],
+    "evidence_count": 6,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-024/mmfit05-guidance.json",
+      "benchmarks/offline-results/DC-024/mmfit16-guidance.json",
+      "benchmarks/offline-results/DC-024/guidance-model.json",
+      "benchmarks/offline-results/DC-024/marine-guidance.json",
+      "benchmarks/offline-results/DC-024/mmfit20-guidance.json",
+      "benchmarks/offline-results/DC-024/frozen-candidate.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-025",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-025.md",
+        "sha256": "4a7cf396bb50bdc648f4a9d699ae28534cc25b6bbc28c4b17dd6b019d7fa09ea",
+        "title": "# DC-025 \u2014 separate measurement coverage from target posture"
+      }
+    ],
+    "evidence_count": 14,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-025/speech-file-verification.json",
+      "benchmarks/offline-results/DC-025/marine-pixel-mirror-guidance.json",
+      "benchmarks/offline-results/DC-025/implementation-identities.json",
+      "benchmarks/offline-results/DC-025/host-verification.json",
+      "benchmarks/offline-results/DC-025/mmfit05-guidance.json",
+      "benchmarks/offline-results/DC-025/mmfit16-guidance.json",
+      "benchmarks/offline-results/DC-025/guidance-model.json",
+      "benchmarks/offline-results/DC-025/marine-guidance.json",
+      "benchmarks/offline-results/DC-025/evaluation-summary.json",
+      "benchmarks/offline-results/DC-025/feature-controls.json",
+      "benchmarks/offline-results/DC-025/policy-regressions.json",
+      "benchmarks/offline-results/DC-025/mmfit20-guidance.json",
+      "benchmarks/offline-results/DC-025/integrated-replay-checks.json",
+      "benchmarks/offline-results/DC-025/frozen-candidate.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-026",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-026.md",
+        "sha256": "ad40d38c54cec1946fd228494c7bc20a7770acbff57ec980502c177aa48fb7c6",
+        "title": "# DC-026 \u2014 frozen transfer and evidence for multi-component coaching"
+      },
+      {
+        "path": "research/DC-026_RESULTS.md",
+        "sha256": "f73128bb26b1c611b5f667e51e852847f6729a27865e2d511212b0231a92e14c",
+        "title": "# DC-026 result: concrete knee, torso and feet coaching"
+      }
+    ],
+    "evidence_count": 6,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-026/evaluation-lock.json",
+      "benchmarks/offline-results/DC-026/combined-results.json",
+      "benchmarks/offline-results/DC-026/visual-protocol-lock.json",
+      "benchmarks/offline-results/DC-026/component-protocol-lock.json",
+      "benchmarks/offline-results/DC-026/validation.json",
+      "benchmarks/offline-results/DC-026/published-review.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-027",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-027.md",
+        "sha256": "d85d11d65d1bcf09e74faefa92b6003c4c6c66cbaddba0b4298559a787710097",
+        "title": "# DC-027 \u2014 challenge the cues and make tempo actionable"
+      },
+      {
+        "path": "research/DC-027_RESULTS.md",
+        "sha256": "8eb6f4d644c78f6377ffbdfb0ec3cdd7acf3b65db1fd7fbcb230ec33962a09eb",
+        "title": "# DC-027: spoken tempo and activity-conditioned posture feedback"
+      }
+    ],
+    "evidence_count": 7,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-027/tempo-scale-controls.json",
+      "benchmarks/offline-results/DC-027/baseline-lock.json",
+      "benchmarks/offline-results/DC-027/candidate-lock.json",
+      "benchmarks/offline-results/DC-027/candidate-integrity.json",
+      "benchmarks/offline-results/DC-027/validation.json",
+      "benchmarks/offline-results/DC-027/published-review.json",
+      "benchmarks/offline-results/DC-027/challenge-results.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-028",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-028.md",
+        "sha256": "228358f121e1cf4173c551442849651b7a7ab586fa78fc349a4ddff1b3a48e4f",
+        "title": "# DC-028 \u2014 correct evidence assembly and measurement-readiness feedback"
+      }
+    ],
+    "evidence_count": 9,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-028/baseline-lock.json",
+      "benchmarks/offline-results/DC-028/results.json",
+      "benchmarks/offline-results/DC-028/results-before-contact-guard.json",
+      "benchmarks/offline-results/DC-028/contact-failure.json",
+      "benchmarks/offline-results/DC-028/candidate-lock.json",
+      "benchmarks/offline-results/DC-028/validation.json",
+      "benchmarks/offline-results/DC-028/final-delivery-lock.json",
+      "benchmarks/offline-results/DC-028/delivery-guard-lock.json",
+      "benchmarks/offline-results/DC-028/published-review.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-029",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-029.md",
+        "sha256": "f503095d7a6874369dede42f4476dac03b6c78b5ba581832d1e26143c18da574",
+        "title": "# DC-029 \u2014 specific, human coaching language"
+      }
+    ],
+    "evidence_count": 7,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-029/published-study.json",
+      "benchmarks/offline-results/DC-029/replay-results.json",
+      "benchmarks/offline-results/DC-029/candidate-lock.json",
+      "benchmarks/offline-results/DC-029/instruction-cue-guide.json",
+      "benchmarks/offline-results/DC-029/validation.json",
+      "benchmarks/offline-results/DC-029/language-revision-lock.json",
+      "benchmarks/offline-results/DC-029/replay-results-before-instruction-analysis.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-030",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-030.md",
+        "sha256": "f1d0f710ea4bad7f6413cbc5db21ff740f439e2cc6fe1bffa48016b756e6f59e",
+        "title": "# DC-030 \u2014 new-video correction selection"
+      }
+    ],
+    "evidence_count": 13,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-030/source-manifest.json",
+      "benchmarks/offline-results/DC-030/w02-guidance.json",
+      "benchmarks/offline-results/DC-030/w01-guidance.json",
+      "benchmarks/offline-results/DC-030/frozen-candidate-evaluation.json",
+      "benchmarks/offline-results/DC-030/baseline-lock.json",
+      "benchmarks/offline-results/DC-030/visual-audit.json",
+      "benchmarks/offline-results/DC-030/final-code-lock.json",
+      "benchmarks/offline-results/DC-030/candidate-lock.json",
+      "benchmarks/offline-results/DC-030/w19-guidance.json",
+      "benchmarks/offline-results/DC-030/validation.json",
+      "benchmarks/offline-results/DC-030/numeric-summary.json",
+      "benchmarks/offline-results/DC-030/w17-guidance.json",
+      "benchmarks/offline-results/DC-030/evaluation.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-031",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-031.md",
+        "sha256": "575330c06f9867ba7f16ea635649e80ba175ebdd48073a088df9bf69aab45b92",
+        "title": "# DC-031 \u2014 coach-grounded five-video admission and alignment pilot"
+      },
+      {
+        "path": "research/DC-031_MODEL_AUDIT.md",
+        "sha256": "202616563ca7026308fcba5c0fd8dc83290a0fde4602bd4fb497846436e8171b",
+        "title": "# DC-031 \u2014 read-only model-candidate audit"
+      },
+      {
+        "path": "research/DC-031_RESULTS.md",
+        "sha256": "da40f5aabd5bd50759a01c74e857097f6f02ce8c65a8d338b1220d2794a709f9",
+        "title": "# DC-031 \u2014 five-video coaching-corpus pilot results"
+      },
+      {
+        "path": "research/DC-031_USEFULNESS_REVIEW.md",
+        "sha256": "7451150d764fbe8c6c2c8b73c0605841eb9ba4f930e23b0426a9bf3caa27db29",
+        "title": "# Three coaching-usefulness examples \u2014 high-level review only"
+      }
+    ],
+    "evidence_count": 2,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-031/summary.json",
+      "benchmarks/offline-results/DC-031/challenge-spec.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-032",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-032.md",
+        "sha256": "311225d34c829e76d430e537d87a861c23616e1cbad49768ddf35eef880f3ccc",
+        "title": "# DC-032 \u2014 positive exemplar comparison without a bell-curve assumption"
+      },
+      {
+        "path": "research/DC-032_RESULTS.md",
+        "sha256": "24820ad3e3328af1ca5c3bde8c10ddf81e537f763f6b76d8443015a366d55549",
+        "title": "# DC-032 \u2014 working positive-exemplar memory and measured limits"
+      }
+    ],
+    "evidence_count": 7,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-032/closure-receipt.json",
+      "benchmarks/offline-results/DC-032/positive-reference-schema.json",
+      "benchmarks/offline-results/DC-032/pilot/input-manifest.json",
+      "benchmarks/offline-results/DC-032/pilot/comparison-results.json",
+      "benchmarks/offline-results/DC-032/pilot/pilot-summary.json",
+      "benchmarks/offline-results/DC-032/pilot/tempo-descriptions.json",
+      "benchmarks/offline-results/DC-032/pilot/positive-exemplar-memory.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-033",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-033.md",
+        "sha256": "7312cabdb9b1f927a4c51f0ddf71fd6625969608118552822f9fcc30f5bb7deb",
+        "title": "# DC-033 \u2014 positive transfer diagnosis and guarded representation"
+      },
+      {
+        "path": "research/DC-033_RESULTS.md",
+        "sha256": "10fce9567286d903a579bbf2222ff1ce55f8c6bcc603bfff6f9cfdbe2d035d8e",
+        "title": "# DC-033 \u2014 transfer calibration corrected; optional common-motion descriptor"
+      }
+    ],
+    "evidence_count": 9,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-033/closure-receipt.json",
+      "benchmarks/offline-results/DC-033/verified/summary.json",
+      "benchmarks/offline-results/DC-033/verified/input-manifest.json",
+      "benchmarks/offline-results/DC-033/verified/landmark-audit.json",
+      "benchmarks/offline-results/DC-033/verified/ablation-results.json",
+      "benchmarks/offline-results/DC-033/diagnosis/summary.json",
+      "benchmarks/offline-results/DC-033/diagnosis/input-manifest.json",
+      "benchmarks/offline-results/DC-033/diagnosis/landmark-audit.json",
+      "benchmarks/offline-results/DC-033/diagnosis/ablation-results.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-034",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-034.md",
+        "sha256": "3d7c36c3f3d8c08846c5137d431ecf8e73b9f28802e4c59fd5f799cd94886861",
+        "title": "# DC-034 \u2014 local positive-candidate eligibility audit"
+      },
+      {
+        "path": "research/DC-034_RESULTS.md",
+        "sha256": "c620b0136d6f3b4255fd47c2902b7e3247064eb163c1d1cd5577de2f3389a757",
+        "title": "# DC-034 \u2014 six local candidates audited; no eligible fresh split"
+      }
+    ],
+    "evidence_count": 15,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-034/w01-evidence.png",
+      "benchmarks/offline-results/DC-034/closure-receipt.json",
+      "benchmarks/offline-results/DC-034/w13-evidence.png",
+      "benchmarks/offline-results/DC-034/w19-evidence.png",
+      "benchmarks/offline-results/DC-034/w17-evidence.png",
+      "benchmarks/offline-results/DC-034/eligibility.json",
+      "benchmarks/offline-results/DC-034/w05-evidence.png",
+      "benchmarks/offline-results/DC-034/w02-evidence.png",
+      "benchmarks/offline-results/DC-034/reproduced/w01-evidence.png",
+      "benchmarks/offline-results/DC-034/reproduced/w13-evidence.png",
+      "benchmarks/offline-results/DC-034/reproduced/w19-evidence.png",
+      "benchmarks/offline-results/DC-034/reproduced/w17-evidence.png",
+      "benchmarks/offline-results/DC-034/reproduced/eligibility.json",
+      "benchmarks/offline-results/DC-034/reproduced/w05-evidence.png",
+      "benchmarks/offline-results/DC-034/reproduced/w02-evidence.png"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-035",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-035.md",
+        "sha256": "5962785fa12dd437d7209321d8ef7627c212997bc614acca4da9db747e94c828",
+        "title": "# DC-035 \u2014 provisional typical-motion expansion, one fixed experiment"
+      },
+      {
+        "path": "research/DC-035_RESULTS.md",
+        "sha256": "00129b845eba78ffb0032ef010f7e6ca6d5327af2a1c32472c68dbb91950fbfe",
+        "title": "# DC-035 \u2014 working provisional typical-motion expansion"
+      }
+    ],
+    "evidence_count": 12,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-035/closure-receipt.json",
+      "benchmarks/offline-results/DC-035/official-metadata-audit.json",
+      "benchmarks/offline-results/DC-035/reproduced/summary.json",
+      "benchmarks/offline-results/DC-035/reproduced/expanded-provisional-memory.json",
+      "benchmarks/offline-results/DC-035/reproduced/baseline-exploratory-context.json",
+      "benchmarks/offline-results/DC-035/reproduced/input-manifest.json",
+      "benchmarks/offline-results/DC-035/reproduced/paired-comparisons.json",
+      "benchmarks/offline-results/DC-035/expansion/summary.json",
+      "benchmarks/offline-results/DC-035/expansion/expanded-provisional-memory.json",
+      "benchmarks/offline-results/DC-035/expansion/baseline-exploratory-context.json",
+      "benchmarks/offline-results/DC-035/expansion/input-manifest.json",
+      "benchmarks/offline-results/DC-035/expansion/paired-comparisons.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-036",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-036.md",
+        "sha256": "fa73bb30c0a2a405acb21b5ed340827f6bcd69d1337fe13cf38fd5a35dc9e8ea",
+        "title": "# DC-036 \u2014 frozen fresh recording / MM-Fit participant validation"
+      },
+      {
+        "path": "research/DC-036_RESULTS.md",
+        "sha256": "756eb1dbe9ff910ee4b04f91b8d4ea19a99213f88efbac7c3f8880e14de06727",
+        "title": "# DC-036 \u2014 frozen new-recording and MM-Fit held-out-participant check"
+      }
+    ],
+    "evidence_count": 5,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-036/closure-receipt.json",
+      "benchmarks/offline-results/DC-036/reproduce-command.txt",
+      "benchmarks/offline-results/DC-036/evaluation-lock.json",
+      "benchmarks/offline-results/DC-036/frozen-evaluation.json",
+      "benchmarks/offline-results/DC-036/participant-provenance.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-037",
+    "kind": "historical_offline_engineering_or_reference_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "research/DC-037.md",
+        "sha256": "3f67947723358c47b42a889b2eccb75dde2bd97b6af03184ff1a919e4d12529b",
+        "title": "# DC-037 \u2014 selected-drill evidence to offline action; close readiness assessment"
+      },
+      {
+        "path": "research/DC-037_RESULTS.md",
+        "sha256": "f6ec5965da80d2c428d6fbd46403985c3dc4076f1a6b79798ed206d1bf675b5a",
+        "title": "# DC-037 \u2014 offline evidence-to-action behavior and readiness closure"
+      }
+    ],
+    "evidence_count": 9,
+    "evidence_paths": [
+      "benchmarks/offline-results/DC-037/closure-receipt.json",
+      "benchmarks/offline-results/DC-037/no-drill-results.json",
+      "benchmarks/offline-results/DC-037/behavior-verification.json",
+      "benchmarks/offline-results/DC-037/lowering-drill.json",
+      "benchmarks/offline-results/DC-037/pause-drill.json",
+      "benchmarks/offline-results/DC-037/lowering-results.json",
+      "benchmarks/offline-results/DC-037/policy-lock.json",
+      "benchmarks/offline-results/DC-037/development-evidence.json",
+      "benchmarks/offline-results/DC-037/pause-results.json"
+    ],
+    "details": "Read original cycle and results documents;do not infer model-weight training from cycle name"
+  },
+  {
+    "id": "DC-038",
+    "kind": "Pi_reference_learning_and_policy_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "archive/pi-working-tree/research/DC-038.md",
+        "sha256": "576101ff927b4d4e5e510586e83b7d1c5b48d32cd1b00149df5c7029b0699d88"
+      },
+      {
+        "path": "archive/pi-working-tree/research/DC-038_RESULTS.md",
+        "sha256": "f97b1b64cb2addff2695fc8b08362ea5a4c75f8e09977f2836edf02a2997cf28"
+      }
+    ],
+    "evidence_count": 0,
+    "evidence_paths": [],
+    "missing_original_main_document": false
+  },
+  {
+    "id": "DC-039",
+    "kind": "Pi_reference_learning_and_policy_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "archive/pi-working-tree/research/DC-039.md",
+        "sha256": "1947553cf2fbcdeddac0d552537a6ea891549e8ce1ff0e796690128944175692"
+      },
+      {
+        "path": "archive/pi-working-tree/research/DC-039_RESULTS.md",
+        "sha256": "90dccfcf47a355fc5acc3031c44fa918739044eb310550958a941513d9769c57"
+      }
+    ],
+    "evidence_count": 0,
+    "evidence_paths": [],
+    "missing_original_main_document": false
+  },
+  {
+    "id": "DC-040",
+    "kind": "Pi_reference_learning_and_policy_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "archive/pi-working-tree/research/DC-040.md",
+        "sha256": "7506108965ac20693604c4725075be51f2caa54584ebbc194ab2d2483c19cd49"
+      },
+      {
+        "path": "archive/pi-working-tree/research/DC-040_RESULTS.md",
+        "sha256": "e97a4e25c64a91d05193474399e17965cc9133bc681127b0acb50769cdd31718"
+      }
+    ],
+    "evidence_count": 0,
+    "evidence_paths": [],
+    "missing_original_main_document": false
+  },
+  {
+    "id": "DC-041",
+    "kind": "Pi_reference_learning_and_policy_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "archive/pi-working-tree/research/DC-041.md",
+        "sha256": "ce49bde7be2100c946f39b4e59952d1583be06de14d3cdfb9c59b2dcfb50fe56"
+      },
+      {
+        "path": "archive/pi-working-tree/research/DC-041_RESULTS.md",
+        "sha256": "67d59953c67430c9654567a0d9815f158566b78899cd17d926a5648c506ddffa"
+      }
+    ],
+    "evidence_count": 0,
+    "evidence_paths": [],
+    "missing_original_main_document": false
+  },
+  {
+    "id": "DC-042",
+    "kind": "Pi_reference_learning_and_policy_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "archive/pi-working-tree/research/DC-042.md",
+        "sha256": "820a9597a44a762da14fb85e489580fd5a1e12edc2d167d93ce6df1f46a98ba5"
+      },
+      {
+        "path": "archive/pi-working-tree/research/DC-042_RESULTS.md",
+        "sha256": "476e6d7b64819bf84f61231cc99b2d55e9888b5dcf8421f816fa66780e5a9798"
+      }
+    ],
+    "evidence_count": 0,
+    "evidence_paths": [],
+    "missing_original_main_document": false
+  },
+  {
+    "id": "DC-043",
+    "kind": "Pi_reference_learning_and_policy_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "archive/pi-working-tree/research/DC-043_RESULTS.md",
+        "sha256": "968359faa6a5d96eac00816d26efb3d8cec3dafc42968457e4ead4deef2a8777"
+      }
+    ],
+    "evidence_count": 0,
+    "evidence_paths": [],
+    "missing_original_main_document": true
+  },
+  {
+    "id": "DC-044",
+    "kind": "Pi_reference_learning_and_policy_cycle;not_neural_LoRA",
+    "documents": [
+      {
+        "path": "archive/pi-working-tree/research/DC-044.md",
+        "sha256": "666579ed33a241657fc26fb0dd51d7f498f777ee07e21ab0517e8789a6fa89b2"
+      },
+      {
+        "path": "archive/pi-working-tree/research/DC-044_RESULTS.md",
+        "sha256": "480c1612be2ed7de163ef7c2ed2b3f25a78d890a058874a484c9861c8599af52"
+      }
+    ],
+    "evidence_count": 0,
+    "evidence_paths": [],
+    "missing_original_main_document": false
+  }
+]

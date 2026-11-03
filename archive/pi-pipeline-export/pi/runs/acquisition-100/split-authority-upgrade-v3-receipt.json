@@ -1,0 +1,28 @@
+{
+  "previous_policy_hash": "32f60c1ecbde3c66cbfceb1ff0f313aa5065d8d6d64278c10f9df533c265f6c3",
+  "new_authoritative_split": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v3.json",
+  "verified_sha256": "d6419ffaa9a0b134862a47d9c728534731a8fc1be87c0839acb7955b2104004a",
+  "frozen_roles": {
+    "training_pool": {
+      "recordings": 50,
+      "families": 47
+    },
+    "development_diagnostic": {
+      "recordings": 6,
+      "families": 6
+    },
+    "validation": {
+      "recordings": 8,
+      "families": 8
+    },
+    "final_test": {
+      "recordings": 13,
+      "families": 13
+    }
+  },
+  "nontraining_sources_blocked": 27,
+  "sealed_final_sources_blocked": 13,
+  "old_split_v1_untouched": true,
+  "student_or_teacher_calls": 0,
+  "no_media_or_frozen_training_data_changes": true
+}

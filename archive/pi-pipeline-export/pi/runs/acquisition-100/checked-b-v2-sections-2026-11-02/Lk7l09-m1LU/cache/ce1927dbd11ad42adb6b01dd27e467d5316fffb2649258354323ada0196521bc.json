@@ -1,0 +1,48 @@
+{
+  "identity": {
+    "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+    "start_us": 28566667,
+    "end_us": 43466667,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop": {
+      "x": 244,
+      "y": 44,
+      "width": 152,
+      "height": 272
+    }
+  },
+  "source_id": "Lk7l09-m1LU",
+  "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+  "source_url": "https://www.youtube.com/watch?v=Lk7l09-m1LU",
+  "source_family": "Canberra Physio & Pilates Postnatal",
+  "source_start": 28.566667,
+  "source_end": 43.466667,
+  "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/Lk7l09-m1LU/cache/ce1927dbd11ad42adb6b01dd27e467d5316fffb2649258354323ada0196521bc.mkv",
+  "section_sha256": "03a9980eb28f3b0aca06aba15741ccab04a69330865118d85161e9cddac557d5",
+  "bytes": 1763112,
+  "duration_seconds": 14.9,
+  "decode_ok": true,
+  "audio_ok": true,
+  "video_frames": 447,
+  "source_time_mapping": {
+    "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+    "video_offset_seconds": 28.566667,
+    "max_frame_mapping_error_seconds": 0.0003340000000022769,
+    "source_container_start_time_seconds": 0.0,
+    "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+    "audio_offset_seconds": 28.566689342403627,
+    "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+    "audio_encoder": "flac_no_AAC_priming",
+    "container": "matroska",
+    "asr_phase_uncertainty_preserved": true
+  },
+  "encoding_seconds": 1.2931492235511541,
+  "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+  "frame_crop_from_original": {
+    "x": 244,
+    "y": 44,
+    "width": 152,
+    "height": 272
+  },
+  "cache_hit": false
+}

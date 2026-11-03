@@ -1,0 +1,184 @@
+{
+  "unit_id": "wodstar-knee-tracking",
+  "source_id": "3gqTBy0KlxM",
+  "family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+  "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+  "assigned_role": "training_pool",
+  "language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-01.jpg",
+        "sha256": "74b46523e5646bae9934649f2a41f8698a889a70d7f6db67fee00200150e7bcb",
+        "section_pts_seconds": 1.502,
+        "source_pts_seconds": 13.0135
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-02.jpg",
+        "sha256": "ae1ab1425ee865a5a00c5a5b8a006d09ce7087027855e4a0846d83ad236c65b0",
+        "section_pts_seconds": 1.919,
+        "source_pts_seconds": 13.4305
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-03.jpg",
+        "sha256": "ab767303d118102d14f429d8db39d63cf9f03a67d92247bf3346f00ded5f9ecd",
+        "section_pts_seconds": 2.336,
+        "source_pts_seconds": 13.8475
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-04.jpg",
+        "sha256": "ab5139c0e4473e42ba589c39ee3af39ce705d1362977fe618d1801e367202763",
+        "section_pts_seconds": 2.753,
+        "source_pts_seconds": 14.2645
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-05.jpg",
+        "sha256": "00810a7ff4d51746e26620ba4c94feab1269ddd644c32bb003ba0f17f651c975",
+        "section_pts_seconds": 3.212,
+        "source_pts_seconds": 14.7235
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-06.jpg",
+        "sha256": "b9333691b786e7630fafd31aa3f3a84eca4118d8b72ada7a6a1e7caa12386346",
+        "section_pts_seconds": 3.629,
+        "source_pts_seconds": 15.1405
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-07.jpg",
+        "sha256": "3843afb7cbd0d740753e07be155e429ba0d1fad1bc4d1221301098d9b2289477",
+        "section_pts_seconds": 4.046,
+        "source_pts_seconds": 15.557500000000001
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-08.jpg",
+        "sha256": "e0bca11ff25a9b289ab47069e93c8d68a2c15f9cee4b2c1b0a65c9aa61545361",
+        "section_pts_seconds": 4.463,
+        "source_pts_seconds": 15.974499999999999
+      }
+    ]
+  },
+  "target": {
+    "activity": "squat_transition",
+    "phase": "standing_to_descent",
+    "cue": "Keep your knees tracking outward over your toes."
+  },
+  "cue_categories": [
+    "knees"
+  ],
+  "speech_act": "affirmative_conditional_instruction_or_maintenance",
+  "support_load": "unsupported_unloaded_bodyweight",
+  "intended_person": "single woman in dark sports top and shorts",
+  "instruction_evidence": {
+    "segment_ids": [
+      3
+    ],
+    "original_quotes": [
+      "Keep the knees tracking out over the toes."
+    ],
+    "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts/3gqTBy0KlxM/raw-asr.json",
+    "raw_transcript_sha256": "24b52c24297f1fa3c1202d5b2e7e824ceec3145de6fedb8f09f25950715a7422",
+    "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/3gqTBy0KlxM.response.json",
+    "raw_teacher_sha256": "bda8b855c0ee90842b405c1e79fe5a90468c6e21e00b329d856ee4038f044cb4"
+  },
+  "visual_window_source_seconds": [
+    13,
+    16
+  ],
+  "visual_alignment_evidence": "Native row0 at13.3,14.5,15.7s shows standing then descent; teacher concentric phase rejected and replaced by observed transition. Positive conditional instruction, no fault asserted.",
+  "section": {
+    "identity": {
+      "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "start_us": 11511500,
+      "end_us": 17517500,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "3gqTBy0KlxM",
+    "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+    "source_url": "https://www.youtube.com/watch?v=3gqTBy0KlxM",
+    "source_family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+    "source_start": 11.5115,
+    "source_end": 17.5175,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/wodstar-knee-tracking/cache/ce7af180fd7a84a3d3696671e525cc32397d93af663138bc9a915714a9c938b0.mkv",
+    "section_sha256": "9a8bc52e1de01c95ca57e74bd1741acb0aec3f8dbaca732b8311a8edd2eb4aa9",
+    "bytes": 1061912,
+    "duration_seconds": 6.006,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 144,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 11.5115,
+      "max_frame_mapping_error_seconds": 0.0005000000000023874,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 11.511519274376417,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.1930221151560545,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "cache_hit": false,
+    "selection_ids": [
+      "visual-window"
+    ],
+    "transcript_links": [
+      {
+        "id": 2,
+        "source_start": 10.0,
+        "source_end": 13.0,
+        "included_source_start": 11.5115,
+        "included_source_end": 13.0,
+        "text": "[Music]",
+        "section_audio_start": 0,
+        "section_audio_end": 1.4884807256235835,
+        "section_video_start": 0,
+        "section_video_end": 1.4885000000000002,
+        "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+        "words": []
+      },
+      {
+        "id": 3,
+        "source_start": 13.0,
+        "source_end": 16.0,
+        "included_source_start": 13.0,
+        "included_source_end": 16.0,
+        "text": "Keep the knees tracking out over the toes.",
+        "section_audio_start": 1.4884807256235835,
+        "section_audio_end": 4.4884807256235835,
+        "section_video_start": 1.4885000000000002,
+        "section_video_end": 4.4885,
+        "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+        "words": []
+      },
+      {
+        "id": 4,
+        "source_start": 16.0,
+        "source_end": 19.0,
+        "included_source_start": 16.0,
+        "included_source_end": 17.5175,
+        "text": "Maintain balance of weight in the heels.",
+        "section_audio_start": 4.4884807256235835,
+        "section_audio_end": 6.005980725623582,
+        "section_video_start": 4.4885,
+        "section_video_end": 6.0059999999999985,
+        "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+        "words": []
+      }
+    ]
+  },
+  "framing": "feet knees trunk visible; side/oblique view does not establish 3D or clinical correctness",
+  "pressure_targets": false,
+  "model_schema_mapping": "neutral preparation unit; integration owner must map to current compact model schema before fitting",
+  "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+  "selected_frame_visual_review": {
+    "all_8_actual_selected_frames_reviewed": true,
+    "review_contact_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/selected-frame-review.jpg",
+    "review_contact_sha256": "d5a9c3cd78c45dc2bfe2a85425167835593e8b3cc90c6654a1c278bf1357f5a4",
+    "review_scope": "actor, visibility, loading/support and coarse activity/phase; not clinical correctness or hidden pressure"
+  }
+}

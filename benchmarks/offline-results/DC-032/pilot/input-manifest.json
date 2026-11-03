@@ -1,0 +1,68 @@
+{
+  "sources": [
+    {
+      "id": "marine-bodyweight",
+      "role": "accepted_reference_development",
+      "features": "/Users/josemosciaro/meta_pt/benchmarks/private/offline/dc006/marine-bodyweight/world-features.json",
+      "source_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+      "accepted_complete_cycles": 4,
+      "review_path": "benchmarks/offline-results/DC-003/marine-bodyweight-jose-review.json",
+      "review_sha256": "0d71acc3c74a87c2211676a986d489724128242fcc4135e91bf6ca0426ee7bb5",
+      "reviewer": "Jose",
+      "scope": "whole_clip_acceptance_only_phase_marks_generated",
+      "feature_sha256": "97e777d5e20d51f1675630611d586194587c1939e6b0465a160979edaf3e9c51",
+      "metadata_sha256": "6612e544eea43c7e4d4519e3ebf233b4da683f616901deccb6109c088cebf714",
+      "replay_sha256": "9cbea229abb86fbeaf3ebc684903a1c2fc4af75bbfb8a2a5336e612b6be9defb",
+      "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+    },
+    {
+      "id": "mmfit-w16",
+      "role": "accepted_reference_development",
+      "features": "/Users/josemosciaro/meta_pt/benchmarks/private/offline/dc010/mmfit-w16-world/world-features.json",
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "accepted_complete_cycles": 10,
+      "review_path": "benchmarks/reviews/mmfit-w16-jose-review.json",
+      "review_sha256": "40cf0a59d459e4bc8402d7341c1efc089fa5f15a6363ba4720b0381b1b05a4a8",
+      "reviewer": "Jose",
+      "scope": "whole_clip_acceptance_only_phase_marks_generated",
+      "feature_sha256": "de40d39b4bcf9172715103bae3a161bb5ae47abf436634830a7ca0770ac1508d",
+      "metadata_sha256": "cb8ebc0cad59a230c6667bd7bd171c92cc1f850a73c7571e4ba96109e43ec3a3",
+      "replay_sha256": "6da8368b9fc7b8bc47659ac04c7fb611bb2ba342a38d53e65129cf0db41ee7a0",
+      "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+    },
+    {
+      "id": "mmfit-w20",
+      "role": "known_accepted_validation_not_final_test",
+      "features": "/Users/josemosciaro/meta_pt/benchmarks/private/offline/dc015/mmfit-w20-world/world-features.json",
+      "source_video_sha256": "ede6daf21a4f653432ed2fbe53b16b9f1f404e3c506b1a0f68111ed884770d5f",
+      "accepted_complete_cycles": 10,
+      "review_path": "benchmarks/reviews/mmfit-w20-jose-review.json",
+      "review_sha256": "24132cb1f0c9361484cef7088d54bb2e19e5465c46adc2eff5f216ccd06e97e8",
+      "reviewer": "Jose",
+      "scope": "whole_clip_acceptance_only_phase_marks_generated",
+      "feature_sha256": "7b312452d6f83be80471d7d319db48c4f673738257db15758bbc719e881d2f67",
+      "metadata_sha256": "ad386194614b8a411885657b33ee1b5cc6db4d139eac546203e1c0bbe645b420",
+      "replay_sha256": "7954afada9b352ec7140d2551870d878d83a1aa3306e0a96dbc8d02bcf360299",
+      "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+    }
+  ],
+  "extractor_contract": {
+    "mediapipe": "0.10.21",
+    "configuration": {
+      "model_complexity": 1,
+      "smooth_landmarks": true,
+      "min_detection_confidence": 0.5,
+      "min_tracking_confidence": 0.5
+    },
+    "model_assets": {
+      "modules/pose_landmark/pose_landmark_full.tflite": {
+        "sha256": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+        "bytes": 6440512
+      },
+      "modules/pose_detection/pose_detection.tflite": {
+        "sha256": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c",
+        "bytes": 2959046
+      }
+    }
+  }
+}

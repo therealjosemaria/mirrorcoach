@@ -1,0 +1,225 @@
+{
+  "unit_id": "washington-knee-direction",
+  "source_id": "MdUaeVJGyR0",
+  "family": "UCPDohXN6jIefij0p3hA_4vw",
+  "publisher": "Washington Park Chiropractic",
+  "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "knees"
+  ],
+  "target": {
+    "activity": "squat",
+    "phase": "repeated_squat_cycles",
+    "cue": "Direct your knees outward."
+  },
+  "supports": [
+    {
+      "segment_id": 4,
+      "source_context_segment_ids": [
+        "4"
+      ],
+      "source_quote": "drive our knees out",
+      "English_support": "drive our knees out",
+      "raw_teacher_cue": "Drive knees out",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    27.64,
+    44.5
+  ],
+  "speech_act": "maintenance_instruction",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/MdUaeVJGyR0.response.json",
+  "raw_teacher_sha256": "b2a987428cf8bd6f4a4bb2c070741006cf50d4139a93b1a6f5af9aca930cd1f1",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/MdUaeVJGyR0/raw-asr.json",
+  "raw_transcript_sha256": "6e2a6805f1f76ed09134f4d39b4fa7bf13576b765d30f4adbe51c22bd90ef920",
+  "original_instruction_windows": [
+    {
+      "id": 4,
+      "start": 21.08,
+      "end": 24.56,
+      "text": " We're going to push our hips down and back and we're going to drive our knees out so"
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Exclude title/outro or link explicit standing instruction to subsequent unsupported demonstration",
+  "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-01.jpg",
+        "sha256": "6ef2bbddf82662446355a1f5299d41f9865647d7176aee207e7adca2eddc818e",
+        "section_pts_seconds": 1.502,
+        "source_pts_seconds": 27.653125
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-02.jpg",
+        "sha256": "2e82a4e3c0b0de0191fed735a4fd5f820ae647f7a7a7043ed959f0b697fec92d",
+        "section_pts_seconds": 3.921,
+        "source_pts_seconds": 30.072125
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-03.jpg",
+        "sha256": "a836babb8cc58c7a084764f124f093a67c2377c1e708bddc340d2bd5b7c01132",
+        "section_pts_seconds": 6.298,
+        "source_pts_seconds": 32.449125
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-04.jpg",
+        "sha256": "6f03d0b375aebc8aba7f7edff19f35a137cbc0f257ca5fe85b987ae2d5fd7d80",
+        "section_pts_seconds": 8.717,
+        "source_pts_seconds": 34.868125
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-05.jpg",
+        "sha256": "abd5d8ff4da57fda54932b774c314a9245604b176ec38ca705fe65222abd6f37",
+        "section_pts_seconds": 11.094,
+        "source_pts_seconds": 37.245125
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-06.jpg",
+        "sha256": "7f82b1fb67ef2aa92f0bb887ecd6a2d4cb13351fcd8cd0222efb40f64b5b3668",
+        "section_pts_seconds": 13.514,
+        "source_pts_seconds": 39.665125
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-07.jpg",
+        "sha256": "88a51c9702320199349cb56c85f40fe6cf0f3793c3794ac828cbeceedbab7588",
+        "section_pts_seconds": 15.891,
+        "source_pts_seconds": 42.042125
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-08.jpg",
+        "sha256": "bda7d867cace7d9481a03d0a4dbd19ae3bc15613bddda4300832de09ddb40ff1",
+        "section_pts_seconds": 18.31,
+        "source_pts_seconds": 44.461124999999996
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "start_us": 26151125,
+      "end_us": 46004292,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "MdUaeVJGyR0",
+    "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+    "source_url": "https://www.youtube.com/watch?v=MdUaeVJGyR0",
+    "source_family": "UCPDohXN6jIefij0p3hA_4vw",
+    "source_start": 26.151125,
+    "source_end": 46.004292,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/MdUaeVJGyR0/cache/aa0f79e3ff223aa9b65ad8ee8771cfb8324176fccfae0db4724b5d4d83d10240.mkv",
+    "section_sha256": "6decf49310a295ee421f07d4a3c77aaeffda87de25b85bf351d041b9e4cda7e3",
+    "bytes": 1946387,
+    "duration_seconds": 19.853489795918367,
+    "container_duration_seconds": 19.957,
+    "decoded_audio_end_seconds": 19.853489795918367,
+    "decoded_video_end_seconds": 19.852708999999997,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 476,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 26.151125,
+      "max_frame_mapping_error_seconds": 0.0005000000000023874,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 26.15113378684807,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 2.372940751723945,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": null,
+    "cache_hit": false,
+    "selection_ids": [
+      "washington-knee-direction"
+    ],
+    "transcript_links": [
+      {
+        "id": 5,
+        "source_start": 24.56,
+        "source_end": 27.64,
+        "included_source_start": 26.151125,
+        "included_source_end": 27.64,
+        "text": " you can use your hands in front or above you for help.",
+        "section_audio_start": 0,
+        "section_audio_end": 1.4888662131519297,
+        "section_video_start": 0,
+        "section_video_end": 1.4888750000000002,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 6,
+        "source_start": 27.64,
+        "source_end": 32.0,
+        "included_source_start": 27.64,
+        "included_source_end": 32.0,
+        "text": " So we're going to drive down and back to about a parallel position and up.",
+        "section_audio_start": 1.4888662131519297,
+        "section_audio_end": 5.848866213151929,
+        "section_video_start": 1.4888750000000002,
+        "section_video_end": 5.848875,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 7,
+        "source_start": 32.0,
+        "source_end": 44.88,
+        "included_source_start": 32.0,
+        "included_source_end": 44.88,
+        "text": " So we're going to come down here and up from the side, down and back and up.",
+        "section_audio_start": 5.848866213151929,
+        "section_audio_end": 18.72886621315193,
+        "section_video_start": 5.848875,
+        "section_video_end": 18.728875000000002,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 8,
+        "source_start": 44.88,
+        "source_end": 48.88,
+        "included_source_start": 44.88,
+        "included_source_end": 46.004292,
+        "text": " And if that's too low you can always put an object under there and return to the tap squat.",
+        "section_audio_start": 18.72886621315193,
+        "section_audio_end": 19.85315821315193,
+        "section_video_start": 18.728875000000002,
+        "section_video_end": 19.853167,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "washington-knee-direction",
+      "start": 27.64,
+      "end": 44.5,
+      "text": "We're going to push our hips down and back and we're going to drive our knees out so",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ],
+  "intended_person": "single man in gray top and red trousers",
+  "visual_alignment_evidence": "Visual recut27.64..44.5s links explicit earlier knee instruction21.08..24.56s to subsequent same-source unsupported squat demonstration; front then side views and standing transitions. Ending modification/box discussion excluded.",
+  "support_load": "unsupported_unloaded_bodyweight",
+  "applicability": "Conditional instruction for this source demonstration; not a universal stance/range rule or assessment of a current defect.",
+  "framing": "Target body region visible; 2D views do not establish hidden pressure, muscle activation or clinical/3D spinal correctness.",
+  "source_language_evidence": "Source-bound machine transcript with native quote; language metadata and semantic quality reviewed for these selected instructions.",
+  "model_input_language": "English task and actual image frames only; native source quotes remain sidecar evidence.",
+  "selected_frames_reviewed": 8
+}

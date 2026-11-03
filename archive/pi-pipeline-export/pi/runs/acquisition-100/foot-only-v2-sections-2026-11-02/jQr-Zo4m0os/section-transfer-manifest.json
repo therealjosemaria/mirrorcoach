@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "jQr-Zo4m0os",
+  "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+  "source_bytes": 6124799,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/jQr-Zo4m0os-registered.mp4",
+  "source_family": "ScottHermanFitness",
+  "source_context": "ScottHermanFitness ordinary unsupported air-squat teaching, actual wide front/side standing and flexed target feet,knees,trunk visible. Gym equipment unused; no external load or hand support, separate cropped closeups and standing explanation.",
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/jQr-Zo4m0os/raw-asr.json",
+    "sha256": "283dc13511b7bc5c1a4bcf93b41bb06c71d569aec88f80b0a57320c03a73ceb5"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/jQr-Zo4m0os/packet.json",
+    "packet_sha256": "8711294d0f19114aacb69108e371fb306425bcf05ad9028abb8a91dca98fea78",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/jQr-Zo4m0os/validated-source-selection.json",
+    "selection_sha256": "c60817de77d16d830d4d616e05bf5d5813e75f6e7426199891504b38f36c3843",
+    "response_model": null,
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 1,
+  "context_padding_seconds": 0.3,
+  "merged_section_count": 1,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+        "start_us": 46000000,
+        "end_us": 51100000,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+        "frame_crop": {
+          "x": 146,
+          "y": 0,
+          "width": 344,
+          "height": 360
+        }
+      },
+      "source_id": "jQr-Zo4m0os",
+      "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "source_url": "https://www.youtube.com/watch?v=jQr-Zo4m0os",
+      "source_family": "ScottHermanFitness",
+      "source_start": 46.0,
+      "source_end": 51.1,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/foot-only-v2-sections-2026-11-02/jQr-Zo4m0os/cache/e95a3a1bebdb8b17574c00d524ff4250750d2033d7a9e6c4cfebf2e36a8e8799.mkv",
+      "section_sha256": "92881170c99c2944e7aea2644ef6cfaef0c7306521272ed34934efb8f1ffd91d",
+      "bytes": 1034347,
+      "duration_seconds": 5.100489795918367,
+      "container_duration_seconds": 5.1,
+      "decoded_audio_end_seconds": 5.100489795918367,
+      "decoded_video_end_seconds": 5.100332999999999,
+      "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 153,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 46.0,
+        "max_frame_mapping_error_seconds": 0.0003330000000048017,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 46.0,
+        "audio_boundary_uncertainty_seconds": 0.001,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 1.5788161186501384,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop_from_original": {
+        "x": 146,
+        "y": 0,
+        "width": 344,
+        "height": 360
+      },
+      "cache_hit": false,
+      "selection_ids": [
+        "foot-scott-front-cycles"
+      ],
+      "transcript_links": [
+        {
+          "id": 35,
+          "source_start": 45.66,
+          "source_end": 46.86,
+          "included_source_start": 46.0,
+          "included_source_end": 46.86,
+          "text": "to make sure you're keeping your chest",
+          "section_audio_start": 0,
+          "section_audio_end": 0.8599999999999994,
+          "section_video_start": 0,
+          "section_video_end": 0.8599999999999994,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 37,
+          "source_start": 46.86,
+          "source_end": 51.329,
+          "included_source_start": 46.86,
+          "included_source_end": 51.1,
+          "text": "up and your spine straight drop your",
+          "section_audio_start": 0.8599999999999994,
+          "section_audio_end": 5.100000000000001,
+          "section_video_start": 0.8599999999999994,
+          "section_video_end": 5.100000000000001,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        }
+      ]
+    }
+  ],
+  "section_payload_bytes": 1034347,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/foot-only-v2-sections-2026-11-02/jQr-Zo4m0os/cache/e95a3a1bebdb8b17574c00d524ff4250750d2033d7a9e6c4cfebf2e36a8e8799.mkv",
+      "sha256": "92881170c99c2944e7aea2644ef6cfaef0c7306521272ed34934efb8f1ffd91d",
+      "bytes": 1034347,
+      "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "source_start": 46.0,
+      "source_end": 51.1
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "authoritative_family_split_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "assigned_role": "training_pool"
+  },
+  "transcript_link_count": 2,
+  "payload_reduction_bytes": 5090452,
+  "payload_reduction_percent": 83.11214784354556
+}

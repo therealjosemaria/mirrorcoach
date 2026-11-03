@@ -1,0 +1,48 @@
+{
+  "source_id": "t_QsjDtqHN4",
+  "request_cache_key": "7b6daeda482aac7c041c397381a1ac76d157c3084720829504b789406dc7f500",
+  "raw_response": {
+    "id": "chatcmpl-a5e8f870708b706a",
+    "object": "chat.completion",
+    "created": 1793639825,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"t_QsjDtqHN4\",\n  \"records\": [\n    {\n      \"segment_id\": 4,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"initiate this movement by moving your bum backwards as if you were going to go to sit into a chair\",\n      \"support_english\": \"initiate this movement by moving your bum backwards as if you were going to go to sit into a chair\",\n      \"cue_en\": \"Move hips backward to initiate the squat.\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"unloaded_squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 5,\n      \"category\": \"knees\",\n      \"original_support\": \"You don't want to be bringing your knees forward\",\n      \"support_english\": \"You don't want to be bringing your knees forward\",\n      \"cue_en\": \"Avoid letting knees travel forward excessively.\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"correction\",\n      \"applicability\": \"unloaded_squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 9,\n      \"category\": \"knees\",\n      \"original_support\": \"keep my knees nice and strong over my ankles. They're not coming in towards each other\",\n      \"support_english\": \"keep my knees nice and strong over my ankles. They're not coming in towards each other\",\n      \"cue_en\": \"Keep knees aligned over ankles and prevent them from caving inward.\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"unloaded_squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 13,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"keeping my chest up\",\n      \"support_english\": \"keeping my chest up\",\n      \"cue_en\": \"Keep chest up.\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"unloaded_squat\",\n      \"uncertainty\": \"none\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 7,\n      \"reason\": \"Mentions weight distribution through heels, which is excluded as invisible foot pressure/weight distribution.\"\n    },\n    {\n      \"segment_id\": 15,\n      \"reason\": \"Introduces loaded variation (medicine ball), which is excluded for unloaded squats.\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 1376,
+      "total_tokens": 1986,
+      "completion_tokens": 610,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 6.685902500059456,
+  "status": "raw_pending_Pi_validation"
+}

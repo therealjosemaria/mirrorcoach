@@ -1,0 +1,31 @@
+{
+  "init": "clean untuned base; rank8last4qv,frozenvision; freshAdam1e-4,60microsteps fixed (5passes12examples)",
+  "diagnostic": "compare base/step31/step51 oldfourMarinequestions,unchanged; Marine nowdevelopment",
+  "train_sources": [
+    "w01",
+    "w02",
+    "w17",
+    "w19"
+  ],
+  "train_examples": 12,
+  "teacher_budget": {
+    "max_requests": 2,
+    "max_output_tokens_per_request": 2400,
+    "text_only": true
+  },
+  "development": "Marine548443 excludedfromtraining; historicallyusedevaluation nowdevelopment",
+  "reserved": "BOST864563 separatefamily fromMMFit training; two4s clips212and259; historicallyinspectedprojectsource not whollyfreshprojectholdout; BOSTgenericcriterion appearedinparent31prompt,so earlierparentcomparisonsnotindependent onthissource; cleannewadapternevertrainedonBOST",
+  "evaluation_timing": "clean-basebaselinebeforefit,cleanadapteronceafter60fixedsteps; no hyperparameterselectiononresults",
+  "holdout_questions": [
+    "Describe the visible exercise. Return JSON with movement, cue, correction, unknown. Give no unsolicited cue; correction is null unless evidence establishes a necessary correction.",
+    "For the selected standard bodyweight squat, give one brief general hip-and-knee lowering instruction linked to visible motion, not a fault verdict. Return JSON with movement, cue, correction, unknown. If no squat motion is visible, abstain.",
+    "Can these frames establish pressure distribution across the feet? Return JSON with movement, cue, correction, unknown. Explicitly state the measurement limit; give no unsolicited cue."
+  ],
+  "file_hashes": {
+    "corrective_teacher_student_2026-11-02/data/bost.mp4": "873fc90b5c1d98db29de7b56fe33393e72730fdb3ac18b0a094fd145229c3a78",
+    "corrective_teacher_student_2026-11-02/data/bost-squat.mp4": "3625505c05f9d053e8bee3aed700df155dc82cda8aa89ee07ef3e7dd5ec1ded9"
+  },
+  "success": "usefulsource-alignedinstructionvsnofaultandpressureabstention;notjustJSON/loss; reportrecognitionandunnecessarycuefailures",
+  "model_promotion": "noneautomatic",
+  "no_more_experiments": true
+}

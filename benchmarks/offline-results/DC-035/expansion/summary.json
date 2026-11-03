@@ -1,0 +1,93 @@
+{
+  "baseline_cycles": 14,
+  "expanded_cycles": 25,
+  "added_provisional_cycles": 11,
+  "query_cycles_not_fit": 10,
+  "comparison_cycles": 35,
+  "metric": "bilateral_mean",
+  "summary": {
+    "marine-bodyweight": {
+      "cycles": 4,
+      "before_median": 15.807328819186331,
+      "after_median": 15.807328819186331,
+      "median_reduction_percent": 0.0,
+      "strictly_reduced_cycles": 0,
+      "after_nearest_source_counts": {
+        "mmfit-w16": 4
+      }
+    },
+    "mmfit-w02": {
+      "cycles": 5,
+      "before_median": 16.092217322508013,
+      "after_median": 9.716355031084037,
+      "median_reduction_percent": 39.620781671312166,
+      "strictly_reduced_cycles": 5,
+      "after_nearest_source_counts": {
+        "mmfit-w19": 5
+      }
+    },
+    "mmfit-w16": {
+      "cycles": 10,
+      "before_median": 14.769941518727142,
+      "after_median": 11.946788122303628,
+      "median_reduction_percent": 19.114181277183626,
+      "strictly_reduced_cycles": 7,
+      "after_nearest_source_counts": {
+        "marine-bodyweight": 3,
+        "mmfit-w19": 7
+      }
+    },
+    "mmfit-w19": {
+      "cycles": 6,
+      "before_median": 11.39244571569007,
+      "after_median": 8.861742971826214,
+      "median_reduction_percent": 22.213867039791854,
+      "strictly_reduced_cycles": 5,
+      "after_nearest_source_counts": {
+        "mmfit-w02": 5,
+        "mmfit-w16": 1
+      }
+    },
+    "mmfit-w20": {
+      "cycles": 10,
+      "before_median": 8.256854290616467,
+      "after_median": 8.256854290616467,
+      "median_reduction_percent": 0.0,
+      "strictly_reduced_cycles": 0,
+      "after_nearest_source_counts": {
+        "marine-bodyweight": 6,
+        "mmfit-w16": 4
+      }
+    }
+  },
+  "controls": [
+    {
+      "control": "dumbbell",
+      "status": "unsupported_context_or_no_disjoint_reference"
+    },
+    {
+      "control": "pulses",
+      "status": "unsupported_context_or_no_disjoint_reference"
+    },
+    {
+      "control": "visibility",
+      "status": "insufficient_features_or_context"
+    },
+    {
+      "control": "renamed_same_video_derivative",
+      "excluded_original_recording": "mmfit-w02"
+    }
+  ],
+  "reload_checks": 35,
+  "no_person_independence_or_accuracy_claim": true,
+  "thresholds_selected": false,
+  "optimizer_runs": 0,
+  "new_pose_extractions": 0,
+  "elapsed_seconds": 0.24203012511134148,
+  "output_hashes": {
+    "baseline-exploratory-context.json": "6006b24978fc859687fa2b3c6b09818720f04482580d8b91bb9062427467ef17",
+    "expanded-provisional-memory.json": "f60f9063cff2217455e2e072c2653240bcfc371cc309deb758f489c31842b2a4",
+    "input-manifest.json": "9a2adadfbc05fa1b22d83b525fc0bdb4d1d51ac1b63c8901cc5c11f0b81f4654",
+    "paired-comparisons.json": "b41518917e1ab81ba432a79c717f22cf3a9f506a1c578ae3f6f8d36874653195"
+  }
+}

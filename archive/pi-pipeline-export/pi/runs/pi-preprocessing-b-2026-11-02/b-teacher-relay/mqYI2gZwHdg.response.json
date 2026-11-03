@@ -1,0 +1,48 @@
+{
+  "source_id": "mqYI2gZwHdg",
+  "request_cache_key": "8ca7509b07e25831bde7627d111bf69e7d6835469f005c0005b21bd1ebb4ae9c",
+  "raw_response": {
+    "id": "chatcmpl-828806e76f4e11c0",
+    "object": "chat.completion",
+    "created": 1793635942,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"mqYI2gZwHdg\",\n  \"records\": [\n    {\n      \"segment_id\": 5,\n      \"category\": \"stance_feet\",\n      \"support\": \"stay at about hip width apart\",\n      \"cue_en\": \"Keep feet about hip width apart\",\n      \"cue_es\": \"Mant\u00e9n los pies a la anchura de las caderas\",\n      \"spoken_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 7,\n      \"category\": \"trunk_back\",\n      \"support\": \"you're sitting back\",\n      \"cue_en\": \"Sit back as you start to squat\",\n      \"cue_es\": \"Si\u00e9ntate hacia atr\u00e1s al empezar a agacharte\",\n      \"spoken_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 8,\n      \"category\": \"trunk_back\",\n      \"support\": \"we are squatting back\",\n      \"cue_en\": \"Squat back\",\n      \"cue_es\": \"Ag\u00e1chate hacia atr\u00e1s\",\n      \"spoken_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 12,\n      \"category\": \"trunk_back\",\n      \"support\": \"keeping your body upright in your squat\",\n      \"cue_en\": \"Keep your body upright in your squat\",\n      \"cue_es\": \"Mant\u00e9n tu cuerpo erguido en tu agachada\",\n      \"spoken_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 13,\n      \"category\": \"trunk_back\",\n      \"support\": \"not leaning forward too much\",\n      \"cue_en\": \"Do not lean forward too much\",\n      \"cue_es\": \"No te inclines hacia adelante demasiado\",\n      \"spoken_phase\": \"descent\",\n      \"speech_act\": \"correction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 0,\n      \"reason\": \"Introduction, no specific form cue\"\n    },\n    {\n      \"segment_id\": 1,\n      \"reason\": \"General exercise description, no form cue\"\n    },\n    {\n      \"segment_id\": 2,\n      \"reason\": \"General exercise description, no form cue\"\n    },\n    {\n      \"segment_id\": 3,\n      \"reason\": \"Pacing instruction, not form cue\"\n    },\n    {\n      \"segment_id\": 4,\n      \"reason\": \"Safety qualifier, not form cue\"\n    },\n    {\n      \"segment_id\": 6,\n      \"reason\": \"Arms category is secondary; primary categories are stance_feet, knees, trunk_back\"\n    },\n    {\n      \"segment_id\": 9,\n      \"reason\": \"Pacing/plyometric variation, not core form cue\"\n    },\n    {\n      \"segment_id\": 10,\n      \"reason\": \"Pacing/plyometric variation, not core form cue\"\n    },\n    {\n      \"segment_id\": 11,\n      \"reason\": \"Transition phrase, no specific form cue\"\n    },\n    {\n      \"segment_id\": 14,\n      \"reason\": \"Equipment modification for ankle mobility, not direct body position instruction\"\n    },\n    {\n      \"segment_id\": 15,\n      \"reason\": \"Equipment modification for ankle mobility, not direct body position instruction\"\n    },\n    {\n      \"segment_id\": 16,\n      \"reason\": \"Explanation of equipment modification effect, not direct body position instruction\"\n    },\n    {\n      \"segment_id\": 17,\n      \"reason\": \"Explanation of equipment modification effect, not direct body position instruction\"\n    },\n    {\n      \"segment_id\": 18,\n      \"reason\": \"Closing statement, no form cue\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 1159,
+      "total_tokens": 2174,
+      "completion_tokens": 1015,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 10.836770833004266,
+  "status": "raw_unvalidated_until_Pi_checks"
+}

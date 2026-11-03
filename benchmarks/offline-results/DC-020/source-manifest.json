@@ -1,0 +1,124 @@
+{
+  "dataset": "MM-Fit RGB v2",
+  "source_url": "https://zenodo.org/records/7672767",
+  "creators": [
+    "David Str\u00f6mb\u00e4ck",
+    "Sangxia Huang",
+    "Valentin Radu"
+  ],
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "recording": "w05",
+  "subject_grouping": "Authors cross-subject group versus w16; no claim of distinct participant from w20 without exact mapping. All w05 derivatives grouped.",
+  "initial_role": "Frozen new-recording probe in DC020 before results",
+  "current_role": "Development after observed timing failure; never an untouched test again",
+  "technique_review": "not independently reviewed; no inferred approval",
+  "clip_records": [
+    {
+      "id": "squats",
+      "display_name": "MM-Fit Workout 05 \u2014 Black T-shirt and Grey Shorts Squats \u2014 ORIGINAL, 6 seconds",
+      "description": "Standing before a whiteboard, grey shorts; new evaluation excerpt, not technique-approved.",
+      "review_role": "unreviewed_evidence_only",
+      "source_url": "https://zenodo.org/records/7672767",
+      "attribution": "David Str\u00f6mb\u00e4ck, Sangxia Huang, Valentin Radu; MM-Fit RGB v2; CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). No endorsement implied.",
+      "transforms": "Source 94-100s, CFR16 H264, no audio/speed change; crop x280 y20 width360 height520. Diagnostics are frozen pre-fix outputs, not corrected-form verdicts.",
+      "original": {
+        "file": "squats-original.mp4",
+        "sha256": "631d88ab49f695af71bfdf380339a7d3b1c251a63de6d18ac12be31af91d80c3"
+      },
+      "diagnostic": {
+        "file": "squats-diagnostics.mp4",
+        "sha256": "89c333156b459642ce4b1f1476f045930f4b519b94d2f2d959739c5c4ee4a1a8"
+      }
+    },
+    {
+      "id": "pushups",
+      "display_name": "MM-Fit Workout 05 \u2014 Floor Transition and Push-up Control \u2014 ORIGINAL, 3 seconds",
+      "description": "Same recording, transition onto floor and push-ups; visibility-limited control, not proof of exercise recognition.",
+      "review_role": "unreviewed_evidence_only",
+      "source_url": "https://zenodo.org/records/7672767",
+      "attribution": "David Str\u00f6mb\u00e4ck, Sangxia Huang, Valentin Radu; MM-Fit RGB v2; CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). No endorsement implied.",
+      "transforms": "Source 211-214s, CFR16 H264, no audio/speed change; Full prepared960x540 view retained to avoid cutting off the floor posture. Diagnostics are frozen pre-fix outputs, not corrected-form verdicts.",
+      "original": {
+        "file": "pushups-original.mp4",
+        "sha256": "ae99bec60afb43cdafa621a96df74dba0a13cc52499a812847ada2b1f58c064b"
+      },
+      "diagnostic": {
+        "file": "pushups-diagnostics.mp4",
+        "sha256": "f5b027d2040d588bec96865b2f27329021187dd927f320e2123c6e23db64558a"
+      }
+    }
+  ],
+  "downloads": {
+    "squats": {
+      "source_url": "https://zenodo.org/api/records/7672767/files/w05_rgb.mp4/content",
+      "source_bytes": 1911888546,
+      "requested_start_seconds": 94.0,
+      "requested_duration_seconds": 6.0,
+      "upstream_payload_bytes": 7170873,
+      "max_upstream_payload_bytes": 8000000,
+      "output_bytes": 948032,
+      "sha256": "50dec992ecc1cc59ce8718c1446fe4aee6f56a6d60c36fdc0ae85491bce2933b",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "width": 960,
+            "height": 540,
+            "avg_frame_rate": "16/1",
+            "nb_frames": "96"
+          }
+        ],
+        "format": {
+          "duration": "6.000000"
+        }
+      },
+      "wall_seconds": 29.006813749670982,
+      "proxy_errors": [],
+      "transform": "Accurate-seek trim, CFR16fps, max width960 preserving aspect, H264 CRF20, audio removed; no speed change",
+      "limits": "Upstream response payload budget, not TCP/TLS overhead. Source clock/frame-offset assumptions require visual verification."
+    },
+    "pushups": {
+      "source_url": "https://zenodo.org/api/records/7672767/files/w05_rgb.mp4/content",
+      "source_bytes": 1911888546,
+      "requested_start_seconds": 211.0,
+      "requested_duration_seconds": 3.0,
+      "upstream_payload_bytes": 4000000,
+      "max_upstream_payload_bytes": 4000000,
+      "output_bytes": 443916,
+      "sha256": "ae99bec60afb43cdafa621a96df74dba0a13cc52499a812847ada2b1f58c064b",
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "width": 960,
+            "height": 540,
+            "avg_frame_rate": "16/1",
+            "nb_frames": "48"
+          }
+        ],
+        "format": {
+          "duration": "3.000000"
+        }
+      },
+      "wall_seconds": 19.109457083046436,
+      "proxy_errors": [
+        "ValueError: Upstream payload budget exhausted"
+      ],
+      "transform": "Accurate-seek trim, CFR16fps, max width960 preserving aspect, H264 CRF20, audio removed; no speed change",
+      "limits": "Upstream response payload budget, not TCP/TLS overhead. Source clock/frame-offset assumptions require visual verification."
+    }
+  },
+  "failed_source": {
+    "reason": "MP4 contradictionary STSC/STCO header rejected before pose inference",
+    "failed_payload_upper_bound_bytes": 22000000,
+    "exact_payload_bytes": "unknown: failure telemetry absent at that run; fixed before retry",
+    "small_diagnostic_payload_bytes": 131072,
+    "fallback": "w05 before any inference"
+  },
+  "known_fallback_payload_bytes": 11170873,
+  "total_video_payload_conservative_upper_bound_bytes": 33301945,
+  "limits": "Full source squat count10 does not label this6s excerpt count. Push-up3s starts with floor transition. No training or model changes on fresh source before frozen evaluation."
+}

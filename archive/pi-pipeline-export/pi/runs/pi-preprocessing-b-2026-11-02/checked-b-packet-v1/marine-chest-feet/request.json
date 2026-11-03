@@ -1,0 +1,59 @@
+{
+  "source": {
+    "source_id": "551837",
+    "title": "Stationary Squat",
+    "url": "https://www.dvidshub.net/video/551837/stationary-squat",
+    "source_family": "USMC_FFI_2017_Holfinger",
+    "state": "media_verified",
+    "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/551837.mp4",
+    "sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+    "bytes": 1870340,
+    "duration_seconds": 27.285333,
+    "variation": "bodyweight_squat_dynamic_warmup_separate_context",
+    "decode_ok": true,
+    "count_as_unique_source": true,
+    "training_eligible": false,
+    "split": "reserved_new_family_pending_person_correlation; Holfinger grouped with existing FFI sources",
+    "transcript_status": "audio_retained_not_transcribed",
+    "full_source_context_retained": true,
+    "streams": [
+      {
+        "codec_type": "video",
+        "codec_name": "h264",
+        "width": 512,
+        "height": 288,
+        "channels": null
+      },
+      {
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "width": null,
+        "height": null,
+        "channels": 2
+      }
+    ],
+    "rights": "public_domain_official_notice_DVIDS_limitations_retained",
+    "rights_evidence": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/551837.source.html",
+    "rights_terms_url": "https://www.dvidshub.net/about/copyright",
+    "license_notice": "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.",
+    "visual_check": "8 all-duration frames inspected; full-body unweighted squat; no obvious crop at sampled times",
+    "training_admission": "licensed_positive_reference_candidate; passage_alignment_pending; no requirement for extra human judge",
+    "preserve_full_recording_for_rest_transition_context": true,
+    "reference_preparation_eligible": true,
+    "whole_video_training_eligible": false,
+    "scope": "Licensed fullbody unweighted-positive source candidate for preparation. Align positive/error and standing/squat context before fitting. No mandatory extra human judge.",
+    "split_family": "USMC_FFI_2017_shared_cohort",
+    "assigned_role_proposed": "training_pool",
+    "known_related_component_id": "component:551837",
+    "known_related_labels": [
+      "USMC_FFI_2017_Holfinger"
+    ],
+    "preparation_track": "fullbody_source_reference",
+    "qualification_scope": "Source-level preparation; exact useful passages and transcript/phase alignment required. Not whole-video fitting admission."
+  },
+  "partition_manifest": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+  "teacher_packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/marine-chest-feet/teacher-packet.json",
+  "teacher_selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/marine-chest-feet/validated-selection.json",
+  "timestamped_transcript": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts/551837/raw-asr.json",
+  "context_padding_seconds": 1.5
+}

@@ -1,0 +1,189 @@
+{
+  "unit_id": "back-cult-profile-hold",
+  "source_id": "NGttLyYktTw",
+  "family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+  "publisher": "wearecult",
+  "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "trunk_back"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Keep your chest upright."
+  },
+  "supports": [
+    {
+      "segment_id": 3,
+      "source_context_segment_ids": [
+        "3"
+      ],
+      "source_quote": "Keep your chest upright in the entire move.",
+      "English_support": "Keep your chest upright in the entire move.",
+      "raw_teacher_cue": "Keep chest upright throughout the movement.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    30.4,
+    32.0
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/NGttLyYktTw.response.json",
+  "raw_teacher_sha256": "2261a42d08de38f9fa513cc6be276b298ce1ef0df567d6cb01c6e619398fe624",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/NGttLyYktTw/raw-asr.json",
+  "raw_transcript_sha256": "ec7da7bc897b5e1bf22583f81a0fe59cd6a6ea26b4c1a982e1a5039147fbf2d9",
+  "original_instruction_windows": [
+    {
+      "id": 3,
+      "start": 21.0,
+      "end": 27.0,
+      "text": " Keep your chest upright in the entire move."
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Back-only visible window selected independently of narration timing; original spoken instruction retained separately; excludes loads, cuts or answer captions where appropriate",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/frames/frame-01.jpg",
+        "sha256": "88d454061173dcc105a40fdb7e1605d59168e889eff8c8587054d790a681941d",
+        "section_pts_seconds": 0.08,
+        "source_pts_seconds": 30.4
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/frames/frame-02.jpg",
+        "sha256": "fd87fe3acd039fc3800833c6e5cc242eb2539638bb733a3d1d92b47d72cdd0af",
+        "section_pts_seconds": 0.32,
+        "source_pts_seconds": 30.64
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/frames/frame-03.jpg",
+        "sha256": "579963a17f780d6d905d0d5a1476028a9a5a67254221255f20521c75dda8f4dd",
+        "section_pts_seconds": 0.52,
+        "source_pts_seconds": 30.84
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/frames/frame-04.jpg",
+        "sha256": "3c177f922c7f43f3d127454855a061d66e3261c75fbea1b1c30cdfa22227e005",
+        "section_pts_seconds": 0.76,
+        "source_pts_seconds": 31.080000000000002
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/frames/frame-05.jpg",
+        "sha256": "a41eba28667db66d31dd593f3b5b674fde4ab3351fe5eb91721c66df7716207a",
+        "section_pts_seconds": 0.96,
+        "source_pts_seconds": 31.28
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/frames/frame-06.jpg",
+        "sha256": "5a1f18ec7f6a5a25bb1d179e881c97db3d8e3143c95726f91fe97178b35e9188",
+        "section_pts_seconds": 1.2,
+        "source_pts_seconds": 31.52
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/frames/frame-07.jpg",
+        "sha256": "b5e597b84fe3ac0a54a9574f0831519a68fd7b9f19159ae75c4874f320f714d8",
+        "section_pts_seconds": 1.4,
+        "source_pts_seconds": 31.72
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/frames/frame-08.jpg",
+        "sha256": "3bf57fdcb9bd1df37d6ed834c28819bc9cedd4b06562f0a75502b6c5928c8fc4",
+        "section_pts_seconds": 1.64,
+        "source_pts_seconds": 31.96
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+      "start_us": 30320000,
+      "end_us": 32120000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "NGttLyYktTw",
+    "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+    "source_url": "https://www.youtube.com/watch?v=NGttLyYktTw",
+    "source_family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+    "source_start": 30.32,
+    "source_end": 32.12,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/NGttLyYktTw/cache/4b4822badea9f15af2281f95dce1d2936dc15f9df26d9d33b9c0a8263c532359.mkv",
+    "section_sha256": "3e33cbbe9bb03aa0d11bcd6bd7e6416a53efecc7fe94cabeb07abec188ccf9c8",
+    "bytes": 331032,
+    "duration_seconds": 1.7999999999999992,
+    "container_duration_seconds": 1.8,
+    "decoded_audio_end_seconds": 1.7996734693877552,
+    "decoded_video_end_seconds": 1.7999999999999992,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 45,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 30.32,
+      "max_frame_mapping_error_seconds": 3.552713678800501e-15,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 30.32,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.153485832735896,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": null,
+    "cache_hit": false,
+    "selection_ids": [
+      "back-cult-profile-hold"
+    ],
+    "transcript_links": [
+      {
+        "id": 4,
+        "source_start": 27.0,
+        "source_end": 32.0,
+        "included_source_start": 30.32,
+        "included_source_end": 32.0,
+        "text": " Hinge your hips back and lower down till your hips are below your knees.",
+        "section_audio_start": 0,
+        "section_audio_end": 1.6799999999999997,
+        "section_video_start": 0,
+        "section_video_end": 1.6799999999999997,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 5,
+        "source_start": 32.0,
+        "source_end": 50.0,
+        "included_source_start": 32.0,
+        "included_source_end": 32.12,
+        "text": " Maintain a neutral spine and ensure that all of your weight is on your heels and not on your toes.",
+        "section_audio_start": 1.6799999999999997,
+        "section_audio_end": 1.7999999999999972,
+        "section_video_start": 1.6799999999999997,
+        "section_video_end": 1.7999999999999972,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "back-cult-profile-hold",
+      "start": 30.4,
+      "end": 32.0,
+      "text": "Keep your chest upright in the entire move.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

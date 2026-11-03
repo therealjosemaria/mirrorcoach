@@ -1,0 +1,34 @@
+{
+  "frozen_before_movement": true,
+  "created_unix": 1793541658.229951,
+  "source": "w12",
+  "participant": 3,
+  "metric": "bilateral_mean",
+  "fit_query": false,
+  "primary": "full frozen bank recording-disjoint; Marine identity not linked",
+  "secondary": "MMFit-only frozen bank, author-ID-person-disjoint",
+  "window": {
+    "start_seconds": 192.75,
+    "duration_seconds": 8,
+    "source_first_squat_frames": [
+      5812,
+      6360
+    ],
+    "source_set_rep_annotation": 10,
+    "source_frame_rate_assumption": 30,
+    "annotation_use": "Factual interval location only, not technique training labels; archive label-specific license not established."
+  },
+  "hashes": {
+    "benchmarks/offline-results/DC-035/reproduced/expanded-provisional-memory.json": "f60f9063cff2217455e2e072c2653240bcfc371cc309deb758f489c31842b2a4",
+    "mirrorcoach/positive_reference.py": "e4ed98233af751867b48ddcb556dda0bbdb1c5960d1358d23d7c31b7e1b17f42",
+    "mirrorcoach/positive_transfer.py": "4ab3b99fc9987f714f38626fad603bff48981513565692809809229ebd022775",
+    "scripts/audit_world_pose.py": "5aa05507053ef446847e5fd0e377bf1b23913d521e54dff13f2b18b2788faeba",
+    "scripts/replay_coaching_components.py": "1c099177e029a52299fef379557ec16877c893c723a0a1015b4ecc4e81b4a306",
+    "scripts/fetch_video_excerpt.py": "c4b25969a4d5f48ff110279667ee28322f5a840469dfe9878bb1c1a0c201ef3a",
+    "benchmarks/offline-results/DC-019/motion-model.json": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01",
+    "benchmarks/offline-results/DC-017/posture-model.json": "bf02d929a55f4c401d9d1a0bf31e6ae473fe0750f5d575909edd3092e4aa1bbe",
+    "scripts/evaluate_frozen_reference.py": "71ae75ba362fe09c0221e840e81f83c7f378c65775eb5bbe091fe5b54521369b"
+  },
+  "source_metadata_sha256": "c2f0dde40c9cafe15eabbe94c6c61f14ed746d7a705cb484c9a00ee542d9ca63",
+  "visual_gate_prespecified": "Required torso/hip/knee/ankle joints clear in at least5of6fixed samples; observed unloaded continuous lowering/rising matches exploratory context; otherwise abstain. Not technique/contact approval."
+}

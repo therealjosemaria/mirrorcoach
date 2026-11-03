@@ -1,0 +1,3175 @@
+{
+  "events": [
+    {
+      "id": "w01-rep1",
+      "source": "benchmarks/private/offline/dc030/w01.mp4",
+      "clock": 2.1875,
+      "status": "rejected_observation",
+      "reason": "Invalid contact state",
+      "plan": {
+        "cycle_index": 0,
+        "frame_indices": [
+          5,
+          21,
+          35
+        ],
+        "times": [
+          0.3125,
+          1.3125,
+          2.1875
+        ],
+        "frame_roles": [
+          "descent_support",
+          "bottom_support",
+          "result_available"
+        ],
+        "available_at_seconds": 2.1875,
+        "numeric_emitted_at_seconds": 2.1875,
+        "actual_standing_reached_seconds": 2.1875,
+        "movement_boundaries": {
+          "ascent_start": 1.3125,
+          "bottom_reached": 1.3125,
+          "descent_start": 0.3125,
+          "standing_reached": 2.1875
+        },
+        "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d"
+      }
+    },
+    {
+      "id": "w01-rep2",
+      "source": "benchmarks/private/offline/dc030/w01.mp4",
+      "clock": 3.6875,
+      "status": "rejected_observation",
+      "reason": "Invalid contact state",
+      "plan": {
+        "cycle_index": 1,
+        "frame_indices": [
+          35,
+          47,
+          59
+        ],
+        "times": [
+          2.1875,
+          2.9375,
+          3.6875
+        ],
+        "frame_roles": [
+          "descent_support",
+          "bottom_support",
+          "result_available"
+        ],
+        "available_at_seconds": 3.6875,
+        "numeric_emitted_at_seconds": 3.6875,
+        "actual_standing_reached_seconds": 3.5625,
+        "movement_boundaries": {
+          "ascent_start": 2.9375,
+          "bottom_reached": 2.9375,
+          "descent_start": 2.1875,
+          "standing_reached": 3.5625
+        },
+        "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d"
+      }
+    },
+    {
+      "id": "w01-rep3",
+      "source": "benchmarks/private/offline/dc030/w01.mp4",
+      "clock": 5.375,
+      "status": "rejected_observation",
+      "reason": "Invalid contact state",
+      "plan": {
+        "cycle_index": 2,
+        "frame_indices": [
+          61,
+          73,
+          86
+        ],
+        "times": [
+          3.8125,
+          4.5625,
+          5.375
+        ],
+        "frame_roles": [
+          "descent_support",
+          "bottom_support",
+          "result_available"
+        ],
+        "available_at_seconds": 5.375,
+        "numeric_emitted_at_seconds": 5.375,
+        "actual_standing_reached_seconds": 5.375,
+        "movement_boundaries": {
+          "ascent_start": 4.5625,
+          "bottom_reached": 4.5625,
+          "descent_start": 3.8125,
+          "standing_reached": 5.375
+        },
+        "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d"
+      }
+    },
+    {
+      "id": "w01-rep4",
+      "source": "benchmarks/private/offline/dc030/w01.mp4",
+      "clock": 6.9375,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d",
+        "last_input_seconds": 6.9375,
+        "review_mode": "offline_retrospective",
+        "posture": {
+          "state": "controlled",
+          "observation": "The man is performing a squat, and the torso is leaning forward, with the hips and knees moving in coordination.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "knee_range": {
+          "state": "reference_range_reinforcement",
+          "estimated_mean_excursion_degrees": 104.7574773241443,
+          "reference": "marine-bodyweight",
+          "tempo_seconds": {
+            "descent": 0.75,
+            "bottom_hold": 0.0,
+            "ascent": 0.8125,
+            "total": 1.5625
+          },
+          "measurement_status": "ready"
+        },
+        "foot_position": {
+          "state": "unclear",
+          "toe_direction": "unclear"
+        },
+        "foot_contact": {
+          "image_left_contact": "unclear",
+          "image_right_contact": "unclear",
+          "same_surface": "unclear",
+          "surface_geometry": "unclear"
+        },
+        "source_boundary_status": "unsupported",
+        "visual_observation": "The man's feet are in a similar stance in all three frames, with the left foot slightly lifted and the right foot planted, showing a consistent contact pattern on a flat, continuous surface.",
+        "contradictory_foot_evidence": false,
+        "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency. Activity is a model proposal, not an independent label. Reference context is explicitly supplied, not automatically recognized squat variation.",
+        "activity": {
+          "state": "bodyweight_squat",
+          "observation": "A man is performing a squat with his arms extended in front of him.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "experimental_component_coaching",
+        "evidence_plan": {
+          "cycle_index": 3,
+          "frame_indices": [
+            86,
+            98,
+            111
+          ],
+          "times": [
+            5.375,
+            6.125,
+            6.9375
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 6.9375,
+          "numeric_emitted_at_seconds": 6.9375,
+          "actual_standing_reached_seconds": 6.9375,
+          "movement_boundaries": {
+            "ascent_start": 6.125,
+            "bottom_reached": 6.125,
+            "descent_start": 5.375,
+            "standing_reached": 6.9375
+          },
+          "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d"
+        },
+        "sheet_sha256": "4b11347bef931a0ed369181ffc30379361a9ee027de8398faf99f41ece022c2e",
+        "label": "MM-Fit Workout 01 \u2014 12 seconds \u2014 repetition 4",
+        "source_foot_coverage": {
+          "foot_anchors_supported": false,
+          "unsupported": [
+            {
+              "support_frame": 1,
+              "landmark_index": 31,
+              "reason": "outside_source_frame"
+            },
+            {
+              "support_frame": 1,
+              "landmark_index": 32,
+              "reason": "outside_source_frame"
+            },
+            {
+              "support_frame": 2,
+              "landmark_index": 31,
+              "reason": "outside_source_frame"
+            },
+            {
+              "support_frame": 3,
+              "landmark_index": 31,
+              "reason": "outside_source_frame"
+            },
+            {
+              "support_frame": 3,
+              "landmark_index": 32,
+              "reason": "outside_source_frame"
+            }
+          ],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d",
+          "sheet_sha256": "4b11347bef931a0ed369181ffc30379361a9ee027de8398faf99f41ece022c2e",
+          "cache_sha256": "140216cd219ecbfed91390dc2384cd237653321bfde7e5133cba460c27699691"
+        },
+        "pt_cues": [
+          {
+            "component": "feet",
+            "action_id": "frame_feet_floor",
+            "text": "Step back until both feet and the floor are visible.",
+            "priority": 70,
+            "kind": "framing",
+            "evidence": "Contact/source coverage is not supported; no planted reassurance",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "knee_range",
+            "action_id": "repeat_depth",
+            "text": "Lower to that same depth again.",
+            "priority": 30,
+            "kind": "reinforcement",
+            "evidence": "Fresh measured range matches an accepted reference pattern",
+            "instruction_source_ids": []
+          }
+        ],
+        "narration": "Step back until both feet and the floor are visible. Lower to that same depth again.",
+        "action_candidates": [
+          {
+            "component": "feet",
+            "action_id": "frame_feet_floor",
+            "text": "Step back until both feet and the floor are visible.",
+            "priority": 70,
+            "kind": "framing",
+            "evidence": "Contact/source coverage is not supported; no planted reassurance",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "knee_range",
+            "action_id": "repeat_depth",
+            "text": "Lower to that same depth again.",
+            "priority": 30,
+            "kind": "reinforcement",
+            "evidence": "Fresh measured range matches an accepted reference pattern",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          }
+        ],
+        "tempo_action_diagnostics": {
+          "status": "within_reference_band",
+          "bands": {
+            "descent": {
+              "lower_seconds": 0.5,
+              "upper_seconds": 1.5,
+              "observed_seconds": 0.75
+            },
+            "ascent": {
+              "lower_seconds": 0.8125,
+              "upper_seconds": 1.375,
+              "observed_seconds": 0.8125
+            },
+            "bottom_hold": {
+              "lower_seconds": 0.0,
+              "upper_seconds": 0.25,
+              "observed_seconds": 0.0
+            }
+          },
+          "source_recordings": 2,
+          "source_cycles": 14,
+          "limits": "Two-frame interval allowance is proposed, not calibrated timing error. Empirical reference family, no Gaussian or population correctness claim."
+        },
+        "speech_policy": "specific_actions_v1",
+        "language_revision": "dc029_source_instruction_v2",
+        "speech_limits": "Experimental instruction selection, not independently approved corrective accuracy. Legacy measurements remain diagnostics; no spine shape inferred."
+      },
+      "session": {
+        "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d",
+        "available_at_seconds": 6.9375,
+        "measured_complete_cycles": 1,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {},
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w01-rep5",
+      "source": "benchmarks/private/offline/dc030/w01.mp4",
+      "clock": 8.5625,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d",
+        "last_input_seconds": 8.5625,
+        "review_mode": "offline_retrospective",
+        "posture": {
+          "state": "controlled",
+          "observation": "The man is performing a squat, and the torso is leaning forward, with the hips and knees moving in coordination.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "knee_range": {
+          "state": "reference_range_reinforcement",
+          "estimated_mean_excursion_degrees": 106.30021450180425,
+          "reference": "marine-bodyweight",
+          "tempo_seconds": {
+            "descent": 0.75,
+            "bottom_hold": 0.0,
+            "ascent": 0.8125,
+            "total": 1.5625
+          },
+          "measurement_status": "ready"
+        },
+        "foot_position": {
+          "state": "unclear",
+          "toe_direction": "unclear"
+        },
+        "foot_contact": {
+          "image_left_contact": "unclear",
+          "image_right_contact": "unclear",
+          "same_surface": "unclear",
+          "surface_geometry": "unclear"
+        },
+        "source_boundary_status": "unsupported",
+        "visual_observation": "The feet are in a similar stance in all three frames, with the left foot slightly lifted and the right foot planted, showing a consistent contact pattern on a flat, continuous surface.",
+        "contradictory_foot_evidence": false,
+        "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency. Activity is a model proposal, not an independent label. Reference context is explicitly supplied, not automatically recognized squat variation.",
+        "activity": {
+          "state": "bodyweight_squat",
+          "observation": "A man is performing a squat, bending his knees and hips while standing.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "experimental_component_coaching",
+        "evidence_plan": {
+          "cycle_index": 4,
+          "frame_indices": [
+            112,
+            124,
+            137
+          ],
+          "times": [
+            7.0,
+            7.75,
+            8.5625
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 8.5625,
+          "numeric_emitted_at_seconds": 8.5625,
+          "actual_standing_reached_seconds": 8.5625,
+          "movement_boundaries": {
+            "ascent_start": 7.75,
+            "bottom_reached": 7.75,
+            "descent_start": 7.0,
+            "standing_reached": 8.5625
+          },
+          "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d"
+        },
+        "sheet_sha256": "41e109e788a86533da6e8e0865c277ade7aa49dc315e30ed6adb2801baaa36ca",
+        "label": "MM-Fit Workout 01 \u2014 12 seconds \u2014 repetition 5",
+        "source_foot_coverage": {
+          "foot_anchors_supported": false,
+          "unsupported": [
+            {
+              "support_frame": 1,
+              "landmark_index": 31,
+              "reason": "outside_source_frame"
+            },
+            {
+              "support_frame": 1,
+              "landmark_index": 32,
+              "reason": "outside_source_frame"
+            },
+            {
+              "support_frame": 2,
+              "landmark_index": 31,
+              "reason": "outside_source_frame"
+            },
+            {
+              "support_frame": 3,
+              "landmark_index": 31,
+              "reason": "outside_source_frame"
+            },
+            {
+              "support_frame": 3,
+              "landmark_index": 32,
+              "reason": "outside_source_frame"
+            }
+          ],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d",
+          "sheet_sha256": "41e109e788a86533da6e8e0865c277ade7aa49dc315e30ed6adb2801baaa36ca",
+          "cache_sha256": "140216cd219ecbfed91390dc2384cd237653321bfde7e5133cba460c27699691"
+        },
+        "pt_cues": [
+          {
+            "component": "feet",
+            "action_id": "frame_feet_floor",
+            "text": "Step back until both feet and the floor are visible.",
+            "priority": 70,
+            "kind": "framing",
+            "evidence": "Contact/source coverage is not supported; no planted reassurance",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "knee_range",
+            "action_id": "repeat_depth",
+            "text": "Lower to that same depth again.",
+            "priority": 30,
+            "kind": "reinforcement",
+            "evidence": "Fresh measured range matches an accepted reference pattern",
+            "instruction_source_ids": []
+          }
+        ],
+        "narration": "Step back until both feet and the floor are visible. Lower to that same depth again.",
+        "action_candidates": [
+          {
+            "component": "feet",
+            "action_id": "frame_feet_floor",
+            "text": "Step back until both feet and the floor are visible.",
+            "priority": 70,
+            "kind": "framing",
+            "evidence": "Contact/source coverage is not supported; no planted reassurance",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "knee_range",
+            "action_id": "repeat_depth",
+            "text": "Lower to that same depth again.",
+            "priority": 30,
+            "kind": "reinforcement",
+            "evidence": "Fresh measured range matches an accepted reference pattern",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          }
+        ],
+        "tempo_action_diagnostics": {
+          "status": "within_reference_band",
+          "bands": {
+            "descent": {
+              "lower_seconds": 0.5,
+              "upper_seconds": 1.5,
+              "observed_seconds": 0.75
+            },
+            "ascent": {
+              "lower_seconds": 0.8125,
+              "upper_seconds": 1.375,
+              "observed_seconds": 0.8125
+            },
+            "bottom_hold": {
+              "lower_seconds": 0.0,
+              "upper_seconds": 0.25,
+              "observed_seconds": 0.0
+            }
+          },
+          "source_recordings": 2,
+          "source_cycles": 14,
+          "limits": "Two-frame interval allowance is proposed, not calibrated timing error. Empirical reference family, no Gaussian or population correctness claim."
+        },
+        "speech_policy": "specific_actions_v1",
+        "language_revision": "dc029_source_instruction_v2",
+        "speech_limits": "Experimental instruction selection, not independently approved corrective accuracy. Legacy measurements remain diagnostics; no spine shape inferred."
+      },
+      "session": {
+        "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d",
+        "available_at_seconds": 8.5625,
+        "measured_complete_cycles": 2,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {},
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w01-rep6",
+      "source": "benchmarks/private/offline/dc030/w01.mp4",
+      "clock": 10.0625,
+      "status": "rejected_observation",
+      "reason": "Invalid contact state",
+      "plan": {
+        "cycle_index": 5,
+        "frame_indices": [
+          137,
+          147,
+          161
+        ],
+        "times": [
+          8.5625,
+          9.1875,
+          10.0625
+        ],
+        "frame_roles": [
+          "descent_support",
+          "bottom_support",
+          "result_available"
+        ],
+        "available_at_seconds": 10.0625,
+        "numeric_emitted_at_seconds": 10.0625,
+        "actual_standing_reached_seconds": 10.0625,
+        "movement_boundaries": {
+          "ascent_start": 9.1875,
+          "bottom_reached": 9.1875,
+          "descent_start": 8.5625,
+          "standing_reached": 10.0625
+        },
+        "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d"
+      }
+    },
+    {
+      "id": "w01-rep7",
+      "source": "benchmarks/private/offline/dc030/w01.mp4",
+      "clock": 11.8125,
+      "status": "rejected_observation",
+      "reason": "Invalid contact state",
+      "plan": {
+        "cycle_index": 6,
+        "frame_indices": [
+          161,
+          175,
+          189
+        ],
+        "times": [
+          10.0625,
+          10.9375,
+          11.8125
+        ],
+        "frame_roles": [
+          "descent_support",
+          "bottom_support",
+          "result_available"
+        ],
+        "available_at_seconds": 11.8125,
+        "numeric_emitted_at_seconds": 11.8125,
+        "actual_standing_reached_seconds": 11.8125,
+        "movement_boundaries": {
+          "ascent_start": 10.9375,
+          "bottom_reached": 10.9375,
+          "descent_start": 10.0625,
+          "standing_reached": 11.8125
+        },
+        "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d"
+      }
+    },
+    {
+      "id": "w02-rep1",
+      "source": "benchmarks/private/offline/dc030/w02.mp4",
+      "clock": 2.0,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+        "last_input_seconds": 2.0,
+        "review_mode": "offline_retrospective",
+        "posture": {
+          "state": "controlled",
+          "observation": "The man is performing a squat, with his torso leaning forward and knees bent, and his hips and knees moving in coordination.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "knee_range": {
+          "state": "reference_knee_bend_suggestion",
+          "estimated_mean_excursion_degrees": 59.05560169301212,
+          "reference": "mmfit-w16",
+          "tempo_seconds": {
+            "descent": 0.875,
+            "bottom_hold": 0.0,
+            "ascent": 1.0625,
+            "total": 1.9375
+          },
+          "measurement_status": "ready"
+        },
+        "foot_position": {
+          "state": "stable",
+          "toe_direction": "appears_outward"
+        },
+        "foot_contact": {
+          "image_left_contact": "appears_planted",
+          "image_right_contact": "appears_planted",
+          "same_surface": "appears_same",
+          "surface_geometry": "appears_flat_continuous"
+        },
+        "source_boundary_status": "supported",
+        "visual_observation": "The man's feet are planted on a flat, continuous surface with no visible step or slope, and the stance appears stable with toes slightly outward in all three frames.",
+        "contradictory_foot_evidence": false,
+        "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency. Activity is a model proposal, not an independent label. Reference context is explicitly supplied, not automatically recognized squat variation.",
+        "activity": {
+          "state": "bodyweight_squat",
+          "observation": "A man is performing a squat, bending his knees and hips while lowering his body.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "experimental_component_coaching",
+        "evidence_plan": {
+          "cycle_index": 0,
+          "frame_indices": [
+            1,
+            15,
+            32
+          ],
+          "times": [
+            0.0625,
+            0.9375,
+            2.0
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 2.0,
+          "numeric_emitted_at_seconds": 2.0,
+          "actual_standing_reached_seconds": 2.0,
+          "movement_boundaries": {
+            "ascent_start": 0.9375,
+            "bottom_reached": 0.9375,
+            "descent_start": 0.0625,
+            "standing_reached": 2.0
+          },
+          "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526"
+        },
+        "sheet_sha256": "9d27264aacd3324ebf7b0014bade50330d05cdd92b6c3517951b239070231567",
+        "label": "MM-Fit Workout 02 \u2014 12 seconds \u2014 repetition 1",
+        "source_foot_coverage": {
+          "foot_anchors_supported": true,
+          "unsupported": [],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+          "sheet_sha256": "9d27264aacd3324ebf7b0014bade50330d05cdd92b6c3517951b239070231567",
+          "cache_sha256": "c952d321ac972e84d13860e79788d67eb06e4079de184cbbf264798c979b1095"
+        },
+        "pt_cues": [
+          {
+            "component": "knee_range",
+            "action_id": "increase_knee_bend",
+            "text": "Bend your knees a little more as you lower.",
+            "priority": 90,
+            "kind": "reference_adjustment",
+            "evidence": "Fresh knee-excursion comparison against the selected supported reference",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          }
+        ],
+        "narration": "Bend your knees a little more as you lower. Move your hips back as you bend your knees.",
+        "action_candidates": [
+          {
+            "component": "knee_range",
+            "action_id": "increase_knee_bend",
+            "text": "Bend your knees a little more as you lower.",
+            "priority": 90,
+            "kind": "reference_adjustment",
+            "evidence": "Fresh knee-excursion comparison against the selected supported reference",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          },
+          {
+            "component": "feet",
+            "action_id": "maintain_whole_foot",
+            "text": "Keep your whole foot on the floor.",
+            "priority": 10,
+            "kind": "reinforcement",
+            "evidence": "Whole-foot instruction adapted from source tripod-foot teaching; visible appearance only, no measured pressure or force",
+            "instruction_source_ids": [
+              "864563-support-246",
+              "737860-support-40"
+            ]
+          }
+        ],
+        "tempo_action_diagnostics": {
+          "status": "within_reference_band",
+          "bands": {
+            "descent": {
+              "lower_seconds": 0.5,
+              "upper_seconds": 1.5,
+              "observed_seconds": 0.875
+            },
+            "ascent": {
+              "lower_seconds": 0.8125,
+              "upper_seconds": 1.375,
+              "observed_seconds": 1.0625
+            },
+            "bottom_hold": {
+              "lower_seconds": 0.0,
+              "upper_seconds": 0.25,
+              "observed_seconds": 0.0
+            }
+          },
+          "source_recordings": 2,
+          "source_cycles": 14,
+          "limits": "Two-frame interval allowance is proposed, not calibrated timing error. Empirical reference family, no Gaussian or population correctness claim."
+        },
+        "speech_policy": "specific_actions_v1",
+        "language_revision": "dc029_source_instruction_v2",
+        "speech_limits": "Experimental instruction selection, not independently approved corrective accuracy. Legacy measurements remain diagnostics; no spine shape inferred."
+      },
+      "session": {
+        "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+        "available_at_seconds": 2.0,
+        "measured_complete_cycles": 1,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "increase_knee_bend": 1
+        },
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w02-rep2",
+      "source": "benchmarks/private/offline/dc030/w02.mp4",
+      "clock": 3.9375,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+        "last_input_seconds": 3.9375,
+        "review_mode": "offline_retrospective",
+        "posture": {
+          "state": "controlled",
+          "observation": "The person is performing a squat, with the torso leaning forward and knees bent, and the hips and knees moving in coordination.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "knee_range": {
+          "state": "reference_knee_bend_suggestion",
+          "estimated_mean_excursion_degrees": 55.80590175425828,
+          "reference": "mmfit-w16",
+          "tempo_seconds": {
+            "descent": 0.5625,
+            "bottom_hold": 0.0,
+            "ascent": 0.9375,
+            "total": 1.5
+          },
+          "measurement_status": "ready"
+        },
+        "foot_position": {
+          "state": "stable",
+          "toe_direction": "appears_outward"
+        },
+        "foot_contact": {
+          "image_left_contact": "appears_planted",
+          "image_right_contact": "appears_planted",
+          "same_surface": "appears_same",
+          "surface_geometry": "appears_flat_continuous"
+        },
+        "source_boundary_status": "supported",
+        "visual_observation": "In all three frames, the person's feet are planted on a flat, continuous surface with no visible step or slope, and the stance appears stable with toes slightly outward.",
+        "contradictory_foot_evidence": false,
+        "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency. Activity is a model proposal, not an independent label. Reference context is explicitly supplied, not automatically recognized squat variation.",
+        "activity": {
+          "state": "bodyweight_squat",
+          "observation": "A man is performing a squat, bending his knees and lowering his body.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "experimental_component_coaching",
+        "evidence_plan": {
+          "cycle_index": 1,
+          "frame_indices": [
+            39,
+            48,
+            63
+          ],
+          "times": [
+            2.4375,
+            3.0,
+            3.9375
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 3.9375,
+          "numeric_emitted_at_seconds": 3.9375,
+          "actual_standing_reached_seconds": 3.9375,
+          "movement_boundaries": {
+            "ascent_start": 3.0,
+            "bottom_reached": 3.0,
+            "descent_start": 2.4375,
+            "standing_reached": 3.9375
+          },
+          "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526"
+        },
+        "sheet_sha256": "a424a35f096595043ec9586c4dd5a1663731402cc56d5edbb5fdf7f5836353f0",
+        "label": "MM-Fit Workout 02 \u2014 12 seconds \u2014 repetition 2",
+        "source_foot_coverage": {
+          "foot_anchors_supported": true,
+          "unsupported": [],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+          "sheet_sha256": "a424a35f096595043ec9586c4dd5a1663731402cc56d5edbb5fdf7f5836353f0",
+          "cache_sha256": "c952d321ac972e84d13860e79788d67eb06e4079de184cbbf264798c979b1095"
+        },
+        "pt_cues": [
+          {
+            "component": "knee_range",
+            "action_id": "increase_knee_bend",
+            "text": "Bend your knees a little more as you lower.",
+            "priority": 90,
+            "kind": "reference_adjustment",
+            "evidence": "Fresh knee-excursion comparison against the selected supported reference",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          }
+        ],
+        "narration": "Bend your knees a little more as you lower. Move your hips back as you bend your knees.",
+        "action_candidates": [
+          {
+            "component": "knee_range",
+            "action_id": "increase_knee_bend",
+            "text": "Bend your knees a little more as you lower.",
+            "priority": 90,
+            "kind": "reference_adjustment",
+            "evidence": "Fresh knee-excursion comparison against the selected supported reference",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          },
+          {
+            "component": "feet",
+            "action_id": "maintain_whole_foot",
+            "text": "Keep your whole foot on the floor.",
+            "priority": 10,
+            "kind": "reinforcement",
+            "evidence": "Whole-foot instruction adapted from source tripod-foot teaching; visible appearance only, no measured pressure or force",
+            "instruction_source_ids": [
+              "864563-support-246",
+              "737860-support-40"
+            ]
+          }
+        ],
+        "tempo_action_diagnostics": {
+          "status": "within_reference_band",
+          "bands": {
+            "descent": {
+              "lower_seconds": 0.5,
+              "upper_seconds": 1.5,
+              "observed_seconds": 0.5625
+            },
+            "ascent": {
+              "lower_seconds": 0.8125,
+              "upper_seconds": 1.375,
+              "observed_seconds": 0.9375
+            },
+            "bottom_hold": {
+              "lower_seconds": 0.0,
+              "upper_seconds": 0.25,
+              "observed_seconds": 0.0
+            }
+          },
+          "source_recordings": 2,
+          "source_cycles": 14,
+          "limits": "Two-frame interval allowance is proposed, not calibrated timing error. Empirical reference family, no Gaussian or population correctness claim."
+        },
+        "speech_policy": "specific_actions_v1",
+        "language_revision": "dc029_source_instruction_v2",
+        "speech_limits": "Experimental instruction selection, not independently approved corrective accuracy. Legacy measurements remain diagnostics; no spine shape inferred."
+      },
+      "session": {
+        "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+        "available_at_seconds": 3.9375,
+        "measured_complete_cycles": 2,
+        "new_measured_cycle": true,
+        "pt_cues": [
+          {
+            "component": "knee_range",
+            "action_id": "increase_knee_bend",
+            "text": "Bend your knees a little more as you lower.",
+            "priority": 90,
+            "kind": "reference_adjustment",
+            "evidence": "Fresh knee-excursion comparison against the selected supported reference",
+            "instruction_source_ids": []
+          }
+        ],
+        "narration": "Bend your knees a little more as you lower.",
+        "candidate_streaks": {
+          "increase_knee_bend": 2
+        },
+        "status": "specific_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w02-rep3",
+      "source": "benchmarks/private/offline/dc030/w02.mp4",
+      "clock": 6.0625,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+        "last_input_seconds": 6.0625,
+        "review_mode": "offline_retrospective",
+        "posture": {
+          "state": "controlled",
+          "observation": "The man is performing a squat, with his torso leaning forward and knees bent, and his hips and knees moving in coordination.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "knee_range": {
+          "state": "reference_knee_bend_suggestion",
+          "estimated_mean_excursion_degrees": 56.49825702674092,
+          "reference": "mmfit-w16",
+          "tempo_seconds": {
+            "descent": 0.625,
+            "bottom_hold": 0.0,
+            "ascent": 0.875,
+            "total": 1.5
+          },
+          "measurement_status": "ready"
+        },
+        "foot_position": {
+          "state": "stable",
+          "toe_direction": "appears_outward"
+        },
+        "foot_contact": {
+          "image_left_contact": "appears_planted",
+          "image_right_contact": "appears_planted",
+          "same_surface": "appears_same",
+          "surface_geometry": "appears_flat_continuous"
+        },
+        "source_boundary_status": "supported",
+        "visual_observation": "In all three frames, the man's feet are planted on a flat, continuous surface with no visible step or slope, and the stance appears stable with toes slightly outward.",
+        "contradictory_foot_evidence": false,
+        "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency. Activity is a model proposal, not an independent label. Reference context is explicitly supplied, not automatically recognized squat variation.",
+        "activity": {
+          "state": "bodyweight_squat",
+          "observation": "A man is performing a squat, bending his knees and lowering his body.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "experimental_component_coaching",
+        "evidence_plan": {
+          "cycle_index": 2,
+          "frame_indices": [
+            72,
+            82,
+            97
+          ],
+          "times": [
+            4.5,
+            5.125,
+            6.0625
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 6.0625,
+          "numeric_emitted_at_seconds": 6.0625,
+          "actual_standing_reached_seconds": 6.0,
+          "movement_boundaries": {
+            "ascent_start": 5.125,
+            "bottom_reached": 5.125,
+            "descent_start": 4.5,
+            "standing_reached": 6.0
+          },
+          "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526"
+        },
+        "sheet_sha256": "0a7d6ade64137b8f85b668bca65ae14640494e7dc270aada6ce60f8ace3ac0dd",
+        "label": "MM-Fit Workout 02 \u2014 12 seconds \u2014 repetition 3",
+        "source_foot_coverage": {
+          "foot_anchors_supported": true,
+          "unsupported": [],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+          "sheet_sha256": "0a7d6ade64137b8f85b668bca65ae14640494e7dc270aada6ce60f8ace3ac0dd",
+          "cache_sha256": "c952d321ac972e84d13860e79788d67eb06e4079de184cbbf264798c979b1095"
+        },
+        "pt_cues": [
+          {
+            "component": "knee_range",
+            "action_id": "increase_knee_bend",
+            "text": "Bend your knees a little more as you lower.",
+            "priority": 90,
+            "kind": "reference_adjustment",
+            "evidence": "Fresh knee-excursion comparison against the selected supported reference",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          }
+        ],
+        "narration": "Bend your knees a little more as you lower. Move your hips back as you bend your knees.",
+        "action_candidates": [
+          {
+            "component": "knee_range",
+            "action_id": "increase_knee_bend",
+            "text": "Bend your knees a little more as you lower.",
+            "priority": 90,
+            "kind": "reference_adjustment",
+            "evidence": "Fresh knee-excursion comparison against the selected supported reference",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          },
+          {
+            "component": "feet",
+            "action_id": "maintain_whole_foot",
+            "text": "Keep your whole foot on the floor.",
+            "priority": 10,
+            "kind": "reinforcement",
+            "evidence": "Whole-foot instruction adapted from source tripod-foot teaching; visible appearance only, no measured pressure or force",
+            "instruction_source_ids": [
+              "864563-support-246",
+              "737860-support-40"
+            ]
+          }
+        ],
+        "tempo_action_diagnostics": {
+          "status": "within_reference_band",
+          "bands": {
+            "descent": {
+              "lower_seconds": 0.5,
+              "upper_seconds": 1.5,
+              "observed_seconds": 0.625
+            },
+            "ascent": {
+              "lower_seconds": 0.8125,
+              "upper_seconds": 1.375,
+              "observed_seconds": 0.875
+            },
+            "bottom_hold": {
+              "lower_seconds": 0.0,
+              "upper_seconds": 0.25,
+              "observed_seconds": 0.0
+            }
+          },
+          "source_recordings": 2,
+          "source_cycles": 14,
+          "limits": "Two-frame interval allowance is proposed, not calibrated timing error. Empirical reference family, no Gaussian or population correctness claim."
+        },
+        "speech_policy": "specific_actions_v1",
+        "language_revision": "dc029_source_instruction_v2",
+        "speech_limits": "Experimental instruction selection, not independently approved corrective accuracy. Legacy measurements remain diagnostics; no spine shape inferred."
+      },
+      "session": {
+        "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+        "available_at_seconds": 6.0625,
+        "measured_complete_cycles": 3,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "increase_knee_bend": 3
+        },
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w02-rep4",
+      "source": "benchmarks/private/offline/dc030/w02.mp4",
+      "clock": 8.1875,
+      "status": "rejected_observation",
+      "reason": "Invalid contact state",
+      "plan": {
+        "cycle_index": 3,
+        "frame_indices": [
+          105,
+          116,
+          131
+        ],
+        "times": [
+          6.5625,
+          7.25,
+          8.1875
+        ],
+        "frame_roles": [
+          "descent_support",
+          "bottom_support",
+          "result_available"
+        ],
+        "available_at_seconds": 8.1875,
+        "numeric_emitted_at_seconds": 8.1875,
+        "actual_standing_reached_seconds": 8.1875,
+        "movement_boundaries": {
+          "ascent_start": 7.25,
+          "bottom_reached": 7.25,
+          "descent_start": 6.5625,
+          "standing_reached": 8.1875
+        },
+        "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526"
+      }
+    },
+    {
+      "id": "w02-rep5",
+      "source": "benchmarks/private/offline/dc030/w02.mp4",
+      "clock": 10.3125,
+      "status": "rejected_observation",
+      "reason": "Invalid contact state",
+      "plan": {
+        "cycle_index": 4,
+        "frame_indices": [
+          141,
+          150,
+          165
+        ],
+        "times": [
+          8.8125,
+          9.375,
+          10.3125
+        ],
+        "frame_roles": [
+          "descent_support",
+          "bottom_support",
+          "result_available"
+        ],
+        "available_at_seconds": 10.3125,
+        "numeric_emitted_at_seconds": 10.3125,
+        "actual_standing_reached_seconds": 10.3125,
+        "movement_boundaries": {
+          "ascent_start": 9.375,
+          "bottom_reached": 9.375,
+          "descent_start": 8.8125,
+          "standing_reached": 10.3125
+        },
+        "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526"
+      }
+    },
+    {
+      "id": "w17-rep1",
+      "source": "benchmarks/private/offline/dc030/w17.mp4",
+      "clock": 1.875,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+        "last_input_seconds": 1.875,
+        "review_mode": "offline_retrospective",
+        "posture": {
+          "state": "visible_change",
+          "observation": "The person is in a squatting position, with their torso leaning forward and knees bent, and the hips are lowered relative to the torso.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "knee_range": {
+          "state": "reference_range_reinforcement",
+          "estimated_mean_excursion_degrees": 72.26787265656117,
+          "reference": "mmfit-w16",
+          "tempo_seconds": {
+            "descent": 0.875,
+            "bottom_hold": 0.0,
+            "ascent": 0.5625,
+            "total": 1.4375
+          },
+          "measurement_status": "ready"
+        },
+        "foot_position": {
+          "state": "stable",
+          "toe_direction": "appears_outward"
+        },
+        "foot_contact": {
+          "image_left_contact": "visible_heel_lift",
+          "image_right_contact": "visible_heel_lift",
+          "same_surface": "appears_same",
+          "surface_geometry": "appears_flat_continuous"
+        },
+        "source_boundary_status": "supported",
+        "visual_observation": "The person is standing in a stable, neutral stance with both feet on the same flat, continuous surface, and the toes are slightly outward, with visible heel lift on both feet.",
+        "contradictory_foot_evidence": false,
+        "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency. Activity is a model proposal, not an independent label. Reference context is explicitly supplied, not automatically recognized squat variation.",
+        "activity": {
+          "state": "bodyweight_squat",
+          "observation": "A man is performing a squat, bending his knees and hips while standing.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "experimental_component_coaching",
+        "evidence_plan": {
+          "cycle_index": 0,
+          "frame_indices": [
+            4,
+            18,
+            30
+          ],
+          "times": [
+            0.25,
+            1.125,
+            1.875
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 1.875,
+          "numeric_emitted_at_seconds": 1.875,
+          "actual_standing_reached_seconds": 1.6875,
+          "movement_boundaries": {
+            "ascent_start": 1.125,
+            "bottom_reached": 1.125,
+            "descent_start": 0.25,
+            "standing_reached": 1.6875
+          },
+          "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b"
+        },
+        "sheet_sha256": "0ac514f9b3c3d1f2b8bd70d7bb3135c21fefdbe47214fc92bd30b553b8919146",
+        "label": "MM-Fit Workout 17 \u2014 12 seconds \u2014 repetition 1",
+        "source_foot_coverage": {
+          "foot_anchors_supported": true,
+          "unsupported": [],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+          "sheet_sha256": "0ac514f9b3c3d1f2b8bd70d7bb3135c21fefdbe47214fc92bd30b553b8919146",
+          "cache_sha256": "6c1c9dfec446810daa20444d80fb36b834e976b881cc80e2d872ba7d37774112"
+        },
+        "pt_cues": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "tempo",
+            "action_id": "stand_slower",
+            "text": "Stand up a little slower.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": "Outside the selected accepted-reference phase band; not a universal speed judgement",
+            "instruction_source_ids": []
+          }
+        ],
+        "narration": "Keep your heels on the floor as you lower. Stand up a little slower.",
+        "action_candidates": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "tempo",
+            "action_id": "stand_slower",
+            "text": "Stand up a little slower.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": "Outside the selected accepted-reference phase band; not a universal speed judgement",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "knee_range",
+            "action_id": "repeat_depth",
+            "text": "Lower to that same depth again.",
+            "priority": 30,
+            "kind": "reinforcement",
+            "evidence": "Fresh measured range matches an accepted reference pattern",
+            "instruction_source_ids": []
+          }
+        ],
+        "tempo_action_diagnostics": {
+          "status": "reference_adjustment_proposed",
+          "bands": {
+            "descent": {
+              "lower_seconds": 0.5,
+              "upper_seconds": 1.5,
+              "observed_seconds": 0.875
+            },
+            "ascent": {
+              "lower_seconds": 0.8125,
+              "upper_seconds": 1.375,
+              "observed_seconds": 0.5625
+            },
+            "bottom_hold": {
+              "lower_seconds": 0.0,
+              "upper_seconds": 0.25,
+              "observed_seconds": 0.0
+            }
+          },
+          "source_recordings": 2,
+          "source_cycles": 14,
+          "limits": "Two-frame interval allowance is proposed, not calibrated timing error. Empirical reference family, no Gaussian or population correctness claim."
+        },
+        "speech_policy": "specific_actions_v1",
+        "language_revision": "dc029_source_instruction_v2",
+        "speech_limits": "Experimental instruction selection, not independently approved corrective accuracy. Legacy measurements remain diagnostics; no spine shape inferred."
+      },
+      "session": {
+        "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+        "available_at_seconds": 1.875,
+        "measured_complete_cycles": 1,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "heels_down": 1,
+          "stand_slower": 1
+        },
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w17-rep2",
+      "source": "benchmarks/private/offline/dc030/w17.mp4",
+      "clock": 3.9375,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+        "last_input_seconds": 3.9375,
+        "review_mode": "offline_retrospective",
+        "posture": {
+          "state": "visible_change",
+          "observation": "The person is in a squatting position, with their torso leaning forward and knees bent, and their hips and knees are moving in coordination.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "knee_range": {
+          "state": "reference_range_reinforcement",
+          "estimated_mean_excursion_degrees": 70.31376846551835,
+          "reference": "mmfit-w16",
+          "tempo_seconds": {
+            "descent": 0.875,
+            "bottom_hold": 0.0,
+            "ascent": 0.75,
+            "total": 1.625
+          },
+          "measurement_status": "ready"
+        },
+        "foot_position": {
+          "state": "stable",
+          "toe_direction": "appears_outward"
+        },
+        "foot_contact": {
+          "image_left_contact": "appears_planted",
+          "image_right_contact": "appears_planted",
+          "same_surface": "appears_same",
+          "surface_geometry": "appears_flat_continuous"
+        },
+        "source_boundary_status": "supported",
+        "visual_observation": "The feet are in a stable stance with the toes pointing outward, the left foot is planted on the ground, and the right foot is also planted on the flat surface, with no visible step or slope.",
+        "contradictory_foot_evidence": false,
+        "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency. Activity is a model proposal, not an independent label. Reference context is explicitly supplied, not automatically recognized squat variation.",
+        "activity": {
+          "state": "bodyweight_squat",
+          "observation": "A man is performing a bodyweight squat, bending his knees and hips while standing.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "experimental_component_coaching",
+        "evidence_plan": {
+          "cycle_index": 1,
+          "frame_indices": [
+            37,
+            51,
+            63
+          ],
+          "times": [
+            2.3125,
+            3.1875,
+            3.9375
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 3.9375,
+          "numeric_emitted_at_seconds": 3.9375,
+          "actual_standing_reached_seconds": 3.9375,
+          "movement_boundaries": {
+            "ascent_start": 3.1875,
+            "bottom_reached": 3.1875,
+            "descent_start": 2.3125,
+            "standing_reached": 3.9375
+          },
+          "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b"
+        },
+        "sheet_sha256": "020212b6fdf9f8b90ea26797b7531749ae9eba199524dddb3f8c37bfb26b70be",
+        "label": "MM-Fit Workout 17 \u2014 12 seconds \u2014 repetition 2",
+        "source_foot_coverage": {
+          "foot_anchors_supported": true,
+          "unsupported": [],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+          "sheet_sha256": "020212b6fdf9f8b90ea26797b7531749ae9eba199524dddb3f8c37bfb26b70be",
+          "cache_sha256": "6c1c9dfec446810daa20444d80fb36b834e976b881cc80e2d872ba7d37774112"
+        },
+        "pt_cues": [
+          {
+            "component": "tempo",
+            "action_id": "stand_slower",
+            "text": "Stand up a little slower.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": "Outside the selected accepted-reference phase band; not a universal speed judgement",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "knee_range",
+            "action_id": "repeat_depth",
+            "text": "Lower to that same depth again.",
+            "priority": 30,
+            "kind": "reinforcement",
+            "evidence": "Fresh measured range matches an accepted reference pattern",
+            "instruction_source_ids": []
+          }
+        ],
+        "narration": "Stand up a little slower. Lower to that same depth again.",
+        "action_candidates": [
+          {
+            "component": "tempo",
+            "action_id": "stand_slower",
+            "text": "Stand up a little slower.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": "Outside the selected accepted-reference phase band; not a universal speed judgement",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "knee_range",
+            "action_id": "repeat_depth",
+            "text": "Lower to that same depth again.",
+            "priority": 30,
+            "kind": "reinforcement",
+            "evidence": "Fresh measured range matches an accepted reference pattern",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "feet",
+            "action_id": "maintain_whole_foot",
+            "text": "Keep your whole foot on the floor.",
+            "priority": 10,
+            "kind": "reinforcement",
+            "evidence": "Whole-foot instruction adapted from source tripod-foot teaching; visible appearance only, no measured pressure or force",
+            "instruction_source_ids": [
+              "864563-support-246",
+              "737860-support-40"
+            ]
+          }
+        ],
+        "tempo_action_diagnostics": {
+          "status": "reference_adjustment_proposed",
+          "bands": {
+            "descent": {
+              "lower_seconds": 0.5,
+              "upper_seconds": 1.5,
+              "observed_seconds": 0.875
+            },
+            "ascent": {
+              "lower_seconds": 0.8125,
+              "upper_seconds": 1.375,
+              "observed_seconds": 0.75
+            },
+            "bottom_hold": {
+              "lower_seconds": 0.0,
+              "upper_seconds": 0.25,
+              "observed_seconds": 0.0
+            }
+          },
+          "source_recordings": 2,
+          "source_cycles": 14,
+          "limits": "Two-frame interval allowance is proposed, not calibrated timing error. Empirical reference family, no Gaussian or population correctness claim."
+        },
+        "speech_policy": "specific_actions_v1",
+        "language_revision": "dc029_source_instruction_v2",
+        "speech_limits": "Experimental instruction selection, not independently approved corrective accuracy. Legacy measurements remain diagnostics; no spine shape inferred."
+      },
+      "session": {
+        "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+        "available_at_seconds": 3.9375,
+        "measured_complete_cycles": 2,
+        "new_measured_cycle": true,
+        "pt_cues": [
+          {
+            "component": "tempo",
+            "action_id": "stand_slower",
+            "text": "Stand up a little slower.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": "Outside the selected accepted-reference phase band; not a universal speed judgement",
+            "instruction_source_ids": []
+          }
+        ],
+        "narration": "Stand up a little slower.",
+        "candidate_streaks": {
+          "stand_slower": 2
+        },
+        "status": "specific_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w17-rep3",
+      "source": "benchmarks/private/offline/dc030/w17.mp4",
+      "clock": 6.0625,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+        "last_input_seconds": 6.0625,
+        "review_mode": "offline_retrospective",
+        "posture": {
+          "state": "controlled",
+          "observation": "The person is in a squatting position, with their torso leaning forward and knees bent, and their hips and knees are moving in coordination.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "knee_range": {
+          "state": "reference_range_reinforcement",
+          "estimated_mean_excursion_degrees": 71.31295816542453,
+          "reference": "mmfit-w16",
+          "tempo_seconds": {
+            "descent": 0.8125,
+            "bottom_hold": 0.0,
+            "ascent": 0.75,
+            "total": 1.5625
+          },
+          "measurement_status": "ready"
+        },
+        "foot_position": {
+          "state": "stable",
+          "toe_direction": "appears_outward"
+        },
+        "foot_contact": {
+          "image_left_contact": "visible_heel_lift",
+          "image_right_contact": "visible_heel_lift",
+          "same_surface": "appears_same",
+          "surface_geometry": "appears_flat_continuous"
+        },
+        "source_boundary_status": "supported",
+        "visual_observation": "The person is standing in a stable, neutral stance with both feet on the same flat, continuous surface, and the toes are slightly outward, with visible heel lift on both feet.",
+        "contradictory_foot_evidence": false,
+        "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency. Activity is a model proposal, not an independent label. Reference context is explicitly supplied, not automatically recognized squat variation.",
+        "activity": {
+          "state": "bodyweight_squat",
+          "observation": "A man is performing a squat, bending his knees and hips while standing upright.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "experimental_component_coaching",
+        "evidence_plan": {
+          "cycle_index": 2,
+          "frame_indices": [
+            72,
+            85,
+            97
+          ],
+          "times": [
+            4.5,
+            5.3125,
+            6.0625
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 6.0625,
+          "numeric_emitted_at_seconds": 6.0625,
+          "actual_standing_reached_seconds": 6.0625,
+          "movement_boundaries": {
+            "ascent_start": 5.3125,
+            "bottom_reached": 5.3125,
+            "descent_start": 4.5,
+            "standing_reached": 6.0625
+          },
+          "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b"
+        },
+        "sheet_sha256": "b47993faedf2a06b3631beec09fe9713b6c9debf5359471e9392c1c7891b6357",
+        "label": "MM-Fit Workout 17 \u2014 12 seconds \u2014 repetition 3",
+        "source_foot_coverage": {
+          "foot_anchors_supported": true,
+          "unsupported": [],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+          "sheet_sha256": "b47993faedf2a06b3631beec09fe9713b6c9debf5359471e9392c1c7891b6357",
+          "cache_sha256": "6c1c9dfec446810daa20444d80fb36b834e976b881cc80e2d872ba7d37774112"
+        },
+        "pt_cues": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "tempo",
+            "action_id": "stand_slower",
+            "text": "Stand up a little slower.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": "Outside the selected accepted-reference phase band; not a universal speed judgement",
+            "instruction_source_ids": []
+          }
+        ],
+        "narration": "Keep your heels on the floor as you lower. Stand up a little slower.",
+        "action_candidates": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "tempo",
+            "action_id": "stand_slower",
+            "text": "Stand up a little slower.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": "Outside the selected accepted-reference phase band; not a universal speed judgement",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "knee_range",
+            "action_id": "repeat_depth",
+            "text": "Lower to that same depth again.",
+            "priority": 30,
+            "kind": "reinforcement",
+            "evidence": "Fresh measured range matches an accepted reference pattern",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          }
+        ],
+        "tempo_action_diagnostics": {
+          "status": "reference_adjustment_proposed",
+          "bands": {
+            "descent": {
+              "lower_seconds": 0.5,
+              "upper_seconds": 1.5,
+              "observed_seconds": 0.8125
+            },
+            "ascent": {
+              "lower_seconds": 0.8125,
+              "upper_seconds": 1.375,
+              "observed_seconds": 0.75
+            },
+            "bottom_hold": {
+              "lower_seconds": 0.0,
+              "upper_seconds": 0.25,
+              "observed_seconds": 0.0
+            }
+          },
+          "source_recordings": 2,
+          "source_cycles": 14,
+          "limits": "Two-frame interval allowance is proposed, not calibrated timing error. Empirical reference family, no Gaussian or population correctness claim."
+        },
+        "speech_policy": "specific_actions_v1",
+        "language_revision": "dc029_source_instruction_v2",
+        "speech_limits": "Experimental instruction selection, not independently approved corrective accuracy. Legacy measurements remain diagnostics; no spine shape inferred."
+      },
+      "session": {
+        "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+        "available_at_seconds": 6.0625,
+        "measured_complete_cycles": 3,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "heels_down": 1,
+          "stand_slower": 3
+        },
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w17-rep4",
+      "source": "benchmarks/private/offline/dc030/w17.mp4",
+      "clock": 8.3125,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+        "last_input_seconds": 8.3125,
+        "review_mode": "offline_retrospective",
+        "activity": {
+          "state": "other_activity",
+          "observation": "A man is in a squatting position, bending his knees and lowering his body.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "no_squat_coaching",
+        "limits": "Activity proposal on three selected frames, not validated continuous recognition.",
+        "evidence_plan": {
+          "cycle_index": 3,
+          "frame_indices": [
+            110,
+            121,
+            133
+          ],
+          "times": [
+            6.875,
+            7.5625,
+            8.3125
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 8.3125,
+          "numeric_emitted_at_seconds": 8.3125,
+          "actual_standing_reached_seconds": 8.1875,
+          "movement_boundaries": {
+            "ascent_start": 7.5625,
+            "bottom_reached": 7.5625,
+            "descent_start": 6.875,
+            "standing_reached": 8.1875
+          },
+          "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b"
+        },
+        "sheet_sha256": "5147bda000c82017796f088a5a94eddf4ec0ec7b67fba3a8d6ab9dc537f43d2c",
+        "label": "MM-Fit Workout 17 \u2014 12 seconds \u2014 repetition 4",
+        "source_foot_coverage": {
+          "foot_anchors_supported": true,
+          "unsupported": [],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+          "sheet_sha256": "5147bda000c82017796f088a5a94eddf4ec0ec7b67fba3a8d6ab9dc537f43d2c",
+          "cache_sha256": "6c1c9dfec446810daa20444d80fb36b834e976b881cc80e2d872ba7d37774112"
+        },
+        "pt_cues": [],
+        "narration": "",
+        "action_candidates": [],
+        "speech_policy": "specific_actions_v1"
+      },
+      "session": {
+        "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+        "available_at_seconds": 8.3125,
+        "measured_complete_cycles": 3,
+        "new_measured_cycle": false,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {},
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w17-rep5",
+      "source": "benchmarks/private/offline/dc030/w17.mp4",
+      "clock": 10.4375,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+        "last_input_seconds": 10.4375,
+        "review_mode": "offline_retrospective",
+        "activity": {
+          "state": "other_activity",
+          "observation": "A man is sitting on the floor and then stands up.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "no_squat_coaching",
+        "limits": "Activity proposal on three selected frames, not validated continuous recognition.",
+        "evidence_plan": {
+          "cycle_index": 4,
+          "frame_indices": [
+            144,
+            156,
+            167
+          ],
+          "times": [
+            9.0,
+            9.75,
+            10.4375
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 10.4375,
+          "numeric_emitted_at_seconds": 10.4375,
+          "actual_standing_reached_seconds": 10.4375,
+          "movement_boundaries": {
+            "ascent_start": 9.75,
+            "bottom_reached": 9.75,
+            "descent_start": 9.0,
+            "standing_reached": 10.4375
+          },
+          "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b"
+        },
+        "sheet_sha256": "b2840e2a3f4d89316b022ffcdeffee131f4395a67e482987ea8cc7a3e86114ff",
+        "label": "MM-Fit Workout 17 \u2014 12 seconds \u2014 repetition 5",
+        "source_foot_coverage": {
+          "foot_anchors_supported": true,
+          "unsupported": [],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+          "sheet_sha256": "b2840e2a3f4d89316b022ffcdeffee131f4395a67e482987ea8cc7a3e86114ff",
+          "cache_sha256": "6c1c9dfec446810daa20444d80fb36b834e976b881cc80e2d872ba7d37774112"
+        },
+        "pt_cues": [],
+        "narration": "",
+        "action_candidates": [],
+        "speech_policy": "specific_actions_v1"
+      },
+      "session": {
+        "source_video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+        "available_at_seconds": 10.4375,
+        "measured_complete_cycles": 3,
+        "new_measured_cycle": false,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {},
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w19-rep1",
+      "source": "benchmarks/private/offline/dc030/w19.mp4",
+      "clock": 2.375,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "last_input_seconds": 2.375,
+        "review_mode": "offline_retrospective",
+        "posture": {
+          "state": "controlled",
+          "observation": "The person is performing a squat, with the torso leaning forward and the knees bending, and the hips and knees moving in coordination.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "knee_range": {
+          "state": "reference_difference_needs_context",
+          "estimated_mean_excursion_degrees": 63.293701464052106,
+          "reference": null,
+          "tempo_seconds": {
+            "descent": 0.875,
+            "bottom_hold": 0.0,
+            "ascent": 0.875,
+            "total": 1.75
+          },
+          "measurement_status": "ready"
+        },
+        "foot_position": {
+          "state": "stable",
+          "toe_direction": "appears_outward"
+        },
+        "foot_contact": {
+          "image_left_contact": "appears_planted",
+          "image_right_contact": "appears_planted",
+          "same_surface": "appears_same",
+          "surface_geometry": "appears_flat_continuous"
+        },
+        "source_boundary_status": "supported",
+        "visual_observation": "In all three frames, the person's feet are planted on a flat, continuous surface with no visible step or slope, and the stance appears stable with toes slightly outward.",
+        "contradictory_foot_evidence": false,
+        "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency. Activity is a model proposal, not an independent label. Reference context is explicitly supplied, not automatically recognized squat variation.",
+        "activity": {
+          "state": "bodyweight_squat",
+          "observation": "A person is performing a squat, bending their knees and hips while standing.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "experimental_component_coaching",
+        "evidence_plan": {
+          "cycle_index": 0,
+          "frame_indices": [
+            10,
+            24,
+            38
+          ],
+          "times": [
+            0.625,
+            1.5,
+            2.375
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 2.375,
+          "numeric_emitted_at_seconds": 2.375,
+          "actual_standing_reached_seconds": 2.375,
+          "movement_boundaries": {
+            "ascent_start": 1.5,
+            "bottom_reached": 1.5,
+            "descent_start": 0.625,
+            "standing_reached": 2.375
+          },
+          "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd"
+        },
+        "sheet_sha256": "f1a84884b2928d5348e276d7cab9d3739d59647fd894e5c07afce6c1d1b40dcd",
+        "label": "MM-Fit Workout 19 \u2014 12 seconds \u2014 repetition 1",
+        "source_foot_coverage": {
+          "foot_anchors_supported": true,
+          "unsupported": [],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+          "sheet_sha256": "f1a84884b2928d5348e276d7cab9d3739d59647fd894e5c07afce6c1d1b40dcd",
+          "cache_sha256": "6b4a5fa2fa2d0fa1d0e0b03f741faef7eed293a71eaa9405b20c442be6bc6887"
+        },
+        "pt_cues": [
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          },
+          {
+            "component": "feet",
+            "action_id": "maintain_whole_foot",
+            "text": "Keep your whole foot on the floor.",
+            "priority": 10,
+            "kind": "reinforcement",
+            "evidence": "Whole-foot instruction adapted from source tripod-foot teaching; visible appearance only, no measured pressure or force",
+            "instruction_source_ids": [
+              "864563-support-246",
+              "737860-support-40"
+            ]
+          }
+        ],
+        "narration": "Move your hips back as you bend your knees. Keep your whole foot on the floor.",
+        "action_candidates": [
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          },
+          {
+            "component": "feet",
+            "action_id": "maintain_whole_foot",
+            "text": "Keep your whole foot on the floor.",
+            "priority": 10,
+            "kind": "reinforcement",
+            "evidence": "Whole-foot instruction adapted from source tripod-foot teaching; visible appearance only, no measured pressure or force",
+            "instruction_source_ids": [
+              "864563-support-246",
+              "737860-support-40"
+            ]
+          }
+        ],
+        "tempo_action_diagnostics": {
+          "status": "within_reference_band",
+          "bands": {
+            "descent": {
+              "lower_seconds": 0.5,
+              "upper_seconds": 1.5,
+              "observed_seconds": 0.875
+            },
+            "ascent": {
+              "lower_seconds": 0.8125,
+              "upper_seconds": 1.375,
+              "observed_seconds": 0.875
+            },
+            "bottom_hold": {
+              "lower_seconds": 0.0,
+              "upper_seconds": 0.25,
+              "observed_seconds": 0.0
+            }
+          },
+          "source_recordings": 2,
+          "source_cycles": 14,
+          "limits": "Two-frame interval allowance is proposed, not calibrated timing error. Empirical reference family, no Gaussian or population correctness claim."
+        },
+        "speech_policy": "specific_actions_v1",
+        "language_revision": "dc029_source_instruction_v2",
+        "speech_limits": "Experimental instruction selection, not independently approved corrective accuracy. Legacy measurements remain diagnostics; no spine shape inferred."
+      },
+      "session": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "available_at_seconds": 2.375,
+        "measured_complete_cycles": 1,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {},
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w19-rep2",
+      "source": "benchmarks/private/offline/dc030/w19.mp4",
+      "clock": 4.0625,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "last_input_seconds": 4.0625,
+        "review_mode": "offline_retrospective",
+        "posture": {
+          "state": "controlled",
+          "observation": "The person is performing a squat, with the torso leaning forward and knees bent, and the hips and knees moving in coordination.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "knee_range": {
+          "state": "reference_difference_needs_context",
+          "estimated_mean_excursion_degrees": 62.223586312902626,
+          "reference": null,
+          "tempo_seconds": {
+            "descent": 0.75,
+            "bottom_hold": 0.0,
+            "ascent": 0.6875,
+            "total": 1.4375
+          },
+          "measurement_status": "ready"
+        },
+        "foot_position": {
+          "state": "stable",
+          "toe_direction": "appears_outward"
+        },
+        "foot_contact": {
+          "image_left_contact": "visible_heel_lift",
+          "image_right_contact": "visible_heel_lift",
+          "same_surface": "appears_same",
+          "surface_geometry": "appears_flat_continuous"
+        },
+        "source_boundary_status": "supported",
+        "visual_observation": "In all three frames, the person's feet are on a flat, continuous surface with no visible step or slope. The left foot is slightly lifted, and the right foot is planted, with toes pointing outward. The stance is stable and the feet are in a similar position across the frames.",
+        "contradictory_foot_evidence": false,
+        "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency. Activity is a model proposal, not an independent label. Reference context is explicitly supplied, not automatically recognized squat variation.",
+        "activity": {
+          "state": "bodyweight_squat",
+          "observation": "A person is performing a squat, bending their knees and hips while standing.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "experimental_component_coaching",
+        "evidence_plan": {
+          "cycle_index": 1,
+          "frame_indices": [
+            40,
+            52,
+            65
+          ],
+          "times": [
+            2.5,
+            3.25,
+            4.0625
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 4.0625,
+          "numeric_emitted_at_seconds": 4.0625,
+          "actual_standing_reached_seconds": 3.9375,
+          "movement_boundaries": {
+            "ascent_start": 3.25,
+            "bottom_reached": 3.25,
+            "descent_start": 2.5,
+            "standing_reached": 3.9375
+          },
+          "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd"
+        },
+        "sheet_sha256": "11119b40b88201aea491b239752726e903a3893f3b3eaced9e9a810fed2a7643",
+        "label": "MM-Fit Workout 19 \u2014 12 seconds \u2014 repetition 2",
+        "source_foot_coverage": {
+          "foot_anchors_supported": true,
+          "unsupported": [],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+          "sheet_sha256": "11119b40b88201aea491b239752726e903a3893f3b3eaced9e9a810fed2a7643",
+          "cache_sha256": "6b4a5fa2fa2d0fa1d0e0b03f741faef7eed293a71eaa9405b20c442be6bc6887"
+        },
+        "pt_cues": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "tempo",
+            "action_id": "stand_slower",
+            "text": "Stand up a little slower.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": "Outside the selected accepted-reference phase band; not a universal speed judgement",
+            "instruction_source_ids": []
+          }
+        ],
+        "narration": "Keep your heels on the floor as you lower. Stand up a little slower.",
+        "action_candidates": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "tempo",
+            "action_id": "stand_slower",
+            "text": "Stand up a little slower.",
+            "priority": 80,
+            "kind": "reference_pace_adjustment",
+            "evidence": "Outside the selected accepted-reference phase band; not a universal speed judgement",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          }
+        ],
+        "tempo_action_diagnostics": {
+          "status": "reference_adjustment_proposed",
+          "bands": {
+            "descent": {
+              "lower_seconds": 0.5,
+              "upper_seconds": 1.5,
+              "observed_seconds": 0.75
+            },
+            "ascent": {
+              "lower_seconds": 0.8125,
+              "upper_seconds": 1.375,
+              "observed_seconds": 0.6875
+            },
+            "bottom_hold": {
+              "lower_seconds": 0.0,
+              "upper_seconds": 0.25,
+              "observed_seconds": 0.0
+            }
+          },
+          "source_recordings": 2,
+          "source_cycles": 14,
+          "limits": "Two-frame interval allowance is proposed, not calibrated timing error. Empirical reference family, no Gaussian or population correctness claim."
+        },
+        "speech_policy": "specific_actions_v1",
+        "language_revision": "dc029_source_instruction_v2",
+        "speech_limits": "Experimental instruction selection, not independently approved corrective accuracy. Legacy measurements remain diagnostics; no spine shape inferred."
+      },
+      "session": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "available_at_seconds": 4.0625,
+        "measured_complete_cycles": 2,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "heels_down": 1,
+          "stand_slower": 1
+        },
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w19-rep3",
+      "source": "benchmarks/private/offline/dc030/w19.mp4",
+      "clock": 5.75,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "last_input_seconds": 5.75,
+        "review_mode": "offline_retrospective",
+        "posture": {
+          "state": "controlled",
+          "observation": "The person is performing a squat, with the torso leaning forward and the knees bending to lower the body.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "knee_range": {
+          "state": "reference_knee_bend_suggestion",
+          "estimated_mean_excursion_degrees": 60.360036573555405,
+          "reference": "mmfit-w16",
+          "tempo_seconds": {
+            "descent": 0.75,
+            "bottom_hold": 0.0,
+            "ascent": 0.8125,
+            "total": 1.5625
+          },
+          "measurement_status": "ready"
+        },
+        "foot_position": {
+          "state": "stable",
+          "toe_direction": "appears_outward"
+        },
+        "foot_contact": {
+          "image_left_contact": "visible_heel_lift",
+          "image_right_contact": "visible_heel_lift",
+          "same_surface": "appears_same",
+          "surface_geometry": "appears_flat_continuous"
+        },
+        "source_boundary_status": "supported",
+        "visual_observation": "In all three frames, the person's feet are on a flat, continuous surface with no visible step or slope. The left foot is slightly lifted, and the right foot is planted, with toes pointing outward. The stance is stable and the feet are in a similar position across the frames.",
+        "contradictory_foot_evidence": false,
+        "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency. Activity is a model proposal, not an independent label. Reference context is explicitly supplied, not automatically recognized squat variation.",
+        "activity": {
+          "state": "bodyweight_squat",
+          "observation": "A person is performing a squat, bending their knees and hips while lowering their body.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "experimental_component_coaching",
+        "evidence_plan": {
+          "cycle_index": 2,
+          "frame_indices": [
+            67,
+            79,
+            92
+          ],
+          "times": [
+            4.1875,
+            4.9375,
+            5.75
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 5.75,
+          "numeric_emitted_at_seconds": 5.75,
+          "actual_standing_reached_seconds": 5.75,
+          "movement_boundaries": {
+            "ascent_start": 4.9375,
+            "bottom_reached": 4.9375,
+            "descent_start": 4.1875,
+            "standing_reached": 5.75
+          },
+          "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd"
+        },
+        "sheet_sha256": "d34a2e7a2145f47a597b1ecf3d988fc0e720f016a235de06e6d9a5c8fe73ad78",
+        "label": "MM-Fit Workout 19 \u2014 12 seconds \u2014 repetition 3",
+        "source_foot_coverage": {
+          "foot_anchors_supported": true,
+          "unsupported": [],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+          "sheet_sha256": "d34a2e7a2145f47a597b1ecf3d988fc0e720f016a235de06e6d9a5c8fe73ad78",
+          "cache_sha256": "6b4a5fa2fa2d0fa1d0e0b03f741faef7eed293a71eaa9405b20c442be6bc6887"
+        },
+        "pt_cues": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "knee_range",
+            "action_id": "increase_knee_bend",
+            "text": "Bend your knees a little more as you lower.",
+            "priority": 90,
+            "kind": "reference_adjustment",
+            "evidence": "Fresh knee-excursion comparison against the selected supported reference",
+            "instruction_source_ids": []
+          }
+        ],
+        "narration": "Keep your heels on the floor as you lower. Bend your knees a little more as you lower.",
+        "action_candidates": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "knee_range",
+            "action_id": "increase_knee_bend",
+            "text": "Bend your knees a little more as you lower.",
+            "priority": 90,
+            "kind": "reference_adjustment",
+            "evidence": "Fresh knee-excursion comparison against the selected supported reference",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          }
+        ],
+        "tempo_action_diagnostics": {
+          "status": "within_reference_band",
+          "bands": {
+            "descent": {
+              "lower_seconds": 0.5,
+              "upper_seconds": 1.5,
+              "observed_seconds": 0.75
+            },
+            "ascent": {
+              "lower_seconds": 0.8125,
+              "upper_seconds": 1.375,
+              "observed_seconds": 0.8125
+            },
+            "bottom_hold": {
+              "lower_seconds": 0.0,
+              "upper_seconds": 0.25,
+              "observed_seconds": 0.0
+            }
+          },
+          "source_recordings": 2,
+          "source_cycles": 14,
+          "limits": "Two-frame interval allowance is proposed, not calibrated timing error. Empirical reference family, no Gaussian or population correctness claim."
+        },
+        "speech_policy": "specific_actions_v1",
+        "language_revision": "dc029_source_instruction_v2",
+        "speech_limits": "Experimental instruction selection, not independently approved corrective accuracy. Legacy measurements remain diagnostics; no spine shape inferred."
+      },
+      "session": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "available_at_seconds": 5.75,
+        "measured_complete_cycles": 3,
+        "new_measured_cycle": true,
+        "pt_cues": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          }
+        ],
+        "narration": "Keep your heels on the floor as you lower.",
+        "candidate_streaks": {
+          "heels_down": 2,
+          "increase_knee_bend": 1
+        },
+        "status": "specific_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w19-rep4",
+      "source": "benchmarks/private/offline/dc030/w19.mp4",
+      "clock": 7.375,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "last_input_seconds": 7.375,
+        "review_mode": "offline_retrospective",
+        "posture": {
+          "state": "controlled",
+          "observation": "The person is performing a squat, with the torso leaning forward and the knees bending to lower the body.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "knee_range": {
+          "state": "reference_knee_bend_suggestion",
+          "estimated_mean_excursion_degrees": 61.69886038442483,
+          "reference": "mmfit-w16",
+          "tempo_seconds": {
+            "descent": 0.5625,
+            "bottom_hold": 0.0,
+            "ascent": 0.8125,
+            "total": 1.375
+          },
+          "measurement_status": "ready"
+        },
+        "foot_position": {
+          "state": "stable",
+          "toe_direction": "appears_outward"
+        },
+        "foot_contact": {
+          "image_left_contact": "visible_heel_lift",
+          "image_right_contact": "visible_heel_lift",
+          "same_surface": "appears_same",
+          "surface_geometry": "appears_flat_continuous"
+        },
+        "source_boundary_status": "supported",
+        "visual_observation": "In all three frames, the person's feet are on a flat, continuous surface with no visible step or slope. The left foot is slightly lifted, and the right foot is planted, with toes pointing outward. The stance is stable and the feet are in a similar position across the frames.",
+        "contradictory_foot_evidence": false,
+        "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency. Activity is a model proposal, not an independent label. Reference context is explicitly supplied, not automatically recognized squat variation.",
+        "activity": {
+          "state": "bodyweight_squat",
+          "observation": "A person is performing a squat, bending their knees and hips while standing on a mat.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "experimental_component_coaching",
+        "evidence_plan": {
+          "cycle_index": 3,
+          "frame_indices": [
+            96,
+            105,
+            118
+          ],
+          "times": [
+            6.0,
+            6.5625,
+            7.375
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 7.375,
+          "numeric_emitted_at_seconds": 7.375,
+          "actual_standing_reached_seconds": 7.375,
+          "movement_boundaries": {
+            "ascent_start": 6.5625,
+            "bottom_reached": 6.5625,
+            "descent_start": 6.0,
+            "standing_reached": 7.375
+          },
+          "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd"
+        },
+        "sheet_sha256": "2873e130125443aba24cef1b0cc484920b0710d6326e7cb1762c3c55e30b68fb",
+        "label": "MM-Fit Workout 19 \u2014 12 seconds \u2014 repetition 4",
+        "source_foot_coverage": {
+          "foot_anchors_supported": true,
+          "unsupported": [],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+          "sheet_sha256": "2873e130125443aba24cef1b0cc484920b0710d6326e7cb1762c3c55e30b68fb",
+          "cache_sha256": "6b4a5fa2fa2d0fa1d0e0b03f741faef7eed293a71eaa9405b20c442be6bc6887"
+        },
+        "pt_cues": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "knee_range",
+            "action_id": "increase_knee_bend",
+            "text": "Bend your knees a little more as you lower.",
+            "priority": 90,
+            "kind": "reference_adjustment",
+            "evidence": "Fresh knee-excursion comparison against the selected supported reference",
+            "instruction_source_ids": []
+          }
+        ],
+        "narration": "Keep your heels on the floor as you lower. Bend your knees a little more as you lower.",
+        "action_candidates": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "knee_range",
+            "action_id": "increase_knee_bend",
+            "text": "Bend your knees a little more as you lower.",
+            "priority": 90,
+            "kind": "reference_adjustment",
+            "evidence": "Fresh knee-excursion comparison against the selected supported reference",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          }
+        ],
+        "tempo_action_diagnostics": {
+          "status": "within_reference_band",
+          "bands": {
+            "descent": {
+              "lower_seconds": 0.5,
+              "upper_seconds": 1.5,
+              "observed_seconds": 0.5625
+            },
+            "ascent": {
+              "lower_seconds": 0.8125,
+              "upper_seconds": 1.375,
+              "observed_seconds": 0.8125
+            },
+            "bottom_hold": {
+              "lower_seconds": 0.0,
+              "upper_seconds": 0.25,
+              "observed_seconds": 0.0
+            }
+          },
+          "source_recordings": 2,
+          "source_cycles": 14,
+          "limits": "Two-frame interval allowance is proposed, not calibrated timing error. Empirical reference family, no Gaussian or population correctness claim."
+        },
+        "speech_policy": "specific_actions_v1",
+        "language_revision": "dc029_source_instruction_v2",
+        "speech_limits": "Experimental instruction selection, not independently approved corrective accuracy. Legacy measurements remain diagnostics; no spine shape inferred."
+      },
+      "session": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "available_at_seconds": 7.375,
+        "measured_complete_cycles": 4,
+        "new_measured_cycle": true,
+        "pt_cues": [
+          {
+            "component": "knee_range",
+            "action_id": "increase_knee_bend",
+            "text": "Bend your knees a little more as you lower.",
+            "priority": 90,
+            "kind": "reference_adjustment",
+            "evidence": "Fresh knee-excursion comparison against the selected supported reference",
+            "instruction_source_ids": []
+          }
+        ],
+        "narration": "Bend your knees a little more as you lower.",
+        "candidate_streaks": {
+          "heels_down": 3,
+          "increase_knee_bend": 2
+        },
+        "status": "specific_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w19-rep5",
+      "source": "benchmarks/private/offline/dc030/w19.mp4",
+      "clock": 8.9375,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "last_input_seconds": 8.9375,
+        "review_mode": "offline_retrospective",
+        "posture": {
+          "state": "controlled",
+          "observation": "The person is performing a squat, and the torso is leaning forward, with the hips and knees moving in coordination.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "knee_range": {
+          "state": "reference_difference_needs_context",
+          "estimated_mean_excursion_degrees": 62.080478478017646,
+          "reference": null,
+          "tempo_seconds": {
+            "descent": 0.75,
+            "bottom_hold": 0.0,
+            "ascent": 0.8125,
+            "total": 1.5625
+          },
+          "measurement_status": "ready"
+        },
+        "foot_position": {
+          "state": "stable",
+          "toe_direction": "appears_outward"
+        },
+        "foot_contact": {
+          "image_left_contact": "visible_heel_lift",
+          "image_right_contact": "visible_heel_lift",
+          "same_surface": "appears_same",
+          "surface_geometry": "appears_flat_continuous"
+        },
+        "source_boundary_status": "supported",
+        "visual_observation": "In all three frames, the person's feet are on a flat, continuous surface with no visible step or slope. The left foot is slightly lifted, and the right foot is planted, with toes pointing outward. The stance is stable and the feet are in a similar position across the frames.",
+        "contradictory_foot_evidence": false,
+        "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency. Activity is a model proposal, not an independent label. Reference context is explicitly supplied, not automatically recognized squat variation.",
+        "activity": {
+          "state": "bodyweight_squat",
+          "observation": "A person is performing a squat, bending their knees and hips while lowering their body.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "experimental_component_coaching",
+        "evidence_plan": {
+          "cycle_index": 4,
+          "frame_indices": [
+            118,
+            130,
+            143
+          ],
+          "times": [
+            7.375,
+            8.125,
+            8.9375
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 8.9375,
+          "numeric_emitted_at_seconds": 8.9375,
+          "actual_standing_reached_seconds": 8.9375,
+          "movement_boundaries": {
+            "ascent_start": 8.125,
+            "bottom_reached": 8.125,
+            "descent_start": 7.375,
+            "standing_reached": 8.9375
+          },
+          "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd"
+        },
+        "sheet_sha256": "c0b4885cb55b926bbeb89822b43f1c904ca27f52323fac9d1744a5c2a001377c",
+        "label": "MM-Fit Workout 19 \u2014 12 seconds \u2014 repetition 5",
+        "source_foot_coverage": {
+          "foot_anchors_supported": true,
+          "unsupported": [],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+          "sheet_sha256": "c0b4885cb55b926bbeb89822b43f1c904ca27f52323fac9d1744a5c2a001377c",
+          "cache_sha256": "6b4a5fa2fa2d0fa1d0e0b03f741faef7eed293a71eaa9405b20c442be6bc6887"
+        },
+        "pt_cues": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          }
+        ],
+        "narration": "Keep your heels on the floor as you lower. Move your hips back as you bend your knees.",
+        "action_candidates": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          }
+        ],
+        "tempo_action_diagnostics": {
+          "status": "within_reference_band",
+          "bands": {
+            "descent": {
+              "lower_seconds": 0.5,
+              "upper_seconds": 1.5,
+              "observed_seconds": 0.75
+            },
+            "ascent": {
+              "lower_seconds": 0.8125,
+              "upper_seconds": 1.375,
+              "observed_seconds": 0.8125
+            },
+            "bottom_hold": {
+              "lower_seconds": 0.0,
+              "upper_seconds": 0.25,
+              "observed_seconds": 0.0
+            }
+          },
+          "source_recordings": 2,
+          "source_cycles": 14,
+          "limits": "Two-frame interval allowance is proposed, not calibrated timing error. Empirical reference family, no Gaussian or population correctness claim."
+        },
+        "speech_policy": "specific_actions_v1",
+        "language_revision": "dc029_source_instruction_v2",
+        "speech_limits": "Experimental instruction selection, not independently approved corrective accuracy. Legacy measurements remain diagnostics; no spine shape inferred."
+      },
+      "session": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "available_at_seconds": 8.9375,
+        "measured_complete_cycles": 5,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "heels_down": 4
+        },
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    },
+    {
+      "id": "w19-rep6",
+      "source": "benchmarks/private/offline/dc030/w19.mp4",
+      "clock": 10.625,
+      "status": "compiled",
+      "baseline": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "last_input_seconds": 10.625,
+        "review_mode": "offline_retrospective",
+        "posture": {
+          "state": "controlled",
+          "observation": "The person is performing a squat, with the torso leaning forward and the knees bending, and the feet are in a stable position on the ground.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "knee_range": {
+          "state": "reference_difference_needs_context",
+          "estimated_mean_excursion_degrees": 62.500185337379726,
+          "reference": null,
+          "tempo_seconds": {
+            "descent": 0.75,
+            "bottom_hold": 0.0,
+            "ascent": 0.875,
+            "total": 1.625
+          },
+          "measurement_status": "ready"
+        },
+        "foot_position": {
+          "state": "stable",
+          "toe_direction": "appears_outward"
+        },
+        "foot_contact": {
+          "image_left_contact": "visible_heel_lift",
+          "image_right_contact": "visible_heel_lift",
+          "same_surface": "appears_same",
+          "surface_geometry": "appears_flat_continuous"
+        },
+        "source_boundary_status": "supported",
+        "visual_observation": "In all three frames, the person's feet are on a flat, continuous surface with no visible step or slope. The left foot is slightly lifted, and the right foot is planted, with toes pointing outward. The stance is stable and the feet are in a similar position across the frames.",
+        "contradictory_foot_evidence": false,
+        "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency. Activity is a model proposal, not an independent label. Reference context is explicitly supplied, not automatically recognized squat variation.",
+        "activity": {
+          "state": "bodyweight_squat",
+          "observation": "A person is performing a squat, bending their knees and hips while standing on a green mat.",
+          "evidence_frames": [
+            2,
+            3
+          ]
+        },
+        "reference_context": "marine_full_squat",
+        "status": "experimental_component_coaching",
+        "evidence_plan": {
+          "cycle_index": 5,
+          "frame_indices": [
+            144,
+            156,
+            170
+          ],
+          "times": [
+            9.0,
+            9.75,
+            10.625
+          ],
+          "frame_roles": [
+            "descent_support",
+            "bottom_support",
+            "result_available"
+          ],
+          "available_at_seconds": 10.625,
+          "numeric_emitted_at_seconds": 10.625,
+          "actual_standing_reached_seconds": 10.625,
+          "movement_boundaries": {
+            "ascent_start": 9.75,
+            "bottom_reached": 9.75,
+            "descent_start": 9.0,
+            "standing_reached": 10.625
+          },
+          "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd"
+        },
+        "sheet_sha256": "762f65ede37f85d3a3728a2b06909dc3a5b6885cc636e2dd425e19a4a125caa9",
+        "label": "MM-Fit Workout 19 \u2014 12 seconds \u2014 repetition 6",
+        "source_foot_coverage": {
+          "foot_anchors_supported": true,
+          "unsupported": [],
+          "limits": "In-frame pose anchors are only a necessary coverage check, not proof of complete visible soles, force/pressure or contact. Confidence cannot override source boundaries.",
+          "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+          "sheet_sha256": "762f65ede37f85d3a3728a2b06909dc3a5b6885cc636e2dd425e19a4a125caa9",
+          "cache_sha256": "6b4a5fa2fa2d0fa1d0e0b03f741faef7eed293a71eaa9405b20c442be6bc6887"
+        },
+        "pt_cues": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          }
+        ],
+        "narration": "Keep your heels on the floor as you lower. Move your hips back as you bend your knees.",
+        "action_candidates": [
+          {
+            "component": "feet",
+            "action_id": "heels_down",
+            "text": "Keep your heels on the floor as you lower.",
+            "priority": 95,
+            "kind": "reference_adjustment",
+            "evidence": "Visible heel-lift proposal in a flat-support bodyweight-squat context",
+            "instruction_source_ids": []
+          },
+          {
+            "component": "posture",
+            "action_id": "hips_back_knees_bend",
+            "text": "Move your hips back as you bend your knees.",
+            "priority": 20,
+            "kind": "reference_instruction",
+            "evidence": "Observed coordinated squat pattern; concise hip/knee instruction adapted from source-specific trainer narration, not a spinal-shape diagnosis",
+            "instruction_source_ids": [
+              "737860-descent-36",
+              "864563-descent-212",
+              "864563-during_rep-259"
+            ]
+          }
+        ],
+        "tempo_action_diagnostics": {
+          "status": "within_reference_band",
+          "bands": {
+            "descent": {
+              "lower_seconds": 0.5,
+              "upper_seconds": 1.5,
+              "observed_seconds": 0.75
+            },
+            "ascent": {
+              "lower_seconds": 0.8125,
+              "upper_seconds": 1.375,
+              "observed_seconds": 0.875
+            },
+            "bottom_hold": {
+              "lower_seconds": 0.0,
+              "upper_seconds": 0.25,
+              "observed_seconds": 0.0
+            }
+          },
+          "source_recordings": 2,
+          "source_cycles": 14,
+          "limits": "Two-frame interval allowance is proposed, not calibrated timing error. Empirical reference family, no Gaussian or population correctness claim."
+        },
+        "speech_policy": "specific_actions_v1",
+        "language_revision": "dc029_source_instruction_v2",
+        "speech_limits": "Experimental instruction selection, not independently approved corrective accuracy. Legacy measurements remain diagnostics; no spine shape inferred."
+      },
+      "session": {
+        "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+        "available_at_seconds": 10.625,
+        "measured_complete_cycles": 6,
+        "new_measured_cycle": true,
+        "pt_cues": [],
+        "narration": "",
+        "candidate_streaks": {
+          "heels_down": 5
+        },
+        "status": "no_confirmed_new_correction",
+        "limits": "Offline causal review arbitration. Measured cycles are not validated rep/set totals; no wall-clock streaming or correction-accuracy claim."
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "id": "w01-rep1",
+      "reason": "Invalid contact state",
+      "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d"
+    },
+    {
+      "id": "w01-rep2",
+      "reason": "Invalid contact state",
+      "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d"
+    },
+    {
+      "id": "w01-rep3",
+      "reason": "Invalid contact state",
+      "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d"
+    },
+    {
+      "id": "w01-rep6",
+      "reason": "Invalid contact state",
+      "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d"
+    },
+    {
+      "id": "w01-rep7",
+      "reason": "Invalid contact state",
+      "source_video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d"
+    },
+    {
+      "id": "w02-rep4",
+      "reason": "Invalid contact state",
+      "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526"
+    },
+    {
+      "id": "w02-rep5",
+      "reason": "Invalid contact state",
+      "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526"
+    }
+  ],
+  "summary": {
+    "new_recordings": 4,
+    "planned_repetitions": 23,
+    "compiled_repetitions": 16,
+    "rejected_observations": 7,
+    "baseline_corrective_cues": 16,
+    "session_corrective_cues": 4,
+    "session_action_ids": {
+      "increase_knee_bend": 2,
+      "stand_slower": 1,
+      "heels_down": 1
+    },
+    "numeric_posture_states": {
+      "reference_range_reinforcement": 5,
+      "reference_knee_bend_suggestion": 5,
+      "not_assessed": 2,
+      "reference_difference_needs_context": 4
+    },
+    "independently_reviewed_correction_labels": 0,
+    "corrective_accuracy": null,
+    "product_accepted": false
+  },
+  "policy": {
+    "confirmations": 2,
+    "reminder_seconds": 8,
+    "max_corrective_actions": 1
+  },
+  "limits": "New recordings, not verified person-disjoint. No expert new-clip correction labels. Filtering fewer cues is not evidence of higher corrective accuracy. Sparse offline visual inference is not real-time throughput."
+}

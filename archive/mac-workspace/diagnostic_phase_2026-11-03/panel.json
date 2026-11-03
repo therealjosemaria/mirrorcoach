@@ -1,0 +1,308 @@
+[
+  {
+    "record": {
+      "id": "MtCmspiA6Pc-2-6",
+      "source_id": "MtCmspiA6Pc",
+      "source_family": "UCHScrkDLgGZQBX_89SYX4Uw",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/MtCmspiA6Pc-480p.mp4",
+      "source_video_sha256": "cc269d9f000250490d482886e1f901725bea3b33e1ebaa70e50e1c3be300a960",
+      "source_window_seconds": [
+        2,
+        6
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/batch02/MtCmspiA6Pc/review-2-6.jpg",
+      "view_evidence_sha256": "5fb2c1ed032011f3e648b1fd6b49e2db99cf8bb3f4b153002d0246ff0cc87802",
+      "frame_sampling": "8input-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "lower_upright_changes",
+      "drill_context": "bodyweight_wider_stance_context",
+      "ordinary_mode_context": false,
+      "stance_conditioned_bodyweight": true,
+      "instruction_criterion": "emily-descent",
+      "instruction_link_kind": "cross_source_general_instruction;not_same-video_narration",
+      "narration_status": "No reliable coaching narration recovered; English-onlyASRcannotestablishsilenceornonEnglishcontent; no invented spokenlabels",
+      "target_kind": "selectedgeneralteachingorrecognition/abstention;notfaultverdict",
+      "recognition_target": {
+        "movement": "The demonstrator lowers and rises through a wider-stance bodyweight squat; no universal stance width is inferred.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator lowers and rises through a wider-stance bodyweight squat; no universal stance width is inferred.",
+        "cue": "Bend at the hips and knees as you lower.",
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator lowers and rises through a wider-stance bodyweight squat; no universal stance width is inferred.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "quality": "assistantvisiblemotion/sourcecriterionalignment; notexpertorclinicalacceptance",
+      "admission": "ready_for_bounded_context_conditioned_development;nooptimizerupdates",
+      "provenance_reference": "aligned_batch_2026-11-02/batch02/MtCmspiA6Pc/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": false,
+      "split": "development_evaluation"
+    },
+    "observation": "The demonstrator visibly lowers and rises through a full-body squat during this interval.",
+    "expected_activity": "squat"
+  },
+  {
+    "record": {
+      "id": "MtCmspiA6Pc-8-12",
+      "source_id": "MtCmspiA6Pc",
+      "source_family": "UCHScrkDLgGZQBX_89SYX4Uw",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/MtCmspiA6Pc-480p.mp4",
+      "source_video_sha256": "cc269d9f000250490d482886e1f901725bea3b33e1ebaa70e50e1c3be300a960",
+      "source_window_seconds": [
+        8,
+        12
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/batch02/MtCmspiA6Pc/review-8-12.jpg",
+      "view_evidence_sha256": "1372353597887352e129bb51fd738cd2e22198655366138647bcd3114ee352d9",
+      "frame_sampling": "8input-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "visibility_loss",
+      "phase": "motion_then_fade",
+      "drill_context": "bodyweight_wider_stance_context",
+      "ordinary_mode_context": false,
+      "stance_conditioned_bodyweight": false,
+      "instruction_criterion": null,
+      "instruction_link_kind": "none",
+      "narration_status": "No reliable coaching narration recovered; English-onlyASRcannotestablishsilenceornonEnglishcontent; no invented spokenlabels",
+      "target_kind": "selectedgeneralteachingorrecognition/abstention;notfaultverdict",
+      "recognition_target": {
+        "movement": "Squat motion is visible initially,then the image fades and movement becomes unavailable near the end.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "Squat motion is visible initially,then the image fades and movement becomes unavailable near the end.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "Squat motion is visible initially,then the image fades and movement becomes unavailable near the end.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation,spinal curvature and necessary correction are not established by these frames."
+      },
+      "quality": "assistantvisiblemotion/sourcecriterionalignment; notexpertorclinicalacceptance",
+      "admission": "ready_for_bounded_context_conditioned_development;nooptimizerupdates",
+      "provenance_reference": "aligned_batch_2026-11-02/batch02/MtCmspiA6Pc/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": false,
+      "split": "development_evaluation"
+    },
+    "observation": "There is visible squat motion early,then the image fades until movement is no longer available at the end.",
+    "expected_activity": "insufficient_view"
+  },
+  {
+    "record": {
+      "id": "xsjkOnpLuFg-3-7",
+      "source_id": "xsjkOnpLuFg",
+      "source_family": "UC2f2ItdaZK4X4r4SWJBHD1A",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/xsjkOnpLuFg-480p.mp4",
+      "source_video_sha256": "73d5c2e1d2a145139edf82b483afd4d921864a1232406f31ed5fdf94591f1819",
+      "source_window_seconds": [
+        3,
+        7
+      ],
+      "target_language": "en",
+      "source_caption_language": "en",
+      "view_evidence": "aligned_batch_2026-11-02/batch03/OVR/review-3-7.jpg",
+      "view_evidence_sha256": "737a86db9c28859595c2ed01d9e62714cb9fb2ffb323114c8c82a2c0373f718d",
+      "frame_sampling": "8input-boundedframes2fps;notexactphaseboundaries",
+      "activity_state": "standing_instruction",
+      "phase": "forceplate_setup",
+      "drill_context": "forceplate_assessment;noformcoachingcriterionorcalibratedsensorlabels",
+      "ordinary_mode_context": false,
+      "ordinary_motion_reference": false,
+      "instruction_criterion": null,
+      "instruction_link_kind": "none",
+      "recognition_target": {
+        "movement": "The demonstrator stands on the plates and explains the assessment; no squat execution is visible.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Force plates and a graph are visible,but calibrated numerical force/asymmetry labels were not extracted or validated."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator stands on the plates and explains the assessment; no squat execution is visible.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Force plates and a graph are visible,but calibrated numerical force/asymmetry labels were not extracted or validated."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator stands on the plates and explains the assessment; no squat execution is visible.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Force plates and a graph are visible,but calibrated numerical force/asymmetry labels were not extracted or validated."
+      },
+      "target_person": "source demonstrator",
+      "quality": "source/visible-actiondevelopmentannotation;notexpertorclinicalacceptance",
+      "admission": "boundedcontextconditioneddevelopmentpreparationonly;nooptimizerupdate",
+      "provenance_reference": "aligned_batch_2026-11-02/batch03/OVR/source-receipt.json",
+      "original_language_transcript": "aligned_batch_2026-11-02/batch03/OVR/transcript-original.json",
+      "split": "development_evaluation"
+    },
+    "observation": "The person stands and speaks;no squat execution is visible anywhere in this interval.",
+    "expected_activity": "standing"
+  },
+  {
+    "record": {
+      "id": "xsjkOnpLuFg-28-32",
+      "source_id": "xsjkOnpLuFg",
+      "source_family": "UC2f2ItdaZK4X4r4SWJBHD1A",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/xsjkOnpLuFg-480p.mp4",
+      "source_video_sha256": "73d5c2e1d2a145139edf82b483afd4d921864a1232406f31ed5fdf94591f1819",
+      "source_window_seconds": [
+        28,
+        32
+      ],
+      "target_language": "en",
+      "source_caption_language": "en",
+      "view_evidence": "aligned_batch_2026-11-02/batch03/OVR/review-28-32.jpg",
+      "view_evidence_sha256": "c6d11eb550592a190ce671a935e9d8ebc3d4e6adaf53702da215b0246ed980ef",
+      "frame_sampling": "8input-boundedframes2fps;notexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "assessment_squat",
+      "drill_context": "forceplate_assessment;noformcoachingcriterionorcalibratedsensorlabels",
+      "ordinary_mode_context": false,
+      "ordinary_motion_reference": false,
+      "instruction_criterion": null,
+      "instruction_link_kind": "none",
+      "recognition_target": {
+        "movement": "The demonstrator performs bodyweight squats during a force-plate assessment.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Force plates and a graph are visible,but calibrated numerical force/asymmetry labels were not extracted or validated."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator performs bodyweight squats during a force-plate assessment.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Force plates and a graph are visible,but calibrated numerical force/asymmetry labels were not extracted or validated."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator performs bodyweight squats during a force-plate assessment.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Force plates and a graph are visible,but calibrated numerical force/asymmetry labels were not extracted or validated."
+      },
+      "target_person": "source demonstrator",
+      "quality": "source/visible-actiondevelopmentannotation;notexpertorclinicalacceptance",
+      "admission": "boundedcontextconditioneddevelopmentpreparationonly;nooptimizerupdate",
+      "provenance_reference": "aligned_batch_2026-11-02/batch03/OVR/source-receipt.json",
+      "original_language_transcript": "aligned_batch_2026-11-02/batch03/OVR/transcript-original.json",
+      "split": "development_evaluation"
+    },
+    "observation": "The person performs down/up squats during a force-plate assessment;standing frames occur between the movements.",
+    "expected_activity": "squat"
+  },
+  {
+    "record": {
+      "id": "zawXRtyOTuA-2-6",
+      "source_id": "zawXRtyOTuA",
+      "source_family": "UC70MtD0pYH8CznQZ8HUWsoQ",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/zawXRtyOTuA-480p.mp4",
+      "source_video_sha256": "ab79ee0edb7b7f4bcde1d842b17f1b8b2a6665c9705b6ce9d295a55b22f9ed66",
+      "source_window_seconds": [
+        2,
+        6
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/zawXRtyOTuA/review-2-6.jpg",
+      "view_evidence_sha256": "ee9b3198c9eccf8ec4148dc12f9025790b2d2804fa777d13ce63af4a57936a60",
+      "frame_sampling": "8time-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "lower_upright_changes",
+      "drill_context": "paused_bodyweight",
+      "ordinary_mode_context": false,
+      "instruction_criterion": null,
+      "target_kind": "general_teaching_only_whenexplicitlyselected_andsupported;otherwiseactivity/abstention",
+      "recognition_target": {
+        "movement": "The demonstrator moves between lowered and upright squat positions in a paused-drill source; no exact pause duration or rep count is established.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator moves between lowered and upright squat positions in a paused-drill source; no exact pause duration or rep count is established.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator moves between lowered and upright squat positions in a paused-drill source; no exact pause duration or rep count is established.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "quality": "assistantvisual/sourcealigned positiveorrest/transition development example; no expertorclinicalacceptanceclaim",
+      "admission": "ready_for_bounded_development_preparation; no optimizer run; requires context-conditionedsampler beforefitting",
+      "provenance_reference": "aligned_batch_2026-11-02/zawXRtyOTuA/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": false,
+      "split": "development_evaluation"
+    },
+    "observation": "The demonstrator visibly lowers and rises within the selected paused-bodyweight lesson;standing and squat frames both occur.",
+    "expected_activity": "squat"
+  },
+  {
+    "record": {
+      "id": "zawXRtyOTuA-12-16",
+      "source_id": "zawXRtyOTuA",
+      "source_family": "UC70MtD0pYH8CznQZ8HUWsoQ",
+      "partition": "development",
+      "source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/zawXRtyOTuA-480p.mp4",
+      "source_video_sha256": "ab79ee0edb7b7f4bcde1d842b17f1b8b2a6665c9705b6ce9d295a55b22f9ed66",
+      "source_window_seconds": [
+        12,
+        16
+      ],
+      "view_evidence": "aligned_batch_2026-11-02/zawXRtyOTuA/review-12-16.jpg",
+      "view_evidence_sha256": "73f3ab4fe06f8783697f0905309a39636167e35ff3521f0628fa03b8eff4e113",
+      "frame_sampling": "8time-boundedframes2fps; noexactphaseboundaries",
+      "activity_state": "squat_motion",
+      "phase": "lower_upright_changes",
+      "drill_context": "paused_bodyweight",
+      "ordinary_mode_context": false,
+      "instruction_criterion": null,
+      "target_kind": "general_teaching_only_whenexplicitlyselected_andsupported;otherwiseactivity/abstention",
+      "recognition_target": {
+        "movement": "The demonstrator moves between lowered and upright squat positions in a paused-drill source; no exact pause duration or rep count is established.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "conditional_teaching_target": {
+        "movement": "The demonstrator moves between lowered and upright squat positions in a paused-drill source; no exact pause duration or rep count is established.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "pressure_query_target": {
+        "movement": "The demonstrator moves between lowered and upright squat positions in a paused-drill source; no exact pause duration or rep count is established.",
+        "cue": null,
+        "correction": null,
+        "unknown": "Foot pressure,3Dknee rotation and spinal curvature are not established by these frames."
+      },
+      "quality": "assistantvisual/sourcealigned positiveorrest/transition development example; no expertorclinicalacceptanceclaim",
+      "admission": "ready_for_bounded_development_preparation; no optimizer run; requires context-conditionedsampler beforefitting",
+      "provenance_reference": "aligned_batch_2026-11-02/zawXRtyOTuA/source-receipt.json",
+      "target_language": "en",
+      "ordinary_motion_reference": false,
+      "split": "development_evaluation"
+    },
+    "observation": "The demonstrator visibly lowers and rises within the selected paused-bodyweight lesson;the last frame is upright.",
+    "expected_activity": "squat"
+  }
+]

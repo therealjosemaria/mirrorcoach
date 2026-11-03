@@ -1,0 +1,224 @@
+{
+  "unit_id": "back-scott-front-cycles",
+  "source_id": "jQr-Zo4m0os",
+  "family": "UCEtMRF1ywKMc4sf3EXYyDzw",
+  "publisher": "ScottHermanFitness",
+  "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+  "assigned_role": "training_pool",
+  "source_language": "en-orig",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "trunk_back"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Keep your chest up."
+  },
+  "supports": [
+    {
+      "segment_id": 37,
+      "source_context_segment_ids": [
+        "35",
+        "37"
+      ],
+      "source_quote": "keeping your chest up and your spine straight",
+      "English_support": "keeping your chest up and your spine straight",
+      "raw_teacher_cue": "Keep chest up and spine straight.",
+      "cross_segment_support_repaired_from_adjacent_original_text": true
+    }
+  ],
+  "visual_window_source_seconds": [
+    46.3,
+    50.8
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/jQr-Zo4m0os.response.json",
+  "raw_teacher_sha256": "eb900c47c2db88defa4fd64f73369cfbfed3f7433304a91eea3868f52699f324",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/jQr-Zo4m0os/raw-asr.json",
+  "raw_transcript_sha256": "283dc13511b7bc5c1a4bcf93b41bb06c71d569aec88f80b0a57320c03a73ceb5",
+  "original_instruction_windows": [
+    {
+      "id": 35,
+      "start": 45.66,
+      "end": 46.86,
+      "text": "to make sure you're keeping your chest"
+    },
+    {
+      "id": 37,
+      "start": 46.86,
+      "end": 51.329,
+      "text": "up and your spine straight drop your"
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Back-only visible window selected independently of narration timing; original spoken instruction retained separately; excludes loads, cuts or answer captions where appropriate",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-scott-front-cycles/frames/frame-01.jpg",
+        "sha256": "84ab6718d1e8b772e4b20011e51862bb34a54aadcca33375f87ee9b9abe164f7",
+        "section_pts_seconds": 1.5,
+        "source_pts_seconds": 46.3
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-scott-front-cycles/frames/frame-02.jpg",
+        "sha256": "bff78fc064f3035b0ff65438d17ff296224de102141f8b3e72770fe15fa40b0c",
+        "section_pts_seconds": 2.133,
+        "source_pts_seconds": 46.933
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-scott-front-cycles/frames/frame-03.jpg",
+        "sha256": "628f90fed1dd4f5b9c66a82d85557dc5ad679183158b1a8df71588e294bc1b62",
+        "section_pts_seconds": 2.767,
+        "source_pts_seconds": 47.567
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-scott-front-cycles/frames/frame-04.jpg",
+        "sha256": "6c10a726b2134265fbd711ea9f516606eb092c9fc9cc1d4ba5a8effb496b8d86",
+        "section_pts_seconds": 3.4,
+        "source_pts_seconds": 48.199999999999996
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-scott-front-cycles/frames/frame-05.jpg",
+        "sha256": "090c5a48272104c240017e55c5c8f0dc277f88352a49b05d5bb7c1dba761d442",
+        "section_pts_seconds": 4.067,
+        "source_pts_seconds": 48.867
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-scott-front-cycles/frames/frame-06.jpg",
+        "sha256": "59a906035fbd8b2b25d12c30c4d4bfbd53997aad32815a91d5b3de1df5f14ad0",
+        "section_pts_seconds": 4.7,
+        "source_pts_seconds": 49.5
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-scott-front-cycles/frames/frame-07.jpg",
+        "sha256": "5fa4411d6b8d840c05bbce4aa5b138572b8a972956ef88824a2796b35cd81f87",
+        "section_pts_seconds": 5.333,
+        "source_pts_seconds": 50.132999999999996
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-scott-front-cycles/frames/frame-08.jpg",
+        "sha256": "da64f826627d44c084b93c121b211f226ecfc002b33f491ca58b721faaccffe1",
+        "section_pts_seconds": 5.967,
+        "source_pts_seconds": 50.766999999999996
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "start_us": 44800000,
+      "end_us": 52300000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "jQr-Zo4m0os",
+    "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+    "source_url": "https://www.youtube.com/watch?v=jQr-Zo4m0os",
+    "source_family": "ScottHermanFitness",
+    "source_start": 44.8,
+    "source_end": 52.3,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/jQr-Zo4m0os/cache/57c30f009e64ea232716f8b431e2d1f363712c60d439eececdc15752fed163f1.mkv",
+    "section_sha256": "6b95a017ad8bc62d801331998d5774f6e38ab2aa6d2d1b56b8fd2e07963bf9d9",
+    "bytes": 1668555,
+    "duration_seconds": 7.500332999999999,
+    "container_duration_seconds": 7.5,
+    "decoded_audio_end_seconds": 7.500224489795918,
+    "decoded_video_end_seconds": 7.500332999999999,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 225,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 44.8,
+      "max_frame_mapping_error_seconds": 0.0003330000000048017,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 44.8,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 2.174078492447734,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": null,
+    "cache_hit": false,
+    "selection_ids": [
+      "back-scott-front-cycles"
+    ],
+    "transcript_links": [
+      {
+        "id": 33,
+        "source_start": 43.41,
+        "source_end": 45.66,
+        "included_source_start": 44.8,
+        "included_source_end": 45.66,
+        "text": "shoulder width apart and you also want",
+        "section_audio_start": 0,
+        "section_audio_end": 0.8599999999999994,
+        "section_video_start": 0,
+        "section_video_end": 0.8599999999999994,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 35,
+        "source_start": 45.66,
+        "source_end": 46.86,
+        "included_source_start": 45.66,
+        "included_source_end": 46.86,
+        "text": "to make sure you're keeping your chest",
+        "section_audio_start": 0.8599999999999994,
+        "section_audio_end": 2.0600000000000023,
+        "section_video_start": 0.8599999999999994,
+        "section_video_end": 2.0600000000000023,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 37,
+        "source_start": 46.86,
+        "source_end": 51.329,
+        "included_source_start": 46.86,
+        "included_source_end": 51.329,
+        "text": "up and your spine straight drop your",
+        "section_audio_start": 2.0600000000000023,
+        "section_audio_end": 6.5290000000000035,
+        "section_video_start": 2.0600000000000023,
+        "section_video_end": 6.5290000000000035,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 39,
+        "source_start": 51.329,
+        "source_end": 53.07,
+        "included_source_start": 51.329,
+        "included_source_end": 52.3,
+        "text": "hips back below your knees and bring",
+        "section_audio_start": 6.5290000000000035,
+        "section_audio_end": 7.5,
+        "section_video_start": 6.5290000000000035,
+        "section_video_end": 7.5,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "back-scott-front-cycles",
+      "start": 46.3,
+      "end": 50.8,
+      "text": "to make sure you're keeping your chest up and your spine straight drop your",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

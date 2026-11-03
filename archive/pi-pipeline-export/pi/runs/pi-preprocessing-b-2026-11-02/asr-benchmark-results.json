@@ -1,0 +1,62 @@
+{
+  "split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "heldout_processed": 0,
+  "results": [
+    {
+      "source_id": "_cejdPlc4qw",
+      "identity": {
+        "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+        "offset_seconds": 0,
+        "duration_limit_seconds": 30,
+        "model_sha256": "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898",
+        "runtime_commit": "d1be6fde11ac6e0407606b4e42fe72d34add8037",
+        "language": "en",
+        "threads": 4,
+        "processors": 1,
+        "segment_timestamps_only": true
+      },
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/_cejdPlc4qw-480p.mp4",
+      "audio_sha256": "adf7fb726a9903b4952163eb8e028685b68d912eb669cbd92de83825ce2e3a75",
+      "duration_seconds": 30.0,
+      "elapsed_seconds": 9.644619206897914,
+      "realtime_factor": 0.32148730689659716,
+      "maximum_children_rss_kib": 204736,
+      "rss_measurement": "Python RUSAGE_CHILDREN high-water mark including FFmpeg; conservative process bound, not isolated Whisper peak",
+      "segment_count": 7,
+      "timestamps_monotonic_in_bounds": true,
+      "transcript_json": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/asr-cache/6de03449833b4937ecc22fb3350574d9401aac30c9c63182ccf4ca91e7afe414/transcript.json",
+      "transcript_sha256": "cf4e358aca3dd406d080bb47b7f449e9c54457482542d317e7462fe9c8b4af75",
+      "language": "en",
+      "quality_status": "machine transcript, not human-reference validated; no observed-motion labels",
+      "created_at_utc": "2026-11-02T15:36:20.904605+00:00"
+    },
+    {
+      "source_id": "aUpuffoGm_A",
+      "identity": {
+        "source_sha256": "540d74975057777447959e183d84dbbb9bda581694e71f3edd682119d561e85b",
+        "offset_seconds": 0,
+        "duration_limit_seconds": 30,
+        "model_sha256": "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898",
+        "runtime_commit": "d1be6fde11ac6e0407606b4e42fe72d34add8037",
+        "language": "es",
+        "threads": 4,
+        "processors": 1,
+        "segment_timestamps_only": true
+      },
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/aUpuffoGm_A-registered.mp4",
+      "audio_sha256": "6b7b09839fa9b8e9d86c8404b0eced4116d1d411991aac16a7ce07ca9a484972",
+      "duration_seconds": 25.124,
+      "elapsed_seconds": 4.748523108661175,
+      "realtime_factor": 0.18900346714938604,
+      "maximum_children_rss_kib": 204736,
+      "rss_measurement": "Python RUSAGE_CHILDREN high-water mark including FFmpeg; conservative process bound, not isolated Whisper peak",
+      "segment_count": 3,
+      "timestamps_monotonic_in_bounds": true,
+      "transcript_json": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/asr-cache/95f68a30f12f6f6c951453f9edf7609b15b5af05591359cfc5ee7aa8a699144a/transcript.json",
+      "transcript_sha256": "5fe85907796458a2fc97ff80df0e211c6952f6a25cd702a85538f9d4d789de00",
+      "language": "es",
+      "quality_status": "machine transcript, not human-reference validated; no observed-motion labels",
+      "created_at_utc": "2026-11-02T15:36:25.997476+00:00"
+    }
+  ]
+}

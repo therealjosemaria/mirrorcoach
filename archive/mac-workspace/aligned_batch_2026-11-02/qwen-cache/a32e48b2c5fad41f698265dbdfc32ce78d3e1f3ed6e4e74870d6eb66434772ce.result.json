@@ -1,0 +1,98 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "mqYI2gZwHdg",
+      "source_family": "UCC21yx8sI8vV2lcgsKJs51g",
+      "split": "development",
+      "rights_status": "Creative Commons Attribution license (reuse allowed)",
+      "declared_context": "bodyweight finisher; fastpace/optionalhop separatefromordinarycontinuoussquat",
+      "source_url": "https://www.youtube.com/watch?v=mqYI2gZwHdg",
+      "segments": [
+        {
+          "id": "mqYI2gZwHdg-s5-6",
+          "start": 15.36,
+          "end": 21.84,
+          "text": "So the thing that you're going to do is stay at about hip width apart and you're going to use your arms as a cantilever.",
+          "asr_uncertainty": "raw Whisper small.en,not listened; worderrorspossible; sourceintentnotvisiblefault"
+        },
+        {
+          "id": "mqYI2gZwHdg-s7-8",
+          "start": 22.28,
+          "end": 32.42,
+          "text": "So basically as you start to squat, you're sitting back, your arms come out and then you come up and just kind of bring them to the side. So once again we are squatting back,",
+          "asr_uncertainty": "raw Whisper small.en,not listened; worderrorspossible; sourceintentnotvisiblefault"
+        },
+        {
+          "id": "mqYI2gZwHdg-s9-10",
+          "start": 32.46,
+          "end": 48.38,
+          "text": "coming up and picking up the pace a little bit. You can get a little hop out of this so it does kind of turn into a plyometric or a mimics a plyometric exercise if plyometric",
+          "asr_uncertainty": "raw Whisper small.en,not listened; worderrorspossible; sourceintentnotvisiblefault"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "source-cues-v1",
+    "prompt_sha256": "4696758ff24c9632d40a6001b8469aa97fea8e69d796175d5bd242ec26d915f6",
+    "max_output_tokens": 1600
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "mqYI2gZwHdg-s5-6",
+        "support": "stay at about hip width apart and you're going to use your arms as a cantilever",
+        "instruction_paraphrase": "Position feet hip-width apart and use arms as a cantilever.",
+        "exercise": "squat",
+        "variant": "bodyweight finisher",
+        "phase": "setup",
+        "applicability": "general",
+        "uncertainty": "ASR raw; 'cantilever' may be misheard",
+        "start": 15.36,
+        "end": 21.84,
+        "asr_uncertainty": "raw Whisper small.en,not listened; worderrorspossible; sourceintentnotvisiblefault"
+      },
+      {
+        "segment_id": "mqYI2gZwHdg-s7-8",
+        "support": "as you start to squat, you're sitting back, your arms come out and then you come up",
+        "instruction_paraphrase": "Squat by sitting back while extending arms, then stand up.",
+        "exercise": "squat",
+        "variant": "bodyweight finisher",
+        "phase": "execution",
+        "applicability": "general",
+        "uncertainty": "ASR raw; arm movement description may be imprecise",
+        "start": 22.28,
+        "end": 32.42,
+        "asr_uncertainty": "raw Whisper small.en,not listened; worderrorspossible; sourceintentnotvisiblefault"
+      },
+      {
+        "segment_id": "mqYI2gZwHdg-s9-10",
+        "support": "picking up the pace a little bit. You can get a little hop out of this",
+        "instruction_paraphrase": "Increase pace and add a small hop to the movement.",
+        "exercise": "squat",
+        "variant": "plyometric/optional hop",
+        "phase": "execution",
+        "applicability": "optional",
+        "uncertainty": "ASR raw; 'hop' is optional per context",
+        "start": 32.46,
+        "end": 48.38,
+        "asr_uncertainty": "raw Whisper small.en,not listened; worderrorspossible; sourceintentnotvisiblefault"
+      }
+    ],
+    "abstentions": []
+  },
+  "response_model": "Qwen/Qwen3.8-27B-FP8",
+  "response_id": "chatcmpl-a893a8e85bfec641",
+  "usage": {
+    "prompt_tokens": 575,
+    "total_tokens": 993,
+    "completion_tokens": 418,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_seconds": 4.764076208230108,
+  "cache_hit": false,
+  "validation": "schema, exact support, timestamps and coverage only; semantic appropriateness not independently verified"
+}

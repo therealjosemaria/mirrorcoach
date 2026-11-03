@@ -1,0 +1,213 @@
+{
+  "unit_id": "back-fitness4life-cycles",
+  "source_id": "d6JniqUD92Y",
+  "family": "UCa46M147OvDWTr6ZkCB2PYw",
+  "publisher": "Fitness4Life Physical Therapy",
+  "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "trunk_back"
+  ],
+  "target": {
+    "activity": "squat",
+    "phase": "repeated_squat_cycles",
+    "cue": "Avoid rounding your back."
+  },
+  "supports": [
+    {
+      "segment_id": 14,
+      "source_context_segment_ids": [
+        "14"
+      ],
+      "source_quote": "without letting your back round",
+      "English_support": "without letting your back round",
+      "raw_teacher_cue": "Do not let the back round.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    65.0,
+    73.5
+  ],
+  "speech_act": "maintenance_instruction",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/d6JniqUD92Y.response.json",
+  "raw_teacher_sha256": "cd53224a1f5353556a5a3f8b72c7ebf2e8fcc2190ac20bc0e8e9caa241eacf3f",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/d6JniqUD92Y/raw-asr.json",
+  "raw_transcript_sha256": "b75cb8dad16fb5c01c607c72418c9e02fddaf3024888dd454de2f21a54e635a1",
+  "original_instruction_windows": [
+    {
+      "id": 14,
+      "start": 68.0,
+      "end": 72.0,
+      "text": " coming down without letting your back round and back up,"
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Back-only visible window selected independently of narration timing; original spoken instruction retained separately; excludes loads, cuts or answer captions where appropriate",
+  "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+  "training_input": {
+    "task": "For man in black polo and black trousers in center foreground, describe the visible activity and phase, then give one back or trunk posture cue in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fitness4life-cycles/frames/frame-01.jpg",
+        "sha256": "65833e25c2480743d725c5c0dc4063b5d727992906d077daaf4c4d34861c88ce",
+        "section_pts_seconds": 1.502,
+        "source_pts_seconds": 65.032133
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fitness4life-cycles/frames/frame-02.jpg",
+        "sha256": "a0a230d89f92e6d317ae5b8a17a0fc989dfcdd4d78ec0791486e5813f46b9fa9",
+        "section_pts_seconds": 2.703,
+        "source_pts_seconds": 66.233133
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fitness4life-cycles/frames/frame-03.jpg",
+        "sha256": "4ff785d0d381d0e60d2d7bf51207bbf1a94ce155120674f9396c89bbb6327a29",
+        "section_pts_seconds": 3.904,
+        "source_pts_seconds": 67.434133
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fitness4life-cycles/frames/frame-04.jpg",
+        "sha256": "95c4187fca0844dee60c93707c5d01342ed8da3092a250956e2936e6f97126ac",
+        "section_pts_seconds": 5.105,
+        "source_pts_seconds": 68.635133
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fitness4life-cycles/frames/frame-05.jpg",
+        "sha256": "ade34f527dae9b2e99d48336f86ace9ed772f1b1e7742062b688e03634af36be",
+        "section_pts_seconds": 6.34,
+        "source_pts_seconds": 69.870133
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fitness4life-cycles/frames/frame-06.jpg",
+        "sha256": "522679e0ac54f961a8c63f1445bc7b8235d2b3b601dfc09a9a01319920c1821e",
+        "section_pts_seconds": 7.541,
+        "source_pts_seconds": 71.071133
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fitness4life-cycles/frames/frame-07.jpg",
+        "sha256": "bebbde4e7d551ce3b74b916276367fb77099384f47da2194f7951f8bd5c8b928",
+        "section_pts_seconds": 8.742,
+        "source_pts_seconds": 72.272133
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fitness4life-cycles/frames/frame-08.jpg",
+        "sha256": "6ed70f598bad407dd54101b8d2b251cd3841d4aed303fe17e55eeb178a377c5d",
+        "section_pts_seconds": 9.943,
+        "source_pts_seconds": 73.473133
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "start_us": 63530133,
+      "end_us": 75008267,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "d6JniqUD92Y",
+    "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+    "source_url": "https://www.youtube.com/watch?v=d6JniqUD92Y",
+    "source_family": "Fitness4Life Physical Therapy",
+    "source_start": 63.530133,
+    "source_end": 75.008267,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/d6JniqUD92Y/cache/c964dc3a22bdca9f1739e0dfcd1a48496c591f4f0ee866c4e2d8cf6034bc3607.mkv",
+    "section_sha256": "517597aeddee18e31c83759de1d2ad8a7ddd2ccc23e0384f43aeab55561ef811",
+    "bytes": 2159941,
+    "duration_seconds": 11.478366999999999,
+    "container_duration_seconds": 11.478,
+    "decoded_audio_end_seconds": 11.47775283446712,
+    "decoded_video_end_seconds": 11.478366999999999,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 344,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 63.530133,
+      "max_frame_mapping_error_seconds": 0.0005000000000023874,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 63.53013605442177,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 2.925354190170765,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": null,
+    "cache_hit": false,
+    "selection_ids": [
+      "back-fitness4life-cycles"
+    ],
+    "transcript_links": [
+      {
+        "id": 13,
+        "source_start": 62.0,
+        "source_end": 68.0,
+        "included_source_start": 63.530133,
+        "included_source_end": 68.0,
+        "text": " but your knees come apart, so make sure your knees are tracking over the middle of your foot,",
+        "section_audio_start": 0,
+        "section_audio_end": 4.469863945578233,
+        "section_video_start": 0,
+        "section_video_end": 4.469867000000001,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 14,
+        "source_start": 68.0,
+        "source_end": 72.0,
+        "included_source_start": 68.0,
+        "included_source_end": 72.0,
+        "text": " coming down without letting your back round and back up,",
+        "section_audio_start": 4.469863945578233,
+        "section_audio_end": 8.469863945578233,
+        "section_video_start": 4.469867000000001,
+        "section_video_end": 8.469867,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 15,
+        "source_start": 72.0,
+        "source_end": 78.0,
+        "included_source_start": 72.0,
+        "included_source_end": 75.008267,
+        "text": " and developing a good pace with this, up and down, just like this.",
+        "section_audio_start": 8.469863945578233,
+        "section_audio_end": 11.478130945578236,
+        "section_video_start": 8.469867,
+        "section_video_end": 11.478134000000004,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "back-fitness4life-cycles",
+      "start": 65.0,
+      "end": 73.5,
+      "text": "coming down without letting your back round and back up,",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ],
+  "intended_person": "man in black polo and black trousers in center foreground",
+  "variant": "ordinary_unloaded_bodyweight_squat",
+  "posture_correctness_label": "Not asserted: source-prescribed qualitative instruction, not a universal spinal angle, diagnosis or detected defect.",
+  "visual_alignment_evidence": "All8actualframes show unsupported front-view crossed-arm squats with visible trunk. Earlier same-variant explicit avoid-back-rounding instruction is retained as prescribed maintenance, not a claim that rounding is visible from the front. Later assisted-squat section excluded.",
+  "support_load": "unsupported_unloaded_bodyweight",
+  "applicability": "Conditional instruction for this source demonstration; not a universal stance/range rule or assessment of a current defect.",
+  "framing": "Target body region visible; 2D views do not establish hidden pressure, muscle activation or clinical/3D spinal correctness.",
+  "source_language_evidence": "Source-bound machine transcript with native quote; language metadata and semantic quality reviewed for these selected instructions.",
+  "model_input_language": "English task and actual image frames only; native source quotes remain sidecar evidence.",
+  "selected_frames_reviewed": 8
+}

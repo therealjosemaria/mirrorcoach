@@ -1,0 +1,24 @@
+{
+  "created_at_utc": "2026-11-02T15:43:14.943931+00:00",
+  "source_id": "_cejdPlc4qw",
+  "source_count": 1,
+  "source_grounded_instruction_records": 2,
+  "distinct_instruction_windows": 2,
+  "category_counts": {
+    "stance_feet": 1,
+    "knees": 1,
+    "back_trunk": 0,
+    "arms": 0
+  },
+  "speech_act": "affirmative_conditional_instruction; no observed defect correction",
+  "support_load": "unsupported_unloaded_bodyweight",
+  "phase": "instruction ranges include standing/descent/bottom/ascent; not single descent labels",
+  "geometry_selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/initial-geometry/geometry-only-cached-selection.json",
+  "teacher_provenance": "locally narrowed subset of actual cached university response; zero new teacher calls; pressure/activation/breathing excluded",
+  "target_person": "single visible adult demonstrator",
+  "visual_evidence": "native contact sheets18-22s front and34-38s side reviewed; feet knees trunk visible; side view cannot verify frontal knee direction",
+  "section_status": "blocked_not_admitted",
+  "section_blocker": "FFmpeg MP4 advertises241 video frames but ffprobe decodes240 on30.44..38.50s section; original and partials preserved. Frame-index and bf0 attempts did not resolve; production section engine restored to prior tested implementation. No mapping check relaxed.",
+  "assembled_training_examples": 0,
+  "full_video_mac_transfer": false
+}

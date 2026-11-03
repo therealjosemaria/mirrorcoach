@@ -1,0 +1,48 @@
+{
+  "source_id": "Lk7l09-m1LU",
+  "request_cache_key": "51ef363e4429b08c74956dbc0acf40e63c09aba24f01891a5ef52a415e22dccd",
+  "raw_response": {
+    "id": "chatcmpl-821d34621b68f91e",
+    "object": "chat.completion",
+    "created": 1793638190,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"Lk7l09-m1LU\",\n  \"records\": [\n    {\n      \"segment_id\": 1,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"stand with your feet at or just more than hit with the part\",\n      \"support_english\": \"Stand with your feet at or just more than hip width apart.\",\n      \"cue_en\": \"Stand with feet at or slightly wider than hip width.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"Transcription error 'hit with the part' interpreted as 'hip width apart' based on context.\"\n    },\n    {\n      \"segment_id\": 4,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"sit back rather than letting your knees come over your toes\",\n      \"support_english\": \"Sit back rather than letting your knees come over your toes.\",\n      \"cue_en\": \"Sit back, keeping knees from extending past toes.\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"None\"\n    },\n    {\n      \"segment_id\": 5,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"Your chest should be up and open, eyes looking ahead to keep neck and spine alignment\",\n      \"support_english\": \"Your chest should be up and open, eyes looking ahead to keep neck and spine alignment.\",\n      \"cue_en\": \"Keep chest up and open, eyes looking ahead to maintain neck and spine alignment.\",\n      \"instruction_phase\": \"maintenance\",\n      \"speech_act\": \"declarative\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"None\"\n    },\n    {\n      \"segment_id\": 6,\n      \"category\": \"knees\",\n      \"original_support\": \"Drive the knees out towards your toes, don't let them collapse in\",\n      \"support_english\": \"Drive the knees out towards your toes, don't let them collapse in.\",\n      \"cue_en\": \"Drive knees out towards toes, preventing them from collapsing inward.\",\n      \"instruction_phase\": \"maintenance\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"None\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 2,\n      \"reason\": \"Excludes bracing/muscle activation (belly button to spine, pelvic floor).\"\n    },\n    {\n      \"segment_id\": 3,\n      \"reason\": \"Arms are secondary; 'sit back' is redundant with segment 4.\"\n    },\n    {\n      \"segment_id\": 7,\n      \"reason\": \"Excludes subjective comfort/technique control claims not strictly geometric.\"\n    },\n    {\n      \"segment_id\": 8,\n      \"reason\": \"Excludes invisible foot pressure/weight distribution (push through heels).\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 862,
+      "total_tokens": 1574,
+      "completion_tokens": 712,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 7.684625166002661,
+  "status": "raw_pending_Pi_validation"
+}

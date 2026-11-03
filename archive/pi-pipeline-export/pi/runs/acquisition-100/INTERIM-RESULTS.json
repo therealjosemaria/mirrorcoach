@@ -1,0 +1,62 @@
+{
+  "timestamp_utc": "2026-11-02T05:01:03.195695+00:00",
+  "target_distinct_relevant_videos": 100,
+  "total_unique_source_recordings_inventory": 45,
+  "new_downloaded_complete_decode_verified": 34,
+  "new_rights_cleared_fullbody_positive_reference_candidates": 7,
+  "new_positive_candidate_ids": [
+    "517502",
+    "551837",
+    "AjS8ibRzTiU",
+    "zawXRtyOTuA",
+    "0KtrNQre5rQ",
+    "mqYI2gZwHdg",
+    "alMQkEhX0I8"
+  ],
+  "new_ready_for_grounded_aligned_cue_training": 0,
+  "reason_ready_training_zero": "Acquisition task only; no ASR/time-aligned positive-versus-error or speech-versus-motion labels yet. Additional human judge is NOT required.",
+  "new_explicit_CC_videos_complete": 8,
+  "new_public_domain_videos": 2,
+  "new_unresolved_YouTube_rights": 23,
+  "new_excluded_or_unconfirmed": [
+    {
+      "source_id": "commons-Squats_Wikipedia",
+      "reason": "fragmented closeups"
+    },
+    {
+      "source_id": "NKAJYSohsBE",
+      "reason": "fragmented closeups"
+    },
+    {
+      "source_id": "kpx4AYqun64",
+      "reason": "no squat execution observed in sampled frames; dense verification pending"
+    },
+    {
+      "source_id": "Ds9yTAPwv00",
+      "reason": "Mixed technique/error/other-movement tutorial; no whole-video positive label; isolate passages first."
+    }
+  ],
+  "family_label_groups_inventory": 38,
+  "family_count_note": "Organization/instructor grouping only, not independent-person, professional-credential or biomechanical correctness verification; USMC FFI cohort kept linked.",
+  "new_media_bytes": 161412902,
+  "running_processes": {
+    "status": "none; batch03 completed successfully; execution_tool_session8657 exit0",
+    "completed_driver_pid": 1412564,
+    "completed_last_ffmpeg_pid": 1413077
+  },
+  "next_reviewed_shortlist_not_started": [
+    "_cejdPlc4qw",
+    "OnPFvBJ1YmQ",
+    "B5qiRNa2BBM",
+    "3R2OsX6JMAs",
+    "w_BzxGSjcIE"
+  ],
+  "no_training_model_or_checkpoint_modification": true,
+  "no_deletions": true,
+  "deduplication": {
+    "new_files": 34,
+    "distinct_sha256": 34,
+    "platform_source_ids_distinct": 34,
+    "sampled_visual_crosspost_review": "No obvious shared recording across reviewed new source sheets; global perceptual dedup not implemented."
+  }
+}

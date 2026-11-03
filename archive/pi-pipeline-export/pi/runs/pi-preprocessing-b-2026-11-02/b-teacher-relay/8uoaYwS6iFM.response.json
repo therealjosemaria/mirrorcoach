@@ -1,0 +1,48 @@
+{
+  "source_id": "8uoaYwS6iFM",
+  "request_cache_key": "d64c0927fc56191c4317c82c2da233af93723c690dedd7bd9040ea65b0604d28",
+  "raw_response": {
+    "id": "chatcmpl-b2d3ab781a5f92a4",
+    "object": "chat.completion",
+    "created": 1793635881,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"8uoaYwS6iFM\",\n  \"records\": [\n    {\n      \"segment_id\": 8,\n      \"category\": \"knees\",\n      \"support\": \"You want your knees to remain over your toes at all times\",\n      \"cue_en\": \"Keep knees over toes at all times\",\n      \"cue_es\": \"Mant\u00e9n las rodillas sobre los dedos de los pies en todo momento\",\n      \"spoken_phase\": \"eccentric/concentric\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 9,\n      \"category\": \"trunk_back\",\n      \"support\": \"making sure to keep your back upright and straight\",\n      \"cue_en\": \"Keep back upright and straight\",\n      \"cue_es\": \"Mant\u00e9n la espalda erguida y recta\",\n      \"spoken_phase\": \"eccentric/concentric\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 8,\n      \"reason\": \"Weight on heels is a stance_feet cue, but the prompt prioritizes knees/trunk_back for primary extraction and stance_feet is secondary; however, the instruction 'weight on your heels' is valid stance_feet. Re-evaluating: The prompt asks for 'explicitly spoken ordinary unsupported unloaded squat teaching'. Segment 8 contains 'weight on your heels'. This is stance_feet. I should include it if it's useful. Let's include it as stance_feet.\"\n    },\n    {\n      \"segment_id\": 9,\n      \"reason\": \"Sit back with hips is a movement pattern cue, often associated with stance/hip hinge, but 'keep back upright' is the explicit trunk instruction. 'Sit back' is less specific to a body part category like stance/knees/trunk in the same direct way, but often falls under general movement. I will stick to the explicit body part instructions.\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 894,
+      "total_tokens": 1376,
+      "completion_tokens": 482,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 5.441747166682035,
+  "status": "raw_unvalidated_until_Pi_checks"
+}

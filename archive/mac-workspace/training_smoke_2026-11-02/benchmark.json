@@ -1,0 +1,54 @@
+{
+  "status": "real_native_video_adapter_training_succeeded",
+  "steps": 20,
+  "trainable_parameters": 229376,
+  "frames_per_example": 4,
+  "tokens_per_example": [
+    70,
+    71
+  ],
+  "supervised_tokens_per_example": [
+    13,
+    14
+  ],
+  "native_video_grid_thw": [
+    2,
+    4,
+    8
+  ],
+  "warm_mean_seconds_per_microstep": 1.1143670277411326,
+  "warm_median_seconds_per_microstep": 1.0367054375819862,
+  "peak_mlx_bytes": 2123544425,
+  "peak_process_rss_bytes": 2234728448,
+  "untuned_losses": [
+    3.149885892868042,
+    2.231808662414551
+  ],
+  "trained_losses": [
+    0.2812002897262573,
+    0.30555662512779236
+  ],
+  "reloaded_losses": [
+    0.2812002897262573,
+    0.30555662512779236
+  ],
+  "base_unchanged": true,
+  "adapter_reload_exact": true,
+  "optimizer_state_saved_resume_not_tested": true,
+  "post_process_memory_free_percent": 53,
+  "post_process_swap_used_mib": 3436.44,
+  "pre_process_swap_not_recorded": true,
+  "extrapolation": {
+    "videos": 100,
+    "examples_per_video": 3,
+    "epochs": 3,
+    "microbatch": 1,
+    "accumulation": 1,
+    "microsteps": 900,
+    "same_tiny_profile_compute_seconds": 1002.9303249670194,
+    "not_a_full_corpus_training_estimate": true
+  },
+  "no_training_quality_or_generalization_claim": true,
+  "no_full100_training_started": true,
+  "active_process": false
+}

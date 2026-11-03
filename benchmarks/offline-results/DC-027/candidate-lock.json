@@ -1,0 +1,18 @@
+{
+  "locked_unix_seconds": 1793451712.5062668,
+  "files": {
+    "research/prompts/visual_components_v3.json": "1f20473a337a246687c4b27cd37269ed4067a482eab1e5a33f37458f99b5278f",
+    "scripts/run_component_visual_observer.py": "f207eda65bc9665cd53396d54f7c5dafae5aeb8da7249aefdfbe283182f83626",
+    "mirrorcoach/contextual_coach.py": "30f7861b70b3f5658ed10592f7dc3ac3b602c9670c0cf99c1a42e48def42932b",
+    "mirrorcoach/multicomponent_coach.py": "99d3dd597ea317a6dc845292b597eec22b32d988329a44878246065e6b84c4e3",
+    "benchmarks/private/offline/dc027/manifest.json": "bbd60f47fcd0f4138059ca17d3eca1c9101bccbb1fb82ae62bb51ee5b1c4a0bb"
+  },
+  "stop": "No prompt sweep after candidate batch; report failures",
+  "timing_control": "Marine feature clocks multiplied by0.7/1.0/1.5; bounded-cycle count unchanged and per-phase duration deviation <=2original frame intervals scaled",
+  "input_manifest_schema_fix": {
+    "at_unix_seconds": 1793451823.583127,
+    "original_sha256": "bbd60f47fcd0f4138059ca17d3eca1c9101bccbb1fb82ae62bb51ee5b1c4a0bb",
+    "corrected_sha256": "8d5a97bf23fe3f2ce61db0d41e0636a1755c17e302899b221662118def4a45b9",
+    "reason": "Three numeric paths pointed to combined traces instead of existing standalone reports. Same video hashes/sheets/frames/prompts/models, no outcome-based selection."
+  }
+}

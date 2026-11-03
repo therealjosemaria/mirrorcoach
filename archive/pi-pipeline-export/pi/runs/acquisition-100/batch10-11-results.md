@@ -1,0 +1,13 @@
+Four new complete CC-declared videos decoded and hashed; one new fullbody positive-reference preparation source: [ZanonMacedo](https://www.youtube.com/watch?v=mOAnotMbBls),134.47s, originalPortuguese narration and full standing/rest/floor-transition context retained. ASR and positive/other-activity alignment pending; no whole-video training admission.
+
+Two additional licensed narrated sources from OlympFit, CZgPa5khKWU335.04s and6WKPr5jsBBk593.90s, are teaching-text/ASR sources only: headshots, annotated stills and mobility/corrective drills do not establish ordinary fullbody motion reference. They do not increase suitable-video count. Italo0ChagUAY2NY257.42s is chair/lunge/mixed-context and not admitted. Its channelID matches the Portuguese alias linked by acquired ItaloCalisteniaESP; group together. OlympFit's two sources also remain one publisher group.
+
+ArmyCrossfitVsOpvBmVOv0hit the240sdownload bound. Partial file preserved, no retry, not counted. All other started acquisitions and actual-content QA completed. No running process. Sparse/dense QA found no new source match; only previously confirmed Marine duplicate. Frozen Schoolvalidation and Lancefinaltest no-teacher/no-fitting allocations, Marine exclusion and aligned-worker workspace unchanged.
+
+Totals:71complete stored recording rows,70independent inventory recordings,17qualified preparation sources including2frozen evaluation sources.15other source-level preparation candidates;0aligned training admissions created. Target100suitable videos remains open.
+
+Screening evidence: 10CCsearches, 265result rows, 195unique discovered IDs. This turn55result rows and9metadata pre-screens; four were held before download (weak speech/framing/provenance, loaded/banded correction, commercial-music/chair context). This media batch yielded1motion-qualified source from4complete downloads and5attempts. This documents low yield of the bounded current route, not global exhaustion.
+
+Concrete next route: permission-targets-23.csv identifies23already downloaded narrated YouTube lessons lacking established training-use permission. Obtain specific rightsholder licences, then review ordinary-squat context; no redownload needed and no requests have been sent. Do not silently admit them because public or because account access exists. No user action is required to continue permitted CC discovery, but the permission route could unlock the existing higher-relevance pool.
+
+Storage available:71.12GiB. No deletion, model/checkpoint/training changes, media upload or denied-route retry. Atomic latest:collection-manifest-v11.json;reference-preparation-manifest-v4.json;LATEST.json.

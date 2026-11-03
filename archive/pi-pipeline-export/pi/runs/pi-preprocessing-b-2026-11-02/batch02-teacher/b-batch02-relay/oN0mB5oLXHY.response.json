@@ -1,0 +1,48 @@
+{
+  "source_id": "oN0mB5oLXHY",
+  "request_cache_key": "88025e3360cac22726dcff3267636ad17865b71603ec8afd11fe126c33c5588e",
+  "raw_response": {
+    "id": "chatcmpl-b13a35023ffc855e",
+    "object": "chat.completion",
+    "created": 1793638203,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"oN0mB5oLXHY\",\n  \"records\": [\n    {\n      \"segment_id\": 5,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"start in standing with your feet at about hip to shoulder width apart\",\n      \"support_english\": \"start in standing with your feet at about hip to shoulder width apart\",\n      \"cue_en\": \"Stand with feet hip to shoulder width apart.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 5,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"Have your feet in a natural, relaxed forward pointing direction\",\n      \"support_english\": \"Have your feet in a natural, relaxed forward pointing direction\",\n      \"cue_en\": \"Point feet in a natural, relaxed forward direction.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 9,\n      \"category\": \"knees\",\n      \"original_support\": \"Your knees should follow the plane of your feet\",\n      \"support_english\": \"Your knees should follow the plane of your feet\",\n      \"cue_en\": \"Keep knees tracking over the feet.\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"declarative\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 9,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"Your back should stay reasonably straight throughout\",\n      \"support_english\": \"Your back should stay reasonably straight throughout\",\n      \"cue_en\": \"Keep your back reasonably straight.\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"declarative\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 10,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"you should be sinking your hips down and backwards\",\n      \"support_english\": \"you should be sinking your hips down and backwards\",\n      \"cue_en\": \"Sink hips down and back.\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"declarative\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 7,\n      \"reason\": \"Arms are secondary and not primary geometric instruction for squat mechanics in this context.\"\n    },\n    {\n      \"segment_id\": 11,\n      \"reason\": \"Weight distribution/foot pressure is excluded per instructions.\"\n    },\n    {\n      \"segment_id\": 14,\n      \"reason\": \"Ascent phase instruction 'push hard through the feet' is vague and overlaps with general effort rather than specific geometric alignment.\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 1522,
+      "total_tokens": 2247,
+      "completion_tokens": 725,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 7.88454854208976,
+  "status": "raw_pending_Pi_validation"
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "scope": "Future preparation additions only; existing frozen data unchanged",
+  "authoritative_family_split": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+  "authoritative_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "training_section_roles": [
+    "training_pool"
+  ],
+  "unassigned_sources": "hold until versioned family allocation; never assume training",
+  "final_test": "sealed; no ASR, teacher selection, section generation or student inference for tuning",
+  "original_media": "Pi archive; never transferred by section receiver or deleted",
+  "selection": "Pi timestamped captions or existing ASR -> text-only university Qwen selection -> validated source timestamps -> Pi padded merged section cache -> allowlisted Mac transfer",
+  "missing_transcript": "Pi-only approved whisper.cpp v1.9.5 multilingual base-q5_1; installation/benchmarks in progress. No Mac ASR.",
+  "teacher_endpoint": "Use existing authorized Mac text client; never upload full media; no local Qwen",
+  "cache_identity": "source SHA256 + microsecond bounds + encode recipe",
+  "target": {
+    "qualified_unique_sources": 100,
+    "training": 70,
+    "validation_including_monitoring": 15,
+    "final_test": 15
+  },
+  "current_frozen_counts": {
+    "training_pool": {
+      "recordings": 70,
+      "families": 65,
+      "known_components": 65
+    },
+    "development_diagnostic": {
+      "recordings": 6,
+      "families": 6,
+      "known_components": 6
+    },
+    "validation": {
+      "recordings": 9,
+      "families": 9,
+      "known_components": 9
+    },
+    "final_test": {
+      "recordings": 15,
+      "families": 15,
+      "known_components": 15
+    }
+  },
+  "planning_only_deficits": {
+    "training": 0,
+    "validation_including_six_diagnostics": 0,
+    "final_test": 0,
+    "additional_qualified_unique_sources": 0
+  },
+  "diagnostic_accounting": "Six exposed diagnostic sources count once within planned monitoring/validation total. Frozen role overlay unchanged; these are not fresh validation or clean final test."
+}

@@ -1,0 +1,249 @@
+{
+  "unit_id": "canberra-chest-maintenance",
+  "source_id": "Lk7l09-m1LU",
+  "family": "UCx0iVVV9Oj20rI_rrjyc5Dw",
+  "publisher": "Canberra Physio & Pilates Postnatal",
+  "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "trunk_back"
+  ],
+  "target": {
+    "activity": "squat",
+    "phase": "repeated_squat_cycles",
+    "cue": "Keep your chest up and open."
+  },
+  "supports": [
+    {
+      "segment_id": 5,
+      "source_context_segment_ids": [
+        "5"
+      ],
+      "source_quote": "Your chest should be up and open, eyes looking ahead to keep neck and spine alignment",
+      "English_support": "Your chest should be up and open, eyes looking ahead to keep neck and spine alignment.",
+      "raw_teacher_cue": "Keep chest up and open, eyes looking ahead to maintain neck and spine alignment.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    30.04,
+    37.24
+  ],
+  "speech_act": "maintenance_instruction",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/Lk7l09-m1LU.response.json",
+  "raw_teacher_sha256": "24a83d8df47e600b65029d349cdbdd0196d851fd5dc107aa68bf3d4271bb6921",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/Lk7l09-m1LU/raw-asr.json",
+  "raw_transcript_sha256": "ec82b4e5a3d72d452d8a1e5188817fe5787053e9cc85d46c447be2b5fdf3c722",
+  "original_instruction_windows": [
+    {
+      "id": 5,
+      "start": 30.04,
+      "end": 37.24,
+      "text": " Your chest should be up and open, eyes looking ahead to keep neck and spine alignment."
+    }
+  ],
+  "visual_recut": false,
+  "visual_recut_reason": null,
+  "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-chest-maintenance/frames/frame-01.jpg",
+        "sha256": "fed53c311561fbc9a293209dac52846e17beb054697a184989d9f7beb5555b10",
+        "section_pts_seconds": 1.5,
+        "source_pts_seconds": 30.066667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-chest-maintenance/replacement-clear-frame.jpg",
+        "sha256": "3e71bac0f2b0fae9d57ec6f4c84596afd3cf0b5c5003171c96496f23227cbb7b",
+        "section_pts_seconds": 1.6,
+        "source_pts_seconds": 30.166667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-chest-maintenance/frames/frame-02.jpg",
+        "sha256": "1b97f26ed40a3230ad33ba9a2f641862292a822da427213c7597a18d5f239ea7",
+        "section_pts_seconds": 2.533,
+        "source_pts_seconds": 31.099667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-chest-maintenance/frames/frame-04.jpg",
+        "sha256": "1fc3854542b4d39e1e15b9e67a2ffb50e3832c56c5f2c417cea9c0904f6cf891",
+        "section_pts_seconds": 4.567,
+        "source_pts_seconds": 33.133667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-chest-maintenance/frames/frame-05.jpg",
+        "sha256": "d484c3b658a2d90cb73ab6b112e319a1f6f07ae7c7eed99156ba482cb0e19e36",
+        "section_pts_seconds": 5.6,
+        "source_pts_seconds": 34.166667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-chest-maintenance/frames/frame-06.jpg",
+        "sha256": "2a0dac480ef89c4b83cf82e5a8dd8b05db94f874f402bbab0346e552d0af1f99",
+        "section_pts_seconds": 6.633,
+        "source_pts_seconds": 35.199667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-chest-maintenance/frames/frame-07.jpg",
+        "sha256": "799033e0b7ba6b7146de5940c20866160bde4c3fcd93d6846971ad130e8a5fec",
+        "section_pts_seconds": 7.633,
+        "source_pts_seconds": 36.199667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-chest-maintenance/frames/frame-08.jpg",
+        "sha256": "0180746867cd09d7d61fc926fa54de00e38b77b70fe10c5a69eb906d72fb9f15",
+        "section_pts_seconds": 8.667,
+        "source_pts_seconds": 37.233667
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "start_us": 28566667,
+      "end_us": 43466667,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop": {
+        "x": 244,
+        "y": 44,
+        "width": 152,
+        "height": 272
+      }
+    },
+    "source_id": "Lk7l09-m1LU",
+    "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+    "source_url": "https://www.youtube.com/watch?v=Lk7l09-m1LU",
+    "source_family": "Canberra Physio & Pilates Postnatal",
+    "source_start": 28.566667,
+    "source_end": 43.466667,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/Lk7l09-m1LU/cache/ce1927dbd11ad42adb6b01dd27e467d5316fffb2649258354323ada0196521bc.mkv",
+    "section_sha256": "03a9980eb28f3b0aca06aba15741ccab04a69330865118d85161e9cddac557d5",
+    "bytes": 1763112,
+    "duration_seconds": 14.9,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 447,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 28.566667,
+      "max_frame_mapping_error_seconds": 0.0003340000000022769,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 28.566689342403627,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.2931492235511541,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": {
+      "x": 244,
+      "y": 44,
+      "width": 152,
+      "height": 272
+    },
+    "cache_hit": true,
+    "selection_ids": [
+      "canberra-chest-maintenance",
+      "canberra-knee-direction"
+    ],
+    "transcript_links": [
+      {
+        "id": 4,
+        "source_start": 22.68,
+        "source_end": 30.04,
+        "included_source_start": 28.566667,
+        "included_source_end": 30.04,
+        "text": " Take at the hips first, so you sit back rather than letting your knees come over your toes.",
+        "section_audio_start": 0,
+        "section_audio_end": 1.4733106575963717,
+        "section_video_start": 0,
+        "section_video_end": 1.4733330000000002,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 5,
+        "source_start": 30.04,
+        "source_end": 37.24,
+        "included_source_start": 30.04,
+        "included_source_end": 37.24,
+        "text": " Your chest should be up and open, eyes looking ahead to keep neck and spine alignment.",
+        "section_audio_start": 1.4733106575963717,
+        "section_audio_end": 8.673310657596375,
+        "section_video_start": 1.4733330000000002,
+        "section_video_end": 8.673333000000003,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 6,
+        "source_start": 37.24,
+        "source_end": 41.96,
+        "included_source_start": 37.24,
+        "included_source_end": 41.96,
+        "text": " Drive the knees out towards your toes, don't let them collapse in.",
+        "section_audio_start": 8.673310657596375,
+        "section_audio_end": 13.393310657596373,
+        "section_video_start": 8.673333000000003,
+        "section_video_end": 13.393333000000002,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 7,
+        "source_start": 41.96,
+        "source_end": 47.8,
+        "included_source_start": 41.96,
+        "included_source_end": 43.466667,
+        "text": " Only go as low down as feels comfortable that you can do with correct technique and control.",
+        "section_audio_start": 13.393310657596373,
+        "section_audio_end": 14.899977657596374,
+        "section_video_start": 13.393333000000002,
+        "section_video_end": 14.9,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "canberra-chest-maintenance",
+      "start": 30.04,
+      "end": 37.24,
+      "text": "Your chest should be up and open, eyes looking ahead to keep neck and spine alignment.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ],
+  "frame_quality_repair": {
+    "excluded_frame": {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-chest-maintenance/frames/frame-03.jpg",
+      "sha256": "002846c827e1c7c5859136bfcaea531ec421a750aa3b3aea89f8e3587e246037",
+      "section_pts_seconds": 3.533,
+      "source_pts_seconds": 32.099667
+    },
+    "reason": "source crossfade double exposure, not a clean pose observation",
+    "replacement": {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-chest-maintenance/replacement-clear-frame.jpg",
+      "sha256": "3e71bac0f2b0fae9d57ec6f4c84596afd3cf0b5c5003171c96496f23227cbb7b",
+      "section_pts_seconds": 1.6,
+      "source_pts_seconds": 30.166667
+    },
+    "no_generated_or_interpolated_frames": true
+  },
+  "intended_person": "central woman in teal top, isolated by original-pixel crop x244,y44,width152,height272",
+  "visual_alignment_evidence": "All8selectedframes reviewed after replacing one source-crossfade ghost frame with actual clear source frame30.166667s. Crop excludes other triptych views; head/feet/knees/trunk remain visible. Chest cue narrowed to visible geometry, no neck/spinal diagnosis.",
+  "support_load": "unsupported_unloaded_bodyweight",
+  "applicability": "Conditional instruction for this source demonstration; not a universal stance/range rule or assessment of a current defect.",
+  "framing": "Target body region visible; 2D views do not establish hidden pressure, muscle activation or clinical/3D spinal correctness.",
+  "source_language_evidence": "Source-bound machine transcript with native quote; language metadata and semantic quality reviewed for these selected instructions.",
+  "model_input_language": "English task and actual image frames only; native source quotes remain sidecar evidence.",
+  "selected_frames_reviewed": 8
+}

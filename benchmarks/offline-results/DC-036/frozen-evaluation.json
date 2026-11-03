@@ -1,0 +1,6028 @@
+{
+  "frozen_lock_sha256": "e9be9257e77c9baa6468d77309b8aaac12041de67192d35cfedec9027b5ce50d",
+  "bank_sha256": "f60f9063cff2217455e2e072c2653240bcfc371cc309deb758f489c31842b2a4",
+  "feature_sha256": "d7084f60ff8aebf98d12a79dd70cef5ec1b7dc826ed0dcdb74f939ba58405ff7",
+  "world_report_sha256": "b1e04ac47e151eefda195ea6e6887b6f3dfedf4c83806530e8b845127d2fc204",
+  "trace_sha256": "e9bcf5fba2f819b1f8daf97a312a223ec1d9293b31a7b5ad50d74e719d270d21",
+  "visual_gate_sha256": "08bf11f6a8055932ff63c10db3cc7e6eb230e3d6d53d5491d19a08d4b50ab80b",
+  "metric": "bilateral_mean",
+  "query_frames": 128,
+  "valid_feature_frames": 128,
+  "fully_bounded_generated_cycles": 3,
+  "eligible_cycle_samples": 3,
+  "rejected_cycles": [],
+  "partial_at_stream_end": {
+    "generated_at": 7.9375,
+    "causal_detected_boundaries": {
+      "ascent_start": 7.5,
+      "bottom_reached": 7.4375,
+      "descent_start": 6.9375,
+      "standing_reached": null
+    },
+    "causal_durations_seconds": {
+      "descent": 0.5,
+      "bottom_hold": 0.0625,
+      "ascent": null,
+      "total": null
+    },
+    "fully_bounded_cycle": false,
+    "status": "stream_end_censored",
+    "top_pause_before_seconds": null,
+    "causal_top_pause_before_seconds": 0.75,
+    "refined_boundaries": null,
+    "refined_durations_seconds": null
+  },
+  "generated_phase_prefix_checks": true,
+  "banks": {
+    "full_frozen_bank": {
+      "reference_cycles": 25,
+      "query_cycles": 3,
+      "scored_cycles": 3,
+      "abstained_cycles": 0,
+      "median_distance_degrees": 9.062346409962206,
+      "min_distance_degrees": 6.840376067575879,
+      "max_distance_degrees": 11.840917602964316,
+      "nearest_source_counts": {
+        "mmfit-w02": 2,
+        "mmfit-w16": 1
+      },
+      "participant_claim": "Recording-disjoint; Marine identity relationship unverified",
+      "results": [
+        {
+          "id": "w12-fresh-cycle-0",
+          "sample": {
+            "poses": [
+              [
+                155.9166807179466,
+                161.58389625805015,
+                173.32892316860432,
+                172.55887079963836
+              ],
+              [
+                152.53877420414784,
+                160.37520639003742,
+                172.35840147979835,
+                172.2080738904286
+              ],
+              [
+                126.04891779040905,
+                138.06779829877564,
+                153.1969403949931,
+                159.12456802186014
+              ],
+              [
+                99.2303739593357,
+                97.33528246418516,
+                119.5279824034582,
+                119.08081041785474
+              ],
+              [
+                89.12001239037617,
+                91.42591639637494,
+                98.59780529021442,
+                107.66428997523808
+              ],
+              [
+                89.12001239037617,
+                91.42591639637494,
+                98.59780529021442,
+                107.66428997523808
+              ],
+              [
+                89.12001239037617,
+                91.42591639637494,
+                98.59780529021442,
+                107.66428997523808
+              ],
+              [
+                98.70136321114491,
+                98.64205746473093,
+                106.04160802249046,
+                112.23027346663989
+              ],
+              [
+                131.7109266879713,
+                125.1600415035056,
+                139.11848103461983,
+                138.63866419878823
+              ],
+              [
+                154.9962319709398,
+                152.8233459074538,
+                167.6952034675899,
+                166.73710703093838
+              ],
+              [
+                163.3989048106334,
+                166.46545930438313,
+                170.54333074832226,
+                173.1580275161769
+              ]
+            ],
+            "anchor_visibility": [
+              0.9919130802154541,
+              0.9913443326950073,
+              0.9899342060089111,
+              0.9870581030845642,
+              0.98760986328125,
+              0.98760986328125,
+              0.98760986328125,
+              0.9867486357688904,
+              0.981614351272583,
+              0.983665406703949,
+              0.9857618808746338
+            ],
+            "anchor_times_seconds": [
+              0.8125,
+              1.03125,
+              1.25,
+              1.46875,
+              1.6875,
+              1.6875,
+              1.6875,
+              1.890625,
+              2.09375,
+              2.296875,
+              2.5
+            ],
+            "phase_names": [
+              "descent",
+              "descent",
+              "descent",
+              "descent",
+              "descent",
+              "bottom_hold",
+              "ascent",
+              "ascent",
+              "ascent",
+              "ascent",
+              "ascent"
+            ],
+            "durations_seconds": {
+              "descent": 0.875,
+              "bottom_hold": 0.0,
+              "ascent": 0.8125,
+              "total": 1.6875
+            },
+            "alignment_status": "completed_cycle_offline_generated_phase_proposals_not_live_or_expert_labels",
+            "id": "w12-fresh-cycle-0",
+            "source_id": "mmfit-w12",
+            "video_sha256": "c75156051ce847964cb5b2484bf138eb7ce830f50e2fe6f21faedb65f4f76be0",
+            "context": {
+              "variation": "observed_bodyweight_squat_like_lowering_rising",
+              "loading": "bodyweight",
+              "range_mode": "continuous_cycle_depth_not_qualified_or_amplitude_normalized"
+            },
+            "role": "reserved_evaluation_query_never_fit",
+            "quality_provenance": "dataset squat interval; no qualified best-practice approval",
+            "view_status": "reviewed_adequate_demo_view",
+            "view_group": "frontal_or_near_frontal_observed_in_fixed_samples",
+            "participant_id": 3,
+            "rights_status": "permitted_local_reference_analysis"
+          },
+          "comparison": {
+            "status": "exploratory_typical_motion_similarity_only",
+            "comparisons": [
+              {
+                "distance_degrees": 25.002570286496205,
+                "phase_distances_degrees": {
+                  "descent": 25.972701837247204,
+                  "bottom_hold": 38.062054484107875,
+                  "ascent": 20.27208689335705
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -5.667215540103541,
+                      0.7700523689659633
+                    ],
+                    [
+                      -7.836432185889578,
+                      0.15032758936973778
+                    ],
+                    [
+                      -12.018880508366593,
+                      -5.927627626867036
+                    ],
+                    [
+                      1.8950914951505382,
+                      0.44717198560346105
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      0.05930574641398323,
+                      -6.1886654441494215
+                    ],
+                    [
+                      6.550885184465699,
+                      0.47981683583159906
+                    ],
+                    [
+                      2.1728860634859757,
+                      0.9580964366515161
+                    ],
+                    [
+                      -3.0665544937497202,
+                      -2.614696767854639
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    74.27889242025724,
+                    75.03954290800819,
+                    74.7311178783899,
+                    65.49373754093882
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.8125,
+                    "total": 1.6875
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -0.6410142872160236,
+                      -3.533276539352954
+                    ],
+                    [
+                      -4.303887562717961,
+                      -0.9953153804178783
+                    ],
+                    [
+                      -13.310001288892934,
+                      -1.8484612198769952
+                    ],
+                    [
+                      -2.898297448449938,
+                      7.717211820213706
+                    ],
+                    [
+                      0.03553359306448556,
+                      6.277923472269713
+                    ],
+                    [
+                      1.6837234366799976,
+                      6.080554894882802
+                    ],
+                    [
+                      2.002593732758015,
+                      5.956274102174504
+                    ],
+                    [
+                      -7.017629106854969,
+                      1.5496971763584497
+                    ],
+                    [
+                      5.651541087466995,
+                      10.896064943759114
+                    ],
+                    [
+                      0.2187950756903092,
+                      6.4950622363991215
+                    ],
+                    [
+                      -3.8981695427785326,
+                      3.056288807997788
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    103.46644803935762,
+                    104.14299591963812,
+                    114.59346209337421,
+                    120.60402982689911
+                  ],
+                  "durations_seconds": {
+                    "descent": 1.125,
+                    "bottom_hold": 0.125,
+                    "ascent": 1.125,
+                    "total": 2.375
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "marine-bodyweight-cycle-0",
+                "reference_source_id": "marine-bodyweight",
+                "reference_quality_role": "accepted_reference_development",
+                "reference_quality_status": "whole_clip_accepted_not_universal_safety"
+              },
+              {
+                "distance_degrees": 6.840376067575879,
+                "phase_distances_degrees": {
+                  "descent": 7.878190126317462,
+                  "bottom_hold": 7.7883871091351375,
+                  "ascent": 5.3611532362121705
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -5.667215540103541,
+                      0.7700523689659633
+                    ],
+                    [
+                      -7.836432185889578,
+                      0.15032758936973778
+                    ],
+                    [
+                      -12.018880508366593,
+                      -5.927627626867036
+                    ],
+                    [
+                      1.8950914951505382,
+                      0.44717198560346105
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      0.05930574641398323,
+                      -6.1886654441494215
+                    ],
+                    [
+                      6.550885184465699,
+                      0.47981683583159906
+                    ],
+                    [
+                      2.1728860634859757,
+                      0.9580964366515161
+                    ],
+                    [
+                      -3.0665544937497202,
+                      -2.614696767854639
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    74.27889242025724,
+                    75.03954290800819,
+                    74.7311178783899,
+                    65.49373754093882
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.8125,
+                    "total": 1.6875
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -2.848131322405692,
+                      -5.049447405058686
+                    ],
+                    [
+                      -2.8842623303108894,
+                      -7.795411182564294
+                    ],
+                    [
+                      -7.509348230070316,
+                      -8.51820496468298
+                    ],
+                    [
+                      -8.69426442261718,
+                      -7.076020931643512
+                    ],
+                    [
+                      -9.583921818697945,
+                      -2.8737679801322287
+                    ],
+                    [
+                      -9.583921818697945,
+                      -2.8737679801322287
+                    ],
+                    [
+                      -9.583921818697945,
+                      -2.8737679801322287
+                    ],
+                    [
+                      -7.176099459110546,
+                      -3.3557816101734517
+                    ],
+                    [
+                      -4.000881912582827,
+                      -5.443184017629932
+                    ],
+                    [
+                      2.9124584159472136,
+                      -1.75247622176758
+                    ],
+                    [
+                      -2.9293038357722594,
+                      6.118887040692982
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    63.64192476958523,
+                    56.61215165447253,
+                    71.56132424319556,
+                    66.36600568190781
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 1.0625,
+                    "total": 1.9375
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w02-cycle-0",
+                "reference_source_id": "mmfit-w02",
+                "reference_quality_role": "provisional_demonstration_development",
+                "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+              },
+              {
+                "distance_degrees": 10.539147513585668,
+                "phase_distances_degrees": {
+                  "descent": 11.254872655318561,
+                  "bottom_hold": 16.072681958995044,
+                  "ascent": 8.12549119317862
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -5.667215540103541,
+                      0.7700523689659633
+                    ],
+                    [
+                      -7.836432185889578,
+                      0.15032758936973778
+                    ],
+                    [
+                      -12.018880508366593,
+                      -5.927627626867036
+                    ],
+                    [
+                      1.8950914951505382,
+                      0.44717198560346105
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      0.05930574641398323,
+                      -6.1886654441494215
+                    ],
+                    [
+                      6.550885184465699,
+                      0.47981683583159906
+                    ],
+                    [
+                      2.1728860634859757,
+                      0.9580964366515161
+                    ],
+                    [
+                      -3.0665544937497202,
+                      -2.614696767854639
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    74.27889242025724,
+                    75.03954290800819,
+                    74.7311178783899,
+                    65.49373754093882
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.8125,
+                    "total": 1.6875
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -5.139009496491184,
+                      -0.15418325147430778
+                    ],
+                    [
+                      -6.234827372627791,
+                      -1.9832875901072953
+                    ],
+                    [
+                      0.5849533874667685,
+                      1.7931537819749224
+                    ],
+                    [
+                      -6.454512513691981,
+                      -5.597918195003729
+                    ],
+                    [
+                      4.558462994476912,
+                      1.7554193641820461
+                    ],
+                    [
+                      4.558462994476912,
+                      1.7554193641820461
+                    ],
+                    [
+                      4.558462994476912,
+                      1.7554193641820461
+                    ],
+                    [
+                      0.6201926464624705,
+                      6.922373964573083
+                    ],
+                    [
+                      -4.594072184884197,
+                      2.910369963533128
+                    ],
+                    [
+                      -4.972095667861396,
+                      -2.707137103949009
+                    ],
+                    [
+                      -6.0418169072544,
+                      -1.1775995003133914
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    74.89144846130397,
+                    84.58892095227206,
+                    91.6898078909131,
+                    94.24666996474042
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.9375,
+                    "bottom_hold": 0.0,
+                    "ascent": 1.125,
+                    "total": 2.0625
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w16-cycle-6",
+                "reference_source_id": "mmfit-w16",
+                "reference_quality_role": "accepted_reference_development",
+                "reference_quality_status": "whole_clip_accepted_not_universal_safety"
+              },
+              {
+                "distance_degrees": 9.136222083176326,
+                "phase_distances_degrees": {
+                  "descent": 8.034814285445934,
+                  "bottom_hold": 12.673977279045646,
+                  "ascent": 9.324754049373215
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -5.667215540103541,
+                      0.7700523689659633
+                    ],
+                    [
+                      -7.836432185889578,
+                      0.15032758936973778
+                    ],
+                    [
+                      -12.018880508366593,
+                      -5.927627626867036
+                    ],
+                    [
+                      1.8950914951505382,
+                      0.44717198560346105
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      0.05930574641398323,
+                      -6.1886654441494215
+                    ],
+                    [
+                      6.550885184465699,
+                      0.47981683583159906
+                    ],
+                    [
+                      2.1728860634859757,
+                      0.9580964366515161
+                    ],
+                    [
+                      -3.0665544937497202,
+                      -2.614696767854639
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    74.27889242025724,
+                    75.03954290800819,
+                    74.7311178783899,
+                    65.49373754093882
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.8125,
+                    "total": 1.6875
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -6.360849800620514,
+                      12.911671512565789
+                    ],
+                    [
+                      -6.308604533566324,
+                      10.860606824959234
+                    ],
+                    [
+                      14.000918178208224,
+                      12.037564038234478
+                    ],
+                    [
+                      4.218783513459954,
+                      -1.520102560421634
+                    ],
+                    [
+                      5.698308203887905,
+                      1.9566532853592236
+                    ],
+                    [
+                      5.698308203887905,
+                      1.9566532853592236
+                    ],
+                    [
+                      5.698308203887905,
+                      1.9566532853592236
+                    ],
+                    [
+                      7.876341293276553,
+                      -3.5934318671342425
+                    ],
+                    [
+                      6.3751380585480035,
+                      4.505179351952478
+                    ],
+                    [
+                      -2.9490246554950943,
+                      -0.47676303614269955
+                    ],
+                    [
+                      -0.148927467864155,
+                      4.3756927500141956
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    60.610726577486474,
+                    72.66988458199489,
+                    97.0880607788033,
+                    90.97059501521593
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.875,
+                    "total": 1.75
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w19-cycle-0",
+                "reference_source_id": "mmfit-w19",
+                "reference_quality_role": "provisional_demonstration_development",
+                "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+              }
+            ],
+            "nearest": {
+              "distance_degrees": 6.840376067575879,
+              "phase_distances_degrees": {
+                "descent": 7.878190126317462,
+                "bottom_hold": 7.7883871091351375,
+                "ascent": 5.3611532362121705
+              },
+              "alignment_path": {
+                "descent": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    4,
+                    4
+                  ]
+                ],
+                "bottom_hold": [
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                "ascent": [
+                  [
+                    6,
+                    6
+                  ],
+                  [
+                    7,
+                    7
+                  ],
+                  [
+                    8,
+                    8
+                  ],
+                  [
+                    9,
+                    9
+                  ],
+                  [
+                    10,
+                    10
+                  ]
+                ]
+              },
+              "orientation": "direct",
+              "metric": "bilateral_mean",
+              "query_components": {
+                "signed_left_minus_right_degrees": [
+                  [
+                    -5.667215540103541,
+                    0.7700523689659633
+                  ],
+                  [
+                    -7.836432185889578,
+                    0.15032758936973778
+                  ],
+                  [
+                    -12.018880508366593,
+                    -5.927627626867036
+                  ],
+                  [
+                    1.8950914951505382,
+                    0.44717198560346105
+                  ],
+                  [
+                    -2.3059040059987694,
+                    -9.066484685023653
+                  ],
+                  [
+                    -2.3059040059987694,
+                    -9.066484685023653
+                  ],
+                  [
+                    -2.3059040059987694,
+                    -9.066484685023653
+                  ],
+                  [
+                    0.05930574641398323,
+                    -6.1886654441494215
+                  ],
+                  [
+                    6.550885184465699,
+                    0.47981683583159906
+                  ],
+                  [
+                    2.1728860634859757,
+                    0.9580964366515161
+                  ],
+                  [
+                    -3.0665544937497202,
+                    -2.614696767854639
+                  ]
+                ],
+                "four_joint_excursions_degrees": [
+                  74.27889242025724,
+                  75.03954290800819,
+                  74.7311178783899,
+                  65.49373754093882
+                ],
+                "durations_seconds": {
+                  "descent": 0.875,
+                  "bottom_hold": 0.0,
+                  "ascent": 0.8125,
+                  "total": 1.6875
+                }
+              },
+              "reference_components": {
+                "signed_left_minus_right_degrees": [
+                  [
+                    -2.848131322405692,
+                    -5.049447405058686
+                  ],
+                  [
+                    -2.8842623303108894,
+                    -7.795411182564294
+                  ],
+                  [
+                    -7.509348230070316,
+                    -8.51820496468298
+                  ],
+                  [
+                    -8.69426442261718,
+                    -7.076020931643512
+                  ],
+                  [
+                    -9.583921818697945,
+                    -2.8737679801322287
+                  ],
+                  [
+                    -9.583921818697945,
+                    -2.8737679801322287
+                  ],
+                  [
+                    -9.583921818697945,
+                    -2.8737679801322287
+                  ],
+                  [
+                    -7.176099459110546,
+                    -3.3557816101734517
+                  ],
+                  [
+                    -4.000881912582827,
+                    -5.443184017629932
+                  ],
+                  [
+                    2.9124584159472136,
+                    -1.75247622176758
+                  ],
+                  [
+                    -2.9293038357722594,
+                    6.118887040692982
+                  ]
+                ],
+                "four_joint_excursions_degrees": [
+                  63.64192476958523,
+                  56.61215165447253,
+                  71.56132424319556,
+                  66.36600568190781
+                ],
+                "durations_seconds": {
+                  "descent": 0.875,
+                  "bottom_hold": 0.0,
+                  "ascent": 1.0625,
+                  "total": 1.9375
+                }
+              },
+              "scope": "bilateral_common_motion_only_sides_retained_separately",
+              "verdict": "descriptive_only_no_correctness_or_corrective_action",
+              "reference_id": "mmfit-w02-cycle-0",
+              "reference_source_id": "mmfit-w02",
+              "reference_quality_role": "provisional_demonstration_development",
+              "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+            },
+            "support": "insufficient_independent_person_calibration_no_accept_reject_threshold",
+            "corrective_action": null,
+            "recording_disjoint": true,
+            "reference_recordings": 4,
+            "limits": "Estimated lower-body shape only; averaging/warping cannot establish view invariance, anatomical quality or safety.",
+            "bank_scope": "development_only_provisional_typical_motion",
+            "validated_best_practice_claim": false,
+            "person_independent_evaluation": false
+          }
+        },
+        {
+          "id": "w12-fresh-cycle-1",
+          "sample": {
+            "poses": [
+              [
+                163.81682152678724,
+                166.13212257030534,
+                171.6041589410219,
+                172.42609705917647
+              ],
+              [
+                157.96858412463982,
+                161.73827953690503,
+                169.4884511581646,
+                171.3000651303127
+              ],
+              [
+                127.14147714041222,
+                134.90395181656658,
+                153.9244651758757,
+                157.09466490174168
+              ],
+              [
+                100.88500189540994,
+                99.27239526614669,
+                115.98390253597356,
+                117.30822300649018
+              ],
+              [
+                91.2188496092236,
+                94.84008374372164,
+                93.75011236778084,
+                101.79613930193642
+              ],
+              [
+                91.2188496092236,
+                94.84008374372164,
+                93.75011236778084,
+                101.79613930193642
+              ],
+              [
+                91.2188496092236,
+                94.84008374372164,
+                93.75011236778084,
+                101.79613930193642
+              ],
+              [
+                98.01018548684404,
+                99.86861861394966,
+                93.57767507201127,
+                98.02898352584646
+              ],
+              [
+                129.97411765111627,
+                124.29110075512872,
+                143.20348229225124,
+                141.28784884375403
+              ],
+              [
+                160.62794154735832,
+                162.38891880853456,
+                170.90582455891087,
+                172.51340028610713
+              ],
+              [
+                164.3901758610486,
+                165.673244806435,
+                172.5199857597974,
+                173.07511920257758
+              ]
+            ],
+            "anchor_visibility": [
+              0.9883001446723938,
+              0.9900671243667603,
+              0.990653932094574,
+              0.9878125190734863,
+              0.988934338092804,
+              0.988934338092804,
+              0.988934338092804,
+              0.988392174243927,
+              0.9839069247245789,
+              0.9861066937446594,
+              0.9879620671272278
+            ],
+            "anchor_times_seconds": [
+              2.75,
+              2.96875,
+              3.1875,
+              3.40625,
+              3.625,
+              3.625,
+              3.625,
+              3.8125,
+              4.0,
+              4.1875,
+              4.375
+            ],
+            "phase_names": [
+              "descent",
+              "descent",
+              "descent",
+              "descent",
+              "descent",
+              "bottom_hold",
+              "ascent",
+              "ascent",
+              "ascent",
+              "ascent",
+              "ascent"
+            ],
+            "durations_seconds": {
+              "descent": 0.875,
+              "bottom_hold": 0.0,
+              "ascent": 0.75,
+              "total": 1.625
+            },
+            "alignment_status": "completed_cycle_offline_generated_phase_proposals_not_live_or_expert_labels",
+            "id": "w12-fresh-cycle-1",
+            "source_id": "mmfit-w12",
+            "video_sha256": "c75156051ce847964cb5b2484bf138eb7ce830f50e2fe6f21faedb65f4f76be0",
+            "context": {
+              "variation": "observed_bodyweight_squat_like_lowering_rising",
+              "loading": "bodyweight",
+              "range_mode": "continuous_cycle_depth_not_qualified_or_amplitude_normalized"
+            },
+            "role": "reserved_evaluation_query_never_fit",
+            "quality_provenance": "dataset squat interval; no qualified best-practice approval",
+            "view_status": "reviewed_adequate_demo_view",
+            "view_group": "frontal_or_near_frontal_observed_in_fixed_samples",
+            "participant_id": 3,
+            "rights_status": "permitted_local_reference_analysis"
+          },
+          "comparison": {
+            "status": "exploratory_typical_motion_similarity_only",
+            "comparisons": [
+              {
+                "distance_degrees": 22.092419228554377,
+                "phase_distances_degrees": {
+                  "descent": 23.302398625203715,
+                  "bottom_hold": 34.24708044257677,
+                  "ascent": 17.210191363214918
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -2.3153010435181045,
+                      -0.8219381181545771
+                    ],
+                    [
+                      -3.7696954122652073,
+                      -1.811613972148109
+                    ],
+                    [
+                      -7.762474676154355,
+                      -3.1701997258659844
+                    ],
+                    [
+                      1.6126066292632544,
+                      -1.324320470516625
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -1.8584331271056271,
+                      -4.451308453835182
+                    ],
+                    [
+                      5.683016895987549,
+                      1.9156334484972035
+                    ],
+                    [
+                      -1.7609772611762367,
+                      -1.607575727196263
+                    ],
+                    [
+                      -1.2830689453864181,
+                      -0.5551334427801748
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    73.171326251825,
+                    71.2920388265837,
+                    78.94231068778613,
+                    75.04613567673113
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.75,
+                    "total": 1.625
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -0.6410142872160236,
+                      -3.533276539352954
+                    ],
+                    [
+                      -4.303887562717961,
+                      -0.9953153804178783
+                    ],
+                    [
+                      -13.310001288892934,
+                      -1.8484612198769952
+                    ],
+                    [
+                      -2.898297448449938,
+                      7.717211820213706
+                    ],
+                    [
+                      0.03553359306448556,
+                      6.277923472269713
+                    ],
+                    [
+                      1.6837234366799976,
+                      6.080554894882802
+                    ],
+                    [
+                      2.002593732758015,
+                      5.956274102174504
+                    ],
+                    [
+                      -7.017629106854969,
+                      1.5496971763584497
+                    ],
+                    [
+                      5.651541087466995,
+                      10.896064943759114
+                    ],
+                    [
+                      0.2187950756903092,
+                      6.4950622363991215
+                    ],
+                    [
+                      -3.8981695427785326,
+                      3.056288807997788
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    103.46644803935762,
+                    104.14299591963812,
+                    114.59346209337421,
+                    120.60402982689911
+                  ],
+                  "durations_seconds": {
+                    "descent": 1.125,
+                    "bottom_hold": 0.125,
+                    "ascent": 1.125,
+                    "total": 2.375
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "marine-bodyweight-cycle-0",
+                "reference_source_id": "marine-bodyweight",
+                "reference_quality_role": "accepted_reference_development",
+                "reference_quality_status": "whole_clip_accepted_not_universal_safety"
+              },
+              {
+                "distance_degrees": 10.440654652986213,
+                "phase_distances_degrees": {
+                  "descent": 11.296889957909293,
+                  "bottom_hold": 11.407949336756044,
+                  "ascent": 9.282672500272724
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -2.3153010435181045,
+                      -0.8219381181545771
+                    ],
+                    [
+                      -3.7696954122652073,
+                      -1.811613972148109
+                    ],
+                    [
+                      -7.762474676154355,
+                      -3.1701997258659844
+                    ],
+                    [
+                      1.6126066292632544,
+                      -1.324320470516625
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -1.8584331271056271,
+                      -4.451308453835182
+                    ],
+                    [
+                      5.683016895987549,
+                      1.9156334484972035
+                    ],
+                    [
+                      -1.7609772611762367,
+                      -1.607575727196263
+                    ],
+                    [
+                      -1.2830689453864181,
+                      -0.5551334427801748
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    73.171326251825,
+                    71.2920388265837,
+                    78.94231068778613,
+                    75.04613567673113
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.75,
+                    "total": 1.625
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -2.848131322405692,
+                      -5.049447405058686
+                    ],
+                    [
+                      -2.8842623303108894,
+                      -7.795411182564294
+                    ],
+                    [
+                      -7.509348230070316,
+                      -8.51820496468298
+                    ],
+                    [
+                      -8.69426442261718,
+                      -7.076020931643512
+                    ],
+                    [
+                      -9.583921818697945,
+                      -2.8737679801322287
+                    ],
+                    [
+                      -9.583921818697945,
+                      -2.8737679801322287
+                    ],
+                    [
+                      -9.583921818697945,
+                      -2.8737679801322287
+                    ],
+                    [
+                      -7.176099459110546,
+                      -3.3557816101734517
+                    ],
+                    [
+                      -4.000881912582827,
+                      -5.443184017629932
+                    ],
+                    [
+                      2.9124584159472136,
+                      -1.75247622176758
+                    ],
+                    [
+                      -2.9293038357722594,
+                      6.118887040692982
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    63.64192476958523,
+                    56.61215165447253,
+                    71.56132424319556,
+                    66.36600568190781
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 1.0625,
+                    "total": 1.9375
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w02-cycle-0",
+                "reference_source_id": "mmfit-w02",
+                "reference_quality_role": "provisional_demonstration_development",
+                "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+              },
+              {
+                "distance_degrees": 9.062346409962206,
+                "phase_distances_degrees": {
+                  "descent": 9.378937443718291,
+                  "bottom_hold": 12.385281417206013,
+                  "ascent": 7.876164210406109
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -2.3153010435181045,
+                      -0.8219381181545771
+                    ],
+                    [
+                      -3.7696954122652073,
+                      -1.811613972148109
+                    ],
+                    [
+                      -7.762474676154355,
+                      -3.1701997258659844
+                    ],
+                    [
+                      1.6126066292632544,
+                      -1.324320470516625
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -1.8584331271056271,
+                      -4.451308453835182
+                    ],
+                    [
+                      5.683016895987549,
+                      1.9156334484972035
+                    ],
+                    [
+                      -1.7609772611762367,
+                      -1.607575727196263
+                    ],
+                    [
+                      -1.2830689453864181,
+                      -0.5551334427801748
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    73.171326251825,
+                    71.2920388265837,
+                    78.94231068778613,
+                    75.04613567673113
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.75,
+                    "total": 1.625
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -5.139009496491184,
+                      -0.15418325147430778
+                    ],
+                    [
+                      -6.234827372627791,
+                      -1.9832875901072953
+                    ],
+                    [
+                      0.5849533874667685,
+                      1.7931537819749224
+                    ],
+                    [
+                      -6.454512513691981,
+                      -5.597918195003729
+                    ],
+                    [
+                      4.558462994476912,
+                      1.7554193641820461
+                    ],
+                    [
+                      4.558462994476912,
+                      1.7554193641820461
+                    ],
+                    [
+                      4.558462994476912,
+                      1.7554193641820461
+                    ],
+                    [
+                      0.6201926464624705,
+                      6.922373964573083
+                    ],
+                    [
+                      -4.594072184884197,
+                      2.910369963533128
+                    ],
+                    [
+                      -4.972095667861396,
+                      -2.707137103949009
+                    ],
+                    [
+                      -6.0418169072544,
+                      -1.1775995003133914
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    74.89144846130397,
+                    84.58892095227206,
+                    91.6898078909131,
+                    94.24666996474042
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.9375,
+                    "bottom_hold": 0.0,
+                    "ascent": 1.125,
+                    "total": 2.0625
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w16-cycle-6",
+                "reference_source_id": "mmfit-w16",
+                "reference_quality_role": "accepted_reference_development",
+                "reference_quality_status": "whole_clip_accepted_not_universal_safety"
+              },
+              {
+                "distance_degrees": 9.909464135414197,
+                "phase_distances_degrees": {
+                  "descent": 8.851875718881635,
+                  "bottom_hold": 10.923158754165346,
+                  "ascent": 10.668442792463505
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -2.3153010435181045,
+                      -0.8219381181545771
+                    ],
+                    [
+                      -3.7696954122652073,
+                      -1.811613972148109
+                    ],
+                    [
+                      -7.762474676154355,
+                      -3.1701997258659844
+                    ],
+                    [
+                      1.6126066292632544,
+                      -1.324320470516625
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -1.8584331271056271,
+                      -4.451308453835182
+                    ],
+                    [
+                      5.683016895987549,
+                      1.9156334484972035
+                    ],
+                    [
+                      -1.7609772611762367,
+                      -1.607575727196263
+                    ],
+                    [
+                      -1.2830689453864181,
+                      -0.5551334427801748
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    73.171326251825,
+                    71.2920388265837,
+                    78.94231068778613,
+                    75.04613567673113
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.75,
+                    "total": 1.625
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -6.360849800620514,
+                      12.911671512565789
+                    ],
+                    [
+                      -6.308604533566324,
+                      10.860606824959234
+                    ],
+                    [
+                      14.000918178208224,
+                      12.037564038234478
+                    ],
+                    [
+                      4.218783513459954,
+                      -1.520102560421634
+                    ],
+                    [
+                      5.698308203887905,
+                      1.9566532853592236
+                    ],
+                    [
+                      5.698308203887905,
+                      1.9566532853592236
+                    ],
+                    [
+                      5.698308203887905,
+                      1.9566532853592236
+                    ],
+                    [
+                      7.876341293276553,
+                      -3.5934318671342425
+                    ],
+                    [
+                      6.3751380585480035,
+                      4.505179351952478
+                    ],
+                    [
+                      -2.9490246554950943,
+                      -0.47676303614269955
+                    ],
+                    [
+                      -0.148927467864155,
+                      4.3756927500141956
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    60.610726577486474,
+                    72.66988458199489,
+                    97.0880607788033,
+                    90.97059501521593
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.875,
+                    "total": 1.75
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w19-cycle-0",
+                "reference_source_id": "mmfit-w19",
+                "reference_quality_role": "provisional_demonstration_development",
+                "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+              }
+            ],
+            "nearest": {
+              "distance_degrees": 9.062346409962206,
+              "phase_distances_degrees": {
+                "descent": 9.378937443718291,
+                "bottom_hold": 12.385281417206013,
+                "ascent": 7.876164210406109
+              },
+              "alignment_path": {
+                "descent": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    4,
+                    4
+                  ]
+                ],
+                "bottom_hold": [
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                "ascent": [
+                  [
+                    6,
+                    6
+                  ],
+                  [
+                    7,
+                    7
+                  ],
+                  [
+                    8,
+                    8
+                  ],
+                  [
+                    9,
+                    9
+                  ],
+                  [
+                    10,
+                    10
+                  ]
+                ]
+              },
+              "orientation": "direct",
+              "metric": "bilateral_mean",
+              "query_components": {
+                "signed_left_minus_right_degrees": [
+                  [
+                    -2.3153010435181045,
+                    -0.8219381181545771
+                  ],
+                  [
+                    -3.7696954122652073,
+                    -1.811613972148109
+                  ],
+                  [
+                    -7.762474676154355,
+                    -3.1701997258659844
+                  ],
+                  [
+                    1.6126066292632544,
+                    -1.324320470516625
+                  ],
+                  [
+                    -3.6212341344980388,
+                    -8.046026934155577
+                  ],
+                  [
+                    -3.6212341344980388,
+                    -8.046026934155577
+                  ],
+                  [
+                    -3.6212341344980388,
+                    -8.046026934155577
+                  ],
+                  [
+                    -1.8584331271056271,
+                    -4.451308453835182
+                  ],
+                  [
+                    5.683016895987549,
+                    1.9156334484972035
+                  ],
+                  [
+                    -1.7609772611762367,
+                    -1.607575727196263
+                  ],
+                  [
+                    -1.2830689453864181,
+                    -0.5551334427801748
+                  ]
+                ],
+                "four_joint_excursions_degrees": [
+                  73.171326251825,
+                  71.2920388265837,
+                  78.94231068778613,
+                  75.04613567673113
+                ],
+                "durations_seconds": {
+                  "descent": 0.875,
+                  "bottom_hold": 0.0,
+                  "ascent": 0.75,
+                  "total": 1.625
+                }
+              },
+              "reference_components": {
+                "signed_left_minus_right_degrees": [
+                  [
+                    -5.139009496491184,
+                    -0.15418325147430778
+                  ],
+                  [
+                    -6.234827372627791,
+                    -1.9832875901072953
+                  ],
+                  [
+                    0.5849533874667685,
+                    1.7931537819749224
+                  ],
+                  [
+                    -6.454512513691981,
+                    -5.597918195003729
+                  ],
+                  [
+                    4.558462994476912,
+                    1.7554193641820461
+                  ],
+                  [
+                    4.558462994476912,
+                    1.7554193641820461
+                  ],
+                  [
+                    4.558462994476912,
+                    1.7554193641820461
+                  ],
+                  [
+                    0.6201926464624705,
+                    6.922373964573083
+                  ],
+                  [
+                    -4.594072184884197,
+                    2.910369963533128
+                  ],
+                  [
+                    -4.972095667861396,
+                    -2.707137103949009
+                  ],
+                  [
+                    -6.0418169072544,
+                    -1.1775995003133914
+                  ]
+                ],
+                "four_joint_excursions_degrees": [
+                  74.89144846130397,
+                  84.58892095227206,
+                  91.6898078909131,
+                  94.24666996474042
+                ],
+                "durations_seconds": {
+                  "descent": 0.9375,
+                  "bottom_hold": 0.0,
+                  "ascent": 1.125,
+                  "total": 2.0625
+                }
+              },
+              "scope": "bilateral_common_motion_only_sides_retained_separately",
+              "verdict": "descriptive_only_no_correctness_or_corrective_action",
+              "reference_id": "mmfit-w16-cycle-6",
+              "reference_source_id": "mmfit-w16",
+              "reference_quality_role": "accepted_reference_development",
+              "reference_quality_status": "whole_clip_accepted_not_universal_safety"
+            },
+            "support": "insufficient_independent_person_calibration_no_accept_reject_threshold",
+            "corrective_action": null,
+            "recording_disjoint": true,
+            "reference_recordings": 4,
+            "limits": "Estimated lower-body shape only; averaging/warping cannot establish view invariance, anatomical quality or safety.",
+            "bank_scope": "development_only_provisional_typical_motion",
+            "validated_best_practice_claim": false,
+            "person_independent_evaluation": false
+          }
+        },
+        {
+          "id": "w12-fresh-cycle-2",
+          "sample": {
+            "poses": [
+              [
+                163.60346129041173,
+                166.76999599967564,
+                173.09994364159144,
+                172.47860788558265
+              ],
+              [
+                162.68652974444726,
+                166.0070675193083,
+                171.45029716953243,
+                171.83647645197445
+              ],
+              [
+                144.22673365657306,
+                149.65822716846066,
+                166.39370811235267,
+                167.31326099378003
+              ],
+              [
+                101.84925404330568,
+                104.26353259967142,
+                128.32921460646654,
+                132.65765844951858
+              ],
+              [
+                89.13683725905491,
+                91.4367290116195,
+                100.89748472142838,
+                106.42365166989798
+              ],
+              [
+                89.13683725905491,
+                91.4367290116195,
+                100.89748472142838,
+                106.42365166989798
+              ],
+              [
+                89.13683725905491,
+                91.4367290116195,
+                100.89748472142838,
+                106.42365166989798
+              ],
+              [
+                89.34509214383968,
+                92.58489001868868,
+                104.21908713843371,
+                108.76844240453599
+              ],
+              [
+                107.71694349641575,
+                111.63827192702362,
+                120.5741402184109,
+                124.67271409186127
+              ],
+              [
+                150.53834824030326,
+                148.98061346969797,
+                162.84357761542014,
+                165.19587702168215
+              ],
+              [
+                166.75433037698218,
+                166.3531087455491,
+                171.25172557098358,
+                175.7874566023493
+              ]
+            ],
+            "anchor_visibility": [
+              0.9895596504211426,
+              0.9902734160423279,
+              0.9910814166069031,
+              0.9885482788085938,
+              0.9886720180511475,
+              0.9886720180511475,
+              0.9886720180511475,
+              0.9885421991348267,
+              0.9862697124481201,
+              0.9876440763473511,
+              0.9883797764778137
+            ],
+            "anchor_times_seconds": [
+              4.6875,
+              4.859375,
+              5.03125,
+              5.203125,
+              5.375,
+              5.375,
+              5.375,
+              5.578125,
+              5.78125,
+              5.984375,
+              6.1875
+            ],
+            "phase_names": [
+              "descent",
+              "descent",
+              "descent",
+              "descent",
+              "descent",
+              "bottom_hold",
+              "ascent",
+              "ascent",
+              "ascent",
+              "ascent",
+              "ascent"
+            ],
+            "durations_seconds": {
+              "descent": 0.6875,
+              "bottom_hold": 0.0,
+              "ascent": 0.8125,
+              "total": 1.5
+            },
+            "alignment_status": "completed_cycle_offline_generated_phase_proposals_not_live_or_expert_labels",
+            "id": "w12-fresh-cycle-2",
+            "source_id": "mmfit-w12",
+            "video_sha256": "c75156051ce847964cb5b2484bf138eb7ce830f50e2fe6f21faedb65f4f76be0",
+            "context": {
+              "variation": "observed_bodyweight_squat_like_lowering_rising",
+              "loading": "bodyweight",
+              "range_mode": "continuous_cycle_depth_not_qualified_or_amplitude_normalized"
+            },
+            "role": "reserved_evaluation_query_never_fit",
+            "quality_provenance": "dataset squat interval; no qualified best-practice approval",
+            "view_status": "reviewed_adequate_demo_view",
+            "view_group": "frontal_or_near_frontal_observed_in_fixed_samples",
+            "participant_id": 3,
+            "rights_status": "permitted_local_reference_analysis"
+          },
+          "comparison": {
+            "status": "exploratory_typical_motion_similarity_only",
+            "comparisons": [
+              {
+                "distance_degrees": 26.11227023398119,
+                "phase_distances_degrees": {
+                  "descent": 28.51802102788953,
+                  "bottom_hold": 34.687362191987,
+                  "ascent": 21.122293965965078
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -3.166534709263914,
+                      0.62133575600879
+                    ],
+                    [
+                      -3.3205377748610374,
+                      -0.38617928244201494
+                    ],
+                    [
+                      -5.431493511887595,
+                      -0.9195528814273644
+                    ],
+                    [
+                      -2.414278556365744,
+                      -4.328443843052042
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -3.2397978748490033,
+                      -4.549355266102282
+                    ],
+                    [
+                      -3.921328430607872,
+                      -4.098573873450363
+                    ],
+                    [
+                      1.5577347706052933,
+                      -2.3522994062620057
+                    ],
+                    [
+                      0.40122163143308853,
+                      -4.535731031365714
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    77.61749311792727,
+                    75.33326698805614,
+                    72.20245892016305,
+                    69.36380493245132
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.6875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.8125,
+                    "total": 1.5
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -0.6410142872160236,
+                      -3.533276539352954
+                    ],
+                    [
+                      -4.303887562717961,
+                      -0.9953153804178783
+                    ],
+                    [
+                      -13.310001288892934,
+                      -1.8484612198769952
+                    ],
+                    [
+                      -2.898297448449938,
+                      7.717211820213706
+                    ],
+                    [
+                      0.03553359306448556,
+                      6.277923472269713
+                    ],
+                    [
+                      1.6837234366799976,
+                      6.080554894882802
+                    ],
+                    [
+                      2.002593732758015,
+                      5.956274102174504
+                    ],
+                    [
+                      -7.017629106854969,
+                      1.5496971763584497
+                    ],
+                    [
+                      5.651541087466995,
+                      10.896064943759114
+                    ],
+                    [
+                      0.2187950756903092,
+                      6.4950622363991215
+                    ],
+                    [
+                      -3.8981695427785326,
+                      3.056288807997788
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    103.46644803935762,
+                    104.14299591963812,
+                    114.59346209337421,
+                    120.60402982689911
+                  ],
+                  "durations_seconds": {
+                    "descent": 1.125,
+                    "bottom_hold": 0.125,
+                    "ascent": 1.125,
+                    "total": 2.375
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "marine-bodyweight-cycle-0",
+                "reference_source_id": "marine-bodyweight",
+                "reference_quality_role": "accepted_reference_development",
+                "reference_quality_status": "whole_clip_accepted_not_universal_safety"
+              },
+              {
+                "distance_degrees": 11.840917602964316,
+                "phase_distances_degrees": {
+                  "descent": 10.850245553961454,
+                  "bottom_hold": 15.148598492553052,
+                  "ascent": 12.034628762759656
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -3.166534709263914,
+                      0.62133575600879
+                    ],
+                    [
+                      -3.3205377748610374,
+                      -0.38617928244201494
+                    ],
+                    [
+                      -5.431493511887595,
+                      -0.9195528814273644
+                    ],
+                    [
+                      -2.414278556365744,
+                      -4.328443843052042
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -3.2397978748490033,
+                      -4.549355266102282
+                    ],
+                    [
+                      -3.921328430607872,
+                      -4.098573873450363
+                    ],
+                    [
+                      1.5577347706052933,
+                      -2.3522994062620057
+                    ],
+                    [
+                      0.40122163143308853,
+                      -4.535731031365714
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    77.61749311792727,
+                    75.33326698805614,
+                    72.20245892016305,
+                    69.36380493245132
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.6875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.8125,
+                    "total": 1.5
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -2.3462348790452836,
+                      0.7950161560677884
+                    ],
+                    [
+                      -2.477481413147416,
+                      -4.735030555931985
+                    ],
+                    [
+                      -5.085964004529131,
+                      -6.873095824155371
+                    ],
+                    [
+                      -6.317540247992568,
+                      -7.752223147528085
+                    ],
+                    [
+                      -7.116525076121206,
+                      -5.1645601287278
+                    ],
+                    [
+                      -7.116525076121206,
+                      -5.1645601287278
+                    ],
+                    [
+                      -7.116525076121206,
+                      -5.1645601287278
+                    ],
+                    [
+                      -2.454504602245791,
+                      -0.6710581828603068
+                    ],
+                    [
+                      3.9768093474704784,
+                      3.584012325913818
+                    ],
+                    [
+                      -2.144191216630958,
+                      -7.982209091020991
+                    ],
+                    [
+                      -4.151857143014809,
+                      3.199971150462261
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    58.75230465819935,
+                    54.49179787889467,
+                    75.74214082552902,
+                    67.37847167141283
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.5625,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.9375,
+                    "total": 1.5
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w02-cycle-4",
+                "reference_source_id": "mmfit-w02",
+                "reference_quality_role": "provisional_demonstration_development",
+                "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+              },
+              {
+                "distance_degrees": 13.210274039696523,
+                "phase_distances_degrees": {
+                  "descent": 13.533567889308287,
+                  "bottom_hold": 17.207214108531833,
+                  "ascent": 11.89747221718328
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -3.166534709263914,
+                      0.62133575600879
+                    ],
+                    [
+                      -3.3205377748610374,
+                      -0.38617928244201494
+                    ],
+                    [
+                      -5.431493511887595,
+                      -0.9195528814273644
+                    ],
+                    [
+                      -2.414278556365744,
+                      -4.328443843052042
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -3.2397978748490033,
+                      -4.549355266102282
+                    ],
+                    [
+                      -3.921328430607872,
+                      -4.098573873450363
+                    ],
+                    [
+                      1.5577347706052933,
+                      -2.3522994062620057
+                    ],
+                    [
+                      0.40122163143308853,
+                      -4.535731031365714
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    77.61749311792727,
+                    75.33326698805614,
+                    72.20245892016305,
+                    69.36380493245132
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.6875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.8125,
+                    "total": 1.5
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -7.177445693490682,
+                      0.053013585185226475
+                    ],
+                    [
+                      -8.74879390822079,
+                      -2.1382331387640647
+                    ],
+                    [
+                      0.9980151487302464,
+                      3.6182374261126142
+                    ],
+                    [
+                      -4.450154251377228,
+                      -5.623161908370378
+                    ],
+                    [
+                      -5.025454599344641,
+                      -6.514808719488528
+                    ],
+                    [
+                      -5.025454599344641,
+                      -6.514808719488528
+                    ],
+                    [
+                      -5.025454599344641,
+                      -6.514808719488528
+                    ],
+                    [
+                      4.638832055377435,
+                      9.363396720440363
+                    ],
+                    [
+                      2.6258138801509148,
+                      7.398406542440313
+                    ],
+                    [
+                      -0.4414883119809758,
+                      6.137976195015682
+                    ],
+                    [
+                      -4.375140854278584,
+                      -1.7701004348289473
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    85.35234674331602,
+                    87.70661342620107,
+                    98.06259919181016,
+                    91.49477688713641
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.9375,
+                    "total": 1.8125
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w16-cycle-7",
+                "reference_source_id": "mmfit-w16",
+                "reference_quality_role": "accepted_reference_development",
+                "reference_quality_status": "whole_clip_accepted_not_universal_safety"
+              },
+              {
+                "distance_degrees": 13.703491327649166,
+                "phase_distances_degrees": {
+                  "descent": 10.858408914818241,
+                  "bottom_hold": 15.558433653006022,
+                  "ascent": 15.710202682935083
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -3.166534709263914,
+                      0.62133575600879
+                    ],
+                    [
+                      -3.3205377748610374,
+                      -0.38617928244201494
+                    ],
+                    [
+                      -5.431493511887595,
+                      -0.9195528814273644
+                    ],
+                    [
+                      -2.414278556365744,
+                      -4.328443843052042
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -3.2397978748490033,
+                      -4.549355266102282
+                    ],
+                    [
+                      -3.921328430607872,
+                      -4.098573873450363
+                    ],
+                    [
+                      1.5577347706052933,
+                      -2.3522994062620057
+                    ],
+                    [
+                      0.40122163143308853,
+                      -4.535731031365714
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    77.61749311792727,
+                    75.33326698805614,
+                    72.20245892016305,
+                    69.36380493245132
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.6875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.8125,
+                    "total": 1.5
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -1.8801686117582221,
+                      0.9727834723559283
+                    ],
+                    [
+                      -11.102126204778187,
+                      -2.9332473501027607
+                    ],
+                    [
+                      4.563317755291621,
+                      11.08099579042451
+                    ],
+                    [
+                      2.8848965302905896,
+                      -2.745174948714677
+                    ],
+                    [
+                      6.320674481961248,
+                      6.317040917427946
+                    ],
+                    [
+                      6.320674481961248,
+                      6.317040917427946
+                    ],
+                    [
+                      6.320674481961248,
+                      6.317040917427946
+                    ],
+                    [
+                      8.227905970468626,
+                      4.997023492778396
+                    ],
+                    [
+                      14.3602930491584,
+                      14.872564986694528
+                    ],
+                    [
+                      -1.1840789470165305,
+                      -0.30538989570140984
+                    ],
+                    [
+                      -0.42324535706870847,
+                      2.0039421722072177
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    61.532450648088016,
+                    73.1120582148392,
+                    91.11845886584875,
+                    95.43155761106948
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.75,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.875,
+                    "total": 1.625
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w19-cycle-5",
+                "reference_source_id": "mmfit-w19",
+                "reference_quality_role": "provisional_demonstration_development",
+                "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+              }
+            ],
+            "nearest": {
+              "distance_degrees": 11.840917602964316,
+              "phase_distances_degrees": {
+                "descent": 10.850245553961454,
+                "bottom_hold": 15.148598492553052,
+                "ascent": 12.034628762759656
+              },
+              "alignment_path": {
+                "descent": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    4,
+                    4
+                  ]
+                ],
+                "bottom_hold": [
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                "ascent": [
+                  [
+                    6,
+                    6
+                  ],
+                  [
+                    7,
+                    7
+                  ],
+                  [
+                    8,
+                    8
+                  ],
+                  [
+                    9,
+                    9
+                  ],
+                  [
+                    10,
+                    10
+                  ]
+                ]
+              },
+              "orientation": "direct",
+              "metric": "bilateral_mean",
+              "query_components": {
+                "signed_left_minus_right_degrees": [
+                  [
+                    -3.166534709263914,
+                    0.62133575600879
+                  ],
+                  [
+                    -3.3205377748610374,
+                    -0.38617928244201494
+                  ],
+                  [
+                    -5.431493511887595,
+                    -0.9195528814273644
+                  ],
+                  [
+                    -2.414278556365744,
+                    -4.328443843052042
+                  ],
+                  [
+                    -2.2998917525645908,
+                    -5.526166948469594
+                  ],
+                  [
+                    -2.2998917525645908,
+                    -5.526166948469594
+                  ],
+                  [
+                    -2.2998917525645908,
+                    -5.526166948469594
+                  ],
+                  [
+                    -3.2397978748490033,
+                    -4.549355266102282
+                  ],
+                  [
+                    -3.921328430607872,
+                    -4.098573873450363
+                  ],
+                  [
+                    1.5577347706052933,
+                    -2.3522994062620057
+                  ],
+                  [
+                    0.40122163143308853,
+                    -4.535731031365714
+                  ]
+                ],
+                "four_joint_excursions_degrees": [
+                  77.61749311792727,
+                  75.33326698805614,
+                  72.20245892016305,
+                  69.36380493245132
+                ],
+                "durations_seconds": {
+                  "descent": 0.6875,
+                  "bottom_hold": 0.0,
+                  "ascent": 0.8125,
+                  "total": 1.5
+                }
+              },
+              "reference_components": {
+                "signed_left_minus_right_degrees": [
+                  [
+                    -2.3462348790452836,
+                    0.7950161560677884
+                  ],
+                  [
+                    -2.477481413147416,
+                    -4.735030555931985
+                  ],
+                  [
+                    -5.085964004529131,
+                    -6.873095824155371
+                  ],
+                  [
+                    -6.317540247992568,
+                    -7.752223147528085
+                  ],
+                  [
+                    -7.116525076121206,
+                    -5.1645601287278
+                  ],
+                  [
+                    -7.116525076121206,
+                    -5.1645601287278
+                  ],
+                  [
+                    -7.116525076121206,
+                    -5.1645601287278
+                  ],
+                  [
+                    -2.454504602245791,
+                    -0.6710581828603068
+                  ],
+                  [
+                    3.9768093474704784,
+                    3.584012325913818
+                  ],
+                  [
+                    -2.144191216630958,
+                    -7.982209091020991
+                  ],
+                  [
+                    -4.151857143014809,
+                    3.199971150462261
+                  ]
+                ],
+                "four_joint_excursions_degrees": [
+                  58.75230465819935,
+                  54.49179787889467,
+                  75.74214082552902,
+                  67.37847167141283
+                ],
+                "durations_seconds": {
+                  "descent": 0.5625,
+                  "bottom_hold": 0.0,
+                  "ascent": 0.9375,
+                  "total": 1.5
+                }
+              },
+              "scope": "bilateral_common_motion_only_sides_retained_separately",
+              "verdict": "descriptive_only_no_correctness_or_corrective_action",
+              "reference_id": "mmfit-w02-cycle-4",
+              "reference_source_id": "mmfit-w02",
+              "reference_quality_role": "provisional_demonstration_development",
+              "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+            },
+            "support": "insufficient_independent_person_calibration_no_accept_reject_threshold",
+            "corrective_action": null,
+            "recording_disjoint": true,
+            "reference_recordings": 4,
+            "limits": "Estimated lower-body shape only; averaging/warping cannot establish view invariance, anatomical quality or safety.",
+            "bank_scope": "development_only_provisional_typical_motion",
+            "validated_best_practice_claim": false,
+            "person_independent_evaluation": false
+          }
+        }
+      ]
+    },
+    "mmfit_only_verified_participant_disjoint": {
+      "reference_cycles": 21,
+      "query_cycles": 3,
+      "scored_cycles": 3,
+      "abstained_cycles": 0,
+      "median_distance_degrees": 9.062346409962206,
+      "min_distance_degrees": 6.840376067575879,
+      "max_distance_degrees": 11.840917602964316,
+      "nearest_source_counts": {
+        "mmfit-w02": 2,
+        "mmfit-w16": 1
+      },
+      "participant_claim": "Author-ID-disjoint within MMFit: query3 vs bank1/5/8; no global pose pretraining identity claim",
+      "results": [
+        {
+          "id": "w12-fresh-cycle-0",
+          "sample": {
+            "poses": [
+              [
+                155.9166807179466,
+                161.58389625805015,
+                173.32892316860432,
+                172.55887079963836
+              ],
+              [
+                152.53877420414784,
+                160.37520639003742,
+                172.35840147979835,
+                172.2080738904286
+              ],
+              [
+                126.04891779040905,
+                138.06779829877564,
+                153.1969403949931,
+                159.12456802186014
+              ],
+              [
+                99.2303739593357,
+                97.33528246418516,
+                119.5279824034582,
+                119.08081041785474
+              ],
+              [
+                89.12001239037617,
+                91.42591639637494,
+                98.59780529021442,
+                107.66428997523808
+              ],
+              [
+                89.12001239037617,
+                91.42591639637494,
+                98.59780529021442,
+                107.66428997523808
+              ],
+              [
+                89.12001239037617,
+                91.42591639637494,
+                98.59780529021442,
+                107.66428997523808
+              ],
+              [
+                98.70136321114491,
+                98.64205746473093,
+                106.04160802249046,
+                112.23027346663989
+              ],
+              [
+                131.7109266879713,
+                125.1600415035056,
+                139.11848103461983,
+                138.63866419878823
+              ],
+              [
+                154.9962319709398,
+                152.8233459074538,
+                167.6952034675899,
+                166.73710703093838
+              ],
+              [
+                163.3989048106334,
+                166.46545930438313,
+                170.54333074832226,
+                173.1580275161769
+              ]
+            ],
+            "anchor_visibility": [
+              0.9919130802154541,
+              0.9913443326950073,
+              0.9899342060089111,
+              0.9870581030845642,
+              0.98760986328125,
+              0.98760986328125,
+              0.98760986328125,
+              0.9867486357688904,
+              0.981614351272583,
+              0.983665406703949,
+              0.9857618808746338
+            ],
+            "anchor_times_seconds": [
+              0.8125,
+              1.03125,
+              1.25,
+              1.46875,
+              1.6875,
+              1.6875,
+              1.6875,
+              1.890625,
+              2.09375,
+              2.296875,
+              2.5
+            ],
+            "phase_names": [
+              "descent",
+              "descent",
+              "descent",
+              "descent",
+              "descent",
+              "bottom_hold",
+              "ascent",
+              "ascent",
+              "ascent",
+              "ascent",
+              "ascent"
+            ],
+            "durations_seconds": {
+              "descent": 0.875,
+              "bottom_hold": 0.0,
+              "ascent": 0.8125,
+              "total": 1.6875
+            },
+            "alignment_status": "completed_cycle_offline_generated_phase_proposals_not_live_or_expert_labels",
+            "id": "w12-fresh-cycle-0",
+            "source_id": "mmfit-w12",
+            "video_sha256": "c75156051ce847964cb5b2484bf138eb7ce830f50e2fe6f21faedb65f4f76be0",
+            "context": {
+              "variation": "observed_bodyweight_squat_like_lowering_rising",
+              "loading": "bodyweight",
+              "range_mode": "continuous_cycle_depth_not_qualified_or_amplitude_normalized"
+            },
+            "role": "reserved_evaluation_query_never_fit",
+            "quality_provenance": "dataset squat interval; no qualified best-practice approval",
+            "view_status": "reviewed_adequate_demo_view",
+            "view_group": "frontal_or_near_frontal_observed_in_fixed_samples",
+            "participant_id": 3,
+            "rights_status": "permitted_local_reference_analysis"
+          },
+          "comparison": {
+            "status": "exploratory_typical_motion_similarity_only",
+            "comparisons": [
+              {
+                "distance_degrees": 6.840376067575879,
+                "phase_distances_degrees": {
+                  "descent": 7.878190126317462,
+                  "bottom_hold": 7.7883871091351375,
+                  "ascent": 5.3611532362121705
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -5.667215540103541,
+                      0.7700523689659633
+                    ],
+                    [
+                      -7.836432185889578,
+                      0.15032758936973778
+                    ],
+                    [
+                      -12.018880508366593,
+                      -5.927627626867036
+                    ],
+                    [
+                      1.8950914951505382,
+                      0.44717198560346105
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      0.05930574641398323,
+                      -6.1886654441494215
+                    ],
+                    [
+                      6.550885184465699,
+                      0.47981683583159906
+                    ],
+                    [
+                      2.1728860634859757,
+                      0.9580964366515161
+                    ],
+                    [
+                      -3.0665544937497202,
+                      -2.614696767854639
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    74.27889242025724,
+                    75.03954290800819,
+                    74.7311178783899,
+                    65.49373754093882
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.8125,
+                    "total": 1.6875
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -2.848131322405692,
+                      -5.049447405058686
+                    ],
+                    [
+                      -2.8842623303108894,
+                      -7.795411182564294
+                    ],
+                    [
+                      -7.509348230070316,
+                      -8.51820496468298
+                    ],
+                    [
+                      -8.69426442261718,
+                      -7.076020931643512
+                    ],
+                    [
+                      -9.583921818697945,
+                      -2.8737679801322287
+                    ],
+                    [
+                      -9.583921818697945,
+                      -2.8737679801322287
+                    ],
+                    [
+                      -9.583921818697945,
+                      -2.8737679801322287
+                    ],
+                    [
+                      -7.176099459110546,
+                      -3.3557816101734517
+                    ],
+                    [
+                      -4.000881912582827,
+                      -5.443184017629932
+                    ],
+                    [
+                      2.9124584159472136,
+                      -1.75247622176758
+                    ],
+                    [
+                      -2.9293038357722594,
+                      6.118887040692982
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    63.64192476958523,
+                    56.61215165447253,
+                    71.56132424319556,
+                    66.36600568190781
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 1.0625,
+                    "total": 1.9375
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w02-cycle-0",
+                "reference_source_id": "mmfit-w02",
+                "reference_quality_role": "provisional_demonstration_development",
+                "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+              },
+              {
+                "distance_degrees": 10.539147513585668,
+                "phase_distances_degrees": {
+                  "descent": 11.254872655318561,
+                  "bottom_hold": 16.072681958995044,
+                  "ascent": 8.12549119317862
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -5.667215540103541,
+                      0.7700523689659633
+                    ],
+                    [
+                      -7.836432185889578,
+                      0.15032758936973778
+                    ],
+                    [
+                      -12.018880508366593,
+                      -5.927627626867036
+                    ],
+                    [
+                      1.8950914951505382,
+                      0.44717198560346105
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      0.05930574641398323,
+                      -6.1886654441494215
+                    ],
+                    [
+                      6.550885184465699,
+                      0.47981683583159906
+                    ],
+                    [
+                      2.1728860634859757,
+                      0.9580964366515161
+                    ],
+                    [
+                      -3.0665544937497202,
+                      -2.614696767854639
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    74.27889242025724,
+                    75.03954290800819,
+                    74.7311178783899,
+                    65.49373754093882
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.8125,
+                    "total": 1.6875
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -5.139009496491184,
+                      -0.15418325147430778
+                    ],
+                    [
+                      -6.234827372627791,
+                      -1.9832875901072953
+                    ],
+                    [
+                      0.5849533874667685,
+                      1.7931537819749224
+                    ],
+                    [
+                      -6.454512513691981,
+                      -5.597918195003729
+                    ],
+                    [
+                      4.558462994476912,
+                      1.7554193641820461
+                    ],
+                    [
+                      4.558462994476912,
+                      1.7554193641820461
+                    ],
+                    [
+                      4.558462994476912,
+                      1.7554193641820461
+                    ],
+                    [
+                      0.6201926464624705,
+                      6.922373964573083
+                    ],
+                    [
+                      -4.594072184884197,
+                      2.910369963533128
+                    ],
+                    [
+                      -4.972095667861396,
+                      -2.707137103949009
+                    ],
+                    [
+                      -6.0418169072544,
+                      -1.1775995003133914
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    74.89144846130397,
+                    84.58892095227206,
+                    91.6898078909131,
+                    94.24666996474042
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.9375,
+                    "bottom_hold": 0.0,
+                    "ascent": 1.125,
+                    "total": 2.0625
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w16-cycle-6",
+                "reference_source_id": "mmfit-w16",
+                "reference_quality_role": "accepted_reference_development",
+                "reference_quality_status": "whole_clip_accepted_not_universal_safety"
+              },
+              {
+                "distance_degrees": 9.136222083176326,
+                "phase_distances_degrees": {
+                  "descent": 8.034814285445934,
+                  "bottom_hold": 12.673977279045646,
+                  "ascent": 9.324754049373215
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -5.667215540103541,
+                      0.7700523689659633
+                    ],
+                    [
+                      -7.836432185889578,
+                      0.15032758936973778
+                    ],
+                    [
+                      -12.018880508366593,
+                      -5.927627626867036
+                    ],
+                    [
+                      1.8950914951505382,
+                      0.44717198560346105
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      -2.3059040059987694,
+                      -9.066484685023653
+                    ],
+                    [
+                      0.05930574641398323,
+                      -6.1886654441494215
+                    ],
+                    [
+                      6.550885184465699,
+                      0.47981683583159906
+                    ],
+                    [
+                      2.1728860634859757,
+                      0.9580964366515161
+                    ],
+                    [
+                      -3.0665544937497202,
+                      -2.614696767854639
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    74.27889242025724,
+                    75.03954290800819,
+                    74.7311178783899,
+                    65.49373754093882
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.8125,
+                    "total": 1.6875
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -6.360849800620514,
+                      12.911671512565789
+                    ],
+                    [
+                      -6.308604533566324,
+                      10.860606824959234
+                    ],
+                    [
+                      14.000918178208224,
+                      12.037564038234478
+                    ],
+                    [
+                      4.218783513459954,
+                      -1.520102560421634
+                    ],
+                    [
+                      5.698308203887905,
+                      1.9566532853592236
+                    ],
+                    [
+                      5.698308203887905,
+                      1.9566532853592236
+                    ],
+                    [
+                      5.698308203887905,
+                      1.9566532853592236
+                    ],
+                    [
+                      7.876341293276553,
+                      -3.5934318671342425
+                    ],
+                    [
+                      6.3751380585480035,
+                      4.505179351952478
+                    ],
+                    [
+                      -2.9490246554950943,
+                      -0.47676303614269955
+                    ],
+                    [
+                      -0.148927467864155,
+                      4.3756927500141956
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    60.610726577486474,
+                    72.66988458199489,
+                    97.0880607788033,
+                    90.97059501521593
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.875,
+                    "total": 1.75
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w19-cycle-0",
+                "reference_source_id": "mmfit-w19",
+                "reference_quality_role": "provisional_demonstration_development",
+                "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+              }
+            ],
+            "nearest": {
+              "distance_degrees": 6.840376067575879,
+              "phase_distances_degrees": {
+                "descent": 7.878190126317462,
+                "bottom_hold": 7.7883871091351375,
+                "ascent": 5.3611532362121705
+              },
+              "alignment_path": {
+                "descent": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    4,
+                    4
+                  ]
+                ],
+                "bottom_hold": [
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                "ascent": [
+                  [
+                    6,
+                    6
+                  ],
+                  [
+                    7,
+                    7
+                  ],
+                  [
+                    8,
+                    8
+                  ],
+                  [
+                    9,
+                    9
+                  ],
+                  [
+                    10,
+                    10
+                  ]
+                ]
+              },
+              "orientation": "direct",
+              "metric": "bilateral_mean",
+              "query_components": {
+                "signed_left_minus_right_degrees": [
+                  [
+                    -5.667215540103541,
+                    0.7700523689659633
+                  ],
+                  [
+                    -7.836432185889578,
+                    0.15032758936973778
+                  ],
+                  [
+                    -12.018880508366593,
+                    -5.927627626867036
+                  ],
+                  [
+                    1.8950914951505382,
+                    0.44717198560346105
+                  ],
+                  [
+                    -2.3059040059987694,
+                    -9.066484685023653
+                  ],
+                  [
+                    -2.3059040059987694,
+                    -9.066484685023653
+                  ],
+                  [
+                    -2.3059040059987694,
+                    -9.066484685023653
+                  ],
+                  [
+                    0.05930574641398323,
+                    -6.1886654441494215
+                  ],
+                  [
+                    6.550885184465699,
+                    0.47981683583159906
+                  ],
+                  [
+                    2.1728860634859757,
+                    0.9580964366515161
+                  ],
+                  [
+                    -3.0665544937497202,
+                    -2.614696767854639
+                  ]
+                ],
+                "four_joint_excursions_degrees": [
+                  74.27889242025724,
+                  75.03954290800819,
+                  74.7311178783899,
+                  65.49373754093882
+                ],
+                "durations_seconds": {
+                  "descent": 0.875,
+                  "bottom_hold": 0.0,
+                  "ascent": 0.8125,
+                  "total": 1.6875
+                }
+              },
+              "reference_components": {
+                "signed_left_minus_right_degrees": [
+                  [
+                    -2.848131322405692,
+                    -5.049447405058686
+                  ],
+                  [
+                    -2.8842623303108894,
+                    -7.795411182564294
+                  ],
+                  [
+                    -7.509348230070316,
+                    -8.51820496468298
+                  ],
+                  [
+                    -8.69426442261718,
+                    -7.076020931643512
+                  ],
+                  [
+                    -9.583921818697945,
+                    -2.8737679801322287
+                  ],
+                  [
+                    -9.583921818697945,
+                    -2.8737679801322287
+                  ],
+                  [
+                    -9.583921818697945,
+                    -2.8737679801322287
+                  ],
+                  [
+                    -7.176099459110546,
+                    -3.3557816101734517
+                  ],
+                  [
+                    -4.000881912582827,
+                    -5.443184017629932
+                  ],
+                  [
+                    2.9124584159472136,
+                    -1.75247622176758
+                  ],
+                  [
+                    -2.9293038357722594,
+                    6.118887040692982
+                  ]
+                ],
+                "four_joint_excursions_degrees": [
+                  63.64192476958523,
+                  56.61215165447253,
+                  71.56132424319556,
+                  66.36600568190781
+                ],
+                "durations_seconds": {
+                  "descent": 0.875,
+                  "bottom_hold": 0.0,
+                  "ascent": 1.0625,
+                  "total": 1.9375
+                }
+              },
+              "scope": "bilateral_common_motion_only_sides_retained_separately",
+              "verdict": "descriptive_only_no_correctness_or_corrective_action",
+              "reference_id": "mmfit-w02-cycle-0",
+              "reference_source_id": "mmfit-w02",
+              "reference_quality_role": "provisional_demonstration_development",
+              "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+            },
+            "support": "insufficient_independent_person_calibration_no_accept_reject_threshold",
+            "corrective_action": null,
+            "recording_disjoint": true,
+            "reference_recordings": 3,
+            "limits": "Estimated lower-body shape only; averaging/warping cannot establish view invariance, anatomical quality or safety.",
+            "bank_scope": "development_only_provisional_typical_motion",
+            "validated_best_practice_claim": false,
+            "person_independent_evaluation": false
+          }
+        },
+        {
+          "id": "w12-fresh-cycle-1",
+          "sample": {
+            "poses": [
+              [
+                163.81682152678724,
+                166.13212257030534,
+                171.6041589410219,
+                172.42609705917647
+              ],
+              [
+                157.96858412463982,
+                161.73827953690503,
+                169.4884511581646,
+                171.3000651303127
+              ],
+              [
+                127.14147714041222,
+                134.90395181656658,
+                153.9244651758757,
+                157.09466490174168
+              ],
+              [
+                100.88500189540994,
+                99.27239526614669,
+                115.98390253597356,
+                117.30822300649018
+              ],
+              [
+                91.2188496092236,
+                94.84008374372164,
+                93.75011236778084,
+                101.79613930193642
+              ],
+              [
+                91.2188496092236,
+                94.84008374372164,
+                93.75011236778084,
+                101.79613930193642
+              ],
+              [
+                91.2188496092236,
+                94.84008374372164,
+                93.75011236778084,
+                101.79613930193642
+              ],
+              [
+                98.01018548684404,
+                99.86861861394966,
+                93.57767507201127,
+                98.02898352584646
+              ],
+              [
+                129.97411765111627,
+                124.29110075512872,
+                143.20348229225124,
+                141.28784884375403
+              ],
+              [
+                160.62794154735832,
+                162.38891880853456,
+                170.90582455891087,
+                172.51340028610713
+              ],
+              [
+                164.3901758610486,
+                165.673244806435,
+                172.5199857597974,
+                173.07511920257758
+              ]
+            ],
+            "anchor_visibility": [
+              0.9883001446723938,
+              0.9900671243667603,
+              0.990653932094574,
+              0.9878125190734863,
+              0.988934338092804,
+              0.988934338092804,
+              0.988934338092804,
+              0.988392174243927,
+              0.9839069247245789,
+              0.9861066937446594,
+              0.9879620671272278
+            ],
+            "anchor_times_seconds": [
+              2.75,
+              2.96875,
+              3.1875,
+              3.40625,
+              3.625,
+              3.625,
+              3.625,
+              3.8125,
+              4.0,
+              4.1875,
+              4.375
+            ],
+            "phase_names": [
+              "descent",
+              "descent",
+              "descent",
+              "descent",
+              "descent",
+              "bottom_hold",
+              "ascent",
+              "ascent",
+              "ascent",
+              "ascent",
+              "ascent"
+            ],
+            "durations_seconds": {
+              "descent": 0.875,
+              "bottom_hold": 0.0,
+              "ascent": 0.75,
+              "total": 1.625
+            },
+            "alignment_status": "completed_cycle_offline_generated_phase_proposals_not_live_or_expert_labels",
+            "id": "w12-fresh-cycle-1",
+            "source_id": "mmfit-w12",
+            "video_sha256": "c75156051ce847964cb5b2484bf138eb7ce830f50e2fe6f21faedb65f4f76be0",
+            "context": {
+              "variation": "observed_bodyweight_squat_like_lowering_rising",
+              "loading": "bodyweight",
+              "range_mode": "continuous_cycle_depth_not_qualified_or_amplitude_normalized"
+            },
+            "role": "reserved_evaluation_query_never_fit",
+            "quality_provenance": "dataset squat interval; no qualified best-practice approval",
+            "view_status": "reviewed_adequate_demo_view",
+            "view_group": "frontal_or_near_frontal_observed_in_fixed_samples",
+            "participant_id": 3,
+            "rights_status": "permitted_local_reference_analysis"
+          },
+          "comparison": {
+            "status": "exploratory_typical_motion_similarity_only",
+            "comparisons": [
+              {
+                "distance_degrees": 10.440654652986213,
+                "phase_distances_degrees": {
+                  "descent": 11.296889957909293,
+                  "bottom_hold": 11.407949336756044,
+                  "ascent": 9.282672500272724
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -2.3153010435181045,
+                      -0.8219381181545771
+                    ],
+                    [
+                      -3.7696954122652073,
+                      -1.811613972148109
+                    ],
+                    [
+                      -7.762474676154355,
+                      -3.1701997258659844
+                    ],
+                    [
+                      1.6126066292632544,
+                      -1.324320470516625
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -1.8584331271056271,
+                      -4.451308453835182
+                    ],
+                    [
+                      5.683016895987549,
+                      1.9156334484972035
+                    ],
+                    [
+                      -1.7609772611762367,
+                      -1.607575727196263
+                    ],
+                    [
+                      -1.2830689453864181,
+                      -0.5551334427801748
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    73.171326251825,
+                    71.2920388265837,
+                    78.94231068778613,
+                    75.04613567673113
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.75,
+                    "total": 1.625
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -2.848131322405692,
+                      -5.049447405058686
+                    ],
+                    [
+                      -2.8842623303108894,
+                      -7.795411182564294
+                    ],
+                    [
+                      -7.509348230070316,
+                      -8.51820496468298
+                    ],
+                    [
+                      -8.69426442261718,
+                      -7.076020931643512
+                    ],
+                    [
+                      -9.583921818697945,
+                      -2.8737679801322287
+                    ],
+                    [
+                      -9.583921818697945,
+                      -2.8737679801322287
+                    ],
+                    [
+                      -9.583921818697945,
+                      -2.8737679801322287
+                    ],
+                    [
+                      -7.176099459110546,
+                      -3.3557816101734517
+                    ],
+                    [
+                      -4.000881912582827,
+                      -5.443184017629932
+                    ],
+                    [
+                      2.9124584159472136,
+                      -1.75247622176758
+                    ],
+                    [
+                      -2.9293038357722594,
+                      6.118887040692982
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    63.64192476958523,
+                    56.61215165447253,
+                    71.56132424319556,
+                    66.36600568190781
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 1.0625,
+                    "total": 1.9375
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w02-cycle-0",
+                "reference_source_id": "mmfit-w02",
+                "reference_quality_role": "provisional_demonstration_development",
+                "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+              },
+              {
+                "distance_degrees": 9.062346409962206,
+                "phase_distances_degrees": {
+                  "descent": 9.378937443718291,
+                  "bottom_hold": 12.385281417206013,
+                  "ascent": 7.876164210406109
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -2.3153010435181045,
+                      -0.8219381181545771
+                    ],
+                    [
+                      -3.7696954122652073,
+                      -1.811613972148109
+                    ],
+                    [
+                      -7.762474676154355,
+                      -3.1701997258659844
+                    ],
+                    [
+                      1.6126066292632544,
+                      -1.324320470516625
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -1.8584331271056271,
+                      -4.451308453835182
+                    ],
+                    [
+                      5.683016895987549,
+                      1.9156334484972035
+                    ],
+                    [
+                      -1.7609772611762367,
+                      -1.607575727196263
+                    ],
+                    [
+                      -1.2830689453864181,
+                      -0.5551334427801748
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    73.171326251825,
+                    71.2920388265837,
+                    78.94231068778613,
+                    75.04613567673113
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.75,
+                    "total": 1.625
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -5.139009496491184,
+                      -0.15418325147430778
+                    ],
+                    [
+                      -6.234827372627791,
+                      -1.9832875901072953
+                    ],
+                    [
+                      0.5849533874667685,
+                      1.7931537819749224
+                    ],
+                    [
+                      -6.454512513691981,
+                      -5.597918195003729
+                    ],
+                    [
+                      4.558462994476912,
+                      1.7554193641820461
+                    ],
+                    [
+                      4.558462994476912,
+                      1.7554193641820461
+                    ],
+                    [
+                      4.558462994476912,
+                      1.7554193641820461
+                    ],
+                    [
+                      0.6201926464624705,
+                      6.922373964573083
+                    ],
+                    [
+                      -4.594072184884197,
+                      2.910369963533128
+                    ],
+                    [
+                      -4.972095667861396,
+                      -2.707137103949009
+                    ],
+                    [
+                      -6.0418169072544,
+                      -1.1775995003133914
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    74.89144846130397,
+                    84.58892095227206,
+                    91.6898078909131,
+                    94.24666996474042
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.9375,
+                    "bottom_hold": 0.0,
+                    "ascent": 1.125,
+                    "total": 2.0625
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w16-cycle-6",
+                "reference_source_id": "mmfit-w16",
+                "reference_quality_role": "accepted_reference_development",
+                "reference_quality_status": "whole_clip_accepted_not_universal_safety"
+              },
+              {
+                "distance_degrees": 9.909464135414197,
+                "phase_distances_degrees": {
+                  "descent": 8.851875718881635,
+                  "bottom_hold": 10.923158754165346,
+                  "ascent": 10.668442792463505
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -2.3153010435181045,
+                      -0.8219381181545771
+                    ],
+                    [
+                      -3.7696954122652073,
+                      -1.811613972148109
+                    ],
+                    [
+                      -7.762474676154355,
+                      -3.1701997258659844
+                    ],
+                    [
+                      1.6126066292632544,
+                      -1.324320470516625
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -3.6212341344980388,
+                      -8.046026934155577
+                    ],
+                    [
+                      -1.8584331271056271,
+                      -4.451308453835182
+                    ],
+                    [
+                      5.683016895987549,
+                      1.9156334484972035
+                    ],
+                    [
+                      -1.7609772611762367,
+                      -1.607575727196263
+                    ],
+                    [
+                      -1.2830689453864181,
+                      -0.5551334427801748
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    73.171326251825,
+                    71.2920388265837,
+                    78.94231068778613,
+                    75.04613567673113
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.75,
+                    "total": 1.625
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -6.360849800620514,
+                      12.911671512565789
+                    ],
+                    [
+                      -6.308604533566324,
+                      10.860606824959234
+                    ],
+                    [
+                      14.000918178208224,
+                      12.037564038234478
+                    ],
+                    [
+                      4.218783513459954,
+                      -1.520102560421634
+                    ],
+                    [
+                      5.698308203887905,
+                      1.9566532853592236
+                    ],
+                    [
+                      5.698308203887905,
+                      1.9566532853592236
+                    ],
+                    [
+                      5.698308203887905,
+                      1.9566532853592236
+                    ],
+                    [
+                      7.876341293276553,
+                      -3.5934318671342425
+                    ],
+                    [
+                      6.3751380585480035,
+                      4.505179351952478
+                    ],
+                    [
+                      -2.9490246554950943,
+                      -0.47676303614269955
+                    ],
+                    [
+                      -0.148927467864155,
+                      4.3756927500141956
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    60.610726577486474,
+                    72.66988458199489,
+                    97.0880607788033,
+                    90.97059501521593
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.875,
+                    "total": 1.75
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w19-cycle-0",
+                "reference_source_id": "mmfit-w19",
+                "reference_quality_role": "provisional_demonstration_development",
+                "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+              }
+            ],
+            "nearest": {
+              "distance_degrees": 9.062346409962206,
+              "phase_distances_degrees": {
+                "descent": 9.378937443718291,
+                "bottom_hold": 12.385281417206013,
+                "ascent": 7.876164210406109
+              },
+              "alignment_path": {
+                "descent": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    4,
+                    4
+                  ]
+                ],
+                "bottom_hold": [
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                "ascent": [
+                  [
+                    6,
+                    6
+                  ],
+                  [
+                    7,
+                    7
+                  ],
+                  [
+                    8,
+                    8
+                  ],
+                  [
+                    9,
+                    9
+                  ],
+                  [
+                    10,
+                    10
+                  ]
+                ]
+              },
+              "orientation": "direct",
+              "metric": "bilateral_mean",
+              "query_components": {
+                "signed_left_minus_right_degrees": [
+                  [
+                    -2.3153010435181045,
+                    -0.8219381181545771
+                  ],
+                  [
+                    -3.7696954122652073,
+                    -1.811613972148109
+                  ],
+                  [
+                    -7.762474676154355,
+                    -3.1701997258659844
+                  ],
+                  [
+                    1.6126066292632544,
+                    -1.324320470516625
+                  ],
+                  [
+                    -3.6212341344980388,
+                    -8.046026934155577
+                  ],
+                  [
+                    -3.6212341344980388,
+                    -8.046026934155577
+                  ],
+                  [
+                    -3.6212341344980388,
+                    -8.046026934155577
+                  ],
+                  [
+                    -1.8584331271056271,
+                    -4.451308453835182
+                  ],
+                  [
+                    5.683016895987549,
+                    1.9156334484972035
+                  ],
+                  [
+                    -1.7609772611762367,
+                    -1.607575727196263
+                  ],
+                  [
+                    -1.2830689453864181,
+                    -0.5551334427801748
+                  ]
+                ],
+                "four_joint_excursions_degrees": [
+                  73.171326251825,
+                  71.2920388265837,
+                  78.94231068778613,
+                  75.04613567673113
+                ],
+                "durations_seconds": {
+                  "descent": 0.875,
+                  "bottom_hold": 0.0,
+                  "ascent": 0.75,
+                  "total": 1.625
+                }
+              },
+              "reference_components": {
+                "signed_left_minus_right_degrees": [
+                  [
+                    -5.139009496491184,
+                    -0.15418325147430778
+                  ],
+                  [
+                    -6.234827372627791,
+                    -1.9832875901072953
+                  ],
+                  [
+                    0.5849533874667685,
+                    1.7931537819749224
+                  ],
+                  [
+                    -6.454512513691981,
+                    -5.597918195003729
+                  ],
+                  [
+                    4.558462994476912,
+                    1.7554193641820461
+                  ],
+                  [
+                    4.558462994476912,
+                    1.7554193641820461
+                  ],
+                  [
+                    4.558462994476912,
+                    1.7554193641820461
+                  ],
+                  [
+                    0.6201926464624705,
+                    6.922373964573083
+                  ],
+                  [
+                    -4.594072184884197,
+                    2.910369963533128
+                  ],
+                  [
+                    -4.972095667861396,
+                    -2.707137103949009
+                  ],
+                  [
+                    -6.0418169072544,
+                    -1.1775995003133914
+                  ]
+                ],
+                "four_joint_excursions_degrees": [
+                  74.89144846130397,
+                  84.58892095227206,
+                  91.6898078909131,
+                  94.24666996474042
+                ],
+                "durations_seconds": {
+                  "descent": 0.9375,
+                  "bottom_hold": 0.0,
+                  "ascent": 1.125,
+                  "total": 2.0625
+                }
+              },
+              "scope": "bilateral_common_motion_only_sides_retained_separately",
+              "verdict": "descriptive_only_no_correctness_or_corrective_action",
+              "reference_id": "mmfit-w16-cycle-6",
+              "reference_source_id": "mmfit-w16",
+              "reference_quality_role": "accepted_reference_development",
+              "reference_quality_status": "whole_clip_accepted_not_universal_safety"
+            },
+            "support": "insufficient_independent_person_calibration_no_accept_reject_threshold",
+            "corrective_action": null,
+            "recording_disjoint": true,
+            "reference_recordings": 3,
+            "limits": "Estimated lower-body shape only; averaging/warping cannot establish view invariance, anatomical quality or safety.",
+            "bank_scope": "development_only_provisional_typical_motion",
+            "validated_best_practice_claim": false,
+            "person_independent_evaluation": false
+          }
+        },
+        {
+          "id": "w12-fresh-cycle-2",
+          "sample": {
+            "poses": [
+              [
+                163.60346129041173,
+                166.76999599967564,
+                173.09994364159144,
+                172.47860788558265
+              ],
+              [
+                162.68652974444726,
+                166.0070675193083,
+                171.45029716953243,
+                171.83647645197445
+              ],
+              [
+                144.22673365657306,
+                149.65822716846066,
+                166.39370811235267,
+                167.31326099378003
+              ],
+              [
+                101.84925404330568,
+                104.26353259967142,
+                128.32921460646654,
+                132.65765844951858
+              ],
+              [
+                89.13683725905491,
+                91.4367290116195,
+                100.89748472142838,
+                106.42365166989798
+              ],
+              [
+                89.13683725905491,
+                91.4367290116195,
+                100.89748472142838,
+                106.42365166989798
+              ],
+              [
+                89.13683725905491,
+                91.4367290116195,
+                100.89748472142838,
+                106.42365166989798
+              ],
+              [
+                89.34509214383968,
+                92.58489001868868,
+                104.21908713843371,
+                108.76844240453599
+              ],
+              [
+                107.71694349641575,
+                111.63827192702362,
+                120.5741402184109,
+                124.67271409186127
+              ],
+              [
+                150.53834824030326,
+                148.98061346969797,
+                162.84357761542014,
+                165.19587702168215
+              ],
+              [
+                166.75433037698218,
+                166.3531087455491,
+                171.25172557098358,
+                175.7874566023493
+              ]
+            ],
+            "anchor_visibility": [
+              0.9895596504211426,
+              0.9902734160423279,
+              0.9910814166069031,
+              0.9885482788085938,
+              0.9886720180511475,
+              0.9886720180511475,
+              0.9886720180511475,
+              0.9885421991348267,
+              0.9862697124481201,
+              0.9876440763473511,
+              0.9883797764778137
+            ],
+            "anchor_times_seconds": [
+              4.6875,
+              4.859375,
+              5.03125,
+              5.203125,
+              5.375,
+              5.375,
+              5.375,
+              5.578125,
+              5.78125,
+              5.984375,
+              6.1875
+            ],
+            "phase_names": [
+              "descent",
+              "descent",
+              "descent",
+              "descent",
+              "descent",
+              "bottom_hold",
+              "ascent",
+              "ascent",
+              "ascent",
+              "ascent",
+              "ascent"
+            ],
+            "durations_seconds": {
+              "descent": 0.6875,
+              "bottom_hold": 0.0,
+              "ascent": 0.8125,
+              "total": 1.5
+            },
+            "alignment_status": "completed_cycle_offline_generated_phase_proposals_not_live_or_expert_labels",
+            "id": "w12-fresh-cycle-2",
+            "source_id": "mmfit-w12",
+            "video_sha256": "c75156051ce847964cb5b2484bf138eb7ce830f50e2fe6f21faedb65f4f76be0",
+            "context": {
+              "variation": "observed_bodyweight_squat_like_lowering_rising",
+              "loading": "bodyweight",
+              "range_mode": "continuous_cycle_depth_not_qualified_or_amplitude_normalized"
+            },
+            "role": "reserved_evaluation_query_never_fit",
+            "quality_provenance": "dataset squat interval; no qualified best-practice approval",
+            "view_status": "reviewed_adequate_demo_view",
+            "view_group": "frontal_or_near_frontal_observed_in_fixed_samples",
+            "participant_id": 3,
+            "rights_status": "permitted_local_reference_analysis"
+          },
+          "comparison": {
+            "status": "exploratory_typical_motion_similarity_only",
+            "comparisons": [
+              {
+                "distance_degrees": 11.840917602964316,
+                "phase_distances_degrees": {
+                  "descent": 10.850245553961454,
+                  "bottom_hold": 15.148598492553052,
+                  "ascent": 12.034628762759656
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -3.166534709263914,
+                      0.62133575600879
+                    ],
+                    [
+                      -3.3205377748610374,
+                      -0.38617928244201494
+                    ],
+                    [
+                      -5.431493511887595,
+                      -0.9195528814273644
+                    ],
+                    [
+                      -2.414278556365744,
+                      -4.328443843052042
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -3.2397978748490033,
+                      -4.549355266102282
+                    ],
+                    [
+                      -3.921328430607872,
+                      -4.098573873450363
+                    ],
+                    [
+                      1.5577347706052933,
+                      -2.3522994062620057
+                    ],
+                    [
+                      0.40122163143308853,
+                      -4.535731031365714
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    77.61749311792727,
+                    75.33326698805614,
+                    72.20245892016305,
+                    69.36380493245132
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.6875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.8125,
+                    "total": 1.5
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -2.3462348790452836,
+                      0.7950161560677884
+                    ],
+                    [
+                      -2.477481413147416,
+                      -4.735030555931985
+                    ],
+                    [
+                      -5.085964004529131,
+                      -6.873095824155371
+                    ],
+                    [
+                      -6.317540247992568,
+                      -7.752223147528085
+                    ],
+                    [
+                      -7.116525076121206,
+                      -5.1645601287278
+                    ],
+                    [
+                      -7.116525076121206,
+                      -5.1645601287278
+                    ],
+                    [
+                      -7.116525076121206,
+                      -5.1645601287278
+                    ],
+                    [
+                      -2.454504602245791,
+                      -0.6710581828603068
+                    ],
+                    [
+                      3.9768093474704784,
+                      3.584012325913818
+                    ],
+                    [
+                      -2.144191216630958,
+                      -7.982209091020991
+                    ],
+                    [
+                      -4.151857143014809,
+                      3.199971150462261
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    58.75230465819935,
+                    54.49179787889467,
+                    75.74214082552902,
+                    67.37847167141283
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.5625,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.9375,
+                    "total": 1.5
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w02-cycle-4",
+                "reference_source_id": "mmfit-w02",
+                "reference_quality_role": "provisional_demonstration_development",
+                "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+              },
+              {
+                "distance_degrees": 13.210274039696523,
+                "phase_distances_degrees": {
+                  "descent": 13.533567889308287,
+                  "bottom_hold": 17.207214108531833,
+                  "ascent": 11.89747221718328
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -3.166534709263914,
+                      0.62133575600879
+                    ],
+                    [
+                      -3.3205377748610374,
+                      -0.38617928244201494
+                    ],
+                    [
+                      -5.431493511887595,
+                      -0.9195528814273644
+                    ],
+                    [
+                      -2.414278556365744,
+                      -4.328443843052042
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -3.2397978748490033,
+                      -4.549355266102282
+                    ],
+                    [
+                      -3.921328430607872,
+                      -4.098573873450363
+                    ],
+                    [
+                      1.5577347706052933,
+                      -2.3522994062620057
+                    ],
+                    [
+                      0.40122163143308853,
+                      -4.535731031365714
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    77.61749311792727,
+                    75.33326698805614,
+                    72.20245892016305,
+                    69.36380493245132
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.6875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.8125,
+                    "total": 1.5
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -7.177445693490682,
+                      0.053013585185226475
+                    ],
+                    [
+                      -8.74879390822079,
+                      -2.1382331387640647
+                    ],
+                    [
+                      0.9980151487302464,
+                      3.6182374261126142
+                    ],
+                    [
+                      -4.450154251377228,
+                      -5.623161908370378
+                    ],
+                    [
+                      -5.025454599344641,
+                      -6.514808719488528
+                    ],
+                    [
+                      -5.025454599344641,
+                      -6.514808719488528
+                    ],
+                    [
+                      -5.025454599344641,
+                      -6.514808719488528
+                    ],
+                    [
+                      4.638832055377435,
+                      9.363396720440363
+                    ],
+                    [
+                      2.6258138801509148,
+                      7.398406542440313
+                    ],
+                    [
+                      -0.4414883119809758,
+                      6.137976195015682
+                    ],
+                    [
+                      -4.375140854278584,
+                      -1.7701004348289473
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    85.35234674331602,
+                    87.70661342620107,
+                    98.06259919181016,
+                    91.49477688713641
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.9375,
+                    "total": 1.8125
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w16-cycle-7",
+                "reference_source_id": "mmfit-w16",
+                "reference_quality_role": "accepted_reference_development",
+                "reference_quality_status": "whole_clip_accepted_not_universal_safety"
+              },
+              {
+                "distance_degrees": 13.703491327649166,
+                "phase_distances_degrees": {
+                  "descent": 10.858408914818241,
+                  "bottom_hold": 15.558433653006022,
+                  "ascent": 15.710202682935083
+                },
+                "alignment_path": {
+                  "descent": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2
+                    ],
+                    [
+                      3,
+                      3
+                    ],
+                    [
+                      4,
+                      4
+                    ]
+                  ],
+                  "bottom_hold": [
+                    [
+                      5,
+                      5
+                    ]
+                  ],
+                  "ascent": [
+                    [
+                      6,
+                      6
+                    ],
+                    [
+                      7,
+                      7
+                    ],
+                    [
+                      8,
+                      8
+                    ],
+                    [
+                      9,
+                      9
+                    ],
+                    [
+                      10,
+                      10
+                    ]
+                  ]
+                },
+                "orientation": "direct",
+                "metric": "bilateral_mean",
+                "query_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -3.166534709263914,
+                      0.62133575600879
+                    ],
+                    [
+                      -3.3205377748610374,
+                      -0.38617928244201494
+                    ],
+                    [
+                      -5.431493511887595,
+                      -0.9195528814273644
+                    ],
+                    [
+                      -2.414278556365744,
+                      -4.328443843052042
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -2.2998917525645908,
+                      -5.526166948469594
+                    ],
+                    [
+                      -3.2397978748490033,
+                      -4.549355266102282
+                    ],
+                    [
+                      -3.921328430607872,
+                      -4.098573873450363
+                    ],
+                    [
+                      1.5577347706052933,
+                      -2.3522994062620057
+                    ],
+                    [
+                      0.40122163143308853,
+                      -4.535731031365714
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    77.61749311792727,
+                    75.33326698805614,
+                    72.20245892016305,
+                    69.36380493245132
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.6875,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.8125,
+                    "total": 1.5
+                  }
+                },
+                "reference_components": {
+                  "signed_left_minus_right_degrees": [
+                    [
+                      -1.8801686117582221,
+                      0.9727834723559283
+                    ],
+                    [
+                      -11.102126204778187,
+                      -2.9332473501027607
+                    ],
+                    [
+                      4.563317755291621,
+                      11.08099579042451
+                    ],
+                    [
+                      2.8848965302905896,
+                      -2.745174948714677
+                    ],
+                    [
+                      6.320674481961248,
+                      6.317040917427946
+                    ],
+                    [
+                      6.320674481961248,
+                      6.317040917427946
+                    ],
+                    [
+                      6.320674481961248,
+                      6.317040917427946
+                    ],
+                    [
+                      8.227905970468626,
+                      4.997023492778396
+                    ],
+                    [
+                      14.3602930491584,
+                      14.872564986694528
+                    ],
+                    [
+                      -1.1840789470165305,
+                      -0.30538989570140984
+                    ],
+                    [
+                      -0.42324535706870847,
+                      2.0039421722072177
+                    ]
+                  ],
+                  "four_joint_excursions_degrees": [
+                    61.532450648088016,
+                    73.1120582148392,
+                    91.11845886584875,
+                    95.43155761106948
+                  ],
+                  "durations_seconds": {
+                    "descent": 0.75,
+                    "bottom_hold": 0.0,
+                    "ascent": 0.875,
+                    "total": 1.625
+                  }
+                },
+                "scope": "bilateral_common_motion_only_sides_retained_separately",
+                "verdict": "descriptive_only_no_correctness_or_corrective_action",
+                "reference_id": "mmfit-w19-cycle-5",
+                "reference_source_id": "mmfit-w19",
+                "reference_quality_role": "provisional_demonstration_development",
+                "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+              }
+            ],
+            "nearest": {
+              "distance_degrees": 11.840917602964316,
+              "phase_distances_degrees": {
+                "descent": 10.850245553961454,
+                "bottom_hold": 15.148598492553052,
+                "ascent": 12.034628762759656
+              },
+              "alignment_path": {
+                "descent": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    4,
+                    4
+                  ]
+                ],
+                "bottom_hold": [
+                  [
+                    5,
+                    5
+                  ]
+                ],
+                "ascent": [
+                  [
+                    6,
+                    6
+                  ],
+                  [
+                    7,
+                    7
+                  ],
+                  [
+                    8,
+                    8
+                  ],
+                  [
+                    9,
+                    9
+                  ],
+                  [
+                    10,
+                    10
+                  ]
+                ]
+              },
+              "orientation": "direct",
+              "metric": "bilateral_mean",
+              "query_components": {
+                "signed_left_minus_right_degrees": [
+                  [
+                    -3.166534709263914,
+                    0.62133575600879
+                  ],
+                  [
+                    -3.3205377748610374,
+                    -0.38617928244201494
+                  ],
+                  [
+                    -5.431493511887595,
+                    -0.9195528814273644
+                  ],
+                  [
+                    -2.414278556365744,
+                    -4.328443843052042
+                  ],
+                  [
+                    -2.2998917525645908,
+                    -5.526166948469594
+                  ],
+                  [
+                    -2.2998917525645908,
+                    -5.526166948469594
+                  ],
+                  [
+                    -2.2998917525645908,
+                    -5.526166948469594
+                  ],
+                  [
+                    -3.2397978748490033,
+                    -4.549355266102282
+                  ],
+                  [
+                    -3.921328430607872,
+                    -4.098573873450363
+                  ],
+                  [
+                    1.5577347706052933,
+                    -2.3522994062620057
+                  ],
+                  [
+                    0.40122163143308853,
+                    -4.535731031365714
+                  ]
+                ],
+                "four_joint_excursions_degrees": [
+                  77.61749311792727,
+                  75.33326698805614,
+                  72.20245892016305,
+                  69.36380493245132
+                ],
+                "durations_seconds": {
+                  "descent": 0.6875,
+                  "bottom_hold": 0.0,
+                  "ascent": 0.8125,
+                  "total": 1.5
+                }
+              },
+              "reference_components": {
+                "signed_left_minus_right_degrees": [
+                  [
+                    -2.3462348790452836,
+                    0.7950161560677884
+                  ],
+                  [
+                    -2.477481413147416,
+                    -4.735030555931985
+                  ],
+                  [
+                    -5.085964004529131,
+                    -6.873095824155371
+                  ],
+                  [
+                    -6.317540247992568,
+                    -7.752223147528085
+                  ],
+                  [
+                    -7.116525076121206,
+                    -5.1645601287278
+                  ],
+                  [
+                    -7.116525076121206,
+                    -5.1645601287278
+                  ],
+                  [
+                    -7.116525076121206,
+                    -5.1645601287278
+                  ],
+                  [
+                    -2.454504602245791,
+                    -0.6710581828603068
+                  ],
+                  [
+                    3.9768093474704784,
+                    3.584012325913818
+                  ],
+                  [
+                    -2.144191216630958,
+                    -7.982209091020991
+                  ],
+                  [
+                    -4.151857143014809,
+                    3.199971150462261
+                  ]
+                ],
+                "four_joint_excursions_degrees": [
+                  58.75230465819935,
+                  54.49179787889467,
+                  75.74214082552902,
+                  67.37847167141283
+                ],
+                "durations_seconds": {
+                  "descent": 0.5625,
+                  "bottom_hold": 0.0,
+                  "ascent": 0.9375,
+                  "total": 1.5
+                }
+              },
+              "scope": "bilateral_common_motion_only_sides_retained_separately",
+              "verdict": "descriptive_only_no_correctness_or_corrective_action",
+              "reference_id": "mmfit-w02-cycle-4",
+              "reference_source_id": "mmfit-w02",
+              "reference_quality_role": "provisional_demonstration_development",
+              "reference_quality_status": "exercise_label_and_visual_suitability_not_expert_validated"
+            },
+            "support": "insufficient_independent_person_calibration_no_accept_reject_threshold",
+            "corrective_action": null,
+            "recording_disjoint": true,
+            "reference_recordings": 3,
+            "limits": "Estimated lower-body shape only; averaging/warping cannot establish view invariance, anatomical quality or safety.",
+            "bank_scope": "development_only_provisional_typical_motion",
+            "validated_best_practice_claim": false,
+            "person_independent_evaluation": false
+          }
+        }
+      ]
+    }
+  },
+  "reload_checks": 6,
+  "threshold_selected": false,
+  "query_added_to_bank": false,
+  "correctness_accuracy": null,
+  "evaluation_role_after_run": "consumed_validation_not_future_untouched_test",
+  "limits": "One dataset-labelled squat excerpt; no technique approval, no true joint-angle/phase labels, no statistical correctness calibration or corrective speech. Completed-cycle analysis, not live behavior."
+}

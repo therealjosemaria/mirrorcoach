@@ -1,0 +1,33 @@
+{
+  "source_revision": "469590b611bde3595eaf163b517263da634e2096",
+  "checkpoint_sha256": "21afc8334333e5f5751f0e5d765376a778415285c0ac3078d8358ccb83b2b34a",
+  "checkpoint_bytes": 10772679,
+  "parameters": 2686682,
+  "video": "benchmarks/private/offline/dc002/review/cdc-free.mp4",
+  "video_sha256": "b1e1d67ec240af91d1fc25a4e63d4850bdc1ce5fb626fb4adca2a126f73944ba",
+  "exercise_selected_in_advance": "squat",
+  "used_ground_truth_count": false,
+  "horizontal_flip": false,
+  "sample_fps": 16,
+  "pose_frames": 272,
+  "pose_detection_fraction": 1.0,
+  "pose_elapsed_seconds": 4.596510667121038,
+  "pose_ms_median": 15.824832953512669,
+  "pose_ms_p95": 16.140997828915715,
+  "whole_clip_inference_seconds": 0.023587957955896854,
+  "single_frame_inference_seconds": 0.27458837488666177,
+  "past_prediction_change_when_future_appended": 0.026848018169403076,
+  "whole_clip": {
+    "count": 0,
+    "event_seconds": [],
+    "saliency_min": 0.0002931723720394075,
+    "saliency_max": 0.7812374234199524
+  },
+  "single_frame": {
+    "count": 0,
+    "event_seconds": [],
+    "saliency_min": 0.0009240245562978089,
+    "saliency_max": 0.07061304152011871
+  },
+  "limits": "Explicit exercise channel; unreviewed counts; full-clip attention is not causal; no form assessment or Pi timing."
+}

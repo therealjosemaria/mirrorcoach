@@ -1,0 +1,51 @@
+{
+  "transform": "Both estimated knee angles reduced20degrees, clamped0; original phase held fixed. Synthetic geometry control only, not expert bad-form labels or physical footage.",
+  "results": [
+    {
+      "recording": "marine",
+      "scores": {
+        "baseline": {
+          "original_median": 0.7519911130522707,
+          "altered_median": 4.130656184007062,
+          "median_paired_distance_change": 3.3765193470904027
+        },
+        "candidate": {
+          "original_median": 0.7519911130522707,
+          "altered_median": 2.3533055203894016,
+          "median_paired_distance_change": 1.6526519100088588
+        }
+      }
+    },
+    {
+      "recording": "mmfit16",
+      "scores": {
+        "baseline": {
+          "original_median": 3.2166105035008354,
+          "altered_median": 6.180735038334078,
+          "median_paired_distance_change": 2.9011141444199104
+        },
+        "candidate": {
+          "original_median": 0.6884123660249208,
+          "altered_median": 2.78897894738406,
+          "median_paired_distance_change": 2.0402261369187187
+        }
+      }
+    },
+    {
+      "recording": "mmfit20",
+      "scores": {
+        "baseline": {
+          "original_median": 3.720797955437181,
+          "altered_median": 7.129715308865031,
+          "median_paired_distance_change": 2.911746314318834
+        },
+        "candidate": {
+          "original_median": 1.7767396381445848,
+          "altered_median": 3.3221937475946883,
+          "median_paired_distance_change": 1.698589763022044
+        }
+      }
+    }
+  ],
+  "limits": "Changes may be closer to a different valid reference; neither positive nor negative delta establishes fault specificity."
+}

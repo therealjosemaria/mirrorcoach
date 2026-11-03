@@ -1,0 +1,47 @@
+{
+  "checked_at_utc": "2026-11-03T02:44:22.528814+00:00",
+  "mac_to_pi_ssh": "succeeded",
+  "pi_to_mac_ssh": {
+    "status": "succeeded",
+    "destination": "josemosciaro@100.100.101.1",
+    "returned_hostname": "MacBook-Pro-75.local",
+    "returned_user": "josemosciaro",
+    "authentication": "existing_publickey",
+    "pi_identity_path": "/home/jmos0905/.ssh/id_ed25519",
+    "public_identity_fingerprint": "SHA256:nZsBjwcuCkJedJeTVbZLZ3ojnve1QjkXMjQc/iqDZbI",
+    "host_key_verified_against_mac_local_public_key": true,
+    "new_credentials_or_security_settings": false
+  },
+  "pi_tailscale": {
+    "BackendState": "Running",
+    "Online": true,
+    "ip": "100.64.230.61",
+    "mac_peer_online": true,
+    "AuthURL_present": false,
+    "RouteAll": false,
+    "ExitNodeIP": "",
+    "RunSSH": true
+  },
+  "university": {
+    "endpoint": "http://10.167.60.148:8000/v1",
+    "mac_tcp": "reachable",
+    "mac_http_head_status": 405,
+    "mac_route_interface": "utun9",
+    "mac_route_prefix": "10.0.0.0/8",
+    "pi_tcp": "timeout",
+    "pi_http_head": "URLError",
+    "pi_route_interface": "eth0",
+    "pi_wireguard_interface": "wg0",
+    "pi_wireguard_address": "10.8.0.1/24",
+    "pi_wireguard_peer_inspection": "Operation not permitted without elevated privileges; no sudo attempted",
+    "authenticated_api_request_tested": false,
+    "api_key_present_in_this_mac_process": false,
+    "no_inference_or_credentials_sent": true,
+    "mac_vpn_client": "Cisco Secure Client 5.1.20.333",
+    "mac_vpn_state": "Connected",
+    "mac_vpn_server": "vpn.sydney.edu.au",
+    "pi_via_mac_ssh_http_head_status": 405
+  },
+  "interpretation": "Tailscale and reverse SSH work. Direct Pi university VPN access is not established; Mac route works. No automatic shared-VPN inference from SSH connectivity.",
+  "new_routes_tunnels_installations_or_auth_changes": false
+}

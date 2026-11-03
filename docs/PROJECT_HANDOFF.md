@@ -1,3 +1,8 @@
+> Historical vision document from 29 October 2026. Its “engineering setup next”
+> status, conversational examples and bilingual ambitions are not the current
+> training state. Continue from [TRAINING_HANDOFF.md](TRAINING_HANDOFF.md),
+> `../AGENTS.md` and `TRAINING_PROTOCOL.md`. Current student output is English only.
+
 # PROJECT HANDOFF — Meta AI Personal Trainer
 
 **Project codename:** MirrorCoach (working title)  

@@ -1,0 +1,85 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "TJ3Vdv0Acaw",
+      "source_family": "UCAsEmv7e4bcKbyVYcrDJxWA",
+      "split": "development",
+      "rights_status": "license_unknown_user_authorized_private_project_preparation_not_cleared",
+      "declared_context": "Proper Air Squat Form Foot Placement and Depth FormFirst;source assertions conditional;visualstateunknown;privatepreparationnotmodeladmission",
+      "segments": [
+        {
+          "id": "TJ3Vdv0Acaw-p4-7",
+          "start": 20.96,
+          "end": 31.92,
+          "text": "We're going to show you how to stay safe. So Rhys here is going to demonstrate by setting up with his feet just about shoulder width. He's going to have his toes slightly turned out and the first thing he's going to do is send his butt back as he drives down to the bottom.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "TJ3Vdv0Acaw-p10-14",
+          "start": 36.08,
+          "end": 47.36,
+          "text": "a couple air squats here. Good, as he's going down, you can see the full depth is his hip down here below his knee crease, okay? That's gonna get us the stimulation we want. He'll drive the hips forward and stand up to the top.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "TJ3Vdv0Acaw-p25-26",
+          "start": 74.5,
+          "end": 84.58,
+          "text": "to do is shift the weight back keep the weight in the heels and the toes driving the hips back reaching your full-depth squat and then back up to the top okay.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "transcript-led-ranges-v1",
+    "prompt_sha256": "f251186906685a9c59792bd29de419c6edc861974e8df64c9ad3da143fa52582",
+    "max_output_tokens": 1400
+  },
+  "response": {
+    "id": "chatcmpl-906059c5666332e1",
+    "object": "chat.completion",
+    "created": 1793606548,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"records\": [\n    {\n      \"segment_id\": \"TJ3Vdv0Acaw-p4-7\",\n      \"support\": \"feet just about shoulder width. He's going to have his toes slightly turned out\",\n      \"instruction_paraphrase\": \"Position feet shoulder-width apart with toes slightly turned out.\",\n      \"exercise\": \"Air Squat\",\n      \"variant\": \"Standard\",\n      \"phase\": \"Setup\",\n      \"applicability\": \"Initial stance configuration\",\n      \"uncertainty\": \"ASR unverified; visual state unknown\",\n      \"relevance_score\": 3,\n      \"relevance_reason\": \"Explicit setup instruction for foot placement\",\n      \"candidate_segment_ids\": [\n        \"TJ3Vdv0Acaw-p4-7\"\n      ]\n    },\n    {\n      \"segment_id\": \"TJ3Vdv0Acaw-p4-7\",\n      \"support\": \"send his butt back as he drives down to the bottom\",\n      \"instruction_paraphrase\": \"Initiate descent by driving hips back.\",\n      \"exercise\": \"Air Squat\",\n      \"variant\": \"Standard\",\n      \"phase\": \"Descent\",\n      \"applicability\": \"Movement initiation cue\",\n      \"uncertainty\": \"ASR unverified; visual state unknown\",\n      \"relevance_score\": 2,\n      \"relevance_reason\": \"Explicit movement cue for hip movement\",\n      \"candidate_segment_ids\": [\n        \"TJ3Vdv0Acaw-p4-7\"\n      ]\n    },\n    {\n      \"segment_id\": \"TJ3Vdv0Acaw-p10-14\",\n      \"support\": \"full depth is his hip down here below his knee crease\",\n      \"instruction_paraphrase\": \"Achieve depth where hips are below knee crease.\",\n      \"exercise\": \"Air Squat\",\n      \"variant\": \"Standard\",\n      \"phase\": \"Bottom\",\n      \"applicability\": \"Depth target definition\",\n      \"uncertainty\": \"ASR unverified; visual state unknown\",\n      \"relevance_score\": 3,\n      \"relevance_reason\": \"Explicit depth criterion\",\n      \"candidate_segment_ids\": [\n        \"TJ3Vdv0Acaw-p10-14\"\n      ]\n    },\n    {\n      \"segment_id\": \"TJ3Vdv0Acaw-p10-14\",\n      \"support\": \"drive the hips forward and stand up to the top\",\n      \"instruction_paraphrase\": \"Drive hips forward to return to standing.\",\n      \"exercise\": \"Air Squat\",\n      \"variant\": \"Standard\",\n      \"phase\": \"Ascent\",\n      \"applicability\": \"Movement completion cue\",\n      \"uncertainty\": \"ASR unverified; visual state unknown\",\n      \"relevance_score\": 2,\n      \"relevance_reason\": \"Explicit ascent cue\",\n      \"candidate_segment_ids\": [\n        \"TJ3Vdv0Acaw-p10-14\"\n      ]\n    },\n    {\n      \"segment_id\": \"TJ3Vdv0Acaw-p25-26\",\n      \"support\": \"shift the weight back keep the weight in the heels\",\n      \"instruction_paraphrase\": \"Maintain weight in heels during movement.\",\n      \"exercise\": \"Air Squat\",\n      \"variant\": \"Standard\",\n      \"phase\": \"Descent/Ascent\",\n      \"applicability\": \"Weight distribution cue\",\n      \"uncertainty\": \"ASR unverified; visual state unknown\",\n      \"relevance_score\": 3,\n      \"relevance_reason\": \"Explicit weight distribution instruction\",\n      \"candidate_segment_ids\": [\n        \"TJ3Vdv0Acaw-p25-26\"\n      ]\n    },\n    {\n      \"segment_id\": \"TJ3Vdv0Acaw-p25-26\",\n      \"support\": \"driving the hips back reaching your full-depth squat\",\n      \"instruction_paraphrase\": \"Drive hips back to reach full depth.\",\n      \"exercise\": \"Air Squat\",\n      \"variant\": \"Standard\",\n      \"phase\": \"Descent\",\n      \"applicability\": \"Movement pattern cue\",\n      \"uncertainty\": \"ASR unverified; visual state unknown\",\n      \"relevance_score\": 2,\n      \"relevance_reason\": \"Explicit hip movement cue\",\n      \"candidate_segment_ids\": [\n        \"TJ3Vdv0Acaw-p25-26\"\n      ]\n    }\n  ],\n  \"abstentions\": []\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 694,
+      "total_tokens": 1734,
+      "completion_tokens": 1040,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "error_type": "ValueError",
+  "validation_reason": "Unknown or repeated support",
+  "latency_seconds": 11.267235416918993,
+  "status": "rejected_output_not_training_admitted"
+}

@@ -1,0 +1,207 @@
+{
+  "unit_id": "foot-scott-front-cycles",
+  "source_id": "jQr-Zo4m0os",
+  "family": "UCEtMRF1ywKMc4sf3EXYyDzw",
+  "publisher": "ScottHermanFitness",
+  "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+  "assigned_role": "training_pool",
+  "source_language": "en-orig",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Use a shoulder-width stance."
+  },
+  "supports": [
+    {
+      "segment_id": 33,
+      "source_context_segment_ids": [
+        "31",
+        "33"
+      ],
+      "source_quote": "standing with your feet shoulder width apart",
+      "English_support": "standing with your feet shoulder width apart",
+      "raw_teacher_cue": "Stand with feet shoulder-width apart.",
+      "cross_segment_support_repaired_from_adjacent_original_text": true
+    }
+  ],
+  "visual_window_source_seconds": [
+    46.3,
+    50.8
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/jQr-Zo4m0os.response.json",
+  "raw_teacher_sha256": "eb900c47c2db88defa4fd64f73369cfbfed3f7433304a91eea3868f52699f324",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/jQr-Zo4m0os/raw-asr.json",
+  "raw_transcript_sha256": "283dc13511b7bc5c1a4bcf93b41bb06c71d569aec88f80b0a57320c03a73ceb5",
+  "original_instruction_windows": [
+    {
+      "id": 31,
+      "start": 42.0,
+      "end": 43.41,
+      "text": "exercise standing with your feet"
+    },
+    {
+      "id": 33,
+      "start": 43.41,
+      "end": 45.66,
+      "text": "shoulder width apart and you also want"
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Same-source demonstrated stance persists into selected moving/held context; initial spoken instruction times retained separately",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-01.jpg",
+        "sha256": "7d792b7a787a47a0b6e5ba165e7fb8f3bdd2d9d2fff3f2e6e960294aaddfac7b",
+        "section_pts_seconds": 0.3,
+        "source_pts_seconds": 46.3
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-02.jpg",
+        "sha256": "24a8bf318b6784cdd6b6cc85053ba9ad0a726c7aebf5f2a08d7e58226d330b31",
+        "section_pts_seconds": 0.933,
+        "source_pts_seconds": 46.933
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-03.jpg",
+        "sha256": "000105aa6d206ca8175c34a169e281e8824d1bedb0928ed76460aca9aed216f9",
+        "section_pts_seconds": 1.567,
+        "source_pts_seconds": 47.567
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-04.jpg",
+        "sha256": "bc714bfcfa1af8d493f36fb70d5977527dd8b1c8692eafa301bfcab8e881fc1f",
+        "section_pts_seconds": 2.2,
+        "source_pts_seconds": 48.2
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-05.jpg",
+        "sha256": "f0ad9ab4f2bbc4e79c587dd1090129739d3f79b73d8f5a626ac5e9108bd3d46c",
+        "section_pts_seconds": 2.867,
+        "source_pts_seconds": 48.867
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-06.jpg",
+        "sha256": "550b82c70cd943b9ca745fe6e7dfcf31e6775288bc158def9765f1e43e403d87",
+        "section_pts_seconds": 3.5,
+        "source_pts_seconds": 49.5
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-07.jpg",
+        "sha256": "90d47029d758ff20e829fd9f864f62ee8b29951ca964f091f86c8c0e6c647f09",
+        "section_pts_seconds": 4.133,
+        "source_pts_seconds": 50.133
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-scott-front-cycles/frames/frame-08.jpg",
+        "sha256": "83fad7a3cd777ca283ff4301127f8951051b854af546b76f324e82defa57f8ad",
+        "section_pts_seconds": 4.767,
+        "source_pts_seconds": 50.767
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "start_us": 46000000,
+      "end_us": 51100000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop": {
+        "x": 146,
+        "y": 0,
+        "width": 344,
+        "height": 360
+      }
+    },
+    "source_id": "jQr-Zo4m0os",
+    "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+    "source_url": "https://www.youtube.com/watch?v=jQr-Zo4m0os",
+    "source_family": "ScottHermanFitness",
+    "source_start": 46.0,
+    "source_end": 51.1,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/foot-only-v2-sections-2026-11-02/jQr-Zo4m0os/cache/e95a3a1bebdb8b17574c00d524ff4250750d2033d7a9e6c4cfebf2e36a8e8799.mkv",
+    "section_sha256": "92881170c99c2944e7aea2644ef6cfaef0c7306521272ed34934efb8f1ffd91d",
+    "bytes": 1034347,
+    "duration_seconds": 5.100489795918367,
+    "container_duration_seconds": 5.1,
+    "decoded_audio_end_seconds": 5.100489795918367,
+    "decoded_video_end_seconds": 5.100332999999999,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 153,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 46.0,
+      "max_frame_mapping_error_seconds": 0.0003330000000048017,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 46.0,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.5788161186501384,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": {
+      "x": 146,
+      "y": 0,
+      "width": 344,
+      "height": 360
+    },
+    "cache_hit": false,
+    "selection_ids": [
+      "foot-scott-front-cycles"
+    ],
+    "transcript_links": [
+      {
+        "id": 35,
+        "source_start": 45.66,
+        "source_end": 46.86,
+        "included_source_start": 46.0,
+        "included_source_end": 46.86,
+        "text": "to make sure you're keeping your chest",
+        "section_audio_start": 0,
+        "section_audio_end": 0.8599999999999994,
+        "section_video_start": 0,
+        "section_video_end": 0.8599999999999994,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 37,
+        "source_start": 46.86,
+        "source_end": 51.329,
+        "included_source_start": 46.86,
+        "included_source_end": 51.1,
+        "text": "up and your spine straight drop your",
+        "section_audio_start": 0.8599999999999994,
+        "section_audio_end": 5.100000000000001,
+        "section_video_start": 0.8599999999999994,
+        "section_video_end": 5.100000000000001,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "foot-scott-front-cycles",
+      "start": 46.3,
+      "end": 50.8,
+      "text": "exercise standing with your feet shoulder width apart and you also want",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

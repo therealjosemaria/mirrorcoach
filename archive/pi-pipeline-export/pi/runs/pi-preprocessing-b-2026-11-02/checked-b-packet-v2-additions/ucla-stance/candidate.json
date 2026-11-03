@@ -1,0 +1,174 @@
+{
+  "unit_id": "ucla-stance",
+  "source_id": "zhGVm7IBPuY",
+  "family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+  "publisher": "UCLA",
+  "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Place your feet shoulder-width apart."
+  },
+  "supports": [
+    {
+      "segment_id": 0,
+      "source_context_segment_ids": [
+        "0"
+      ],
+      "source_quote": "place your feet shoulder with a part",
+      "English_support": "place your feet shoulder width apart",
+      "raw_teacher_cue": "Place feet shoulder-width apart",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    0,
+    19.88
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/zhGVm7IBPuY.response.json",
+  "raw_teacher_sha256": "f567f9356583539e2930cead7af391f7a56853ae06a712339542e0c88cdb2870",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/zhGVm7IBPuY/raw-asr.json",
+  "raw_transcript_sha256": "60cad400e3114d573b3e1d1a70d92d4f271e65157f00b2b5881a45f56b41a715",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-stance/frames/frame-01.jpg",
+        "sha256": "1cd50b19f815f8fd9984c471fe149e54e4cdf402c1a2530ce056da4f575f89bc",
+        "section_pts_seconds": 0.0,
+        "source_pts_seconds": 0.0
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-stance/frames/frame-02.jpg",
+        "sha256": "99eb12ad9fc869bc6f2d6e2dc9a4ad41ba146ac367150c465f051c1d22baa2e4",
+        "section_pts_seconds": 2.836,
+        "source_pts_seconds": 2.836
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-stance/frames/frame-03.jpg",
+        "sha256": "b795494dd1fa8ac9ad392829c47160db9e0d375407d8aceeb31ce0dea37e33d2",
+        "section_pts_seconds": 5.672,
+        "source_pts_seconds": 5.672
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-stance/frames/frame-04.jpg",
+        "sha256": "6a39792f11566ee2138d824dc34bf419d891b2c558108292a8366308399e12a9",
+        "section_pts_seconds": 8.509,
+        "source_pts_seconds": 8.509
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-stance/frames/frame-05.jpg",
+        "sha256": "d77d1b80c093925e5a2f90e2325a3ee562d018cdfa80447d202be673f778d211",
+        "section_pts_seconds": 11.345,
+        "source_pts_seconds": 11.345
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-stance/frames/frame-06.jpg",
+        "sha256": "0c86b605e9aaa0645611d4b1251d417b4a0a06584ba27f270f8f25066c88ccfa",
+        "section_pts_seconds": 14.181,
+        "source_pts_seconds": 14.181
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-stance/frames/frame-07.jpg",
+        "sha256": "6ab0533a57d0fcdf42a0c37701e623f7d3d3c31e86b4c0c8184edc525746b306",
+        "section_pts_seconds": 17.017,
+        "source_pts_seconds": 17.017
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-stance/frames/frame-08.jpg",
+        "sha256": "2ddffc251c3e07dd1529d302a5e990f84ea8312d06bf4d9a2fc8bb6c89b4c0c4",
+        "section_pts_seconds": 19.853,
+        "source_pts_seconds": 19.853
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "start_us": 0,
+      "end_us": 21388033,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "zhGVm7IBPuY",
+    "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+    "source_url": "https://www.youtube.com/watch?v=zhGVm7IBPuY",
+    "source_family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+    "source_start": 0.0,
+    "source_end": 21.388033,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/zhGVm7IBPuY/cache/3f567608baf3c9aa97d75a239e7d0509d94665a755d93b568799433ee4f8ef3b.mkv",
+    "section_sha256": "43e46fd218618f5cce8da06b050d6e3365cf6794716616a5d03e6a285a2dcd98",
+    "bytes": 2521726,
+    "duration_seconds": 21.388,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 641,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 0.0,
+      "max_frame_mapping_error_seconds": 0.0005000000000023874,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 0.0,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 4.044971257448196,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "cache_hit": false,
+    "selection_ids": [
+      "ucla-stance"
+    ],
+    "transcript_links": [
+      {
+        "id": 0,
+        "source_start": 0,
+        "source_end": 19.88,
+        "included_source_start": 0.0,
+        "included_source_end": 19.88,
+        "text": " to perform the air squat, place your feet shoulder with a part, chest lifted, shoulders",
+        "section_audio_start": 0,
+        "section_audio_end": 19.88,
+        "section_video_start": 0,
+        "section_video_end": 19.88,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 1,
+        "source_start": 19.88,
+        "source_end": 29.82,
+        "included_source_start": 19.88,
+        "included_source_end": 21.388033,
+        "text": " back, sit down and back, pressing your hips backward and down, standing, open the",
+        "section_audio_start": 19.88,
+        "section_audio_end": 21.388,
+        "section_video_start": 19.88,
+        "section_video_end": 21.388,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "ucla-stance",
+      "start": 0,
+      "end": 19.88,
+      "text": "to perform the air squat, place your feet shoulder with a part, chest lifted, shoulders",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

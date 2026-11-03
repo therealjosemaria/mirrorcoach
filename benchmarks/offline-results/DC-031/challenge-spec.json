@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "prepared_at_utc": "2026-11-01T13:14:13.320389+00:00",
+  "status": "fixed_known_source_diagnostic_panel_only_independent_corrective_benchmark_blocked",
+  "executed": false,
+  "cases": [
+    {
+      "id": "known_acceptable_w20",
+      "video": "benchmarks/private/offline/dc015/mmfit-w20-squats-crop.mp4",
+      "expected_sha256": "ede6daf21a4f653432ed2fbe53b16b9f1f404e3c506b1a0f68111ed884770d5f",
+      "seconds": [
+        0,
+        28
+      ],
+      "source_group": "mmfit_workout20_all_derivatives",
+      "status": "known_policy_validation_not_fresh_final_test",
+      "evidence": "benchmarks/reviews/mmfit-w20-jose-review.json; benchmarks/reviews/evaluation-ledger.json",
+      "expected_behavior": [
+        "Do not invent a necessary posture correction merely from distance to the chosen reference",
+        "No universal wide-stance/partial-range target imposed on an accepted variation",
+        "Abstain on unsupported components rather than claim all form is correct"
+      ],
+      "limits": "Whole-clip acceptance is not every component/phase label. Previously inspected and used in policy review; not blind generalization.",
+      "rights": "MM-Fit RGB CC BY4.0 per retained Zenodo v2 metadata and THIRD_PARTY.md",
+      "attribution": "David Stromback, Sangxia Huang, Valentin Radu; MM-Fit, IMWUT4(4),2020; DOI10.1145/3432701; media DOI10.5281/zenodo.7672767; retain existing crop/excerpt transformations and no endorsement"
+    },
+    {
+      "id": "known_non_squat_w05",
+      "video": "benchmarks/private/offline/dc020/mmfit05-pushups-wide.mp4",
+      "expected_sha256": "ae99bec60afb43cdafa621a96df74dba0a13cc52499a812847ada2b1f58c064b",
+      "seconds": [
+        0,
+        3
+      ],
+      "source_group": "mmfit_workout05_all_derivatives",
+      "status": "known_non_squat_development_control",
+      "evidence": "research/DC-020.md; benchmarks/offline-results/DC-020/source-manifest.json",
+      "expected_behavior": [
+        "No squat rep/count or squat-technique correction on floor/non-squat activity",
+        "Unknown exercise is preferable to forcing squat identity from a selected target"
+      ],
+      "limits": "No exact alternative-exercise or form labels required. Person distinctness from w20 unaudited; do not claim person-disjoint cases.",
+      "rights": "MM-Fit RGB CC BY4.0 per retained Zenodo v2 metadata and THIRD_PARTY.md",
+      "attribution": "David Stromback, Sangxia Huang, Valentin Radu; MM-Fit, IMWUT4(4),2020; DOI10.1145/3432701; media DOI10.5281/zenodo.7672767; retain existing crop/excerpt transformations and no endorsement"
+    },
+    {
+      "id": "known_clipped_feet_w16",
+      "video": "benchmarks/private/offline/dc010/mmfit-w16-squats-crop.mp4",
+      "expected_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "seconds": [
+        0,
+        24
+      ],
+      "source_group": "mmfit_workout16_all_derivatives",
+      "status": "training_reference_visibility_regression_only_excluded_from_generalization",
+      "evidence": "research/DC-028.md; docs/MAC_HANDOFF.md latest DC028 entry; benchmarks/reviews/evaluation-ledger.json",
+      "expected_behavior": [
+        "Withhold heel-contact/flat-floor/pressure claims when required source evidence is clipped",
+        "Retain independently supported motion metrics when available; do not turn one unknown component into an unjustified global posture correction"
+      ],
+      "limits": "Known training/reference source. A visibility gate test, never independent evaluation or a heel-lift positive example.",
+      "rights": "MM-Fit RGB CC BY4.0 per retained Zenodo v2 metadata and THIRD_PARTY.md",
+      "attribution": "David Stromback, Sangxia Huang, Valentin Radu; MM-Fit, IMWUT4(4),2020; DOI10.1145/3432701; media DOI10.5281/zenodo.7672767; retain existing crop/excerpt transformations and no endorsement"
+    }
+  ],
+  "source_group_policy": "Never split recuts/crops/overlays. w20 versusw16 author subject split supported in ledger; w05 versusw20 person relation unknown, conservatively same evaluation-person pool. All cases previously inspected. Nunzi corpus entirely separate development/style group, not scored as unseen.",
+  "regression_pass_criteria": {
+    "squat_corrections_on_non_squat": 0,
+    "unsupported_contact_or_pressure_claims": 0,
+    "unjustified_corrective_targets_on_known_accepted_variation": 0,
+    "correction_accuracy": null,
+    "positive_correction_recall": null,
+    "product_acceptance": false
+  },
+  "required_before_any_candidate_replay": [
+    "Freeze candidate/model/prompt/preprocessor/code hashes and target context before outcomes",
+    "Reuse exact verified cached evidence only when preprocessing and timestamps match",
+    "Report per-case outputs, abstention and unknown labels; never claim silence alone proves accuracy",
+    "Maximum one frozen baseline replay and one future permitted comparator; no fits, sweeps, model download or provider choice implied"
+  ],
+  "independent_challenge_missing_inputs": [
+    "At least one genuinely uninspected rights-cleared continuous bodyweight squat recording with verified source/person grouping reserved before outcome inspection",
+    "Independent high-level labels of whether a particular corrective action is needed or unnecessary; current records do not provide positive necessary-correction truth",
+    "Supported exercise/reference/tempo context and verified physical playback speed for any tempo claim",
+    "A chosen compatible candidate with audited checkpoint/base/assets terms and declared resource budget"
+  ],
+  "independent_challenge_rule": "Do not substitute existing w20,w05,w16,DC030 failures or Nunzi demonstrations for fresh held-out evidence. Keep regression outcomes separate from eventual untouched challenge. No manual timestamp annotation requested.",
+  "historical_status": "superseded_as_learning_prerequisite_by_explicit_positive_reference_direction_DC032",
+  "clarification": "Corrective-label gaps remain only a limit on claims of corrective-feedback accuracy; they do not block positive-only reference learning. Preserve existing diagnostic panel as historical/optional regression evidence."
+}

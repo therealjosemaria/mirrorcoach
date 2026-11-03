@@ -1,0 +1,590 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-03T00:56:04.642635+00:00",
+  "scope": "Read-only existing-training-packet visual feasibility audit; not new training admission or model result.",
+  "source_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "parents": [
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-pilot-v1/packet.json",
+      "sha256": "af229febe3dd3199ca4d393e95a90dafbfd2f0c5d3683bdff66c13e01b1ca4ba"
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/packet.json",
+      "sha256": "e7b4520791a8725b7cc1757fb37997dcb873b7e12a1f8ebbc30cf800113c9492"
+    }
+  ],
+  "existing_sections": 15,
+  "existing_sources": 14,
+  "existing_publisher_families": 14,
+  "reviewed_frames": 120,
+  "status_counts": {
+    "paired_feasible_at_reviewed_frames": 9,
+    "recut_required": 3,
+    "original_frame_check_required": 1,
+    "not_full_body_at_existing_pts": 2
+  },
+  "sampled_paired_feasible_sections": 9,
+  "sampled_paired_feasible_families": 8,
+  "sampled_paired_feasible_phase_counts": {
+    "standing_descent_bottom_hold": 1,
+    "repeated_squat_cycles": 3,
+    "bottom_hold": 1,
+    "standing_setup": 1,
+    "squat_cycle": 3
+  },
+  "checked_no_cue_sections": 0,
+  "validation_sections_audited": 0,
+  "sealed_test_processed": 0,
+  "paired_views_are_one_section": true,
+  "training_started": false,
+  "bulk_crops_generated": false,
+  "contract_pending": [
+    "View ordering and loader representation",
+    "Image dimensions and total temporal/frame budget",
+    "Fixed per-shot versus tracked torso ROI; preserve shoulders and hips throughout",
+    "Validation-role source shortlist from integration owner; no training-family reuse",
+    "Explicit no-cue/visibility labels distinct from valid standing maintenance instructions"
+  ],
+  "limits": [
+    "Eight sampled frames per existing section were visually inspected; continuous tracking/crop and intermediate frames are not yet verified.",
+    "Positive maintenance prescriptions do not establish observed back defects or clinical correctness.",
+    "Twelve training and six validation sections remain provisional targets; there is no verified six-section validation packet."
+  ],
+  "units": [
+    {
+      "unit_id": "back-only-wodstar-chest-maintenance",
+      "source_id": "3gqTBy0KlxM",
+      "family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+      "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "assigned_role": "training_pool",
+      "phase": "standing_descent_bottom_hold",
+      "target": {
+        "activity": "squat_transition",
+        "phase": "standing_descent_bottom_hold",
+        "cue": "Keep your chest lifted."
+      },
+      "visual_window_source_seconds": [
+        21,
+        26
+      ],
+      "reviewed_source_pts_seconds": [
+        21.0215,
+        21.7305,
+        22.439500000000002,
+        23.148500000000002,
+        23.8575,
+        24.5665,
+        25.2755,
+        25.9845
+      ],
+      "existing_crop_from_original": null,
+      "status": "paired_feasible_at_reviewed_frames",
+      "evidence": "Full person, shoulders and hips visible in all eight sampled frames; a torso ROI with movement margin is feasible.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-only-wodstar-chest-maintenance.jpg",
+      "contact_sheet_sha256": "1aabb48f8c890db8f2d723888690515d7ad3ee0c30860b9eb28f78295e5db935",
+      "parent_packet_sha256": "af229febe3dd3199ca4d393e95a90dafbfd2f0c5d3683bdff66c13e01b1ca4ba",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    },
+    {
+      "unit_id": "back-only-marine-chest-feet",
+      "source_id": "551837",
+      "family": "USMC_FFI_2017_Holfinger",
+      "source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "assigned_role": "training_pool",
+      "phase": "repeated_squat_cycles",
+      "target": {
+        "activity": "squat",
+        "phase": "repeated_squat_cycles",
+        "cue": "Keep your chest up."
+      },
+      "visual_window_source_seconds": [
+        15.48,
+        21.8
+      ],
+      "reviewed_source_pts_seconds": [
+        15.503633,
+        16.403633,
+        17.304633,
+        18.205633,
+        19.073633,
+        19.974633,
+        20.875633,
+        21.775633
+      ],
+      "existing_crop_from_original": null,
+      "status": "paired_feasible_at_reviewed_frames",
+      "evidence": "Full person, shoulders and hips visible in all eight sampled frames; a torso ROI with movement margin is feasible.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-only-marine-chest-feet.jpg",
+      "contact_sheet_sha256": "8135480b535931d0aac3784f07664e0d3feb160b6819c56385895ee15217440a",
+      "parent_packet_sha256": "af229febe3dd3199ca4d393e95a90dafbfd2f0c5d3683bdff66c13e01b1ca4ba",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    },
+    {
+      "unit_id": "back-only-emily-bottom-hold-trunk",
+      "source_id": "AjS8ibRzTiU",
+      "family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "assigned_role": "training_pool",
+      "phase": "bottom_hold",
+      "target": {
+        "activity": "squat_hold",
+        "phase": "bottom_hold",
+        "cue": "Keep your torso steady in this hold."
+      },
+      "visual_window_source_seconds": [
+        124.4,
+        128.4
+      ],
+      "reviewed_source_pts_seconds": [
+        124.4,
+        124.96000000000001,
+        125.52,
+        126.08,
+        126.68,
+        127.24000000000001,
+        127.8,
+        128.36
+      ],
+      "existing_crop_from_original": null,
+      "status": "paired_feasible_at_reviewed_frames",
+      "evidence": "Full person, shoulders and hips visible in all eight sampled frames; a torso ROI with movement margin is feasible.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-only-emily-bottom-hold-trunk.jpg",
+      "contact_sheet_sha256": "52d5efeab108973c7a45798ac4d51a2b965a1051777573de9eca2694429433b9",
+      "parent_packet_sha256": "af229febe3dd3199ca4d393e95a90dafbfd2f0c5d3683bdff66c13e01b1ca4ba",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    },
+    {
+      "unit_id": "back-only-ucla-chest-maintenance",
+      "source_id": "zhGVm7IBPuY",
+      "family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "assigned_role": "training_pool",
+      "phase": "repeated_squat_cycles",
+      "target": {
+        "activity": "squat",
+        "phase": "repeated_squat_cycles",
+        "cue": "Keep your chest tall."
+      },
+      "visual_window_source_seconds": [
+        29.82,
+        42.8
+      ],
+      "reviewed_source_pts_seconds": [
+        29.830299999999998,
+        31.6653,
+        33.5333,
+        35.3683,
+        37.2373,
+        39.0723,
+        40.9413,
+        42.7763
+      ],
+      "existing_crop_from_original": null,
+      "status": "recut_required",
+      "evidence": "Front/side camera edits inside window; isolate a continuous shot before fixing a torso ROI.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-only-ucla-chest-maintenance.jpg",
+      "contact_sheet_sha256": "d308b959ad4a540e64384fd974115d58bdeb186be7b05174067d7abcdea19b07",
+      "parent_packet_sha256": "af229febe3dd3199ca4d393e95a90dafbfd2f0c5d3683bdff66c13e01b1ca4ba",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    },
+    {
+      "unit_id": "back-only-canberra-chest-maintenance",
+      "source_id": "Lk7l09-m1LU",
+      "family": "UCx0iVVV9Oj20rI_rrjyc5Dw",
+      "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "assigned_role": "training_pool",
+      "phase": "repeated_squat_cycles",
+      "target": {
+        "activity": "squat",
+        "phase": "repeated_squat_cycles",
+        "cue": "Keep your chest up and open."
+      },
+      "visual_window_source_seconds": [
+        30.04,
+        37.24
+      ],
+      "reviewed_source_pts_seconds": [
+        30.066667,
+        30.166667,
+        31.099667,
+        33.133667,
+        34.166667,
+        35.199667,
+        36.199667,
+        37.233667
+      ],
+      "existing_crop_from_original": {
+        "x": 244,
+        "y": 44,
+        "width": 152,
+        "height": 272
+      },
+      "status": "paired_feasible_at_reviewed_frames",
+      "evidence": "Full person, shoulders and hips visible in all eight sampled frames; a torso ROI with movement margin is feasible. Full-body branch means the existing isolated center panel, not all three asynchronous panels. Only 152x272 native pixels; enlarging adds no detail. Avoid crossfade frames.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-only-canberra-chest-maintenance.jpg",
+      "contact_sheet_sha256": "a1b0e26791f0f28879c77ec635515363a22c725c7ecb0f6b5a01bd24266f3292",
+      "parent_packet_sha256": "af229febe3dd3199ca4d393e95a90dafbfd2f0c5d3683bdff66c13e01b1ca4ba",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    },
+    {
+      "unit_id": "back-only-washington-stance-chest",
+      "source_id": "MdUaeVJGyR0",
+      "family": "UCPDohXN6jIefij0p3hA_4vw",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "assigned_role": "training_pool",
+      "phase": "standing_setup",
+      "target": {
+        "activity": "standing_setup",
+        "phase": "standing_setup",
+        "cue": "Keep your chest up."
+      },
+      "visual_window_source_seconds": [
+        18.2,
+        21.08
+      ],
+      "reviewed_source_pts_seconds": [
+        18.227041999999997,
+        18.644042,
+        19.019042,
+        19.436041999999997,
+        19.853042,
+        20.270041999999997,
+        20.646041999999998,
+        21.063042
+      ],
+      "existing_crop_from_original": null,
+      "status": "paired_feasible_at_reviewed_frames",
+      "evidence": "Full person, shoulders and hips visible in all eight sampled frames; a torso ROI with movement margin is feasible.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-only-washington-stance-chest.jpg",
+      "contact_sheet_sha256": "80ce5e19adfb39df7eb3a595739d68ca7e2439b71a1d777a4929f3e051c26663",
+      "parent_packet_sha256": "af229febe3dd3199ca4d393e95a90dafbfd2f0c5d3683bdff66c13e01b1ca4ba",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    },
+    {
+      "unit_id": "back-only-hawkes-knees-back",
+      "source_id": "oN0mB5oLXHY",
+      "family": "UCmVPDTBuR2S35eg6gOgDKxw",
+      "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "assigned_role": "training_pool",
+      "phase": "bottom_hold",
+      "target": {
+        "activity": "squat_hold",
+        "phase": "bottom_hold",
+        "cue": "Keep your back reasonably straight."
+      },
+      "visual_window_source_seconds": [
+        51.6,
+        59.18
+      ],
+      "reviewed_source_pts_seconds": [
+        51.64,
+        52.72,
+        53.8,
+        54.879999999999995,
+        55.919999999999995,
+        57.0,
+        58.08,
+        59.16
+      ],
+      "existing_crop_from_original": null,
+      "status": "recut_required",
+      "evidence": "Middle close shots clip shoulders/head; earlier front and final side hold may support separate shorter sections.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-only-hawkes-knees-back.jpg",
+      "contact_sheet_sha256": "ab114ad90f84c22b03c49daf78d888b001011bcffd2b7f14604284b7a486eb67",
+      "parent_packet_sha256": "af229febe3dd3199ca4d393e95a90dafbfd2f0c5d3683bdff66c13e01b1ca4ba",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    },
+    {
+      "unit_id": "back-fittr-standing",
+      "source_id": "Ul2idJKmpAc",
+      "family": "UCANHPTFjTMoL45WjQ2qaokg",
+      "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+      "assigned_role": "training_pool",
+      "phase": "standing_setup",
+      "target": {
+        "activity": "standing_setup",
+        "phase": "standing_setup",
+        "cue": "Maintain a neutral spine."
+      },
+      "visual_window_source_seconds": [
+        22.0,
+        24.0
+      ],
+      "reviewed_source_pts_seconds": [
+        22.0,
+        22.292,
+        22.542,
+        22.833,
+        23.125,
+        23.417,
+        23.667,
+        23.958
+      ],
+      "existing_crop_from_original": {
+        "x": 0,
+        "y": 0,
+        "width": 854,
+        "height": 400
+      },
+      "status": "original_frame_check_required",
+      "evidence": "Existing crop removes lower legs/feet; inspect uncropped source at identical PTS. Camera viewpoint changes and text overlay also require review.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-fittr-standing.jpg",
+      "contact_sheet_sha256": "a0292fd6b13adf2c406993def6d1cbad1f2f8fc21f668df1cf379ce23bdd0cbf",
+      "parent_packet_sha256": "e7b4520791a8725b7cc1757fb37997dcb873b7e12a1f8ebbc30cf800113c9492",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    },
+    {
+      "unit_id": "back-cult-profile-hold",
+      "source_id": "NGttLyYktTw",
+      "family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+      "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+      "assigned_role": "training_pool",
+      "phase": "held_pose",
+      "target": {
+        "activity": "squat_hold",
+        "phase": "held_pose",
+        "cue": "Keep your chest upright."
+      },
+      "visual_window_source_seconds": [
+        31.7,
+        32.6
+      ],
+      "reviewed_source_pts_seconds": [
+        31.720000000000002,
+        31.84,
+        31.96,
+        32.08,
+        32.2,
+        32.32,
+        32.440000000000005,
+        32.56
+      ],
+      "existing_crop_from_original": null,
+      "status": "not_full_body_at_existing_pts",
+      "evidence": "Original profile framing clips lower legs/feet; a crop cannot recover them. Earlier front hold requires a newly checked window.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-cult-profile-hold.jpg",
+      "contact_sheet_sha256": "d61cdecbfadfc50c075195ab55eb0cd265e715cb4c3a01c57e0ce1d04cb03dbf",
+      "parent_packet_sha256": "e7b4520791a8725b7cc1757fb37997dcb873b7e12a1f8ebbc30cf800113c9492",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    },
+    {
+      "unit_id": "back-healthfx-front-cycle",
+      "source_id": "t_QsjDtqHN4",
+      "family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "assigned_role": "training_pool",
+      "phase": "squat_cycle",
+      "target": {
+        "activity": "squat",
+        "phase": "squat_cycle",
+        "cue": "Keep your chest up."
+      },
+      "visual_window_source_seconds": [
+        55.2,
+        58.4
+      ],
+      "reviewed_source_pts_seconds": [
+        55.2,
+        55.667,
+        56.1,
+        56.567,
+        57.0,
+        57.467000000000006,
+        57.900000000000006,
+        58.367000000000004
+      ],
+      "existing_crop_from_original": null,
+      "status": "paired_feasible_at_reviewed_frames",
+      "evidence": "Full person, shoulders and hips visible in all eight sampled frames; a torso ROI with movement margin is feasible.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-healthfx-front-cycle.jpg",
+      "contact_sheet_sha256": "7bbdc6288a215e0cf0872f7f2f03067221d89c550ae120768d8a4479d5c8c3a9",
+      "parent_packet_sha256": "e7b4520791a8725b7cc1757fb37997dcb873b7e12a1f8ebbc30cf800113c9492",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    },
+    {
+      "unit_id": "back-healthfx-side-cycle",
+      "source_id": "t_QsjDtqHN4",
+      "family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "assigned_role": "training_pool",
+      "phase": "squat_cycle",
+      "target": {
+        "activity": "squat",
+        "phase": "squat_cycle",
+        "cue": "Keep your chest up."
+      },
+      "visual_window_source_seconds": [
+        64.6,
+        68.4
+      ],
+      "reviewed_source_pts_seconds": [
+        64.6,
+        65.133,
+        65.667,
+        66.2,
+        66.767,
+        67.3,
+        67.833,
+        68.367
+      ],
+      "existing_crop_from_original": null,
+      "status": "paired_feasible_at_reviewed_frames",
+      "evidence": "Full person, shoulders and hips visible in all eight sampled frames; a torso ROI with movement margin is feasible.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-healthfx-side-cycle.jpg",
+      "contact_sheet_sha256": "0f48eed2aa995db51724186a2f44696452ce7932b6a830dc4b3a8b4ef918bc78",
+      "parent_packet_sha256": "e7b4520791a8725b7cc1757fb37997dcb873b7e12a1f8ebbc30cf800113c9492",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    },
+    {
+      "unit_id": "back-athletic-side-cycle",
+      "source_id": "WTaypN04omQ",
+      "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+      "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "assigned_role": "training_pool",
+      "phase": "squat_cycle",
+      "target": {
+        "activity": "squat",
+        "phase": "squat_cycle",
+        "cue": "Keep your back straight."
+      },
+      "visual_window_source_seconds": [
+        23.1,
+        25.5
+      ],
+      "reviewed_source_pts_seconds": [
+        23.1,
+        23.433,
+        23.767000000000003,
+        24.1,
+        24.467000000000002,
+        24.8,
+        25.133000000000003,
+        25.467000000000002
+      ],
+      "existing_crop_from_original": null,
+      "status": "paired_feasible_at_reviewed_frames",
+      "evidence": "Full person, shoulders and hips visible in all eight sampled frames; a torso ROI with movement margin is feasible.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-athletic-side-cycle.jpg",
+      "contact_sheet_sha256": "3b980098ddea45c67622a10ee226a470fee0bb35933440818604b6f3d05af4c9",
+      "parent_packet_sha256": "e7b4520791a8725b7cc1757fb37997dcb873b7e12a1f8ebbc30cf800113c9492",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    },
+    {
+      "unit_id": "back-plymouth-cycle",
+      "source_id": "K8ovxSsUON0",
+      "family": "UClUvbX0fRNEQh1g3NzryrFg",
+      "source_sha256": "675d89ea5fb2578a60ea86331d2e1c8a97dfdc16cd82b78c87dce4c43e1607ff",
+      "assigned_role": "training_pool",
+      "phase": "squat_cycle",
+      "target": {
+        "activity": "squat",
+        "phase": "squat_cycle",
+        "cue": "Keep your rib cage down toward your pelvis."
+      },
+      "visual_window_source_seconds": [
+        105.4,
+        109.7
+      ],
+      "reviewed_source_pts_seconds": [
+        105.43900000000001,
+        106.06400000000001,
+        106.64800000000001,
+        107.274,
+        107.858,
+        108.483,
+        109.06700000000001,
+        109.693
+      ],
+      "existing_crop_from_original": null,
+      "status": "not_full_body_at_existing_pts",
+      "evidence": "Feet/lower legs clipped in selected source view. Woman is target; male coach behind her must not become torso crop target.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-plymouth-cycle.jpg",
+      "contact_sheet_sha256": "f739030398719313c80863be828e456d581d1d4ff302f8684b1aa4bcd020293c",
+      "parent_packet_sha256": "e7b4520791a8725b7cc1757fb37997dcb873b7e12a1f8ebbc30cf800113c9492",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    },
+    {
+      "unit_id": "back-scott-front-cycles",
+      "source_id": "jQr-Zo4m0os",
+      "family": "UCEtMRF1ywKMc4sf3EXYyDzw",
+      "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "assigned_role": "training_pool",
+      "phase": "repeated_squat_cycles",
+      "target": {
+        "activity": "squat",
+        "phase": "repeated_squat_cycles",
+        "cue": "Keep your chest up."
+      },
+      "visual_window_source_seconds": [
+        46.3,
+        50.8
+      ],
+      "reviewed_source_pts_seconds": [
+        46.3,
+        46.933,
+        47.567,
+        48.199999999999996,
+        48.867,
+        49.5,
+        50.132999999999996,
+        50.766999999999996
+      ],
+      "existing_crop_from_original": null,
+      "status": "paired_feasible_at_reviewed_frames",
+      "evidence": "Full person, shoulders and hips visible in all eight sampled frames; a torso ROI with movement margin is feasible.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-scott-front-cycles.jpg",
+      "contact_sheet_sha256": "6d8bb58b69faa3371f78b8d9ea11b35867a47987c6bd8c05357c79a74ef1115d",
+      "parent_packet_sha256": "e7b4520791a8725b7cc1757fb37997dcb873b7e12a1f8ebbc30cf800113c9492",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    },
+    {
+      "unit_id": "back-fitness4life-cycles",
+      "source_id": "d6JniqUD92Y",
+      "family": "UCa46M147OvDWTr6ZkCB2PYw",
+      "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "assigned_role": "training_pool",
+      "phase": "repeated_squat_cycles",
+      "target": {
+        "activity": "squat",
+        "phase": "repeated_squat_cycles",
+        "cue": "Avoid rounding your back."
+      },
+      "visual_window_source_seconds": [
+        65.0,
+        73.5
+      ],
+      "reviewed_source_pts_seconds": [
+        65.032133,
+        66.233133,
+        67.434133,
+        68.635133,
+        69.870133,
+        71.071133,
+        72.272133,
+        73.473133
+      ],
+      "existing_crop_from_original": null,
+      "status": "recut_required",
+      "evidence": "Some existing selected frames clip feet. Previously checked 67.4..70.2 held interval is a candidate, not a completed paired-view section.",
+      "contact_sheet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-feasibility-v1/back-fitness4life-cycles.jpg",
+      "contact_sheet_sha256": "d971ab6314e84e22bcf6c0a1df1cc73bdbf954295fa51690338bcf360bee3387",
+      "parent_packet_sha256": "e7b4520791a8725b7cc1757fb37997dcb873b7e12a1f8ebbc30cf800113c9492",
+      "dense_continuous_crop_verified": false,
+      "paired_frames_generated": false
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "title": "MM-Fit Workout 16 - Bodyweight Squat Set - 24 seconds, boundary uncertainty",
+  "reference_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+  "evaluation_role": "development",
+  "query_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+  "model_sha256": "73b6bbff01ccfae3bc5a9e2f12047080c219f415c2ba652c7a48f56d9405161d",
+  "query_feature_sha256": "de40d39b4bcf9172715103bae3a161bb5ae47abf436634830a7ca0770ac1508d",
+  "frozen_model": true,
+  "frames": 384,
+  "prefix_checks_passed": true,
+  "replay_wall_seconds_excluding_pose_extraction": 0.007269083056598902,
+  "ordered_phase_cycles": 10,
+  "events": [
+    {
+      "seconds": 0.0,
+      "phase": "standing"
+    },
+    {
+      "seconds": 0.8125,
+      "phase": "descent"
+    },
+    {
+      "seconds": 1.8125,
+      "phase": "bottom_hold"
+    },
+    {
+      "seconds": 2.0,
+      "phase": "ascent"
+    },
+    {
+      "seconds": 3.125,
+      "phase": "standing"
+    },
+    {
+      "seconds": 3.4375,
+      "phase": "descent"
+    },
+    {
+      "seconds": 4.4375,
+      "phase": "bottom_hold"
+    },
+    {
+      "seconds": 4.5,
+      "phase": "ascent"
+    },
+    {
+      "seconds": 5.4375,
+      "phase": "standing"
+    },
+    {
+      "seconds": 5.875,
+      "phase": "descent"
+    },
+    {
+      "seconds": 6.5,
+      "phase": "bottom_hold"
+    },
+    {
+      "seconds": 6.5625,
+      "phase": "descent"
+    },
+    {
+      "seconds": 6.625,
+      "phase": "bottom_hold"
+    },
+    {
+      "seconds": 6.6875,
+      "phase": "ascent"
+    },
+    {
+      "seconds": 7.625,
+      "phase": "standing"
+    },
+    {
+      "seconds": 8.125,
+      "phase": "descent"
+    },
+    {
+      "seconds": 8.875,
+      "phase": "bottom_hold"
+    },
+    {
+      "seconds": 8.9375,
+      "phase": "ascent"
+    },
+    {
+      "seconds": 9.875,
+      "phase": "standing"
+    },
+    {
+      "seconds": 10.25,
+      "phase": "descent"
+    },
+    {
+      "seconds": 10.9375,
+      "phase": "bottom_hold"
+    },
+    {
+      "seconds": 11.0625,
+      "phase": "ascent"
+    },
+    {
+      "seconds": 12.0,
+      "phase": "standing"
+    },
+    {
+      "seconds": 12.375,
+      "phase": "descent"
+    },
+    {
+      "seconds": 13.0,
+      "phase": "bottom_hold"
+    },
+    {
+      "seconds": 13.125,
+      "phase": "ascent"
+    },
+    {
+      "seconds": 14.0625,
+      "phase": "standing"
+    },
+    {
+      "seconds": 14.5,
+      "phase": "descent"
+    },
+    {
+      "seconds": 15.1875,
+      "phase": "bottom_hold"
+    },
+    {
+      "seconds": 15.3125,
+      "phase": "ascent"
+    },
+    {
+      "seconds": 16.3125,
+      "phase": "standing"
+    },
+    {
+      "seconds": 16.6875,
+      "phase": "descent"
+    },
+    {
+      "seconds": 17.3125,
+      "phase": "bottom_hold"
+    },
+    {
+      "seconds": 17.375,
+      "phase": "ascent"
+    },
+    {
+      "seconds": 18.3125,
+      "phase": "standing"
+    },
+    {
+      "seconds": 18.8125,
+      "phase": "descent"
+    },
+    {
+      "seconds": 19.4375,
+      "phase": "bottom_hold"
+    },
+    {
+      "seconds": 19.5625,
+      "phase": "ascent"
+    },
+    {
+      "seconds": 20.5625,
+      "phase": "standing"
+    },
+    {
+      "seconds": 21.0,
+      "phase": "descent"
+    },
+    {
+      "seconds": 21.6875,
+      "phase": "bottom_hold"
+    },
+    {
+      "seconds": 21.8125,
+      "phase": "ascent"
+    },
+    {
+      "seconds": 22.75,
+      "phase": "standing"
+    }
+  ],
+  "per_phase": {
+    "standing": {
+      "frames": 93,
+      "median_absolute_angle_residual_degrees": 5.227281368876142
+    },
+    "descent": {
+      "frames": 118,
+      "median_absolute_angle_residual_degrees": 7.596834107494837
+    },
+    "bottom_hold": {
+      "frames": 18,
+      "median_absolute_angle_residual_degrees": 21.04728353427935
+    },
+    "ascent": {
+      "frames": 155,
+      "median_absolute_angle_residual_degrees": 8.238257879419628
+    },
+    "unknown": {
+      "frames": 0,
+      "median_absolute_angle_residual_degrees": null
+    }
+  },
+  "limits": "Query has guided development; not an independent held-out result. Reference parameters not refitted by replay. Exercise/count labels do not establish form or exact timing; no correctness probabilities or posture ground truth."
+}

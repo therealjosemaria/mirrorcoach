@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "9jzO-mRvLok",
+      "source_family": "UC0c1gOh_U3TaONypVyMWvdg",
+      "split": "training_pool",
+      "source_sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+      "segments": [
+        {
+          "id": "navy-stance",
+          "start": 13.18,
+          "end": 16.81,
+          "text": "shoulder-width apart with the toe slightly turned out keep the eyes",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "navy-stance",
+        "start": 13.18,
+        "end": 16.81,
+        "support": "shoulder-width apart with the toe",
+        "instruction_paraphrase": "Keep feet shoulder-width apart with toes turned slightly outward.",
+        "phase": "requires_visual_review"
+      }
+    ]
+  },
+  "local_derivation": {
+    "raw_response_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/9jzO-mRvLok.response.json",
+    "raw_response_sha256": "ef04be276f09c3b7b9f18ad5adcc998cbc1e5c032d99852d8946b5d132d09dab",
+    "kind": "exact native support validated; multiple clauses combined or visibly geometric clause narrowed; English targets",
+    "new_teacher_requests": false
+  }
+}

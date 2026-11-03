@@ -1,0 +1,77 @@
+{
+  "updated_at_utc": "2026-11-02T06:29:09.573377+00:00",
+  "batches": [
+    10,
+    11
+  ],
+  "new_media_attempts": 5,
+  "new_complete_decoded_CC_recordings": 4,
+  "new_qualified_motion_reference_sources": 1,
+  "new_qualified_id": "mOAnotMbBls",
+  "new_teaching_text_only_sources": 2,
+  "new_chair_mixed_context_hold": 1,
+  "timeout_partial_not_counted": {
+    "source_id": "VsOpvBmVOv0",
+    "url": "https://www.youtube.com/watch?v=VsOpvBmVOv0",
+    "outcome": "240second_download_timeout_partial_preserved_no_retry",
+    "partial_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/VsOpvBmVOv0-max480p.mp4",
+    "partial_bytes": 17825840,
+    "not_counted": true,
+    "action_needed": "Inspect partial outcome first if resuming; no overwrite/deletion. A supported creator download or better ordinary transfer availability would resolve acquisition. No bypass or retry performed."
+  },
+  "new_bytes": 66713160,
+  "stored_complete_recordings": 71,
+  "independent_complete_inventory": 70,
+  "qualified_preparation_sources": 17,
+  "frozen_evaluation_sources": 2,
+  "non_eval_source_preparation_candidates": 15,
+  "aligned_training_admissions_created": 0,
+  "screening": {
+    "CC_search_runs_total": 10,
+    "CC_discovery_rows_total": 265,
+    "unique_discovered_ids_total": 195,
+    "this_turn_result_rows": 55,
+    "new_discovered_ids_this_turn": 53,
+    "metadata_pre_screened_this_turn": 9,
+    "metadata_plus_preview_no_download_holds": [
+      {
+        "source_id": "qQhlPRDR14I",
+        "reason": "Narration evidence weak/auto-captions absent; deferred before media acquisition"
+      },
+      {
+        "source_id": "LkNaj3yIv14",
+        "reason": "Generic title preview and CaioBottura biography under different publisher; insufficient visible bodyweight/provenance evidence before download"
+      },
+      {
+        "source_id": "rsD77RCdnJk",
+        "reason": "Preview shows loaded/banded rehab correction; no clear ordinary-bodyweight evidence to justify full acquisition"
+      },
+      {
+        "source_id": "COT2f3HwivE",
+        "reason": "Explicit ARTLIST music credit and chair/optional weight context; excluded before download"
+      }
+    ],
+    "this_media_batch_motion_qualification_yield": "1of4completed; 1of5attempted",
+    "not_a_claim_all_global_sources_exhausted": true
+  },
+  "content_QA": {
+    "sparse_receipt": "batch10-11-content-dedup.json",
+    "dense_receipt": "dense-window-dedup-v3.json",
+    "new_match_flags": 0,
+    "known_Marine_duplicate_still_confirmed": true
+  },
+  "next_actionable_route": {
+    "existing_permission_targets": 23,
+    "csv": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/permission-targets-23.csv",
+    "existing_media_no_redownload_needed": true,
+    "action": "Obtain creator/rights-holder permission for the specifically identified already downloaded narrated lessons, then perform ordinary-context admission; no permission requests sent.",
+    "scope_limit": "Not automatic admission of23sources; each still needs context and granted-rights review. Continue only targeted new CC sources with original fullbody evidence, rather than broad repeated searches."
+  },
+  "disk_available_bytes": 76367536128,
+  "running_processes": [],
+  "no_deletion": true,
+  "no_training_or_checkpoint_or_alignment_workspace_change": true,
+  "frozen_allocations_preserved": true,
+  "no_denied_route_retried": true,
+  "target100_suitable_sources_not_complete": true
+}

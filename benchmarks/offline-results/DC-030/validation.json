@@ -1,0 +1,68 @@
+{
+  "tests_passed": 196,
+  "existing_pytest_warnings": 1,
+  "published_url": "http://100.64.230.61:8768/new-video-test/",
+  "http_verified": [
+    {
+      "file": "evaluation.json",
+      "bytes": 131287,
+      "sha256": "4769ef1f9e3ce7d383d4b9bfee8d4ddf9e70dd004ee76d7668daa6ea943b37ef",
+      "mime": "application/json"
+    },
+    {
+      "file": "index.html",
+      "bytes": 6678,
+      "sha256": "7ac88149513e94635202d0e4621c3b5f41b379bdd30b394601e9a61a0f4f8204",
+      "mime": "text/html"
+    },
+    {
+      "file": "render-receipts.json",
+      "bytes": 2478,
+      "sha256": "6cd9d8d3a92d0f9aa270acd4967a5bd5934f25a414e9d060387ef705bbe2f9d6",
+      "mime": "application/json"
+    },
+    {
+      "file": "w01-coaching.mp4",
+      "bytes": 1819101,
+      "sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d",
+      "mime": "video/mp4",
+      "range_206": true
+    },
+    {
+      "file": "w02-coaching.mp4",
+      "bytes": 630983,
+      "sha256": "29ad6a1a6c1daaac79f6028aa90fddd415ac8612d29fff9bb68d98c2f2577b98",
+      "mime": "video/mp4",
+      "range_206": true
+    },
+    {
+      "file": "w17-coaching.mp4",
+      "bytes": 632679,
+      "sha256": "742091b560671f6c942fc14af6051603033a78675448e7157d5376fcc78a983e",
+      "mime": "video/mp4",
+      "range_206": true
+    },
+    {
+      "file": "w19-coaching.mp4",
+      "bytes": 650571,
+      "sha256": "3373d276af60281688e8f17036f060165d2dd1f29ccb252de9b5b9b5c21613cd",
+      "mime": "video/mp4",
+      "range_206": true
+    }
+  ],
+  "source_payload_bytes_including_failed_attempt_and_labels": 40011917,
+  "retained_source_seconds": 48,
+  "private_total_bytes": 24268356,
+  "visual_jobs": 23,
+  "visual_inference_seconds": 257.09588749939576,
+  "activity_proposals": {
+    "bodyweight_squat": 21,
+    "other_activity": 2
+  },
+  "elapsed_minutes_since_baseline_lock_creation": 13.4193852186203,
+  "new_exercise_model_fits": 0,
+  "cloud_spend": 0,
+  "phone_glasses_tests": 0,
+  "candidate_status": "rejected_for_posture_coaching",
+  "speech_repair_evaluation": "same-recording regression; original frozen candidate separately retained"
+}

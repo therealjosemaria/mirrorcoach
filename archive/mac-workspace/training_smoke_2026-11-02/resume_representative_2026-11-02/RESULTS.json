@@ -1,0 +1,44 @@
+{
+  "status": "training_resume_and_representative_benchmark_complete",
+  "optimizer_restored_step": 20,
+  "resumed_step": 21,
+  "uninterrupted_adapter_exact": true,
+  "uninterrupted_optimizer_exact": true,
+  "max_difference": 0.0,
+  "representative_frames": 8,
+  "representative_tokens": [
+    546,
+    546
+  ],
+  "supervised_tokens": [
+    91,
+    91
+  ],
+  "microsteps": 10,
+  "latest_global_step": 31,
+  "mean_warm_seconds": 1.5069142082938924,
+  "median_warm_seconds": 1.463968541705981,
+  "peak_mlx_bytes": 4551760136,
+  "peak_rss_bytes": 3113107456,
+  "minimum_memory_free_percent": 37,
+  "swap_before": "vm.swapusage: total = 6144.00M  used = 4478.62M  free = 1665.38M  (encrypted)",
+  "swap_after": "vm.swapusage: total = 6144.00M  used = 4539.69M  free = 1604.31M  (encrypted)",
+  "runtime_seconds": 42.24135116674006,
+  "loss_before": [
+    3.527700662612915,
+    3.505650758743286
+  ],
+  "loss_after": [
+    2.74212646484375,
+    2.709306240081787
+  ],
+  "loss_after_reload": [
+    2.74212646484375,
+    2.709306240081787
+  ],
+  "original_checkpoint_and_base_unchanged": true,
+  "latest_checkpoint": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/resume_representative_2026-11-02/verified-run/representative-step31",
+  "same_profile_100videos_3examples_3epochs_compute_minutes": 22.603713124408387,
+  "not_full_corpus_or_quality_test": true,
+  "active_training_process": false
+}

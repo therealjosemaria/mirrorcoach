@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "_cejdPlc4qw",
+  "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+  "source_bytes": 2506013,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/_cejdPlc4qw-480p.mp4",
+  "source_family": "Paul Sandburg Fitness",
+  "source_context": "Full source audio, standing/rest/transition and original source timestamps retained. cardio-calisthenic air squat with demonstrationholds; pace/footdirectioninstructionsconditional; footdirectiondiffersfromEmily,doNOTresolveconflictbymajority",
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/batch02/partition-plan.json",
+    "sha256": "6336ee62da536705d237aedd46c8684392c55685dbf4fc7ffb870ea93be77de9"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/batch02/_cejdPlc4qw/raw-asr.json",
+    "sha256": "b92303536007acca22f1fd7cf55f1026fbc2a1f29a6aa61f2677409b92785695"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/batch02/_cejdPlc4qw/teacher-packet.json",
+    "packet_sha256": "49793e4b89f13aaddfe0b3db7c572dfd3e1e606cb7a70ef90a9415d436e1b864",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/batch02/_cejdPlc4qw/teacher-extraction.json",
+    "selection_sha256": "7bf081c606abea1a6edc1488e56908d5b4a83e0d1936d16e041ff10bba79d4e8",
+    "response_model": "Qwen/Qwen3.8-27B-FP8",
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 3,
+  "context_padding_seconds": 1.5,
+  "merged_section_count": 2,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+        "start_us": 12780000,
+        "end_us": 23500000,
+        "recipe": "h264-crf20-veryfast-aac64-v1"
+      },
+      "source_id": "_cejdPlc4qw",
+      "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "source_url": "https://www.youtube.com/watch?v=_cejdPlc4qw",
+      "source_family": "Paul Sandburg Fitness",
+      "source_start": 12.78,
+      "source_end": 23.5,
+      "section_path": "runs/acquisition-100/section-transfer-trial-2026-11-02/cache/3c045145800a2d4933fd665bf27bc9746235d1304cf5375f0cc0d85f7eed7f28.mp4",
+      "section_sha256": "18000e7fe36b246fcd97e8c6b5c5b90cd0d498389468bda00f3886271e4131de",
+      "bytes": 591350,
+      "duration_seconds": 10.72,
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 321,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 12.7808,
+        "max_frame_mapping_error_seconds": 3.552713678800501e-15,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 12.78,
+        "audio_boundary_uncertainty_seconds": 0.023219954648526078,
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 1.7212102692574263,
+      "recipe": "h264-crf20-veryfast-aac64-v1",
+      "cache_hit": false,
+      "selection_ids": [
+        "paul-3-4"
+      ],
+      "transcript_links": []
+    },
+    {
+      "identity": {
+        "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+        "start_us": 30440000,
+        "end_us": 44326893,
+        "recipe": "h264-crf20-veryfast-aac64-v1"
+      },
+      "source_id": "_cejdPlc4qw",
+      "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "source_url": "https://www.youtube.com/watch?v=_cejdPlc4qw",
+      "source_family": "Paul Sandburg Fitness",
+      "source_start": 30.44,
+      "source_end": 44.326893,
+      "section_path": "runs/acquisition-100/section-transfer-trial-2026-11-02/cache/aee003f2bea959f454824ad6a249e2a3e03915a89e91aa4dcccec4cc3f4ac21f.mp4",
+      "section_sha256": "285638286d9c87614ec6e07f377de9b76132b58ad88f5c37ed6fa3c5679b08ac",
+      "bytes": 703865,
+      "duration_seconds": 13.887007,
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 413,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 30.440767,
+        "max_frame_mapping_error_seconds": 1.00000000458067e-06,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 30.44,
+        "audio_boundary_uncertainty_seconds": 0.023219954648526078,
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 2.1759706251323223,
+      "recipe": "h264-crf20-veryfast-aac64-v1",
+      "cache_hit": false,
+      "selection_ids": [
+        "paul-7-7",
+        "paul-8-8"
+      ],
+      "transcript_links": []
+    }
+  ],
+  "section_payload_bytes": 1295215,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "runs/acquisition-100/section-transfer-trial-2026-11-02/cache/3c045145800a2d4933fd665bf27bc9746235d1304cf5375f0cc0d85f7eed7f28.mp4",
+      "sha256": "18000e7fe36b246fcd97e8c6b5c5b90cd0d498389468bda00f3886271e4131de",
+      "bytes": 591350,
+      "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "source_start": 12.78,
+      "source_end": 23.5
+    },
+    {
+      "pi_path": "runs/acquisition-100/section-transfer-trial-2026-11-02/cache/aee003f2bea959f454824ad6a249e2a3e03915a89e91aa4dcccec4cc3f4ac21f.mp4",
+      "sha256": "285638286d9c87614ec6e07f377de9b76132b58ad88f5c37ed6fa3c5679b08ac",
+      "bytes": 703865,
+      "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "source_start": 30.44,
+      "source_end": 44.326893
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "payload_reduction_bytes": 1210798,
+  "payload_reduction_percent": 48.315711051778266
+}

@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-02T13:52:02.495133+00:00",
+  "authoritative_parent": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v2.json",
+  "authoritative_parent_sha256": "32f60c1ecbde3c66cbfceb1ff0f313aa5065d8d6d64278c10f9df533c265f6c3",
+  "frozen_parent_modified": false,
+  "status": "separate reservation/proposal; integration worker to accept as versioned split extension before training prep",
+  "new_source_count": 8,
+  "new_publisher_family_count": 7,
+  "entries": [
+    {
+      "source_id": "2CvBYklSOGo",
+      "source_family_id": "UCrOVRYVOhMwNeMNguzQrxfw",
+      "publisher": "Physio And Fitness Clinic",
+      "source_sha256": "9533991d91719df9b2ee9a5ab87a3cc983131056617a26500e6c47c6d66d1367",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/2CvBYklSOGo-registered.mp4",
+      "intended_role": "validation",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCrOVRYVOhMwNeMNguzQrxfw",
+        "Physio And Fitness Clinic"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true
+    },
+    {
+      "source_id": "slGZIAdS4ks",
+      "source_family_id": "UCDyedB6ASAAaLSl8z8wpUQw",
+      "publisher": "Physio First Phuket ",
+      "source_sha256": "9fd7bd84f7f5824ff56104b384df0da399dd7ba3e73bb25973725d9811a74819",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/slGZIAdS4ks-registered.mp4",
+      "intended_role": "final_test",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCDyedB6ASAAaLSl8z8wpUQw",
+        "Physio First Phuket "
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true,
+      "seal": "No ASR, teacher selection, training extraction, or student inference for tuning."
+    },
+    {
+      "source_id": "UXJrBgI2RxA",
+      "source_family_id": "UCSpVHeDGr9UbREhRca0qwsA",
+      "publisher": "Howcast",
+      "source_sha256": "f2a328285c7654e6aa7278c61fe82cf703a31f6499b9c105de127705113c64aa",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/UXJrBgI2RxA-registered.mp4",
+      "intended_role": "training_pool",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCSpVHeDGr9UbREhRca0qwsA",
+        "Howcast"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true
+    },
+    {
+      "source_id": "jGQ8_IMPQOY",
+      "source_family_id": "UCSpVHeDGr9UbREhRca0qwsA",
+      "publisher": "Howcast",
+      "source_sha256": "b5ae10c123af949d899d0c24257a81952acdd493b08585d6f685604d12893bab",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/jGQ8_IMPQOY-registered.mp4",
+      "intended_role": "training_pool",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCSpVHeDGr9UbREhRca0qwsA",
+        "Howcast"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true
+    },
+    {
+      "source_id": "EnsHHTYU7no",
+      "source_family_id": "UCWsYQMu3Yt96kS-oYYso8jA",
+      "publisher": "RUSTER FITNESS TV",
+      "source_sha256": "a504bda98bbbe1fff6aa886550117b4097273a850e85ac497ccaf2303a4d19f2",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/EnsHHTYU7no-registered.mp4",
+      "intended_role": "final_test",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCWsYQMu3Yt96kS-oYYso8jA",
+        "RUSTER FITNESS TV"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true,
+      "seal": "No ASR, teacher selection, training extraction, or student inference for tuning."
+    },
+    {
+      "source_id": "nMLe0iv77Mw",
+      "source_family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+      "publisher": "ClubsDiR",
+      "source_sha256": "638e9cb445d27fad6c751d905dd922591f9e9c81c900d3e578d5c7ece20f3bd8",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/nMLe0iv77Mw-registered.mp4",
+      "intended_role": "validation",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCmGKSd-m_3xB_8xHAMargeg",
+        "ClubsDiR"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true
+    },
+    {
+      "source_id": "lNwH67XzjVM",
+      "source_family_id": "UC-4T81Cn4j7wW8sBLE3yaZw",
+      "publisher": "Gaby Arias Madero",
+      "source_sha256": "e774c44fb902e981b83f70eea1656dff5577bbaf55dc060d075aae9ad45f0f59",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/lNwH67XzjVM-registered.mp4",
+      "intended_role": "final_test",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UC-4T81Cn4j7wW8sBLE3yaZw",
+        "Gaby Arias Madero"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true,
+      "seal": "No ASR, teacher selection, training extraction, or student inference for tuning."
+    },
+    {
+      "source_id": "hkbGJH0FG-w",
+      "source_family_id": "UCkIGrE5QHJlrLb9YeWpCWyg",
+      "publisher": "Kranos Calistenia",
+      "source_sha256": "2f24d6a2294f8676b52ada7595b9d96b6a9e5f64eeb96e496b35213de2c081af",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/hkbGJH0FG-w-registered.mp4",
+      "intended_role": "training_pool",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCkIGrE5QHJlrLb9YeWpCWyg",
+        "Kranos Calistenia"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true
+    }
+  ],
+  "prior_pending_extension": "family-split-extension-batch18-proposal.json",
+  "combined_source_count_if_integrated": 77,
+  "combined_training_pool_if_integrated": 50,
+  "combined_diagnostic_sources": 6,
+  "combined_validation_if_integrated": 8,
+  "combined_sealed_final_test_if_integrated": 13,
+  "planning_validation_total_including_diagnostics": 14,
+  "remaining_deficits_if_integrated": {
+    "training": 20,
+    "validation_including_monitoring": 1,
+    "sealed_final_test": 2,
+    "total": 23
+  },
+  "base_model_pretraining_exposure": "unknown; public footage not guaranteed absent",
+  "family_grouping": "Transitive known person/publisher/repost/near-duplicate components take precedence over exact percentages; frozen unrelated sources unchanged."
+}

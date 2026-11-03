@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "zhGVm7IBPuY",
+  "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+  "source_bytes": 4904803,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/zhGVm7IBPuY-480p.mp4",
+  "source_family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+  "source_context": "full_recording_retained_including_standing_rest_and_transitions",
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/zhGVm7IBPuY/raw-asr.json",
+    "sha256": "60cad400e3114d573b3e1d1a70d92d4f271e65157f00b2b5881a45f56b41a715"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/zhGVm7IBPuY/packet.json",
+    "packet_sha256": "8a2587be6917ba6f60950f6f881d71aa1a31abac463578430761c1cf71758124",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/zhGVm7IBPuY/validated-source-selection.json",
+    "selection_sha256": "bc8c6678cd4219d0a4bf2699eca0d48bedc243bf59ed027b38174e239a3471c2",
+    "response_model": null,
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 2,
+  "context_padding_seconds": 1.5,
+  "merged_section_count": 2,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+        "start_us": 10010000,
+        "end_us": 21021000,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+      },
+      "source_id": "zhGVm7IBPuY",
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "source_url": "https://www.youtube.com/watch?v=zhGVm7IBPuY",
+      "source_family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+      "source_start": 10.01,
+      "source_end": 21.021,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/zhGVm7IBPuY/cache/41718f19734b606cceba75fb43c0bd2827a51c194cac8544f81d22754b1b67ee.mkv",
+      "section_sha256": "7739c22ad7f75a2ae19ce6e55fe2db76b8a79d9d2176c829eda0f7055091f7e4",
+      "bytes": 1827828,
+      "duration_seconds": 11.011,
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 330,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 10.01,
+        "max_frame_mapping_error_seconds": 0.0005000000000023874,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 10.01,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 2.476246531121433,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop_from_original": null,
+      "cache_hit": true,
+      "selection_ids": [
+        "ucla-stance"
+      ],
+      "transcript_links": [
+        {
+          "id": 0,
+          "source_start": 0,
+          "source_end": 19.88,
+          "included_source_start": 10.01,
+          "included_source_end": 19.88,
+          "text": " to perform the air squat, place your feet shoulder with a part, chest lifted, shoulders",
+          "section_audio_start": 0,
+          "section_audio_end": 9.87,
+          "section_video_start": 0,
+          "section_video_end": 9.87,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 1,
+          "source_start": 19.88,
+          "source_end": 29.82,
+          "included_source_start": 19.88,
+          "included_source_end": 21.021,
+          "text": " back, sit down and back, pressing your hips backward and down, standing, open the",
+          "section_audio_start": 9.87,
+          "section_audio_end": 11.011,
+          "section_video_start": 9.87,
+          "section_video_end": 11.011,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        }
+      ]
+    },
+    {
+      "identity": {
+        "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+        "start_us": 28328300,
+        "end_us": 44310933,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+      },
+      "source_id": "zhGVm7IBPuY",
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "source_url": "https://www.youtube.com/watch?v=zhGVm7IBPuY",
+      "source_family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+      "source_start": 28.3283,
+      "source_end": 44.310933,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/zhGVm7IBPuY/cache/51de53f02c15fff0b010399ced6ad84d17fb7a34385e84ffe6889aaec0b7b322.mkv",
+      "section_sha256": "b949e5e9225cef7ce686aa9e8ceaee0b2d8bccd20288aba682b77266dc594524",
+      "bytes": 3457397,
+      "duration_seconds": 15.982,
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 479,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 28.3283,
+        "max_frame_mapping_error_seconds": 0.0005000000000023874,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 28.32832199546485,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 4.162122878246009,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop_from_original": null,
+      "cache_hit": true,
+      "selection_ids": [
+        "ucla-chest-maintenance"
+      ],
+      "transcript_links": [
+        {
+          "id": 1,
+          "source_start": 19.88,
+          "source_end": 29.82,
+          "included_source_start": 28.3283,
+          "included_source_end": 29.82,
+          "text": " back, sit down and back, pressing your hips backward and down, standing, open the",
+          "section_audio_start": 0,
+          "section_audio_end": 1.4916780045351494,
+          "section_video_start": 0,
+          "section_video_end": 1.4917000000000016,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 2,
+          "source_start": 29.82,
+          "source_end": 39.68,
+          "included_source_start": 29.82,
+          "included_source_end": 39.68,
+          "text": " hips and repeat. Make sure that the hips always go down and back and the chest",
+          "section_audio_start": 1.4916780045351494,
+          "section_audio_end": 11.351678004535149,
+          "section_video_start": 1.4917000000000016,
+          "section_video_end": 11.351700000000001,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 3,
+          "source_start": 39.68,
+          "source_end": 45.14,
+          "included_source_start": 39.68,
+          "included_source_end": 44.310933,
+          "text": " remains tall. Continue for prescribed amount of reps.",
+          "section_audio_start": 11.351678004535149,
+          "section_audio_end": 15.982,
+          "section_video_start": 11.351700000000001,
+          "section_video_end": 15.982,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        }
+      ]
+    }
+  ],
+  "section_payload_bytes": 5285225,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/zhGVm7IBPuY/cache/41718f19734b606cceba75fb43c0bd2827a51c194cac8544f81d22754b1b67ee.mkv",
+      "sha256": "7739c22ad7f75a2ae19ce6e55fe2db76b8a79d9d2176c829eda0f7055091f7e4",
+      "bytes": 1827828,
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "source_start": 10.01,
+      "source_end": 21.021
+    },
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/zhGVm7IBPuY/cache/51de53f02c15fff0b010399ced6ad84d17fb7a34385e84ffe6889aaec0b7b322.mkv",
+      "sha256": "b949e5e9225cef7ce686aa9e8ceaee0b2d8bccd20288aba682b77266dc594524",
+      "bytes": 3457397,
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "source_start": 28.3283,
+      "source_end": 44.310933
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "authoritative_family_split_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "assigned_role": "training_pool"
+  },
+  "transcript_link_count": 5,
+  "payload_reduction_bytes": -380422,
+  "payload_reduction_percent": -7.756111713355256
+}

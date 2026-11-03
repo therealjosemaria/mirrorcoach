@@ -1,0 +1,38 @@
+{
+  "calibration": "First Marine causal descent .875 seconds; no MM-Fit fit/tuning of timing logic",
+  "motion_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01",
+  "tempo_sha256": "ceb7c19dbec70fd9668a5a722b05f92dbcfbe2277a4d547d3e9903dcfe6f0423",
+  "posture_model": "DC-017 unchanged",
+  "recordings": [
+    {
+      "title": "Marine Bodyweight Squat - 14 seconds, five accepted repetitions",
+      "evaluation_role": "training_recording_replay",
+      "completed_bounded_cycles": 4,
+      "prefix_checks_passed": true,
+      "first_rep_development_refined_mae_seconds": 0.025,
+      "combined_component_wall_seconds_excluding_pose_extraction": 0.07060729200020432
+    },
+    {
+      "title": "MM-Fit Workout 16 - Bodyweight Squat Set - 24 seconds, boundary uncertainty",
+      "evaluation_role": "training_recording_replay",
+      "completed_bounded_cycles": 10,
+      "prefix_checks_passed": true,
+      "first_rep_development_refined_mae_seconds": null,
+      "combined_component_wall_seconds_excluding_pose_extraction": 0.1380391246639192
+    },
+    {
+      "title": "MM-Fit Workout 20 - White T-shirt Squats - 28-second reserved probe",
+      "evaluation_role": "known_recording_followup",
+      "completed_bounded_cycles": 10,
+      "prefix_checks_passed": true,
+      "first_rep_development_refined_mae_seconds": null,
+      "combined_component_wall_seconds_excluding_pose_extraction": 0.16055937530472875
+    }
+  ],
+  "training_sources": [
+    "marine-bodyweight",
+    "mmfit-w16"
+  ],
+  "limits": "Same known recording regression and transformed-clock controls; not independent timing accuracy or live coaching validation.",
+  "metadata_finalization": "Retained cycle-array provenance hashes added; numeric outputs/records reproduced exactly."
+}

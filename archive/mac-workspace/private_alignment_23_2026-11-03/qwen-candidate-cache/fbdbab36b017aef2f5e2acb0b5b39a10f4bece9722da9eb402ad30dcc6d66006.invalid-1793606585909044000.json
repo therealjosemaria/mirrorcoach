@@ -1,0 +1,85 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "kLmOTbcqi1w",
+      "source_family": "UCqMqoIcwsxD4Jtloc05UuiA",
+      "split": "development",
+      "rights_status": "license_unknown_user_authorized_private_project_preparation_not_cleared",
+      "declared_context": "Air Squat;source assertions conditional;visualstateunknown;privatepreparationnotmodeladmission",
+      "segments": [
+        {
+          "id": "kLmOTbcqi1w-p0-1",
+          "start": 0.5800000000000001,
+          "end": 9.6,
+          "text": "Hi, I'm Steve. I'm going to show you the proper form for a squat. The squat is a phenomenal lower body exercise. We use it to help produce more power and strength in the lower extremities.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "kLmOTbcqi1w-p4-5",
+          "start": 19.86,
+          "end": 29.68,
+          "text": "hinging your hips backwards to sit me down. By now you should feel the weight in your quads and your hips. Once you're at the bottom, reverse by driving through your heels and hips,",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "kLmOTbcqi1w-p6-7",
+          "start": 29.68,
+          "end": 39.18,
+          "text": "keeping your body erect and dry back up to standing position. Make sure to extend it all the way through the hips and the knees. Now this is what it looks like in regular time.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "transcript-led-ranges-v1",
+    "prompt_sha256": "f251186906685a9c59792bd29de419c6edc861974e8df64c9ad3da143fa52582",
+    "max_output_tokens": 1400
+  },
+  "response": {
+    "id": "chatcmpl-9fa7d2cadbaf9f8a",
+    "object": "chat.completion",
+    "created": 1793606578,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"records\": [\n    {\n      \"segment_id\": \"kLmOTbcqi1w-p4-5\",\n      \"support\": \"hinging your hips backwards to sit me down\",\n      \"instruction_paraphrase\": \"Initiate the descent by hinging hips backward to sit down.\",\n      \"exercise\": \"Squat\",\n      \"variant\": \"Air Squat\",\n      \"phase\": \"Descent\",\n      \"applicability\": \"General squat form\",\n      \"uncertainty\": \"ASR unverified; 'sit me down' may be transcription error for 'sit down'\",\n      \"relevance_score\": 2,\n      \"relevance_reason\": \"Explicit cue for hip hinge initiation\",\n      \"candidate_segment_ids\": [\n        \"kLmOTbcqi1w-p4-5\"\n      ]\n    },\n    {\n      \"segment_id\": \"kLmOTbcqi1w-p4-5\",\n      \"support\": \"reverse by driving through your heels and hips\",\n      \"instruction_paraphrase\": \"Reverse the movement by driving through heels and hips.\",\n      \"exercise\": \"Squat\",\n      \"variant\": \"Air Squat\",\n      \"phase\": \"Ascent\",\n      \"applicability\": \"General squat form\",\n      \"uncertainty\": \"ASR unverified\",\n      \"relevance_score\": 2,\n      \"relevance_reason\": \"Explicit cue for ascent drive\",\n      \"candidate_segment_ids\": [\n        \"kLmOTbcqi1w-p4-5\"\n      ]\n    },\n    {\n      \"segment_id\": \"kLmOTbcqi1w-p6-7\",\n      \"support\": \"keeping your body erect and dry back up to standing position\",\n      \"instruction_paraphrase\": \"Keep the body erect while returning to standing.\",\n      \"exercise\": \"Squat\",\n      \"variant\": \"Air Squat\",\n      \"phase\": \"Ascent\",\n      \"applicability\": \"General squat form\",\n      \"uncertainty\": \"ASR unverified; 'dry' likely transcription error for 'drive'\",\n      \"relevance_score\": 2,\n      \"relevance_reason\": \"Explicit cue for torso position during ascent\",\n      \"candidate_segment_ids\": [\n        \"kLmOTbcqi1w-p6-7\"\n      ]\n    },\n    {\n      \"segment_id\": \"kLmOTbcqi1w-p6-7\",\n      \"support\": \"Make sure to extend it all the way through the hips and the knees\",\n      \"instruction_paraphrase\": \"Fully extend hips and knees at the top.\",\n      \"exercise\": \"Squat\",\n      \"variant\": \"Air Squat\",\n      \"phase\": \"Ascent\",\n      \"applicability\": \"General squat form\",\n      \"uncertainty\": \"ASR unverified\",\n      \"relevance_score\": 2,\n      \"relevance_reason\": \"Explicit cue for full extension\",\n      \"candidate_segment_ids\": [\n        \"kLmOTbcqi1w-p6-7\"\n      ]\n    }\n  ],\n  \"abstentions\": [\n    {\n      \"segment_id\": \"kLmOTbcqi1w-p0-1\",\n      \"reason\": \"Introductory statement and general exercise description; no specific coaching instruction or cue provided.\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 665,
+      "total_tokens": 1423,
+      "completion_tokens": 758,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "error_type": "ValueError",
+  "validation_reason": "Unknown or repeated support",
+  "latency_seconds": 8.119558917358518,
+  "status": "rejected_output_not_training_admitted"
+}

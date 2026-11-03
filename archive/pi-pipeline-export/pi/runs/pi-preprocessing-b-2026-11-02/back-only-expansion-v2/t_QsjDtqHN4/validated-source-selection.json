@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "t_QsjDtqHN4",
+      "source_family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "split": "training_pool",
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "segments": [
+        {
+          "id": "back-healthfx-front-cycle",
+          "start": 55.2,
+          "end": 58.4,
+          "text": "with my bum as I come down, keeping my chest up. Knees are staying over top of my",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        },
+        {
+          "id": "back-healthfx-side-cycle",
+          "start": 64.6,
+          "end": 68.4,
+          "text": "with my bum as I come down, keeping my chest up. Knees are staying over top of my",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "back-healthfx-front-cycle",
+        "start": 55.2,
+        "end": 58.4,
+        "support": "keeping my chest up",
+        "instruction_paraphrase": "Keep your chest up.",
+        "phase": "requires_visual_review"
+      },
+      {
+        "segment_id": "back-healthfx-side-cycle",
+        "start": 64.6,
+        "end": 68.4,
+        "support": "keeping my chest up",
+        "instruction_paraphrase": "Keep your chest up.",
+        "phase": "requires_visual_review"
+      }
+    ]
+  },
+  "local_derivation": {
+    "raw_response_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/t_QsjDtqHN4.response.json",
+    "raw_response_sha256": "82eac83748180ae7b6939e2db5dfc7d1eb0f7052aa2b8698c584c2fa7d7ecebb",
+    "kind": "exact native support validated; multiple clauses combined or visibly geometric clause narrowed; English targets",
+    "new_teacher_requests": false
+  }
+}

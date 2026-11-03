@@ -1,0 +1,21 @@
+{
+  "models": [
+    "step152",
+    "step304"
+  ],
+  "panel": "6existingdevelopmentwindows3families,noSchoolnoLance",
+  "conditions": [
+    "Aoriginalcached",
+    "Bsameprompt+fixedscopeclarification",
+    "Csameprompt+privilegedauthoredobservation"
+  ],
+  "scope_wording": " Activity scope: summarize usable movement across the FULL interval,not just its first or last frame. If clear squat lowering or rising occurs,activity=squat even when the interval starts or ends upright. Use standing only when no squat execution occurs anywhere in the visible interval. Use hold for a stationary squat pose without lowering/rising. If the person becomes unobservable by the end because of fading or lost visibility,activity=insufficient_view and cue=null even if earlier motion occurred. An activity label alone never establishes that a cue is needed.",
+  "new_generation_budget": 24,
+  "temperature": 0,
+  "max_tokens": 110,
+  "frames": 8,
+  "fps": 2,
+  "training_updates": 0,
+  "decision": "IfBrecoversatleast2/6activityerrorsat304withoutnewunsupportedcueandshowsimprovementbeyondC-only,scopeclarificationisjustifiedsinglefactorcandidate;otherwiseconcretemissingvisualgroundingevidence,donotinventtrainingcause",
+  "not_a_new_test": true
+}

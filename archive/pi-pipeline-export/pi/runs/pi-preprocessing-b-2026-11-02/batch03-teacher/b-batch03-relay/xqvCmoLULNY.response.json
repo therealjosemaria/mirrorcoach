@@ -1,0 +1,48 @@
+{
+  "source_id": "xqvCmoLULNY",
+  "request_cache_key": "05808266e12bd9ad215131cb3e5de8f3e7320d6c6572ec016a36944668f440f4",
+  "raw_response": {
+    "id": "chatcmpl-be9d3ca4ac802bfa",
+    "object": "chat.completion",
+    "created": 1793639842,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"xqvCmoLULNY\",\n  \"records\": [\n    {\n      \"segment_id\": 1,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"Start with your feet slightly wider than shoulder width apart.\",\n      \"support_english\": \"Start with your feet slightly wider than shoulder width apart.\",\n      \"cue_en\": \"Position feet slightly wider than shoulder width.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 2,\n      \"category\": \"arms\",\n      \"original_support\": \"Cross your arms in front, so touch your right hand to your left shoulder\",\n      \"support_english\": \"Cross your arms in front, so touch your right hand to your left shoulder\",\n      \"cue_en\": \"Cross arms in front, touching right hand to left shoulder.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 3,\n      \"category\": \"arms\",\n      \"original_support\": \"and vice versa, pointing your elbow straight ahead.\",\n      \"support_english\": \"and vice versa, pointing your elbow straight ahead.\",\n      \"cue_en\": \"Touch left hand to right shoulder, pointing elbows straight ahead.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 4,\n      \"category\": \"knees\",\n      \"original_support\": \"bend your knees.\",\n      \"support_english\": \"bend your knees.\",\n      \"cue_en\": \"Bend your knees.\",\n      \"instruction_phase\": \"lowering\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 5,\n      \"category\": \"knees\",\n      \"original_support\": \"Get as close to 90 degrees as you can\",\n      \"support_english\": \"Get as close to 90 degrees as you can\",\n      \"cue_en\": \"Lower until knees are as close to 90 degrees as possible.\",\n      \"instruction_phase\": \"lowering\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squat\",\n      \"uncertainty\": \"none\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 0,\n      \"reason\": \"General introduction, no specific geometric instruction.\"\n    },\n    {\n      \"segment_id\": 4,\n      \"reason\": \"Segment contains 'shift your weight to the ball of your feet' which is excluded as invisible foot pressure/weight distribution. The knee instruction was extracted separately.\"\n    },\n    {\n      \"segment_id\": 5,\n      \"reason\": \"Segment contains 'looking straight ahead' which is a head/eye instruction, not in the primary categories (stance_feet, knees, trunk_back). The knee angle instruction was extracted separately.\"\n    },\n    {\n      \"segment_id\": 6,\n      \"reason\": \"'push back up in the starting position' is a general movement cue without specific geometric constraints for the trunk or knees during the ascent phase.\"\n    },\n    {\n      \"segment_id\": 7,\n      \"reason\": \"Muscle activation/benefit claim, not a geometric instruction.\"\n    },\n    {\n      \"segment_id\": 8,\n      \"reason\": \"Muscle activation/benefit claim, not a geometric instruction.\"\n    },\n    {\n      \"segment_id\": 9,\n      \"reason\": \"Posture benefit claim, not a specific geometric instruction for the squat movement itself.\"\n    },\n    {\n      \"segment_id\": 10,\n      \"reason\": \"Closing statement, no specific geometric instruction.\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 787,
+      "total_tokens": 1736,
+      "completion_tokens": 949,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 10.17327225022018,
+  "status": "raw_pending_Pi_validation"
+}

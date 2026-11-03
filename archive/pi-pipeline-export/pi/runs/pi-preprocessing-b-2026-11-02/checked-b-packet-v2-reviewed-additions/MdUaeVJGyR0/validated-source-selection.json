@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "MdUaeVJGyR0",
+      "source_family": "UCPDohXN6jIefij0p3hA_4vw",
+      "split": "training_pool",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "segments": [
+        {
+          "id": "washington-stance-chest",
+          "start": 18.2,
+          "end": 21.08,
+          "text": "Feet underneath your shoulders, chest is going to stay up.",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        },
+        {
+          "id": "washington-knee-direction",
+          "start": 27.64,
+          "end": 44.5,
+          "text": "We're going to push our hips down and back and we're going to drive our knees out so",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "washington-stance-chest",
+        "start": 18.2,
+        "end": 21.08,
+        "support": "Feet underneath your shoulders",
+        "instruction_paraphrase": "Position your feet under your shoulders and keep your chest up.",
+        "phase": "requires_visual_review"
+      },
+      {
+        "segment_id": "washington-knee-direction",
+        "start": 27.64,
+        "end": 44.5,
+        "support": "drive our knees out",
+        "instruction_paraphrase": "Direct your knees outward.",
+        "phase": "requires_visual_review"
+      }
+    ]
+  },
+  "local_derivation": {
+    "raw_response_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/MdUaeVJGyR0.response.json",
+    "raw_response_sha256": "b2a987428cf8bd6f4a4bb2c070741006cf50d4139a93b1a6f5af9aca930cd1f1",
+    "kind": "exact native support validated; multiple clauses combined or visibly geometric clause narrowed; English targets",
+    "new_teacher_requests": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "cycle": "DC-004",
+  "clip_id": "marine-bodyweight",
+  "video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+  "reviewed_clip_count": 5,
+  "diagnostic_count": 5,
+  "count_events_seconds": [
+    1.8125,
+    4.8125,
+    7.9375,
+    10.875,
+    13.9375
+  ],
+  "accepted_for_audible_events": false,
+  "timing_review": "Events occur during ascent in sampled overlay frames; projected-angle phase transitions also lag movement. Exact timestamp errors remain unmeasured without reviewed boundaries.",
+  "cutoff_policy": "Reviewer accepted fifth rep; last terminal standing event remains unobserved, so no exact fifth completion timestamp is scored.",
+  "form_status": "Clip acceptable by expert whole-clip review; no trained fault detector evaluated here.",
+  "pose_audit": "224/224 usable knee triples on both sides; sampled placements broadly follow body, but confidence does not validate joint accuracy or heel contact.",
+  "test_scope": "Unchanged extraction/diagnostic code; output shape/decode assertions and JSON/hash checks performed. Existing full suite last passed 52 tests in DC-003.",
+  "decision": {
+    "keep": "Frozen pose cache and expert review records",
+    "change": "Timing/event estimator needs reviewed phase boundaries before selection or training",
+    "stop": "Do not use current count events for audible completion or label phase proposals as ground truth"
+  },
+  "audit_sheet_sha256": "7591c1008ee31df4fd3c35fb626536c6e703babaf2365dafbda1ca33e00032a3"
+}

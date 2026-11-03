@@ -1,0 +1,57 @@
+{
+  "accepted_reference_sources": [
+    {
+      "source": "marine",
+      "complete_cycles": 4
+    },
+    {
+      "source": "mmfit16",
+      "complete_cycles": 10
+    },
+    {
+      "source": "mmfit20",
+      "complete_cycles": 10
+    }
+  ],
+  "accepted_cycles": 24,
+  "unnecessary_pace_adjustments": [],
+  "new_spoken_reviews": [
+    {
+      "id": "w16-later-review",
+      "actions": [
+        "frame_feet_floor",
+        "repeat_depth"
+      ],
+      "text": "Step back until both feet and the floor are visible. Lower to that same depth again.",
+      "tempo_status": "within_reference_band"
+    },
+    {
+      "id": "w20-review",
+      "actions": [
+        "repeat_depth",
+        "chest_hips_together"
+      ],
+      "text": "Lower to that same depth again. Raise your chest and hips together.",
+      "tempo_status": "within_reference_band"
+    },
+    {
+      "id": "marine-review",
+      "actions": [
+        "repeat_depth",
+        "chest_hips_together"
+      ],
+      "text": "Lower to that same depth again. Raise your chest and hips together.",
+      "tempo_status": "within_reference_band"
+    },
+    {
+      "id": "w16-review",
+      "actions": [
+        "frame_feet_floor",
+        "repeat_depth"
+      ],
+      "text": "Step back until both feet and the floor are visible. Lower to that same depth again.",
+      "tempo_status": "within_reference_band"
+    }
+  ],
+  "limits": "Known-source consistency and language checks, not an independent readability rating or correctness evaluation."
+}

@@ -1,0 +1,49 @@
+{
+  "dataset_version": "aligned-v3",
+  "dataset_sha256": "2d218d061388722f7ab24b0630b2e4f72e04a4cf27fab268814002c05560cc53",
+  "baseline": "unpromotedcleanbase60,standingfalsemotion3/3andstandingcue1/1onusedBOST; nofreshaccuracyclaim",
+  "hypothesis": "source-diversemotion/standing/hold/viewloss withnativeSpanishcriteria shouldimprovecontextgatingandlanguagecoverage;notyettested",
+  "actual_change": {
+    "newwindows": 21,
+    "allwindows": 46,
+    "allsourcegroups": 14,
+    "ordinarymotionfamilies_before": 4,
+    "ordinarymotionfamilies_after": 6,
+    "standingcontexts_before": 5,
+    "standingcontexts_after": 12,
+    "nativeSpanishwindows": 14,
+    "newSpanishnarratedgroups": 3,
+    "newordinaryactionablecuefamily": "DavidSebas;totalEmilyplusDavidSebas=2"
+  },
+  "fixed_future_metrics": [
+    "standing/restfalsemotion",
+    "unsolicitedcueonstanding/transition/hold/viewloss",
+    "source-supportedconditionalcueprecision",
+    "unsupportedcorrections",
+    "pressureabstention",
+    "variation/phaseandlanguageapplicability"
+  ],
+  "product_metrics_this_step": "notmeasured;nooptimizerupdates",
+  "regressions_limits": [
+    "automaticcaptionworderrors",
+    "Inmaknee/toeandspineclaimsnotuniversalcorrectivecriteria",
+    "Kinemuscleactivationnotvisuallyvalidated;heavilygarbledfullcaptions",
+    "OVRassessmentratherthanformlesson;noformcueinvented",
+    "sourcegroupsnotverifiedindependentpeople",
+    "cuefocusstilllimited;notvalidatednecessarycorrectionorinjuryrisk"
+  ],
+  "request_cost": {
+    "captionrequests": 5,
+    "multilingualmodeldownloads": 0,
+    "Qwenextractionrequests": 3,
+    "Qwentranslationrequests": 3,
+    "known_tokens": 8814,
+    "KineHTTPfailedrequestusage": "unknown,noinventedtotal",
+    "translation_status": "QwenInmacomplete;David17/18badcoverageandKineHTTPfailure;assistantliteraltranslationsclearlymarkedforboth",
+    "paidcompute": 0,
+    "optimizersteps": 0
+  },
+  "promotion": "datasetreadyforboundedcontext/abstentionandgeneralteachingtrainingevaluation;nocheckpointpromoted",
+  "split": "Schoolvalidation/Lancefinaltestunchanged,noASRteacherorlabelsonthem;usedMarine/BOSTnotfresh",
+  "highest_impact_next_step": "fixedlanguage/contextbalancedtrainingfromcleanbase;once-onlysourcefamilyvalidationforactivitygatingandgroundedgeneralcue;donotclaimfinejointcorrectionbeforeobservableevidence"
+}

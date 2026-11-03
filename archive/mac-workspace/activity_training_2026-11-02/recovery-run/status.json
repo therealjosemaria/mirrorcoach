@@ -1,0 +1,50 @@
+{
+  "status": "running",
+  "events": [
+    {
+      "event": "started",
+      "elapsed": 0.012314167339354753
+    },
+    {
+      "event": "training_prepared",
+      "elapsed": 15.109637792222202
+    }
+  ],
+  "memory_before": 72,
+  "swap_before": "vm.swapusage: total = 6144.00M  used = 5263.06M  free = 880.94M  (encrypted)",
+  "plan": {
+    "dataset_sha256": "2d218d061388722f7ab24b0630b2e4f72e04a4cf27fab268814002c05560cc53",
+    "train_windows": 38,
+    "train_families": 11,
+    "development_windows": 8,
+    "development_families": 3,
+    "validation_windows": 10,
+    "validation_families": 1,
+    "epochs": 2,
+    "updates": 152,
+    "tasks": [
+      "coach",
+      "pressure"
+    ],
+    "evaluation_languages": [
+      "en",
+      "es"
+    ],
+    "rank": 8,
+    "lr": 0.0001,
+    "base_initialization": "clean;prior smoke/teacher pilots regressed on standing;no resumption",
+    "seed": 20261102,
+    "final_test": "LanceGoyke sealed;no access",
+    "max_runtime_seconds": 1800,
+    "validation_policy": "once per model;no tuning or selection on validation",
+    "source_licenses": "original dataset provenance retained;no Nunzi input",
+    "training_languages": {
+      "en": 24,
+      "es": 14
+    }
+  },
+  "event": "training_prepared",
+  "examples": 76,
+  "windows": 38,
+  "trainable_parameters": 229376
+}

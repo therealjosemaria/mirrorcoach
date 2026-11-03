@@ -1,0 +1,143 @@
+{
+  "reports": [
+    {
+      "source_id": "m0GcZ24pK6k",
+      "status": "no_reliable_spoken_instruction;no_request",
+      "text": "music"
+    },
+    {
+      "source_id": "rMvwVtlqjTE",
+      "status": "no_reliable_spoken_instruction;no_request",
+      "text": "you you you"
+    },
+    {
+      "source_id": "iiKn5FiVUjI",
+      "status": "no_reliable_spoken_instruction;no_request",
+      "text": "thanks for watching!"
+    },
+    {
+      "source_id": "YaXPRqUwItQ",
+      "status": "source_span_validated_proposals_notvisualacceptance",
+      "records": 2,
+      "abstentions": 1,
+      "latency_seconds": 4.887547249905765,
+      "cache_hit": false,
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "usage": {
+        "prompt_tokens": 611,
+        "total_tokens": 1032,
+        "completion_tokens": 421,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "source_id": "NGttLyYktTw",
+      "status": "rejected_or_failed_no_reprompt",
+      "error_type": "ValueError",
+      "reason": "Support is not a faithful short source span"
+    },
+    {
+      "source_id": "4KmY44Xsg2w",
+      "status": "source_span_validated_proposals_notvisualacceptance",
+      "records": 3,
+      "abstentions": 0,
+      "latency_seconds": 6.2306284587830305,
+      "cache_hit": false,
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "usage": {
+        "prompt_tokens": 688,
+        "total_tokens": 1256,
+        "completion_tokens": 568,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "source_id": "RClKKQqsvXA",
+      "status": "source_span_validated_proposals_notvisualacceptance",
+      "records": 3,
+      "abstentions": 0,
+      "latency_seconds": 6.37811908358708,
+      "cache_hit": false,
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "usage": {
+        "prompt_tokens": 721,
+        "total_tokens": 1309,
+        "completion_tokens": 588,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "source_id": "BADXwVRkyO8",
+      "status": "rejected_or_failed_no_reprompt",
+      "error_type": "ValueError",
+      "reason": "Support is not a faithful short source span"
+    },
+    {
+      "source_id": "3gqTBy0KlxM",
+      "status": "rejected_or_failed_no_reprompt",
+      "error_type": "ValueError",
+      "reason": "Support is not a faithful short source span"
+    },
+    {
+      "source_id": "MdUaeVJGyR0",
+      "status": "rejected_or_failed_no_reprompt",
+      "error_type": "ValueError",
+      "reason": "Support is not a faithful short source span"
+    },
+    {
+      "source_id": "TJ3Vdv0Acaw",
+      "status": "rejected_or_failed_no_reprompt",
+      "error_type": "ValueError",
+      "reason": "Unknown or repeated support"
+    },
+    {
+      "source_id": "zhGVm7IBPuY",
+      "status": "source_span_validated_proposals_notvisualacceptance",
+      "records": 2,
+      "abstentions": 0,
+      "latency_seconds": 4.516029458027333,
+      "cache_hit": false,
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "usage": {
+        "prompt_tokens": 532,
+        "total_tokens": 942,
+        "completion_tokens": 410,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "source_id": "B1-PSPaVhFs",
+      "status": "rejected_or_failed_no_reprompt",
+      "error_type": "ValueError",
+      "reason": "Unknown or repeated support"
+    },
+    {
+      "source_id": "K8ovxSsUON0",
+      "status": "rejected_or_failed_no_reprompt",
+      "error_type": "ValueError",
+      "reason": "Support is not a faithful short source span"
+    },
+    {
+      "source_id": "kLmOTbcqi1w",
+      "status": "rejected_or_failed_no_reprompt",
+      "error_type": "ValueError",
+      "reason": "Unknown or repeated support"
+    }
+  ],
+  "wall_seconds": 74.65564758423716,
+  "prepared_sources": 15,
+  "requests_planned": 12,
+  "prompt_version": "transcript-led-ranges-v1"
+}

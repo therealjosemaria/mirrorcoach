@@ -1,0 +1,78 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "3gqTBy0KlxM",
+      "source_family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+      "split": "development",
+      "rights_status": "license_unknown_user_authorized_private_project_preparation_not_cleared",
+      "declared_context": "How to Do an Air Squat by Wodstar;source assertions conditional;visualstateunknown;privatepreparationnotmodeladmission",
+      "segments": [
+        {
+          "id": "3gqTBy0KlxM-p0-2",
+          "start": 3.66,
+          "end": 15.22,
+          "text": "Send the hips back and down, descending to the bottom of your squat, with the crease of the hips below the knee. Keep the knees tracking out over the toes.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "3gqTBy0KlxM-p4-5",
+          "start": 21.4,
+          "end": 31.4,
+          "text": "Keep the arch in the lower back by lifting the chest for a good lumbar curve. The rep is completed when the knees and hips are fully locked out and open.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "transcript-led-ranges-v1",
+    "prompt_sha256": "f251186906685a9c59792bd29de419c6edc861974e8df64c9ad3da143fa52582",
+    "max_output_tokens": 1400
+  },
+  "response": {
+    "id": "chatcmpl-80854ba0bd12effc",
+    "object": "chat.completion",
+    "created": 1793606538,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"records\": [\n    {\n      \"segment_id\": \"3gqTBy0KlxM-p0-2\",\n      \"support\": \"Send the hips back and down, descending to the bottom of your squat, with the crease of the hips below the knee. Keep the knees tracking out over the toes.\",\n      \"instruction_paraphrase\": \"Move hips back and down to bottom position with hip crease below knee; keep knees tracking over toes.\",\n      \"exercise\": \"Air Squat\",\n      \"variant\": \"Standard\",\n      \"phase\": \"Descent/Bottom\",\n      \"applicability\": \"General air squat execution\",\n      \"uncertainty\": \"ASR unverified; visual state unknown\",\n      \"relevance_score\": 3,\n      \"relevance_reason\": \"Explicitly states hip and knee positioning cues for the squat descent.\",\n      \"candidate_segment_ids\": [\n        \"3gqTBy0KlxM-p0-2\"\n      ]\n    },\n    {\n      \"segment_id\": \"3gqTBy0KlxM-p4-5\",\n      \"support\": \"Keep the arch in the lower back by lifting the chest for a good lumbar curve. The rep is completed when the knees and hips are fully locked out and open.\",\n      \"instruction_paraphrase\": \"Lift chest to maintain lumbar arch; complete rep with full knee and hip lockout.\",\n      \"exercise\": \"Air Squat\",\n      \"variant\": \"Standard\",\n      \"phase\": \"Ascent/Completion\",\n      \"applicability\": \"General air squat execution\",\n      \"uncertainty\": \"ASR unverified; visual state unknown\",\n      \"relevance_score\": 3,\n      \"relevance_reason\": \"Explicitly states chest lift for lumbar curve and lockout criteria for rep completion.\",\n      \"candidate_segment_ids\": [\n        \"3gqTBy0KlxM-p4-5\"\n      ]\n    }\n  ],\n  \"abstentions\": []\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 555,
+      "total_tokens": 1005,
+      "completion_tokens": 450,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "error_type": "ValueError",
+  "validation_reason": "Support is not a faithful short source span",
+  "latency_seconds": 4.943982624914497,
+  "status": "rejected_output_not_training_admitted"
+}

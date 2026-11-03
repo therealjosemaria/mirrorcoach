@@ -1,0 +1,14 @@
+{
+  "action": "rsync completed training experiment then SHA256 verify",
+  "source": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02",
+  "destination": "jmos0905@100.64.230.61:/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/activity-training-2026-11-02/",
+  "files": 141,
+  "bytes": 25244103,
+  "payload": "experimental adapters and optimizer states,frozen aligned source-derived dataset/provenance,small8-frame input caches,base/candidate outputs,scoring and semantic audit,scripts/logs;no credentials or baseweights",
+  "status": "denied by automatic approval review;not executed;local results complete",
+  "reason": "reviewer requires trusted end-user authorization specifying payload and destination",
+  "needed": "specific approval to copy this private project payload to existing user Pi destination",
+  "retry_outcome": "specificparentforwardedbroadPi-migrationauthorizationreviewed;secondtransferattemptrejectedbeforeexecution",
+  "retry_reason": "broad move-work request did not specifically authorize this source-derived payload and exact destination under review egresspolicy",
+  "further_retry": "requiresnew specificpayload/destinationauthorization;do notbypass"
+}

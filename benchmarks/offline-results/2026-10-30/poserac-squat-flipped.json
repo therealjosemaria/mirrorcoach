@@ -1,0 +1,40 @@
+{
+  "source_revision": "469590b611bde3595eaf163b517263da634e2096",
+  "checkpoint_sha256": "21afc8334333e5f5751f0e5d765376a778415285c0ac3078d8358ccb83b2b34a",
+  "checkpoint_bytes": 10772679,
+  "parameters": 2686682,
+  "video": "benchmarks/private/offline/videos/12minuteathlete-air-squat.mp4",
+  "video_sha256": "57aaca165e94c4a8c328670a7b2104ee65d4b89c4abf40690b5dc48253470644",
+  "exercise_selected_in_advance": "squat",
+  "used_ground_truth_count": false,
+  "horizontal_flip": true,
+  "sample_fps": 16,
+  "pose_frames": 640,
+  "pose_detection_fraction": 1.0,
+  "pose_elapsed_seconds": 12.221486499998719,
+  "pose_ms_median": 17.88147841580212,
+  "pose_ms_p95": 18.408964318223298,
+  "whole_clip_inference_seconds": 0.02679887507110834,
+  "single_frame_inference_seconds": 0.6929068751633167,
+  "past_prediction_change_when_future_appended": 0.4433809220790863,
+  "whole_clip": {
+    "count": 3,
+    "event_seconds": [
+      6.5065,
+      29.1291,
+      37.504133333333336
+    ],
+    "saliency_min": 0.0011248806258663535,
+    "saliency_max": 0.9879066944122314
+  },
+  "single_frame": {
+    "count": 2,
+    "event_seconds": [
+      28.628600000000002,
+      37.8378
+    ],
+    "saliency_min": 0.0003912047832272947,
+    "saliency_max": 0.9682549238204956
+  },
+  "limits": "Explicit exercise channel; unreviewed counts; full-clip attention is not causal; no form assessment or Pi timing."
+}

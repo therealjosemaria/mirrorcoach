@@ -1,0 +1,18 @@
+{
+  "training_sources": [
+    {
+      "id": "marine-bodyweight",
+      "features": "benchmarks/private/offline/dc006/marine-bodyweight/world-features.json",
+      "components": "benchmarks/private/offline/dc019/marine-components.json",
+      "world_report": "benchmarks/private/offline/dc006/marine-bodyweight/world-report.json",
+      "review": "benchmarks/offline-results/DC-003/marine-bodyweight-jose-review.json"
+    },
+    {
+      "id": "mmfit-w16",
+      "features": "benchmarks/private/offline/dc010/mmfit-w16-world/world-features.json",
+      "components": "benchmarks/private/offline/dc019/mmfit16-components.json",
+      "world_report": "benchmarks/private/offline/dc010/mmfit-w16-world/world-report.json",
+      "review": "benchmarks/reviews/mmfit-w16-jose-review.json"
+    }
+  ]
+}

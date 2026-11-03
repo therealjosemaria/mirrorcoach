@@ -1,0 +1,210 @@
+{
+  "unit_id": "back-fittr-standing",
+  "source_id": "Ul2idJKmpAc",
+  "family": "UCANHPTFjTMoL45WjQ2qaokg",
+  "publisher": "FITTR",
+  "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "trunk_back"
+  ],
+  "target": {
+    "activity": "standing_setup",
+    "phase": "standing_setup",
+    "cue": "Maintain a neutral spine."
+  },
+  "supports": [
+    {
+      "segment_id": 4,
+      "source_context_segment_ids": [
+        "4"
+      ],
+      "source_quote": "keeping a neutral spine",
+      "English_support": "keeping a neutral spine",
+      "raw_teacher_cue": "Maintain a neutral spine.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    22.0,
+    24.0
+  ],
+  "speech_act": "setup_instruction",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/Ul2idJKmpAc.response.json",
+  "raw_teacher_sha256": "5d150d249f9a718956168ab5c0ce4706b04fb9cee5ff2433172a2eecb6ae7617",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/Ul2idJKmpAc/raw-asr.json",
+  "raw_transcript_sha256": "70e7c5d479a757930e3f3d9fe0087fd0edac55bdfbcb4ab474f220125481e75e",
+  "original_instruction_windows": [
+    {
+      "id": 4,
+      "start": 20.0,
+      "end": 24.0,
+      "text": " Raise your arms in front of your chest, keeping a neutral spine."
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Back-only visible window selected independently of narration timing; original spoken instruction retained separately; excludes loads, cuts or answer captions where appropriate",
+  "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+  "training_input": {
+    "task": "For single woman in pink top and leggings, describe the visible activity and phase, then give one back or trunk posture cue in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-standing/frames/frame-01.jpg",
+        "sha256": "2995d82b31ebe4fb7d74957701d598d6e194c4578f255cbbc15e1b26f062b53b",
+        "section_pts_seconds": 1.5,
+        "source_pts_seconds": 22.0
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-standing/frames/frame-02.jpg",
+        "sha256": "5b4069434fb3590f45a16252a7173c92c19a0663fd36ef40108d23be160fe594",
+        "section_pts_seconds": 1.792,
+        "source_pts_seconds": 22.292
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-standing/frames/frame-03.jpg",
+        "sha256": "0ea36f973fea165d337c23a2c2fc16f14959c4e809ccfffd9dfe555ae02916bb",
+        "section_pts_seconds": 2.042,
+        "source_pts_seconds": 22.542
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-standing/frames/frame-04.jpg",
+        "sha256": "0d02a8fb04de72265a8c4ddf2c332b3f353f6924d88eef7413364f48f3779173",
+        "section_pts_seconds": 2.333,
+        "source_pts_seconds": 22.833
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-standing/frames/frame-05.jpg",
+        "sha256": "a11f8536d4898f9c455a6f97ccbd08cf4bb3458ccffe85ce38612c6320f7421b",
+        "section_pts_seconds": 2.625,
+        "source_pts_seconds": 23.125
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-standing/frames/frame-06.jpg",
+        "sha256": "040d6cc34fccf8569f26c35515a59b94d6ff6fed9421aecbe9346a5d2ddd69a7",
+        "section_pts_seconds": 2.917,
+        "source_pts_seconds": 23.417
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-standing/frames/frame-07.jpg",
+        "sha256": "2df729655242609e25dbc686dac2fcfa778d08472bce2b76f030570673a6b2b6",
+        "section_pts_seconds": 3.167,
+        "source_pts_seconds": 23.667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-standing/frames/frame-08.jpg",
+        "sha256": "3c4ca5a5a35262eee71a3d5e2752432bbab4624d650ff8272d5ef56cac7f1355",
+        "section_pts_seconds": 3.458,
+        "source_pts_seconds": 23.958
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+      "start_us": 20500000,
+      "end_us": 25500000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop": {
+        "x": 0,
+        "y": 0,
+        "width": 854,
+        "height": 400
+      }
+    },
+    "source_id": "Ul2idJKmpAc",
+    "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+    "source_url": "https://www.youtube.com/watch?v=Ul2idJKmpAc",
+    "source_family": "UCANHPTFjTMoL45WjQ2qaokg",
+    "source_start": 20.5,
+    "source_end": 25.5,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/Ul2idJKmpAc/cache/1c2e6c6ba45f9ae33b54b6ef24e16b0400650803965d5594cff7f898690fede1.mkv",
+    "section_sha256": "da185b6537ff0280f4d95c80d6d984c1a9255d854354e49acd6f9e9cf50beb04",
+    "bytes": 958705,
+    "duration_seconds": 4.999979591836734,
+    "container_duration_seconds": 5.0,
+    "decoded_audio_end_seconds": 4.999979591836734,
+    "decoded_video_end_seconds": 4.9996670000000005,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 120,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 20.5,
+      "max_frame_mapping_error_seconds": 0.00033300000000124896,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 20.5,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.4564397037029266,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": {
+      "x": 0,
+      "y": 0,
+      "width": 854,
+      "height": 400
+    },
+    "cache_hit": false,
+    "selection_ids": [
+      "back-fittr-standing"
+    ],
+    "transcript_links": [
+      {
+        "id": 4,
+        "source_start": 20.0,
+        "source_end": 24.0,
+        "included_source_start": 20.5,
+        "included_source_end": 24.0,
+        "text": " Raise your arms in front of your chest, keeping a neutral spine.",
+        "section_audio_start": 0,
+        "section_audio_end": 3.5,
+        "section_video_start": 0,
+        "section_video_end": 3.5,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 5,
+        "source_start": 24.0,
+        "source_end": 26.0,
+        "included_source_start": 24.0,
+        "included_source_end": 25.5,
+        "text": " This is your starting position.",
+        "section_audio_start": 3.5,
+        "section_audio_end": 4.999979591836734,
+        "section_video_start": 3.5,
+        "section_video_end": 4.999979591836734,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "back-fittr-standing",
+      "start": 22.0,
+      "end": 24.0,
+      "text": "Raise your arms in front of your chest, keeping a neutral spine.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ],
+  "intended_person": "single woman in pink top and leggings",
+  "variant": "ordinary_unloaded_bodyweight_squat",
+  "posture_correctness_label": "Not asserted: source-prescribed qualitative instruction, not a universal spinal angle, diagnosis or detected defect.",
+  "visual_alignment_evidence": "All8actualmodel frames show standing setup, with visible torso/back in oblique and front views. Crop x0,y0,width854,height400 removes bottom answer captions; lower legs partly outside model crop. Neutral-spine cue is prescribed setup instruction, not a measured 3D posture label.",
+  "support_load": "unsupported_unloaded_bodyweight",
+  "applicability": "Conditional instruction for this source demonstration; not a universal stance/range rule or assessment of a current defect.",
+  "framing": "Target body region visible; 2D views do not establish hidden pressure, muscle activation or clinical/3D spinal correctness.",
+  "source_language_evidence": "Source-bound machine transcript with native quote; language metadata and semantic quality reviewed for these selected instructions.",
+  "model_input_language": "English task and actual image frames only; native source quotes remain sidecar evidence.",
+  "selected_frames_reviewed": 8
+}

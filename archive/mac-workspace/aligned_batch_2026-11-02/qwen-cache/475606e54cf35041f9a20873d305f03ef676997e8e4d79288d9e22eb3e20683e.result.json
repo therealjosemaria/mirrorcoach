@@ -1,0 +1,78 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "zawXRtyOTuA",
+      "source_family": "UC70MtD0pYH8CznQZ8HUWsoQ",
+      "split": "development",
+      "rights_status": "Creative Commons Attribution license (reuse allowed)",
+      "declared_context": "paused bodyweight demonstration; spokenpause isdrillintent notuniversalrequirement",
+      "source_url": "https://www.youtube.com/watch?v=zawXRtyOTuA",
+      "segments": [
+        {
+          "id": "zawXRtyOTuA-s1-1",
+          "start": 4.88,
+          "end": 7.3,
+          "text": "Lower your body as far as you can by pushing your hips back.",
+          "asr_uncertainty": "raw Whisper small.en,not listened; worderrorspossible; sourceintentnotvisiblefault"
+        },
+        {
+          "id": "zawXRtyOTuA-s2-2",
+          "start": 7.92,
+          "end": 10.22,
+          "text": "Pause, then return to the starting position.",
+          "asr_uncertainty": "raw Whisper small.en,not listened; worderrorspossible; sourceintentnotvisiblefault"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "source-cues-v1",
+    "prompt_sha256": "4696758ff24c9632d40a6001b8469aa97fea8e69d796175d5bd242ec26d915f6",
+    "max_output_tokens": 1600
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "zawXRtyOTuA-s1-1",
+        "support": "Lower your body as far as you can by pushing your hips back.",
+        "instruction_paraphrase": "Descend by pushing hips back to maximum range.",
+        "exercise": "squat",
+        "variant": "bodyweight",
+        "phase": "eccentric",
+        "applicability": "paused bodyweight demonstration",
+        "uncertainty": "ASR word errors possible; source intent not visible",
+        "start": 4.88,
+        "end": 7.3,
+        "asr_uncertainty": "raw Whisper small.en,not listened; worderrorspossible; sourceintentnotvisiblefault"
+      },
+      {
+        "segment_id": "zawXRtyOTuA-s2-2",
+        "support": "Pause, then return to the starting position.",
+        "instruction_paraphrase": "Hold at bottom, then ascend to start.",
+        "exercise": "squat",
+        "variant": "bodyweight",
+        "phase": "isometric/concentric",
+        "applicability": "paused bodyweight demonstration",
+        "uncertainty": "ASR word errors possible; source intent not visible",
+        "start": 7.92,
+        "end": 10.22,
+        "asr_uncertainty": "raw Whisper small.en,not listened; worderrorspossible; sourceintentnotvisiblefault"
+      }
+    ],
+    "abstentions": []
+  },
+  "response_model": "Qwen/Qwen3.8-27B-FP8",
+  "response_id": "chatcmpl-b81dbe7436d12728",
+  "usage": {
+    "prompt_tokens": 412,
+    "total_tokens": 672,
+    "completion_tokens": 260,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_seconds": 3.0385510828346014,
+  "cache_hit": false,
+  "validation": "schema, exact support, timestamps and coverage only; semantic appropriateness not independently verified"
+}

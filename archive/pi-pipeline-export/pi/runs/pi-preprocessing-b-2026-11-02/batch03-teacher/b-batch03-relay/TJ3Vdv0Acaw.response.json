@@ -1,0 +1,48 @@
+{
+  "source_id": "TJ3Vdv0Acaw",
+  "request_cache_key": "dbd43919adaf66186cd22feb90c5cd90205f5e1e77049323cfc53768af1c3158",
+  "raw_response": {
+    "id": "chatcmpl-9bcc2036f9fdf043",
+    "object": "chat.completion",
+    "created": 1793639814,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"TJ3Vdv0Acaw\",\n  \"records\": [\n    {\n      \"segment_id\": 4,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"setting up with his feet just about shoulder width\",\n      \"support_english\": \"setting up with his feet just about shoulder width\",\n      \"cue_en\": \"Set feet shoulder-width apart\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 5,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"He's going to have his toes slightly turned out\",\n      \"support_english\": \"He's going to have his toes slightly turned out\",\n      \"cue_en\": \"Turn toes slightly out\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 5,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"send his butt back as he drives down to the bottom\",\n      \"support_english\": \"send his butt back as he drives down to the bottom\",\n      \"cue_en\": \"Send hips back as you descend\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 6,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"you'll see his chest is nice and flat\",\n      \"support_english\": \"you'll see his chest is nice and flat\",\n      \"cue_en\": \"Keep chest flat\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 11,\n      \"category\": \"knees\",\n      \"original_support\": \"knees are going in, this is a very bad position to be in, avoid this\",\n      \"support_english\": \"knees are going in, this is a very bad position to be in, avoid this\",\n      \"cue_en\": \"Avoid knees caving in\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"correction\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"low\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 7,\n      \"reason\": \"Depth cue (hip below knee) is a range of motion instruction, not explicitly a geometric alignment of stance, knees, or trunk/back in the same category sense, and often debated; however, the prompt asks for geometric instructions. 'Hip below knee' is a depth metric. Let's look for better geometric cues. Actually, 'chest flat' is trunk. 'Feet shoulder width' is stance. 'Toes out' is stance. 'Knees in' is knees. 'Butt back' is trunk/hip. Segment 7 is depth. Segment 12/14 involves weight distribution/pressure which is excluded. Segment 14 'driving the hips back' is similar to seg 5. Segment 14 'shift the weight back' is weight distribution. So seg 7 is rejected as depth/range, not pure geometry of alignment parts like stance/knees/trunk posture.\"\n    },\n    {\n      \"segment_id\": 12,\n      \"reason\": \"Mentions 'distance underneath the heels' and 'shift way too far forward', which relates to weight distribution and foot pressure, explicitly excluded.\"\n    },\n    {\n      \"segment_id\": 14,\n      \"reason\": \"Mentions 'shift the weight back, keep the weight in the heels', which is weight distribution/pressure, explicitly excluded. 'Driving the hips back' is redundant with segment 5.\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 1262,
+      "total_tokens": 2209,
+      "completion_tokens": 947,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 10.139364457689226,
+  "status": "raw_pending_Pi_validation"
+}

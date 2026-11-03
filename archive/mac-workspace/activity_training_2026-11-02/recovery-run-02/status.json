@@ -1,0 +1,120 @@
+{
+  "status": "succeeded",
+  "events": [
+    {
+      "event": "started",
+      "elapsed": 0.012092082761228085
+    },
+    {
+      "event": "training_prepared",
+      "elapsed": 14.783212915994227
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 41.10403687506914
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 67.49176729097962
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 93.40322558302432
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 120.22461341600865
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 146.73737733298913
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 172.44819079106674
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 199.28639412485063
+    },
+    {
+      "event": "evaluation_progress",
+      "elapsed": 239.29525724984705
+    },
+    {
+      "event": "evaluation_progress",
+      "elapsed": 259.2537486660294
+    },
+    {
+      "event": "evaluation_complete",
+      "elapsed": 259.25402362504974
+    },
+    {
+      "event": "evaluation_progress",
+      "elapsed": 279.1483485829085
+    },
+    {
+      "event": "evaluation_progress",
+      "elapsed": 299.5597647498362
+    },
+    {
+      "event": "evaluation_complete",
+      "elapsed": 309.5857500410639
+    },
+    {
+      "event": "completed",
+      "elapsed": 311.84828595770523
+    }
+  ],
+  "memory_before": 61,
+  "swap_before": "vm.swapusage: total = 6144.00M  used = 5239.06M  free = 904.94M  (encrypted)",
+  "plan": {
+    "dataset_sha256": "2d218d061388722f7ab24b0630b2e4f72e04a4cf27fab268814002c05560cc53",
+    "train_windows": 38,
+    "train_families": 11,
+    "development_windows": 8,
+    "development_families": 3,
+    "validation_windows": 10,
+    "validation_families": 1,
+    "epochs": 2,
+    "updates": 152,
+    "tasks": [
+      "coach",
+      "pressure"
+    ],
+    "evaluation_languages": [
+      "en",
+      "es"
+    ],
+    "rank": 8,
+    "lr": 0.0001,
+    "base_initialization": "clean;prior smoke/teacher pilots regressed on standing;no resumption",
+    "seed": 20261102,
+    "final_test": "LanceGoyke sealed;no access",
+    "max_runtime_seconds": 1800,
+    "validation_policy": "once per model;no tuning or selection on validation",
+    "source_licenses": "original dataset provenance retained;no Nunzi input",
+    "training_languages": {
+      "en": 24,
+      "es": 14
+    }
+  },
+  "event": "completed",
+  "examples": 76,
+  "windows": 38,
+  "trainable_parameters": 229376,
+  "updates": 152,
+  "last_loss": 0.026920046657323837,
+  "model": "candidate",
+  "split": "validation",
+  "responses": 40,
+  "adapter_reload_exact": true,
+  "base_unchanged": true,
+  "mean_warm_step_seconds": 1.3040128454814355,
+  "training_seconds": 198.40456890594214,
+  "peak_mlx_bytes": 4984180929,
+  "total_seconds": 311.8363169999793,
+  "swap_after": "vm.swapusage: total = 6144.00M  used = 5308.88M  free = 835.12M  (encrypted)",
+  "active_process": false,
+  "checkpoint": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152"
+}

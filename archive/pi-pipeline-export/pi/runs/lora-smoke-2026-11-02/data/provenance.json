@@ -1,0 +1,33 @@
+{
+  "purpose": "training_mechanics_only_positive_observable_descriptions_not_form_correction",
+  "license": "CC-BY-4.0",
+  "source_record": "https://zenodo.org/records/7672767",
+  "attribution": "David Stromback,Sangxia Huang,Valentin Radu",
+  "examples": [
+    {
+      "id": "w02",
+      "original_interval_seconds": [
+        83,
+        85
+      ],
+      "target": "The person lowers into a squat with both knees bending."
+    },
+    {
+      "id": "w19",
+      "original_interval_seconds": [
+        33,
+        35
+      ],
+      "target": "The person bends at the hips and knees in a squat."
+    }
+  ],
+  "transform": "First2s of existing12s excerpt,4frames at2fps,maxwidth224,preserveaspect,audioremoved;not a timing target",
+  "targets": "Assistant observable description proposals,not trainer quotes or clinical labels;source activity metadata and prior positive visual review",
+  "fine_tuning_rights": "licensed source,attribution retained;no Nunzi media",
+  "files_sha256": {
+    "w19-4frames.mp4": "a81f3a123569acd910c95575c058ab36ece61cc3f6579332e5217fa7d3e19ae6",
+    "w19.mp4": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+    "w02-4frames.mp4": "78c68353e1400f1d88776b0467b0c8a8c37a808d6971d3d5372f280832675fb9",
+    "w02.mp4": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526"
+  }
+}

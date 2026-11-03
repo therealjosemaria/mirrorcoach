@@ -1,0 +1,79 @@
+{
+  "status": "algorithm_proposals_not_reviewed_boundaries",
+  "side": "left",
+  "configuration": {
+    "ema_alpha": 0.25,
+    "velocity_degrees_per_second": 5.0,
+    "confirm_frames": 3,
+    "standing_angle_for_phase_only": 150
+  },
+  "segments": [
+    {
+      "phase": "standing",
+      "start": 0.0,
+      "end": 0.5,
+      "confirmed_at": 0.125
+    },
+    {
+      "phase": "descent",
+      "start": 0.5,
+      "end": 3.5,
+      "confirmed_at": 0.625
+    },
+    {
+      "phase": "bottom_hold",
+      "start": 3.5,
+      "end": 4.0,
+      "confirmed_at": 3.625
+    },
+    {
+      "phase": "ascent",
+      "start": 4.0,
+      "end": 6.0,
+      "confirmed_at": 4.125
+    },
+    {
+      "phase": "standing",
+      "start": 6.0,
+      "end": 7.5,
+      "confirmed_at": 6.125
+    },
+    {
+      "phase": "descent",
+      "start": 7.5,
+      "end": 9.875,
+      "confirmed_at": 7.625
+    },
+    {
+      "phase": "bottom_hold",
+      "start": 9.875,
+      "end": 10.8125,
+      "confirmed_at": 10.0
+    },
+    {
+      "phase": "ascent",
+      "start": 10.8125,
+      "end": 12.8125,
+      "confirmed_at": 10.9375
+    },
+    {
+      "phase": "standing",
+      "start": 12.8125,
+      "end": 14.1875,
+      "confirmed_at": 12.9375
+    },
+    {
+      "phase": "descent",
+      "start": 14.1875,
+      "end": 16.8125,
+      "confirmed_at": 14.3125
+    },
+    {
+      "phase": "bottom_hold",
+      "start": 16.8125,
+      "end": 17.0,
+      "confirmed_at": 16.9375
+    }
+  ],
+  "limits": "Angle-velocity phase estimates in source playback time. Projected angles and filtering can bias boundaries; not anatomical thresholds or a universal tempo target."
+}

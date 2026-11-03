@@ -1,0 +1,36 @@
+{
+  "identity": {
+    "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+    "start_us": 11511500,
+    "end_us": 17517500,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+  },
+  "source_id": "3gqTBy0KlxM",
+  "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+  "source_url": "https://www.youtube.com/watch?v=3gqTBy0KlxM",
+  "source_family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+  "source_start": 11.5115,
+  "source_end": 17.5175,
+  "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/wodstar-knee-tracking/cache/ce7af180fd7a84a3d3696671e525cc32397d93af663138bc9a915714a9c938b0.mkv",
+  "section_sha256": "9a8bc52e1de01c95ca57e74bd1741acb0aec3f8dbaca732b8311a8edd2eb4aa9",
+  "bytes": 1061912,
+  "duration_seconds": 6.006,
+  "decode_ok": true,
+  "audio_ok": true,
+  "video_frames": 144,
+  "source_time_mapping": {
+    "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+    "video_offset_seconds": 11.5115,
+    "max_frame_mapping_error_seconds": 0.0005000000000023874,
+    "source_container_start_time_seconds": 0.0,
+    "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+    "audio_offset_seconds": 11.511519274376417,
+    "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+    "audio_encoder": "flac_no_AAC_priming",
+    "container": "matroska",
+    "asr_phase_uncertainty_preserved": true
+  },
+  "encoding_seconds": 1.1930221151560545,
+  "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+  "cache_hit": false
+}

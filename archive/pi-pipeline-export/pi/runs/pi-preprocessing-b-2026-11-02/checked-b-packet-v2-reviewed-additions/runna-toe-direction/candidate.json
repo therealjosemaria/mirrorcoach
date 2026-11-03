@@ -1,0 +1,198 @@
+{
+  "unit_id": "runna-toe-direction",
+  "source_id": "P-yaD24bUE8",
+  "family": "UCIvSfdLy4M2v3EUHcw0_xaw",
+  "publisher": "Runna",
+  "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Angle your toes slightly outward."
+  },
+  "supports": [
+    {
+      "segment_id": 3,
+      "source_context_segment_ids": [
+        "3"
+      ],
+      "source_quote": "our toes angled away from us ever so slightly",
+      "English_support": "our toes angled away from us ever so slightly",
+      "raw_teacher_cue": "Angle toes slightly outward",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    12.16,
+    16.8
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/P-yaD24bUE8.response.json",
+  "raw_teacher_sha256": "044b3c97fdef9a76429e6d1e2af9381494dd08ac17f3b0ba943a4017cdd8022e",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/P-yaD24bUE8/raw-asr.json",
+  "raw_transcript_sha256": "69a846058138c1c110e27430a4b4ba07286186d2abc78b9f2f7ad21e2ab8fe2e",
+  "original_instruction_windows": [
+    {
+      "id": 3,
+      "start": 12.16,
+      "end": 16.8,
+      "text": " part and our toes angled away from us ever so slightly. Steph's going to keep her feet really"
+    }
+  ],
+  "visual_recut": false,
+  "visual_recut_reason": null,
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-01.jpg",
+        "sha256": "251b4e97946a29f5eb66d67c23eeab14dea6e9c6fdd62f04803e0181a150bc77",
+        "section_pts_seconds": 1.48,
+        "source_pts_seconds": 12.16
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-02.jpg",
+        "sha256": "e3746e3974fc4c83364cd4259aec47d74b7205c671a8fe45ebef3157eb4e593d",
+        "section_pts_seconds": 2.12,
+        "source_pts_seconds": 12.8
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-03.jpg",
+        "sha256": "571f6ed37491c7f837357d52f1ef36d2566e85c80b09fbe93b7be190be67bf84",
+        "section_pts_seconds": 2.8,
+        "source_pts_seconds": 13.48
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-04.jpg",
+        "sha256": "5154a8e1786c547974872cf857daf486f977a2a5001e944d8a559db30f37756d",
+        "section_pts_seconds": 3.44,
+        "source_pts_seconds": 14.12
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-05.jpg",
+        "sha256": "19a65016e8e057ad921ef4e86b9f211a67cfd230c3cba1838f1630cd35b0a217",
+        "section_pts_seconds": 4.12,
+        "source_pts_seconds": 14.8
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-06.jpg",
+        "sha256": "a16c97c2da38f79041557da82b566f712fda2727dd7332354cb8fa9058ee7bb9",
+        "section_pts_seconds": 4.76,
+        "source_pts_seconds": 15.44
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-07.jpg",
+        "sha256": "4ec63c9456f2fd19ca2efbb6411c00cf721b2114ef5a57a20ea2b6d87aa4203d",
+        "section_pts_seconds": 5.44,
+        "source_pts_seconds": 16.12
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-toe-direction/frames/frame-08.jpg",
+        "sha256": "ec9a3bf096736bf592c613408f057d91c365f4da688cce6c33e4d2eee28f60c3",
+        "section_pts_seconds": 6.08,
+        "source_pts_seconds": 16.759999999999998
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "start_us": 10680000,
+      "end_us": 18320000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "P-yaD24bUE8",
+    "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+    "source_url": "https://www.youtube.com/watch?v=P-yaD24bUE8",
+    "source_family": "UCIvSfdLy4M2v3EUHcw0_xaw",
+    "source_start": 10.68,
+    "source_end": 18.32,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/P-yaD24bUE8/cache/2ae3b80183b2884de2da5dc19f96591fa7991b072972aa3bfba3d42784619b8c.mkv",
+    "section_sha256": "3031da7aef447e8f9e387189c6ac70761dcb578cd803f13ebcacade115a94a69",
+    "bytes": 884126,
+    "duration_seconds": 7.64,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 191,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 10.68,
+      "max_frame_mapping_error_seconds": 3.552713678800501e-15,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 10.68,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.622273376211524,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "cache_hit": true,
+    "selection_ids": [
+      "runna-toe-direction"
+    ],
+    "transcript_links": [
+      {
+        "id": 2,
+        "source_start": 7.76,
+        "source_end": 12.16,
+        "included_source_start": 10.68,
+        "included_source_end": 12.16,
+        "text": " where your feet naturally land. What we're looking for is those feet just wider than hit with the",
+        "section_audio_start": 0,
+        "section_audio_end": 1.4800000000000004,
+        "section_video_start": 0,
+        "section_video_end": 1.4800000000000004,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 3,
+        "source_start": 12.16,
+        "source_end": 16.8,
+        "included_source_start": 12.16,
+        "included_source_end": 16.8,
+        "text": " part and our toes angled away from us ever so slightly. Steph's going to keep her feet really",
+        "section_audio_start": 1.4800000000000004,
+        "section_audio_end": 6.120000000000001,
+        "section_video_start": 1.4800000000000004,
+        "section_video_end": 6.120000000000001,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 4,
+        "source_start": 16.8,
+        "source_end": 21.6,
+        "included_source_start": 16.8,
+        "included_source_end": 18.32,
+        "text": " nice and flat, spreading out her toes and side her shoes, thinking about putting about 80% of her",
+        "section_audio_start": 6.120000000000001,
+        "section_audio_end": 7.64,
+        "section_video_start": 6.120000000000001,
+        "section_video_end": 7.64,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "runna-toe-direction",
+      "start": 12.16,
+      "end": 16.8,
+      "text": "part and our toes angled away from us ever so slightly. Steph's going to keep her feet really",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

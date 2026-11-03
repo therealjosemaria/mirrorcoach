@@ -1,0 +1,213 @@
+{
+  "unit_id": "foot-fitness4life-held",
+  "source_id": "d6JniqUD92Y",
+  "family": "UCa46M147OvDWTr6ZkCB2PYw",
+  "publisher": "Fitness4Life Physical Therapy",
+  "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "target": {
+    "activity": "squat_hold",
+    "phase": "held_pose",
+    "cue": "Keep your feet about shoulder-width apart."
+  },
+  "supports": [
+    {
+      "segment_id": 8,
+      "source_context_segment_ids": [
+        "8"
+      ],
+      "source_quote": "feet around shoulder width apart",
+      "English_support": "feet around shoulder width apart",
+      "raw_teacher_cue": "Position feet shoulder-width apart.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    67.4,
+    70.2
+  ],
+  "speech_act": "hold_maintenance",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/d6JniqUD92Y.response.json",
+  "raw_teacher_sha256": "cd53224a1f5353556a5a3f8b72c7ebf2e8fcc2190ac20bc0e8e9caa241eacf3f",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/d6JniqUD92Y/raw-asr.json",
+  "raw_transcript_sha256": "b75cb8dad16fb5c01c607c72418c9e02fddaf3024888dd454de2f21a54e635a1",
+  "original_instruction_windows": [
+    {
+      "id": 8,
+      "start": 38.0,
+      "end": 42.0,
+      "text": " you're going to start with approximately your feet around shoulder width apart,"
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Check full-foot visibility in shorter source interval; uncropped recut preserves full original field of view",
+  "readiness": "checked_foot_only_unit_ready_for_training_owner_schema_mapping",
+  "training_input": {
+    "task": "For demonstrator in black polo and black trousers in center foreground, describe the visible activity and phase, then give one foot-positioning cue in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/visual-recut-held/frames/frame-01.jpg",
+        "sha256": "fe8a85e73b8a77c7e0cbfbe80a0f112e25dd4c0e68b151727db18e54f4e2a059",
+        "section_pts_seconds": 0.3,
+        "source_pts_seconds": 67.400367
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/visual-recut-held/frames/frame-02.jpg",
+        "sha256": "882e6992f23c376c03e9a16bb9fa43b3ffbdadc0decc5149c7b660f747ca35dc",
+        "section_pts_seconds": 0.701,
+        "source_pts_seconds": 67.801367
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/visual-recut-held/frames/frame-03.jpg",
+        "sha256": "7c7115abcc045489d5af25ee8c654439577afe297bad1a47558c9c98d42dc880",
+        "section_pts_seconds": 1.101,
+        "source_pts_seconds": 68.201367
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/visual-recut-held/frames/frame-04.jpg",
+        "sha256": "5db6264e069eabfe7415eb541807e14f883eddba07a389b79a34d49e11441df6",
+        "section_pts_seconds": 1.502,
+        "source_pts_seconds": 68.602367
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/visual-recut-held/frames/frame-05.jpg",
+        "sha256": "ae684345751493cc093125564d142013b4d60cd3abbb13512fd16db2c58ddc41",
+        "section_pts_seconds": 1.869,
+        "source_pts_seconds": 68.969367
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/visual-recut-held/frames/frame-06.jpg",
+        "sha256": "4f90ba569605cfbc06e332a338377971752e001e92721085fe077b27f7602e73",
+        "section_pts_seconds": 2.269,
+        "source_pts_seconds": 69.36936700000001
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/visual-recut-held/frames/frame-07.jpg",
+        "sha256": "7207f62ad0dec02e4d8c4fb20ad37457a772cf7ca6bd878401a9d432e9cb47d0",
+        "section_pts_seconds": 2.669,
+        "source_pts_seconds": 69.769367
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/visual-recut-held/frames/frame-08.jpg",
+        "sha256": "4b26dd7049b97ac09965b13617348695d80dd5d8b7b32318568f86f229e4b916",
+        "section_pts_seconds": 3.07,
+        "source_pts_seconds": 70.170367
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "start_us": 67100367,
+      "end_us": 70503767,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "d6JniqUD92Y",
+    "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+    "source_url": "https://www.youtube.com/watch?v=d6JniqUD92Y",
+    "source_family": "Fitness4Life Physical Therapy",
+    "source_start": 67.100367,
+    "source_end": 70.503767,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/foot-only-v2-recut-sections-2026-11-02/foot-fitness4life-cycles/cache/c86131bb3bc3a962899d5290271e268ed08aa5e7f3ea5eb39fde60f6f69919f8.mkv",
+    "section_sha256": "b2c1e80049dd6650885c0fea96678e1f83b6fad69de40289d2585fa34cdd494e",
+    "bytes": 605869,
+    "duration_seconds": 3.4037278911564623,
+    "container_duration_seconds": 3.404,
+    "decoded_audio_end_seconds": 3.4037278911564623,
+    "decoded_video_end_seconds": 3.4033669999999985,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 102,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 67.100367,
+      "max_frame_mapping_error_seconds": 0.0005000000000165983,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 67.10038548752834,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.8796944273635745,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": null,
+    "cache_hit": false,
+    "selection_ids": [
+      "foot-fitness4life-cycles"
+    ],
+    "transcript_links": [
+      {
+        "id": 13,
+        "source_start": 62.0,
+        "source_end": 68.0,
+        "included_source_start": 67.100367,
+        "included_source_end": 68.0,
+        "text": " but your knees come apart, so make sure your knees are tracking over the middle of your foot,",
+        "section_audio_start": 0,
+        "section_audio_end": 0.8996145124716577,
+        "section_video_start": 0,
+        "section_video_end": 0.8996329999999944,
+        "asr_uncertainty": "Original instruction segment times retained separately; source-supported later visual demonstration recut after QA.",
+        "words": []
+      },
+      {
+        "id": 14,
+        "source_start": 68.0,
+        "source_end": 72.0,
+        "included_source_start": 68.0,
+        "included_source_end": 70.503767,
+        "text": " coming down without letting your back round and back up,",
+        "section_audio_start": 0.8996145124716577,
+        "section_audio_end": 3.403381512471654,
+        "section_video_start": 0.8996329999999944,
+        "section_video_end": 3.4033999999999907,
+        "asr_uncertainty": "Original instruction segment times retained separately; source-supported later visual demonstration recut after QA.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": 8,
+      "start": 38.0,
+      "end": 42.0,
+      "text": " you're going to start with approximately your feet around shoulder width apart,"
+    }
+  ],
+  "previous_candidate_visual_window": [
+    65.0,
+    73.5
+  ],
+  "parent_candidate_unit_id": "foot-fitness4life-cycles",
+  "source_alignment_packet_visual_segments": [
+    {
+      "id": "foot-fitness4life-cycles",
+      "start": 65.0,
+      "end": 73.5,
+      "text": "you're going to start with approximately your feet around shoulder width apart,",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ],
+  "instruction_to_visual_alignment": "Original prescribed stance/angle clause is separate from this same-source visible demonstration window; no stance change within the selected window.",
+  "intended_person": "demonstrator in black polo and black trousers in center foreground",
+  "variant": "ordinary_unloaded_bodyweight_squat",
+  "posture_correctness_label": "Not asserted: source-prescribed foot position, not a universal foot-angle criterion, measured pressure or detected defect.",
+  "visual_alignment_evidence": "All8uncroppedrecutframes67.4..70.17s show a held bent pose with both shoes fully visible and shoulder reference retained. Initial broader crop and later standing interval with feet beyond the field of view are excluded. Initial around-shoulder-width stance is visibly retained; no pressure/degree or defect inferred.",
+  "support_load": "unsupported_unloaded_bodyweight",
+  "applicability": "Conditional instruction for this source demonstration; not a universal stance/range rule or assessment of a current defect.",
+  "framing": "Target body region visible; 2D views do not establish hidden pressure, muscle activation or clinical/3D spinal correctness.",
+  "source_language_evidence": "Source-bound machine transcript with native quote; language metadata and semantic quality reviewed for these selected instructions.",
+  "model_input_language": "English task and actual image frames only; native source quotes remain sidecar evidence.",
+  "selected_frames_reviewed": 8
+}

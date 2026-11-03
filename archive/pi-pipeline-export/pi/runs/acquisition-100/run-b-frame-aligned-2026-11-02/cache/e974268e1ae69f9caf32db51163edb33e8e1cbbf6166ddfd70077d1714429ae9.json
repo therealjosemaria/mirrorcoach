@@ -1,0 +1,36 @@
+{
+  "identity": {
+    "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+    "start_us": 12812800,
+    "end_us": 23523500,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+  },
+  "source_id": "_cejdPlc4qw",
+  "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+  "source_url": "https://www.youtube.com/watch?v=_cejdPlc4qw",
+  "source_family": "Paul Sandburg Fitness",
+  "source_start": 12.8128,
+  "source_end": 23.5235,
+  "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/run-b-frame-aligned-2026-11-02/cache/e974268e1ae69f9caf32db51163edb33e8e1cbbf6166ddfd70077d1714429ae9.mkv",
+  "section_sha256": "bd1a657ba3b67c33a6c62f8c0aec04af946c02f88cee5efbb6ed2207bc8eb809",
+  "bytes": 1278803,
+  "duration_seconds": 10.711,
+  "decode_ok": true,
+  "audio_ok": true,
+  "video_frames": 321,
+  "source_time_mapping": {
+    "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+    "video_offset_seconds": 12.8128,
+    "max_frame_mapping_error_seconds": 0.0005000000000023874,
+    "source_container_start_time_seconds": 0.0,
+    "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+    "audio_offset_seconds": 12.81281179138322,
+    "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+    "audio_encoder": "flac_no_AAC_priming",
+    "container": "matroska",
+    "asr_phase_uncertainty_preserved": true
+  },
+  "encoding_seconds": 1.6329419668763876,
+  "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+  "cache_hit": false
+}

@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "WTaypN04omQ",
+      "source_family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+      "split": "training_pool",
+      "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "segments": [
+        {
+          "id": "foot-athletic-front-held",
+          "start": 10.0,
+          "end": 12.1,
+          "text": "thing we want is our toes out a little bit cuz our knees are going to track",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "foot-athletic-front-held",
+        "start": 10.0,
+        "end": 12.1,
+        "support": "our toes out a little bit",
+        "instruction_paraphrase": "Keep your toes slightly turned outward.",
+        "phase": "requires_visual_review"
+      }
+    ]
+  },
+  "local_derivation": {
+    "raw_response_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/WTaypN04omQ.response.json",
+    "raw_response_sha256": "b6409b5b03887884794e5b0b2d408b8b62195f32c95ab9028ba7857ffbd7b326",
+    "kind": "exact native support validated; multiple clauses combined or visibly geometric clause narrowed; English targets",
+    "new_teacher_requests": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source_id": "m0GcZ24pK6k",
+  "audio_sha256": "6e54c80b4f77e6ffb05c6add9a8f71f96f1b961fea7e92c94eb62759a3743ffd",
+  "raw_asr": {
+    "text": " Music",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 26.020000000000003,
+        "end": 27.42,
+        "text": " Music",
+        "tokens": [
+          50363,
+          7849,
+          50463
+        ],
+        "temperature": 0,
+        "avg_logprob": -1.3603084087371826,
+        "compression_ratio": 0.38461538461538464,
+        "no_speech_prob": 0.29146796464920044,
+        "words": [
+          {
+            "word": " Music",
+            "start": 26.020000000000003,
+            "end": 27.42,
+            "probability": 0.01226806640625
+          }
+        ]
+      }
+    ],
+    "language": "en"
+  },
+  "seconds": 0.5422939169220626,
+  "expected_language": "en_fromsourcecontext_notindependentlydetected",
+  "language_caveat": "English-only model,source context expects English;not independent language detection. Hindi-caption source excluded. Reject non-English/no-speech hallucinations during alignment.",
+  "review_status": "machine ASR not subjectively listened;not automatic training admission;preserve raw uncertainty"
+}

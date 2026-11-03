@@ -1,0 +1,196 @@
+{
+  "unit_id": "back-plymouth-cycle",
+  "source_id": "K8ovxSsUON0",
+  "family": "UClUvbX0fRNEQh1g3NzryrFg",
+  "publisher": "Plymouth Crossfit Lower Town",
+  "source_sha256": "675d89ea5fb2578a60ea86331d2e1c8a97dfdc16cd82b78c87dce4c43e1607ff",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "trunk_back"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Keep your rib cage down toward your pelvis."
+  },
+  "supports": [
+    {
+      "segment_id": 29,
+      "source_context_segment_ids": [
+        "29",
+        "30"
+      ],
+      "source_quote": "she's going to take this rib cage and tuck it down in my pelvic bone",
+      "English_support": "she's going to take this rib cage and tuck it down in my pelvic bone",
+      "raw_teacher_cue": "Tuck rib cage down toward pelvic bone.",
+      "cross_segment_support_repaired_from_adjacent_original_text": true
+    }
+  ],
+  "visual_window_source_seconds": [
+    105.4,
+    110.4
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/K8ovxSsUON0.response.json",
+  "raw_teacher_sha256": "98fd4a5310e8699ac079bb684816e29c64bcdaa4189f58752adea1b4a79db235",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/K8ovxSsUON0/raw-asr.json",
+  "raw_transcript_sha256": "92da23e15c33be83d38c57110bd9001d31d0a7b2fbc56abc2bafef2ccdc7a5fd",
+  "original_instruction_windows": [
+    {
+      "id": 29,
+      "start": 89.96,
+      "end": 93.08,
+      "text": " So what I want to focus on on this next rep, she's going to take this rib cage and tuck it"
+    },
+    {
+      "id": 30,
+      "start": 93.08,
+      "end": 95.04,
+      "text": " down in my pelvic bone, okay?"
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Back-only visible window selected independently of narration timing; original spoken instruction retained separately; excludes loads, cuts or answer captions where appropriate",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-cycle/frames/frame-01.jpg",
+        "sha256": "379535068d5971ceefc85062ecc2aeddf087f8e3073e9e8a1776b7b174d2cbf6",
+        "section_pts_seconds": 0.501,
+        "source_pts_seconds": 105.43916700000001
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-cycle/frames/frame-02.jpg",
+        "sha256": "db54d6f599e1aaed0c6bac19cbda14b8484cc25b772bff7cc7958db30c2b5ad1",
+        "section_pts_seconds": 1.21,
+        "source_pts_seconds": 106.148167
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-cycle/frames/frame-03.jpg",
+        "sha256": "3a9757c3aa9d8996fbfd1aaaa5f8ef26d39d5a4f633f6548e40428f68ecca90e",
+        "section_pts_seconds": 1.919,
+        "source_pts_seconds": 106.857167
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-cycle/frames/frame-04.jpg",
+        "sha256": "33a4e9dabc236797e3515c7bd052d2782e44f42ca62647471a59514db5bbdde1",
+        "section_pts_seconds": 2.628,
+        "source_pts_seconds": 107.56616700000001
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-cycle/frames/frame-05.jpg",
+        "sha256": "d4454f742f733b3445777993f82f6ba1e4ccc2465363778f7e0d92cf9c341d75",
+        "section_pts_seconds": 3.295,
+        "source_pts_seconds": 108.23316700000001
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-cycle/frames/frame-06.jpg",
+        "sha256": "a3497c1652ad7ec164188c812c087f78cd770cf50e49523cb85a6d5c051fe917",
+        "section_pts_seconds": 4.004,
+        "source_pts_seconds": 108.94216700000001
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-cycle/frames/frame-07.jpg",
+        "sha256": "792224649003f544877933d8b09ff06e1021a8ff534000bee5d3327240c6f785",
+        "section_pts_seconds": 4.713,
+        "source_pts_seconds": 109.651167
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-cycle/frames/frame-08.jpg",
+        "sha256": "510e8a08442c7b4120667f0c2872d4e658e2081b9c21fcd613d7850e7384e313",
+        "section_pts_seconds": 5.422,
+        "source_pts_seconds": 110.360167
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "675d89ea5fb2578a60ea86331d2e1c8a97dfdc16cd82b78c87dce4c43e1607ff",
+      "start_us": 104938167,
+      "end_us": 110902458,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "K8ovxSsUON0",
+    "source_sha256": "675d89ea5fb2578a60ea86331d2e1c8a97dfdc16cd82b78c87dce4c43e1607ff",
+    "source_url": "https://www.youtube.com/watch?v=K8ovxSsUON0",
+    "source_family": "UClUvbX0fRNEQh1g3NzryrFg",
+    "source_start": 104.938167,
+    "source_end": 110.902458,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/K8ovxSsUON0/cache/42d192827356457e1180c9f1837f6fcdcf6056360348611f03c6938cb51b2210.mkv",
+    "section_sha256": "99b5790dbfc5425dda8a358fce0c1bea28590eff0b67775ce2ccf70e02920bf6",
+    "bytes": 1337614,
+    "duration_seconds": 5.964708,
+    "container_duration_seconds": 5.964,
+    "decoded_audio_end_seconds": 5.964367346938776,
+    "decoded_video_end_seconds": 5.964708,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 143,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 104.938167,
+      "max_frame_mapping_error_seconds": 0.0005000000000165983,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 104.93818594104309,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 2.3296893015503883,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": null,
+    "cache_hit": false,
+    "selection_ids": [
+      "back-plymouth-cycle"
+    ],
+    "transcript_links": [
+      {
+        "id": 34,
+        "source_start": 103.08,
+        "source_end": 107.64,
+        "included_source_start": 104.938167,
+        "included_source_end": 107.64,
+        "text": " So as she just sends, she's going to brace that core, knees track out, midline stays tight",
+        "section_audio_start": 0,
+        "section_audio_end": 2.701814058956913,
+        "section_video_start": 0,
+        "section_video_end": 2.7018329999999935,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 35,
+        "source_start": 107.64,
+        "source_end": 110.92,
+        "included_source_start": 107.64,
+        "included_source_end": 110.902458,
+        "text": " and as she squeezes, she comes up with those glutes, nice work.",
+        "section_audio_start": 2.701814058956913,
+        "section_audio_end": 5.964272058956908,
+        "section_video_start": 2.7018329999999935,
+        "section_video_end": 5.964290999999989,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "back-plymouth-cycle",
+      "start": 105.4,
+      "end": 110.4,
+      "text": "So what I want to focus on on this next rep, she's going to take this rib cage and tuck it down in my pelvic bone, okay?",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

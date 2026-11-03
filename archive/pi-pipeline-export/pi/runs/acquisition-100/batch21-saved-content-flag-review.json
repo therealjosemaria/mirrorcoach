@@ -1,0 +1,186 @@
+{
+  "source_report": "batch21-saved-content-dedup.json",
+  "source_report_sha256": "a9d383cd07aaa932d6a7286d689ec773456041c4430040330e9689f8c3bc6c78",
+  "all_flags_reviewed": true,
+  "reviewed_flag_count": 5,
+  "reviewed_candidate_count": 2,
+  "unresolved_motion_flags": 0,
+  "reviews": [
+    {
+      "candidate_source_id": "qHpnfBfNglc",
+      "flag": {
+        "prior_source": "0ChagUAY2NY",
+        "new_start": 206,
+        "prior_start": 235,
+        "mae": 2.8333333333333335
+      },
+      "cached_low_resolution_frame_statistics": [
+        {
+          "side": "candidate",
+          "source_id": "qHpnfBfNglc",
+          "start": 206,
+          "frame_count": 6,
+          "mean_grayscale": 1.0,
+          "mean_pixel_stdev": 3.6107187160054823
+        },
+        {
+          "side": "prior",
+          "source_id": "0ChagUAY2NY",
+          "start": 235,
+          "frame_count": 8,
+          "mean_grayscale": 2.109375,
+          "mean_pixel_stdev": 5.951731697442071
+        }
+      ],
+      "disposition": "shared_near_black_outro_or_credit_frames_not_exercise_footage",
+      "evidence": [
+        "qHpnfBfNglc.outro-review.png",
+        "1kuST7SGrfY.outro-review.png",
+        "wwBLDi9ohfs.outro-review.png"
+      ],
+      "decision": "resolved_non_motion_false_match; retain original flags; exclude outros from preparation",
+      "reason": "Native inspected candidate frames show thank-you credits or near-black branding transitions, not body movement. Actual exercise scenes and demonstrations are visibly distinct and occur outside flagged intervals. Deleted prior recording not redownloaded; its preserved cached pixels are used for the historical comparison only."
+    },
+    {
+      "candidate_source_id": "qHpnfBfNglc",
+      "flag": {
+        "prior_source": "wwBLDi9ohfs",
+        "new_start": 206,
+        "prior_start": 62,
+        "mae": 2.0972222222222223
+      },
+      "cached_low_resolution_frame_statistics": [
+        {
+          "side": "candidate",
+          "source_id": "qHpnfBfNglc",
+          "start": 206,
+          "frame_count": 6,
+          "mean_grayscale": 1.0,
+          "mean_pixel_stdev": 3.6107187160054823
+        },
+        {
+          "side": "prior",
+          "source_id": "wwBLDi9ohfs",
+          "start": 62,
+          "frame_count": 8,
+          "mean_grayscale": 0.9600694444444444,
+          "mean_pixel_stdev": 7.187615530136984
+        }
+      ],
+      "disposition": "shared_near_black_outro_or_credit_frames_not_exercise_footage",
+      "evidence": [
+        "qHpnfBfNglc.outro-review.png",
+        "1kuST7SGrfY.outro-review.png",
+        "wwBLDi9ohfs.outro-review.png"
+      ],
+      "decision": "resolved_non_motion_false_match; retain original flags; exclude outros from preparation",
+      "reason": "Native inspected candidate frames show thank-you credits or near-black branding transitions, not body movement. Actual exercise scenes and demonstrations are visibly distinct and occur outside flagged intervals. Deleted prior recording not redownloaded; its preserved cached pixels are used for the historical comparison only."
+    },
+    {
+      "candidate_source_id": "1kuST7SGrfY",
+      "flag": {
+        "prior_source": "0ChagUAY2NY",
+        "new_start": 15,
+        "prior_start": 235,
+        "mae": 2.0932539682539684
+      },
+      "cached_low_resolution_frame_statistics": [
+        {
+          "side": "candidate",
+          "source_id": "1kuST7SGrfY",
+          "start": 15,
+          "frame_count": 7,
+          "mean_grayscale": 0.09722222222222222,
+          "mean_pixel_stdev": 0.48992241913190177
+        },
+        {
+          "side": "prior",
+          "source_id": "0ChagUAY2NY",
+          "start": 235,
+          "frame_count": 8,
+          "mean_grayscale": 2.109375,
+          "mean_pixel_stdev": 5.951731697442071
+        }
+      ],
+      "disposition": "shared_near_black_outro_or_credit_frames_not_exercise_footage",
+      "evidence": [
+        "qHpnfBfNglc.outro-review.png",
+        "1kuST7SGrfY.outro-review.png",
+        "wwBLDi9ohfs.outro-review.png"
+      ],
+      "decision": "resolved_non_motion_false_match; retain original flags; exclude outros from preparation",
+      "reason": "Native inspected candidate frames show thank-you credits or near-black branding transitions, not body movement. Actual exercise scenes and demonstrations are visibly distinct and occur outside flagged intervals. Deleted prior recording not redownloaded; its preserved cached pixels are used for the historical comparison only."
+    },
+    {
+      "candidate_source_id": "1kuST7SGrfY",
+      "flag": {
+        "prior_source": "wwBLDi9ohfs",
+        "new_start": 15,
+        "prior_start": 62,
+        "mae": 1.1944444444444444
+      },
+      "cached_low_resolution_frame_statistics": [
+        {
+          "side": "candidate",
+          "source_id": "1kuST7SGrfY",
+          "start": 15,
+          "frame_count": 7,
+          "mean_grayscale": 0.09722222222222222,
+          "mean_pixel_stdev": 0.48992241913190177
+        },
+        {
+          "side": "prior",
+          "source_id": "wwBLDi9ohfs",
+          "start": 62,
+          "frame_count": 8,
+          "mean_grayscale": 0.9600694444444444,
+          "mean_pixel_stdev": 7.187615530136984
+        }
+      ],
+      "disposition": "shared_near_black_outro_or_credit_frames_not_exercise_footage",
+      "evidence": [
+        "qHpnfBfNglc.outro-review.png",
+        "1kuST7SGrfY.outro-review.png",
+        "wwBLDi9ohfs.outro-review.png"
+      ],
+      "decision": "resolved_non_motion_false_match; retain original flags; exclude outros from preparation",
+      "reason": "Native inspected candidate frames show thank-you credits or near-black branding transitions, not body movement. Actual exercise scenes and demonstrations are visibly distinct and occur outside flagged intervals. Deleted prior recording not redownloaded; its preserved cached pixels are used for the historical comparison only."
+    },
+    {
+      "candidate_source_id": "1kuST7SGrfY",
+      "flag": {
+        "prior_source": "qHpnfBfNglc",
+        "new_start": 15,
+        "prior_start": 206,
+        "mae": 0.9097222222222222
+      },
+      "cached_low_resolution_frame_statistics": [
+        {
+          "side": "candidate",
+          "source_id": "1kuST7SGrfY",
+          "start": 15,
+          "frame_count": 7,
+          "mean_grayscale": 0.09722222222222222,
+          "mean_pixel_stdev": 0.48992241913190177
+        },
+        {
+          "side": "prior",
+          "source_id": "qHpnfBfNglc",
+          "start": 206,
+          "frame_count": 6,
+          "mean_grayscale": 1.0,
+          "mean_pixel_stdev": 3.6107187160054823
+        }
+      ],
+      "disposition": "shared_near_black_outro_or_credit_frames_not_exercise_footage",
+      "evidence": [
+        "qHpnfBfNglc.outro-review.png",
+        "1kuST7SGrfY.outro-review.png",
+        "wwBLDi9ohfs.outro-review.png"
+      ],
+      "decision": "resolved_non_motion_false_match; retain original flags; exclude outros from preparation",
+      "reason": "Native inspected candidate frames show thank-you credits or near-black branding transitions, not body movement. Actual exercise scenes and demonstrations are visibly distinct and occur outside flagged intervals. Deleted prior recording not redownloaded; its preserved cached pixels are used for the historical comparison only."
+    }
+  ],
+  "scope_limit": "Not an exhaustive transformed/short-excerpt uniqueness proof. No student/teacher model call."
+}

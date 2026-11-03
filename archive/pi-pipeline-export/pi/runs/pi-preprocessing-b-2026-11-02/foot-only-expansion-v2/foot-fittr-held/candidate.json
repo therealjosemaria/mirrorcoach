@@ -1,0 +1,200 @@
+{
+  "unit_id": "foot-fittr-held",
+  "source_id": "Ul2idJKmpAc",
+  "family": "UCANHPTFjTMoL45WjQ2qaokg",
+  "publisher": "FITTR",
+  "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Keep your feet shoulder-width apart, with toes slightly turned outward."
+  },
+  "supports": [
+    {
+      "segment_id": 3,
+      "source_context_segment_ids": [
+        "3"
+      ],
+      "source_quote": "feet shoulder with the part, those pointing slightly outwards",
+      "English_support": "feet shoulder width apart, toes pointing slightly outwards",
+      "raw_teacher_cue": "Stand with feet shoulder-width apart, toes pointing slightly out.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    32.0,
+    35.0
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/Ul2idJKmpAc.response.json",
+  "raw_teacher_sha256": "5d150d249f9a718956168ab5c0ce4706b04fb9cee5ff2433172a2eecb6ae7617",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/Ul2idJKmpAc/raw-asr.json",
+  "raw_transcript_sha256": "70e7c5d479a757930e3f3d9fe0087fd0edac55bdfbcb4ab474f220125481e75e",
+  "original_instruction_windows": [
+    {
+      "id": 3,
+      "start": 15.0,
+      "end": 20.0,
+      "text": " Stand straight with feet shoulder with the part, those pointing slightly outwards."
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Same-source demonstrated stance persists into selected moving/held context; initial spoken instruction times retained separately",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fittr-held/frames/frame-01.jpg",
+        "sha256": "d247c6b5ec3e6eba929655f1d2ef46bf571e498f6a4faa906209909148184903",
+        "section_pts_seconds": 0.292,
+        "source_pts_seconds": 32.000333
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fittr-held/frames/frame-02.jpg",
+        "sha256": "9dbd4519683906d5ce3c384c1cd6d71542af4f5be6dd262d52dacb0ee89ac44f",
+        "section_pts_seconds": 0.708,
+        "source_pts_seconds": 32.416333
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fittr-held/frames/frame-03.jpg",
+        "sha256": "cdd19c4476d18113b8dd4e70fff7f3d3ed2c99391cf71cb873bdf576d2fad451",
+        "section_pts_seconds": 1.125,
+        "source_pts_seconds": 32.833332999999996
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fittr-held/frames/frame-04.jpg",
+        "sha256": "947ff433f16f4b09515bce1cb26d04910adf4c8a9f44e70e1842637dfac90754",
+        "section_pts_seconds": 1.542,
+        "source_pts_seconds": 33.250333
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fittr-held/frames/frame-05.jpg",
+        "sha256": "cbeaecaeac389ba7d0c5e7bba39f34197b61fbbee72c948d73bf7d7ada0982c7",
+        "section_pts_seconds": 2.0,
+        "source_pts_seconds": 33.708332999999996
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fittr-held/frames/frame-06.jpg",
+        "sha256": "a28e0404e866bff13b12eb82d9be738c27898e70db7d5aaebbce39098cfb3ba4",
+        "section_pts_seconds": 2.417,
+        "source_pts_seconds": 34.125333
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fittr-held/frames/frame-07.jpg",
+        "sha256": "b070d8e448b900ab3014f03873d9098ac4536fa1f7fd4670720921cc784889c6",
+        "section_pts_seconds": 2.833,
+        "source_pts_seconds": 34.541333
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fittr-held/frames/frame-08.jpg",
+        "sha256": "a02e6508861914c31e58d1a3a398a6f0d1ec601b3d547c1809f66a7644bf82d0",
+        "section_pts_seconds": 3.25,
+        "source_pts_seconds": 34.958332999999996
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+      "start_us": 31708333,
+      "end_us": 35333333,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop": {
+        "x": 238,
+        "y": 0,
+        "width": 580,
+        "height": 480
+      }
+    },
+    "source_id": "Ul2idJKmpAc",
+    "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+    "source_url": "https://www.youtube.com/watch?v=Ul2idJKmpAc",
+    "source_family": "UCANHPTFjTMoL45WjQ2qaokg",
+    "source_start": 31.708333,
+    "source_end": 35.333333,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/foot-only-v2-sections-2026-11-02/Ul2idJKmpAc/cache/923afbe3f8a35eb2aaa12b1285ddf4d8b9917668ad58fc551f37b398f1ce3890.mkv",
+    "section_sha256": "b9a811695480e9f6dfdcb4ba4657078b182ad7319737e3559053f2e520086ba0",
+    "bytes": 713901,
+    "duration_seconds": 3.6253582766439907,
+    "container_duration_seconds": 3.625,
+    "decoded_audio_end_seconds": 3.6253582766439907,
+    "decoded_video_end_seconds": 3.6246660000000066,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 87,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 31.708333,
+      "max_frame_mapping_error_seconds": 0.0003340000000022769,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 31.708344671201814,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.4181820824742317,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": {
+      "x": 238,
+      "y": 0,
+      "width": 580,
+      "height": 480
+    },
+    "cache_hit": false,
+    "selection_ids": [
+      "foot-fittr-held"
+    ],
+    "transcript_links": [
+      {
+        "id": 7,
+        "source_start": 29.0,
+        "source_end": 34.0,
+        "included_source_start": 31.708333,
+        "included_source_end": 34.0,
+        "text": " Inhale on the way down, continue going down until your thighs are parallel to the floor.",
+        "section_audio_start": 0,
+        "section_audio_end": 2.2916553287981856,
+        "section_video_start": 0,
+        "section_video_end": 2.2916670000000003,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 8,
+        "source_start": 34.0,
+        "source_end": 39.0,
+        "included_source_start": 34.0,
+        "included_source_end": 35.333333,
+        "text": " Hold the position for a second, then exhale and push back to the starting position.",
+        "section_audio_start": 2.2916553287981856,
+        "section_audio_end": 3.6249883287981888,
+        "section_video_start": 2.2916670000000003,
+        "section_video_end": 3.6250000000000036,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "foot-fittr-held",
+      "start": 32.0,
+      "end": 35.0,
+      "text": "Stand straight with feet shoulder with the part, those pointing slightly outwards.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

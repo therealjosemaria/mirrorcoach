@@ -1,0 +1,41 @@
+{
+  "identity": {
+    "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+    "start_us": 67100367,
+    "end_us": 70503767,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+  },
+  "source_id": "d6JniqUD92Y",
+  "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+  "source_url": "https://www.youtube.com/watch?v=d6JniqUD92Y",
+  "source_family": "Fitness4Life Physical Therapy",
+  "source_start": 67.100367,
+  "source_end": 70.503767,
+  "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/foot-only-v2-recut-sections-2026-11-02/foot-fitness4life-cycles/cache/c86131bb3bc3a962899d5290271e268ed08aa5e7f3ea5eb39fde60f6f69919f8.mkv",
+  "section_sha256": "b2c1e80049dd6650885c0fea96678e1f83b6fad69de40289d2585fa34cdd494e",
+  "bytes": 605869,
+  "duration_seconds": 3.4037278911564623,
+  "container_duration_seconds": 3.404,
+  "decoded_audio_end_seconds": 3.4037278911564623,
+  "decoded_video_end_seconds": 3.4033669999999985,
+  "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+  "decode_ok": true,
+  "audio_ok": true,
+  "video_frames": 102,
+  "source_time_mapping": {
+    "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+    "video_offset_seconds": 67.100367,
+    "max_frame_mapping_error_seconds": 0.0005000000000165983,
+    "source_container_start_time_seconds": 0.0,
+    "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+    "audio_offset_seconds": 67.10038548752834,
+    "audio_boundary_uncertainty_seconds": 0.001,
+    "audio_encoder": "flac_no_AAC_priming",
+    "container": "matroska",
+    "asr_phase_uncertainty_preserved": true
+  },
+  "encoding_seconds": 1.8796944273635745,
+  "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+  "frame_crop_from_original": null,
+  "cache_hit": false
+}

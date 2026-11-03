@@ -1,0 +1,121 @@
+[
+  {
+    "id": "david-es-stance",
+    "source": "AO99m52vrTM",
+    "source_family": "UCztZqjnY6Lr_vJZENqJmLfQ",
+    "time": [
+      18.52,
+      22.24
+    ],
+    "language": "es",
+    "support": "puntas de los pies ligeramente abiertas",
+    "instruction_paraphrase_es": "Coloca las puntas de los pies ligeramente hacia fuera en esta posición inicial.",
+    "translation_en": "Turn the toes slightly outward for this source setup.",
+    "translation_producer": "assistantcurationoforiginalcaptionandQwenproposal;notverifiedaudition",
+    "applicability_and_limits": "sourceconditional_stance;notuniversalangle",
+    "raw_extraction": "teacher-extraction.json",
+    "status": "source-groundedproposal;notuniversalclinicaltruth"
+  },
+  {
+    "id": "david-es-lower",
+    "source": "AO99m52vrTM",
+    "source_family": "UCztZqjnY6Lr_vJZENqJmLfQ",
+    "time": [
+      25.84,
+      32.2
+    ],
+    "language": "es",
+    "support": "movimiento con la flexión de las piernas",
+    "instruction_paraphrase_es": "Flexiona las piernas y lleva la cadera hacia atrás.",
+    "translation_en": "Bend the legs and move the hips back.",
+    "translation_producer": "assistantcurationoforiginalcaptionandQwenproposal;notverifiedaudition",
+    "applicability_and_limits": "actionable_generalteaching;rawcaptionechgarbled,paraphrasenormalizationexplicit",
+    "raw_extraction": "teacher-extraction.json",
+    "status": "source-groundedproposal;notuniversalclinicaltruth"
+  },
+  {
+    "id": "david-es-rise",
+    "source": "AO99m52vrTM",
+    "source_family": "UCztZqjnY6Lr_vJZENqJmLfQ",
+    "time": [
+      36.24,
+      42.4
+    ],
+    "language": "es",
+    "support": "bajamos y subimos realizando una extensión de las piernas",
+    "instruction_paraphrase_es": "Baja flexionando las piernas y vuelve a subir extendiéndolas.",
+    "translation_en": "Lower by bending the legs and rise by extending them.",
+    "translation_producer": "assistantcurationoforiginalcaptionandQwenproposal;notverifiedaudition",
+    "applicability_and_limits": "sourceparaphrasecombinesclearflexioncriterion;notnumeric90degreegoal",
+    "raw_extraction": "teacher-extraction.json",
+    "status": "source-groundedproposal;notuniversalclinicaltruth"
+  },
+  {
+    "id": "inma-es-knee-claim",
+    "source": "YvTlg_gW4B4",
+    "source_family": "UCo4SAkSR7dpKUBmI4_HdGWg",
+    "time": [
+      56.95,
+      71.67
+    ],
+    "language": "es",
+    "support": "no sobrepase la punta del pie",
+    "instruction_paraphrase_es": "La fuente propone limitar el avance de la rodilla respecto al pie.",
+    "translation_en": "The source proposes limiting forward knee travel relative to the foot.",
+    "translation_producer": "assistantcurationoforiginalcaptionandQwenproposal;notverifiedaudition",
+    "applicability_and_limits": "disputedsourceclaim;notuniversalrule,notinjuryrisklabel;Qwenankleheighttranslationnotaccepted",
+    "raw_extraction": "teacher-extraction.json",
+    "status": "source-groundedproposal;notuniversalclinicaltruth"
+  },
+  {
+    "id": "inma-es-spine-claim",
+    "source": "YvTlg_gW4B4",
+    "source_family": "UCo4SAkSR7dpKUBmI4_HdGWg",
+    "time": [
+      117.81,
+      124.64
+    ],
+    "language": "es",
+    "support": "la zona lumbar tiene que estar en línea recta sin forzarla",
+    "instruction_paraphrase_es": "La fuente pide mantener la zona lumbar en línea recta sin forzarla.",
+    "translation_en": "The source asks for a straight lumbar position without forcing it.",
+    "translation_producer": "assistantcurationoforiginalcaptionandQwenproposal;notverifiedaudition",
+    "applicability_and_limits": "verbalcriteriononly;spinalcurvaturenotobservablefromskeleton;noautomaticcorrection",
+    "raw_extraction": "teacher-extraction.json",
+    "status": "source-groundedproposal;notuniversalclinicaltruth"
+  },
+  {
+    "id": "kine-es-rise-claim",
+    "source": "FoQzGbnn9Cg",
+    "source_family": "UCu_cu1jydm-RMCpOhmzmEDw",
+    "time": [
+      153.07,
+      160.96
+    ],
+    "language": "es",
+    "support": "el cuerpo se tiene que levantar derecho",
+    "instruction_paraphrase_es": "La fuente describe levantarse con el cuerpo alineado.",
+    "translation_en": "The source describes rising with the body aligned.",
+    "translation_producer": "assistantcurationoforiginalcaptionandQwenproposal;notverifiedaudition",
+    "applicability_and_limits": "source-specific;notmandatoryverticaltorso;visiblewindowactuallyheldsquat",
+    "raw_extraction": "teacher-extraction.json",
+    "status": "source-groundedproposal;notuniversalclinicaltruth"
+  },
+  {
+    "id": "kine-es-brace",
+    "source": "FoQzGbnn9Cg",
+    "source_family": "UCu_cu1jydm-RMCpOhmzmEDw",
+    "time": [
+      216.48,
+      233.19
+    ],
+    "language": "es",
+    "support": "contraigo glúteos y los abdominales",
+    "instruction_paraphrase_es": "La fuente pide contraer glúteos y abdominales antes de iniciar la repetición.",
+    "translation_en": "The source asks for glute and abdominal contraction before starting the repetition.",
+    "translation_producer": "assistantcurationoforiginalcaptionandQwenproposal;notverifiedaudition",
+    "applicability_and_limits": "instructionintentonly;activationnotmeasured;raw4unclear;noautomaticfaultoractivationlabel",
+    "raw_extraction": "teacher-extraction.json",
+    "status": "source-groundedproposal;notuniversalclinicaltruth"
+  }
+]

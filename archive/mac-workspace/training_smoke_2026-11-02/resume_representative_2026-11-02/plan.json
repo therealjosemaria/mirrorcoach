@@ -1,0 +1,24 @@
+{
+  "purpose": "optimizer_resume_and_representative_native_video_mechanics_not_coach_validation",
+  "max_runtime_seconds": 1800,
+  "allocator_limit_bytes": 6442450944,
+  "stop_memory_free_percent": 20,
+  "start_checkpoint_step": 20,
+  "resume_test": "restore copied Adam+adapter20\u219221;compare identical-seed uninterrupted replay21",
+  "representative_profile": {
+    "examples": 2,
+    "frames": 8,
+    "duration_seconds": 4,
+    "decode_width": 320,
+    "processor_pixel_budget": 491520,
+    "microsteps": 10,
+    "warmup_excluded": 2,
+    "microbatch": 1,
+    "rank": 8,
+    "same_last4language_qv_modules": true,
+    "completion_only_loss": true
+  },
+  "targets": "faithful own observable descriptions/conditional generalteaching paraphrases,BOST864563212.96\u2013229.8s/259.22\u2013265.14s;no fault/pressure/injury labels",
+  "rights": "existing CC BY4MMFit positive clips;no Nunzi",
+  "new_installs_downloads": false
+}

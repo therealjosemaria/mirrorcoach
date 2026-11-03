@@ -1,0 +1,48 @@
+{
+  "source_id": "B1-PSPaVhFs",
+  "request_cache_key": "fcd856b94e1b6cfba12d9772f500e7917ee7270e7f581018cfde73e2028ab11f",
+  "raw_response": {
+    "id": "chatcmpl-a1d152343bea8ac9",
+    "object": "chat.completion",
+    "created": 1793638182,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"B1-PSPaVhFs\",\n  \"records\": [\n    {\n      \"segment_id\": 1,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"legs a little bit wider than your shoulder width\",\n      \"support_english\": \"legs a little bit wider than your shoulder width\",\n      \"cue_en\": \"Stand with legs slightly wider than shoulder width.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 2,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"toes rotated outward\",\n      \"support_english\": \"toes rotated outward\",\n      \"cue_en\": \"Rotate toes outward.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 3,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"slight hip hinge by moving your hips backwards\",\n      \"support_english\": \"slight hip hinge by moving your hips backwards\",\n      \"cue_en\": \"Initiate descent with a slight hip hinge, moving hips back.\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 6,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"keep your back straight and have neutral throughout the movement\",\n      \"support_english\": \"keep your back straight and have neutral throughout the movement\",\n      \"cue_en\": \"Keep back straight and neutral throughout the movement.\",\n      \"instruction_phase\": \"full\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 8,\n      \"category\": \"knees\",\n      \"original_support\": \"Don't let your knees cave in throughout the movement\",\n      \"support_english\": \"Don't let your knees cave in throughout the movement\",\n      \"cue_en\": \"Prevent knees from caving in throughout the movement.\",\n      \"instruction_phase\": \"full\",\n      \"speech_act\": \"prohibition\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"none\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 0,\n      \"reason\": \"General introduction, no specific geometric instruction.\"\n    },\n    {\n      \"segment_id\": 4,\n      \"reason\": \"Metaphorical cue ('sitting on a chair') rather than explicit geometric instruction.\"\n    },\n    {\n      \"segment_id\": 5,\n      \"reason\": \"Range of motion instruction based on mobility, not a fixed geometric cue.\"\n    },\n    {\n      \"segment_id\": 7,\n      \"reason\": \"Instruction regarding foot pressure/weight distribution ('pushing through heels'), which is excluded.\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 709,
+      "total_tokens": 1458,
+      "completion_tokens": 749,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 7.993534707929939,
+  "status": "raw_pending_Pi_validation"
+}

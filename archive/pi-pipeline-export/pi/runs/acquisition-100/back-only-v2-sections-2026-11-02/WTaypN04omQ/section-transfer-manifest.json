@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "WTaypN04omQ",
+  "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+  "source_bytes": 3164063,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/WTaypN04omQ-registered.mp4",
+  "source_family": "Athletic Expression",
+  "source_context": "Athletic Expression/Happy Tiger Fitness ordinary unsupported air-squat tutorial. Fullbody standing and flexed side phase feet,knees,trunk visible; nearby wall and hanging equipment are not used as support. Preserve depth, knee tracking and hip extension instruction conditionally.",
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/WTaypN04omQ/raw-asr.json",
+    "sha256": "9230d467bf9c4c6d0faf45691f96d7d5b18d8dc2c1486153b3f636b6781fdc97"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/WTaypN04omQ/packet.json",
+    "packet_sha256": "491d7fd07f6639689b56ae14c73b5a36657e35c42a1294bd7982e79b17c9620e",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/WTaypN04omQ/validated-source-selection.json",
+    "selection_sha256": "7fcb2f26dcd6639e3d5665f8e941bb3c1971e2cc05da8b845300a54d2db785d3",
+    "response_model": null,
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 1,
+  "context_padding_seconds": 1.5,
+  "merged_section_count": 1,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+        "start_us": 21600000,
+        "end_us": 27000000,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+      },
+      "source_id": "WTaypN04omQ",
+      "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "source_url": "https://www.youtube.com/watch?v=WTaypN04omQ",
+      "source_family": "Athletic Expression",
+      "source_start": 21.6,
+      "source_end": 27.0,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/WTaypN04omQ/cache/52a70d2d7e5a8cb71b6269f2ce9305802a1a8720afc2f0af951117eb183d3a0c.mkv",
+      "section_sha256": "9c09063f13522b8d457cd9459c8231d01e5895abe35edfe4927266336e3a7a6d",
+      "bytes": 1129587,
+      "duration_seconds": 5.400332999999999,
+      "container_duration_seconds": 5.4,
+      "decoded_audio_end_seconds": 5.4000204081632655,
+      "decoded_video_end_seconds": 5.400332999999999,
+      "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 162,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 21.6,
+        "max_frame_mapping_error_seconds": 0.00033300000000124896,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 21.600022675736962,
+        "audio_boundary_uncertainty_seconds": 0.001,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 1.8397506885230541,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop_from_original": null,
+      "cache_hit": false,
+      "selection_ids": [
+        "back-athletic-side-cycle"
+      ],
+      "transcript_links": [
+        {
+          "id": 17,
+          "source_start": 19.119,
+          "source_end": 21.64,
+          "included_source_start": 21.6,
+          "included_source_end": 21.64,
+          "text": "keeping that good tension now from the",
+          "section_audio_start": 0,
+          "section_audio_end": 0.03997732426303813,
+          "section_video_start": 0,
+          "section_video_end": 0.03999999999999915,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 19,
+          "source_start": 21.64,
+          "source_end": 22.92,
+          "included_source_start": 21.64,
+          "included_source_end": 22.92,
+          "text": "side we're going to talk about depth and",
+          "section_audio_start": 0.03997732426303813,
+          "section_audio_end": 1.3199773242630393,
+          "section_video_start": 0.03999999999999915,
+          "section_video_end": 1.3200000000000003,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 21,
+          "source_start": 22.92,
+          "source_end": 25.0,
+          "included_source_start": 22.92,
+          "included_source_end": 25.0,
+          "text": "our back we're are nice flat back right",
+          "section_audio_start": 1.3199773242630393,
+          "section_audio_end": 3.3999773242630376,
+          "section_video_start": 1.3200000000000003,
+          "section_video_end": 3.3999999999999986,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 23,
+          "source_start": 25.0,
+          "source_end": 28.119,
+          "included_source_start": 25.0,
+          "included_source_end": 27.0,
+          "text": "nice straight back if I go too low",
+          "section_audio_start": 3.3999773242630376,
+          "section_audio_end": 5.399977324263038,
+          "section_video_start": 3.3999999999999986,
+          "section_video_end": 5.399999999999999,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        }
+      ]
+    }
+  ],
+  "section_payload_bytes": 1129587,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/WTaypN04omQ/cache/52a70d2d7e5a8cb71b6269f2ce9305802a1a8720afc2f0af951117eb183d3a0c.mkv",
+      "sha256": "9c09063f13522b8d457cd9459c8231d01e5895abe35edfe4927266336e3a7a6d",
+      "bytes": 1129587,
+      "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "source_start": 21.6,
+      "source_end": 27.0
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "authoritative_family_split_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "assigned_role": "training_pool"
+  },
+  "transcript_link_count": 4,
+  "payload_reduction_bytes": 2034476,
+  "payload_reduction_percent": 64.29947823415652
+}

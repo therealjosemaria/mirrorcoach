@@ -1,0 +1,38 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "AjS8ibRzTiU",
+      "source_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "split": "training_pool",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "segments": [
+        {
+          "id": "visual-window",
+          "start": 0,
+          "end": 8.68,
+          "text": " For the body weight squat, begin with your feet parallel hip width apart or a little bit wider,  that's more comfortable, toes pointing forward or slightly out to the side. From here, squeeze",
+          "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved"
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "visual-window",
+        "start": 0,
+        "end": 8.68,
+        "support": "feet parallel hip width apart or a little bit wider",
+        "instruction_paraphrase": "Stand with feet hip-width apart or slightly wider, with toes forward or slightly outward.",
+        "phase": "standing_setup"
+      }
+    ]
+  },
+  "local_derivation": {
+    "kind": "validated university selection with source-specific visual-window recut and English-only target",
+    "raw_response_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/AjS8ibRzTiU.response.json",
+    "raw_response_sha256": "3f65facacd5dc096f0ec5d9d70fc6b9f85c12680354a016eb673109349482ad7",
+    "no_new_university_request": true,
+    "does_not_claim_raw_teacher_phase_is_ground_truth": true
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "unit_id": "hawkes-stance",
+  "source_id": "oN0mB5oLXHY",
+  "family": "UCmVPDTBuR2S35eg6gOgDKxw",
+  "publisher": "Mathew Hawkes",
+  "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Stand with feet hip- to shoulder-width apart, pointing naturally forward."
+  },
+  "supports": [
+    {
+      "segment_id": 5,
+      "source_context_segment_ids": [
+        "4",
+        "5"
+      ],
+      "source_quote": "start in standing with your feet at about hip to shoulder width apart",
+      "English_support": "start in standing with your feet at about hip to shoulder width apart",
+      "raw_teacher_cue": "Stand with feet hip to shoulder width apart.",
+      "cross_segment_support_repaired_from_adjacent_original_text": true
+    },
+    {
+      "segment_id": 5,
+      "source_context_segment_ids": [
+        "5"
+      ],
+      "source_quote": "Have your feet in a natural, relaxed forward pointing direction",
+      "English_support": "Have your feet in a natural, relaxed forward pointing direction",
+      "raw_teacher_cue": "Point feet in a natural, relaxed forward direction.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    24.96,
+    35.3
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/oN0mB5oLXHY.response.json",
+  "raw_teacher_sha256": "670a7ad45bf8b6bb5e903d7f03794eaf21685c319c62eb3a0128a915bc22eecd",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/oN0mB5oLXHY/raw-asr.json",
+  "raw_transcript_sha256": "7fbed3034127404e58d8ed3a9dae13f189ee0ac39658435dda70f11bc7774acf",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-stance/frames/frame-01.jpg",
+        "sha256": "f860fa115ec07a3c6117cc6eb8b19a4bb121457a83a051eee011022963818265",
+        "section_pts_seconds": 1.48,
+        "source_pts_seconds": 24.96
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-stance/frames/frame-02.jpg",
+        "sha256": "a64b2446de51a880782fc18747eb44a6de12ee41cac9974660df3b2a4cfa10b5",
+        "section_pts_seconds": 2.96,
+        "source_pts_seconds": 26.44
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-stance/frames/frame-03.jpg",
+        "sha256": "38923f5f6e81512f289faf44782217608fb5661f1f05071893594a84246f964f",
+        "section_pts_seconds": 4.44,
+        "source_pts_seconds": 27.92
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-stance/frames/frame-04.jpg",
+        "sha256": "a68f3d069165d84ed7b9f7fc5c03fdf0921d69ed7894b436c4261fd2a46e9293",
+        "section_pts_seconds": 5.92,
+        "source_pts_seconds": 29.4
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-stance/frames/frame-05.jpg",
+        "sha256": "9da1e60bfc5561fee35537eaa1027275385ee87d6387be3f519dfab762b708a3",
+        "section_pts_seconds": 7.36,
+        "source_pts_seconds": 30.84
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-stance/frames/frame-06.jpg",
+        "sha256": "a4b89b9809b8f3054cbc55dad0169dc011668aef65798d8ed18bb262900124e6",
+        "section_pts_seconds": 8.84,
+        "source_pts_seconds": 32.32
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-stance/frames/frame-07.jpg",
+        "sha256": "1613ec1a1396a42e37270766940cb9cbc9ef583936092aaaa4cb9ac1e68b0287",
+        "section_pts_seconds": 10.32,
+        "source_pts_seconds": 33.8
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-stance/frames/frame-08.jpg",
+        "sha256": "8b6622fba6ac616e46f81236f582ac906a329b951774f045950c4a8d4fdb5cf9",
+        "section_pts_seconds": 11.8,
+        "source_pts_seconds": 35.28
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "start_us": 23480000,
+      "end_us": 36800000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "oN0mB5oLXHY",
+    "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+    "source_url": "https://www.youtube.com/watch?v=oN0mB5oLXHY",
+    "source_family": "Mathew Hawkes",
+    "source_start": 23.48,
+    "source_end": 36.8,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/oN0mB5oLXHY/cache/f61013e605ec59a03c24c42f2c0f4da5c623c76b24c474df3915160b913027ec.mkv",
+    "section_sha256": "f3589991798380a02b414ac47b8d09dd3e50543feae83cd9dfee6b1478703198",
+    "bytes": 2567462,
+    "duration_seconds": 13.32,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 333,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 23.48,
+      "max_frame_mapping_error_seconds": 7.105427357601002e-15,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 23.48,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.5961585994809866,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "cache_hit": false,
+    "selection_ids": [
+      "hawkes-stance"
+    ],
+    "transcript_links": [
+      {
+        "id": 3,
+        "source_start": 19.06,
+        "source_end": 24.96,
+        "included_source_start": 23.48,
+        "included_source_end": 24.96,
+        "text": " some delayed onset muscle soreness between 48-72 hours, but this should be manageable. Everybody",
+        "section_audio_start": 0,
+        "section_audio_end": 1.4800000000000004,
+        "section_video_start": 0,
+        "section_video_end": 1.4800000000000004,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 4,
+        "source_start": 24.96,
+        "source_end": 29.72,
+        "included_source_start": 24.96,
+        "included_source_end": 29.72,
+        "text": " squats slightly differently, but as a guide, start in standing with your feet at about hip",
+        "section_audio_start": 1.4800000000000004,
+        "section_audio_end": 6.239999999999998,
+        "section_video_start": 1.4800000000000004,
+        "section_video_end": 6.239999999999998,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 5,
+        "source_start": 29.72,
+        "source_end": 35.3,
+        "included_source_start": 29.72,
+        "included_source_end": 35.3,
+        "text": " to shoulder width apart. Have your feet in a natural, relaxed forward pointing direction.",
+        "section_audio_start": 6.239999999999998,
+        "section_audio_end": 11.819999999999997,
+        "section_video_start": 6.239999999999998,
+        "section_video_end": 11.819999999999997,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 6,
+        "source_start": 35.3,
+        "source_end": 41.42,
+        "included_source_start": 35.3,
+        "included_source_end": 36.8,
+        "text": " This can also differ person to person slightly, so go with what feels natural to you.",
+        "section_audio_start": 11.819999999999997,
+        "section_audio_end": 13.319999999999997,
+        "section_video_start": 11.819999999999997,
+        "section_video_end": 13.319999999999997,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "hawkes-stance",
+      "start": 24.96,
+      "end": 35.3,
+      "text": "squats slightly differently, but as a guide, start in standing with your feet at about hip to shoulder width apart. Have your feet in a natural, relaxed forward pointing direction.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

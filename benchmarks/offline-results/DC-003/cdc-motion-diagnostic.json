@@ -1,0 +1,34 @@
+{
+  "video_sha256": "b1e1d67ec240af91d1fc25a4e63d4850bdc1ce5fb626fb4adca2a126f73944ba",
+  "frames": 272,
+  "cache_reused": true,
+  "extraction_or_cache_load_seconds": 0.011098709190264344,
+  "visibility_threshold": 0.6,
+  "counter": {
+    "side_selected_on_first_valid_frame": "left",
+    "complete_count": 2,
+    "event_seconds": [
+      4.4375,
+      11.4375
+    ],
+    "capture_gap_resets": 0,
+    "configuration": {
+      "upper_threshold": 175.0,
+      "lower_threshold": 90.0,
+      "min_rep_duration": 0.6,
+      "max_rep_duration": 30.0
+    },
+    "limits": "Experimental single-angle count diagnostic; not learned form/tempo assessment."
+  },
+  "limits": "Pose-derived projected angles, not calibrated anatomy, form verdicts or approved phase timing.",
+  "left": {
+    "usable_frames": 272,
+    "minimum_knee_degrees": 104.33020718958463,
+    "maximum_knee_degrees": 172.97469384610028
+  },
+  "right": {
+    "usable_frames": 272,
+    "minimum_knee_degrees": 54.56129663854793,
+    "maximum_knee_degrees": 179.46923214578445
+  }
+}

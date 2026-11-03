@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "jQr-Zo4m0os",
+      "source_family": "UCEtMRF1ywKMc4sf3EXYyDzw",
+      "split": "training_pool",
+      "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "segments": [
+        {
+          "id": "foot-scott-front-cycles",
+          "start": 46.3,
+          "end": 50.8,
+          "text": "exercise standing with your feet shoulder width apart and you also want",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "foot-scott-front-cycles",
+        "start": 46.3,
+        "end": 50.8,
+        "support": "standing with your feet shoulder width apart",
+        "instruction_paraphrase": "Use a shoulder-width stance.",
+        "phase": "requires_visual_review"
+      }
+    ]
+  },
+  "local_derivation": {
+    "raw_response_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/jQr-Zo4m0os.response.json",
+    "raw_response_sha256": "eb900c47c2db88defa4fd64f73369cfbfed3f7433304a91eea3868f52699f324",
+    "kind": "exact native support validated; multiple clauses combined or visibly geometric clause narrowed; English targets",
+    "new_teacher_requests": false
+  }
+}

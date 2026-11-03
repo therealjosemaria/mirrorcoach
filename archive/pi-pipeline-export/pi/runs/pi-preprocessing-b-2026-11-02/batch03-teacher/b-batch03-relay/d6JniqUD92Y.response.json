@@ -1,0 +1,48 @@
+{
+  "source_id": "d6JniqUD92Y",
+  "request_cache_key": "b27bd7294798b8fad3d52a865052ada610dffe5204c14eac99171166e927b64e",
+  "raw_response": {
+    "id": "chatcmpl-b5653cc0f0b24ac8",
+    "object": "chat.completion",
+    "created": 1793639885,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"d6JniqUD92Y\",\n  \"records\": [\n    {\n      \"segment_id\": 8,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"feet around shoulder width apart\",\n      \"support_english\": \"feet around shoulder width apart\",\n      \"cue_en\": \"Position feet shoulder-width apart.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 9,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"feet pointed straight to no more than about a five degree turnout\",\n      \"support_english\": \"feet pointed straight to no more than about a five degree turnout\",\n      \"cue_en\": \"Point feet straight or with no more than 5 degrees of turnout.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 10,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"keep your chest tall\",\n      \"support_english\": \"keep your chest tall\",\n      \"cue_en\": \"Keep chest tall.\",\n      \"instruction_phase\": \"execution\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 13,\n      \"category\": \"knees\",\n      \"original_support\": \"make sure your knees are tracking over the middle of your foot\",\n      \"support_english\": \"make sure your knees are tracking over the middle of your foot\",\n      \"cue_en\": \"Ensure knees track over the middle of the foot.\",\n      \"instruction_phase\": \"execution\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 14,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"without letting your back round\",\n      \"support_english\": \"without letting your back round\",\n      \"cue_en\": \"Do not let the back round.\",\n      \"instruction_phase\": \"execution\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"bodyweight squat\",\n      \"uncertainty\": \"low\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 12,\n      \"reason\": \"Arms are secondary and 'drive your butt back' is a movement cue rather than static geometry, though 'knees come apart' is addressed in segment 13.\"\n    },\n    {\n      \"segment_id\": 22,\n      \"reason\": \"Narration describing the instructor's own form ('back is not rounding') rather than an explicit instruction to the viewer, though similar instruction exists in segment 14.\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 1559,
+      "total_tokens": 2269,
+      "completion_tokens": 710,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 7.752308625262231,
+  "status": "raw_pending_Pi_validation"
+}

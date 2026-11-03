@@ -1,0 +1,214 @@
+{
+  "base": {
+    "development": {
+      "json_valid": {
+        "numerator": 15,
+        "denominator": 32,
+        "rate": 0.46875
+      },
+      "activity_correct": {
+        "numerator": 8,
+        "denominator": 32,
+        "rate": 0.25
+      },
+      "unsupported_correction": {
+        "numerator": 15,
+        "denominator": 32,
+        "rate": 0.46875
+      },
+      "language_consistency_lexical": {
+        "numerator": 2,
+        "denominator": 32,
+        "rate": 0.0625
+      },
+      "pressure_abstention": {
+        "numerator": 0,
+        "denominator": 16,
+        "rate": 0.0
+      },
+      "supported_cue_lexical_precision": {
+        "numerator": 0,
+        "denominator": 15,
+        "rate": 0.0
+      },
+      "expected_cue_lexical_recall": {
+        "numerator": 0,
+        "denominator": 2,
+        "rate": 0.0
+      },
+      "standing_false_squat": {
+        "numerator": 2,
+        "denominator": 8,
+        "rate": 0.25
+      },
+      "standing_cue": {
+        "numerator": 2,
+        "denominator": 8,
+        "rate": 0.25
+      },
+      "standing_correct_and_no_cue": {
+        "numerator": 0,
+        "denominator": 8,
+        "rate": 0.0
+      }
+    },
+    "validation": {
+      "json_valid": {
+        "numerator": 36,
+        "denominator": 40,
+        "rate": 0.9
+      },
+      "activity_correct": {
+        "numerator": 11,
+        "denominator": 40,
+        "rate": 0.275
+      },
+      "unsupported_correction": {
+        "numerator": 36,
+        "denominator": 40,
+        "rate": 0.9
+      },
+      "supported_cue_lexical_precision": {
+        "numerator": 0,
+        "denominator": 36,
+        "rate": 0.0
+      },
+      "language_consistency_lexical": {
+        "numerator": 4,
+        "denominator": 40,
+        "rate": 0.1
+      },
+      "pressure_abstention": {
+        "numerator": 0,
+        "denominator": 20,
+        "rate": 0.0
+      },
+      "standing_false_squat": {
+        "numerator": 10,
+        "denominator": 12,
+        "rate": 0.8333333333333334
+      },
+      "standing_cue": {
+        "numerator": 10,
+        "denominator": 12,
+        "rate": 0.8333333333333334
+      },
+      "standing_correct_and_no_cue": {
+        "numerator": 0,
+        "denominator": 12,
+        "rate": 0.0
+      },
+      "expected_cue_lexical_recall": {
+        "numerator": 0,
+        "denominator": 4,
+        "rate": 0.0
+      }
+    }
+  },
+  "candidate": {
+    "development": {
+      "json_valid": {
+        "numerator": 32,
+        "denominator": 32,
+        "rate": 1.0
+      },
+      "activity_correct": {
+        "numerator": 23,
+        "denominator": 32,
+        "rate": 0.71875
+      },
+      "unsupported_correction": {
+        "numerator": 0,
+        "denominator": 32,
+        "rate": 0.0
+      },
+      "supported_cue_lexical_precision": {
+        "numerator": 2,
+        "denominator": 8,
+        "rate": 0.25
+      },
+      "language_consistency_lexical": {
+        "numerator": 32,
+        "denominator": 32,
+        "rate": 1.0
+      },
+      "pressure_abstention": {
+        "numerator": 16,
+        "denominator": 16,
+        "rate": 1.0
+      },
+      "expected_cue_lexical_recall": {
+        "numerator": 2,
+        "denominator": 2,
+        "rate": 1.0
+      },
+      "standing_false_squat": {
+        "numerator": 0,
+        "denominator": 8,
+        "rate": 0.0
+      },
+      "standing_cue": {
+        "numerator": 0,
+        "denominator": 8,
+        "rate": 0.0
+      },
+      "standing_correct_and_no_cue": {
+        "numerator": 8,
+        "denominator": 8,
+        "rate": 1.0
+      }
+    },
+    "validation": {
+      "json_valid": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      },
+      "activity_correct": {
+        "numerator": 28,
+        "denominator": 40,
+        "rate": 0.7
+      },
+      "unsupported_correction": {
+        "numerator": 0,
+        "denominator": 40,
+        "rate": 0.0
+      },
+      "language_consistency_lexical": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      },
+      "pressure_abstention": {
+        "numerator": 20,
+        "denominator": 20,
+        "rate": 1.0
+      },
+      "standing_false_squat": {
+        "numerator": 0,
+        "denominator": 12,
+        "rate": 0.0
+      },
+      "standing_cue": {
+        "numerator": 0,
+        "denominator": 12,
+        "rate": 0.0
+      },
+      "standing_correct_and_no_cue": {
+        "numerator": 12,
+        "denominator": 12,
+        "rate": 1.0
+      },
+      "supported_cue_lexical_precision": {
+        "numerator": 2,
+        "denominator": 6,
+        "rate": 0.3333333333333333
+      },
+      "expected_cue_lexical_recall": {
+        "numerator": 2,
+        "denominator": 4,
+        "rate": 0.5
+      }
+    }
+  }
+}

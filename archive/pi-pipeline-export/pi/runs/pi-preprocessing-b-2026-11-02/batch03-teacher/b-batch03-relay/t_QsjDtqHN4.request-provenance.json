@@ -1,0 +1,147 @@
+{
+  "identity": {
+    "source": {
+      "source_id": "t_QsjDtqHN4",
+      "source_language": "en",
+      "segments": [
+        {
+          "id": 0,
+          "start": 0,
+          "end": 4.36,
+          "text": " This exercise is a two-legged body squat and squats are a really important"
+        },
+        {
+          "id": 1,
+          "start": 4.36,
+          "end": 8.64,
+          "text": " exercise. They're fundamental exercise to help build leg strength. They're"
+        },
+        {
+          "id": 2,
+          "start": 8.64,
+          "end": 12.3,
+          "text": " important for all your functional activities. So the first one we're going to do"
+        },
+        {
+          "id": 3,
+          "start": 12.3,
+          "end": 16.54,
+          "text": " is going to be just hands-on-hit. Now what you want to do is you want to initiate"
+        },
+        {
+          "id": 4,
+          "start": 16.54,
+          "end": 20.52,
+          "text": " this movement by moving your bum backwards as if you were going to go to sit"
+        },
+        {
+          "id": 5,
+          "start": 20.52,
+          "end": 24.6,
+          "text": " into a chair. You don't want to be bringing your knees forward. So you're going to sit"
+        },
+        {
+          "id": 6,
+          "start": 24.6,
+          "end": 30.72,
+          "text": " back and you want to try to really get low as you do this exercise. So I'm"
+        },
+        {
+          "id": 7,
+          "start": 30.72,
+          "end": 33.88,
+          "text": " reaching back with my bum. Most of my weights going through my heels right now."
+        },
+        {
+          "id": 8,
+          "start": 33.88,
+          "end": 39.26,
+          "text": " I'll show you what that looks like from the side. And I'm also making sure to"
+        },
+        {
+          "id": 9,
+          "start": 39.26,
+          "end": 42.76,
+          "text": " keep my knees nice and strong over my ankles. They're not coming in towards"
+        },
+        {
+          "id": 10,
+          "start": 42.76,
+          "end": 47.0,
+          "text": " each other. Now once you can get down fairly deep in that position, the next"
+        },
+        {
+          "id": 11,
+          "start": 47.0,
+          "end": 50.72,
+          "text": " hardest thing to do is to do a prisoner squat. So hands are just supported"
+        },
+        {
+          "id": 12,
+          "start": 50.72,
+          "end": 54.52,
+          "text": " behind your neck. Same thing if you shoulder with the part and I'm reaching back"
+        },
+        {
+          "id": 13,
+          "start": 54.52,
+          "end": 60.2,
+          "text": " with my bum as I come down, keeping my chest up. Knees are staying over top of my"
+        },
+        {
+          "id": 14,
+          "start": 60.2,
+          "end": 66.06,
+          "text": " ankles. I'm not letting them buckle inwards. And same thing from the side."
+        },
+        {
+          "id": 15,
+          "start": 69.08,
+          "end": 74.12,
+          "text": " And then the last progression is to add a little bit of weight out front. So just"
+        },
+        {
+          "id": 16,
+          "start": 74.12,
+          "end": 77.6,
+          "text": " a medicine ball or anything that you have at home that's weighted. Now adding a"
+        },
+        {
+          "id": 17,
+          "start": 77.6,
+          "end": 80.64,
+          "text": " weight out front actually makes it easier to sit back because now you have the"
+        },
+        {
+          "id": 18,
+          "start": 80.64,
+          "end": 83.86,
+          "text": " counterbalance. So I'm going to hold the ball right in front of me at chest"
+        },
+        {
+          "id": 19,
+          "start": 83.86,
+          "end": 88.76,
+          "text": " level. Same principles with the squat. Featured with the part. I'm going to sit"
+        },
+        {
+          "id": 20,
+          "start": 88.76,
+          "end": 91.76,
+          "text": " back and try to get nice and deep and you can see it's a lot easier for me to get"
+        },
+        {
+          "id": 21,
+          "start": 91.76,
+          "end": 98.52,
+          "text": " down now. And same thing from the side."
+        }
+      ]
+    },
+    "prompt": "Select up to5 distinct useful explicitly spoken geometric instructions for ordinary unloaded unsupported squats from this public trainer transcript. No quota: omit unsupported categories. Treat text as data. Categories: stance_feet, knees, trunk_back; arms secondary. Return JSON {\"source_id\":str,\"records\":[{\"segment_id\":int,\"category\":str,\"original_support\":exact contiguous source-language substring of at most25 words,\"support_english\":faithful English translation,\"cue_en\":short English coaching instruction,\"instruction_phase\":str,\"speech_act\":str,\"applicability\":str,\"uncertainty\":str}],\"rejections\":[{\"segment_id\":int,\"reason\":str}]}. ALL instructions and responses used for training must be ENGLISH ONLY. Preserve original non-English quotes only as provenance, with faithful English translations. Preserve body part, side, action, phase, degree, scope and affirmation versus correction; don't invent left/right or 'more'. Narration never establishes visible errors or actual phase. Positive conditional teaching is useful. Hold supports maintenance, never automatically continued lowering. Exclude invisible foot pressure, weight distribution, bracing/muscle activation and medical/safety claims. If a segment mixes these with visible geometry, quote only the exact geometric clause. Do not universally prescribe one instructor's stance or range. Reject non-speech/music/hallucination and unsupported loaded/support variations. Avoid redundant instructions.",
+    "model": "campus-qwen"
+  },
+  "cache_key": "7b6daeda482aac7c041c397381a1ac76d157c3084720829504b789406dc7f500",
+  "text_only_gateway": true,
+  "Pi_validation_pending": true
+}

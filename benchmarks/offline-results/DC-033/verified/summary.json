@@ -1,0 +1,177 @@
+{
+  "source_recordings": 3,
+  "bank_cycles": 14,
+  "diagnostic_query_cycles": 10,
+  "metrics": [
+    "four_angles",
+    "bilateral_mean",
+    "four_angles_phase_warp",
+    "bilateral_mean_phase_warp"
+  ],
+  "reload_comparisons_passed": 152,
+  "new_extractions": 0,
+  "optimizer_runs": 0,
+  "elapsed_seconds": 0.9148089583031833,
+  "threshold_selected": false,
+  "calibrated_correctness": false,
+  "deployment_changed": false,
+  "summary": {
+    "four_angles": {
+      "recording_disjoint_development": {
+        "marine-bodyweight": {
+          "cycles": 4,
+          "median": 16.405543878552393,
+          "min": 13.253949135548734,
+          "max": 18.300591183304377
+        },
+        "mmfit-w16": {
+          "cycles": 10,
+          "median": 15.28480421738476,
+          "min": 13.253949135548734,
+          "max": 18.71817203061089
+        }
+      },
+      "same_recording_LOCO_baseline": {
+        "marine-bodyweight": {
+          "cycles": 4,
+          "median": 5.504772805620101,
+          "min": 4.877784669709333,
+          "max": 6.996031579818815
+        },
+        "mmfit-w16": {
+          "cycles": 10,
+          "median": 4.948083226420842,
+          "min": 3.658485777701718,
+          "max": 7.13435317576103
+        }
+      },
+      "w20_diagnostic_query_no_bank_fit": {
+        "mmfit-w20": {
+          "cycles": 10,
+          "median": 9.979526970073593,
+          "min": 9.076856071772703,
+          "max": 10.792382212089903
+        }
+      }
+    },
+    "bilateral_mean": {
+      "recording_disjoint_development": {
+        "marine-bodyweight": {
+          "cycles": 4,
+          "median": 15.807328819186331,
+          "min": 12.277154111937696,
+          "max": 17.92537638686644
+        },
+        "mmfit-w16": {
+          "cycles": 10,
+          "median": 14.769941518727142,
+          "min": 12.277154111937696,
+          "max": 18.382380825473135
+        }
+      },
+      "same_recording_LOCO_baseline": {
+        "marine-bodyweight": {
+          "cycles": 4,
+          "median": 5.03604762941037,
+          "min": 4.711787637146629,
+          "max": 5.859564445702999
+        },
+        "mmfit-w16": {
+          "cycles": 10,
+          "median": 4.329851454659135,
+          "min": 2.864490090818747,
+          "max": 6.546083682114293
+        }
+      },
+      "w20_diagnostic_query_no_bank_fit": {
+        "mmfit-w20": {
+          "cycles": 10,
+          "median": 8.256854290616467,
+          "min": 6.614801033753792,
+          "max": 9.796854279411999
+        }
+      }
+    },
+    "four_angles_phase_warp": {
+      "recording_disjoint_development": {
+        "marine-bodyweight": {
+          "cycles": 4,
+          "median": 13.537023747484596,
+          "min": 12.517824721899606,
+          "max": 14.981858062213412
+        },
+        "mmfit-w16": {
+          "cycles": 10,
+          "median": 14.548421928303686,
+          "min": 12.517824721899606,
+          "max": 16.71493253175834
+        }
+      },
+      "same_recording_LOCO_baseline": {
+        "marine-bodyweight": {
+          "cycles": 4,
+          "median": 5.504772805620101,
+          "min": 4.877784669709333,
+          "max": 6.996031579818815
+        },
+        "mmfit-w16": {
+          "cycles": 10,
+          "median": 4.948083226420842,
+          "min": 3.658485777701718,
+          "max": 6.285838784770143
+        }
+      },
+      "w20_diagnostic_query_no_bank_fit": {
+        "mmfit-w20": {
+          "cycles": 10,
+          "median": 9.979526970073593,
+          "min": 9.076856071772703,
+          "max": 10.792382212089903
+        }
+      }
+    },
+    "bilateral_mean_phase_warp": {
+      "recording_disjoint_development": {
+        "marine-bodyweight": {
+          "cycles": 4,
+          "median": 13.07579303344788,
+          "min": 11.907801134011457,
+          "max": 14.705391708569264
+        },
+        "mmfit-w16": {
+          "cycles": 10,
+          "median": 14.100947804298455,
+          "min": 11.907801134011457,
+          "max": 15.70365066605276
+        }
+      },
+      "same_recording_LOCO_baseline": {
+        "marine-bodyweight": {
+          "cycles": 4,
+          "median": 5.03604762941037,
+          "min": 4.711787637146629,
+          "max": 5.859564445702999
+        },
+        "mmfit-w16": {
+          "cycles": 10,
+          "median": 4.329851454659135,
+          "min": 2.864490090818747,
+          "max": 6.010265065751853
+        }
+      },
+      "w20_diagnostic_query_no_bank_fit": {
+        "mmfit-w20": {
+          "cycles": 10,
+          "median": 8.256854290616467,
+          "min": 6.614801033753792,
+          "max": 9.796854279411999
+        }
+      }
+    }
+  },
+  "output_hashes": {
+    "input-manifest.json": "826a331cbf9471eef884ed19015f51d4da9790d1bf112fba8e5c45c93ea461bd",
+    "landmark-audit.json": "0f9ec6f68eccbdb0278da0901baa766b347dc4ddd2122046731f4d57592dd597",
+    "ablation-results.json": "f22513375d291d93b7b3f0271e314f6eb7a38cf8057db7f10dc241c293610a81"
+  }
+}

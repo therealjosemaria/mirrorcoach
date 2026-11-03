@@ -1,0 +1,85 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "MdUaeVJGyR0",
+      "source_family": "UCPDohXN6jIefij0p3hA_4vw",
+      "split": "development",
+      "rights_status": "license_unknown_user_authorized_private_project_preparation_not_cleared",
+      "declared_context": "How to Perform a Squat / Part 3: The Air Squat;source assertions conditional;visualstateunknown;privatepreparationnotmodeladmission",
+      "segments": [
+        {
+          "id": "MdUaeVJGyR0-p0-1",
+          "start": 6.800000000000001,
+          "end": 16.66,
+          "text": "Okay, so now we've moved past chair squats and tap squats. I'm going to show you how to do a regular air squat once you feel comfortable holding",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "MdUaeVJGyR0-p3-6",
+          "start": 18.16,
+          "end": 31.74,
+          "text": "Feet underneath your shoulders, chest is going to stay up. We're going to push our hips down and back, and we're going to drive our knees out. You can use your hands in front or above you for help. So we're going to drive down and back to about a parallel position and up.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "MdUaeVJGyR0-p7-8",
+          "start": 32.32,
+          "end": 48.84,
+          "text": "So we're going to come down here and up from the side, down and back, and up. And if that's too low, you can always put an object under there and return to the tap squat.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "transcript-led-ranges-v1",
+    "prompt_sha256": "f251186906685a9c59792bd29de419c6edc861974e8df64c9ad3da143fa52582",
+    "max_output_tokens": 1400
+  },
+  "response": {
+    "id": "chatcmpl-acba87c5377d3835",
+    "object": "chat.completion",
+    "created": 1793606543,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"records\": [\n    {\n      \"segment_id\": \"MdUaeVJGyR0-p3-6\",\n      \"support\": \"Feet underneath your shoulders, chest is going to stay up. We're going to push our hips down and back, and we're going to drive our knees out.\",\n      \"instruction_paraphrase\": \"Position feet under shoulders, keep chest up, push hips down and back, and drive knees out.\",\n      \"exercise\": \"Squat\",\n      \"variant\": \"Air Squat\",\n      \"phase\": \"Setup and Execution\",\n      \"applicability\": \"General air squat performance\",\n      \"uncertainty\": \"ASR unverified; visual demonstration not confirmed\",\n      \"relevance_score\": 3,\n      \"relevance_reason\": \"Explicitly states setup and movement cues for the air squat.\",\n      \"candidate_segment_ids\": [\n        \"MdUaeVJGyR0-p3-6\"\n      ]\n    },\n    {\n      \"segment_id\": \"MdUaeVJGyR0-p7-8\",\n      \"support\": \"if that's too low, you can always put an object under there and return to the tap squat.\",\n      \"instruction_paraphrase\": \"If the depth is too low, place an object underneath to limit range and return to tap squat.\",\n      \"exercise\": \"Squat\",\n      \"variant\": \"Air Squat / Tap Squat\",\n      \"phase\": \"Range Modification\",\n      \"applicability\": \"When full parallel depth is not achievable\",\n      \"uncertainty\": \"ASR unverified; specific object type not specified\",\n      \"relevance_score\": 2,\n      \"relevance_reason\": \"Provides a specific modification cue for depth limitation.\",\n      \"candidate_segment_ids\": [\n        \"MdUaeVJGyR0-p7-8\"\n      ]\n    }\n  ],\n  \"abstentions\": [\n    {\n      \"segment_id\": \"MdUaeVJGyR0-p0-1\",\n      \"reason\": \"Segment introduces the topic and mentions comfort with holding, but does not contain explicit biomechanical coaching instructions or cues for the movement itself.\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 700,
+      "total_tokens": 1199,
+      "completion_tokens": 499,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "error_type": "ValueError",
+  "validation_reason": "Support is not a faithful short source span",
+  "latency_seconds": 5.417535957880318,
+  "status": "rejected_output_not_training_admitted"
+}

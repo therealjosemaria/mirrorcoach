@@ -1,0 +1,1969 @@
+{
+  "created_at_utc": "2026-11-02T15:33:29.234221+00:00",
+  "authoritative_split": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+  "authoritative_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "approved_training_sources_inspected": 70,
+  "sealed_or_validation_media_or_transcripts_read": 0,
+  "readiness_counts": {
+    "cached_transcript_available": 6,
+    "pi_asr_or_timestamped_onscreen_instruction_needed": 15,
+    "caption_metadata_available_retrieval_pending": 49
+  },
+  "total_approved_training_duration_seconds": 7805.851248,
+  "all_audio_wav16k_mono_pcm16_bytes_if_needed": 249787240,
+  "new_100_source_extension_processing": "accepted_canonical_v4_training_only",
+  "no_installation_or_model_calls": true,
+  "collection_stopped_at100": true,
+  "entries": [
+    {
+      "source_id": "551837",
+      "family": "USMC_FFI_2017_Holfinger",
+      "publisher": "USMC_FFI_2017_Holfinger",
+      "assigned_role": "training_pool",
+      "source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/551837.mp4",
+      "duration_seconds": 27.285333,
+      "metadata_path": null,
+      "cached_asr": [
+        {
+          "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/551837/raw-asr.json",
+          "sha256": "fee869e05838928be9f667858086c4c7f70f5a88e4b575afc867ce6a2e024ee2",
+          "source_hash_bound": true,
+          "binding_present": true,
+          "segment_count": 4,
+          "language": "en",
+          "teacher_packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/551837/teacher-packet.json",
+          "teacher_selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/551837/teacher-extraction.json"
+        }
+      ],
+      "cached_asr_source_bound_ready": true,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "cached_transcript_available",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "AjS8ibRzTiU",
+      "family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "publisher": "Get Strong with Emily",
+      "assigned_role": "training_pool",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/AjS8ibRzTiU-480p.mp4",
+      "duration_seconds": 168.669751,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/AjS8ibRzTiU.metadata.json",
+      "cached_asr": [
+        {
+          "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/AjS8ibRzTiU/raw-asr.json",
+          "sha256": "f30dfe172205619bf473680c4b99ad23f5f9a3602dc4b75e065e948310fba9ca",
+          "source_hash_bound": true,
+          "binding_present": true,
+          "segment_count": 31,
+          "language": "en",
+          "teacher_packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/AjS8ibRzTiU/teacher-packet.json",
+          "teacher_selection": null
+        }
+      ],
+      "cached_asr_source_bound_ready": true,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "cached_transcript_available",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "mqYI2gZwHdg",
+      "family": "UCC21yx8sI8vV2lcgsKJs51g",
+      "publisher": "OMNIFUNCTION",
+      "assigned_role": "training_pool",
+      "source_sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/mqYI2gZwHdg-480p.mp4",
+      "duration_seconds": 93.181678,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/mqYI2gZwHdg.metadata.json",
+      "cached_asr": [
+        {
+          "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/mqYI2gZwHdg/raw-asr.json",
+          "sha256": "d1b474afe3ff85d62cbf20713d0a73349caa3da8e6890ab46277c97bc5988272",
+          "source_hash_bound": true,
+          "binding_present": true,
+          "segment_count": 19,
+          "language": "en",
+          "teacher_packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/mqYI2gZwHdg/teacher-packet.json",
+          "teacher_selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/mqYI2gZwHdg/teacher-extraction.json"
+        }
+      ],
+      "cached_asr_source_bound_ready": true,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "cached_transcript_available",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "_cejdPlc4qw",
+      "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+      "publisher": "Paul Sandburg Fitness",
+      "assigned_role": "training_pool",
+      "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/_cejdPlc4qw-480p.mp4",
+      "duration_seconds": 44.326893,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/_cejdPlc4qw.metadata.json",
+      "cached_asr": [
+        {
+          "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/batch02/_cejdPlc4qw/raw-asr.json",
+          "sha256": "b92303536007acca22f1fd7cf55f1026fbc2a1f29a6aa61f2677409b92785695",
+          "source_hash_bound": true,
+          "binding_present": true,
+          "segment_count": 9,
+          "language": "en",
+          "teacher_packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/batch02/_cejdPlc4qw/teacher-packet.json",
+          "teacher_selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/batch02/_cejdPlc4qw/teacher-extraction.json"
+        }
+      ],
+      "cached_asr_source_bound_ready": true,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "cached_transcript_available",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "B5qiRNa2BBM",
+      "family": "UCcf215MCeKPhNEzVlIjjp-w",
+      "publisher": "Nick Korderas",
+      "assigned_role": "training_pool",
+      "source_sha256": "5e17f606d7519d3c9c2f971d05a1a006685f3e09d962be14dbc7ae89ab839b1a",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/B5qiRNa2BBM-480p.mp4",
+      "duration_seconds": 7.894785,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/B5qiRNa2BBM.metadata.json",
+      "cached_asr": [
+        {
+          "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/batch02/B5qiRNa2BBM/raw-asr.json",
+          "sha256": "8614173341636770fc00f6f9d4331eb73a2fceebab838b57e7cbf9d099a9117c",
+          "source_hash_bound": true,
+          "binding_present": true,
+          "segment_count": 1,
+          "language": "en",
+          "teacher_packet": null,
+          "teacher_selection": null
+        }
+      ],
+      "cached_asr_source_bound_ready": true,
+      "native_automatic_caption_languages": [
+        "pt-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "cached_transcript_available",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "3R2OsX6JMAs",
+      "family": "UCY-yLExd-G6XW7oM8cVhzIw",
+      "publisher": "Il Coach ti segue",
+      "assigned_role": "training_pool",
+      "source_sha256": "9cba4aca89f14436d67184f1d8e022e41bd0b19fed1bc62dae1a9c99859a3238",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3R2OsX6JMAs-480p.mp4",
+      "duration_seconds": 8.266304,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3R2OsX6JMAs.metadata.json",
+      "cached_asr": [
+        {
+          "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/batch02/3R2OsX6JMAs/raw-asr.json",
+          "sha256": "f19c46453948a332ca304ef577ce0fb9691adad9fffbbee91d5c5c341b1ddc22",
+          "source_hash_bound": true,
+          "binding_present": true,
+          "segment_count": 1,
+          "language": "en",
+          "teacher_packet": null,
+          "teacher_selection": null
+        }
+      ],
+      "cached_asr_source_bound_ready": true,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "cached_transcript_available",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "9Jg8CGu0VHE",
+      "family": "UCen0PcgSmq0VRUpnFmKDFNw",
+      "publisher": "Get Fit Done (formerly This is Fit Workouts)",
+      "assigned_role": "training_pool",
+      "source_sha256": "a54c7f4887980e3546b536e0840615e289b757d2d9206b578f9d593dfc9c35fe",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/9Jg8CGu0VHE-480p.mp4",
+      "duration_seconds": 9.775601,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/9Jg8CGu0VHE.metadata.json",
+      "cached_asr": [
+        {
+          "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/batch02/9Jg8CGu0VHE/raw-asr.json",
+          "sha256": "d05554fdebd555d3fd56c454412328518d572a89e91a917e0050f6155ec77d0a",
+          "source_hash_bound": true,
+          "binding_present": true,
+          "segment_count": 0,
+          "language": "en",
+          "teacher_packet": null,
+          "teacher_selection": null
+        }
+      ],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "aznbQpkS2Wc",
+      "family": "UCmUcStXNJDGeEtGh3H5_L9g",
+      "publisher": "Coach Misch",
+      "assigned_role": "training_pool",
+      "source_sha256": "61f119561aeb668fe2bdaccaf50edaf2e9c6e28dd483e535f20a3d6e75964ff9",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/aznbQpkS2Wc-480p.mp4",
+      "duration_seconds": 13.722993,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/aznbQpkS2Wc.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "YvTlg_gW4B4",
+      "family": "UCo4SAkSR7dpKUBmI4_HdGWg",
+      "publisher": "Inma Enrimon",
+      "assigned_role": "training_pool",
+      "source_sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/YvTlg_gW4B4-480p.mp4",
+      "duration_seconds": 185.597098,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/YvTlg_gW4B4.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "es-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "AO99m52vrTM",
+      "family": "UCztZqjnY6Lr_vJZENqJmLfQ",
+      "publisher": "DavidSebas LC",
+      "assigned_role": "training_pool",
+      "source_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/AO99m52vrTM-480p.mp4",
+      "duration_seconds": 59.930703,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/AO99m52vrTM.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "es-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "FoQzGbnn9Cg",
+      "family": "UCu_cu1jydm-RMCpOhmzmEDw",
+      "publisher": "KineSaludTV",
+      "assigned_role": "training_pool",
+      "source_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/FoQzGbnn9Cg-480p.mp4",
+      "duration_seconds": 344.537687,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/FoQzGbnn9Cg.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "es-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "mOAnotMbBls",
+      "family": "UC9UmAKhoPASFQJn1hJJcv1A",
+      "publisher": "Zanon Macedo",
+      "assigned_role": "training_pool",
+      "source_sha256": "a8c43a137401ae9fb0103746d6ac770290510f9368db63bb1295d1ecd73958da",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/mOAnotMbBls-480p.mp4",
+      "duration_seconds": 134.466757,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/mOAnotMbBls.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-US-orig",
+        "pt-orig",
+        "es-US-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "HFnSsLIB7a4",
+      "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+      "publisher": "Strength Side",
+      "assigned_role": "training_pool",
+      "source_sha256": "1dd32773a2b03c018e6a258f1681dac36e8d8faf2aa38bba43b138a0d19d6148",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/HFnSsLIB7a4-registered.mp4",
+      "duration_seconds": 371.504467,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/HFnSsLIB7a4.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "JjI2zj6eSxI",
+      "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "publisher": "CrossFit",
+      "assigned_role": "training_pool",
+      "source_sha256": "4151d9d2cd27b104f29105b6415b561af7799c401a4b5bbb0a6c3bdbb273f7e7",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/JjI2zj6eSxI-registered.mp4",
+      "duration_seconds": 139.923447,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/JjI2zj6eSxI.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "BMZiC83SpF8",
+      "family": "UCQfuVTFgdPvZzINuSsiDEAA",
+      "publisher": "Dr. Carl Baird",
+      "assigned_role": "training_pool",
+      "source_sha256": "381a0e3c273ec80ef33b80962abcfab0418295451255ec438597a2cc34a95744",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/BMZiC83SpF8-registered.mp4",
+      "duration_seconds": 262.757007,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/BMZiC83SpF8.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "d6JniqUD92Y",
+      "family": "UCa46M147OvDWTr6ZkCB2PYw",
+      "publisher": "Fitness4Life Physical Therapy",
+      "assigned_role": "training_pool",
+      "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/d6JniqUD92Y-registered.mp4",
+      "duration_seconds": 128.12771,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/d6JniqUD92Y.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "IHApHfNA2Ag",
+      "family": "UCZ0l8OzzQvaG2eOMqiOiZjw",
+      "publisher": "Hinge Health",
+      "assigned_role": "training_pool",
+      "source_sha256": "99a089848bb9561936ee055acceab177db31c7531ded49c20ff97277698ec2c5",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/IHApHfNA2Ag-registered.mp4",
+      "duration_seconds": 68.963265,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/IHApHfNA2Ag.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "Lk7l09-m1LU",
+      "family": "UCx0iVVV9Oj20rI_rrjyc5Dw",
+      "publisher": "Canberra Physio & Pilates Postnatal",
+      "assigned_role": "training_pool",
+      "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/Lk7l09-m1LU-registered.mp4",
+      "duration_seconds": 61.2078,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/Lk7l09-m1LU.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "t_QsjDtqHN4",
+      "family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "publisher": "Healthfx Physiotherapy",
+      "assigned_role": "training_pool",
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/t_QsjDtqHN4-registered.mp4",
+      "duration_seconds": 109.691066,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/t_QsjDtqHN4.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "MnPuHBh48bA",
+      "family": "UC_ruB7qtdk4KufASPRuWhZA",
+      "publisher": "GMB Fitness (Praxis)",
+      "assigned_role": "training_pool",
+      "source_sha256": "af618debf241aa3529de6741e2e329c6a8d6c61d8fa6905eafc3631f67ed0d41",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/MnPuHBh48bA-registered.mp4",
+      "duration_seconds": 292.942948,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/MnPuHBh48bA.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "otzWCWpuW-A",
+      "family": "UCy_cuwmA9gnABoe-YIT0tyQ",
+      "publisher": "Athlean-XX for Women",
+      "assigned_role": "training_pool",
+      "source_sha256": "6dcb2c90098424fe3aa245456d805fe03d58388311b1f5f4be7953f77b6762b1",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/otzWCWpuW-A-registered.mp4",
+      "duration_seconds": 468.485805,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/otzWCWpuW-A.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [
+        "en"
+      ],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "cB0cOX7gePg",
+      "family": "UCGku32OWE9nnRKrJiA4UlKA",
+      "publisher": "Nerd Fitness",
+      "assigned_role": "training_pool",
+      "source_sha256": "4f7fa1f79fe7446c5808db0c6e189f5963d3b975b236bb167be16e066d606764",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/cB0cOX7gePg-registered.mp4",
+      "duration_seconds": 360.693667,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/cB0cOX7gePg.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig",
+        "de-DE-orig",
+        "hi-orig",
+        "id-orig",
+        "it-orig",
+        "ja-orig",
+        "ml-orig",
+        "pl-orig",
+        "pt-BR-orig",
+        "te-orig"
+      ],
+      "creator_subtitle_languages": [
+        "en-ehkg1hFWq8A"
+      ],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "8uoaYwS6iFM",
+      "family": "IUHealth_TavioHenson",
+      "publisher": "IUHealth_TavioHenson",
+      "assigned_role": "training_pool",
+      "source_sha256": "e15c09f8411343326ac22e3533907520d650013ccb708f67da9ff7458ff9d16a",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/IUHealth-480p.mp4",
+      "duration_seconds": 69.775964,
+      "metadata_path": null,
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "P-yaD24bUE8",
+      "family": "UCIvSfdLy4M2v3EUHcw0_xaw",
+      "publisher": "Runna",
+      "assigned_role": "training_pool",
+      "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/P-yaD24bUE8-480p.mp4",
+      "duration_seconds": 46.811429,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/P-yaD24bUE8.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "2t3Ab7a2ZM4",
+      "family": "UC90wt9iHiKWtSUFf1fvIU1g",
+      "publisher": "Passion.io",
+      "assigned_role": "training_pool",
+      "source_sha256": "146734e0c73fcbaf124772bd564a1b0aa995ffdd19c5de32fa542ebd5faf79ce",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/2t3Ab7a2ZM4-480p.mp4",
+      "duration_seconds": 120.209705,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/2t3Ab7a2ZM4.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "xqvCmoLULNY",
+      "family": "UCM1Nde-9eorUhq-teaWlgUA",
+      "publisher": "XHIT Daily",
+      "assigned_role": "training_pool",
+      "source_sha256": "b09d574027ae5a1538d994c963822f7fe96910016e5314a900fc5dc0298450e2",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/xqvCmoLULNY-480p.mp4",
+      "duration_seconds": 48.320726,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/xqvCmoLULNY.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "l83R5PblSMA",
+      "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+      "publisher": "PureGym",
+      "assigned_role": "training_pool",
+      "source_sha256": "7633b74e992de6f1e02efd990238f97d2012bb073e3886d30eaf6984ea308fcd",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/l83R5PblSMA-480p.mp4",
+      "duration_seconds": 16.532608,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/l83R5PblSMA.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "family": "UCANHPTFjTMoL45WjQ2qaokg",
+      "publisher": "FITTR",
+      "assigned_role": "training_pool",
+      "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/Ul2idJKmpAc-480p.mp4",
+      "duration_seconds": 64.644354,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/Ul2idJKmpAc.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "H1H1WKSm5CU",
+      "family": "UCVGc6lazG7F15H1YUmpZLlQ",
+      "publisher": "Vast Fitness Academy",
+      "assigned_role": "training_pool",
+      "source_sha256": "fcd79039e2b623123d48a10230a1d8825707facd6f0058f5bb2c926fe3c29d52",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/H1H1WKSm5CU-480p.mp4",
+      "duration_seconds": 179.44381,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/H1H1WKSm5CU.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "ckvHymGK3s0",
+      "family": "UCQfuVTFgdPvZzINuSsiDEAA",
+      "publisher": "Dr. Carl Baird",
+      "assigned_role": "training_pool",
+      "source_sha256": "a551b8d48c31fcf8458c1dc257c9042bbfc1438e0279ac531794c4b0276b166d",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/ckvHymGK3s0-480p.mp4",
+      "duration_seconds": 54.891973,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/ckvHymGK3s0.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "YaXPRqUwItQ",
+      "family": "UC8QZDYMwbYyjW71pWK30gog",
+      "publisher": "Mind Body Soul",
+      "assigned_role": "training_pool",
+      "source_sha256": "8918d6242cd084952572729b514c58988b8671e42b278bf471132779f071d7f0",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/YaXPRqUwItQ-480p.mp4",
+      "duration_seconds": 161.889524,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/YaXPRqUwItQ.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "NGttLyYktTw",
+      "family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+      "publisher": "wearecult",
+      "assigned_role": "training_pool",
+      "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/NGttLyYktTw-480p.mp4",
+      "duration_seconds": 55.309932,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/NGttLyYktTw.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "hi-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "RClKKQqsvXA",
+      "family": "UCndvbnArPZw7jHRmE9qBcFg",
+      "publisher": "Buff Dudes Workouts",
+      "assigned_role": "training_pool",
+      "source_sha256": "309e03b622ed9b87f69311f548168313367838f08c28e5e5e0989fbbb358a519",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/RClKKQqsvXA-480p.mp4",
+      "duration_seconds": 224.676281,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/RClKKQqsvXA.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "rMvwVtlqjTE",
+      "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "publisher": "CrossFit",
+      "assigned_role": "training_pool",
+      "source_sha256": "9a87d799ba27c1ea2a5b3600a68de1323f5a9412087913fceb975911fa255f63",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/rMvwVtlqjTE-480p.mp4",
+      "duration_seconds": 60.116463,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/rMvwVtlqjTE.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "BADXwVRkyO8",
+      "family": "UCCyANo4b8WOJJeI1AFcVgWw",
+      "publisher": "KJ - Support Team",
+      "assigned_role": "training_pool",
+      "source_sha256": "39b7bcad62b0ec1e8dd29782eed13ae977bcc11cb47fee6f396aa22635ccb4ab",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/BADXwVRkyO8-480p.mp4",
+      "duration_seconds": 63.854875,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/BADXwVRkyO8.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "3gqTBy0KlxM",
+      "family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+      "publisher": "Wodstar",
+      "assigned_role": "training_pool",
+      "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3gqTBy0KlxM-480p.mp4",
+      "duration_seconds": 37.477007,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3gqTBy0KlxM.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "MdUaeVJGyR0",
+      "family": "UCPDohXN6jIefij0p3hA_4vw",
+      "publisher": "Washington Park Chiropractic",
+      "assigned_role": "training_pool",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/MdUaeVJGyR0-480p.mp4",
+      "duration_seconds": 49.412063,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/MdUaeVJGyR0.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "iiKn5FiVUjI",
+      "family": "UCCgDGih2kSp0A6W_0cVYuaQ",
+      "publisher": "OPEX Fitness",
+      "assigned_role": "training_pool",
+      "source_sha256": "e7cd5b9f5c1e47877ce215d683e150096e29e34b02a764d311eed46e9b70f15c",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/iiKn5FiVUjI-480p.mp4",
+      "duration_seconds": 9.98458,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/iiKn5FiVUjI.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "TJ3Vdv0Acaw",
+      "family": "UCAsEmv7e4bcKbyVYcrDJxWA",
+      "publisher": "Form First",
+      "assigned_role": "training_pool",
+      "source_sha256": "f99a084d28755b7b70ee633139b399db0a47b39705c45d07edfe8275a7343934",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/TJ3Vdv0Acaw-480p.mp4",
+      "duration_seconds": 105.581134,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/TJ3Vdv0Acaw.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "zhGVm7IBPuY",
+      "family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+      "publisher": "UCLA",
+      "assigned_role": "training_pool",
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/zhGVm7IBPuY-480p.mp4",
+      "duration_seconds": 47.577687,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/zhGVm7IBPuY.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "B1-PSPaVhFs",
+      "family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+      "publisher": "We Lift You",
+      "assigned_role": "training_pool",
+      "source_sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/B1-PSPaVhFs-480p.mp4",
+      "duration_seconds": 54.520454,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/B1-PSPaVhFs.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [
+        "en"
+      ],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "K8ovxSsUON0",
+      "family": "UClUvbX0fRNEQh1g3NzryrFg",
+      "publisher": "Plymouth Crossfit Lower Town",
+      "assigned_role": "training_pool",
+      "source_sha256": "675d89ea5fb2578a60ea86331d2e1c8a97dfdc16cd82b78c87dce4c43e1607ff",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/K8ovxSsUON0-480p.mp4",
+      "duration_seconds": 115.426395,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/K8ovxSsUON0.metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "aUpuffoGm_A",
+      "family": "UCNt_Rs-4zNCcr0Tag-Tk9ng",
+      "publisher": "Seric Andr\u00e9s",
+      "assigned_role": "training_pool",
+      "source_sha256": "540d74975057777447959e183d84dbbb9bda581694e71f3edd682119d561e85b",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/aUpuffoGm_A-registered.mp4",
+      "duration_seconds": 25.123991,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/aUpuffoGm_A.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "ar-orig",
+        "en-US-orig",
+        "pt-BR-orig",
+        "es-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "iIIqHDGH0B8",
+      "family": "UCpXCrn_wGaA1XC0o91bmaHA",
+      "publisher": "Shapeshift Wellness",
+      "assigned_role": "training_pool",
+      "source_sha256": "db77bc543d0a4f0b6ff34d2072b10873437104cda5db0289c1f70ac9a522b8a3",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/iIIqHDGH0B8-registered.mp4",
+      "duration_seconds": 276.085261,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/iIIqHDGH0B8.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "oN0mB5oLXHY",
+      "family": "UCmVPDTBuR2S35eg6gOgDKxw",
+      "publisher": "Mathew Hawkes",
+      "assigned_role": "training_pool",
+      "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/oN0mB5oLXHY-registered.mp4",
+      "duration_seconds": 128.359909,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/oN0mB5oLXHY.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "ar-orig",
+        "bn-orig",
+        "nl-NL-orig",
+        "fr-FR-orig",
+        "de-DE-orig",
+        "iw-orig",
+        "hi-orig",
+        "id-orig",
+        "it-orig",
+        "ja-orig",
+        "ko-orig",
+        "ml-orig",
+        "pl-orig",
+        "pt-BR-orig",
+        "pa-orig",
+        "ru-orig",
+        "es-US-orig",
+        "ta-orig",
+        "te-orig",
+        "uk-orig",
+        "vi-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "6NrRS08ZpIk",
+      "family": "UCiFio83cHZZPbHp8_ZHGCdw",
+      "publisher": "CHI Health",
+      "assigned_role": "training_pool",
+      "source_sha256": "40dfbc60ceadc4232c295769355f01cd136ea0eef5f55280fac4432e85881859",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/6NrRS08ZpIk-registered.mp4",
+      "duration_seconds": 190.728707,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/6NrRS08ZpIk.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "WTaypN04omQ",
+      "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+      "publisher": "Athletic Expression",
+      "assigned_role": "training_pool",
+      "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/WTaypN04omQ-registered.mp4",
+      "duration_seconds": 52.291338,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/WTaypN04omQ.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "UXJrBgI2RxA",
+      "family": "UCSpVHeDGr9UbREhRca0qwsA",
+      "publisher": "Howcast",
+      "assigned_role": "training_pool",
+      "source_sha256": "f2a328285c7654e6aa7278c61fe82cf703a31f6499b9c105de127705113c64aa",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/UXJrBgI2RxA-registered.mp4",
+      "duration_seconds": 146.053515,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/UXJrBgI2RxA.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [
+        "en-i7LFIGUQP0g"
+      ],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "jGQ8_IMPQOY",
+      "family": "UCSpVHeDGr9UbREhRca0qwsA",
+      "publisher": "Howcast",
+      "assigned_role": "training_pool",
+      "source_sha256": "b5ae10c123af949d899d0c24257a81952acdd493b08585d6f685604d12893bab",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/jGQ8_IMPQOY-registered.mp4",
+      "duration_seconds": 73.793016,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/jGQ8_IMPQOY.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [
+        "en-i7LFIGUQP0g"
+      ],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "hkbGJH0FG-w",
+      "family": "UCkIGrE5QHJlrLb9YeWpCWyg",
+      "publisher": "Kranos Calistenia",
+      "assigned_role": "training_pool",
+      "source_sha256": "2f24d6a2294f8676b52ada7595b9d96b6a9e5f64eeb96e496b35213de2c081af",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/hkbGJH0FG-w-registered.mp4",
+      "duration_seconds": 85.681633,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/hkbGJH0FG-w.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "ko-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "s7i94Okznns",
+      "family": "UCHyG8OOEKeI7LzL35u-0PMw",
+      "publisher": "Rodrigo Zago Treinador",
+      "assigned_role": "training_pool",
+      "source_sha256": "94daafcb1f57341f9c7b6c96f6f8bcb2370307c5f0b692cd7dc74f8e9562b33f",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/s7i94Okznns-registered.mp4",
+      "duration_seconds": 101.517642,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/s7i94Okznns.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "pt-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "1Tdm1czsrRc",
+      "family": "UCfc5d3a0c_a2LdU_PVHm89g",
+      "publisher": "Meu Personal Online",
+      "assigned_role": "training_pool",
+      "source_sha256": "12e282a2fa896f0cf52c772f2f40854d61bb2e5740b33714eb2207323a366da8",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/1Tdm1czsrRc-registered.mp4",
+      "duration_seconds": 40.216961,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/1Tdm1czsrRc.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-US-orig",
+        "pt-orig",
+        "es-US-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "BfVfYHp-XwI",
+      "family": "UC8l55a9htW9_ErUnASKpYHw",
+      "publisher": "Dra. Mari Rabello",
+      "assigned_role": "training_pool",
+      "source_sha256": "b94401cf7bb5d9d9e5b945d9db075ef5dced04bff7af5f1cb9e561721c8af7b4",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/BfVfYHp-XwI-registered.mp4",
+      "duration_seconds": 63.994195,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/BfVfYHp-XwI.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "pt-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "C9aaOKVs33o",
+      "family": "UC5ub5QoESoA3ly_pnqZVsqA",
+      "publisher": "Sara Bento",
+      "assigned_role": "training_pool",
+      "source_sha256": "de851ec1b6b8d259436588eac45398e465fdddc06ec61cca04cc41e6d8583247",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/C9aaOKVs33o-registered.mp4",
+      "duration_seconds": 121.347483,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/C9aaOKVs33o.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "LI4VnIgwkG8",
+      "family": "UCRKk-Vqbj4Uhe1SQSREFFrw",
+      "publisher": "University Orthopedics",
+      "assigned_role": "training_pool",
+      "source_sha256": "b865e41e46ac00046ea0b189e3bb23cb9bcbdeef02b721451f2137aff7d121af",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/LI4VnIgwkG8-registered.mp4",
+      "duration_seconds": 207.911474,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/LI4VnIgwkG8.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "wj1B_AuIBFU",
+      "family": "UC7Q8UwUfkyXVjNy22o8ntNQ",
+      "publisher": "Studio Chiropratico Atlas",
+      "assigned_role": "training_pool",
+      "source_sha256": "b678f981beaf773e8b8ad47ce6d33db63497a294a46d720b3829a75fbfdffe38",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/wj1B_AuIBFU-registered.mp4",
+      "duration_seconds": 43.885714,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/wj1B_AuIBFU.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "VlBAp3zchVM",
+      "family": "UCcgvgLgtPf0SikgS6pOTupw",
+      "publisher": "iPhysio Perth",
+      "assigned_role": "training_pool",
+      "source_sha256": "bf5704a233a30fa4d916f0eb879c0a3dd11d2db52162d87a804e3e14107658bf",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/VlBAp3zchVM-registered.mp4",
+      "duration_seconds": 46.439909,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/VlBAp3zchVM.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "OMsKuGqWZuA",
+      "family": "UCT9CgZo1Olw_kBbP-7uceKw",
+      "publisher": "Nicole Sifuentes",
+      "assigned_role": "training_pool",
+      "source_sha256": "553694fc77989e1fc58e5bed18149326b5f764ee317522cc537f2165c5ca26a3",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/OMsKuGqWZuA-registered.mp4",
+      "duration_seconds": 34.133333,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/OMsKuGqWZuA.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "TzeD7vRnThs",
+      "family": "UCIwQwvTTa4vMmRB3Aa26B1Q",
+      "publisher": "Todd Jarratt",
+      "assigned_role": "training_pool",
+      "source_sha256": "0a3bf8d7cd1fc06cef403f5634333feb587c943e6185ca61e0aa55aa80efef9c",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/TzeD7vRnThs-registered.mp4",
+      "duration_seconds": 98.313288,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/TzeD7vRnThs.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "a_fb6Kz7FQg",
+      "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "publisher": "CrossFit",
+      "assigned_role": "training_pool",
+      "source_sha256": "e0ed737a06537be49aff270a7fff7e178ab5e34a59368d2243d834e47f078566",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/a_fb6Kz7FQg-registered.mp4",
+      "duration_seconds": 32.600816,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/a_fb6Kz7FQg.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "9jzO-mRvLok",
+      "family": "UC0c1gOh_U3TaONypVyMWvdg",
+      "publisher": "Royal Navy",
+      "assigned_role": "training_pool",
+      "source_sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/9jzO-mRvLok-registered.mp4",
+      "duration_seconds": 40.216961,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/9jzO-mRvLok.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "jQr-Zo4m0os",
+      "family": "UCEtMRF1ywKMc4sf3EXYyDzw",
+      "publisher": "ScottHermanFitness",
+      "assigned_role": "training_pool",
+      "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/jQr-Zo4m0os-registered.mp4",
+      "duration_seconds": 142.616961,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/jQr-Zo4m0os.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [
+        "en",
+        "es"
+      ],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "iczbNSZEGIU",
+      "family": "UCNRMF4aKRFUCdzvJVBEMFdQ",
+      "publisher": "WODprep",
+      "assigned_role": "training_pool",
+      "source_sha256": "d05b31d36b155706da597d65cfdfcbe6993be33fec959d14413fa13361bda633",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/iczbNSZEGIU-registered.mp4",
+      "duration_seconds": 468.201067,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/iczbNSZEGIU.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "bn-orig",
+        "nl-NL-orig",
+        "en-orig",
+        "fr-FR-orig",
+        "de-DE-orig",
+        "iw-orig",
+        "hi-orig",
+        "id-orig",
+        "it-orig",
+        "ja-orig",
+        "ko-orig",
+        "ml-orig",
+        "pl-orig",
+        "pt-BR-orig",
+        "pa-orig",
+        "ru-orig",
+        "es-US-orig",
+        "ta-orig",
+        "te-orig",
+        "uk-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "xuf1czJv-XI",
+      "family": "UCPEAYzwc7QJg4DL5x6U3AEQ",
+      "publisher": "Babylon",
+      "assigned_role": "training_pool",
+      "source_sha256": "9c7c3a8cf2295c48d80b38284fe62d12f5c4fdda2345f77340be362cb8b64313",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/xuf1czJv-XI-registered.mp4",
+      "duration_seconds": 85.124354,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/xuf1czJv-XI.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "ar-orig",
+        "bn-orig",
+        "nl-NL-orig",
+        "en-orig",
+        "fr-FR-orig",
+        "de-DE-orig",
+        "iw-orig",
+        "hi-orig",
+        "id-orig",
+        "it-orig",
+        "ja-orig",
+        "ko-orig",
+        "ml-orig",
+        "pl-orig",
+        "pt-BR-orig",
+        "pa-orig",
+        "ru-orig",
+        "ta-orig",
+        "te-orig",
+        "uk-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "qHpnfBfNglc",
+      "family": "UCx3OuVURpwh-UYamOrw-b4A",
+      "publisher": "Milwaukee Journal Sentinel",
+      "assigned_role": "training_pool",
+      "source_sha256": "36f996d82f16830df77543f979d49556d37abc11def432a4d23416891066a82a",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/qHpnfBfNglc-registered.mp4",
+      "duration_seconds": 212.091066,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/qHpnfBfNglc.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [
+        "en-orig"
+      ],
+      "creator_subtitle_languages": [],
+      "status": "caption_metadata_available_retrieval_pending",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "C_VtOYc6j5c",
+      "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "publisher": "CrossFit",
+      "assigned_role": "training_pool",
+      "source_sha256": "b8aab144eba8ad976f470818826a654c0a6667e1717fdbbaee33b47299f84058",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/C_VtOYc6j5c-registered.mp4",
+      "duration_seconds": 41.470839,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/C_VtOYc6j5c.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "1kuST7SGrfY",
+      "family": "UCaUpUfTpXzbuHCUC1eVNcRQ",
+      "publisher": "Treinador Lucas Pereira",
+      "assigned_role": "training_pool",
+      "source_sha256": "3e58330b74b1902fde50acde5c99217b9c60124bfe866b7c460a2a983a2eee3a",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/1kuST7SGrfY-registered.mp4",
+      "duration_seconds": 22.430476,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/1kuST7SGrfY.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "d8KXVntvekw",
+      "family": "UCC6hmRFRy2VP2VyZRNB-lwQ",
+      "publisher": "Biblioteca dos exerc\u00edcios",
+      "assigned_role": "training_pool",
+      "source_sha256": "6add2d275a50dfd7853ee98847e96cf7248400a237d9d1557bf826cdf77684dd",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/d8KXVntvekw-registered.mp4",
+      "duration_seconds": 18.901043,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/d8KXVntvekw.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "FU-52jZsvFc",
+      "family": "UCCpKbXGaAyPdA-CL7UvO5Zg",
+      "publisher": "Italo Sousa",
+      "assigned_role": "training_pool",
+      "source_sha256": "521529f7bb088619e7674e0efcbb8223fb0cd08c3d28debea54bb3866c5118e0",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/FU-52jZsvFc-registered.mp4",
+      "duration_seconds": 40.449161,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/FU-52jZsvFc.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    },
+    {
+      "source_id": "3fWITYtl3Ws",
+      "family": "UC3JD6MuajsM_VcYUnW_zXfQ",
+      "publisher": "Julio Tomaz - Biblioteca de Muscula\u00e7\u00e3o Online",
+      "assigned_role": "training_pool",
+      "source_sha256": "ff9c54a2788d3603684462fcefd09c5c9b61494c3a8b60fa39a9cd2f410b4e18",
+      "source_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3fWITYtl3Ws-registered.mp4",
+      "duration_seconds": 17.461406,
+      "metadata_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3fWITYtl3Ws.preview-metadata.json",
+      "cached_asr": [],
+      "cached_asr_source_bound_ready": false,
+      "native_automatic_caption_languages": [],
+      "creator_subtitle_languages": [],
+      "status": "pi_asr_or_timestamped_onscreen_instruction_needed",
+      "no_new_source_processing_performed": true,
+      "teacher_axes_priority": [
+        "stance_feet",
+        "knees",
+        "back_torso"
+      ],
+      "arms": "secondary_only",
+      "pressure_or_muscle_activation_ground_truth": "excluded_from_visual_training_targets",
+      "alignment_gate": "Narration is instruction intent, not proof of visible squat motion. Preserve standing/rest and separate actual movement phases."
+    }
+  ]
+}

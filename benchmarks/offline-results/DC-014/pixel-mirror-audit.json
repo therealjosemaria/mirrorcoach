@@ -1,0 +1,52 @@
+{
+  "direct": {
+    "left_knee_degrees": {
+      "median_degrees": 6.39683027713329,
+      "maximum_degrees": 18.71999497272165
+    },
+    "right_knee_degrees": {
+      "median_degrees": 4.462481754453165,
+      "maximum_degrees": 36.967181058083554
+    },
+    "left_hip_degrees": {
+      "median_degrees": 7.197169891333701,
+      "maximum_degrees": 22.429493012694365
+    },
+    "right_hip_degrees": {
+      "median_degrees": 5.35847136206349,
+      "maximum_degrees": 23.855290706745805
+    }
+  },
+  "global_left_right_swap": {
+    "left_knee_degrees": {
+      "median_degrees": 4.241675960207843,
+      "maximum_degrees": 24.113666603084454
+    },
+    "right_knee_degrees": {
+      "median_degrees": 8.183940914008204,
+      "maximum_degrees": 23.392700235060502
+    },
+    "left_hip_degrees": {
+      "median_degrees": 3.26630543074182,
+      "maximum_degrees": 14.87786859919916
+    },
+    "right_hip_degrees": {
+      "median_degrees": 8.264626066025421,
+      "maximum_degrees": 24.96654670863039
+    }
+  },
+  "mirror_component_summary": {
+    "frames": 224,
+    "completed_bounded_cycles": 4,
+    "prefix_checks_passed": true,
+    "first_rep_development_refined_errors_seconds": {
+      "descent_start": -0.1,
+      "bottom_reached": 0.050000000000000044,
+      "ascent_start": 0.012499999999999956,
+      "standing_reached": -0.02499999999999991
+    },
+    "first_rep_development_refined_mae_seconds": 0.04687499999999998
+  },
+  "input_transform": "horizontal_flip_before_inference",
+  "limits": "Actual pixel-level synthetic reflection of same training recording, not real mirror/glasses or unseen-person accuracy. Both fixed global side hypotheses reported; no per-frame best-side selection."
+}

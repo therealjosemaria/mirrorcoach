@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "NGttLyYktTw",
+      "source_family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+      "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+      "segments": [
+        {
+          "id": "back-cult-profile-hold",
+          "start": 31.7,
+          "end": 32.6,
+          "text": "Keep your chest upright in the entire move.",
+          "asr_uncertainty": "Original instruction segment times retained separately; source-supported later visual demonstration recut after QA."
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "back-cult-profile-hold",
+        "start": 31.7,
+        "end": 32.6,
+        "support": "Keep your chest upright in the entire move.",
+        "instruction_paraphrase": "Keep your chest upright."
+      }
+    ]
+  },
+  "local_derivation": {
+    "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/NGttLyYktTw.response.json",
+    "raw_teacher_sha256": "2261a42d08de38f9fa513cc6be276b298ce1ef0df567d6cb01c6e619398fe624",
+    "reason": "Exclude camera cut/answer callout or fading frames, using actual source-frame bounds",
+    "new_university_requests": 0
+  }
+}

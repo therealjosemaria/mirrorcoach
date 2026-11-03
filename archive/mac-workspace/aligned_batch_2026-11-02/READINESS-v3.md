@@ -1,0 +1,78 @@
+# Multilingual aligned dataset v3 — preparation complete, no training
+
+46four-second windows from14source recordings/publishergroups. Ordinarycompatible
+motion now spans6publishergroups(12motionwindows),up from4in v2. There are12standing
+contexts,7transitions,2held-posture explanationwindows,and3limited/insufficient-view
+windows,alongside22motionwindows. Publishergroups are not verified independent
+people or expertcredentials. No collectionmanifest was changed.
+
+Three newSpanish-narrated families are preserved inSpanish:InmaEnrimon,
+DavidSebasLC,andKineSaludTV. DavidSebas adds one immediatelyusable same-video
+ordinarysquat action-instruction family;totalusable ordinaryactioncriteria now
+Emily+DavidSebas(twofamilies). OtherSpanishsourcecriteria remain conditional or
+uncertain,not automaticcorrectivetruth. Fourteennewtargets stay inSpanish.
+
+Original-language publicautomaticcaptions were available for allfourremaining
+sources plusOVR,so no multilingualmodeldownload/install was needed. Existing
+small.en was not used forSpanish. Rawcaptions,wordstarts anddisplaydurations
+preserved;normalizedends use nextspokencaption and are not exactspeech/phase
+boundaries.194Spanishsegments plus26English/music segments retained. No subjective
+listening or humanverifiedtranscript claim.
+
+Separate Englishtranslations preserve originalSpanish as authoritative:
+- Inma:56Qwentranslatedsegments,withuncertaintyflags.
+- DavidSebas:Qwenreturned17/18andmergedtailmeaning;rawfailedresponse retained.
+  Assistantprovided18explicitlylabelled,source-alignedliteraltranslations.
+- KineSaludTV:translationrequest failed withHTTPError(codewasnotcaptured);no retry.
+  Assistantprovided120literaltranslations with [unclear] andallflaggeduncertain.
+  Theheavilygarbledfullcaption/translationisnotadmittedaswholetrainingtext.
+
+ThreeSpanish extractionrequests produced7span-validproposals plus1abstention.
+Three translationrequests:onecomplete,onecoveragefailure,oneHTTPfailure.8814known
+responseusage tokens;failedHTTPusageunknown. No credentials/media/reservedcontent
+uploaded. Onlylicensedtext processed. Rawoutputs,Spanishparaphrases,separateEnglish
+translations and explicitcuration notes retained. No silentprovider-successfallback.
+
+## Actual aligned evidence
+
+DavidSebas27–31s:foregroundperson lowers bybendinglegs/movinghipsback;caption
+25.84–32.2s supports “Flexiona las piernas y lleva la cadera hacia atrás.”
+36–40s supports lowering/rising.10–14sand20–24sarestillstandingsetupdespitespoken
+squat descriptions. Mirrorreflectionisnotanindependentperson/rep/sample.
+
+Inma11–15sand20–24s:standing explanation.75–79sisasource-labelledpositive
+squat withcuts/zoom;limitedview,noautomaticcue.140–144sheld-posture explanation,
+not continuousreps. Knee-not-past-toe andlumbar-straight claims remain sourceclaims,
+notuniversalrules,injurylabels or skeleton-basedspinalcurvaturemeasurements.
+Qwen“kneesatankleheight”translationwasnotacceptedasananatomicalinstruction.
+
+Kine0–4s:lowerbodyoffscreen,soinsufficientview,notassumedstandingsquat.
+118–122s:heldsquatstartsascent;122–126s:visibleloweringtowarddeephold.
+153–157s:stillheldsquatalthoughnarrationdescribesrising.216–220s:standingexplanation
+todescent. Activationclaimscannotbeobservedfrompose;nounsupportedactivationfault.
+CoachMischhasmusic-onlycaptions:visualordinarysquats/standingsetupareusable,but
+no coachingvoicewasinvented. Sharedgeneralcriterionlinksareexplicitcross-source.
+
+OVRwasaddedafterthefour:fullbodymotion28–32s,standing3–7sand20–24s,motiontotestend
+32–36s. Captionsdefineforceplate/asymmetryassessment,not aformcoachinglesson.
+Noformcuewasinventedandassessmenttempoisnotanordinaryreferencepace. Equipment/
+graphvisibilitydoesnotprovidecalibratednumericalpressure/asymmetrygroundtruthhere.
+
+Source/language/phase,drillintent,originaltime/hash,attribution/licenseevidence,
+captionuncertainty,viewevidence andconditionalcue/abstentiontargetsarelinked.
+19sourceinstructioncriteria retained;notalladmittedasautomaticcorrectivecuecriteria.
+
+## Readiness and limits
+
+Qualifiedv3snapshot:16sources=14aligned+2reserved.SchoolofCalisthenicsvalidation
+andLanceGoykefinaltest remain untouched—noASR,teacher,alignmentorderivatives.
+NooldMarine/BOSTresultspresentedasfreshholdout. Prioradapters31/51/cleanbase60
+preserved;nonepromoted. Nofilesdeleted,nopaidcompute,newsoftwareoroptimizerupdates.
+
+Readyforoneboundedactualtraining/evaluation of visualcontext,abstention,native
+Spanish/generalteaching andconditionalapplication. Notproof of necessaryform
+correction,preciseknee/footbiomechanics orinjuryriskprediction. Cycleledger preserves
+baseline,changes,fixedmetrics,failedtranslationevidence,costs,andpromotiondecision.
+Trainingmustsamplebyfamily/context,notoversamplenearlyadjacentwindowsorforceall
+holds/assessmentclipsintoordinarytempo. Reservedvalidationcanbeusedonceafterrecipe
+freeze;finaltestmustremainseparatefromrepeateddevelopment.

@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "Lk7l09-m1LU",
+  "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+  "source_bytes": 2345582,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/Lk7l09-m1LU-registered.mp4",
+  "source_family": "Canberra Physio & Pilates Postnatal",
+  "source_context": "Ordinary unsupported bodyweight squats in a three-view composite with narration. All camera views and repeats are one source recording, never separate acquired videos. Preserve publisher aliases LisaLouiseFitness and CanberraPhysio.",
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/Lk7l09-m1LU/raw-asr.json",
+    "sha256": "ec82b4e5a3d72d452d8a1e5188817fe5787053e9cc85d46c447be2b5fdf3c722"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/Lk7l09-m1LU/packet.json",
+    "packet_sha256": "af773d138039a51c903b16e2e5f28aba68aaf067a7f4631878da56bdcb6a4f2c",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/Lk7l09-m1LU/validated-source-selection.json",
+    "selection_sha256": "3c646b4add7e59d142b5e866572d3f409b5dbef5e81f7ecb707032e4c006c829",
+    "response_model": null,
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 2,
+  "context_padding_seconds": 1.5,
+  "merged_section_count": 1,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+        "start_us": 28566667,
+        "end_us": 43466667,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+        "frame_crop": {
+          "x": 244,
+          "y": 44,
+          "width": 152,
+          "height": 272
+        }
+      },
+      "source_id": "Lk7l09-m1LU",
+      "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "source_url": "https://www.youtube.com/watch?v=Lk7l09-m1LU",
+      "source_family": "Canberra Physio & Pilates Postnatal",
+      "source_start": 28.566667,
+      "source_end": 43.466667,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/Lk7l09-m1LU/cache/ce1927dbd11ad42adb6b01dd27e467d5316fffb2649258354323ada0196521bc.mkv",
+      "section_sha256": "03a9980eb28f3b0aca06aba15741ccab04a69330865118d85161e9cddac557d5",
+      "bytes": 1763112,
+      "duration_seconds": 14.9,
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 447,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 28.566667,
+        "max_frame_mapping_error_seconds": 0.0003340000000022769,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 28.566689342403627,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 1.2931492235511541,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop_from_original": {
+        "x": 244,
+        "y": 44,
+        "width": 152,
+        "height": 272
+      },
+      "cache_hit": true,
+      "selection_ids": [
+        "canberra-chest-maintenance",
+        "canberra-knee-direction"
+      ],
+      "transcript_links": [
+        {
+          "id": 4,
+          "source_start": 22.68,
+          "source_end": 30.04,
+          "included_source_start": 28.566667,
+          "included_source_end": 30.04,
+          "text": " Take at the hips first, so you sit back rather than letting your knees come over your toes.",
+          "section_audio_start": 0,
+          "section_audio_end": 1.4733106575963717,
+          "section_video_start": 0,
+          "section_video_end": 1.4733330000000002,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 5,
+          "source_start": 30.04,
+          "source_end": 37.24,
+          "included_source_start": 30.04,
+          "included_source_end": 37.24,
+          "text": " Your chest should be up and open, eyes looking ahead to keep neck and spine alignment.",
+          "section_audio_start": 1.4733106575963717,
+          "section_audio_end": 8.673310657596375,
+          "section_video_start": 1.4733330000000002,
+          "section_video_end": 8.673333000000003,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 6,
+          "source_start": 37.24,
+          "source_end": 41.96,
+          "included_source_start": 37.24,
+          "included_source_end": 41.96,
+          "text": " Drive the knees out towards your toes, don't let them collapse in.",
+          "section_audio_start": 8.673310657596375,
+          "section_audio_end": 13.393310657596373,
+          "section_video_start": 8.673333000000003,
+          "section_video_end": 13.393333000000002,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 7,
+          "source_start": 41.96,
+          "source_end": 47.8,
+          "included_source_start": 41.96,
+          "included_source_end": 43.466667,
+          "text": " Only go as low down as feels comfortable that you can do with correct technique and control.",
+          "section_audio_start": 13.393310657596373,
+          "section_audio_end": 14.899977657596374,
+          "section_video_start": 13.393333000000002,
+          "section_video_end": 14.9,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        }
+      ]
+    }
+  ],
+  "section_payload_bytes": 1763112,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/Lk7l09-m1LU/cache/ce1927dbd11ad42adb6b01dd27e467d5316fffb2649258354323ada0196521bc.mkv",
+      "sha256": "03a9980eb28f3b0aca06aba15741ccab04a69330865118d85161e9cddac557d5",
+      "bytes": 1763112,
+      "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "source_start": 28.566667,
+      "source_end": 43.466667
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "authoritative_family_split_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "assigned_role": "training_pool"
+  },
+  "transcript_link_count": 4,
+  "payload_reduction_bytes": 582470,
+  "payload_reduction_percent": 24.832642815301277
+}

@@ -1,0 +1,5 @@
+import pathlib,json
+p=pathlib.Path(__file__).parent;parent=json.loads((p.parent/'split-audit-2026-11-03/family-split-v1.json').read_text());family={r['source_family_id']:r['assigned_role'] for r in parent['roles']}
+for sid in ['IaInMN_WZDM','iIIqHDGH0B8','oN0mB5oLXHY','90zm6D6FHH0','6NrRS08ZpIk','GvrvBJYaOSM','5C9cXLIhltE','K6rQt3EgYa0','WTaypN04omQ']:
+ m=json.loads((p/(sid+'.preview-metadata.json')).read_text());a=[x for x in m['formats'] if (x.get('acodec') or '').startswith('mp4a') and x.get('vcodec')=='none' and x.get('protocol')=='https'];print(json.dumps({'source_id':sid,'channel':m.get('channel'),'channel_id':m.get('channel_id'),'duration':m['duration'],'aac_tracks':len(a),'audio_languages':list({x.get('language') for x in a}),'original_audio_tracks':[x['format_id'] for x in a if 'original' in x.get('format_note','').lower()],'automatic_caption_languages':list(m.get('automatic_captions',{}))[:6],'matching_frozen_family_role':family.get(m.get('channel_id'))}))
+print('split_files',[x.name for x in (p.parent/'split-audit-2026-11-03').glob('family-split*.json')])

@@ -1,0 +1,184 @@
+[
+  {
+    "id": "4KmY44Xsg2w-72-85-general_next_rep_instruction",
+    "source_id": "4KmY44Xsg2w",
+    "source_sha256": "28441c6146dbe6818c6eb4e288c6910aed93009dd3869bba3e9b46ebfd8b61a3",
+    "source_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/private_alignment_23_2026-11-03/sources/4KmY44Xsg2w-480p.mp4",
+    "source_duration": 172.501043,
+    "source_family": "UCW6EenBHb_KF-eaFRE3gXnA",
+    "upstream_split": "reserved_family_holdout_pending_context_review",
+    "split": "development",
+    "start": 72,
+    "end": 85,
+    "caption_segment_ids": [
+      "4KmY44Xsg2w-joined-s22-s22"
+    ],
+    "caption_segments": [
+      {
+        "id": "4KmY44Xsg2w-joined-s22-s22",
+        "start": 63.96,
+        "end": 66.34,
+        "text": "you're dropping your pelvis",
+        "original_segment_ids": [
+          "4KmY44Xsg2w-s22"
+        ]
+      }
+    ],
+    "instruction_support": [
+      {
+        "segment_id": "4KmY44Xsg2w-joined-s22-s22",
+        "text": "you're dropping your pelvis"
+      }
+    ],
+    "exercise": "bodyweight_squat",
+    "variant": "ordinary_bodyweight",
+    "phase": "lowering_bottom_rising",
+    "visible_applicability": "Barefoot unweighted demonstrator;chair present but not used;fullbody lowering and rising.",
+    "target": {
+      "activity": "squat",
+      "cue": "Lower the hips into the squat.",
+      "correction": null,
+      "intent": "general_next_rep_instruction",
+      "unknown": "No necessary correction,foot-pressure distribution,3D rotation or injury risk established."
+    },
+    "requested_intent": "general_next_rep_instruction",
+    "role": "positive_demonstration",
+    "selection_state": "admitted",
+    "review_method": "assistanttargetedsourceframes+rawinstruction;notclinicalacceptance",
+    "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/private_alignment_23_2026-11-03/4KmY44Xsg2w/candidate-preview.jpg",
+    "criterion_id": null,
+    "producer": "Qwenexact-spanproposalthenassistantvisual/contextcuration",
+    "target_kind": "generalteachingorintentionalabstention;notnecessaryfaultlabel",
+    "priority": "oneapplicablesource-supportedcue;notmedicalpriority",
+    "exclusion_reason": null,
+    "rights_status": "license_unknown_user_authorized_private_project_preparation_not_cleared",
+    "sampling": {
+      "model_num_frames": 16,
+      "max_side": 384,
+      "temporal_policy": "uniformboundedrange;nominalbintimesnotexactphases;noassumptionfullrep"
+    },
+    "original_source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/4KmY44Xsg2w-480p.mp4",
+    "run_split": "development_evaluation"
+  },
+  {
+    "id": "kLmOTbcqi1w-35-47-general_next_rep_instruction",
+    "source_id": "kLmOTbcqi1w",
+    "source_sha256": "f925b7d624fb580f700ac119a3bb862ca7031f3715941590647a98d9d4ea9433",
+    "source_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/private_alignment_23_2026-11-03/sources/kLmOTbcqi1w-480p.mp4",
+    "source_duration": 51.38576,
+    "source_family": "UCqMqoIcwsxD4Jtloc05UuiA",
+    "upstream_split": "reserved_family_holdout_pending_context_review",
+    "split": "development",
+    "start": 35,
+    "end": 47,
+    "caption_segment_ids": [
+      "kLmOTbcqi1w-joined-s4-s4"
+    ],
+    "caption_segments": [
+      {
+        "id": "kLmOTbcqi1w-joined-s4-s4",
+        "start": 19.86,
+        "end": 24.5,
+        "text": "hinging your hips backwards to sit me down. By now you should feel the weight in your quads",
+        "original_segment_ids": [
+          "kLmOTbcqi1w-s4"
+        ]
+      }
+    ],
+    "instruction_support": [
+      {
+        "segment_id": "kLmOTbcqi1w-joined-s4-s4",
+        "text": "hinging your hips backwards"
+      }
+    ],
+    "exercise": "bodyweight_squat",
+    "variant": "ordinary_bodyweight",
+    "phase": "standing_descent_bottom_ascent",
+    "visible_applicability": "Blue-shirted side-view fullbody squat at demonstrated regular pace.",
+    "target": {
+      "activity": "squat",
+      "cue": "Move the hips back into the squat.",
+      "correction": null,
+      "intent": "general_next_rep_instruction",
+      "unknown": "No necessary correction,foot-pressure distribution,3D rotation or injury risk established."
+    },
+    "requested_intent": "general_next_rep_instruction",
+    "role": "positive_demonstration",
+    "selection_state": "admitted",
+    "review_method": "assistanttargetedsourceframes+rawinstruction;notclinicalacceptance",
+    "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/private_alignment_23_2026-11-03/kLmOTbcqi1w/candidate-preview.jpg",
+    "criterion_id": null,
+    "producer": "assistantdirectrawsourcecuration;Qwenrejectedornospokeninstruction;no fakeQwensuccess",
+    "target_kind": "generalteachingorintentionalabstention;notnecessaryfaultlabel",
+    "priority": "oneapplicablesource-supportedcue;notmedicalpriority",
+    "exclusion_reason": null,
+    "rights_status": "license_unknown_user_authorized_private_project_preparation_not_cleared",
+    "sampling": {
+      "model_num_frames": 16,
+      "max_side": 384,
+      "temporal_policy": "uniformboundedrange;nominalbintimesnotexactphases;noassumptionfullrep"
+    },
+    "original_source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/kLmOTbcqi1w-480p.mp4",
+    "run_split": "development_evaluation"
+  },
+  {
+    "id": "m0GcZ24pK6k-6-20-general_next_rep_instruction",
+    "source_id": "m0GcZ24pK6k",
+    "source_sha256": "02b520fd174f07a4fd1dd8be2f5c877d0c0b75da6f0fb494bfc00f46ff7e3606",
+    "source_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/private_alignment_23_2026-11-03/sources/m0GcZ24pK6k-480p.mp4",
+    "source_duration": 37.082268,
+    "source_family": "UC4gDcpliWW_W3d09E3Ihp-Q",
+    "upstream_split": "reserved_family_holdout_pending_context_review",
+    "split": "development",
+    "start": 6,
+    "end": 20,
+    "caption_segment_ids": [
+      "m0GcZ24pK6k-onscreen-12"
+    ],
+    "caption_segments": [
+      {
+        "id": "m0GcZ24pK6k-onscreen-12",
+        "start": 12,
+        "end": 18,
+        "text": "Squat downwards",
+        "modality": "assistant_transcribed_visible_on_screen_text",
+        "review": "sourcepixelsinspected;notASR"
+      }
+    ],
+    "instruction_support": [
+      {
+        "segment_id": "m0GcZ24pK6k-onscreen-12",
+        "text": "Squat downwards"
+      }
+    ],
+    "exercise": "bodyweight_squat",
+    "variant": "ordinary_bodyweight",
+    "phase": "standing_descent_ascent",
+    "visible_applicability": "Fullbody side-view demonstration withon-screeninstruction;ASRonlyMusicisnotnarration.",
+    "target": {
+      "activity": "squat",
+      "cue": "Lower into the squat.",
+      "correction": null,
+      "intent": "general_next_rep_instruction",
+      "unknown": "No necessary correction,foot-pressure distribution,3D rotation or injury risk established."
+    },
+    "requested_intent": "general_next_rep_instruction",
+    "role": "positive_demonstration",
+    "selection_state": "admitted",
+    "review_method": "assistanttargetedsourceframes+rawinstruction;notclinicalacceptance",
+    "review_evidence": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/private_alignment_23_2026-11-03/m0GcZ24pK6k/candidate-preview.jpg",
+    "criterion_id": null,
+    "producer": "assistantdirectrawsourcecuration;Qwenrejectedornospokeninstruction;no fakeQwensuccess",
+    "target_kind": "generalteachingorintentionalabstention;notnecessaryfaultlabel",
+    "priority": "oneapplicablesource-supportedcue;notmedicalpriority",
+    "exclusion_reason": null,
+    "rights_status": "license_unknown_user_authorized_private_project_preparation_not_cleared",
+    "sampling": {
+      "model_num_frames": 16,
+      "max_side": 384,
+      "temporal_policy": "uniformboundedrange;nominalbintimesnotexactphases;noassumptionfullrep"
+    },
+    "original_source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/m0GcZ24pK6k-480p.mp4",
+    "run_split": "development_evaluation"
+  }
+]

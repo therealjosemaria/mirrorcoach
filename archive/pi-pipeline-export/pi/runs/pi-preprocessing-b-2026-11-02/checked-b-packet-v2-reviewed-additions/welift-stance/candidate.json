@@ -1,0 +1,228 @@
+{
+  "unit_id": "welift-stance",
+  "source_id": "B1-PSPaVhFs",
+  "family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+  "publisher": "We Lift You",
+  "source_sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Stand with legs slightly wider than shoulder-width and toes rotated outward."
+  },
+  "supports": [
+    {
+      "segment_id": 1,
+      "source_context_segment_ids": [
+        "1"
+      ],
+      "source_quote": "legs a little bit wider than your shoulder width",
+      "English_support": "legs a little bit wider than your shoulder width",
+      "raw_teacher_cue": "Stand with legs slightly wider than shoulder width.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    },
+    {
+      "segment_id": 2,
+      "source_context_segment_ids": [
+        "2"
+      ],
+      "source_quote": "toes rotated outward",
+      "English_support": "toes rotated outward",
+      "raw_teacher_cue": "Rotate toes outward.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    4.8,
+    14.56
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/B1-PSPaVhFs.response.json",
+  "raw_teacher_sha256": "b9151c0e8a5d06ec43bcb60b77f509112f6af72627e770a4e423de2946d31686",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/B1-PSPaVhFs/raw-asr.json",
+  "raw_transcript_sha256": "bb3375e5ac1c4307f120e80614de75bad173655f8cbdd1b54ab4055385c6e5e7",
+  "original_instruction_windows": [
+    {
+      "id": 1,
+      "start": 4.8,
+      "end": 11.28,
+      "text": " First, start by standing up pro with legs a little bit wider than your shoulder width"
+    },
+    {
+      "id": 2,
+      "start": 11.28,
+      "end": 14.56,
+      "text": " and your toes rotated outward."
+    }
+  ],
+  "visual_recut": false,
+  "visual_recut_reason": null,
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-stance/frames/frame-01.jpg",
+        "sha256": "6de99aaf873e0180d30270c6558bc7e9280ad5dd805bec237da621ae694d3d5f",
+        "section_pts_seconds": 1.5,
+        "source_pts_seconds": 4.8
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-stance/frames/frame-02.jpg",
+        "sha256": "0195d4c31bc309bf5192b397d878c50451fd97d047e959d60bd64e39d0c61836",
+        "section_pts_seconds": 2.9,
+        "source_pts_seconds": 6.199999999999999
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-stance/frames/frame-03.jpg",
+        "sha256": "582f444ca5dfa5ad9213f117d948d7e2598184cb89f5a3921134e5c454dedd5c",
+        "section_pts_seconds": 4.267,
+        "source_pts_seconds": 7.567
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-stance/frames/frame-04.jpg",
+        "sha256": "8c963d0252edcbc227d2028bfa646f7ba02c209a7d98fead9349fe8395b42f07",
+        "section_pts_seconds": 5.667,
+        "source_pts_seconds": 8.966999999999999
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-stance/frames/frame-05.jpg",
+        "sha256": "12d8e72fdebc066674ff26cab139d6c2e598de370464e126766b1e5ac4397d13",
+        "section_pts_seconds": 7.067,
+        "source_pts_seconds": 10.367
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-stance/frames/frame-06.jpg",
+        "sha256": "f31d8a5344942978996920fb0f8d33b701b0726a249dc827a2e7d308f86b0f02",
+        "section_pts_seconds": 8.467,
+        "source_pts_seconds": 11.767
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-stance/frames/frame-07.jpg",
+        "sha256": "502fb8c03b92b296a60629abfaca22769d9daa1a4eb80c197e3253aff88cd24e",
+        "section_pts_seconds": 9.833,
+        "source_pts_seconds": 13.133
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-stance/frames/frame-08.jpg",
+        "sha256": "8151d6d4911f2493b24b4b12caddf0e943dc06c5c25439b4a64cbb0e423dbebd",
+        "section_pts_seconds": 11.233,
+        "source_pts_seconds": 14.533000000000001
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475",
+      "start_us": 3300000,
+      "end_us": 16066667,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "B1-PSPaVhFs",
+    "source_sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475",
+    "source_url": "https://www.youtube.com/watch?v=B1-PSPaVhFs",
+    "source_family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+    "source_start": 3.3,
+    "source_end": 16.066667,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/B1-PSPaVhFs/cache/8d821e59a04971285be39b80ce33bb886d30ac96d97e749ec22a416414b2bfb0.mkv",
+    "section_sha256": "65a13f2d1b54f92da1f1c3f7de8ade57da6082bba75d5c63b904dfd90fb801cd",
+    "bytes": 1670022,
+    "duration_seconds": 12.767,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 383,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 3.3,
+      "max_frame_mapping_error_seconds": 0.00033300000000124896,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 3.3,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.519955301657319,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "cache_hit": true,
+    "selection_ids": [
+      "welift-stance"
+    ],
+    "transcript_links": [
+      {
+        "id": 0,
+        "source_start": 0,
+        "source_end": 4.8,
+        "included_source_start": 3.3,
+        "included_source_end": 4.8,
+        "text": " Today we are going to talk about how to do body weight squats.",
+        "section_audio_start": 0,
+        "section_audio_end": 1.5,
+        "section_video_start": 0,
+        "section_video_end": 1.5,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 1,
+        "source_start": 4.8,
+        "source_end": 11.28,
+        "included_source_start": 4.8,
+        "included_source_end": 11.28,
+        "text": " First, start by standing up pro with legs a little bit wider than your shoulder width",
+        "section_audio_start": 1.5,
+        "section_audio_end": 7.9799999999999995,
+        "section_video_start": 1.5,
+        "section_video_end": 7.9799999999999995,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 2,
+        "source_start": 11.28,
+        "source_end": 14.56,
+        "included_source_start": 11.28,
+        "included_source_end": 14.56,
+        "text": " and your toes rotated outward.",
+        "section_audio_start": 7.9799999999999995,
+        "section_audio_end": 11.260000000000002,
+        "section_video_start": 7.9799999999999995,
+        "section_video_end": 11.260000000000002,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 3,
+        "source_start": 14.56,
+        "source_end": 19.84,
+        "included_source_start": 14.56,
+        "included_source_end": 16.066667,
+        "text": " Start the movement with a slight hip hinge by moving your hips backwards and go down",
+        "section_audio_start": 11.260000000000002,
+        "section_audio_end": 12.766666999999998,
+        "section_video_start": 11.260000000000002,
+        "section_video_end": 12.766666999999998,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "welift-stance",
+      "start": 4.8,
+      "end": 14.56,
+      "text": "First, start by standing up pro with legs a little bit wider than your shoulder width and your toes rotated outward.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

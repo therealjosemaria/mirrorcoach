@@ -1,0 +1,85 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "B1-PSPaVhFs",
+      "source_family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+      "split": "development",
+      "rights_status": "license_unknown_user_authorized_private_project_preparation_not_cleared",
+      "declared_context": "How to: Bodyweight Squats (Air squats);source assertions conditional;visualstateunknown;privatepreparationnotmodeladmission",
+      "segments": [
+        {
+          "id": "B1-PSPaVhFs-p2-3",
+          "start": 11.64,
+          "end": 23.82,
+          "text": "toes rotated outwards. Start the movement with a slight hip hinge by moving your hips backwards and go down as if you're sitting on a chair. Go down as much as",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "B1-PSPaVhFs-p4-5",
+          "start": 23.82,
+          "end": 35.8,
+          "text": "your mobility allows and then stand up. Make sure to keep your back straight and head neutral throughout the movement. Keep pushing through your heels and don't go",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "B1-PSPaVhFs-p6-7",
+          "start": 35.8,
+          "end": 43.54,
+          "text": "on your toes. Don't let your knees cave in throughout the movement as it will risk some injuries.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "transcript-led-ranges-v1",
+    "prompt_sha256": "f251186906685a9c59792bd29de419c6edc861974e8df64c9ad3da143fa52582",
+    "max_output_tokens": 1400
+  },
+  "response": {
+    "id": "chatcmpl-ad3bd6bfb0a178b0",
+    "object": "chat.completion",
+    "created": 1793606564,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"records\": [\n    {\n      \"segment_id\": \"B1-PSPaVhFs-p2-3\",\n      \"support\": \"Start the movement with a slight hip hinge by moving your hips backwards\",\n      \"instruction_paraphrase\": \"Initiate the descent with a hip hinge, moving hips backward.\",\n      \"exercise\": \"Bodyweight Squat\",\n      \"variant\": \"Air squat\",\n      \"phase\": \"Descent initiation\",\n      \"applicability\": \"General bodyweight squat execution\",\n      \"uncertainty\": \"ASR unverified; no visual confirmation of hip hinge execution.\",\n      \"relevance_score\": 3,\n      \"relevance_reason\": \"Explicit cue for movement initiation.\",\n      \"candidate_segment_ids\": [\n        \"B1-PSPaVhFs-p2-3\"\n      ]\n    },\n    {\n      \"segment_id\": \"B1-PSPaVhFs-p4-5\",\n      \"support\": \"Make sure to keep your back straight and head neutral throughout the movement\",\n      \"instruction_paraphrase\": \"Maintain a straight back and neutral head position during the movement.\",\n      \"exercise\": \"Bodyweight Squat\",\n      \"variant\": \"Air squat\",\n      \"phase\": \"Full range\",\n      \"applicability\": \"Postural alignment during squat\",\n      \"uncertainty\": \"ASR unverified; 'straight back' is a general cue, specific lumbar curvature not specified.\",\n      \"relevance_score\": 3,\n      \"relevance_reason\": \"Explicit postural cue for the entire movement.\",\n      \"candidate_segment_ids\": [\n        \"B1-PSPaVhFs-p4-5\"\n      ]\n    },\n    {\n      \"segment_id\": \"B1-PSPaVhFs-p4-5\",\n      \"support\": \"Keep pushing through your heels and don't go on your toes\",\n      \"instruction_paraphrase\": \"Drive force through the heels, avoiding rising onto the toes.\",\n      \"exercise\": \"Bodyweight Squat\",\n      \"variant\": \"Air squat\",\n      \"phase\": \"Full range\",\n      \"applicability\": \"Foot pressure distribution\",\n      \"uncertainty\": \"ASR unverified; specific heel pressure ratio not defined.\",\n      \"relevance_score\": 3,\n      \"relevance_reason\": \"Explicit cue for foot placement and force direction.\",\n      \"candidate_segment_ids\": [\n        \"B1-PSPaVhFs-p4-5\"\n      ]\n    },\n    {\n      \"segment_id\": \"B1-PSPaVhFs-p6-7\",\n      \"support\": \"Don't let your knees cave in throughout the movement\",\n      \"instruction_paraphrase\": \"Prevent knee valgus (caving in) during the movement.\",\n      \"exercise\": \"Bodyweight Squat\",\n      \"variant\": \"Air squat\",\n      \"phase\": \"Full range\",\n      \"applicability\": \"Knee alignment\",\n      \"uncertainty\": \"ASR unverified; 'cave in' implies medial deviation, specific degree not defined.\",\n      \"relevance_score\": 3,\n      \"relevance_reason\": \"Explicit alignment cue for knees.\",\n      \"candidate_segment_ids\": [\n        \"B1-PSPaVhFs-p6-7\"\n      ]\n    }\n  ],\n  \"abstentions\": []\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 623,
+      "total_tokens": 1380,
+      "completion_tokens": 757,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "error_type": "ValueError",
+  "validation_reason": "Unknown or repeated support",
+  "latency_seconds": 8.103340582922101,
+  "status": "rejected_output_not_training_admitted"
+}

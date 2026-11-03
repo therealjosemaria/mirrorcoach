@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "clip_id": "marine-bodyweight",
+  "source_id": "dvids-548443",
+  "sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+  "source_start_seconds": 17,
+  "source_end_seconds": 31,
+  "reviewer": "Jose",
+  "review_date": "2026-10-31",
+  "review_source": "Explicit conversation review of the linked 14-second clip",
+  "count_review": {
+    "status": "reviewer_accepted_with_cutoff_caveat",
+    "accepted_completed_repetitions": 5,
+    "final_repetition": {
+      "reviewer_decision": "Count as complete",
+      "visible_execution": "Ascending and nearly standing upright when the clip cuts off",
+      "terminal_standing_timestamp_status": "not_observed_due_to_clip_cutoff",
+      "training_policy": "Retain the accepted clip-level count; do not fabricate a fully observed terminal event or use the clip endpoint as its timestamp"
+    },
+    "partial_count": null,
+    "partial_count_note": "Reviewer explicitly accepted the final repetition as complete rather than assigning fractional credit"
+  },
+  "form_review": {
+    "status": "confirmed_whole_clip_judgement",
+    "verdict": "acceptable form for this bodyweight squat demonstration",
+    "stance": "proper",
+    "lower_body": "proper; primary assessment focus",
+    "upper_body": "proper; secondary stability and support for the lower body",
+    "observed_faults": [],
+    "fault_taxonomy_negative_labels": null
+  },
+  "tempo_review": {
+    "status": "approved_qualitatively",
+    "verdict": "proper speed for this demonstrated exercise",
+    "numerical_phase_durations": "not_reviewed",
+    "scope": "This clip's execution; not a universal cadence or numerical tolerance"
+  },
+  "phase_boundary_review": "not_reviewed; final return-to-standing endpoint censored by clip cutoff",
+  "admission": {
+    "whole_clip_form_and_tempo_reviewed": true,
+    "clip_count_accepted_with_cutoff_caveat": true,
+    "ready_for_integrated_temporal_training": false,
+    "remaining_gaps": [
+      "Reviewed phase and event timestamps with final-event censoring preserved",
+      "Reviewed specific fault definitions and positive fault examples",
+      "Participant and recording split audit",
+      "Independent evaluation coverage"
+    ]
+  }
+}

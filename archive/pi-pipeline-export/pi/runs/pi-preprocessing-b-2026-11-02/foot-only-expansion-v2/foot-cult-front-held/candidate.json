@@ -1,0 +1,186 @@
+{
+  "unit_id": "foot-cult-front-held",
+  "source_id": "NGttLyYktTw",
+  "family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+  "publisher": "wearecult",
+  "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Keep your feet shoulder-width apart."
+  },
+  "supports": [
+    {
+      "segment_id": 2,
+      "source_context_segment_ids": [
+        "2"
+      ],
+      "source_quote": "Start with your feet shoulder width apart.",
+      "English_support": "Start with your feet shoulder width apart.",
+      "raw_teacher_cue": "Position feet shoulder-width apart.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    28.5,
+    30.5
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/NGttLyYktTw.response.json",
+  "raw_teacher_sha256": "2261a42d08de38f9fa513cc6be276b298ce1ef0df567d6cb01c6e619398fe624",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/NGttLyYktTw/raw-asr.json",
+  "raw_transcript_sha256": "ec7da7bc897b5e1bf22583f81a0fe59cd6a6ea26b4c1a982e1a5039147fbf2d9",
+  "original_instruction_windows": [
+    {
+      "id": 2,
+      "start": 16.0,
+      "end": 21.0,
+      "text": " Start with your feet shoulder width apart."
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Same-source demonstrated stance persists into selected moving/held context; initial spoken instruction times retained separately",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-cult-front-held/frames/frame-01.jpg",
+        "sha256": "a4a74afc6f5a23caa9b0303db4738e1584ace5bb439c409bf62a79bab4a9938c",
+        "section_pts_seconds": 0.32,
+        "source_pts_seconds": 28.52
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-cult-front-held/frames/frame-02.jpg",
+        "sha256": "01c4632f02129fc6698411ab49261e48b4e6ff3cdcdd69ad2f433126e48fdcb9",
+        "section_pts_seconds": 0.6,
+        "source_pts_seconds": 28.8
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-cult-front-held/frames/frame-03.jpg",
+        "sha256": "a0185e93263e279d63f29de5d46c8cd0824cf9496aae3f6b6b840eafb2578646",
+        "section_pts_seconds": 0.88,
+        "source_pts_seconds": 29.08
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-cult-front-held/frames/frame-04.jpg",
+        "sha256": "b55c28df44537cf9abdbc731d77ba0999f3bd78a63298b536c27ac4a4016a122",
+        "section_pts_seconds": 1.16,
+        "source_pts_seconds": 29.36
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-cult-front-held/frames/frame-05.jpg",
+        "sha256": "b62684be673c48d8c06a13bf36e5c5f88798a61d5662c0b7e9c8a1aadc1b3090",
+        "section_pts_seconds": 1.44,
+        "source_pts_seconds": 29.64
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-cult-front-held/frames/frame-06.jpg",
+        "sha256": "4f11ca64a5913d4d46b8a8023781ef132b896be3c1a1f6b310d4635b6a0f5f2e",
+        "section_pts_seconds": 1.72,
+        "source_pts_seconds": 29.919999999999998
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-cult-front-held/frames/frame-07.jpg",
+        "sha256": "920e00ff5b2f44a23f7d34532fe21822588c2819ba0afaf18e3514e845a3050a",
+        "section_pts_seconds": 2.0,
+        "source_pts_seconds": 30.2
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-cult-front-held/frames/frame-08.jpg",
+        "sha256": "69b7efea433d2e2ad7f526be915c4a75964bc3c45734478869b3a7c7003467ab",
+        "section_pts_seconds": 2.28,
+        "source_pts_seconds": 30.48
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+      "start_us": 28200000,
+      "end_us": 30800000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop": {
+        "x": 280,
+        "y": 0,
+        "width": 298,
+        "height": 480
+      }
+    },
+    "source_id": "NGttLyYktTw",
+    "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+    "source_url": "https://www.youtube.com/watch?v=NGttLyYktTw",
+    "source_family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+    "source_start": 28.2,
+    "source_end": 30.8,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/foot-only-v2-sections-2026-11-02/NGttLyYktTw/cache/aae3de2a193eb934fe34c9499016d8b3ae0019d1b2ff57cb02ae540411ab235e.mkv",
+    "section_sha256": "e00429211515c6b92da2f3925408a552d3257980a5a4ee10884e2fdd8bbb2fc3",
+    "bytes": 468993,
+    "duration_seconds": 2.6002448979591835,
+    "container_duration_seconds": 2.6,
+    "decoded_audio_end_seconds": 2.6002448979591835,
+    "decoded_video_end_seconds": 2.599999999999999,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 65,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 28.2,
+      "max_frame_mapping_error_seconds": 3.552713678800501e-15,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 28.2,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.062509453855455,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": {
+      "x": 280,
+      "y": 0,
+      "width": 298,
+      "height": 480
+    },
+    "cache_hit": false,
+    "selection_ids": [
+      "foot-cult-front-held"
+    ],
+    "transcript_links": [
+      {
+        "id": 4,
+        "source_start": 27.0,
+        "source_end": 32.0,
+        "included_source_start": 28.2,
+        "included_source_end": 30.8,
+        "text": " Hinge your hips back and lower down till your hips are below your knees.",
+        "section_audio_start": 0,
+        "section_audio_end": 2.6000000000000014,
+        "section_video_start": 0,
+        "section_video_end": 2.6000000000000014,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "foot-cult-front-held",
+      "start": 28.5,
+      "end": 30.5,
+      "text": "Start with your feet shoulder width apart.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

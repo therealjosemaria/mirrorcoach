@@ -1,0 +1,13 @@
+{
+  "clip_id": "marine-bodyweight",
+  "video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+  "evaluation_scope": "First reviewed repetition, unchanged DC-006 estimator before tuning",
+  "boundary_error_seconds_estimate_minus_review": {
+    "descent_start": 0.15,
+    "ascent_start": 0.2,
+    "standing_reached": 0.4125
+  },
+  "mean_absolute_error_over_three_available_events_seconds": 0.25416666666666665,
+  "bottom_reached": "Not separately represented: estimator merges descent directly into ascent and omits the hold",
+  "limits": "Retrospective proposed-boundary error, not live detection delay or capture-to-audible latency. One repetition only; no universal or independent generalization claim."
+}

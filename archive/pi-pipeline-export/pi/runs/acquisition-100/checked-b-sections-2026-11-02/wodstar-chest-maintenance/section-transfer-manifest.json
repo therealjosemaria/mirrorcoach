@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "3gqTBy0KlxM",
+  "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+  "source_bytes": 894628,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3gqTBy0KlxM-480p.mp4",
+  "source_family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+  "source_context": "full_recording_retained_including_standing_rest_and_transitions",
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts/3gqTBy0KlxM/raw-asr.json",
+    "sha256": "24b52c24297f1fa3c1202d5b2e7e824ceec3145de6fedb8f09f25950715a7422"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/teacher-packet.json",
+    "packet_sha256": "2b1c9205c88bc79f1b5d2963005e447c8c1ccedd48ea2ee847630d0f8a7f03ca",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/validated-selection.json",
+    "selection_sha256": "d8ddc6e376964b02a1419c6b407b7711b294cb6c1bc47814a03a77821c2a792e",
+    "response_model": null,
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 1,
+  "context_padding_seconds": 1.5,
+  "merged_section_count": 1,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+        "start_us": 19519500,
+        "end_us": 27527500,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+      },
+      "source_id": "3gqTBy0KlxM",
+      "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "source_url": "https://www.youtube.com/watch?v=3gqTBy0KlxM",
+      "source_family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+      "source_start": 19.5195,
+      "source_end": 27.5275,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/wodstar-chest-maintenance/cache/d2bef56e26446913b7f9acac7a8c01b9ec8d44900d5c5c6e909f92154373ed05.mkv",
+      "section_sha256": "b2c27b5f8dfe4ebfb949cf0b64f1b589d497f33df3d7d855bb886c2f16bc3a14",
+      "bytes": 1357004,
+      "duration_seconds": 8.008,
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 192,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 19.5195,
+        "max_frame_mapping_error_seconds": 0.0005000000000023874,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 19.519501133786846,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 1.5770456083118916,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "cache_hit": false,
+      "selection_ids": [
+        "visual-window"
+      ],
+      "transcript_links": [
+        {
+          "id": 5,
+          "source_start": 19.0,
+          "source_end": 21.0,
+          "included_source_start": 19.5195,
+          "included_source_end": 21.0,
+          "text": "[Music]",
+          "section_audio_start": 0,
+          "section_audio_end": 1.4804988662131535,
+          "section_video_start": 0,
+          "section_video_end": 1.4804999999999993,
+          "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+          "words": []
+        },
+        {
+          "id": 6,
+          "source_start": 21.0,
+          "source_end": 26.0,
+          "included_source_start": 21.0,
+          "included_source_end": 26.0,
+          "text": "Keep the arch in the lower back by lifting the chest for a good lumbar curve.",
+          "section_audio_start": 1.4804988662131535,
+          "section_audio_end": 6.4804988662131535,
+          "section_video_start": 1.4804999999999993,
+          "section_video_end": 6.480499999999999,
+          "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+          "words": []
+        },
+        {
+          "id": 7,
+          "source_start": 26.0,
+          "source_end": 28.0,
+          "included_source_start": 26.0,
+          "included_source_end": 27.5275,
+          "text": "[Music]",
+          "section_audio_start": 6.4804988662131535,
+          "section_audio_end": 8.007998866213153,
+          "section_video_start": 6.480499999999999,
+          "section_video_end": 8.008,
+          "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+          "words": []
+        }
+      ]
+    }
+  ],
+  "section_payload_bytes": 1357004,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/wodstar-chest-maintenance/cache/d2bef56e26446913b7f9acac7a8c01b9ec8d44900d5c5c6e909f92154373ed05.mkv",
+      "sha256": "b2c27b5f8dfe4ebfb949cf0b64f1b589d497f33df3d7d855bb886c2f16bc3a14",
+      "bytes": 1357004,
+      "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "source_start": 19.5195,
+      "source_end": 27.5275
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "authoritative_family_split_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "assigned_role": "training_pool"
+  },
+  "transcript_link_count": 3,
+  "payload_reduction_bytes": -462376,
+  "payload_reduction_percent": -51.68360480557282
+}

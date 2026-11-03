@@ -1,0 +1,45 @@
+{
+  "model_bytes": 2794,
+  "training_cycles": 14,
+  "training_recordings": [
+    "Marine",
+    "MM-Fit16"
+  ],
+  "known_approved_policy_validation": {
+    "clip": "MM-Fit20 White T-shirt28s",
+    "corrective_drafts": 0,
+    "specific_reinforcement_drafts": 10
+  },
+  "unreviewed_development_clip": {
+    "clip": "MM-Fit05 Black T-shirt Grey Shorts6s",
+    "fresh_cycle_reinforcement": 1,
+    "stale_cycle_used": false
+  },
+  "pixel_mirrored_reference": {
+    "clip": "Marine14s actual flipped-pixel pose cache",
+    "corrections": 0,
+    "reinforcements": 4,
+    "limits": "Same-source transform, not optical mirror/glasses test"
+  },
+  "controls": {
+    "reduced_knee_bend_40deg": {
+      "reference_range_reinforcement": 0,
+      "reference_difference_needs_context": 1,
+      "reference_coordination_suggestion": 0,
+      "reference_knee_bend_suggestion": 13
+    },
+    "more_hip_relative_bend_60deg": {
+      "reference_range_reinforcement": 0,
+      "reference_difference_needs_context": 0,
+      "reference_coordination_suggestion": 14,
+      "reference_knee_bend_suggestion": 0
+    },
+    "unchanged": {
+      "reference_range_reinforcement": 14,
+      "reference_difference_needs_context": 0,
+      "reference_coordination_suggestion": 0,
+      "reference_knee_bend_suggestion": 0
+    }
+  },
+  "limits": "Known policy-development validation, not independent form/correction accuracy. Corrective branches only feature-control tested. Overall knee range is the supported reinforcement scope; other form features unassessed. Speech rendered offline only."
+}

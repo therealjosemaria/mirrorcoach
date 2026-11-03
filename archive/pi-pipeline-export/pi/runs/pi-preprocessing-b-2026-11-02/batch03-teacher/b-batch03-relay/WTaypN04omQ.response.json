@@ -1,0 +1,48 @@
+{
+  "source_id": "WTaypN04omQ",
+  "request_cache_key": "bd7e2d21065f6b3fee1503f23e1f40a97aa3339c24353f5ee311bdd6d43be202",
+  "raw_response": {
+    "id": "chatcmpl-8e1ca6cb3d7f39e6",
+    "object": "chat.completion",
+    "created": 1793639852,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"WTaypN04omQ\",\n  \"records\": [\n    {\n      \"segment_id\": 3,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"our toes out a little bit\",\n      \"support_english\": \"our toes out a little bit\",\n      \"cue_en\": \"Point toes out slightly\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"unloaded_squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 15,\n      \"category\": \"knees\",\n      \"original_support\": \"knees track over toes pushing those knees out\",\n      \"support_english\": \"knees track over toes pushing those knees out\",\n      \"cue_en\": \"Track knees over toes and push them out\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"unloaded_squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 21,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"our back we're are nice flat back right nice straight back\",\n      \"support_english\": \"our back we're are nice flat back right nice straight back\",\n      \"cue_en\": \"Keep back flat and straight\",\n      \"instruction_phase\": \"maintenance\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"unloaded_squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 35,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"we want to go just below parallel\",\n      \"support_english\": \"we want to go just below parallel\",\n      \"cue_en\": \"Descend just below parallel\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"unloaded_squat\",\n      \"uncertainty\": \"low\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 1,\n      \"reason\": \"Introduction only, no geometric instruction\"\n    },\n    {\n      \"segment_id\": 5,\n      \"reason\": \"Redundant with segment 15 and 7; explains mechanism rather than giving distinct cue\"\n    },\n    {\n      \"segment_id\": 7,\n      \"reason\": \"Redundant with segment 15; explains mechanism\"\n    },\n    {\n      \"segment_id\": 9,\n      \"reason\": \"Analogy (pendulum), not direct geometric instruction\"\n    },\n    {\n      \"segment_id\": 11,\n      \"reason\": \"Redundant with segment 15; negative cue 'don't collapse' covered by positive 'push out'\"\n    },\n    {\n      \"segment_id\": 13,\n      \"reason\": \"Redundant with segment 15; 'keeping them out' is part of the same cue\"\n    },\n    {\n      \"segment_id\": 17,\n      \"reason\": \"Mentions 'tension' which is excluded (bracing/muscle activation), and 'from the side' is observational\"\n    },\n    {\n      \"segment_id\": 19,\n      \"reason\": \"Transition phrase, no specific instruction\"\n    },\n    {\n      \"segment_id\": 23,\n      \"reason\": \"Negative example/demonstration of error, not a direct instruction for the user\"\n    },\n    {\n      \"segment_id\": 25,\n      \"reason\": \"Negative example/demonstration of error\"\n    },\n    {\n      \"segment_id\": 27,\n      \"reason\": \"Negative instruction 'we don't want that' referring to previous error, less useful than positive cue in seg 21\"\n    },\n    {\n      \"segment_id\": 29,\n      \"reason\": \"Vague 'low enough', mixed with tension (excluded)\"\n    },\n    {\n      \"segment_id\": 31,\n      \"reason\": \"Mentions 'tension' (excluded)\"\n    },\n    {\n      \"segment_id\": 33,\n      \"reason\": \"Mentions 'tension' (excluded)\"\n    },\n    {\n      \"segment_id\": 37,\n      \"reason\": \"Explains force vectors, not a direct geometric cue\"\n    },\n    {\n      \"segment_id\": 39,\n      \"reason\": \"Redundant with segment 35; explains force vectors\"\n    },\n    {\n      \"segment_id\": 41,\n      \"reason\": \"Narration of action, not instruction\"\n    },\n    {\n      \"segment_id\": 43,\n      \"reason\": \"Closing comment, no instruction\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 1211,
+      "total_tokens": 2339,
+      "completion_tokens": 1128,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 11.959524999838322,
+  "status": "raw_pending_Pi_validation"
+}

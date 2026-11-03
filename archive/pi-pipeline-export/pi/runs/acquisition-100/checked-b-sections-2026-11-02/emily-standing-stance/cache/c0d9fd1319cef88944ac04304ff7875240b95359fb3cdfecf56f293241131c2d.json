@@ -1,0 +1,36 @@
+{
+  "identity": {
+    "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+    "start_us": 0,
+    "end_us": 10200000,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+  },
+  "source_id": "AjS8ibRzTiU",
+  "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+  "source_url": "https://www.youtube.com/watch?v=AjS8ibRzTiU",
+  "source_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+  "source_start": 0.0,
+  "source_end": 10.2,
+  "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/emily-standing-stance/cache/c0d9fd1319cef88944ac04304ff7875240b95359fb3cdfecf56f293241131c2d.mkv",
+  "section_sha256": "d33ca26ecfea632ffe89abc26c054836819268615028496f13cc1785609b208e",
+  "bytes": 1431741,
+  "duration_seconds": 10.2,
+  "decode_ok": true,
+  "audio_ok": true,
+  "video_frames": 255,
+  "source_time_mapping": {
+    "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+    "video_offset_seconds": 0.0,
+    "max_frame_mapping_error_seconds": 0.0,
+    "source_container_start_time_seconds": 0.0,
+    "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+    "audio_offset_seconds": 0.0,
+    "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+    "audio_encoder": "flac_no_AAC_priming",
+    "container": "matroska",
+    "asr_phase_uncertainty_preserved": true
+  },
+  "encoding_seconds": 1.1546515980735421,
+  "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+  "cache_hit": false
+}

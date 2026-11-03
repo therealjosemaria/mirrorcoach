@@ -1,0 +1,35 @@
+{
+  "positive_reference_cycles": 14,
+  "reference_recordings": 2,
+  "known_positive_query_cycles": 10,
+  "new_pose_extractions": 0,
+  "optimizer_training_runs": 0,
+  "gaussian_assumption": false,
+  "fault_examples_required": false,
+  "correctness_threshold": null,
+  "export_reload_comparison_checks_passed": 20,
+  "comparison_summary": {
+    "raw_angles": {
+      "development_source_balanced_median_distance": 5.261650994907096,
+      "development_distance_median": 5.279068764009576,
+      "known_positive_query_distance_median": 9.980416919308444,
+      "known_positive_query_distance_min": 9.102416002862123,
+      "known_positive_query_distance_max": 10.881598498466191
+    },
+    "standing_start_relative": {
+      "development_source_balanced_median_distance": 4.948083226420842,
+      "development_distance_median": 4.948083226420842,
+      "known_positive_query_distance_median": 9.979526970073593,
+      "known_positive_query_distance_min": 9.076856071772703,
+      "known_positive_query_distance_max": 10.792382212089903
+    }
+  },
+  "pilot_seconds": 0.06009550020098686,
+  "limits": "Two accepted source recordings only, generated offline phase marks, lower-body pose estimates. Known w20 validation has informed prior policy; no untouched-test or universal good/bad claim. View/body-proportion confounds and missing upper-body/contact evidence remain.",
+  "output_hashes": {
+    "input-manifest.json": "f4d8d4255dbdc505a16414dce81256a0219b43547803e0e619c312ebdcc34490",
+    "positive-exemplar-memory.json": "3ed5334755de7d7a6c8dd72d4cca3c3363faf48e8f2c1d06dde74fc53b1aa89b",
+    "comparison-results.json": "ba8e9d0d2035af018b7e627ef781eb0c5ff29a1eee739971ef65429f2ffa1e32",
+    "tempo-descriptions.json": "6f49fc6c3b389063563fa9e959ad622274d341f8c28cdd984860ef93a304d827"
+  }
+}

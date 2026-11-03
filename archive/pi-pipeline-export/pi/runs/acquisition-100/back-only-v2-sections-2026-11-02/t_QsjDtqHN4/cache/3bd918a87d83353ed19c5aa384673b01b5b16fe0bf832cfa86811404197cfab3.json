@@ -1,0 +1,41 @@
+{
+  "identity": {
+    "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+    "start_us": 63100000,
+    "end_us": 69900000,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+  },
+  "source_id": "t_QsjDtqHN4",
+  "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+  "source_url": "https://www.youtube.com/watch?v=t_QsjDtqHN4",
+  "source_family": "Healthfx Physiotherapy",
+  "source_start": 63.1,
+  "source_end": 69.9,
+  "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/t_QsjDtqHN4/cache/3bd918a87d83353ed19c5aa384673b01b5b16fe0bf832cfa86811404197cfab3.mkv",
+  "section_sha256": "87e2b9806b747d1b7a971679ff115016c95f674b79f9bb7b0e7fb3e992be6ae7",
+  "bytes": 1357161,
+  "duration_seconds": 6.800332999999999,
+  "container_duration_seconds": 6.8,
+  "decoded_audio_end_seconds": 6.800163265306122,
+  "decoded_video_end_seconds": 6.800332999999999,
+  "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+  "decode_ok": true,
+  "audio_ok": true,
+  "video_frames": 204,
+  "source_time_mapping": {
+    "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+    "video_offset_seconds": 63.1,
+    "max_frame_mapping_error_seconds": 0.0003330000000119071,
+    "source_container_start_time_seconds": 0.0,
+    "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+    "audio_offset_seconds": 63.1,
+    "audio_boundary_uncertainty_seconds": 0.001,
+    "audio_encoder": "flac_no_AAC_priming",
+    "container": "matroska",
+    "asr_phase_uncertainty_preserved": true
+  },
+  "encoding_seconds": 2.3199043720960617,
+  "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+  "frame_crop_from_original": null,
+  "cache_hit": false
+}

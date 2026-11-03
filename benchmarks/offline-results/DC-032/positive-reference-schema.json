@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "purpose": "positive_recommended_reference_exemplars_and_contextual_similarity",
+  "bad_form_examples_required": false,
+  "population_normality_assumed": false,
+  "required_record_fields": {
+    "identity": [
+      "id",
+      "source_url",
+      "video_sha256",
+      "source_group",
+      "person_group_status",
+      "data_role"
+    ],
+    "context": [
+      "exercise",
+      "variation",
+      "loading",
+      "range_mode",
+      "view_group",
+      "camera_motion_or_cuts",
+      "physical_speed_status"
+    ],
+    "quality": [
+      "selection_provenance",
+      "expert_reference_quality_status",
+      "review_scope",
+      "allowed_reference_use"
+    ],
+    "evidence": [
+      "phase_alignment_status",
+      "phase_mark_provenance",
+      "confidence_by_component",
+      "visibility_limits",
+      "body_proportion_confounds"
+    ],
+    "admission": [
+      "source_use_rights",
+      "reference_fit_eligible",
+      "reason_if_withheld"
+    ]
+  },
+  "reference_fit_roles": [
+    "accepted_reference_development"
+  ],
+  "query_only_roles": [
+    "known_accepted_validation",
+    "new_positive_probe_reserved_before_outcomes"
+  ],
+  "excluded_fit_roles": [
+    "style_selected_only",
+    "rights_unresolved",
+    "unknown_loading_or_variation",
+    "evaluation_only"
+  ],
+  "comparison_contract": {
+    "phase_alignment": "compare like motion phases; keep original seconds and censoring separately",
+    "representation": "retain actual accepted exemplars and multiple modes, with source identities",
+    "conditioning": "do not pool bodyweight,dumbbell,bar_load_unknown,full_cycles,pulses,holds or unsupported views",
+    "frequency": "descriptive source-balanced empirical summaries, not population correctness or safety",
+    "unsupported": "unknown context, low confidence, missing features or unreviewed view -> insufficient comparison",
+    "distance": "outlying/uncommon means reference difference or coverage uncertainty, never automatic unsafe/wrong/corrective action",
+    "body_proportions": "do not infer demographics; scale/standing normalization is not view/body-proportion invariance"
+  },
+  "historical_note": "DC031 corrections/diagnostic artifacts retained, but correction labels are not a prerequisite for positive learning."
+}

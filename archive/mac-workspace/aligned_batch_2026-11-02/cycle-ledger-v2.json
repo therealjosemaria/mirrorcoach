@@ -1,0 +1,54 @@
+{
+  "dataset_version": "aligned-v2",
+  "dataset_sha256": "7260a65b98c0373e9773062618ece3397d26435b466e0e628547cdc633478e1d",
+  "previous_dataset": "aligned-batch-v1,c3d621b49f6d53bdb4ecd3b7c662d988443e20858a1e267920e2ac888b22396e",
+  "baseline_checkpoint": "cleanbase60unpromoted; usedBOSTstandingfalsemotion3/3,standingcue1/1; preserved31and51",
+  "hypothesis": "source-diverseordinarybodyweightmotionwithsharedphase-groundedcriteria plusseparatestanding/transition/visibilitylabels improvesvisualapplicability;notyettested",
+  "actual_change": {
+    "additional_windows": 12,
+    "total_windows": 25,
+    "strict_ordinary_family_groups_before": 1,
+    "strict_ordinary_family_groups_after": 4,
+    "strict_ordinary_windows": 11,
+    "wider_stance_additional_windows": 1,
+    "allgroups": 9,
+    "shared_cross_source_criterion_windows": 7
+  },
+  "fixed_future_metrics": [
+    "falsemotiononstanding",
+    "unsolicitedcueonstanding/rest/transition/fade",
+    "conditionalcueprecisionandapplicability",
+    "unsupportedcorrectionrate",
+    "pressureabstention",
+    "variation-confusion"
+  ],
+  "product_outcome": "notmeasured;preparationonly,nopassedtestsasmodelgain",
+  "regressions_limits": [
+    "newshortsourcesdonotaddlongstandingconversationcoverage",
+    "strictordinarysame-video-narratedinstructionstillonefamily;sharedcueisexplicitcross-sourcecuration",
+    "publishedchannelgroupsnotprovenindependentpeople",
+    "footdirectionconflictretainednotmajorityresolved",
+    "noexactrepcountersoruniversaldepthlabels"
+  ],
+  "compute": {
+    "new_ASR_seconds": 4.414614876266569,
+    "new_ASR_raw_segments": 12,
+    "university_requests": 1,
+    "university_total_tokens": 953,
+    "university_seconds": 4.907180500216782,
+    "optimizer_updates": 0,
+    "paidcompute": 0
+  },
+  "partition": "Schoolvalidation/Lancefinaltestunchanged; noASR/teacher/alignment onthem; neweradditionalfinaltestfamilycoverage stilldesirable",
+  "promotion": "developmentdatasetv2readyforboundedrecipeplanning; noadapterpromoted;no trainingrequestedthisstep",
+  "highest_impact_next_step": "addnarratedordinarybodyweightandstanding/restsourcesfromnewqualifiedinventory,thenfixedsourcegroupedtraining/evaluation;do notpromoteperformancethroughdatacounts",
+  "latest_qualified_reconciliation": {
+    "manifest": "reference-preparation-manifest-v2.json",
+    "qualified": 15,
+    "already_aligned_sources": 9,
+    "untouched_reserved": 2,
+    "remaining": 4,
+    "receipt": "latest-qualified-reconciliation-v2.json",
+    "language_note": "Two longerremainingtutorialshaveSpanishinstructiontitles;actualaudiolanguagenotyetchecked. ExistingASRsmall.enisEnglish-only;useverifiedcaptionsorappropriatemultilingualassetsbeforenonEnglishinstructionlabels."
+  }
+}

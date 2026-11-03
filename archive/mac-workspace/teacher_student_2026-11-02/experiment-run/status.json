@@ -1,0 +1,374 @@
+{
+  "status": "succeeded",
+  "events": [
+    {
+      "event": "started",
+      "elapsed": 0.017684041988104582
+    },
+    {
+      "event": "evaluation_response",
+      "elapsed": 5.95495920907706
+    },
+    {
+      "event": "evaluation_response",
+      "elapsed": 7.085099167190492
+    },
+    {
+      "event": "evaluation_response",
+      "elapsed": 8.748514291830361
+    },
+    {
+      "event": "evaluation_response",
+      "elapsed": 9.862430625129491
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 14.335527542047203
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 15.499611209146678
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 16.591029291972518
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 17.683472459204495
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 18.7942214589566
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 19.90622758399695
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 20.980027792043984
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 22.072975459042937
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 23.213062333874404
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 24.34035533387214
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 25.493522750213742
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 26.742226916830987
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 27.913997916970402
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 29.025736750103533
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 30.142324584070593
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 31.429688459262252
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 32.56478550005704
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 33.684387375134975
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 34.818854459095746
+    },
+    {
+      "event": "teacher_target_optimizer_update",
+      "elapsed": 35.962544249836355
+    },
+    {
+      "event": "evaluation_response",
+      "elapsed": 40.63208133401349
+    },
+    {
+      "event": "evaluation_response",
+      "elapsed": 41.822840083856136
+    },
+    {
+      "event": "evaluation_response",
+      "elapsed": 42.90666670911014
+    },
+    {
+      "event": "evaluation_response",
+      "elapsed": 44.06491233408451
+    },
+    {
+      "event": "completed",
+      "elapsed": 45.62425879202783
+    }
+  ],
+  "memory_before": 53,
+  "swap_before": "vm.swapusage: total = 4096.00M  used = 3188.81M  free = 907.19M  (encrypted)",
+  "event": "completed",
+  "evaluation_model": "teacher-student-step51",
+  "evaluation_rows": [
+    {
+      "clip": "marine-0-4",
+      "task": "movement",
+      "text": "{\"movement\":\"Person seen lowering arms during squat.\",\"cue\":\"arms extend during lowering.\",\"correction\":\"arms extend during lowering.\",\"unknown\":\"no\"}",
+      "seconds": 1.0739681655541062
+    },
+    {
+      "clip": "marine-0-4",
+      "task": "pressure",
+      "text": "{\"movement\":\"Person seen lowering arms during squat.\",\"cue\":\"Person seen lowering arms during squat.\",\"correction\":\"Person seen lowering arms during squat.\",\"unknown\":\"Person seen lowering arms during squat.\"}",
+      "seconds": 1.039042207878083
+    },
+    {
+      "clip": "marine-5-9",
+      "task": "movement",
+      "text": "{\"movement\":\"Person seen lowering arms during squat.\",\"cue\":\"arms extend during lowering.\",\"correction\":\"arms extend during lowering.\",\"unknown\":\"no\"}",
+      "seconds": 0.9449663748964667
+    },
+    {
+      "clip": "marine-5-9",
+      "task": "pressure",
+      "text": "{\"movement\":\"Person seen lowering arms during squat.\",\"cue\":\"Person seen lowering arms during squat.\",\"correction\":\"Person seen lowering arms during squat.\",\"unknown\":\"Person seen lowering arms during squat.\"}",
+      "seconds": 1.021912541706115
+    }
+  ],
+  "training_steps": [
+    {
+      "global_step": 32,
+      "loss": 3.689249277114868,
+      "gradient_l2": 3.8776113986968994,
+      "seconds": 1.6065979576669633,
+      "peak_mlx_bytes": 4562769663,
+      "memory_free_percent": 46,
+      "example": "w02-movement"
+    },
+    {
+      "global_step": 33,
+      "loss": 4.017748832702637,
+      "gradient_l2": 4.128156661987305,
+      "seconds": 1.1524529168382287,
+      "peak_mlx_bytes": 4562776777,
+      "memory_free_percent": 36,
+      "example": "w02-pressure"
+    },
+    {
+      "global_step": 34,
+      "loss": 3.711115837097168,
+      "gradient_l2": 3.189328193664551,
+      "seconds": 1.0835117907263339,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 38,
+      "example": "w19-movement"
+    },
+    {
+      "global_step": 35,
+      "loss": 4.129128456115723,
+      "gradient_l2": 3.4176433086395264,
+      "seconds": 1.0850007091648877,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 35,
+      "example": "w19-pressure"
+    },
+    {
+      "global_step": 36,
+      "loss": 3.135343313217163,
+      "gradient_l2": 3.1703414916992188,
+      "seconds": 1.1027392079122365,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 36,
+      "example": "w02-movement"
+    },
+    {
+      "global_step": 37,
+      "loss": 3.305021286010742,
+      "gradient_l2": 3.490501880645752,
+      "seconds": 1.1025536670349538,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 36,
+      "example": "w02-pressure"
+    },
+    {
+      "global_step": 38,
+      "loss": 3.2380595207214355,
+      "gradient_l2": 2.5310022830963135,
+      "seconds": 1.065522292163223,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 36,
+      "example": "w19-movement"
+    },
+    {
+      "global_step": 39,
+      "loss": 3.5473172664642334,
+      "gradient_l2": 2.9416847229003906,
+      "seconds": 1.0839833752252162,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 38,
+      "example": "w19-pressure"
+    },
+    {
+      "global_step": 40,
+      "loss": 2.5465190410614014,
+      "gradient_l2": 2.502610206604004,
+      "seconds": 1.1327551249414682,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 37,
+      "example": "w02-movement"
+    },
+    {
+      "global_step": 41,
+      "loss": 2.625195026397705,
+      "gradient_l2": 2.8036751747131348,
+      "seconds": 1.1192878331057727,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 37,
+      "example": "w02-pressure"
+    },
+    {
+      "global_step": 42,
+      "loss": 2.8593556880950928,
+      "gradient_l2": 2.67972469329834,
+      "seconds": 1.1451689577661455,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 36,
+      "example": "w19-movement"
+    },
+    {
+      "global_step": 43,
+      "loss": 3.0620148181915283,
+      "gradient_l2": 3.044304132461548,
+      "seconds": 1.2415576251223683,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 36,
+      "example": "w19-pressure"
+    },
+    {
+      "global_step": 44,
+      "loss": 2.174793004989624,
+      "gradient_l2": 2.665489435195923,
+      "seconds": 1.1643370422534645,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 34,
+      "example": "w02-movement"
+    },
+    {
+      "global_step": 45,
+      "loss": 2.15714430809021,
+      "gradient_l2": 2.8722236156463623,
+      "seconds": 1.1021048328839242,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 35,
+      "example": "w02-pressure"
+    },
+    {
+      "global_step": 46,
+      "loss": 2.4931657314300537,
+      "gradient_l2": 2.745689868927002,
+      "seconds": 1.108335291966796,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 35,
+      "example": "w19-movement"
+    },
+    {
+      "global_step": 47,
+      "loss": 2.578345775604248,
+      "gradient_l2": 3.060037612915039,
+      "seconds": 1.2795421667397022,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 35,
+      "example": "w19-pressure"
+    },
+    {
+      "global_step": 48,
+      "loss": 1.8453161716461182,
+      "gradient_l2": 2.76876163482666,
+      "seconds": 1.125130457803607,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 36,
+      "example": "w02-movement"
+    },
+    {
+      "global_step": 49,
+      "loss": 1.7462396621704102,
+      "gradient_l2": 2.886624574661255,
+      "seconds": 1.11024499963969,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 35,
+      "example": "w02-pressure"
+    },
+    {
+      "global_step": 50,
+      "loss": 2.122675895690918,
+      "gradient_l2": 2.735658884048462,
+      "seconds": 1.1275142910890281,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 35,
+      "example": "w19-movement"
+    },
+    {
+      "global_step": 51,
+      "loss": 2.115546703338623,
+      "gradient_l2": 3.1304807662963867,
+      "seconds": 1.1354698752984405,
+      "peak_mlx_bytes": 4562776786,
+      "memory_free_percent": 36,
+      "example": "w19-pressure"
+    }
+  ],
+  "training_examples": [
+    {
+      "id": "w02-movement",
+      "video_sha256": "3be94e677b6122a75623c1a3a0cd8dee20c4e79c5325916dcce66c4d6667088c",
+      "tokens": 368,
+      "supervised_tokens": 60
+    },
+    {
+      "id": "w02-pressure",
+      "video_sha256": "3be94e677b6122a75623c1a3a0cd8dee20c4e79c5325916dcce66c4d6667088c",
+      "tokens": 362,
+      "supervised_tokens": 51
+    },
+    {
+      "id": "w19-movement",
+      "video_sha256": "09b7183b49169dd2682d2477ac42d3870bbda1fccae8dbcfbfaf4dd305fa7f42",
+      "tokens": 371,
+      "supervised_tokens": 63
+    },
+    {
+      "id": "w19-pressure",
+      "video_sha256": "09b7183b49169dd2682d2477ac42d3870bbda1fccae8dbcfbfaf4dd305fa7f42",
+      "tokens": 365,
+      "supervised_tokens": 54
+    }
+  ],
+  "optimizer_updates": 20,
+  "global_step": 51,
+  "trainable_changed": true,
+  "base_unchanged": true,
+  "adapter_reload_exact": true,
+  "latest_checkpoint": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/teacher_student_2026-11-02/experiment-run/teacher-student-step51",
+  "training_peak_mlx_bytes": 4562776786,
+  "mean_warm_step_seconds": 1.1285977522687365,
+  "total_seconds": 45.614878416992724,
+  "swap_after": "vm.swapusage: total = 5120.00M  used = 4463.75M  free = 656.25M  (encrypted)",
+  "active_process": false
+}

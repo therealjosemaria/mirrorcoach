@@ -1,0 +1,29 @@
+{
+  "Instagram": {
+    "action": "Download inspected new reel DB4QgKQyUau",
+    "target": "https://www.instagram.com/iamnunzi/reel/DB4QgKQyUau/",
+    "outcome": "denied_for_public_retrieval; browser_blob_download_unsupported",
+    "already_completed": "Authenticated normal profile/following/reel inspection; six trainer-related leads recorded; no social interactions.",
+    "needed_user_action": "For this footage route: provide creator-supplied original/download with permission covering local model training, transcript/derivative creation and depicted participants, or an officially supported download. Login itself is resolved. Do not export cookies."
+  },
+  "Vimeo": {
+    "target": "https://vimeo.com/590266423",
+    "outcome": "login_required_public_extractor_denied; no retry",
+    "needed_user_action": "Creator-provided/download-enabled original plus training-use permission, or use licensed YouTube alternatives already found."
+  },
+  "NHS": {
+    "target": "https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/",
+    "outcome": "rights_pending_no_media_acquired",
+    "evidence": "https://www.nhs.uk/our-policies/terms-and-conditions/ section3.5 excludes identifiable-person video/audio from default OGL reuse.",
+    "needed_user_action": "Rights-holder permission if NHS videos are desired; do not treat site OGL as automatic video clearance."
+  },
+  "unlicensed_YouTube": {
+    "count": 23,
+    "outcome": "acquired_and_quarantined_not_training_admitted",
+    "needed_user_action": "Obtain the source holder's licence for the specific recordings (including local model training and aligned transcripts/derivatives). In the meantime continue explicit CC source route without needing another approval."
+  },
+  "target100": {
+    "outcome": "not_complete_more_permitted_CC_collection_remains",
+    "needed_user_action": "None required to resume reviewed Creative Commons acquisition; parent requested interim return, so no new media batch is started beyond the already running final source."
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "artifact_sha256": {
+    "motion": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01",
+    "posture": "bf02d929a55f4c401d9d1a0bf31e6ae473fe0750f5d575909edd3092e4aa1bbe"
+  },
+  "results": [
+    {
+      "recording": "marine",
+      "condition": "faster",
+      "bounded_cycles": 4,
+      "baseline_bounded_cycles": 4,
+      "prefix_checks_passed": true,
+      "clock_scale": 0.75,
+      "matched_order_duration_errors_seconds": {
+        "descent": 0.0,
+        "bottom_hold": 0.0,
+        "ascent": 0.0,
+        "total": 0.0
+      },
+      "matching_limit": "Order-paired errors not valid event matching when counts differ; inspect event structure first."
+    },
+    {
+      "recording": "marine",
+      "condition": "slower",
+      "bounded_cycles": 4,
+      "baseline_bounded_cycles": 4,
+      "prefix_checks_passed": true,
+      "clock_scale": 1.5,
+      "matched_order_duration_errors_seconds": {
+        "descent": 0.0,
+        "bottom_hold": 0.0,
+        "ascent": 0.0,
+        "total": 0.0
+      },
+      "matching_limit": "Order-paired errors not valid event matching when counts differ; inspect event structure first."
+    },
+    {
+      "recording": "marine",
+      "condition": "confidence_mask",
+      "bounded_cycles": 3,
+      "baseline_bounded_cycles": 4,
+      "prefix_checks_passed": true,
+      "masked_or_removed_interval_seconds": [
+        6.2625,
+        6.7625
+      ],
+      "bounded_cycles_crossing_gap": 0,
+      "all_masked_frames_abstained": true
+    },
+    {
+      "recording": "marine",
+      "condition": "packet_gap",
+      "bounded_cycles": 3,
+      "baseline_bounded_cycles": 4,
+      "prefix_checks_passed": true,
+      "masked_or_removed_interval_seconds": [
+        6.2625,
+        6.7625
+      ],
+      "bounded_cycles_crossing_gap": 0
+    },
+    {
+      "recording": "mmfit16",
+      "condition": "faster",
+      "bounded_cycles": 10,
+      "baseline_bounded_cycles": 10,
+      "prefix_checks_passed": true,
+      "clock_scale": 0.75,
+      "matched_order_duration_errors_seconds": {
+        "descent": 0.0,
+        "bottom_hold": 0.0,
+        "ascent": 0.0,
+        "total": 0.0
+      },
+      "matching_limit": "Order-paired errors not valid event matching when counts differ; inspect event structure first."
+    },
+    {
+      "recording": "mmfit16",
+      "condition": "slower",
+      "bounded_cycles": 10,
+      "baseline_bounded_cycles": 10,
+      "prefix_checks_passed": true,
+      "clock_scale": 1.5,
+      "matched_order_duration_errors_seconds": {
+        "descent": 0.0,
+        "bottom_hold": 0.0,
+        "ascent": 0.0,
+        "total": 0.0
+      },
+      "matching_limit": "Order-paired errors not valid event matching when counts differ; inspect event structure first."
+    },
+    {
+      "recording": "mmfit16",
+      "condition": "confidence_mask",
+      "bounded_cycles": 9,
+      "baseline_bounded_cycles": 10,
+      "prefix_checks_passed": true,
+      "masked_or_removed_interval_seconds": [
+        12.5125,
+        13.0125
+      ],
+      "bounded_cycles_crossing_gap": 0,
+      "all_masked_frames_abstained": true
+    },
+    {
+      "recording": "mmfit16",
+      "condition": "packet_gap",
+      "bounded_cycles": 9,
+      "baseline_bounded_cycles": 10,
+      "prefix_checks_passed": true,
+      "masked_or_removed_interval_seconds": [
+        12.5125,
+        13.0125
+      ],
+      "bounded_cycles_crossing_gap": 0
+    },
+    {
+      "recording": "mmfit20",
+      "condition": "faster",
+      "bounded_cycles": 10,
+      "baseline_bounded_cycles": 10,
+      "prefix_checks_passed": true,
+      "clock_scale": 0.75,
+      "matched_order_duration_errors_seconds": {
+        "descent": 0.0,
+        "bottom_hold": 0.0,
+        "ascent": 0.0,
+        "total": 0.0
+      },
+      "matching_limit": "Order-paired errors not valid event matching when counts differ; inspect event structure first."
+    },
+    {
+      "recording": "mmfit20",
+      "condition": "slower",
+      "bounded_cycles": 10,
+      "baseline_bounded_cycles": 10,
+      "prefix_checks_passed": true,
+      "clock_scale": 1.5,
+      "matched_order_duration_errors_seconds": {
+        "descent": 0.0,
+        "bottom_hold": 0.0,
+        "ascent": 0.0,
+        "total": 0.0
+      },
+      "matching_limit": "Order-paired errors not valid event matching when counts differ; inspect event structure first."
+    },
+    {
+      "recording": "mmfit20",
+      "condition": "confidence_mask",
+      "bounded_cycles": 9,
+      "baseline_bounded_cycles": 10,
+      "prefix_checks_passed": true,
+      "masked_or_removed_interval_seconds": [
+        13.95,
+        14.45
+      ],
+      "bounded_cycles_crossing_gap": 0,
+      "all_masked_frames_abstained": true
+    },
+    {
+      "recording": "mmfit20",
+      "condition": "packet_gap",
+      "bounded_cycles": 9,
+      "baseline_bounded_cycles": 10,
+      "prefix_checks_passed": true,
+      "masked_or_removed_interval_seconds": [
+        13.95,
+        14.45
+      ],
+      "bounded_cycles_crossing_gap": 0
+    }
+  ],
+  "limits": "Same-source synthetic feature/clock controls, not new independent footage or actual pose inference at altered speed. No correctness/correction probabilities or hardware-latency evidence."
+}

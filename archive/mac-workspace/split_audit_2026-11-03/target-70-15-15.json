@@ -1,0 +1,28 @@
+{
+  "user_target": {
+    "training": 70,
+    "validation": 15,
+    "final_test": 15,
+    "total": 100
+  },
+  "frozen_current_snapshot": {
+    "training_pool": 42,
+    "validation_including_exposed_development": 10,
+    "final_test": 5,
+    "total": 57
+  },
+  "remaining_recording_targets": {
+    "training": 28,
+    "validation": 5,
+    "final_test": 10,
+    "total": 43
+  },
+  "rules": [
+    "Existingdiagnosticsixcanonlybedevelopment/validation,nevercleanfuturefinal.",
+    "Groupallknownsource/trainerfamiliesandcrossposts;uniquerecordingsarenotindependentpeople.",
+    "Currentpilotfit31recordings;42istrainingpoolnotalltrained.",
+    "Newfinalmustremainunprocessedbytrainingworkeruntilcandidateandscoringprotocolfrozen.",
+    "Currentweightedsupervisionexperimentkeepsitsfrozendata;goaldoesnotalterongoingtrial."
+  ],
+  "registry_sha256": "aeeaad02ae0bc560973c5de7662a75304bb13016a1e2381bee93a1db82d51cb8"
+}

@@ -1,0 +1,50 @@
+{
+  "time_utc": "2026-11-02T07:12:17.014226+00:00",
+  "registry": "acquisition-registry.json",
+  "format": "JSON array of dictionaries; standard json.load; locked atomic work index derived from collection manifests, not competing inventory truth",
+  "migration_records": 94,
+  "statuses": {
+    "downloaded": 72,
+    "candidate": 8,
+    "failed": 6,
+    "rejected": 7,
+    "trashed": 1
+  },
+  "tests_passed": 10,
+  "concurrent_test": "8 simultaneous reservations, exactly1winner",
+  "next_batch_results": [
+    {
+      "url": "https://youtu.be/7HP9UjFVss0",
+      "result": "blocked_before_download",
+      "reason": "actual_target_preview_required"
+    },
+    {
+      "url": "https://youtu.be/zIpMmbT6650",
+      "result": "blocked_before_download",
+      "reason": "actual_target_preview_required"
+    },
+    {
+      "url": "https://youtu.be/JtHsQnjn50Y",
+      "result": "blocked_before_download",
+      "reason": "actual_target_preview_required"
+    },
+    {
+      "url": "https://youtu.be/VsOpvBmVOv0",
+      "result": "blocked_before_download",
+      "reason": "status_downloaded"
+    }
+  ],
+  "new_media_downloads": 0,
+  "registry_does_not_certify_semantic_uniqueness": true,
+  "open_license_filter": false,
+  "collection_inventory": "72complete/71ID-independent/17qualified;23additionalprivateprep pendingalignment",
+  "entrypoint": "python3 acquire_registered_batch.py registered-next-batch.json; add --execute only with actual preview/content evidence. Finalize with reviewed saved-context verification.",
+  "cleanup_receipt": "recoverable-cleanup-partial-receipt.json",
+  "pending_cleanup_training_coordination": [
+    "nNBjXnRJVAM",
+    "ZSwJ_6wyHgo",
+    "RhqmyCMuo5Y",
+    "0ChagUAY2NY"
+  ],
+  "legacy_collectors": "Historical fixed batches; use LATEST next_batch_entrypoint for all new acquisition"
+}

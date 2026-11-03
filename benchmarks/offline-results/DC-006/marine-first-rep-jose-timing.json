@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "clip_id": "marine-bodyweight",
+  "display_name": "Marine Bodyweight Squat — ORIGINAL — 14 seconds, five accepted repetitions",
+  "sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+  "reviewer": "Jose",
+  "review_date": "2026-10-31",
+  "status": "reviewed_first_repetition_only",
+  "time_basis": "Clip playback seconds; source offset 17 seconds",
+  "boundaries": {
+    "descent_start": 0.1,
+    "bottom_reached": 1.2,
+    "ascent_start": 1.3,
+    "standing_reached": 2.4
+  },
+  "durations_seconds": {
+    "descent": 1.1,
+    "bottom_hold": 0.1,
+    "ascent": 1.1,
+    "total": 2.3
+  },
+  "precision": "Reviewer supplied decimal-second marks; no additional error bound stated. Preserve supplied values rather than snap to 16fps frames.",
+  "scope": "One accepted repetition in this recording; not universal cadence, tolerance, or approval of the other repetitions' exact boundaries",
+  "evaluation_use": "Existing estimator can be compared before tuning. Once these marks guide a change, this repetition is development material, not an independent held-out timing test.",
+  "review_workflow": "Jose explicitly declines future manual timestamp annotation. Infer/propose timing from footage and compatible movement/reference alignment; ask only easier high-level review questions. Automatically inferred labels are not additional expert-reviewed ground truth."
+}

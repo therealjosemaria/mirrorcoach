@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "zhGVm7IBPuY",
+      "source_family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+      "split": "training_pool",
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "segments": [
+        {
+          "id": "ucla-stance",
+          "start": 0,
+          "end": 19.88,
+          "text": "to perform the air squat, place your feet shoulder with a part, chest lifted, shoulders",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        },
+        {
+          "id": "ucla-chest-maintenance",
+          "start": 29.82,
+          "end": 45.14,
+          "text": "hips and repeat. Make sure that the hips always go down and back and the chest remains tall. Continue for prescribed amount of reps.",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "ucla-stance",
+        "start": 0,
+        "end": 19.88,
+        "support": "place your feet shoulder with a part",
+        "instruction_paraphrase": "Place your feet shoulder-width apart.",
+        "phase": "requires_visual_review"
+      },
+      {
+        "segment_id": "ucla-chest-maintenance",
+        "start": 29.82,
+        "end": 45.14,
+        "support": "chest remains tall",
+        "instruction_paraphrase": "Keep your chest tall.",
+        "phase": "requires_visual_review"
+      }
+    ]
+  },
+  "local_derivation": {
+    "raw_response_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/zhGVm7IBPuY.response.json",
+    "raw_response_sha256": "f567f9356583539e2930cead7af391f7a56853ae06a712339542e0c88cdb2870",
+    "kind": "exact native support validated; multiple clauses combined or visibly geometric clause narrowed; English targets",
+    "new_teacher_requests": false
+  }
+}

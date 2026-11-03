@@ -1,0 +1,185 @@
+{
+  "unit_id": "ucla-stance",
+  "source_id": "zhGVm7IBPuY",
+  "family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+  "publisher": "UCLA",
+  "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Place your feet shoulder-width apart."
+  },
+  "supports": [
+    {
+      "segment_id": 0,
+      "source_context_segment_ids": [
+        "0"
+      ],
+      "source_quote": "place your feet shoulder with a part",
+      "English_support": "place your feet shoulder width apart",
+      "raw_teacher_cue": "Place feet shoulder-width apart",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    11.5,
+    19.5
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/zhGVm7IBPuY.response.json",
+  "raw_teacher_sha256": "f567f9356583539e2930cead7af391f7a56853ae06a712339542e0c88cdb2870",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/zhGVm7IBPuY/raw-asr.json",
+  "raw_transcript_sha256": "60cad400e3114d573b3e1d1a70d92d4f271e65157f00b2b5881a45f56b41a715",
+  "original_instruction_windows": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 19.88,
+      "text": " to perform the air squat, place your feet shoulder with a part, chest lifted, shoulders"
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Exclude title/outro or link explicit standing instruction to subsequent unsupported demonstration",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-stance/frames/frame-01.jpg",
+        "sha256": "d7d41e6740bdb2f0e5833ec0bfd28675df55969df5e7b8b785353c2465ddabda",
+        "section_pts_seconds": 1.502,
+        "source_pts_seconds": 11.512
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-stance/frames/frame-02.jpg",
+        "sha256": "ce734ea2af2b3fa9f9f460eb7c0a1ef0ca2558916bd3d9eefec726e0f7183317",
+        "section_pts_seconds": 2.636,
+        "source_pts_seconds": 12.646
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-stance/frames/frame-03.jpg",
+        "sha256": "8d36c7dfb2a24ce7466c906f823d93b924a3f260f563d9bcf2b3feb98c436f96",
+        "section_pts_seconds": 3.77,
+        "source_pts_seconds": 13.78
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-stance/frames/frame-04.jpg",
+        "sha256": "facf8c4ab5879b8d2be25a21bd9051ecaa939f5188a0e375a2299003765f74ba",
+        "section_pts_seconds": 4.905,
+        "source_pts_seconds": 14.915
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-stance/frames/frame-05.jpg",
+        "sha256": "1d3eb2e62b7314789c1ddaea1abd0af8620f0c55024cadf1c403a4f570a9ab9d",
+        "section_pts_seconds": 6.073,
+        "source_pts_seconds": 16.083
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-stance/frames/frame-06.jpg",
+        "sha256": "7cd7e6f2729a5e6d186ef19717f2df7e98a91b7f56d0895d90c0dd5e47b2e1a8",
+        "section_pts_seconds": 7.207,
+        "source_pts_seconds": 17.217
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-stance/frames/frame-07.jpg",
+        "sha256": "c3f4f8da96cbb128d297307e6678d224fe9520af569df9ebbc492ed497dbdc88",
+        "section_pts_seconds": 8.342,
+        "source_pts_seconds": 18.352
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-stance/frames/frame-08.jpg",
+        "sha256": "15df4c63032c222e73bdfd73515c8e7e1e466f9cf75ba24ea574727f7c7d7acb",
+        "section_pts_seconds": 9.476,
+        "source_pts_seconds": 19.486
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "start_us": 10010000,
+      "end_us": 21021000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "zhGVm7IBPuY",
+    "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+    "source_url": "https://www.youtube.com/watch?v=zhGVm7IBPuY",
+    "source_family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+    "source_start": 10.01,
+    "source_end": 21.021,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/zhGVm7IBPuY/cache/41718f19734b606cceba75fb43c0bd2827a51c194cac8544f81d22754b1b67ee.mkv",
+    "section_sha256": "7739c22ad7f75a2ae19ce6e55fe2db76b8a79d9d2176c829eda0f7055091f7e4",
+    "bytes": 1827828,
+    "duration_seconds": 11.011,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 330,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 10.01,
+      "max_frame_mapping_error_seconds": 0.0005000000000023874,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 10.01,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 2.476246531121433,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": null,
+    "cache_hit": true,
+    "selection_ids": [
+      "ucla-stance"
+    ],
+    "transcript_links": [
+      {
+        "id": 0,
+        "source_start": 0,
+        "source_end": 19.88,
+        "included_source_start": 10.01,
+        "included_source_end": 19.88,
+        "text": " to perform the air squat, place your feet shoulder with a part, chest lifted, shoulders",
+        "section_audio_start": 0,
+        "section_audio_end": 9.87,
+        "section_video_start": 0,
+        "section_video_end": 9.87,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 1,
+        "source_start": 19.88,
+        "source_end": 29.82,
+        "included_source_start": 19.88,
+        "included_source_end": 21.021,
+        "text": " back, sit down and back, pressing your hips backward and down, standing, open the",
+        "section_audio_start": 9.87,
+        "section_audio_end": 11.011,
+        "section_video_start": 9.87,
+        "section_video_end": 11.011,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "ucla-stance",
+      "start": 11.5,
+      "end": 19.5,
+      "text": "to perform the air squat, place your feet shoulder with a part, chest lifted, shoulders",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

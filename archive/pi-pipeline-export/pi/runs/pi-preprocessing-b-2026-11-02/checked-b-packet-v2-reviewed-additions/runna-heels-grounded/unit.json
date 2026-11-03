@@ -1,0 +1,192 @@
+{
+  "unit_id": "runna-heels-grounded",
+  "source_id": "P-yaD24bUE8",
+  "family": "UCIvSfdLy4M2v3EUHcw0_xaw",
+  "publisher": "Runna",
+  "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "target": {
+    "activity": "squat",
+    "phase": "repeated_squat_cycles",
+    "cue": "Keep your heels on the floor at the bottom."
+  },
+  "supports": [
+    {
+      "segment_id": 9,
+      "source_context_segment_ids": [
+        "9"
+      ],
+      "source_quote": "at the bottom of the squat we keep those heels glued down towards the floor",
+      "English_support": "at the bottom of the squat we keep those heels glued down towards the floor",
+      "raw_teacher_cue": "Keep heels on the floor at the bottom",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    41.52,
+    46.64
+  ],
+  "speech_act": "maintenance_instruction",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/P-yaD24bUE8.response.json",
+  "raw_teacher_sha256": "044b3c97fdef9a76429e6d1e2af9381494dd08ac17f3b0ba943a4017cdd8022e",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/P-yaD24bUE8/raw-asr.json",
+  "raw_transcript_sha256": "69a846058138c1c110e27430a4b4ba07286186d2abc78b9f2f7ad21e2ab8fe2e",
+  "original_instruction_windows": [
+    {
+      "id": 9,
+      "start": 41.52,
+      "end": 46.64,
+      "text": " sure that at the bottom of the squat we keep those heels glued down towards the floor."
+    }
+  ],
+  "visual_recut": false,
+  "visual_recut_reason": null,
+  "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-01.jpg",
+        "sha256": "f9d1901fca9555655a3fa0d3ee115136507c5c0b0edd5ff39170246e97786c11",
+        "section_pts_seconds": 1.52,
+        "source_pts_seconds": 41.56
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-02.jpg",
+        "sha256": "4f831fa7f647053b8b55cbde7f3049cbdce6ce8bfaa4aa35a6343e5187573efe",
+        "section_pts_seconds": 2.24,
+        "source_pts_seconds": 42.28
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-03.jpg",
+        "sha256": "b71432ce04f41af38b9f3355375209edbb02c0f9992df9c707d51809ca4e9235",
+        "section_pts_seconds": 2.96,
+        "source_pts_seconds": 43.0
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-04.jpg",
+        "sha256": "2c8d260d2d13ceb74eed45578327f7f80e029d97852837c1b2e372ae30ea6c7e",
+        "section_pts_seconds": 3.68,
+        "source_pts_seconds": 43.72
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-05.jpg",
+        "sha256": "0b9854a1788066def6886e7a1c336930d61ea0c0b33ac809a03761f4b5773709",
+        "section_pts_seconds": 4.4,
+        "source_pts_seconds": 44.44
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-06.jpg",
+        "sha256": "34a955cc87548ed7947154a5a962d62157ce269abca5291d70b0209bb7c82940",
+        "section_pts_seconds": 5.12,
+        "source_pts_seconds": 45.16
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-07.jpg",
+        "sha256": "879c370917bf35e7cb848500bb46daf0bf0d32650c50f84be81b1f4cafee6be2",
+        "section_pts_seconds": 5.84,
+        "source_pts_seconds": 45.879999999999995
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/runna-heels-grounded/frames/frame-08.jpg",
+        "sha256": "e7a278895ef498c687e1867c7c16b4865e17e60d9bab9a2709ed5857ac71016c",
+        "section_pts_seconds": 6.56,
+        "source_pts_seconds": 46.6
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "start_us": 40040000,
+      "end_us": 46811429,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "P-yaD24bUE8",
+    "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+    "source_url": "https://www.youtube.com/watch?v=P-yaD24bUE8",
+    "source_family": "UCIvSfdLy4M2v3EUHcw0_xaw",
+    "source_start": 40.04,
+    "source_end": 46.811429,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/P-yaD24bUE8/cache/5250507d42ffc531a2fdec73b4a0a71fa7652557bd184e546680ddca8fff449b.mkv",
+    "section_sha256": "7f4df17eeb7ef8ff96de1a72290af512be940079389549cb10bc254149c0836b",
+    "bytes": 771013,
+    "duration_seconds": 6.771,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 167,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 40.04,
+      "max_frame_mapping_error_seconds": 7.105427357601002e-15,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 40.04,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.9721714835613966,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "cache_hit": true,
+    "selection_ids": [
+      "runna-heels-grounded"
+    ],
+    "transcript_links": [
+      {
+        "id": 8,
+        "source_start": 36.08,
+        "source_end": 41.52,
+        "included_source_start": 40.04,
+        "included_source_end": 41.52,
+        "text": " tummy really driving her hips forwards and then repeating. Nice and simple and all the while making",
+        "section_audio_start": 0,
+        "section_audio_end": 1.480000000000004,
+        "section_video_start": 0,
+        "section_video_end": 1.480000000000004,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 9,
+        "source_start": 41.52,
+        "source_end": 46.64,
+        "included_source_start": 41.52,
+        "included_source_end": 46.64,
+        "text": " sure that at the bottom of the squat we keep those heels glued down towards the floor.",
+        "section_audio_start": 1.480000000000004,
+        "section_audio_end": 6.600000000000001,
+        "section_video_start": 1.480000000000004,
+        "section_video_end": 6.600000000000001,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "runna-heels-grounded",
+      "start": 41.52,
+      "end": 46.64,
+      "text": "sure that at the bottom of the squat we keep those heels glued down towards the floor.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ],
+  "intended_person": "woman on left in dark athletic clothing; instructor on right excluded as coaching target",
+  "visual_alignment_evidence": "All8actualframes show two squat/standing cycles; feet visible. Heels-on-floor is visible geometric contact instruction, not pressure distribution.",
+  "support_load": "unsupported_unloaded_bodyweight",
+  "applicability": "Conditional instruction for this source demonstration; not a universal stance/range rule or assessment of a current defect.",
+  "framing": "Target body region visible; 2D views do not establish hidden pressure, muscle activation or clinical/3D spinal correctness.",
+  "source_language_evidence": "Source-bound machine transcript with native quote; language metadata and semantic quality reviewed for these selected instructions.",
+  "model_input_language": "English task and actual image frames only; native source quotes remain sidecar evidence.",
+  "selected_frames_reviewed": 8
+}

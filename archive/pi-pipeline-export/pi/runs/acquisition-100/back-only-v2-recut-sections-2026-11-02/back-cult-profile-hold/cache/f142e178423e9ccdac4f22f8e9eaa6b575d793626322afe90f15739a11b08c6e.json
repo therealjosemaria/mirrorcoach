@@ -1,0 +1,41 @@
+{
+  "identity": {
+    "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+    "start_us": 31600000,
+    "end_us": 32720000,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+  },
+  "source_id": "NGttLyYktTw",
+  "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+  "source_url": "https://www.youtube.com/watch?v=NGttLyYktTw",
+  "source_family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+  "source_start": 31.6,
+  "source_end": 32.72,
+  "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-recut-sections-2026-11-02/back-cult-profile-hold/cache/f142e178423e9ccdac4f22f8e9eaa6b575d793626322afe90f15739a11b08c6e.mkv",
+  "section_sha256": "6b4ce5347e6933c4f924a4aee423c14baef9a66c1542a5f07127c80139a21fb6",
+  "bytes": 193297,
+  "duration_seconds": 1.1201020408163265,
+  "container_duration_seconds": 1.12,
+  "decoded_audio_end_seconds": 1.1201020408163265,
+  "decoded_video_end_seconds": 1.1199999999999992,
+  "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+  "decode_ok": true,
+  "audio_ok": true,
+  "video_frames": 28,
+  "source_time_mapping": {
+    "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+    "video_offset_seconds": 31.6,
+    "max_frame_mapping_error_seconds": 7.105427357601002e-15,
+    "source_container_start_time_seconds": 0.0,
+    "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+    "audio_offset_seconds": 31.6,
+    "audio_boundary_uncertainty_seconds": 0.001,
+    "audio_encoder": "flac_no_AAC_priming",
+    "container": "matroska",
+    "asr_phase_uncertainty_preserved": true
+  },
+  "encoding_seconds": 1.103932460770011,
+  "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+  "frame_crop_from_original": null,
+  "cache_hit": false
+}

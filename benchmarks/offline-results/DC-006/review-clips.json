@@ -1,0 +1,54 @@
+[
+  {
+    "id": "marine-bodyweight",
+    "display_name": "Marine Bodyweight Squat \u2014 ORIGINAL \u2014 14 seconds, five accepted repetitions",
+    "source_id": "dvids-548443",
+    "source_start_seconds": 17,
+    "source_end_seconds": 31,
+    "path": "benchmarks/private/offline/dc006/review/marine-bodyweight.mp4",
+    "sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+    "bytes": 441632,
+    "review_context": "Reference video: green T-shirt, gym racks. Posture/speed accepted by Jose; exact phase timing not reviewed. Final standing endpoint unobserved at cutoff.",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 512,
+          "height": 288,
+          "avg_frame_rate": "16/1",
+          "nb_frames": "224"
+        }
+      ],
+      "format": {
+        "duration": "14.000000"
+      }
+    }
+  },
+  {
+    "id": "marine-bodyweight-3d-estimates",
+    "display_name": "Marine Bodyweight Squat \u2014 3D DIAGNOSTICS \u2014 14 seconds",
+    "source_id": "dvids-548443",
+    "source_start_seconds": 17,
+    "source_end_seconds": 31,
+    "path": "benchmarks/private/offline/dc006/review/marine-bodyweight-3d-estimates.mp4",
+    "sha256": "210858346149e32d64b75a1fd019f8a36c019878fcef2845928f416aefe8d5d9",
+    "bytes": 699894,
+    "review_context": "Same recording with 2D landmark overlay and native 3D angle estimates. Not a correctness judgement or calibrated anatomical measurement. Use ORIGINAL for independent timing marks.",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 512,
+          "height": 288,
+          "avg_frame_rate": "16/1",
+          "nb_frames": "224"
+        }
+      ],
+      "format": {
+        "duration": "14.000000"
+      }
+    }
+  }
+]

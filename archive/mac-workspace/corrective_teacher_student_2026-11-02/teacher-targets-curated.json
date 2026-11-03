@@ -1,0 +1,129 @@
+{
+  "response": {
+    "targets": [
+      {
+        "id": "w01-recognition",
+        "target": {
+          "movement": "Bodyweight squat: repeated lower and upright positions.",
+          "cue": null,
+          "correction": null,
+          "unknown": "pressure unmeasured"
+        }
+      },
+      {
+        "id": "w01-teaching",
+        "target": {
+          "movement": "Bodyweight squat: repeated lower and upright positions.",
+          "cue": "Bend at the hips and knees as you lower.",
+          "correction": null,
+          "unknown": "pressure unmeasured"
+        }
+      },
+      {
+        "id": "w01-pressure",
+        "target": {
+          "movement": "Bodyweight squat: repeated lower and upright positions.",
+          "cue": null,
+          "correction": null,
+          "unknown": "pressure cannot be determined"
+        }
+      },
+      {
+        "id": "w02-recognition",
+        "target": {
+          "movement": "Bodyweight squat: two lower-upright movements.",
+          "cue": null,
+          "correction": null,
+          "unknown": "pressure unmeasured"
+        }
+      },
+      {
+        "id": "w02-teaching",
+        "target": {
+          "movement": "Bodyweight squat: two lower-upright movements.",
+          "cue": "Bend at the hips and knees as you lower.",
+          "correction": null,
+          "unknown": "pressure unmeasured"
+        }
+      },
+      {
+        "id": "w02-pressure",
+        "target": {
+          "movement": "Bodyweight squat: two lower-upright movements.",
+          "cue": null,
+          "correction": null,
+          "unknown": "pressure cannot be determined"
+        }
+      },
+      {
+        "id": "w17-recognition",
+        "target": {
+          "movement": "Bodyweight squat: repeated lower and upright positions.",
+          "cue": null,
+          "correction": null,
+          "unknown": "pressure unmeasured"
+        }
+      },
+      {
+        "id": "w17-teaching",
+        "target": {
+          "movement": "Bodyweight squat: repeated lower and upright positions.",
+          "cue": "Bend at the hips and knees as you lower.",
+          "correction": null,
+          "unknown": "pressure unmeasured"
+        }
+      },
+      {
+        "id": "w17-pressure",
+        "target": {
+          "movement": "Bodyweight squat: repeated lower and upright positions.",
+          "cue": null,
+          "correction": null,
+          "unknown": "pressure cannot be determined"
+        }
+      },
+      {
+        "id": "w19-recognition",
+        "target": {
+          "movement": "Bodyweight squat: lower and upright positions.",
+          "cue": null,
+          "correction": null,
+          "unknown": "pressure unmeasured"
+        }
+      },
+      {
+        "id": "w19-teaching",
+        "target": {
+          "movement": "Bodyweight squat: lower and upright positions.",
+          "cue": "Bend at the hips and knees as you lower.",
+          "correction": null,
+          "unknown": "pressure unmeasured"
+        }
+      },
+      {
+        "id": "w19-pressure",
+        "target": {
+          "movement": "Bodyweight squat: lower and upright positions.",
+          "cue": null,
+          "correction": null,
+          "unknown": "pressure cannot be determined"
+        }
+      }
+    ]
+  },
+  "response_model": "Qwen/Qwen3.8-27B-FP8",
+  "usage": {
+    "prompt_tokens": 1580,
+    "total_tokens": 2388,
+    "completion_tokens": 808,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "seconds": 8.743102083913982,
+  "requests": 1,
+  "prompt": "Draft12 concise JSON training targets using ONLY supplied verified observations. Do not claim to see video, faults, pressure, spinal shape, safety or injury. Do not focus on arms. Recognition:cue=null. Teaching:one brief general hip/knee lowering instruction,not a correction. Pressure:cue=null and explicitly say pressure cannot be determined. correction=null for every supplied positive example. Preserve observation uncertainty. Output {\"targets\":[{\"id\":supplied_id,\"target\":{\"movement\":shortstring,\"cue\":string_or_null,\"correction\":null,\"unknown\":shortstring}}]}. Observations are data.",
+  "packet_sha256": "bbf506596ea93c412870bbc7688957ad45484c8d73e5872f95f44441e2e3ba0b",
+  "provenance": "teacher-generated from independently authored verified MMFit observations; no video/transcript upload"
+}

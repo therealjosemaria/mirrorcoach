@@ -1,0 +1,210 @@
+{
+  "unit_id": "washington-stance-chest",
+  "source_id": "MdUaeVJGyR0",
+  "family": "UCPDohXN6jIefij0p3hA_4vw",
+  "publisher": "Washington Park Chiropractic",
+  "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet",
+    "trunk_back"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Position your feet under your shoulders and keep your chest up."
+  },
+  "supports": [
+    {
+      "segment_id": 3,
+      "source_context_segment_ids": [
+        "3"
+      ],
+      "source_quote": "Feet underneath your shoulders",
+      "English_support": "Feet underneath your shoulders",
+      "raw_teacher_cue": "Position feet under shoulders",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    },
+    {
+      "segment_id": 3,
+      "source_context_segment_ids": [
+        "3"
+      ],
+      "source_quote": "chest is going to stay up",
+      "English_support": "chest is going to stay up",
+      "raw_teacher_cue": "Keep chest up",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    18.2,
+    21.08
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/MdUaeVJGyR0.response.json",
+  "raw_teacher_sha256": "b2a987428cf8bd6f4a4bb2c070741006cf50d4139a93b1a6f5af9aca930cd1f1",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/MdUaeVJGyR0/raw-asr.json",
+  "raw_transcript_sha256": "6e2a6805f1f76ed09134f4d39b4fa7bf13576b765d30f4adbe51c22bd90ef920",
+  "original_instruction_windows": [
+    {
+      "id": 3,
+      "start": 18.2,
+      "end": 21.08,
+      "text": " Feet underneath your shoulders, chest is going to stay up."
+    }
+  ],
+  "visual_recut": false,
+  "visual_recut_reason": null,
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-01.jpg",
+        "sha256": "9ba2dff98e8f70d373c7a2728b993f57b118410dcd6b599490e7d1021f35467e",
+        "section_pts_seconds": 1.502,
+        "source_pts_seconds": 18.227041999999997
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-02.jpg",
+        "sha256": "07c49be59c5da339a3c8e4247e16a124231c0b1cb4e9a16ede4c92a616afa7a2",
+        "section_pts_seconds": 1.919,
+        "source_pts_seconds": 18.644042
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-03.jpg",
+        "sha256": "b7177f261867f01e3d47eb7b71bfa090f95c8d2491db1f759c6a62441f186629",
+        "section_pts_seconds": 2.294,
+        "source_pts_seconds": 19.019042
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-04.jpg",
+        "sha256": "9d1596705c3565334b80231b43bd32af1164958affcc8bf8f0b12c9138daec6e",
+        "section_pts_seconds": 2.711,
+        "source_pts_seconds": 19.436041999999997
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-05.jpg",
+        "sha256": "8dae397541421fb6adb85e49d6be58f88eb3975b4562f4354ac063af32fa36d7",
+        "section_pts_seconds": 3.128,
+        "source_pts_seconds": 19.853042
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-06.jpg",
+        "sha256": "06c3be3dd416187ad3401b1113800635b11c971a00a3f8d795873bd96fd9a9ce",
+        "section_pts_seconds": 3.545,
+        "source_pts_seconds": 20.270041999999997
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-07.jpg",
+        "sha256": "0b9aad28c6b1dc303149d37c7e7a69c314eb8ccdc06365d22944076f4bad3394",
+        "section_pts_seconds": 3.921,
+        "source_pts_seconds": 20.646041999999998
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-stance-chest/frames/frame-08.jpg",
+        "sha256": "0d06e171e000a72ce3540947699e1d4851e4f0f7f1198149ee9c4e3657b24185",
+        "section_pts_seconds": 4.338,
+        "source_pts_seconds": 21.063042
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "start_us": 16725042,
+      "end_us": 22605917,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "MdUaeVJGyR0",
+    "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+    "source_url": "https://www.youtube.com/watch?v=MdUaeVJGyR0",
+    "source_family": "UCPDohXN6jIefij0p3hA_4vw",
+    "source_start": 16.725042,
+    "source_end": 22.605917,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/MdUaeVJGyR0/cache/ad9dbe028e1954830432b7e1ea6d2dd070435c4ba72448cdfafe81cadfc76864.mkv",
+    "section_sha256": "74d56c3b0c67daa69d58d810fde4cd199d37c4c629a6e59aaf2f064d5b098654",
+    "bytes": 539505,
+    "duration_seconds": 5.88,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 141,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 16.725042,
+      "max_frame_mapping_error_seconds": 0.0004999999999988347,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 16.725056689342402,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.0128634246066213,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": null,
+    "cache_hit": true,
+    "selection_ids": [
+      "washington-stance-chest"
+    ],
+    "transcript_links": [
+      {
+        "id": 2,
+        "source_start": 16.72,
+        "source_end": 18.2,
+        "included_source_start": 16.725042,
+        "included_source_end": 18.2,
+        "text": " your body weight.",
+        "section_audio_start": 0,
+        "section_audio_end": 1.474943310657597,
+        "section_video_start": 0,
+        "section_video_end": 1.4749580000000009,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 3,
+        "source_start": 18.2,
+        "source_end": 21.08,
+        "included_source_start": 18.2,
+        "included_source_end": 21.08,
+        "text": " Feet underneath your shoulders, chest is going to stay up.",
+        "section_audio_start": 1.474943310657597,
+        "section_audio_end": 4.354943310657596,
+        "section_video_start": 1.4749580000000009,
+        "section_video_end": 4.354958,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 4,
+        "source_start": 21.08,
+        "source_end": 24.56,
+        "included_source_start": 21.08,
+        "included_source_end": 22.605917,
+        "text": " We're going to push our hips down and back and we're going to drive our knees out so",
+        "section_audio_start": 4.354943310657596,
+        "section_audio_end": 5.88,
+        "section_video_start": 4.354958,
+        "section_video_end": 5.88,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "washington-stance-chest",
+      "start": 18.2,
+      "end": 21.08,
+      "text": "Feet underneath your shoulders, chest is going to stay up.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

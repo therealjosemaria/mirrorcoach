@@ -1,0 +1,197 @@
+{
+  "frozen_files_unchanged": {
+    "benchmarks/offline-results/DC-025/guidance-model.json": true,
+    "benchmarks/offline-results/DC-019/motion-model.json": true,
+    "benchmarks/offline-results/DC-017/posture-model.json": true,
+    "benchmarks/offline-results/DC-019/tempo-model.json": true,
+    "mirrorcoach/posture_guidance.py": true,
+    "mirrorcoach/reference.py": true,
+    "mirrorcoach/tempo.py": true,
+    "scripts/replay_coaching_components.py": true,
+    "scripts/replay_posture_guidance.py": true,
+    "scripts/audit_world_pose.py": true
+  },
+  "reviews": [
+    {
+      "source_video_sha256": "631d88ab49f695af71bfdf380339a7d3b1c251a63de6d18ac12be31af91d80c3",
+      "last_input_seconds": 5.0,
+      "review_mode": "offline_retrospective",
+      "posture": {
+        "state": "controlled",
+        "observation": "The person performs a bodyweight squat, starting with a standing position, then lowering their hips and knees, and finally standing up again.",
+        "evidence_frames": [
+          1,
+          2,
+          3
+        ]
+      },
+      "knee_range": {
+        "state": "reference_range_reinforcement",
+        "estimated_mean_excursion_degrees": 89.47804318952454,
+        "reference": "mmfit-w16",
+        "tempo_seconds": {
+          "descent": 0.6875,
+          "bottom_hold": 0.0625,
+          "ascent": 0.8125,
+          "total": 1.5625
+        }
+      },
+      "foot_position": {
+        "state": "stable",
+        "toe_direction": "appears_outward"
+      },
+      "foot_contact": {
+        "image_left_contact": "appears_planted",
+        "image_right_contact": "appears_planted",
+        "same_surface": "appears_same",
+        "surface_geometry": "appears_flat_continuous"
+      },
+      "visual_observation": "The man's feet are in a stable stance with slight toe-out, and the contact points appear to be planted on a flat, continuous surface.",
+      "contradictory_foot_evidence": false,
+      "pt_cues": [
+        {
+          "component": "knee_range",
+          "text": "Good range. Keep that knee bend controlled on your next squat.",
+          "evidence": "Standing-relative pose measurements for the fresh tracked repetition"
+        },
+        {
+          "component": "posture",
+          "text": "Keep your chest steady and let your hips and knees move together.",
+          "evidence": "The person performs a bodyweight squat, starting with a standing position, then lowering their hips and knees, and finally standing up again."
+        },
+        {
+          "component": "feet",
+          "text": "Both feet look planted on the same flat surface. Keep that base steady.",
+          "evidence": "The man's feet are in a stable stance with slight toe-out, and the contact points appear to be planted on a flat, continuous surface."
+        }
+      ],
+      "narration": "Good range. Keep that knee bend controlled on your next squat. Keep your chest steady and let your hips and knees move together. Both feet look planted on the same flat surface. Keep that base steady.",
+      "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency.",
+      "label": "MM-Fit Workout 05 - Black T-shirt and Grey Shorts - 6 second source",
+      "sheet_sha256": "319023838488529dd4860428df4ad595590a6879e345d33418fd4b3008150698",
+      "vision_model_revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+      "vision_compute_seconds": 9.148359790910035,
+      "numeric_report_sha256": "802017ebe3ef9afc43433ae0c895953ed2d84e5849c2ae6dc432523463bd538d",
+      "visual_report_sha256": "a1406fb2f292a3bfef25047e49a35470757e8dbeeaaea2ec3f8122f61ab56fdf"
+    },
+    {
+      "source_video_sha256": "6e7d37edc380937831adce497ee50f4de00fb6092d8d3c9e92f0727710c5f1b9",
+      "last_input_seconds": 2.5,
+      "review_mode": "offline_retrospective",
+      "posture": {
+        "state": "controlled",
+        "observation": "The person performs a bodyweight squat, with the torso leaning forward and the hips and knees moving together as they descend and rise.",
+        "evidence_frames": [
+          1,
+          2,
+          3
+        ]
+      },
+      "knee_range": {
+        "state": "reference_range_reinforcement",
+        "estimated_mean_excursion_degrees": 95.63613522857244,
+        "reference": "marine-bodyweight",
+        "tempo_seconds": {
+          "descent": 0.8125,
+          "bottom_hold": 0.0,
+          "ascent": 0.9375,
+          "total": 1.75
+        }
+      },
+      "foot_position": {
+        "state": "stable",
+        "toe_direction": "appears_outward"
+      },
+      "foot_contact": {
+        "image_left_contact": "appears_planted",
+        "image_right_contact": "appears_planted",
+        "same_surface": "appears_same",
+        "surface_geometry": "appears_flat_continuous"
+      },
+      "visual_observation": "In all three frames, the man's feet are planted on a flat, continuous surface with no visible step or slope, and the left foot is slightly more forward than the right foot, indicating a slight toe-out stance.",
+      "contradictory_foot_evidence": false,
+      "pt_cues": [
+        {
+          "component": "knee_range",
+          "text": "Good range. Keep that knee bend controlled on your next squat.",
+          "evidence": "Standing-relative pose measurements for the fresh tracked repetition"
+        },
+        {
+          "component": "posture",
+          "text": "Keep your chest steady and let your hips and knees move together.",
+          "evidence": "The person performs a bodyweight squat, with the torso leaning forward and the hips and knees moving together as they descend and rise."
+        },
+        {
+          "component": "feet",
+          "text": "Both feet look planted on the same flat surface. Keep that base steady.",
+          "evidence": "In all three frames, the man's feet are planted on a flat, continuous surface with no visible step or slope, and the left foot is slightly more forward than the right foot, indicating a slight toe-out stance."
+        }
+      ],
+      "narration": "Good range. Keep that knee bend controlled on your next squat. Keep your chest steady and let your hips and knees move together. Both feet look planted on the same flat surface. Keep that base steady.",
+      "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency.",
+      "label": "MM-Fit Workout 13 - Black Logo Shirt and Black Trousers - 6 second source",
+      "sheet_sha256": "aee1f7eb9b843122f1a8f938e8b6b5c7b9e4b7fe13798bc7a4f493ff8a13c0b9",
+      "vision_model_revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+      "vision_compute_seconds": 9.181872165761888,
+      "numeric_report_sha256": "5e983519d09a2aee7e44ddcddd79dc1cde7a3133091d13e521fbbd88b91f561a",
+      "visual_report_sha256": "0cb3d41ff4a0a4efcfe06692d4d02f8c900e1ddf4d4e6b7e1d589d540fd8e787"
+    }
+  ],
+  "hidden_feet_control": {
+    "source_video_sha256": "631d88ab49f695af71bfdf380339a7d3b1c251a63de6d18ac12be31af91d80c3",
+    "last_input_seconds": 5.0,
+    "review_mode": "offline_retrospective",
+    "posture": {
+      "state": "controlled",
+      "observation": "The person performs a bodyweight squat, with the torso leaning forward and the hips and knees moving together from frame 1 to 2 to 3.",
+      "evidence_frames": [
+        1,
+        2,
+        3
+      ]
+    },
+    "knee_range": {
+      "state": "reference_range_reinforcement",
+      "estimated_mean_excursion_degrees": 89.47804318952454,
+      "reference": "mmfit-w16",
+      "tempo_seconds": {
+        "descent": 0.6875,
+        "bottom_hold": 0.0625,
+        "ascent": 0.8125,
+        "total": 1.5625
+      }
+    },
+    "foot_position": {
+      "state": "unclear",
+      "toe_direction": "unclear"
+    },
+    "foot_contact": {
+      "image_left_contact": "unclear",
+      "image_right_contact": "unclear",
+      "same_surface": "unclear",
+      "surface_geometry": "unclear"
+    },
+    "visual_observation": "Actual shoes not visible enough for contact assessment.",
+    "contradictory_foot_evidence": false,
+    "pt_cues": [
+      {
+        "component": "knee_range",
+        "text": "Good range. Keep that knee bend controlled on your next squat.",
+        "evidence": "Standing-relative pose measurements for the fresh tracked repetition"
+      },
+      {
+        "component": "posture",
+        "text": "Keep your chest steady and let your hips and knees move together.",
+        "evidence": "The person performs a bodyweight squat, with the torso leaning forward and the hips and knees moving together from frame 1 to 2 to 3."
+      },
+      {
+        "component": "feet",
+        "text": "Show your whole feet and the floor so I can check your base.",
+        "evidence": "Actual shoes not visible enough for contact assessment."
+      }
+    ],
+    "narration": "Good range. Keep that knee bend controlled on your next squat. Keep your chest steady and let your hips and knees move together. Show your whole feet and the floor so I can check your base.",
+    "limits": "Component-level experimental feedback from pose and visual estimates. Apparent floor/contact, not force/pressure or surveyed ground plane. No spinal-shape, safety or outcome validation. Offline review, not live coaching latency."
+  },
+  "scope": "Model proposals on selected frames, no independent cue truth"
+}

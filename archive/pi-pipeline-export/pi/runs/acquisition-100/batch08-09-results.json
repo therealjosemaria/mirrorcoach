@@ -1,0 +1,58 @@
+{
+  "updated_at_utc": "2026-11-02T06:02:49.046978+00:00",
+  "recovery": {
+    "cell102": "missing",
+    "publication_before_retry": "v9/v2/results/staging absent",
+    "reconciled_verified": "63stored/62independent/15qualified; hashes checked; v9/v2 then published successfully; no redownload"
+  },
+  "batches": [
+    8,
+    9
+  ],
+  "new_complete_downloads": 4,
+  "new_CC_declarations": 4,
+  "new_qualified_preparation_sources": 1,
+  "new_qualified_id": "xsjkOnpLuFg",
+  "stored_recordings": 67,
+  "independent_inventory": 66,
+  "qualified_preparation": 16,
+  "frozen_evaluation_sources": 2,
+  "non_eval_source_preparation_candidates": 14,
+  "aligned_training_admissions_created": 0,
+  "new_excluded_downloaded": 3,
+  "preview_rejections_no_download": [
+    {
+      "source_id": "-os4SkEjAfE",
+      "state": "preview_rejected_weighted_barbell_squat_no_video_acquired"
+    },
+    {
+      "source_id": "z_3BRX4jE2g",
+      "state": "preview_rejected_side_lying_leg_raise_no_video_acquired"
+    },
+    {
+      "source_id": "7PPw64bpR6w",
+      "state": "preview_weighted_deadlift_mixed_exercises_not_selected_no_video_acquired"
+    }
+  ],
+  "denied_not_downloaded": {
+    "source_id": "mSeOBUNmBlM",
+    "url": "https://www.youtube.com/watch?v=mSeOBUNmBlM",
+    "title": "OUTDOOR WORKOUT KNIEBEUGE",
+    "state": "media_access_denied_403; not downloaded or counted",
+    "license": "Creative Commons Attribution declaration verified in metadata",
+    "reason": "Direct public signed media request returned403. Read-only diagnosis found URL not expired (~5.9h validity remained). No retry, new client, cookies or bypass attempted.",
+    "source_metadata": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/mSeOBUNmBlM.screening-metadata.json",
+    "user_action_if_this_source_is_required": "Supply creator-authorized original/download or official supported access. No action needed to continue other permitted sources."
+  },
+  "new_bytes": 20769711,
+  "available_bytes": 76465963008,
+  "sparse_QA": "4new sources compared against66other recordings each, no flags",
+  "dense_QA": "21records:15current preparation candidates + canonicalMarine/duplicate +4new; only already-confirmed517502/548443flag; no new-source flags",
+  "temporal_qa": "OVR dense2fps contact sheets reveal short squat-motion search window28..35s amid standing explanation; source-time proposal, not frame-exact labels.",
+  "running_processes": [],
+  "no_deletion": true,
+  "no_training_checkpoint_or_alignment_workspace_changes": true,
+  "no_denied_retry_or_bypass": true,
+  "target100_not_complete": true,
+  "continuation": "Other permitted CC discovery remains authorized; specific German403not retried. Main yield limits are actual exercise/framing, mixed contexts and transferable audio rights."
+}

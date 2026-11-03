@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "clip_id": "cdc-free",
+  "sha256": "b1e1d67ec240af91d1fc25a4e63d4850bdc1ce5fb626fb4adca2a126f73944ba",
+  "source_start_seconds": 18.0,
+  "source_end_seconds": 35.0,
+  "exercise_context": "Unloaded half-squat demonstration",
+  "reviewer": "Jose",
+  "review_date": "2026-10-31",
+  "review_source": "Explicit conversation review of the linked 17-second clip",
+  "count_review": {
+    "status": "confirmed",
+    "completed_repetitions": 2,
+    "partial_repetitions": [
+      {
+        "position": "final repetition at clip end",
+        "observed_execution": "descent without subsequent ascent",
+        "completion_status": "partial",
+        "exact_interval_status": "not_reviewed"
+      }
+    ],
+    "reviewer_fractional_display": 2.5,
+    "fractional_convention": "Two completed cycles plus half-cycle credit for a descent-only partial; not a measured percentage of range of motion"
+  },
+  "form_review": {
+    "status": "confirmed_whole_clip_judgement",
+    "verdict": "acceptable form for this demonstrated exercise",
+    "observed_faults": [],
+    "arms_forward": "acceptable balance/stability strategy in this clip",
+    "fault_taxonomy_negative_labels": null,
+    "limits": "No faults observed does not approve every proposed fault definition or impose a universal squat-depth target"
+  },
+  "assessment_priority": {
+    "primary": "lower-body detail and precision for squat assessment",
+    "secondary": "upper-body stability and support context",
+    "crop_constraint": "Retain enough upper-body context to evaluate stability; do not crop away relevant posture evidence"
+  },
+  "phase_boundary_review": "pending; assistant draft timestamps were not explicitly confirmed",
+  "tempo_target_review": "confirmed qualitatively by Jose: this clip demonstrates good balanced timing and may serve as the reference tempo",
+  "tempo_reference": {
+    "status": "approved_example",
+    "clip_id": "cdc-free",
+    "exact_phase_durations": "to_be_measured_with_uncertainty",
+    "scope": "reference for this demonstrated half-squat context; not a universal squat cadence"
+  },
+  "physical_playback_speed_verification": "pending",
+  "admission": {
+    "whole_clip_form_and_count_reviewed": true,
+    "ready_for_integrated_temporal_training": false,
+    "remaining_gaps": [
+      "Exact phase and repetition boundaries",
+      "Additional independent participants and recordings",
+      "Reviewed examples and definitions of specific faults",
+      "Physical-time validity and measured phase-duration uncertainty"
+    ]
+  }
+}

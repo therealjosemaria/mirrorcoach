@@ -1,0 +1,87 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "zhGVm7IBPuY",
+      "source_family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+      "split": "development",
+      "rights_status": "license_unknown_user_authorized_private_project_preparation_not_cleared",
+      "declared_context": "BHIP How to: Air Squat;source assertions conditional;visualstateunknown;privatepreparationnotmodeladmission",
+      "segments": [
+        {
+          "id": "zhGVm7IBPuY-p1-3",
+          "start": 17.66,
+          "end": 32.78,
+          "text": "Chest lifted, shoulders back. Sit down and back, pressing your hips backward and down. standing, open the hips and repeat.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "zhGVm7IBPuY-p4-5",
+          "start": 35.6,
+          "end": 42.92,
+          "text": "Make sure that the hips always go down and back and the chest remains tall. Continue for a prescribed amount of reps.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "transcript-led-ranges-v1",
+    "prompt_sha256": "f251186906685a9c59792bd29de419c6edc861974e8df64c9ad3da143fa52582",
+    "max_output_tokens": 1400
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "zhGVm7IBPuY-p1-3",
+        "support": "Chest lifted, shoulders back. Sit down and back, pressing your hips backward and down.",
+        "instruction_paraphrase": "Maintain an upright chest and retracted shoulders while moving the hips backward and downward to sit.",
+        "exercise": "Air Squat",
+        "variant": "Standard",
+        "phase": "Descent",
+        "applicability": "General form cue for squatting movement",
+        "uncertainty": "ASR unverified; specific shoulder retraction degree not defined",
+        "relevance_score": 3,
+        "relevance_reason": "Explicitly states posture and hip movement cues for the squat descent",
+        "candidate_segment_ids": [
+          "zhGVm7IBPuY-p1-3"
+        ],
+        "start": 17.66,
+        "end": 32.78,
+        "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+      },
+      {
+        "segment_id": "zhGVm7IBPuY-p4-5",
+        "support": "Make sure that the hips always go down and back and the chest remains tall.",
+        "instruction_paraphrase": "Ensure hips move down and back while keeping the chest tall throughout the movement.",
+        "exercise": "Air Squat",
+        "variant": "Standard",
+        "phase": "Full Range",
+        "applicability": "General form cue for maintaining posture during squats",
+        "uncertainty": "ASR unverified; 'always' implies continuous application but range not specified",
+        "relevance_score": 3,
+        "relevance_reason": "Explicitly states hip trajectory and chest position maintenance",
+        "candidate_segment_ids": [
+          "zhGVm7IBPuY-p4-5"
+        ],
+        "start": 35.6,
+        "end": 42.92,
+        "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+      }
+    ],
+    "abstentions": []
+  },
+  "response_model": "Qwen/Qwen3.8-27B-FP8",
+  "response_id": "chatcmpl-808e3a2a51aa1241",
+  "usage": {
+    "prompt_tokens": 532,
+    "total_tokens": 942,
+    "completion_tokens": 410,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_seconds": 4.516029458027333,
+  "cache_hit": false,
+  "validation": "schema, exact support, timestamps and coverage only; semantic appropriateness not independently verified"
+}

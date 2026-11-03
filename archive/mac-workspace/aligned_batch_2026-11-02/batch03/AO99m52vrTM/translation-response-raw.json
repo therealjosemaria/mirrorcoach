@@ -1,0 +1,50 @@
+{
+  "response": {
+    "id": "chatcmpl-a4e5ad225ab403dd",
+    "object": "chat.completion",
+    "created": 1793599956,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"translations\": [\n    {\n      \"id\": \"AO99m52vrTM-c0\",\n      \"en\": \"bodyweight squats without weight and lifting\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c1\",\n      \"en\": \"arms we start with the posture\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c2\",\n      \"en\": \"legs separated at the height of the\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c3\",\n      \"en\": \"shoulders body totally aligned\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c4\",\n      \"en\": \"toes slightly open\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c5\",\n      \"en\": \"in position\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c6\",\n      \"en\": \"anatomical arms relaxed we start the\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c7\",\n      \"en\": \"movement with the flexion of the\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c8\",\n      \"en\": \"legs glutes back forming\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c9\",\n      \"en\": \"the posture in 90 gr of the\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c10\",\n      \"en\": \"legs we go down and up performing a\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c11\",\n      \"en\": \"extension of the legs when going down they go up\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c12\",\n      \"en\": \"the arms horizontally and when going up\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c13\",\n      \"en\": \"the arms go down when going up the legs should\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c14\",\n      \"en\": \"be slightly\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c15\",\n      \"en\": \"flexed and with this we conclude\",\n      \"uncertain\": false\n    },\n    {\n      \"id\": \"AO99m52vrTM-c16\",\n      \"en\": \"bodyweight squats without weight\",\n      \"uncertain\": false\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 627,
+      "total_tokens": 1387,
+      "completion_tokens": 760,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "prompt": "Translate these licensed Spanish automatic-caption segments to English. Return JSON {\"translations\":[{\"id\":sameid,\"en\":translation,\"uncertain\":boolean}]}, exactly one record per supplied id. Keep uncertain/garbled words explicit as [unclear] or a literal rendering marked uncertain. Do not silently repair names or replace numbers such as 4 with an inferred exercise. Do not add instructions, medical facts, endorsements or safety conclusions. This is translation of source claims,not approval of them. Source Spanish and timestamps remain authoritative and separately preserved.",
+  "source_caption_sha256": "37480c959ad61ad79d2922904688e554cf5d3ec460a7cc68845e12920c6bf548",
+  "source_language": "es",
+  "target_language": "en",
+  "kind": "machine translation,not corrected Spanish or validated biomechanics",
+  "seconds": 8.150500624906272
+}

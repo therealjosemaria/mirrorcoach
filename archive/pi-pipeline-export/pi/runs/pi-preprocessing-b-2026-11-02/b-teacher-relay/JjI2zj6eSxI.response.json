@@ -1,0 +1,48 @@
+{
+  "source_id": "JjI2zj6eSxI",
+  "request_cache_key": "4fcfcb214a8c465e9027e3e2c58bd009a112c5145d76aa299c548e3993e0ffab",
+  "raw_response": {
+    "id": "chatcmpl-90d6448044243d48",
+    "object": "chat.completion",
+    "created": 1793635930,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"JjI2zj6eSxI\",\n  \"records\": [\n    {\n      \"segment_id\": 12,\n      \"category\": \"trunk_back\",\n      \"support\": \"I'd like to see him stand up a little taller and get his abs a little tighter.\",\n      \"cue_en\": \"Stand up a little taller and get abs a little tighter\",\n      \"cue_es\": \"Ponte un poco m\u00e1s alto y tensa un poco m\u00e1s los abdominales\",\n      \"spoken_phase\": \"static_position\",\n      \"speech_act\": \"correction\",\n      \"applicability\": \"ordinary_unsupported_squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 45,\n      \"category\": \"knees\",\n      \"support\": \"the knees are staying pretty open\",\n      \"cue_en\": \"Keep knees pretty open\",\n      \"cue_es\": \"Mant\u00e9n las rodillas bastante abiertas\",\n      \"spoken_phase\": \"eccentric_concentric\",\n      \"speech_act\": \"affirmation\",\n      \"applicability\": \"ordinary_unsupported_squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 55,\n      \"category\": \"trunk_back\",\n      \"support\": \"pushing that chest up\",\n      \"cue_en\": \"Push chest up\",\n      \"cue_es\": \"Empuja el pecho hacia arriba\",\n      \"spoken_phase\": \"eccentric_concentric\",\n      \"speech_act\": \"affirmation\",\n      \"applicability\": \"ordinary_unsupported_squat\",\n      \"uncertainty\": \"low\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 9,\n      \"reason\": \"General affirmation of foot position without specific instructional cue\"\n    },\n    {\n      \"segment_id\": 62,\n      \"reason\": \"Identifies a defect (flexion) rather than providing a positive instructional cue\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 3037,
+      "total_tokens": 3505,
+      "completion_tokens": 468,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 5.334968707989901,
+  "status": "raw_unvalidated_until_Pi_checks"
+}

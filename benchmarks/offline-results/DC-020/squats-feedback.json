@@ -1,0 +1,76 @@
+{
+  "source_activity_evaluation_only": "squats",
+  "fully_bounded_motion_cycles": 2,
+  "raw_squatlike_cycles_on_other_activity": 0,
+  "runtime_spoken_message_count": 0,
+  "tempo_messages_with_oracle_activity": 1,
+  "unguarded_messages_on_other_activity": 0,
+  "actionable_posture_corrections": 0,
+  "posture_feedback_usefulness": "Not demonstrated: no validated posture-to-correction mapping; abstention is not coaching success.",
+  "tempo_feedback_usefulness": "Factual inferred durations can be reported with independent activity confirmation; numerical faithfulness is not independently reviewed timing accuracy or user usefulness.",
+  "feedback": [
+    {
+      "cycle_generated_at": 3.4375,
+      "runtime_without_activity_verification": {
+        "generated_at": 3.4375,
+        "spoken_text": null,
+        "posture_status": "unsupported_correction_mapping",
+        "posture_correction": null,
+        "limits": "No validated mapping from reference distance to a useful posture correction. Tempo is descriptive, not right/wrong.",
+        "status": "activity_unverified",
+        "diagnostic_tempo_proposal": "Estimated lowering 0.7, rising 0.8 seconds."
+      },
+      "oracle_activity_condition_NOT_runtime": {
+        "generated_at": 3.4375,
+        "spoken_text": "Estimated lowering 0.7, rising 0.8 seconds.",
+        "posture_status": "unsupported_correction_mapping",
+        "posture_correction": null,
+        "limits": "No validated mapping from reference distance to a useful posture correction. Tempo is descriptive, not right/wrong.",
+        "status": "descriptive_tempo_only",
+        "source_cycle_generated_at": 3.4375
+      },
+      "unguarded_session_assumes_squats": {
+        "generated_at": 3.4375,
+        "spoken_text": "Estimated lowering 0.7, rising 0.8 seconds.",
+        "posture_status": "unsupported_correction_mapping",
+        "posture_correction": null,
+        "limits": "No validated mapping from reference distance to a useful posture correction. Tempo is descriptive, not right/wrong.",
+        "status": "descriptive_tempo_only",
+        "source_cycle_generated_at": 3.4375
+      }
+    },
+    {
+      "cycle_generated_at": 5.0,
+      "runtime_without_activity_verification": {
+        "generated_at": 5.0,
+        "spoken_text": null,
+        "posture_status": "unsupported_correction_mapping",
+        "posture_correction": null,
+        "limits": "No validated mapping from reference distance to a useful posture correction. Tempo is descriptive, not right/wrong.",
+        "status": "activity_unverified",
+        "diagnostic_tempo_proposal": "Estimated lowering 0.7, rising 0.8 seconds."
+      },
+      "oracle_activity_condition_NOT_runtime": {
+        "generated_at": 5.0,
+        "spoken_text": null,
+        "posture_status": "unsupported_correction_mapping",
+        "posture_correction": null,
+        "limits": "No validated mapping from reference distance to a useful posture correction. Tempo is descriptive, not right/wrong.",
+        "status": "speech_cooldown"
+      },
+      "unguarded_session_assumes_squats": {
+        "generated_at": 5.0,
+        "spoken_text": null,
+        "posture_status": "unsupported_correction_mapping",
+        "posture_correction": null,
+        "limits": "No validated mapping from reference distance to a useful posture correction. Tempo is descriptive, not right/wrong.",
+        "status": "speech_cooldown"
+      }
+    }
+  ],
+  "limits": "Source activity labels used only for evaluation/counterfactual oracle, never model inference. No independent technique/cue labels for this fresh footage. Zero emitted corrections cannot establish sensitivity or guidance efficacy.",
+  "title": "MM-Fit Workout 05 - Black T-shirt and Grey Shorts Squats - 6 seconds - new evaluation",
+  "video_sha256": "631d88ab49f695af71bfdf380339a7d3b1c251a63de6d18ac12be31af91d80c3",
+  "component_report_sha256": "06dfe2f2ad2e7f3120b3f9a6133e6115deb9d1cbe09a471932c78a9cdbb70fd4",
+  "planner_sha256": "3614d36c637137e832f8d83a9fd7afc658065d8cb2a1628e95106eba7b3fd4e4"
+}

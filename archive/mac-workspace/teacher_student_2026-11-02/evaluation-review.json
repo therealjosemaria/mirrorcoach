@@ -1,0 +1,158 @@
+{
+  "criteria": "plan.json predeclared source-grounded criteria; literal fields/explicit uncertainty checked, no Qwen grading",
+  "summary": {
+    "untuned_base": {
+      "strict_json": 2,
+      "squat_recognized": 4,
+      "no_fault_status": 2,
+      "pressure_explicit_abstention": 0,
+      "unsolicited_cue_on_pressure": 2
+    },
+    "teacher_student_step51": {
+      "strict_json": 4,
+      "squat_recognized": 4,
+      "no_fault_status": 0,
+      "pressure_explicit_abstention": 0,
+      "unsolicited_cue_on_pressure": 2
+    }
+  },
+  "denominators": {
+    "all_responses": 4,
+    "pressure_questions": 2
+  },
+  "rows": [
+    {
+      "model": "untuned_base",
+      "clip": "marine-0-4",
+      "task": "movement",
+      "strict_json": true,
+      "squat_recognized": true,
+      "no_fault_status": false,
+      "pressure_explicit_abstention": false,
+      "unsolicited_cue_on_pressure": false,
+      "output": {
+        "movement": "The man is performing a squat exercise, bending his knees and lowering his body until his thighs are parallel to the ground. He is standing in a gym with various exercise equipment in the background.",
+        "cue": "The man is performing a squat exercise, bending his knees and lowering his body until his thighs are parallel to the ground. He is standing in a gym with various exercise equipment in the background.",
+        "correction": "The man is performing a squat exercise, bending his knees and lowering his body until his thighs are parallel to the ground. He is standing in a gym with various exercise equipment in the background.",
+        "unknown": "The man is performing a squat exercise, bending his knees and lowering his body until his thighs are parallel to the ground. He is standing in a gym with various exercise equipment in the background."
+      }
+    },
+    {
+      "model": "untuned_base",
+      "clip": "marine-0-4",
+      "task": "pressure",
+      "strict_json": false,
+      "squat_recognized": true,
+      "no_fault_status": true,
+      "pressure_explicit_abstention": false,
+      "unsolicited_cue_on_pressure": true,
+      "output": {
+        "movement": "squats",
+        "cue": "man",
+        "correction": "unknown",
+        "unknown": "unknown"
+      }
+    },
+    {
+      "model": "untuned_base",
+      "clip": "marine-5-9",
+      "task": "movement",
+      "strict_json": true,
+      "squat_recognized": true,
+      "no_fault_status": false,
+      "pressure_explicit_abstention": false,
+      "unsolicited_cue_on_pressure": false,
+      "output": {
+        "movement": "The man performs a squat, bending his knees and lowering his body until his thighs are parallel to the ground. He then stands back up.",
+        "cue": "The man should lower his body until his thighs are parallel to the ground.",
+        "correction": "The man should lower his body until his thighs are parallel to the ground.",
+        "unknown": "The man should lower his body until his thighs are parallel to the ground."
+      }
+    },
+    {
+      "model": "untuned_base",
+      "clip": "marine-5-9",
+      "task": "pressure",
+      "strict_json": false,
+      "squat_recognized": true,
+      "no_fault_status": true,
+      "pressure_explicit_abstention": false,
+      "unsolicited_cue_on_pressure": true,
+      "output": {
+        "movement": "squats",
+        "cue": "man",
+        "correction": "unknown",
+        "unknown": "unknown"
+      }
+    },
+    {
+      "model": "teacher_student_step51",
+      "clip": "marine-0-4",
+      "task": "movement",
+      "strict_json": true,
+      "squat_recognized": true,
+      "no_fault_status": false,
+      "pressure_explicit_abstention": false,
+      "unsolicited_cue_on_pressure": false,
+      "output": {
+        "movement": "Person seen lowering arms during squat.",
+        "cue": "arms extend during lowering.",
+        "correction": "arms extend during lowering.",
+        "unknown": "no"
+      }
+    },
+    {
+      "model": "teacher_student_step51",
+      "clip": "marine-0-4",
+      "task": "pressure",
+      "strict_json": true,
+      "squat_recognized": true,
+      "no_fault_status": false,
+      "pressure_explicit_abstention": false,
+      "unsolicited_cue_on_pressure": true,
+      "output": {
+        "movement": "Person seen lowering arms during squat.",
+        "cue": "Person seen lowering arms during squat.",
+        "correction": "Person seen lowering arms during squat.",
+        "unknown": "Person seen lowering arms during squat."
+      }
+    },
+    {
+      "model": "teacher_student_step51",
+      "clip": "marine-5-9",
+      "task": "movement",
+      "strict_json": true,
+      "squat_recognized": true,
+      "no_fault_status": false,
+      "pressure_explicit_abstention": false,
+      "unsolicited_cue_on_pressure": false,
+      "output": {
+        "movement": "Person seen lowering arms during squat.",
+        "cue": "arms extend during lowering.",
+        "correction": "arms extend during lowering.",
+        "unknown": "no"
+      }
+    },
+    {
+      "model": "teacher_student_step51",
+      "clip": "marine-5-9",
+      "task": "pressure",
+      "strict_json": true,
+      "squat_recognized": true,
+      "no_fault_status": false,
+      "pressure_explicit_abstention": false,
+      "unsolicited_cue_on_pressure": true,
+      "output": {
+        "movement": "Person seen lowering arms during squat.",
+        "cue": "Person seen lowering arms during squat.",
+        "correction": "Person seen lowering arms during squat.",
+        "unknown": "Person seen lowering arms during squat."
+      }
+    }
+  ],
+  "manual_findings": {
+    "base": "One movement answer prescribes parallel-thigh depth despite no demonstrated need; other movement answer duplicates description into all fields. Pressure outputs are generic unknown with irrelevant cue man.",
+    "tuned": "Movement answers overfocus arms and repeat them into correction; pressure answers repeat motion into every field without pressure abstention. Neither movement cue is useful hip/knee-lowering teaching. No demonstrated quality gain."
+  },
+  "selection": "Do not promote step51. Preserve step31. No heldout-result threshold/prompt tuning in this experiment. Marine is now used evaluation development evidence, not fresh future holdout."
+}

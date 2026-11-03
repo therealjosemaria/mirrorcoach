@@ -1,0 +1,48 @@
+{
+  "source_id": "aUpuffoGm_A",
+  "request_cache_key": "237795f2b651c69983dc8d77c59be8507b92d1f640555250419fd6c1cd1d6e5d",
+  "raw_response": {
+    "id": "chatcmpl-be4a87ee92baedff",
+    "object": "chat.completion",
+    "created": 1793638211,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"aUpuffoGm_A\",\n  \"records\": [\n    {\n      \"segment_id\": 0,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"colocar los pies a una distancia superior a la cadera\",\n      \"support_english\": \"place the feet at a distance wider than the hips\",\n      \"cue_en\": \"Place feet wider than hip-width.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 1,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"apuntando hacia el tercer dedo\",\n      \"support_english\": \"pointing towards the third toe\",\n      \"cue_en\": \"Point feet towards the third toe.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 1,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"bajar cadera a 90 grados a nivel de la rodilla\",\n      \"support_english\": \"lower hips to 90 degrees at the level of the knee\",\n      \"cue_en\": \"Lower hips to 90 degrees, parallel to the knee.\",\n      \"instruction_phase\": \"eccentric\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"squat\",\n      \"uncertainty\": \"none\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 2,\n      \"reason\": \"Non-geometric instruction (breathing/muscle activation) and unclear phrasing ('hexalamos y naramos').\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 460,
+      "total_tokens": 897,
+      "completion_tokens": 437,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 4.769186375197023,
+  "status": "raw_pending_Pi_validation"
+}

@@ -1,0 +1,93 @@
+{
+  "configuration": {
+    "joints": [
+      11,
+      12,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "weights": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "minimum_visibility": 0.6,
+    "normalization": "hip-center, torso-scale, pixel aspect correct; no rotation"
+  },
+  "reference_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+  "query_video_sha256": "b1e1d67ec240af91d1fc25a4e63d4850bdc1ce5fb626fb4adca2a126f73944ba",
+  "extractor_contracts": {
+    "reference": {
+      "mediapipe": "0.10.21",
+      "model_complexity": 1,
+      "min_detection_confidence": 0.5,
+      "min_tracking_confidence": 0.5
+    },
+    "query": {
+      "mediapipe": "0.10.21",
+      "model_complexity": 1,
+      "min_detection_confidence": 0.5,
+      "min_tracking_confidence": 0.5
+    }
+  },
+  "cache_sha256": {
+    "reference": "bdaa9d359407a9ec7e628e7d07cb4f01ca36b6cb3ba07d3e902c8e9ae8908db5",
+    "query": "49b8806fde154c8d24002c12aced2e41d5d5f634b1b93013a5f02c430ce5a96c"
+  },
+  "coverage": {
+    "reference": [
+      224,
+      224
+    ],
+    "query": [
+      272,
+      272
+    ]
+  },
+  "framing_control": {
+    "maximum_normalized_error": 4.0925795691322725e-07,
+    "maximum_raw_pixel_error": 41.936641006393366,
+    "gate": true
+  },
+  "query_to_reference": {
+    "query_frames": 272,
+    "median": 0.30962630048821005,
+    "p95": 0.532122969108615,
+    "maximum": 0.5433487483620378
+  },
+  "reference_to_query": {
+    "query_frames": 224,
+    "median": 0.3264336371694606,
+    "p95": 0.5868471499125604,
+    "maximum": 0.5919580250508907
+  },
+  "within_recording_excluding_plus_minus_one_second": {
+    "reference": {
+      "query_frames": 224,
+      "median": 0.023621024829100647,
+      "p95": 0.04337272741347811,
+      "maximum": 0.07624131820568111
+    },
+    "query": {
+      "query_frames": 272,
+      "median": 0.023363413805707667,
+      "p95": 0.0372359882115524,
+      "maximum": 0.04869154229313888
+    },
+    "limits": "Correlated same-person development diagnostic, not independent validation or threshold calibration"
+  },
+  "playback_time_span_seconds": {
+    "reference": 13.9375,
+    "query": 16.9375
+  },
+  "limits": "Static nearest-reference geometry only. Different views, people and squat variations confound cross-clip distances. No phase labels, correctness thresholds, coaching cues, training or independent accuracy claim. Playback span is not rep tempo."
+}

@@ -1,0 +1,203 @@
+{
+  "unit_id": "back-cult-profile-hold",
+  "source_id": "NGttLyYktTw",
+  "family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+  "publisher": "wearecult",
+  "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "trunk_back"
+  ],
+  "target": {
+    "activity": "squat_hold",
+    "phase": "held_pose",
+    "cue": "Keep your chest upright."
+  },
+  "supports": [
+    {
+      "segment_id": 3,
+      "source_context_segment_ids": [
+        "3"
+      ],
+      "source_quote": "Keep your chest upright in the entire move.",
+      "English_support": "Keep your chest upright in the entire move.",
+      "raw_teacher_cue": "Keep chest upright throughout the movement.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    31.7,
+    32.6
+  ],
+  "speech_act": "hold_maintenance",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/NGttLyYktTw.response.json",
+  "raw_teacher_sha256": "2261a42d08de38f9fa513cc6be276b298ce1ef0df567d6cb01c6e619398fe624",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/NGttLyYktTw/raw-asr.json",
+  "raw_transcript_sha256": "ec7da7bc897b5e1bf22583f81a0fe59cd6a6ea26b4c1a982e1a5039147fbf2d9",
+  "original_instruction_windows": [
+    {
+      "id": 3,
+      "start": 21.0,
+      "end": 27.0,
+      "text": " Keep your chest upright in the entire move."
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Stable profile before callout/cut",
+  "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+  "training_input": {
+    "task": "For single woman in teal top in the selected profile view, describe the visible activity and phase, then give one back or trunk posture cue in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/visual-recut/frames/frame-01.jpg",
+        "sha256": "e846a437fc045ee1694d9eb738da4df3259112dc0609e594f20b0ebe9e15994d",
+        "section_pts_seconds": 0.12,
+        "source_pts_seconds": 31.720000000000002
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/visual-recut/frames/frame-02.jpg",
+        "sha256": "896afa7ad6b617f003efc20069ec17f58b327a66be59f030949da8cb36916d50",
+        "section_pts_seconds": 0.24,
+        "source_pts_seconds": 31.84
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/visual-recut/frames/frame-03.jpg",
+        "sha256": "d2258a839db0d13ab9d4a8e4901c468f261b7e89febd7688cb9e03b371b5ba72",
+        "section_pts_seconds": 0.36,
+        "source_pts_seconds": 31.96
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/visual-recut/frames/frame-04.jpg",
+        "sha256": "4a6d0ba240dee006ddab97d638741320e00f6731f67452872587c397a6424386",
+        "section_pts_seconds": 0.48,
+        "source_pts_seconds": 32.08
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/visual-recut/frames/frame-05.jpg",
+        "sha256": "f4ff0cc189c7a1a74266b170456e269be792af93755294e6a1cf2980de309b04",
+        "section_pts_seconds": 0.6,
+        "source_pts_seconds": 32.2
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/visual-recut/frames/frame-06.jpg",
+        "sha256": "9964a9d92020be8cf2e49a552beb8ce5bd8d2ae1a19a3ca8f245a3b22cdd72d6",
+        "section_pts_seconds": 0.72,
+        "source_pts_seconds": 32.32
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/visual-recut/frames/frame-07.jpg",
+        "sha256": "b5b0f60728384b1d01a50561b7582121e73be660cd4fc2114bc859155c479002",
+        "section_pts_seconds": 0.84,
+        "source_pts_seconds": 32.440000000000005
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/visual-recut/frames/frame-08.jpg",
+        "sha256": "f41e6e600a37f31f0e0c46cb13c43060777ec18f25bdfc737137b2f4636f90a8",
+        "section_pts_seconds": 0.96,
+        "source_pts_seconds": 32.56
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+      "start_us": 31600000,
+      "end_us": 32720000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "NGttLyYktTw",
+    "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+    "source_url": "https://www.youtube.com/watch?v=NGttLyYktTw",
+    "source_family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+    "source_start": 31.6,
+    "source_end": 32.72,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-recut-sections-2026-11-02/back-cult-profile-hold/cache/f142e178423e9ccdac4f22f8e9eaa6b575d793626322afe90f15739a11b08c6e.mkv",
+    "section_sha256": "6b4ce5347e6933c4f924a4aee423c14baef9a66c1542a5f07127c80139a21fb6",
+    "bytes": 193297,
+    "duration_seconds": 1.1201020408163265,
+    "container_duration_seconds": 1.12,
+    "decoded_audio_end_seconds": 1.1201020408163265,
+    "decoded_video_end_seconds": 1.1199999999999992,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 28,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 31.6,
+      "max_frame_mapping_error_seconds": 7.105427357601002e-15,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 31.6,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.103932460770011,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": null,
+    "cache_hit": false,
+    "selection_ids": [
+      "back-cult-profile-hold"
+    ],
+    "transcript_links": [
+      {
+        "id": 4,
+        "source_start": 27.0,
+        "source_end": 32.0,
+        "included_source_start": 31.6,
+        "included_source_end": 32.0,
+        "text": " Hinge your hips back and lower down till your hips are below your knees.",
+        "section_audio_start": 0,
+        "section_audio_end": 0.3999999999999986,
+        "section_video_start": 0,
+        "section_video_end": 0.3999999999999986,
+        "asr_uncertainty": "Original instruction segment times retained separately; source-supported later visual demonstration recut after QA.",
+        "words": []
+      },
+      {
+        "id": 5,
+        "source_start": 32.0,
+        "source_end": 50.0,
+        "included_source_start": 32.0,
+        "included_source_end": 32.72,
+        "text": " Maintain a neutral spine and ensure that all of your weight is on your heels and not on your toes.",
+        "section_audio_start": 0.3999999999999986,
+        "section_audio_end": 1.1199999999999974,
+        "section_video_start": 0.3999999999999986,
+        "section_video_end": 1.1199999999999974,
+        "asr_uncertainty": "Original instruction segment times retained separately; source-supported later visual demonstration recut after QA.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "back-cult-profile-hold",
+      "start": 30.4,
+      "end": 32.0,
+      "text": "Keep your chest upright in the entire move.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ],
+  "previous_candidate_visual_window": [
+    30.4,
+    32.0
+  ],
+  "intended_person": "single woman in teal top in the selected profile view",
+  "variant": "ordinary_unloaded_bodyweight_squat",
+  "posture_correctness_label": "Not asserted: source-prescribed qualitative instruction, not a universal spinal angle, diagnosis or detected defect.",
+  "visual_alignment_evidence": "All8actualrecut frames31.72..32.56s show one stable profile held pose, before readable answer text appears. Source pointer begins late but no readable back answer is supplied. Original full-source chest-upright-throughout instruction supports maintenance in this pose; no 3D spinal assessment.",
+  "support_load": "unsupported_unloaded_bodyweight",
+  "applicability": "Conditional instruction for this source demonstration; not a universal stance/range rule or assessment of a current defect.",
+  "framing": "Target body region visible; 2D views do not establish hidden pressure, muscle activation or clinical/3D spinal correctness.",
+  "source_language_evidence": "Source-bound machine transcript with native quote; language metadata and semantic quality reviewed for these selected instructions.",
+  "model_input_language": "English task and actual image frames only; native source quotes remain sidecar evidence.",
+  "selected_frames_reviewed": 8
+}

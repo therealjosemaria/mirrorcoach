@@ -1,0 +1,48 @@
+{
+  "source_id": "BADXwVRkyO8",
+  "request_cache_key": "92132bd8e05c7142b1e20d1d4d07c7a1f0137e3f596f4b34bb2ee6a5ddaca1d0",
+  "raw_response": {
+    "id": "chatcmpl-82ef21e5198ea1cd",
+    "object": "chat.completion",
+    "created": 1793639864,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"BADXwVRkyO8\",\n  \"records\": [\n    {\n      \"segment_id\": 2,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"We want those feet to be a little wider in the squat, so they're going to be directly\",\n      \"support_english\": \"We want those feet to be a little wider in the squat, so they're going to be directly\",\n      \"cue_en\": \"Position feet slightly wider than shoulder width.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 4,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"Let's get those feet pointed at one and eleven o'clock\",\n      \"support_english\": \"Let's get those feet pointed at one and eleven o'clock\",\n      \"cue_en\": \"Point feet at 1 and 11 o'clock.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 10,\n      \"category\": \"knees\",\n      \"original_support\": \"driving the knees out\",\n      \"support_english\": \"driving the knees out\",\n      \"cue_en\": \"Drive knees outward.\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 12,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"for the butt to be below the knee crease\",\n      \"support_english\": \"for the butt to be below the knee crease\",\n      \"cue_en\": \"Lower hips until butt is below knee crease.\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 6,\n      \"reason\": \"Excludes bracing/muscle activation (tighten abs).\"\n    },\n    {\n      \"segment_id\": 8,\n      \"reason\": \"Arms are secondary and not primary geometric instruction for squat mechanics in this context.\"\n    },\n    {\n      \"segment_id\": 14,\n      \"reason\": \"Excludes invisible foot pressure/weight distribution (weight in the heel).\"\n    },\n    {\n      \"segment_id\": 15,\n      \"reason\": \"Excludes invisible foot pressure/weight distribution (heels stay down).\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 1058,
+      "total_tokens": 1709,
+      "completion_tokens": 651,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 7.0758465002290905,
+  "status": "raw_pending_Pi_validation"
+}

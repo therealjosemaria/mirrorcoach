@@ -1,0 +1,48 @@
+{
+  "source": {
+    "path": "benchmarks/private/offline/videos/12minuteathlete-air-squat.mp4",
+    "bytes": 641479,
+    "sha256": "57aaca165e94c4a8c328670a7b2104ee65d4b89c4abf40690b5dc48253470644",
+    "width": 854,
+    "height": 480,
+    "fps": 29.97002997002997,
+    "frames": 1199,
+    "decode_seconds": 0.6250536250881851,
+    "decode_frames_per_second": 1918.2354151307263
+  },
+  "roi_xywh": [
+    282,
+    0,
+    202,
+    480
+  ],
+  "roi_samples_detected": 80,
+  "roi_mode": "offline whole-clip joint union plus 15% padding; aspect ratio preserved with letterbox",
+  "outputs": [
+    {
+      "path": "benchmarks/private/offline/prepared/12minuteathlete-air-squat-body-256x384.mp4",
+      "bytes": 221968,
+      "sha256": "a72b3d858300a88d89cedfe9a1b0ac4327dad4b4e07907393ea73b64dd07c550",
+      "width": 256,
+      "height": 384,
+      "fps": 16.0,
+      "frames": 640,
+      "decode_seconds": 0.079681167146191,
+      "decode_frames_per_second": 8032.010861811202,
+      "size_reduction_fraction": 0.6539746429735034
+    },
+    {
+      "path": "benchmarks/private/offline/prepared/12minuteathlete-air-squat-body-256x384.webm",
+      "bytes": 326853,
+      "sha256": "b20339f941804cc15e25a1516cbdf9d2129c76ac218ffda3279ce09d44682b03",
+      "width": 256,
+      "height": 384,
+      "fps": 16.0,
+      "frames": 640,
+      "decode_seconds": 0.0770819999743253,
+      "decode_frames_per_second": 8302.84632226944,
+      "size_reduction_fraction": 0.4904696802233588
+    }
+  ],
+  "limits": "Mac decode test only; no Pi timing, no form-accuracy claim; full-clip ROI needs a causal replacement for live use."
+}

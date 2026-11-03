@@ -1,0 +1,196 @@
+{
+  "title": "MM-Fit Workout 16 - Bodyweight Squat Set - 24 seconds, boundary uncertainty",
+  "contract": {
+    "video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+    "mediapipe": "0.10.21",
+    "configuration": {
+      "model_complexity": 1,
+      "smooth_landmarks": true,
+      "min_detection_confidence": 0.5,
+      "min_tracking_confidence": 0.5
+    },
+    "model_assets": {
+      "modules/pose_landmark/pose_landmark_full.tflite": {
+        "sha256": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+        "bytes": 6440512
+      },
+      "modules/pose_detection/pose_detection.tflite": {
+        "sha256": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c",
+        "bytes": 2959046
+      }
+    }
+  },
+  "frames": 384,
+  "cache_reused": false,
+  "extraction_or_load_wall_seconds": 6.556809416972101,
+  "process_seconds_this_run": 6.298655669437721,
+  "first_extraction_process_seconds": 6.298655669437721,
+  "features": {
+    "left_knee": {
+      "usable_frames": 384,
+      "minimum_degrees": 73.7378245202008,
+      "maximum_degrees": 162.60266583625827
+    },
+    "right_knee": {
+      "usable_frames": 384,
+      "minimum_degrees": 74.45895316892998,
+      "maximum_degrees": 171.2180131682527
+    },
+    "left_hip": {
+      "usable_frames": 384,
+      "minimum_degrees": 73.61994527518941,
+      "maximum_degrees": 174.17067150756813
+    },
+    "right_hip": {
+      "usable_frames": 384,
+      "minimum_degrees": 78.78034513269121,
+      "maximum_degrees": 175.80619978355998
+    }
+  },
+  "phase_proposals": {
+    "status": "algorithm_proposals_not_reviewed_boundaries",
+    "side": "right",
+    "configuration": {
+      "ema_alpha": 0.25,
+      "velocity_degrees_per_second": 5.0,
+      "confirm_frames": 3,
+      "standing_angle_for_phase_only": 150
+    },
+    "segments": [
+      {
+        "phase": "standing",
+        "start": 0.0,
+        "end": 0.875,
+        "confirmed_at": 0.125
+      },
+      {
+        "phase": "descent",
+        "start": 0.875,
+        "end": 2.125,
+        "confirmed_at": 1.0
+      },
+      {
+        "phase": "ascent",
+        "start": 2.125,
+        "end": 3.5625,
+        "confirmed_at": 2.25
+      },
+      {
+        "phase": "descent",
+        "start": 3.5625,
+        "end": 4.5625,
+        "confirmed_at": 3.6875
+      },
+      {
+        "phase": "ascent",
+        "start": 4.5625,
+        "end": 5.875,
+        "confirmed_at": 4.6875
+      },
+      {
+        "phase": "descent",
+        "start": 5.875,
+        "end": 6.875,
+        "confirmed_at": 6.0
+      },
+      {
+        "phase": "ascent",
+        "start": 6.875,
+        "end": 8.125,
+        "confirmed_at": 7.0
+      },
+      {
+        "phase": "descent",
+        "start": 8.125,
+        "end": 9.0625,
+        "confirmed_at": 8.25
+      },
+      {
+        "phase": "ascent",
+        "start": 9.0625,
+        "end": 10.25,
+        "confirmed_at": 9.1875
+      },
+      {
+        "phase": "descent",
+        "start": 10.25,
+        "end": 11.1875,
+        "confirmed_at": 10.375
+      },
+      {
+        "phase": "ascent",
+        "start": 11.1875,
+        "end": 12.375,
+        "confirmed_at": 11.3125
+      },
+      {
+        "phase": "descent",
+        "start": 12.375,
+        "end": 13.25,
+        "confirmed_at": 12.5
+      },
+      {
+        "phase": "ascent",
+        "start": 13.25,
+        "end": 14.5,
+        "confirmed_at": 13.375
+      },
+      {
+        "phase": "descent",
+        "start": 14.5,
+        "end": 15.375,
+        "confirmed_at": 14.625
+      },
+      {
+        "phase": "ascent",
+        "start": 15.375,
+        "end": 16.6875,
+        "confirmed_at": 15.5
+      },
+      {
+        "phase": "descent",
+        "start": 16.6875,
+        "end": 17.5625,
+        "confirmed_at": 16.8125
+      },
+      {
+        "phase": "ascent",
+        "start": 17.5625,
+        "end": 18.8125,
+        "confirmed_at": 17.6875
+      },
+      {
+        "phase": "descent",
+        "start": 18.8125,
+        "end": 19.75,
+        "confirmed_at": 18.9375
+      },
+      {
+        "phase": "ascent",
+        "start": 19.75,
+        "end": 21.0625,
+        "confirmed_at": 19.875
+      },
+      {
+        "phase": "descent",
+        "start": 21.0625,
+        "end": 21.9375,
+        "confirmed_at": 21.1875
+      },
+      {
+        "phase": "ascent",
+        "start": 21.9375,
+        "end": 23.0625,
+        "confirmed_at": 22.0625
+      },
+      {
+        "phase": "standing",
+        "start": 23.0625,
+        "end": 24.0,
+        "confirmed_at": 23.1875
+      }
+    ],
+    "limits": "Native estimated 3D-angle velocity phases in playback time; model smoothing and EMA can bias boundaries. Not reviewed timing, anatomical thresholds or a universal tempo target."
+  },
+  "limits": "Monocular pretrained 3D estimates, not calibrated joint anatomy or validated coaching. Phase proposals reuse prior settings and are not reviewed tempo labels. Preserve clip-specific censored endpoints from review metadata. No count or correctness score."
+}

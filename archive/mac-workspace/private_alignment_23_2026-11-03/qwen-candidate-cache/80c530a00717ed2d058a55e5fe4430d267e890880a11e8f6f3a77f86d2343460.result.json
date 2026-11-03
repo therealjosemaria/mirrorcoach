@@ -1,0 +1,99 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "YaXPRqUwItQ",
+      "source_family": "UC8QZDYMwbYyjW71pWK30gog",
+      "split": "development",
+      "rights_status": "license_unknown_user_authorized_private_project_preparation_not_cleared",
+      "declared_context": "How To Do Perfect SQUAT | FITNESS SPECIAL | SQUATS For Beginners | WORKOUT VIDEO;source assertions conditional;visualstateunknown;privatepreparationnotmodeladmission",
+      "segments": [
+        {
+          "id": "YaXPRqUwItQ-p10-12",
+          "start": 42.8,
+          "end": 53.84,
+          "text": "your back inwards or outwards your back and neck must be in one line now push your hips back as though you are sitting",
+          "asr_uncertainty": "platformEnglishoriginalautomaticcaptions;machineunverified"
+        },
+        {
+          "id": "YaXPRqUwItQ-p16-18",
+          "start": 58.76,
+          "end": 68.759,
+          "text": "form come up to the neutral position make sure that when you sit down in a squat position your knees do",
+          "asr_uncertainty": "platformEnglishoriginalautomaticcaptions;machineunverified"
+        },
+        {
+          "id": "YaXPRqUwItQ-p23-25",
+          "start": 79.08,
+          "end": 90.32,
+          "text": "the side back is straight knees are in line with the toes thighs and hips are",
+          "asr_uncertainty": "platformEnglishoriginalautomaticcaptions;machineunverified"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "transcript-led-ranges-v1",
+    "prompt_sha256": "f251186906685a9c59792bd29de419c6edc861974e8df64c9ad3da143fa52582",
+    "max_output_tokens": 1400
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "YaXPRqUwItQ-p10-12",
+        "support": "push your hips back as though you are sitting",
+        "instruction_paraphrase": "Push hips back as if sitting down.",
+        "exercise": "squat",
+        "variant": "standard",
+        "phase": "descent",
+        "applicability": "general",
+        "uncertainty": "ASR unverified; context implies standard squat setup",
+        "relevance_score": 3,
+        "relevance_reason": "Explicit cue for hip movement during squat descent",
+        "candidate_segment_ids": [
+          "YaXPRqUwItQ-p10-12"
+        ],
+        "start": 42.8,
+        "end": 53.84,
+        "asr_uncertainty": "platformEnglishoriginalautomaticcaptions;machineunverified"
+      },
+      {
+        "segment_id": "YaXPRqUwItQ-p16-18",
+        "support": "come up to the neutral position",
+        "instruction_paraphrase": "Return to neutral position.",
+        "exercise": "squat",
+        "variant": "standard",
+        "phase": "ascent",
+        "applicability": "general",
+        "uncertainty": "ASR unverified; 'neutral position' likely refers to standing",
+        "relevance_score": 2,
+        "relevance_reason": "Cue for completing the movement phase",
+        "candidate_segment_ids": [
+          "YaXPRqUwItQ-p16-18"
+        ],
+        "start": 58.76,
+        "end": 68.759,
+        "asr_uncertainty": "platformEnglishoriginalautomaticcaptions;machineunverified"
+      }
+    ],
+    "abstentions": [
+      {
+        "segment_id": "YaXPRqUwItQ-p23-25",
+        "reason": "Fragmentary description of alignment ('back is straight', 'knees in line') without explicit imperative coaching instruction in the provided text snippet."
+      }
+    ]
+  },
+  "response_model": "Qwen/Qwen3.8-27B-FP8",
+  "response_id": "chatcmpl-87416dc7b808eb9e",
+  "usage": {
+    "prompt_tokens": 611,
+    "total_tokens": 1032,
+    "completion_tokens": 421,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_seconds": 4.887547249905765,
+  "cache_hit": false,
+  "validation": "schema, exact support, timestamps and coverage only; semantic appropriateness not independently verified"
+}

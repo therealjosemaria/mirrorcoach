@@ -1,0 +1,35 @@
+{
+  "model_weights_loaded": false,
+  "model_generation_calls": 0,
+  "processor_old_only_vs_new_then_old": {
+    "input_ids": {
+      "exact": true,
+      "shape": [
+        1,
+        285
+      ]
+    },
+    "attention_mask": {
+      "exact": true,
+      "shape": [
+        1,
+        285
+      ]
+    },
+    "video_grid_thw": {
+      "exact": true,
+      "shape": [
+        1,
+        3
+      ]
+    },
+    "pixel_values_videos": {
+      "exact": true,
+      "shape": [
+        960,
+        1536
+      ]
+    }
+  },
+  "conclusion": "Old8-framepreprocessingunchangedbyprior16-framepreparation;notproofallotherpossibleinferenceissuesexcluded"
+}

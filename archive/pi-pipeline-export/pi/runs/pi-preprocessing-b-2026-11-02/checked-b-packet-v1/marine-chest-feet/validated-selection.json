@@ -1,0 +1,38 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "551837",
+      "source_family": "USMC_FFI_2017_Holfinger",
+      "split": "training_pool",
+      "source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "segments": [
+        {
+          "id": "visual-window",
+          "start": 15.48,
+          "end": 21.8,
+          "text": " Referred to as tearing the newspaper as a descent. They will keep the chest up and the feet flat on the deck.",
+          "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved"
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "visual-window",
+        "start": 15.48,
+        "end": 21.8,
+        "support": "keep the chest up",
+        "instruction_paraphrase": "Keep your chest up and your feet flat on the ground.",
+        "phase": "cycle_to_standing"
+      }
+    ]
+  },
+  "local_derivation": {
+    "kind": "validated university selection with source-specific visual-window recut and English-only target",
+    "raw_response_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/551837.response.json",
+    "raw_response_sha256": "eaaaff70d66bb764f0f510a0251ae54c654cf783a849012551056632b13c6836",
+    "no_new_university_request": true,
+    "does_not_claim_raw_teacher_phase_is_ground_truth": true
+  }
+}

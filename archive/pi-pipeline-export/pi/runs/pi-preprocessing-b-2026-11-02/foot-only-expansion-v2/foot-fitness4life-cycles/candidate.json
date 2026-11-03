@@ -1,0 +1,214 @@
+{
+  "unit_id": "foot-fitness4life-cycles",
+  "source_id": "d6JniqUD92Y",
+  "family": "UCa46M147OvDWTr6ZkCB2PYw",
+  "publisher": "Fitness4Life Physical Therapy",
+  "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Keep your feet about shoulder-width apart."
+  },
+  "supports": [
+    {
+      "segment_id": 8,
+      "source_context_segment_ids": [
+        "8"
+      ],
+      "source_quote": "feet around shoulder width apart",
+      "English_support": "feet around shoulder width apart",
+      "raw_teacher_cue": "Position feet shoulder-width apart.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    65.0,
+    73.5
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/d6JniqUD92Y.response.json",
+  "raw_teacher_sha256": "cd53224a1f5353556a5a3f8b72c7ebf2e8fcc2190ac20bc0e8e9caa241eacf3f",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/d6JniqUD92Y/raw-asr.json",
+  "raw_transcript_sha256": "b75cb8dad16fb5c01c607c72418c9e02fddaf3024888dd454de2f21a54e635a1",
+  "original_instruction_windows": [
+    {
+      "id": 8,
+      "start": 38.0,
+      "end": 42.0,
+      "text": " you're going to start with approximately your feet around shoulder width apart,"
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Same-source demonstrated stance persists into selected moving/held context; initial spoken instruction times retained separately",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/frames/frame-01.jpg",
+        "sha256": "9a6f16d54251f388ce744592fd027770edb6ca6d54660876a91b9efd3f0620b1",
+        "section_pts_seconds": 0.3,
+        "source_pts_seconds": 65.031333
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/frames/frame-02.jpg",
+        "sha256": "3583257861e1b5b940e09f6cc1a731157616a9c0d5914a185512f7219e8bbb04",
+        "section_pts_seconds": 1.502,
+        "source_pts_seconds": 66.233333
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/frames/frame-03.jpg",
+        "sha256": "f041c964260c0805c876028ac9b43216ff7a763635fe6ae4760e526998b8b00a",
+        "section_pts_seconds": 2.703,
+        "source_pts_seconds": 67.43433300000001
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/frames/frame-04.jpg",
+        "sha256": "384710c3f3675a0878437f8c66252958712be3b06ad8770d1786654b3218645f",
+        "section_pts_seconds": 3.904,
+        "source_pts_seconds": 68.635333
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/frames/frame-05.jpg",
+        "sha256": "9e4257a8aa69a8c5bdcab8ea98f5e32119d600e843f4701b9ae6a6caa3505db0",
+        "section_pts_seconds": 5.138,
+        "source_pts_seconds": 69.86933300000001
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/frames/frame-06.jpg",
+        "sha256": "50e1c5c303c0e21279bb5a631cb2ed9467f5f418c602c48ed26d6c7b4fd4518b",
+        "section_pts_seconds": 6.34,
+        "source_pts_seconds": 71.07133300000001
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/frames/frame-07.jpg",
+        "sha256": "e8b27dc0a225a74e8ebe7f12ab70cac9d19acde469c8ef28e67d4ebc5bad5f62",
+        "section_pts_seconds": 7.541,
+        "source_pts_seconds": 72.272333
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/frames/frame-08.jpg",
+        "sha256": "51b7a0af85b6a8200d7d7ffb5a4494ef464c043b0fc6baef150386dfa1483fcc",
+        "section_pts_seconds": 8.742,
+        "source_pts_seconds": 73.47333300000001
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "start_us": 64731333,
+      "end_us": 73807067,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop": {
+        "x": 140,
+        "y": 0,
+        "width": 358,
+        "height": 360
+      }
+    },
+    "source_id": "d6JniqUD92Y",
+    "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+    "source_url": "https://www.youtube.com/watch?v=d6JniqUD92Y",
+    "source_family": "Fitness4Life Physical Therapy",
+    "source_start": 64.731333,
+    "source_end": 73.807067,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/foot-only-v2-sections-2026-11-02/d6JniqUD92Y/cache/8e3b9eb68121b0914e8b1e473ae684c1961f15411238586bcca0ac0fd99ae484.mkv",
+    "section_sha256": "7a395badab7845e4bf7733f648d6127fbc6849baab7b5fa728f2c85db4cbbbf4",
+    "bytes": 1451762,
+    "duration_seconds": 9.075614512471656,
+    "container_duration_seconds": 9.076,
+    "decoded_audio_end_seconds": 9.075614512471656,
+    "decoded_video_end_seconds": 9.075366999999998,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 272,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 64.731333,
+      "max_frame_mapping_error_seconds": 0.0005000000000165983,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 64.73133786848072,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 2.226849810220301,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": {
+      "x": 140,
+      "y": 0,
+      "width": 358,
+      "height": 360
+    },
+    "cache_hit": false,
+    "selection_ids": [
+      "foot-fitness4life-cycles"
+    ],
+    "transcript_links": [
+      {
+        "id": 13,
+        "source_start": 62.0,
+        "source_end": 68.0,
+        "included_source_start": 64.731333,
+        "included_source_end": 68.0,
+        "text": " but your knees come apart, so make sure your knees are tracking over the middle of your foot,",
+        "section_audio_start": 0,
+        "section_audio_end": 3.268662131519278,
+        "section_video_start": 0,
+        "section_video_end": 3.2686669999999935,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 14,
+        "source_start": 68.0,
+        "source_end": 72.0,
+        "included_source_start": 68.0,
+        "included_source_end": 72.0,
+        "text": " coming down without letting your back round and back up,",
+        "section_audio_start": 3.268662131519278,
+        "section_audio_end": 7.268662131519278,
+        "section_video_start": 3.2686669999999935,
+        "section_video_end": 7.2686669999999935,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 15,
+        "source_start": 72.0,
+        "source_end": 78.0,
+        "included_source_start": 72.0,
+        "included_source_end": 73.807067,
+        "text": " and developing a good pace with this, up and down, just like this.",
+        "section_audio_start": 7.268662131519278,
+        "section_audio_end": 9.075614512471656,
+        "section_video_start": 7.2686669999999935,
+        "section_video_end": 9.075614512471656,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "foot-fitness4life-cycles",
+      "start": 65.0,
+      "end": 73.5,
+      "text": "you're going to start with approximately your feet around shoulder width apart,",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

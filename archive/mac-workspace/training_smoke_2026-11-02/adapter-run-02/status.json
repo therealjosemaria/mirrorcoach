@@ -1,0 +1,28 @@
+{
+  "purpose": "real_weight_update_mechanics_not_trained_coach",
+  "native_video": false,
+  "completed_steps": 0,
+  "status": "failed",
+  "steps": [],
+  "stage": "adapters_attached",
+  "memory_limit_bytes": 6442450944,
+  "memory_free_percent": 57,
+  "load_seconds": 1.1642740000970662,
+  "rank": 8,
+  "target_modules": [
+    "language_model.model.layers.24.self_attn.q_proj",
+    "language_model.model.layers.24.self_attn.v_proj",
+    "language_model.model.layers.25.self_attn.q_proj",
+    "language_model.model.layers.25.self_attn.v_proj",
+    "language_model.model.layers.26.self_attn.q_proj",
+    "language_model.model.layers.26.self_attn.v_proj",
+    "language_model.model.layers.27.self_attn.q_proj",
+    "language_model.model.layers.27.self_attn.v_proj"
+  ],
+  "trainable_parameters": 229376,
+  "vision_frozen": true,
+  "error_type": "ValueError",
+  "error": "'bfloat16' is not a valid PEP 3118 buffer format string",
+  "traceback": "Traceback (most recent call last):\n  File \"/private/tmp/mirrorpt-vision-venv/lib/python3.12/site-packages/numpy/_core/_internal.py\", line 629, in _dtype_from_pep3118\n    dtype, align = __dtype_from_pep3118(stream, is_subdtype=False)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/private/tmp/mirrorpt-vision-venv/lib/python3.12/site-packages/numpy/_core/_internal.py\", line 705, in __dtype_from_pep3118\n    raise ValueError(\nValueError: Unknown PEP 3118 data type specifier 'oat16'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/smoke.py\", line 69, in <module>\n    before_frozen=frozen_hash(model)\n                  ^^^^^^^^^^^^^^^^^^\n  File \"/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/smoke.py\", line 66, in frozen_hash\n    a=np.asarray(value)\n      ^^^^^^^^^^^^^^^^^\nValueError: 'bfloat16' is not a valid PEP 3118 buffer format string\n",
+  "elapsed_seconds": 4.230441749561578
+}

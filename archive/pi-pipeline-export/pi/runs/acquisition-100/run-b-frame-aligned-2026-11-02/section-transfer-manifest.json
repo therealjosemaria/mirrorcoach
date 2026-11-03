@@ -1,0 +1,761 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "_cejdPlc4qw",
+  "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+  "source_bytes": 2506013,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/_cejdPlc4qw-480p.mp4",
+  "source_family": "Paul Sandburg Fitness",
+  "source_context": "Full source audio, standing/rest/transition and original source timestamps retained. cardio-calisthenic air squat with demonstrationholds; pace/footdirectioninstructionsconditional; footdirectiondiffersfromEmily,doNOTresolveconflictbymajority",
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/batch02/partition-plan.json",
+    "sha256": "6336ee62da536705d237aedd46c8684392c55685dbf4fc7ffb870ea93be77de9"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/batch02/_cejdPlc4qw/raw-asr.json",
+    "sha256": "b92303536007acca22f1fd7cf55f1026fbc2a1f29a6aa61f2677409b92785695"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/batch02/_cejdPlc4qw/teacher-packet.json",
+    "packet_sha256": "49793e4b89f13aaddfe0b3db7c572dfd3e1e606cb7a70ef90a9415d436e1b864",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/initial-geometry/geometry-only-cached-selection.json",
+    "selection_sha256": "ac26d7eef6d677b8094def5811d3d1240b968069775e9927b8587562779bf5b5",
+    "response_model": "Qwen/Qwen3.8-27B-FP8",
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 2,
+  "context_padding_seconds": 1.5,
+  "merged_section_count": 2,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+        "start_us": 12812800,
+        "end_us": 23523500,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+      },
+      "source_id": "_cejdPlc4qw",
+      "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "source_url": "https://www.youtube.com/watch?v=_cejdPlc4qw",
+      "source_family": "Paul Sandburg Fitness",
+      "source_start": 12.8128,
+      "source_end": 23.5235,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/run-b-frame-aligned-2026-11-02/cache/e974268e1ae69f9caf32db51163edb33e8e1cbbf6166ddfd70077d1714429ae9.mkv",
+      "section_sha256": "bd1a657ba3b67c33a6c62f8c0aec04af946c02f88cee5efbb6ed2207bc8eb809",
+      "bytes": 1278803,
+      "duration_seconds": 10.711,
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 321,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 12.8128,
+        "max_frame_mapping_error_seconds": 0.0005000000000023874,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 12.81281179138322,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 1.6329419668763876,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "cache_hit": false,
+      "selection_ids": [
+        "paul-3-4"
+      ],
+      "transcript_links": [
+        {
+          "id": 2,
+          "source_start": 9.66,
+          "source_end": 14.28,
+          "included_source_start": 12.8128,
+          "included_source_end": 14.28,
+          "text": " quality. So we still want to perform a good basic squatting movement. What does",
+          "section_audio_start": 0,
+          "section_audio_end": 1.4671882086167791,
+          "section_video_start": 0,
+          "section_video_end": 1.4672,
+          "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth",
+          "words": [
+            {
+              "word": " squatting",
+              "start": 12.64,
+              "end": 13.22,
+              "probability": 0.99755859375,
+              "section_audio_start": 0,
+              "section_audio_end": 0.4071882086167804
+            },
+            {
+              "word": " movement.",
+              "start": 13.22,
+              "end": 13.58,
+              "probability": 0.99365234375,
+              "section_audio_start": 0.4071882086167804,
+              "section_audio_end": 0.7671882086167798
+            },
+            {
+              "word": " What",
+              "start": 13.98,
+              "end": 14.14,
+              "probability": 0.433837890625,
+              "section_audio_start": 1.1671882086167802,
+              "section_audio_end": 1.3271882086167803
+            },
+            {
+              "word": " does",
+              "start": 14.14,
+              "end": 14.28,
+              "probability": 0.99267578125,
+              "section_audio_start": 1.3271882086167803,
+              "section_audio_end": 1.4671882086167791
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "source_start": 14.28,
+          "source_end": 17.48,
+          "included_source_start": 14.28,
+          "included_source_end": 17.48,
+          "text": " that mean? That means we have our feet at hip width apart, our feet are facing",
+          "section_audio_start": 1.4671882086167791,
+          "section_audio_end": 4.66718820861678,
+          "section_video_start": 1.4672,
+          "section_video_end": 4.667200000000001,
+          "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth",
+          "words": [
+            {
+              "word": " that",
+              "start": 14.28,
+              "end": 14.4,
+              "probability": 0.998046875,
+              "section_audio_start": 1.4671882086167791,
+              "section_audio_end": 1.5871882086167801
+            },
+            {
+              "word": " mean?",
+              "start": 14.4,
+              "end": 14.6,
+              "probability": 0.99560546875,
+              "section_audio_start": 1.5871882086167801,
+              "section_audio_end": 1.7871882086167794
+            },
+            {
+              "word": " That",
+              "start": 14.7,
+              "end": 14.78,
+              "probability": 0.9833984375,
+              "section_audio_start": 1.887188208616779,
+              "section_audio_end": 1.9671882086167791
+            },
+            {
+              "word": " means",
+              "start": 14.78,
+              "end": 14.94,
+              "probability": 0.998046875,
+              "section_audio_start": 1.9671882086167791,
+              "section_audio_end": 2.1271882086167793
+            },
+            {
+              "word": " we",
+              "start": 14.94,
+              "end": 15.12,
+              "probability": 0.97900390625,
+              "section_audio_start": 2.1271882086167793,
+              "section_audio_end": 2.307188208616779
+            },
+            {
+              "word": " have",
+              "start": 15.12,
+              "end": 15.22,
+              "probability": 0.998046875,
+              "section_audio_start": 2.307188208616779,
+              "section_audio_end": 2.4071882086167804
+            },
+            {
+              "word": " our",
+              "start": 15.22,
+              "end": 15.34,
+              "probability": 0.98583984375,
+              "section_audio_start": 2.4071882086167804,
+              "section_audio_end": 2.5271882086167796
+            },
+            {
+              "word": " feet",
+              "start": 15.34,
+              "end": 15.56,
+              "probability": 0.9951171875,
+              "section_audio_start": 2.5271882086167796,
+              "section_audio_end": 2.7471882086167803
+            },
+            {
+              "word": " at",
+              "start": 15.56,
+              "end": 15.7,
+              "probability": 0.951171875,
+              "section_audio_start": 2.7471882086167803,
+              "section_audio_end": 2.887188208616779
+            },
+            {
+              "word": " hip",
+              "start": 15.7,
+              "end": 15.92,
+              "probability": 0.994140625,
+              "section_audio_start": 2.887188208616779,
+              "section_audio_end": 3.1071882086167797
+            },
+            {
+              "word": " width",
+              "start": 15.92,
+              "end": 16.08,
+              "probability": 0.66162109375,
+              "section_audio_start": 3.1071882086167797,
+              "section_audio_end": 3.267188208616778
+            },
+            {
+              "word": " apart,",
+              "start": 16.08,
+              "end": 16.52,
+              "probability": 0.99365234375,
+              "section_audio_start": 3.267188208616778,
+              "section_audio_end": 3.7071882086167793
+            },
+            {
+              "word": " our",
+              "start": 16.7,
+              "end": 16.82,
+              "probability": 0.98583984375,
+              "section_audio_start": 3.887188208616779,
+              "section_audio_end": 4.00718820861678
+            },
+            {
+              "word": " feet",
+              "start": 16.82,
+              "end": 17.06,
+              "probability": 0.99951171875,
+              "section_audio_start": 4.00718820861678,
+              "section_audio_end": 4.2471882086167785
+            },
+            {
+              "word": " are",
+              "start": 17.06,
+              "end": 17.2,
+              "probability": 0.994140625,
+              "section_audio_start": 4.2471882086167785,
+              "section_audio_end": 4.387188208616779
+            },
+            {
+              "word": " facing",
+              "start": 17.2,
+              "end": 17.48,
+              "probability": 0.99951171875,
+              "section_audio_start": 4.387188208616779,
+              "section_audio_end": 4.66718820861678
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "source_start": 17.48,
+          "source_end": 22.0,
+          "included_source_start": 17.48,
+          "included_source_end": 22.0,
+          "text": " forward, we don't have our feet turned outward like ducks, we drive our knees",
+          "section_audio_start": 4.66718820861678,
+          "section_audio_end": 9.18718820861678,
+          "section_video_start": 4.667200000000001,
+          "section_video_end": 9.1872,
+          "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth",
+          "words": [
+            {
+              "word": " forward,",
+              "start": 17.48,
+              "end": 18.08,
+              "probability": 0.9951171875,
+              "section_audio_start": 4.66718820861678,
+              "section_audio_end": 5.267188208616778
+            },
+            {
+              "word": " we",
+              "start": 18.38,
+              "end": 18.7,
+              "probability": 0.9892578125,
+              "section_audio_start": 5.567188208616779,
+              "section_audio_end": 5.887188208616779
+            },
+            {
+              "word": " don't",
+              "start": 18.7,
+              "end": 18.82,
+              "probability": 0.99951171875,
+              "section_audio_start": 5.887188208616779,
+              "section_audio_end": 6.00718820861678
+            },
+            {
+              "word": " have",
+              "start": 18.82,
+              "end": 18.98,
+              "probability": 0.99951171875,
+              "section_audio_start": 6.00718820861678,
+              "section_audio_end": 6.16718820861678
+            },
+            {
+              "word": " our",
+              "start": 18.98,
+              "end": 19.1,
+              "probability": 0.9951171875,
+              "section_audio_start": 6.16718820861678,
+              "section_audio_end": 6.287188208616781
+            },
+            {
+              "word": " feet",
+              "start": 19.1,
+              "end": 19.28,
+              "probability": 0.99951171875,
+              "section_audio_start": 6.287188208616781,
+              "section_audio_end": 6.467188208616781
+            },
+            {
+              "word": " turned",
+              "start": 19.28,
+              "end": 19.56,
+              "probability": 0.9912109375,
+              "section_audio_start": 6.467188208616781,
+              "section_audio_end": 6.7471882086167785
+            },
+            {
+              "word": " outward",
+              "start": 19.56,
+              "end": 19.9,
+              "probability": 0.9765625,
+              "section_audio_start": 6.7471882086167785,
+              "section_audio_end": 7.087188208616778
+            },
+            {
+              "word": " like",
+              "start": 19.9,
+              "end": 20.16,
+              "probability": 0.859375,
+              "section_audio_start": 7.087188208616778,
+              "section_audio_end": 7.34718820861678
+            },
+            {
+              "word": " ducks,",
+              "start": 20.16,
+              "end": 20.44,
+              "probability": 0.955078125,
+              "section_audio_start": 7.34718820861678,
+              "section_audio_end": 7.627188208616781
+            },
+            {
+              "word": " we",
+              "start": 20.7,
+              "end": 21.06,
+              "probability": 0.98193359375,
+              "section_audio_start": 7.887188208616779,
+              "section_audio_end": 8.247188208616778
+            },
+            {
+              "word": " drive",
+              "start": 21.06,
+              "end": 21.4,
+              "probability": 0.998046875,
+              "section_audio_start": 8.247188208616778,
+              "section_audio_end": 8.587188208616778
+            },
+            {
+              "word": " our",
+              "start": 21.4,
+              "end": 21.62,
+              "probability": 0.99755859375,
+              "section_audio_start": 8.587188208616778,
+              "section_audio_end": 8.80718820861678
+            },
+            {
+              "word": " knees",
+              "start": 21.62,
+              "end": 22.0,
+              "probability": 0.99951171875,
+              "section_audio_start": 8.80718820861678,
+              "section_audio_end": 9.18718820861678
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "source_start": 22.0,
+          "source_end": 26.06,
+          "included_source_start": 22.0,
+          "included_source_end": 23.5235,
+          "text": " outward to create that torque in our hips, and we want to have a nice tight",
+          "section_audio_start": 9.18718820861678,
+          "section_audio_end": 10.710688208616778,
+          "section_video_start": 9.1872,
+          "section_video_end": 10.7107,
+          "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth",
+          "words": [
+            {
+              "word": " outward",
+              "start": 22.0,
+              "end": 22.48,
+              "probability": 0.96337890625,
+              "section_audio_start": 9.18718820861678,
+              "section_audio_end": 9.66718820861678
+            },
+            {
+              "word": " to",
+              "start": 22.48,
+              "end": 22.84,
+              "probability": 0.9873046875,
+              "section_audio_start": 9.66718820861678,
+              "section_audio_end": 10.02718820861678
+            },
+            {
+              "word": " create",
+              "start": 22.84,
+              "end": 23.08,
+              "probability": 0.99951171875,
+              "section_audio_start": 10.02718820861678,
+              "section_audio_end": 10.267188208616778
+            },
+            {
+              "word": " that",
+              "start": 23.08,
+              "end": 23.3,
+              "probability": 0.99755859375,
+              "section_audio_start": 10.267188208616778,
+              "section_audio_end": 10.48718820861678
+            },
+            {
+              "word": " torque",
+              "start": 23.3,
+              "end": 23.58,
+              "probability": 0.98828125,
+              "section_audio_start": 10.48718820861678,
+              "section_audio_end": 10.711
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "identity": {
+        "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+        "start_us": 30463767,
+        "end_us": 38505133,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+      },
+      "source_id": "_cejdPlc4qw",
+      "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "source_url": "https://www.youtube.com/watch?v=_cejdPlc4qw",
+      "source_family": "Paul Sandburg Fitness",
+      "source_start": 30.463767,
+      "source_end": 38.505133,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/run-b-frame-aligned-2026-11-02/cache/69b1f2d6d6e9c065a34face955db3ce32b5cc86798b6c33d1e9109558aa0c386.mkv",
+      "section_sha256": "f63e21e22ff0df361098e25dcf7a070c0ad4f2f03069c9d2ca279af10b46ab60",
+      "bytes": 924189,
+      "duration_seconds": 8.041,
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 241,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 30.463767,
+        "max_frame_mapping_error_seconds": 0.0005000000000023874,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 30.463786848072562,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 1.5725090224295855,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "cache_hit": false,
+      "selection_ids": [
+        "paul-7-7"
+      ],
+      "transcript_links": [
+        {
+          "id": 6,
+          "source_start": 26.06,
+          "source_end": 31.94,
+          "included_source_start": 30.463767,
+          "included_source_end": 31.94,
+          "text": " core squeezing the glutes and abdomen as we come up and through. Good posture at the top",
+          "section_audio_start": 0,
+          "section_audio_end": 1.476213151927439,
+          "section_video_start": 0,
+          "section_video_end": 1.4762330000000006,
+          "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth",
+          "words": [
+            {
+              "word": " Good",
+              "start": 30.5,
+              "end": 30.6,
+              "probability": 0.97998046875,
+              "section_audio_start": 0.03621315192743779,
+              "section_audio_end": 0.1362131519274392
+            },
+            {
+              "word": " posture",
+              "start": 30.6,
+              "end": 31.12,
+              "probability": 0.998046875,
+              "section_audio_start": 0.1362131519274392,
+              "section_audio_end": 0.6562131519274388
+            },
+            {
+              "word": " at",
+              "start": 31.12,
+              "end": 31.56,
+              "probability": 0.99365234375,
+              "section_audio_start": 0.6562131519274388,
+              "section_audio_end": 1.0962131519274365
+            },
+            {
+              "word": " the",
+              "start": 31.56,
+              "end": 31.72,
+              "probability": 0.99951171875,
+              "section_audio_start": 1.0962131519274365,
+              "section_audio_end": 1.2562131519274367
+            },
+            {
+              "word": " top",
+              "start": 31.72,
+              "end": 31.94,
+              "probability": 0.9990234375,
+              "section_audio_start": 1.2562131519274367,
+              "section_audio_end": 1.476213151927439
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "source_start": 31.94,
+          "source_end": 37.0,
+          "included_source_start": 31.94,
+          "included_source_end": 37.0,
+          "text": " of the movement. So feet through the floor, knees driving out, sink those hips down low,",
+          "section_audio_start": 1.476213151927439,
+          "section_audio_end": 6.536213151927438,
+          "section_video_start": 1.4762330000000006,
+          "section_video_end": 6.536232999999999,
+          "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth",
+          "words": [
+            {
+              "word": " of",
+              "start": 31.94,
+              "end": 32.1,
+              "probability": 0.99853515625,
+              "section_audio_start": 1.476213151927439,
+              "section_audio_end": 1.6362131519274392
+            },
+            {
+              "word": " the",
+              "start": 32.1,
+              "end": 32.2,
+              "probability": 0.99365234375,
+              "section_audio_start": 1.6362131519274392,
+              "section_audio_end": 1.7362131519274406
+            },
+            {
+              "word": " movement.",
+              "start": 32.2,
+              "end": 32.52,
+              "probability": 0.99853515625,
+              "section_audio_start": 1.7362131519274406,
+              "section_audio_end": 2.056213151927441
+            },
+            {
+              "word": " So",
+              "start": 33.0,
+              "end": 33.02,
+              "probability": 0.966796875,
+              "section_audio_start": 2.536213151927438,
+              "section_audio_end": 2.556213151927441
+            },
+            {
+              "word": " feet",
+              "start": 33.02,
+              "end": 33.3,
+              "probability": 0.88623046875,
+              "section_audio_start": 2.556213151927441,
+              "section_audio_end": 2.836213151927435
+            },
+            {
+              "word": " through",
+              "start": 33.3,
+              "end": 33.52,
+              "probability": 0.9931640625,
+              "section_audio_start": 2.836213151927435,
+              "section_audio_end": 3.056213151927441
+            },
+            {
+              "word": " the",
+              "start": 33.52,
+              "end": 33.66,
+              "probability": 0.99853515625,
+              "section_audio_start": 3.056213151927441,
+              "section_audio_end": 3.1962131519274344
+            },
+            {
+              "word": " floor,",
+              "start": 33.66,
+              "end": 34.02,
+              "probability": 0.99951171875,
+              "section_audio_start": 3.1962131519274344,
+              "section_audio_end": 3.556213151927441
+            },
+            {
+              "word": " knees",
+              "start": 34.4,
+              "end": 34.78,
+              "probability": 0.9970703125,
+              "section_audio_start": 3.9362131519274364,
+              "section_audio_end": 4.316213151927439
+            },
+            {
+              "word": " driving",
+              "start": 34.78,
+              "end": 35.2,
+              "probability": 0.9951171875,
+              "section_audio_start": 4.316213151927439,
+              "section_audio_end": 4.736213151927441
+            },
+            {
+              "word": " out,",
+              "start": 35.2,
+              "end": 35.54,
+              "probability": 0.99755859375,
+              "section_audio_start": 4.736213151927441,
+              "section_audio_end": 5.076213151927437
+            },
+            {
+              "word": " sink",
+              "start": 35.74,
+              "end": 35.9,
+              "probability": 0.9560546875,
+              "section_audio_start": 5.27621315192744,
+              "section_audio_end": 5.436213151927436
+            },
+            {
+              "word": " those",
+              "start": 35.9,
+              "end": 36.1,
+              "probability": 0.99560546875,
+              "section_audio_start": 5.436213151927436,
+              "section_audio_end": 5.636213151927439
+            },
+            {
+              "word": " hips",
+              "start": 36.1,
+              "end": 36.34,
+              "probability": 0.9990234375,
+              "section_audio_start": 5.636213151927439,
+              "section_audio_end": 5.876213151927441
+            },
+            {
+              "word": " down",
+              "start": 36.34,
+              "end": 36.66,
+              "probability": 0.99755859375,
+              "section_audio_start": 5.876213151927441,
+              "section_audio_end": 6.196213151927434
+            },
+            {
+              "word": " low,",
+              "start": 36.66,
+              "end": 37.0,
+              "probability": 0.99365234375,
+              "section_audio_start": 6.196213151927434,
+              "section_audio_end": 6.536213151927438
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "source_start": 37.54,
+          "source_end": 43.08,
+          "included_source_start": 37.54,
+          "included_source_end": 38.505133,
+          "text": " abs nice and tight. We want to exhale as we come up, deep breath in as we go back down.",
+          "section_audio_start": 7.076213151927437,
+          "section_audio_end": 8.041,
+          "section_video_start": 7.076232999999998,
+          "section_video_end": 8.041,
+          "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth",
+          "words": [
+            {
+              "word": " abs",
+              "start": 37.54,
+              "end": 37.68,
+              "probability": 0.9951171875,
+              "section_audio_start": 7.076213151927437,
+              "section_audio_end": 7.2162131519274375
+            },
+            {
+              "word": " nice",
+              "start": 37.68,
+              "end": 37.94,
+              "probability": 0.9892578125,
+              "section_audio_start": 7.2162131519274375,
+              "section_audio_end": 7.4762131519274355
+            },
+            {
+              "word": " and",
+              "start": 37.94,
+              "end": 38.18,
+              "probability": 0.998046875,
+              "section_audio_start": 7.4762131519274355,
+              "section_audio_end": 7.7162131519274375
+            },
+            {
+              "word": " tight.",
+              "start": 38.18,
+              "end": 38.44,
+              "probability": 0.9990234375,
+              "section_audio_start": 7.7162131519274375,
+              "section_audio_end": 7.9762131519274355
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "section_payload_bytes": 2202992,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/run-b-frame-aligned-2026-11-02/cache/e974268e1ae69f9caf32db51163edb33e8e1cbbf6166ddfd70077d1714429ae9.mkv",
+      "sha256": "bd1a657ba3b67c33a6c62f8c0aec04af946c02f88cee5efbb6ed2207bc8eb809",
+      "bytes": 1278803,
+      "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "source_start": 12.8128,
+      "source_end": 23.5235
+    },
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/run-b-frame-aligned-2026-11-02/cache/69b1f2d6d6e9c065a34face955db3ce32b5cc86798b6c33d1e9109558aa0c386.mkv",
+      "sha256": "f63e21e22ff0df361098e25dcf7a070c0ad4f2f03069c9d2ca279af10b46ab60",
+      "bytes": 924189,
+      "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "source_start": 30.463767,
+      "source_end": 38.505133
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "authoritative_family_split_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "assigned_role": "training_pool"
+  },
+  "transcript_link_count": 7,
+  "payload_reduction_bytes": 303021,
+  "payload_reduction_percent": 12.091756906288994
+}

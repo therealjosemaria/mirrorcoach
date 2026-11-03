@@ -1,0 +1,7 @@
+import pathlib,json,os
+p=pathlib.Path(__file__).parent;b=p/'registered-batch18.json';rows=json.loads(b.read_text());x=next(x for x in rows if x['source_id']=='IaInMN_WZDM')
+assert x['content_comparison']['result']=='possible_match_requires_review'
+evidence={'source_id':'IaInMN_WZDM','flagged_against':'YaXPRqUwItQ','review':'Candidate actual public storyboard shows blue T-shirt, khaki shorts, green mat and plain white background. Saved prior recording actual full-duration sheet shows blue tank top/red shorts/yellow footwear in windowed studio plus weighted/other exercise inserts. Scenes, outfits and demonstration footage visibly differ; no shared motion excerpt observed. Sparse dHash similarity on white backgrounds is insufficient for a duplicate conclusion. Saved dense sequence check remains required.','candidate_evidence':'IaInMN_WZDM.preview-storyboard-2.jpg','prior_evidence':'YaXPRqUwItQ.saved-context-acquisition-review.jpg','decision':'cleared_preview_false_match; no_match_found_within_reviewed_scope','limitations':'Not exhaustive transformed or short excerpt proof.'}
+(p/'batch18-preview-false-match-review.json').write_text(json.dumps(evidence,indent=2));x['content_comparison'].update(result='no_match_found',evidence=str(p/'batch18-preview-false-match-review.json'),flag_review=evidence)
+t=b.with_name(b.name+'.tmp');t.write_text(json.dumps(rows,indent=2));os.replace(t,b)
+(p/'registered-batch18-ask-only.json').write_text(json.dumps([x],indent=2));print('Cleared one actual preview false match; other candidates unchanged.')

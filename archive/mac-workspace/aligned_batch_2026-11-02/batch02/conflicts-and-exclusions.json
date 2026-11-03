@@ -1,0 +1,23 @@
+{
+  "stance_direction": {
+    "source1": {
+      "criterion": "emily-stance",
+      "instruction": "toes forward or slightlyout,comfortconditional"
+    },
+    "source2": {
+      "criterion": "paul-stance",
+      "instruction": "feetforward,notoverturned",
+      "context": "cardio-air-squat"
+    },
+    "resolution": "noneuniversal;retaincontextedalternatives,notmajorityvote; donottrainuncommon=wrong or inferjointtorquefrom2D"
+  },
+  "pace": "PaulcardioandOMNIfinisherpaceintentnotdefaultordinarycontinuousgoal",
+  "silent_source_transfer": "8visual-onlywindowsuseEmilygeneralhip/kneebendingcriterion,notinventednarration;needsfuturevalidationacrossfamilies",
+  "unsupported_ASR": {
+    "B5qiRNa2BBM": "Thanksforwatchingguysnotacoachinginstruction",
+    "3R2OsX6JMAs": "punctuationonly;nonEnglishnarrationnotestablished",
+    "MtCmspiA6Pc": "youfragmentwithnonspeechprob0.915excluded",
+    "9Jg8CGu0VHE": "noASRsegments"
+  },
+  "visibility": "Fitnessyard8-12sfades;heldasvisibility-lossabstentionwindow,notfullyobservableactivecue"
+}

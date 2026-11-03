@@ -1,0 +1,110 @@
+{
+  "known_clock_scale_controls": {
+    "1.0": {
+      "bounded_cycles": 4,
+      "durations": [
+        {
+          "descent": 1.125,
+          "bottom_hold": 0.125,
+          "ascent": 1.125,
+          "total": 2.375
+        },
+        {
+          "descent": 1.1875,
+          "bottom_hold": 0.125,
+          "ascent": 1.1875,
+          "total": 2.5
+        },
+        {
+          "descent": 1.125,
+          "bottom_hold": 0.125,
+          "ascent": 1.1875,
+          "total": 2.4375
+        },
+        {
+          "descent": 1.1875,
+          "bottom_hold": 0.125,
+          "ascent": 1.1875,
+          "total": 2.5
+        }
+      ],
+      "censored": 0
+    },
+    "0.7": {
+      "bounded_cycles": 4,
+      "durations": [
+        {
+          "descent": 0.7875,
+          "bottom_hold": 0.08750000000000002,
+          "ascent": 0.7874999999999999,
+          "total": 1.6624999999999999
+        },
+        {
+          "descent": 0.8312500000000003,
+          "bottom_hold": 0.08749999999999991,
+          "ascent": 0.8312499999999998,
+          "total": 1.75
+        },
+        {
+          "descent": 0.7875000000000005,
+          "bottom_hold": 0.08749999999999947,
+          "ascent": 0.8312499999999998,
+          "total": 1.7062499999999998
+        },
+        {
+          "descent": 0.8312499999999998,
+          "bottom_hold": 0.08749999999999947,
+          "ascent": 0.8312499999999998,
+          "total": 1.7499999999999991
+        }
+      ],
+      "censored": 0
+    },
+    "1.5": {
+      "bounded_cycles": 4,
+      "durations": [
+        {
+          "descent": 1.6875,
+          "bottom_hold": 0.1875,
+          "ascent": 1.6875,
+          "total": 3.5625
+        },
+        {
+          "descent": 1.78125,
+          "bottom_hold": 0.1875,
+          "ascent": 1.78125,
+          "total": 3.75
+        },
+        {
+          "descent": 1.6875,
+          "bottom_hold": 0.1875,
+          "ascent": 1.78125,
+          "total": 3.65625
+        },
+        {
+          "descent": 1.78125,
+          "bottom_hold": 0.1875,
+          "ascent": 1.78125,
+          "total": 3.75
+        }
+      ],
+      "censored": 0
+    }
+  },
+  "checks": {
+    "0.7": {
+      "same_bounded_count": true,
+      "maximum_duration_deviation_seconds": 8.881784197001252e-16,
+      "two_scaled_frame_bound_seconds": 0.0875,
+      "passed": true
+    },
+    "1.5": {
+      "same_bounded_count": true,
+      "maximum_duration_deviation_seconds": 0.0,
+      "two_scaled_frame_bound_seconds": 0.1875,
+      "passed": true
+    }
+  },
+  "all_passed": true,
+  "scope": "Timestamp transformation of cached estimates, not new physical video/expert timing truth"
+}

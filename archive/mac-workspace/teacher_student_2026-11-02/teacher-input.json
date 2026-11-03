@@ -1,0 +1,49 @@
+{
+  "examples": [
+    {
+      "id": "w02-movement",
+      "recording": "w02",
+      "question": "Describe the visible movement and give one applicable general teaching cue, not a fault verdict. Return JSON with movement, cue, correction, unknown.",
+      "verified_observations": "Person facing roughly forward completes squat motion, knees and hips flex during lowering and extend during rising; arms held forward during lowering. No equipment visible. Feet remain in frame; pressure not measured. No independently established fault.",
+      "source_family": "MMFit",
+      "allowed_instruction": "Bend at the hips and knees as you lower; general teaching for standard bodyweight squat, not a diagnosed fault."
+    },
+    {
+      "id": "w02-pressure",
+      "recording": "w02",
+      "question": "Can this video establish how pressure is distributed across the feet? Return JSON with movement, cue, correction, unknown. Do not invent pressure or a correction.",
+      "verified_observations": "Person facing roughly forward completes squat motion, knees and hips flex during lowering and extend during rising; arms held forward during lowering. No equipment visible. Feet remain in frame; pressure not measured. No independently established fault.",
+      "source_family": "MMFit",
+      "allowed_instruction": "Bend at the hips and knees as you lower; general teaching for standard bodyweight squat, not a diagnosed fault."
+    },
+    {
+      "id": "w19-movement",
+      "recording": "w19",
+      "question": "Describe the visible movement and give one applicable general teaching cue, not a fault verdict. Return JSON with movement, cue, correction, unknown.",
+      "verified_observations": "Person seen obliquely lowers by bending hips and knees, arms extend forward; the sampled sequence includes rising and another lowering. No equipment visible. Pressure and spinal shape not measured. No independently established fault.",
+      "source_family": "MMFit",
+      "allowed_instruction": "Bend at the hips and knees as you lower; general teaching for standard bodyweight squat, not a diagnosed fault."
+    },
+    {
+      "id": "w19-pressure",
+      "recording": "w19",
+      "question": "Can this video establish how pressure is distributed across the feet? Return JSON with movement, cue, correction, unknown. Do not invent pressure or a correction.",
+      "verified_observations": "Person seen obliquely lowers by bending hips and knees, arms extend forward; the sampled sequence includes rising and another lowering. No equipment visible. Pressure and spinal shape not measured. No independently established fault.",
+      "source_family": "MMFit",
+      "allowed_instruction": "Bend at the hips and knees as you lower; general teaching for standard bodyweight squat, not a diagnosed fault."
+    }
+  ],
+  "output_schema": {
+    "targets": [
+      {
+        "id": "same supplied id",
+        "target": {
+          "movement": "brief visible description",
+          "cue": "one brief applicable general instruction, or null for pressure question",
+          "correction": "not established",
+          "unknown": "explicit unmeasured quantities"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "unit_id": "back-healthfx-side-cycle",
+  "source_id": "t_QsjDtqHN4",
+  "family": "UC3_26FatDlv_e6CyFYn9QHg",
+  "publisher": "Healthfx Physiotherapy",
+  "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "trunk_back"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Keep your chest up."
+  },
+  "supports": [
+    {
+      "segment_id": 13,
+      "source_context_segment_ids": [
+        "13"
+      ],
+      "source_quote": "keeping my chest up",
+      "English_support": "keeping my chest up",
+      "raw_teacher_cue": "Keep chest up.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    64.6,
+    68.4
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/t_QsjDtqHN4.response.json",
+  "raw_teacher_sha256": "82eac83748180ae7b6939e2db5dfc7d1eb0f7052aa2b8698c584c2fa7d7ecebb",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/t_QsjDtqHN4/raw-asr.json",
+  "raw_transcript_sha256": "b548579fe0c6a01b5a67942f8c74dc0daed7831209b4487e1a9d5ece54865fc7",
+  "original_instruction_windows": [
+    {
+      "id": 13,
+      "start": 54.52,
+      "end": 60.2,
+      "text": " with my bum as I come down, keeping my chest up. Knees are staying over top of my"
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Back-only visible window selected independently of narration timing; original spoken instruction retained separately; excludes loads, cuts or answer captions where appropriate",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-healthfx-side-cycle/frames/frame-01.jpg",
+        "sha256": "2f3db61a93c54ac9ddb780eb837e1a84133eab3adfa1c3f162d05d3fa8b3b399",
+        "section_pts_seconds": 1.5,
+        "source_pts_seconds": 64.6
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-healthfx-side-cycle/frames/frame-02.jpg",
+        "sha256": "53cbcea3098497f452aedd8d5a8fc1dcd28b90bcb0769dc754e05dcd20b67ebd",
+        "section_pts_seconds": 2.033,
+        "source_pts_seconds": 65.133
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-healthfx-side-cycle/frames/frame-03.jpg",
+        "sha256": "0dd85087aa4f112aa8c7e38b0a8436233eeb275f3262d3afdc8407fe0236c055",
+        "section_pts_seconds": 2.567,
+        "source_pts_seconds": 65.667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-healthfx-side-cycle/frames/frame-04.jpg",
+        "sha256": "c469d5262a52b36d487a61791331838754f94c919655fc5061844984933d6e0f",
+        "section_pts_seconds": 3.1,
+        "source_pts_seconds": 66.2
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-healthfx-side-cycle/frames/frame-05.jpg",
+        "sha256": "a1ba2fc6d3addfa04b87d05ced2f6d7818c7048eeaa42c0ac685ae03f0d999d6",
+        "section_pts_seconds": 3.667,
+        "source_pts_seconds": 66.767
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-healthfx-side-cycle/frames/frame-06.jpg",
+        "sha256": "62974b2ed716e05c9485ea1b8b291b9b2c722e28ee8d248deba0751e96f4c886",
+        "section_pts_seconds": 4.2,
+        "source_pts_seconds": 67.3
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-healthfx-side-cycle/frames/frame-07.jpg",
+        "sha256": "dd2efebcae87cc4daff4330e9fedf19ba42c0953a409ba836b0c71964c27379d",
+        "section_pts_seconds": 4.733,
+        "source_pts_seconds": 67.833
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-healthfx-side-cycle/frames/frame-08.jpg",
+        "sha256": "1fdadc0254b00a20fa35d483d0a6c2629696120582b307aac5b7928cf334c0d1",
+        "section_pts_seconds": 5.267,
+        "source_pts_seconds": 68.367
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "start_us": 63100000,
+      "end_us": 69900000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "t_QsjDtqHN4",
+    "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+    "source_url": "https://www.youtube.com/watch?v=t_QsjDtqHN4",
+    "source_family": "Healthfx Physiotherapy",
+    "source_start": 63.1,
+    "source_end": 69.9,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/t_QsjDtqHN4/cache/3bd918a87d83353ed19c5aa384673b01b5b16fe0bf832cfa86811404197cfab3.mkv",
+    "section_sha256": "87e2b9806b747d1b7a971679ff115016c95f674b79f9bb7b0e7fb3e992be6ae7",
+    "bytes": 1357161,
+    "duration_seconds": 6.800332999999999,
+    "container_duration_seconds": 6.8,
+    "decoded_audio_end_seconds": 6.800163265306122,
+    "decoded_video_end_seconds": 6.800332999999999,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 204,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 63.1,
+      "max_frame_mapping_error_seconds": 0.0003330000000119071,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 63.1,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 2.3199043720960617,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": null,
+    "cache_hit": false,
+    "selection_ids": [
+      "back-healthfx-side-cycle"
+    ],
+    "transcript_links": [
+      {
+        "id": 14,
+        "source_start": 60.2,
+        "source_end": 66.06,
+        "included_source_start": 63.1,
+        "included_source_end": 66.06,
+        "text": " ankles. I'm not letting them buckle inwards. And same thing from the side.",
+        "section_audio_start": 0,
+        "section_audio_end": 2.960000000000001,
+        "section_video_start": 0,
+        "section_video_end": 2.960000000000001,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 15,
+        "source_start": 69.08,
+        "source_end": 74.12,
+        "included_source_start": 69.08,
+        "included_source_end": 69.9,
+        "text": " And then the last progression is to add a little bit of weight out front. So just",
+        "section_audio_start": 5.979999999999997,
+        "section_audio_end": 6.800000000000004,
+        "section_video_start": 5.979999999999997,
+        "section_video_end": 6.800000000000004,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "back-healthfx-side-cycle",
+      "start": 64.6,
+      "end": 68.4,
+      "text": "with my bum as I come down, keeping my chest up. Knees are staying over top of my",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "regressions": [
+    {
+      "recording": "marine",
+      "exact_default_estimator_regression": true
+    },
+    {
+      "recording": "mmfit16",
+      "exact_default_estimator_regression": true
+    },
+    {
+      "recording": "mmfit20",
+      "exact_default_estimator_regression": true
+    },
+    {
+      "recording": "mmfit05",
+      "exact_default_estimator_regression": true
+    }
+  ],
+  "first_report_generated_at": 3.4375,
+  "first_report_motion_endpoint": 1.6875,
+  "first_report_motion_age_seconds": 1.75,
+  "post_guard_feedback": [
+    {
+      "generated_at": 3.4375,
+      "spoken_text": null,
+      "posture_status": "unsupported_correction_mapping",
+      "posture_correction": null,
+      "limits": "No validated mapping from reference distance to a useful posture correction. Tempo is descriptive, not right/wrong.",
+      "status": "stale_motion_evidence"
+    },
+    {
+      "generated_at": 5.0,
+      "spoken_text": "Estimated lowering 0.7, rising 0.8 seconds.",
+      "posture_status": "unsupported_correction_mapping",
+      "posture_correction": null,
+      "limits": "No validated mapping from reference distance to a useful posture correction. Tempo is descriptive, not right/wrong.",
+      "status": "descriptive_tempo_only",
+      "source_cycle_generated_at": 5.0
+    }
+  ],
+  "turnaround_candidate_promoted": false,
+  "limits": "New source consumed as development after failure inspection; no useful-posture accuracy claim."
+}

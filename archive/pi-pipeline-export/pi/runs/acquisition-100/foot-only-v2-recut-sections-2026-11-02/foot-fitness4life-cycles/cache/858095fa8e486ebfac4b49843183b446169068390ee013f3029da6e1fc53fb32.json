@@ -1,0 +1,41 @@
+{
+  "identity": {
+    "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+    "start_us": 67100367,
+    "end_us": 72505767,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+  },
+  "source_id": "d6JniqUD92Y",
+  "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+  "source_url": "https://www.youtube.com/watch?v=d6JniqUD92Y",
+  "source_family": "Fitness4Life Physical Therapy",
+  "source_start": 67.100367,
+  "source_end": 72.505767,
+  "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/foot-only-v2-recut-sections-2026-11-02/foot-fitness4life-cycles/cache/858095fa8e486ebfac4b49843183b446169068390ee013f3029da6e1fc53fb32.mkv",
+  "section_sha256": "71858a7c9f75fdbcf00ac0b96b8c91fead08dc7e876a6ff716b00f3438f7e1c8",
+  "bytes": 1000312,
+  "duration_seconds": 5.40541723356009,
+  "container_duration_seconds": 5.405,
+  "decoded_audio_end_seconds": 5.40541723356009,
+  "decoded_video_end_seconds": 5.4053670000000125,
+  "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+  "decode_ok": true,
+  "audio_ok": true,
+  "video_frames": 162,
+  "source_time_mapping": {
+    "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+    "video_offset_seconds": 67.100367,
+    "max_frame_mapping_error_seconds": 0.0005000000000165983,
+    "source_container_start_time_seconds": 0.0,
+    "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+    "audio_offset_seconds": 67.10038548752834,
+    "audio_boundary_uncertainty_seconds": 0.001,
+    "audio_encoder": "flac_no_AAC_priming",
+    "container": "matroska",
+    "asr_phase_uncertainty_preserved": true
+  },
+  "encoding_seconds": 2.18213817384094,
+  "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+  "frame_crop_from_original": null,
+  "cache_hit": false
+}

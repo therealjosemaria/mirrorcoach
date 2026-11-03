@@ -1,0 +1,619 @@
+# Mirror PT — portable training and pipeline handoff
+
+**Archive date:** 3 November 2026 (UTC).
+**Repository:** `therealjosemaria/mirrorcoach`, private, branch `main`.
+**Current task:** archive the work and stop experiments so development can continue elsewhere.
+
+This is the current entry point. Read `../AGENTS.md` and `TRAINING_PROTOCOL.md`
+after this document. Earlier “not started,” “setup next,” bilingual and proposed
+next-action notes are historical. Their originals are preserved in Git and
+`docs/history/`. A saved `running` status is not evidence of a live process.
+
+## 1. Actual state
+
+The project has a source-collection/preparation pipeline, real native-video LoRA
+training, checkpoint saving and exact optimizer-resume evidence, and reproducible
+records of unsuccessful quality experiments. **There is no reliable squat-form
+coach yet.** Step 152 is the retained development incumbent for improved activity,
+structured output and uncertainty behavior. Its useful coaching cues remain weak.
+No later candidate passed the declared coaching and preservation criteria.
+
+The latest paired torso experiment completed two independent 48-update branches
+from step 152. Both reached their own global step 200 and were rejected. Neither
+branch replaces the incumbent. No more training, acquisition, university inference
+or deployment is requested as part of this archival task. The Mac audit found no
+active project training job. Historical interrupted statuses are retained as evidence.
+
+## 2. Governing product and learning direction
+
+The eventual product is a practical trainer using the reflected wearer seen through
+Meta glasses. Standard unloaded bodyweight squat is the initial exercise. Form and
+useful movement coaching are primary; tempo, repetition counts and set tracking are
+additional requirements. Camera streaming and simultaneous speech were previously
+demonstrated, but a trustworthy integrated form coach was not. Live integration is
+deferred while offline model behavior is investigated.
+
+Learn positive/recommended movement patterns and explicit trainer instructions.
+A mistake catalogue, separate human judge or more manual user timestamps is not a
+prerequisite. Source-derived agreement is the development rubric, not independently
+validated medical correctness or injury reduction. Narration can precede a visible
+demonstration. A prescribed ideal does not prove an observed defect.
+
+Keep variation, load, support, phase, actor, view, visibility and body proportions
+explicit. Pulses, pauses, holds, wide stances and weighted squats are separate
+contexts. Multiple accepted patterns are possible; no single Gaussian or universal
+torso angle is assumed. Frequency is not proof of safety or correctness. Stance,
+feet, knees and trunk matter when applicable; arms for balance are usually secondary
+in ordinary unloaded squats, not universally unimportant.
+
+Affirmative maintenance guidance on a normal squat is different from asserting a
+necessary correction. These uncalibrated videos do not establish exact spinal
+curvature, bracing, plantar pressure, muscle force, pain or injury probability.
+Do not manufacture those labels. Initial student instructions and outputs are now
+**English only**. Spanish source narration can supply faithfully translated evidence;
+historical bilingual metrics keep their original denominators.
+
+## 3. Architecture and machine roles
+
+| Component | Actual responsibility | Limit |
+| --- | --- | --- |
+| Pi | Originals, registry, captions/ASR, reviewed ranges, crops/frames, backups | Linux/CPU preparation; it does not add GPU memory to the Mac |
+| Mac | Checked active inputs, MLX updates, evaluation, checkpoint saving/reloading | Apple-silicon MLX; its environment is not a runnable Linux environment |
+| University Qwen | Optional cached text extraction and candidate selection | Inference only; no remote optimizer or custom checkpoint export |
+| Private GitHub | Code, tests, instructions, compact evidence, hashes and restore maps | No secrets, original media, tensor weights or optimizer tensors |
+| Glasses/phone | Earlier camera and speech milestone | Not the current offline model-quality benchmark |
+
+Current guidance puts preprocessing on the Pi and neural training/evaluation on
+the Mac. Earlier Mac full-video preparation remains historical. Transfer reviewed
+sections/frames, not whole new sources unnecessarily. No production defaults,
+retail application, VPN or security permissions were changed during archiving.
+
+### Recorded runtimes
+
+Mac training environment `/tmp/mirrorpt-vision-venv`: macOS 26.6.1 arm64,
+Python 3.12.0, MLX 0.32.4, MLX-VLM 0.7.11, Transformers 5.22.1, NumPy 2.5.4,
+Pillow 13.0.0, safetensors 0.8.0 and FFmpeg 8.0. Historical hardware measurements
+report 16 GiB unified memory. The nominal 6 GiB MLX setting is not a hard process
+memory limit; an older weighted run peaked around 9.22 GB MLX allocation.
+
+Mac ASR environment `/tmp/mirrorpt-asr-venv`: Python 3.12.0, mlx-whisper 0.4.3,
+MLX 0.32.4. Project tests use `/Users/josemosciaro/meta_pt/.venv`. Temporary
+`/tmp` environments can disappear. Preserve version information, not an assumption
+that a virtual environment will survive or run on another architecture. No packages
+were installed for this handoff.
+
+## 4. Locations, connections and access dependencies
+
+Mac Git checkout: `/Users/josemosciaro/meta_pt`.
+Historical task workspace:
+`/Users/josemosciaro/Documents/Codex/2026-11-01/task-3`.
+Preparation deliveries:
+`/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100`.
+
+Pi host: `0905rp5`, existing SSH target `jmos0905@100.64.230.61`.
+Its active migrated workspace is:
+
+```text
+/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt
+```
+
+The immutable migration archive is the sibling `archive/meta_pt`. They are different
+locations. Later preparation and experiments were added to the active workspace;
+do not assume every later file is in the immutable archive. The old Mac offline-data
+folder was removed historically only after a verified Pi copy and specific user
+authorization. No removal is part of this handoff.
+
+Mac-to-Pi read-only identity check, verified again during archival:
+
+```sh
+ssh jmos0905@100.64.230.61 'hostname'
+```
+
+Pi-to-Mac was independently verified by the preparation owner using the existing
+account `josemosciaro@100.100.101.1` and a separately verified public host-key pin:
+
+```sh
+PI_ROOT=/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt
+ssh -o BatchMode=yes -o StrictHostKeyChecking=yes \
+  -o UserKnownHostsFile="$PI_ROOT/runs/portable-pipeline-handoff-2026-11-03/mac-known-hosts.verified-public" \
+  josemosciaro@100.100.101.1 'hostname'
+```
+
+No new credentials were created. The pin is a public host-key record, not a private
+key. Do not disable host checking or treat a changed host key as permission to
+trust a different machine. Current network rechecks: Mac-to-university TCP succeeds and HEAD returns HTTP 405; direct Pi-to-university TCP times out. The Mac Cisco client is connected; Pi Tailscale is online. No authentication or routing changes were made. See [verified connection guide](archives/2026-11-03/pi-audit/CONNECTIONS.md). A new SSH shell does not inherit the gateway API key; use cached preparation or the existing securely provisioned Mac gateway. Direct Pi university VPN access is not established..
+
+Tailscale SSH can expire and require normal user approval of a login link. Preserve
+state and request the normal approval; do not alter ACLs, keys or network settings.
+Working reverse SSH demonstrates a shell route, not that the current Codex execution
+connector is independently hosted on the Pi. A new agent must have authorized
+access to the machines. During this archive the Mac connector temporarily became
+unavailable, demonstrating that dependency.
+
+Cloning Git restores code and evidence, not source media, weights, caches, private
+keys, signing assets or university credentials. Do not create persistent access or
+copy secrets into Git to remove that dependency.
+
+## 5. Base model and exact incumbent identity
+
+Base: `mlx-community/Qwen3-VL-2B-Instruct-4bit`, upstream
+`Qwen/Qwen3-VL-2B-Instruct`, revision
+`9c4f5209e57b31f4b9dfba735de3fb983739c9cc`. It is Instruct, not Thinking.
+The restored 14-file base totals 1,798,016,912 bytes. Main `model.safetensors`
+is 1,782,040,921 bytes, SHA-256:
+
+```text
+4750d95a2162829e127a94e83ac350d498d02070aab216c4687da48804a06ffb
+```
+
+Mac base location:
+`task-3/training_smoke_2026-11-02/base/qwen3-vl-2b-4bit`.
+Immutable Pi source:
+`archive/meta_pt/benchmarks/private/offline/models/qwen3-vl-2b-4bit`.
+Restore the tokenizer, processor and chat templates as well as the weight file;
+the full archived `restore-manifest.json` records all files/hashes.
+
+Incumbent directory:
+`task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152`.
+
+```text
+adapters.safetensors:
+c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd
+optimizer_state.safetensors:
+1affe19a413637349e02e96ac2394430357c1fa2ab00ed92a2fa3bbac056a56a
+```
+
+No model has passed general live-coaching validation. There is no established
+validated coaching rollback. The requested policy was best plus one validated
+rollback and a temporary candidate; cleanup was not implemented. The Mac audit
+found **24 checkpoint directories, 48 adapter/optimizer files, 66,206,592 logical
+bytes**, excluding the base. Exact paths, sizes and hashes are in
+`archives/2026-11-03/MAC_CHECKPOINT_INVENTORY.json`. Do not claim only two models
+remain. Nothing was permanently deleted in this archive.
+
+An earlier result said the step152 backup was blocked. The later receipt supersedes
+that status: the Pi backup `runs/activity-training-2026-11-02/` verifies 146 files,
+25,278,762 bytes. Do not assume every newer rejected model is also backed up there.
+The latest torso branches were verified locally and not duplicated again to Pi.
+
+### Asset recovery
+
+Inspect the destination first. Copy missing required files to a new workspace;
+preserve originals and verify every recorded hash. Never use `--delete` or overwrite
+an active checkpoint. Example, not executed by the archival task:
+
+```sh
+rsync -av --ignore-existing \
+  jmos0905@100.64.230.61:/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/archive/meta_pt/benchmarks/private/offline/models/qwen3-vl-2b-4bit/ \
+  /chosen/local/base/qwen3-vl-2b-4bit/
+```
+
+Restore adapter configuration, adapter tensor, Adam tensor and metadata together.
+Recreate the original workspace layout or record a deliberate path adaptation in
+an isolated new workspace. Do not copy a Mac virtual environment to Linux and call
+it portable training. Native MLX training requires a compatible Apple environment;
+a different backend would be a separate approved engineering effort.
+
+## 6. Collection and corpus state
+
+The initial five Instagram clips were successfully obtained through public,
+logged-out `yt-dlp`, encoded as lightweight 480p H.264/AAC MP4 with audio. QuickTime
+and OBS were explored but were not the successful capture mechanism. No browser
+cookies, credential extraction or login bypass was used. One restricted selected
+reel was replaced by a public dumbbell-squat lesson. The five include stance/loaded
+variations and one instructor/style group, not five independent teachers. The user
+confirmed the phone sample's audio and video worked. Exact final URLs/hashes are
+in the archived `squat_trial/final_verification.json`.
+
+The Pi audit freshly verified **all 100 source-media hashes**, with zero failures:
+489,171,089 bytes total and 95 known publisher/related components. Qualification is
+at source-recording level, not 100 trained examples or 100 verified people.
+The registry contains 282 records: 131 downloaded, 5 trashed, 41 rejected,
+95 candidates and 10 failed. Those older candidates are not authorization to keep
+collecting: the 100-source collection task is complete.
+
+Acquisition records original audio selection, public source identity, hashes,
+durations, context and duplicate/related-source checks. A new URL, crop or repost
+is not automatically independent. Ordinary bodyweight passages are distinguished
+from weighted variants and unrelated exercises. Some specifically approved historical
+cleanup produced tombstones; no new cleanup was done here.
+
+Public accessibility does not prove ownership or training rights. The user authorized
+private processing without an open-licence search prerequisite. Retain actual
+provenance/known restrictions, do not label unknown rights cleared, and do not
+redistribute original media. Licenced/public-domain-notice examples were used in
+the early actual neural pilots; the five Nunzi clips were not silently admitted
+into the original neural smoke or activity dataset.
+
+## 7. Official split and exposure
+
+Authoritative file:
+`../benchmarks/training-runs/2026-11-03/family-split-v4.json`.
+SHA-256:
+
+```text
+d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915
+```
+
+| Role | Sources | Known related components |
+| --- | ---: | ---: |
+| Training pool |70|65|
+| Exposed diagnostics |6|6|
+| Validation |9|9|
+| Sealed final |15|15|
+
+The requested 70/15/15 grouping combines six exposed diagnostics with nine
+validation sources in the monitoring 15. Calling all fifteen untouched validation
+would be wrong. Related publisher/person/repost/derivative groups are kept together;
+publisher labels do not prove independent people. Foundation-model pretraining
+exposure is unknown.
+
+School of Calisthenics is reused monitoring validation. Lance Goyke and the other
+final sources remain sealed. Marine/BOST development material has repeated project
+exposure and cannot later be relabelled fresh test. Healthfx, AthleticExpression
+and Scott were excluded locally from the torso fit but remain official training-pool
+sources with preparation exposure, not official final-test sources.
+
+Count recordings, families, temporal sections, task rows, language/task repetitions,
+paired views and optimizer updates separately. Historical School 40 responses are
+ten windows times two tasks times two languages. Two synchronized views still
+represent one section.
+
+## 8. Transcription, translation and source-grounded selection
+
+All 70 training-pool source transcript statuses were reconciled: 54 normalized
+transcripts still requiring English translation/alignment, four low-information
+machine transcripts, and twelve with no spoken instruction detected that need
+on-screen review. This is not a claim that all 70 are fully aligned training data.
+The transcript worker's saved record is no longer running.
+
+Prefer captions before language-appropriate ASR. Early English-only ASR was not
+appropriate for every language; multilingual preparation was added. Preserve raw
+native text, timestamps and uncertainty. Faithful English translation must retain
+body part, action, side, phase, degree and instruction-versus-defect meaning. A
+knees-to-feet mistranslation was rejected. Current student output is English only.
+
+Timestamped scripts nominate useful sections. The model returns exact source and
+caption segment IDs with short supporting text; timestamps are resolved from those
+IDs, not guessed. Inspect adjacent footage for narration offset and select enough
+context for the relevant phase or repetition. Variable-length relevant ranges
+replace arbitrary first-four-second selection. The historical four-second windows
+were curated pilot examples, not an optimal ranking of every source.
+
+Admitted records preserve source/hash, actor, variation, load/support, phase, view,
+visibility, instruction evidence, uncertainty, role, exclusion reason and split.
+Positive demonstration, setup instruction, maintenance, rest/transition and
+visibility contrasts are different roles. A standing setup request can justify a
+cue; ordinary standing does not automatically request one. Narrated ideals do not
+prove visible defects. Exclude irrelevant intros/ads and ambiguous sections rather
+than silently train whole videos.
+
+## 9. University Qwen, caching and loss of access
+
+Existing endpoint `http://10.167.60.148:8000/v1`, requested alias `campus-qwen`,
+reported response model `Qwen/Qwen3.8-27B-FP8`. This is response metadata, not a
+pinned university custom weight revision. `/v1/models` returned 404; no hidden/admin
+endpoint or university weight extraction was attempted.
+
+Credential variable: `ELEC5620_API_KEY`. The earlier authorized source is the
+existing retail project's private local `.env`. Secret values are excluded.
+Obtain authorized credentials securely from the owner on a new machine; do not
+print keys, put them on the command line, copy them to Pi, commit them, or modify
+the retail app/VPN. The actual source-file location is described in historical
+usage guidance; it is not a distributable secret store.
+
+`mirrorcoach/transcript_prep.py` and `scripts/prepare_transcript_cues.py` provide
+optional OpenAI-compatible text preparation. Default budget is zero/cache-only;
+network work requires `--allow-text-upload`. Calls are serial and bounded. Cache
+records retain source/family, original uncertainty, segment/time support, requested
+and response model, prompt version/hash, usage and latency. Results remain usable
+offline; there is no fake-data fallback or mandatory independent model judge.
+Do not upload source videos or unrelated private material. User authorization
+covered relevant transcript sections; full institutional quota/retention policy
+was not independently established.
+
+Measured small calls included 3.01 seconds (353 input/242 output tokens), 4.44
+seconds (709/393), and 8.74 seconds (1,580/808). These are examples, not a lifetime
+quota or guaranteed rate. The Pi audit found 26 cached teacher response files;
+that is not proof of exactly 26 total API calls. The original Pi teacher relay used
+inline transport; **no original dedicated relay runner was recovered**. Preserve
+cached prompts/responses and the current generic client; do not fabricate an
+original script or claim it was recovered.
+
+The public FP8 model metadata audit recorded about 30.87 GB of weights before
+runtime memory, unsuitable as a straightforward resident model on the 16 GiB Mac
+or 8 GiB Pi. It was not downloaded. API access does not imply export or optimizer
+access. Own student checkpoints and cached preparation are the practical exit plan.
+Local MLX training does not depend on continued university service.
+
+## 10. Section transfer, timing and multiview correctness
+
+Pi keeps source originals and extracts only reviewed sections/frames. Receipts keep
+source-relative and clip-relative time, hashes, selected frame PTS, transforms and
+audio offsets. A H.264/FLAC Matroska path followed an MP4 boundary/discard-frame
+issue; requested seek time must not be confused with actual decoded frame time.
+Final downloadable source copies can remain H.264/AAC MP4.
+
+Cache identity includes source/range/recipe. Decode, audio, timestamps, frame count
+and hashes are verified before publication/transfer. One measured transfer merged
+three ranges into two clips, saving 48.3% of bytes, then transferred zero video
+bytes on a cache hit. That is one result, not a universal compression guarantee.
+The admitted loader blocks empty, out-of-bounds, excluded, unreviewed and held-out
+ranges. It does not implicitly train on entire source videos.
+
+Timing erratum: historical `original_spoken_instruction_segments` sometimes held
+visual spans. Native speech authority is `original_instruction_windows` or raw
+source-bound ASR; visual authority is frame PTS and section mapping. The correction
+changed interpretation, not immutable historical packet bytes/results.
+
+Multiview branches share actor and four source timestamps, preserve shoulders and
+pelvis, keep aspect ratio, and review both streams for printed answers/OCR. The
+control repeats the full-body stream; the candidate adds the torso crop. Actual
+postprocessor text/times/masks/token counts must match. Crop scale, removed
+background, padding and static ROI priors remain confounds. Four selected samples
+do not establish visibility at every unselected instant. Pi-only historical
+builders have fixed paths/publication guards; do not blindly rerun them over a
+published packet or import them on the Mac.
+
+## 11. Actual neural training and complete attempt record
+
+The student is pretrained, not random initialization. Actual native-video training
+uses `pixel_values_videos` and `video_grid_thw`, not a silent still-image substitute.
+Rank-8 q/v LoRA in language layers 24–27 gives 229,376 trainable parameters; actual
+residual scale 2, dropout 0, original vision/base frozen. Microbatch one, no
+accumulation. Adam used 1e-4 initially and 2e-5 in later controlled branches,
+betas (0.9,0.999), epsilon 1e-8, bias correction false, no clipping/scheduler.
+Settings are experiment-specific, not established optima.
+
+Completion masks were decoded and checked. Base/checkpoint hashes, adapter changes
+and exact reload were verified. An archived first resume harness contains a syntax error and is retained verbatim;
+no invocation log was recovered for that revision. The corrected successful
+resume script is separate. Step20→21 optimizer resume matched uninterrupted
+continuation exactly, including Adam arrays. Restoring moments alone does not prove
+LR/scheduler configuration; the effective rate is recorded/set explicitly. An early
+helper's stale parent path in step152 metadata was transparently corrected to the
+actual clean pretrained-base initialization without changing weights.
+
+`archives/2026-11-03/NEURAL_ATTEMPT_LEDGER.json` contains 21 attempt/stage records
+linked to exact configs/results/recovery evidence. Stages are not independent
+quality successes.
+
+| Attempt | Actual work | Outcome |
+| --- | --- | --- |
+| Smoke preflights1/2 |Zero updates |Memory API and bfloat16 hashing failures; preserved |
+| Native-video smoke |20 updates; two MMFit examples |Mechanics only |
+| Resume/representative |20→21 exact; ten more updates to31 |Eight-frame time/memory and resume proved |
+| Teacher51 |31→51; four examples |Arm fixation; rejected |
+| Clean teacher60 |60 updates; twelve examples/four MMFit sources |Schema improved, standing called squat; rejected |
+| Original activity launch |At least100 logged; no usable saved adapter |Disconnected; no completed model invented |
+| Detached recovery |Prepared status, no durable update confirmed |Did not persist |
+| Recovered152 |152 updates;76 rows/38 windows/11 videos |Narrow development incumbent, not good coach |
+| Unweighted304 |152 further updates;86 rows |Old activity23/32→11/32; rejected |
+| Activity-weight4/304 |Same data/order; activity-token weight4 |Old activity12/32; rejected |
+| Lower-rate304 |Same data/order; LR2e-5 |Old activity21/32; cue failures; rejected |
+| Scope-repair304 |152 updates;68 reviewed rows |New activity gains, old retention/cue failures; rejected |
+| Pressure-removal255 |103 matched coaching updates;46 rows |Cue failures unchanged; rejected |
+| B preflight |Zero updates |Failure preserved |
+| English B206 |54 updates;27 rows, five new/22 replay |Zero/five new criteria fitted; rejected |
+| Back188 |36 updates; nine rows |Old activity6/8→4/8; stopped/rejected |
+| Foot264 |112 updates; fourteen rows |Old activity6/8→4/8; stopped/rejected |
+| Torso control200 |48 updates; six fit sections |Constant cue, null failures, retention loss |
+| Torso paired200 |Same48 with closer torso |No advantage; rejected |
+
+Step304 names refer to separate branches from152, not one long model trajectory.
+Some status scalars retain intermediate292 or252; final checkpoints and complete
+traces establish304 and255. Do not silently rewrite historical statuses.
+
+The86-row continuation used44 new plus42 replay tasks from21 older windows, with
+66 rows seen twice and20 once under a matched152-update budget. Replay preserved
+source spread but omitted holds. The68-row repair restored holds/actor/scope in a
+bundled intervention, not a single-component causal test. Original target languages:
+76 rows=48 English/28 Spanish;86=74/12;68=52/16;46-row A=38/8. Later B/back/foot/torso
+outputs are English only. Source language and target language are different counts.
+
+Synthetic pressure queries occupied half the original updates and about32% of the
+repair run. The user removed them. A omitted49 pressure updates while retaining
+103 actual coaching updates, not replacing them with extra practice. It did not
+undo pressure learning inherited in152 and did not cure the cue failures. Pressure
+causality was not established; visible movement remains the primary objective.
+
+## 12. Earlier reference-learning cycles are not LoRA training
+
+The archive covers **DC001–044**, indexed in `CYCLE_INDEX.json`. DC001–037 documents
+and compact local evidence are retained. DC038–044 code, tests and results were
+recovered from the Pi working tree as separate historical versions; differing common
+files were not silently merged over the newer Mac implementation.
+
+DC038 added 33-landmark component observables. DC039 stored25 phase-aligned cycles
+from four recordings (14 accepted,11 provisional), with source exclusions and
+component support. This was exemplar/reference fitting, not neural updates.
+DC040 replayed32 development events: one framing cue,31 abstentions and zero
+validated movement corrections. DC041 found directional geometry uncertified;
+projected proxies could not justify anatomical knee/foot advice. DC042 investigated
+depth encoding/calibration and an opt-in personal standing-return observable, not
+universal depth or knee locking. DC043 audited171 ASR segments across seven videos,
+with32 teaching episodes and four excluded warm-up episodes; the five Nunzi clips
+were one source/style group. DC044 added transcript-linked descent/bottom features
+and stance-conditioned eligibility, not demonstrated better real coaching.
+
+No original standalone DC043 plan document was found; the results document is
+preserved. No preregistration was invented. The Pi branch's modules and tests are
+mapped in `PI_WORKING_TREE_MAP.json`; it is a historical branch, not a declaration
+that the current Mac root now runs every alternative implementation.
+
+## 13. Retained152 and latest torso failure: exact interpretation
+
+Step152 improved old activity8/32→23/32 and reused School11/40→28/40, plus JSON,
+standing/no-cue and uncertainty fields. But semantic School cue precision was
+only1/6, covering1/4 applicable opportunities. Keyword scoring overstated a Spanish
+unilateral instruction. Typed-null corrections did not make its cues reliable.
+Those counts repeat tasks/languages over the same windows, not independent videos.
+
+The latest torso packet has12 sections/seven videos/families: six fit/four families
+and six pilot development/three separate families. Each has four positive instructions
+and two null contexts. The fitted negative is animation, not an occluded person.
+Both arms independently resumed152+Adam and used the same labels/order/eight
+exposures, four times/two 384 × 192 streams, and 288 actual visual tokens per input.
+Microsecond-relative PTS metadata rendered group times; it is not a claim of
+one-million-FPS sources.
+
+| Terminal metric | Full+full | Full+torso |
+| --- | ---: | ---: |
+| Supported positive cue coverage |3/4|3/4|
+| Supported emitted-cue precision |3/6|3/6|
+| New null-context abstention |0/2|0/2|
+| Development activity |6/6|5/6|
+| Complete development responses |3/6|3/6|
+| Old activity |5/8|5/8|
+| Old standing/no-cue |2/2|2/2|
+
+Both lost the same earlier correct `zawXRtyOTuA-2-6` case. Both said “Keep your
+chest up” on every development section. A constant cue also covers3/4 positive
+criteria and fails both nulls; coverage alone is not evidence of posture grounding.
+On fitted inputs JSON remains valid6/6 but activity/cue only3/6 each; neither null
+row is learned after eight exposures. Chest theme is3/6 all targets,3/4 non-null,
+not a strict majority of all rows.
+
+Activity+cue account for51/175 supervised token positions; other structure,
+uncertainty, correction and boundaries account for124. Null cue values occupy only
+two of29 cue-value positions per pass. These are token counts, not measured
+per-field CE/gradient dominance. No causal claim follows from token shares.
+
+Four synthetic swaps changed activity appropriately4/4 but never changed the cue.
+This supports failed applicability despite some coarse visual response, not a
+completely broken vision encoder. The moving→held probe used an untrained free-
+sentence interface and no baseline. Under the trained JSON prompt all four moving
+development sections were recognized as squat. This is prompt sensitivity, not
+established general temporal inability.
+
+Total run403.7 seconds, optimizer78.9/77.0 seconds, peak MLX about5.14 GB per arm.
+Updates had finite nonzero gradients, frozen base/152 hashes were unchanged and
+reloads exact. Both candidates were rejected; no extra epochs or third arm ran.
+Raw outputs, masks/times, metrics and qualifications are in
+`../benchmarks/training-runs/2026-11-03/paired-torso-v1/`.
+
+The foot postmortem also matters: its head/chest-only fitted input was correctly
+null-labelled, not an accidental invisible positive. The inherited model already
+hallucinated stance and the foot branch added toe wording. Setup criteria were not
+observed-correct stance labels. Metadata validators do not perceive pixels or
+sanitize raw generated answers. Tight crops, prompt changes and privileged textual
+observations were investigated; none proved a fixed vision encoder or a ready coach.
+
+## 14. Archive contents and exclusions
+
+`docs/archives/2026-11-03/` contains attempt/cycle indexes, exact path/hash maps,
+checkpoint inventory, actual Pi-versus-current-checkout comparison, source audit
+and historical status snapshots. `archive/mac-workspace/` preserves missing exact
+Mac code/config/results. `archive/pi-working-tree/` preserves distinct Pi reference
+versions. `archive/pi-pipeline-export/` preserves relevant sanitized Pi pipeline
+representations not already present byte-for-byte elsewhere.
+
+Important indexes: `NEURAL_ATTEMPT_LEDGER.json`, `CYCLE_INDEX.json`,
+`WORKSPACE_STAGE_INDEX.json`, `MAC_TEXT_ARTIFACT_MAP.json`,
+`MAC_CHECKPOINT_INVENTORY.json`, `LEGACY_EVIDENCE_MAP.json`,
+`PI_WORKING_TREE_MAP.json`, `PI_PIPELINE_EXPORT_MAP.json`,
+`PI_AUDIT_SUMMARY.json`, and `CURRENT_PI_MAC_CODE_COMPARISON.json`.
+The old snapshot's103-missing/four-different claim is not current proof. The new
+comparison against the actual checkout found91 missing,15 identical and two
+different acquisition scripts; missing/different versions are preserved separately.
+
+The supplied Pi export contained1,689 Pi text files and61 Mac reference files.
+Some were sanitized: signed/credential-bearing URL components, headers and bulky
+format/thumbnail fields were removed. Original/export hashes identify that
+transformation. Do not call those sanitized files byte-identical originals.
+The initial export tar hash (before later audit-document additions) is
+`f8288721305e02b3c81e7d693dca585d46b8c01729ba94a7c3594d5586c1daf8`.
+
+Not in Git: credentials/private keys, `.env` contents, signing assets, raw media,
+tensor weights/Adam states, full transcript/caption caches, noisy download logs
+and large repeated arrays. Their maps record paths/hashes and verified locations
+where known. Some newer external artifacts have no newly proven second copy; no
+blanket backup-completeness claim is made. No permanent deletion occurred here.
+Historical cleanup scripts are preserved as history, not instructions to rerun.
+
+Original step152 runner, plan, target data, masks, interruption/recovery evidence,
+updates and raw evaluation are now mapped into the archive. Git provides code and
+evidence portability; external assets and permissions remain explicit dependencies.
+
+The final Pi package contains 1,767 files and is preserved at the active Pi workspace
+`runs/portable-pipeline-handoff-2026-11-03/final-handoff-v1/portable-pipeline-evidence/`.
+Its final bundle SHA-256 is
+`57fea829ddd547b552e14d82da46b5b4383fe7dd6f843e1dc38edb4c713a2bac`.
+The receipt and final Pi verification are in `archives/2026-11-03/pi-audit/`.
+No active Pi pipeline job remained. All 100 source hashes and 26 cached teacher
+responses were verified; the final archive scan found no high-precision credential
+patterns or media/weight/private-key payloads. That is not a universal secret guarantee.
+
+## 15. Tests, reproducibility and continuation procedure
+
+Final archival suite: **348 tests plus four subtests**, one pre-existing unknown pytest
+configuration warning. These are engineering tests—parsers, loaders, role/timing
+checks, geometry/reference logic, policy, persistence and networking—not neural
+coaching accuracy. The paired preflight contributes 17 checks; two new archive tests check tampering and path/missing-file rejection.
+
+```sh
+cd /path/to/mirrorcoach
+.venv/bin/python -m pytest -q
+.venv/bin/python scripts/verify_training_archive.py
+```
+
+A fresh checkout may need a reviewed compatible environment. No package installation
+is implied or performed by writing these commands. Loopback tests need normal
+permission. Do not run two MLX jobs concurrently on the 16 GiB Mac.
+
+The self-contained paired runner requires external checked assets:
+
+```sh
+MIRRORPT_WORKSPACE=/absolute/task-workspace \
+MIRRORPT_PAIRED_PACKET_DIR=/absolute/checked-packet-directory \
+  /tmp/mirrorpt-vision-venv/bin/python scripts/training/run_paired_torso_pilot.py
+```
+
+This is reproduction documentation, **not** authorization to run now. It refuses
+an existing experiment directory. Older exact archived scripts preserve absolute
+paths and may require deliberate adaptation/new output directories. Do not overwrite
+completed runs or interpret an old script as the next job.
+
+To continue elsewhere:
+
+1. Clone/fetch the existing private repository, verify the desired commit, and read
+   this handoff, `AGENTS.md`, protocol, attempt ledger and torso postmortem.
+2. Verify required machine connections in both directions. SSH, Tailscale, VPN and
+   credentials are external dependencies. Do not recreate access silently.
+3. Inspect current processes and resource headroom before new work. No duplicate
+   job or arbitrary cleanup; choose a new output directory.
+4. Restore only required base/152/config/Adam/input assets and verify recorded hashes.
+   Do not copy an entire archive or incompatible virtual environment unnecessarily.
+5. Repeat a no-update load check only if environment/assets changed. Exact resume
+   was already proven; do not use repeated setup as a proxy for model progress.
+6. Before future authorized training, deliver six to ten numeric settings with
+   previous/proposed values and reasons: checkpoint/data/splits, batch/accumulation,
+   update order/exposure, optimizer, clipping, LoRA, objective/masks/input tokens,
+   evaluation and stopping/promotion. Wait for parent relay confirmation when needed.
+7. Preserve source families and sealed tests. Evaluate raw cue support/applicability
+   and the same old correct cases; loss/tests alone are insufficient.
+8. Record actual outcomes, failures, costs and keep/change/stop decision. Commit
+   scoped code and compact evidence, scan exclusions, push, and verify remote SHA.
+
+A minimal proposed next ablation would keep full-body data,152 start/order/exposure
+fixed and normalize activity-value and cue-value losses separately per example.
+That would give a one-token null decision equal cue-field importance to a longer
+phrase. It is a hypothesis, not an established cure or a launched run. First require
+the two fitted nulls and held-specific target to be learned without losing the
+same six old correct cases; then evaluate frozen holdouts once. Exact masks/weights
+need a new pre-run report. No automatic extra epochs, new crop/feet branch, paid
+model or manual user annotation follows this handoff.
+
+## 16. Honest remaining gaps
+
+No candidate has demonstrated reliable general posture advice or necessary-
+correction accuracy. 100 sources do not mean 100 fully aligned/trained videos.
+Publisher grouping is not verified person independence. Foundation pretraining,
+many source rights, university quota/retention and exact remote weights remain
+unknown. The original dedicated teacher-relay runner was not recovered. No DC043
+main plan was found. Best-plus-rollback cleanup was not implemented. Source assets,
+credentials and some newer backup copies are external dependencies.
+
+Final verification records, including current connection checks and archive scan,
+are linked here: [archive verification and coverage record](archives/2026-11-03/FINAL_VERIFICATION.json) and [Pi audit](archives/2026-11-03/pi-audit/PIPELINE_HANDOFF.md). Publication is complete only
+after the final scoped commit is pushed and its exact remote SHA is verified.

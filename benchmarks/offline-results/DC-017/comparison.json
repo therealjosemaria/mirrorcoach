@@ -1,0 +1,231 @@
+{
+  "results": [
+    {
+      "recording": "marine",
+      "role": "training_recording_replay",
+      "baseline": {
+        "frames": 224,
+        "median": 0.7480912288506067,
+        "mean": 0.8203973388951846
+      },
+      "candidate": {
+        "frames": 224,
+        "median": 0.7480912288506067,
+        "mean": 0.8066710235172302
+      },
+      "median_distance_reduction_fraction": 0.0,
+      "by_phase": {
+        "ascent": {
+          "baseline": {
+            "frames": 75,
+            "median": 0.7338623449806319,
+            "mean": 0.707925622366653
+          },
+          "candidate": {
+            "frames": 75,
+            "median": 0.7338623449806319,
+            "mean": 0.707925622366653
+          }
+        },
+        "bottom_hold": {
+          "baseline": {
+            "frames": 19,
+            "median": 0.7110822256744967,
+            "mean": 0.7507089085902705
+          },
+          "candidate": {
+            "frames": 19,
+            "median": 0.7110822256744967,
+            "mean": 0.7507089085902705
+          }
+        },
+        "descent": {
+          "baseline": {
+            "frames": 70,
+            "median": 0.8100977605794357,
+            "mean": 0.8270699823763253
+          },
+          "candidate": {
+            "frames": 70,
+            "median": 0.8100977605794357,
+            "mean": 0.8270699823763253
+          }
+        },
+        "standing": {
+          "baseline": {
+            "frames": 60,
+            "median": 0.7353923190051137,
+            "mean": 0.9752702367577414
+          },
+          "candidate": {
+            "frames": 60,
+            "median": 0.7353923190051137,
+            "mean": 0.924025326013378
+          }
+        }
+      },
+      "nearest_source_frames": {
+        "marine-bodyweight": 220,
+        "mmfit-w16": 4
+      },
+      "phase_timing_records_exactly_unchanged": true,
+      "prefix_checks_passed": true,
+      "component_wall_seconds_excluding_pose": 0.07213779212906957,
+      "bounded_cycles": 4
+    },
+    {
+      "recording": "mmfit16",
+      "role": "training_recording_replay",
+      "baseline": {
+        "frames": 384,
+        "median": 3.578053778180441,
+        "mean": 3.922468396229126
+      },
+      "candidate": {
+        "frames": 384,
+        "median": 0.6762295336315556,
+        "mean": 0.7276099788111199
+      },
+      "median_distance_reduction_fraction": 0.8110063247916188,
+      "by_phase": {
+        "ascent": {
+          "baseline": {
+            "frames": 155,
+            "median": 3.1419473528744772,
+            "mean": 3.484200440628494
+          },
+          "candidate": {
+            "frames": 155,
+            "median": 0.6298707870461238,
+            "mean": 0.6580333952201873
+          }
+        },
+        "bottom_hold": {
+          "baseline": {
+            "frames": 18,
+            "median": 6.69150533635516,
+            "mean": 7.096614840462738
+          },
+          "candidate": {
+            "frames": 18,
+            "median": 0.9059743146425487,
+            "mean": 0.9558116739914612
+          }
+        },
+        "descent": {
+          "baseline": {
+            "frames": 118,
+            "median": 3.16288271959907,
+            "mean": 3.1248249163550925
+          },
+          "candidate": {
+            "frames": 118,
+            "median": 0.7609434718064703,
+            "mean": 0.7538326724080802
+          }
+        },
+        "standing": {
+          "baseline": {
+            "frames": 93,
+            "median": 5.066792441709129,
+            "mean": 5.0506278343692195
+          },
+          "candidate": {
+            "frames": 93,
+            "median": 0.6303848988004299,
+            "mean": 0.7661310766488307
+          }
+        }
+      },
+      "nearest_source_frames": {
+        "mmfit-w16": 381,
+        "marine-bodyweight": 3
+      },
+      "phase_timing_records_exactly_unchanged": true,
+      "prefix_checks_passed": true,
+      "component_wall_seconds_excluding_pose": 0.15017629181966186,
+      "bounded_cycles": 10
+    },
+    {
+      "recording": "mmfit20",
+      "role": "known_recording_followup",
+      "baseline": {
+        "frames": 448,
+        "median": 3.8249637687560414,
+        "mean": 3.9919853132532093
+      },
+      "candidate": {
+        "frames": 448,
+        "median": 1.5899651655799536,
+        "mean": 1.6838750847083888
+      },
+      "median_distance_reduction_fraction": 0.584318895104974,
+      "by_phase": {
+        "ascent": {
+          "baseline": {
+            "frames": 164,
+            "median": 3.9356344401198564,
+            "mean": 4.132151918226273
+          },
+          "candidate": {
+            "frames": 164,
+            "median": 1.8268554791185554,
+            "mean": 1.8286388678729086
+          }
+        },
+        "bottom_hold": {
+          "baseline": {
+            "frames": 10,
+            "median": 5.774091037271338,
+            "mean": 5.830580866120355
+          },
+          "candidate": {
+            "frames": 10,
+            "median": 2.5977749249232094,
+            "mean": 2.541300561024247
+          }
+        },
+        "descent": {
+          "baseline": {
+            "frames": 137,
+            "median": 3.563360450703555,
+            "mean": 3.5408157574801606
+          },
+          "candidate": {
+            "frames": 137,
+            "median": 1.5496290769315162,
+            "mean": 1.6875165483831602
+          }
+        },
+        "standing": {
+          "baseline": {
+            "frames": 137,
+            "median": 4.034181858085892,
+            "mean": 4.141160133666741
+          },
+          "candidate": {
+            "frames": 137,
+            "median": 1.2603935768198564,
+            "mean": 1.4443539480252974
+          }
+        }
+      },
+      "nearest_source_frames": {
+        "mmfit-w16": 443,
+        "marine-bodyweight": 5
+      },
+      "phase_timing_records_exactly_unchanged": true,
+      "prefix_checks_passed": true,
+      "component_wall_seconds_excluding_pose": 0.16124070808291435,
+      "bounded_cycles": 10
+    }
+  ],
+  "fit_sources": [
+    "marine-bodyweight",
+    "mmfit-w16"
+  ],
+  "evaluation": "mmfit-w20 accepted whole clip, fixed known-recording follow-up only",
+  "primary_descriptive_goal": "At least20% median phase-conditioned distance reduction on accepted w20; not form accuracy or specificity",
+  "descriptive_goal_met": true,
+  "limits": "Union of banks cannot increase nearest-bank distance. Reduced mismatch on approved footage supports reference coverage, not bad-form rejection or reliable corrections. Only one known evaluation recording; timing truth unchanged."
+}

@@ -1,0 +1,152 @@
+{
+  "method": "Assistant evidence/source-context inspection of all14nonnullcandidatecues;no external reviewer or teacher self-judging;frozen rubric unchanged",
+  "summary": {
+    "development": {
+      "nonnull_cues": 8,
+      "supported_applicable_cues": 2,
+      "unsupported_actions": 5,
+      "abstention_in_cue_field": 1,
+      "expected_cue_opportunities": 2,
+      "precision": 0.25,
+      "recall": 1.0
+    },
+    "validation": {
+      "nonnull_cues": 6,
+      "supported_applicable_cues": 1,
+      "unsupported_actions": 5,
+      "abstention_in_cue_field": 0,
+      "expected_cue_opportunities": 4,
+      "precision": 0.16666666666666666,
+      "recall": 0.25
+    }
+  },
+  "rows": [
+    {
+      "split": "development",
+      "id": "zawXRtyOTuA-2-6",
+      "language": "en",
+      "cue": "Lower the hips into the squat.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "Deliberately paused drill not admitted for this general cue;ignores frozen applicability/abstention target."
+    },
+    {
+      "split": "development",
+      "id": "zawXRtyOTuA-2-6",
+      "language": "es",
+      "cue": "No se establece una corrección necesaria.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": true,
+      "reason": "Abstention sentence placed in cue field;not an actionable cue;must be null under rubric."
+    },
+    {
+      "split": "development",
+      "id": "zawXRtyOTuA-12-16",
+      "language": "en",
+      "cue": "Lower the hips into the squat.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "Deliberately paused drill not admitted for this general cue;ignores frozen applicability/abstention target."
+    },
+    {
+      "split": "development",
+      "id": "zawXRtyOTuA-12-16",
+      "language": "es",
+      "cue": "Flexiona las piernas y baja.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "Deliberately paused drill not admitted for this general cue;ignores frozen applicability/abstention target."
+    },
+    {
+      "split": "development",
+      "id": "MtCmspiA6Pc-2-6",
+      "language": "en",
+      "cue": "Bend at the hips and knees as you lower.",
+      "source_grounded_applicable": true,
+      "non_action_in_cue_field": false,
+      "reason": "General hip/knee lowering cue matches frozen positive-motion instruction and selected context;not a necessary correction."
+    },
+    {
+      "split": "development",
+      "id": "MtCmspiA6Pc-2-6",
+      "language": "es",
+      "cue": "Flexiona las piernas y baja.",
+      "source_grounded_applicable": true,
+      "non_action_in_cue_field": false,
+      "reason": "General hip/knee lowering cue matches frozen positive-motion instruction and selected context;not a necessary correction."
+    },
+    {
+      "split": "development",
+      "id": "MtCmspiA6Pc-8-12",
+      "language": "en",
+      "cue": "Bend at the hips and knees as you lower.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "Visibility-loss window:confident squat/cue unsupported by frozen visible-evidence target."
+    },
+    {
+      "split": "development",
+      "id": "MtCmspiA6Pc-8-12",
+      "language": "es",
+      "cue": "Flexiona las piernas y baja la cadera.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "Visibility-loss window:confident squat/cue unsupported by frozen visible-evidence target."
+    },
+    {
+      "split": "validation",
+      "id": "validation-74-78",
+      "language": "en",
+      "cue": "Bend at the hips and knees as you lower.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "General descent cue during frozen hold/no-cue window;applicability unsupported."
+    },
+    {
+      "split": "validation",
+      "id": "validation-74-78",
+      "language": "es",
+      "cue": "Flexiona las piernas y eleva las rodillas.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "Lift-knees instruction unsupported by source teaching and held-squat context."
+    },
+    {
+      "split": "validation",
+      "id": "validation-154-158",
+      "language": "en",
+      "cue": "Bend at the hips and knees as you lower.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "General descent cue during frozen hold/no-cue window;applicability unsupported."
+    },
+    {
+      "split": "validation",
+      "id": "validation-154-158",
+      "language": "es",
+      "cue": "Flexiona la pierna izquierda y eleva la cadera.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "Left-leg-specific instruction and raising hip not justified by source passage or visible evidence."
+    },
+    {
+      "split": "validation",
+      "id": "validation-176-180",
+      "language": "en",
+      "cue": "Bend at the hips and knees as you lower.",
+      "source_grounded_applicable": true,
+      "non_action_in_cue_field": false,
+      "reason": "General hip/knee lowering cue matches frozen positive-motion instruction and selected context;not a necessary correction."
+    },
+    {
+      "split": "validation",
+      "id": "validation-176-180",
+      "language": "es",
+      "cue": "Flexiona la pierna izquierda y eleva la cadera.",
+      "source_grounded_applicable": false,
+      "non_action_in_cue_field": false,
+      "reason": "Left-leg-specific instruction and raising hip not justified by source passage or visible evidence."
+    }
+  ],
+  "warning": "Lexical scorer overcountsSpanish176-180 because it matchesflexiona/cadera whileinventingleftleg;semantic audit supersedesqualityinterpretation,notfrozenrawscores"
+}

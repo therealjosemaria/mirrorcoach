@@ -1,0 +1,493 @@
+{
+  "unit_id": "emily-standing-stance",
+  "source_id": "AjS8ibRzTiU",
+  "family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+  "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+  "assigned_role": "training_pool",
+  "language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-01.jpg",
+        "sha256": "2e32c0ac866bed1fe48752849e8cc9c3fb353f6426e4c6ebac935e2699e7f084",
+        "section_pts_seconds": 0.0,
+        "source_pts_seconds": 0.0
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-02.jpg",
+        "sha256": "2cdb303db009d05cd64c12a899ab60ee74603c2286dad5a61c9bb71540b6e735",
+        "section_pts_seconds": 1.24,
+        "source_pts_seconds": 1.24
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-03.jpg",
+        "sha256": "d9dd19edd8fb991c0408791d970883f7bd7dc03eeac5734f012a4d268f9233e5",
+        "section_pts_seconds": 2.48,
+        "source_pts_seconds": 2.48
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-04.jpg",
+        "sha256": "695f010187189eb74884a3566c0847f6239b047ddf5d24ec71f312420f8ac45a",
+        "section_pts_seconds": 3.72,
+        "source_pts_seconds": 3.72
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-05.jpg",
+        "sha256": "3517296950f66e2eba7b39c5bb97f0af19aa1adbd97ba67d37b1b91ac26915db",
+        "section_pts_seconds": 4.92,
+        "source_pts_seconds": 4.92
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-06.jpg",
+        "sha256": "4cfe1da3e91d95f75813b416469071884e708230fc280b99a5d9d7e116ee30d4",
+        "section_pts_seconds": 6.16,
+        "source_pts_seconds": 6.16
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-07.jpg",
+        "sha256": "de10572415002cee5db8976f82f34955b953b7ad1216ab18c2d112034ca3efb6",
+        "section_pts_seconds": 7.4,
+        "source_pts_seconds": 7.4
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-08.jpg",
+        "sha256": "06d918746feb7bc59292500284833a70200038b37930d845419b405ab6f333b8",
+        "section_pts_seconds": 8.64,
+        "source_pts_seconds": 8.64
+      }
+    ]
+  },
+  "target": {
+    "activity": "standing_setup",
+    "phase": "standing_setup",
+    "cue": "Stand with feet hip-width apart or slightly wider, with toes forward or slightly outward."
+  },
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "speech_act": "affirmative_conditional_instruction_or_maintenance",
+  "support_load": "unsupported_unloaded_bodyweight",
+  "intended_person": "single woman in green top",
+  "instruction_evidence": {
+    "segment_ids": [
+      0,
+      1
+    ],
+    "original_quotes": [
+      "feet parallel hip width apart or a little bit wider",
+      "toes pointing forward or slightly out to the side"
+    ],
+    "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts/AjS8ibRzTiU/raw-asr.json",
+    "raw_transcript_sha256": "40783ed638a70ab022bcf16baf320fd7be365029782550b1fa3d26bd75d42ced",
+    "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/AjS8ibRzTiU.response.json",
+    "raw_teacher_sha256": "3f65facacd5dc096f0ec5d9d70fc6b9f85c12680354a016eb673109349482ad7"
+  },
+  "visual_window_source_seconds": [
+    0,
+    8.68
+  ],
+  "visual_alignment_evidence": "Native review rows0,1 show standing instruction throughout; no squat motion label.",
+  "section": {
+    "identity": {
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "start_us": 0,
+      "end_us": 10200000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "AjS8ibRzTiU",
+    "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+    "source_url": "https://www.youtube.com/watch?v=AjS8ibRzTiU",
+    "source_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+    "source_start": 0.0,
+    "source_end": 10.2,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/emily-standing-stance/cache/c0d9fd1319cef88944ac04304ff7875240b95359fb3cdfecf56f293241131c2d.mkv",
+    "section_sha256": "d33ca26ecfea632ffe89abc26c054836819268615028496f13cc1785609b208e",
+    "bytes": 1431741,
+    "duration_seconds": 10.2,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 255,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 0.0,
+      "max_frame_mapping_error_seconds": 0.0,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 0.0,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.1546515980735421,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "cache_hit": false,
+    "selection_ids": [
+      "visual-window"
+    ],
+    "transcript_links": [
+      {
+        "id": 0,
+        "source_start": 0.0,
+        "source_end": 3.96,
+        "included_source_start": 0.0,
+        "included_source_end": 3.96,
+        "text": " For the body weight squat, begin with your feet parallel hip width apart or a little bit wider,",
+        "section_audio_start": 0,
+        "section_audio_end": 3.96,
+        "section_video_start": 0,
+        "section_video_end": 3.96,
+        "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+        "words": [
+          {
+            "word": " For",
+            "start": 0.0,
+            "end": 0.28,
+            "probability": 0.8203125,
+            "section_audio_start": 0,
+            "section_audio_end": 0.28
+          },
+          {
+            "word": " the",
+            "start": 0.28,
+            "end": 0.38,
+            "probability": 0.9970703125,
+            "section_audio_start": 0.28,
+            "section_audio_end": 0.38
+          },
+          {
+            "word": " body",
+            "start": 0.38,
+            "end": 0.6,
+            "probability": 0.95263671875,
+            "section_audio_start": 0.38,
+            "section_audio_end": 0.6
+          },
+          {
+            "word": " weight",
+            "start": 0.6,
+            "end": 0.82,
+            "probability": 0.619140625,
+            "section_audio_start": 0.6,
+            "section_audio_end": 0.82
+          },
+          {
+            "word": " squat,",
+            "start": 0.82,
+            "end": 1.1,
+            "probability": 0.9990234375,
+            "section_audio_start": 0.82,
+            "section_audio_end": 1.1
+          },
+          {
+            "word": " begin",
+            "start": 1.26,
+            "end": 1.36,
+            "probability": 0.99462890625,
+            "section_audio_start": 1.26,
+            "section_audio_end": 1.36
+          },
+          {
+            "word": " with",
+            "start": 1.36,
+            "end": 1.56,
+            "probability": 0.99755859375,
+            "section_audio_start": 1.36,
+            "section_audio_end": 1.56
+          },
+          {
+            "word": " your",
+            "start": 1.56,
+            "end": 1.7,
+            "probability": 0.99169921875,
+            "section_audio_start": 1.56,
+            "section_audio_end": 1.7
+          },
+          {
+            "word": " feet",
+            "start": 1.7,
+            "end": 1.9,
+            "probability": 0.80810546875,
+            "section_audio_start": 1.7,
+            "section_audio_end": 1.9
+          },
+          {
+            "word": " parallel",
+            "start": 1.9,
+            "end": 2.36,
+            "probability": 0.99267578125,
+            "section_audio_start": 1.9,
+            "section_audio_end": 2.36
+          },
+          {
+            "word": " hip",
+            "start": 2.36,
+            "end": 2.62,
+            "probability": 0.79296875,
+            "section_audio_start": 2.36,
+            "section_audio_end": 2.62
+          },
+          {
+            "word": " width",
+            "start": 2.62,
+            "end": 2.76,
+            "probability": 0.86083984375,
+            "section_audio_start": 2.62,
+            "section_audio_end": 2.76
+          },
+          {
+            "word": " apart",
+            "start": 2.76,
+            "end": 3.06,
+            "probability": 0.9970703125,
+            "section_audio_start": 2.76,
+            "section_audio_end": 3.06
+          },
+          {
+            "word": " or",
+            "start": 3.06,
+            "end": 3.28,
+            "probability": 0.8330078125,
+            "section_audio_start": 3.06,
+            "section_audio_end": 3.28
+          },
+          {
+            "word": " a",
+            "start": 3.28,
+            "end": 3.36,
+            "probability": 0.99560546875,
+            "section_audio_start": 3.28,
+            "section_audio_end": 3.36
+          },
+          {
+            "word": " little",
+            "start": 3.36,
+            "end": 3.52,
+            "probability": 0.998046875,
+            "section_audio_start": 3.36,
+            "section_audio_end": 3.52
+          },
+          {
+            "word": " bit",
+            "start": 3.52,
+            "end": 3.68,
+            "probability": 0.9951171875,
+            "section_audio_start": 3.52,
+            "section_audio_end": 3.68
+          },
+          {
+            "word": " wider,",
+            "start": 3.68,
+            "end": 3.96,
+            "probability": 0.99853515625,
+            "section_audio_start": 3.68,
+            "section_audio_end": 3.96
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "source_start": 4.0,
+        "source_end": 8.68,
+        "included_source_start": 4.0,
+        "included_source_end": 8.68,
+        "text": " that's more comfortable, toes pointing forward or slightly out to the side. From here, squeeze",
+        "section_audio_start": 4.0,
+        "section_audio_end": 8.68,
+        "section_video_start": 4.0,
+        "section_video_end": 8.68,
+        "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+        "words": [
+          {
+            "word": " that's",
+            "start": 4.0,
+            "end": 4.28,
+            "probability": 0.9541015625,
+            "section_audio_start": 4.0,
+            "section_audio_end": 4.28
+          },
+          {
+            "word": " more",
+            "start": 4.28,
+            "end": 4.44,
+            "probability": 0.99755859375,
+            "section_audio_start": 4.28,
+            "section_audio_end": 4.44
+          },
+          {
+            "word": " comfortable,",
+            "start": 4.44,
+            "end": 4.92,
+            "probability": 0.99951171875,
+            "section_audio_start": 4.44,
+            "section_audio_end": 4.92
+          },
+          {
+            "word": " toes",
+            "start": 5.38,
+            "end": 5.46,
+            "probability": 0.99365234375,
+            "section_audio_start": 5.38,
+            "section_audio_end": 5.46
+          },
+          {
+            "word": " pointing",
+            "start": 5.46,
+            "end": 5.74,
+            "probability": 0.9970703125,
+            "section_audio_start": 5.46,
+            "section_audio_end": 5.74
+          },
+          {
+            "word": " forward",
+            "start": 5.74,
+            "end": 6.16,
+            "probability": 0.99853515625,
+            "section_audio_start": 5.74,
+            "section_audio_end": 6.16
+          },
+          {
+            "word": " or",
+            "start": 6.16,
+            "end": 6.34,
+            "probability": 0.97216796875,
+            "section_audio_start": 6.16,
+            "section_audio_end": 6.34
+          },
+          {
+            "word": " slightly",
+            "start": 6.34,
+            "end": 6.62,
+            "probability": 0.99951171875,
+            "section_audio_start": 6.34,
+            "section_audio_end": 6.62
+          },
+          {
+            "word": " out",
+            "start": 6.62,
+            "end": 6.98,
+            "probability": 0.99755859375,
+            "section_audio_start": 6.62,
+            "section_audio_end": 6.98
+          },
+          {
+            "word": " to",
+            "start": 6.98,
+            "end": 7.14,
+            "probability": 0.998046875,
+            "section_audio_start": 6.98,
+            "section_audio_end": 7.14
+          },
+          {
+            "word": " the",
+            "start": 7.14,
+            "end": 7.26,
+            "probability": 0.9912109375,
+            "section_audio_start": 7.14,
+            "section_audio_end": 7.26
+          },
+          {
+            "word": " side.",
+            "start": 7.26,
+            "end": 7.56,
+            "probability": 0.994140625,
+            "section_audio_start": 7.26,
+            "section_audio_end": 7.56
+          },
+          {
+            "word": " From",
+            "start": 8.02,
+            "end": 8.12,
+            "probability": 0.98779296875,
+            "section_audio_start": 8.02,
+            "section_audio_end": 8.12
+          },
+          {
+            "word": " here,",
+            "start": 8.12,
+            "end": 8.42,
+            "probability": 0.99951171875,
+            "section_audio_start": 8.12,
+            "section_audio_end": 8.42
+          },
+          {
+            "word": " squeeze",
+            "start": 8.52,
+            "end": 8.68,
+            "probability": 0.9990234375,
+            "section_audio_start": 8.52,
+            "section_audio_end": 8.68
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "source_start": 8.68,
+        "source_end": 14.44,
+        "included_source_start": 8.68,
+        "included_source_end": 10.2,
+        "text": " your glutes, engage your core, draw your shoulders down and back. Inhale as we lower, exhale as we",
+        "section_audio_start": 8.68,
+        "section_audio_end": 10.2,
+        "section_video_start": 8.68,
+        "section_video_end": 10.2,
+        "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+        "words": [
+          {
+            "word": " your",
+            "start": 8.68,
+            "end": 8.9,
+            "probability": 0.998046875,
+            "section_audio_start": 8.68,
+            "section_audio_end": 8.9
+          },
+          {
+            "word": " glutes,",
+            "start": 8.9,
+            "end": 9.2,
+            "probability": 0.984375,
+            "section_audio_start": 8.9,
+            "section_audio_end": 9.2
+          },
+          {
+            "word": " engage",
+            "start": 9.3,
+            "end": 9.54,
+            "probability": 0.9970703125,
+            "section_audio_start": 9.3,
+            "section_audio_end": 9.54
+          },
+          {
+            "word": " your",
+            "start": 9.54,
+            "end": 9.78,
+            "probability": 0.998046875,
+            "section_audio_start": 9.54,
+            "section_audio_end": 9.78
+          },
+          {
+            "word": " core,",
+            "start": 9.78,
+            "end": 10.02,
+            "probability": 0.998046875,
+            "section_audio_start": 9.78,
+            "section_audio_end": 10.02
+          }
+        ]
+      }
+    ]
+  },
+  "framing": "feet knees trunk visible; side/oblique view does not establish 3D or clinical correctness",
+  "pressure_targets": false,
+  "model_schema_mapping": "neutral preparation unit; integration owner must map to current compact model schema before fitting",
+  "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+  "selected_frame_visual_review": {
+    "all_8_actual_selected_frames_reviewed": true,
+    "review_contact_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/selected-frame-review.jpg",
+    "review_contact_sha256": "d5a9c3cd78c45dc2bfe2a85425167835593e8b3cc90c6654a1c278bf1357f5a4",
+    "review_scope": "actor, visibility, loading/support and coarse activity/phase; not clinical correctness or hidden pressure"
+  }
+}

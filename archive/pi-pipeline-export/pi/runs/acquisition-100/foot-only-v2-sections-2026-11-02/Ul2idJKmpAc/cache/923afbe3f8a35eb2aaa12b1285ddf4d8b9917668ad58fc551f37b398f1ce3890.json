@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+    "start_us": 31708333,
+    "end_us": 35333333,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop": {
+      "x": 238,
+      "y": 0,
+      "width": 580,
+      "height": 480
+    }
+  },
+  "source_id": "Ul2idJKmpAc",
+  "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+  "source_url": "https://www.youtube.com/watch?v=Ul2idJKmpAc",
+  "source_family": "UCANHPTFjTMoL45WjQ2qaokg",
+  "source_start": 31.708333,
+  "source_end": 35.333333,
+  "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/foot-only-v2-sections-2026-11-02/Ul2idJKmpAc/cache/923afbe3f8a35eb2aaa12b1285ddf4d8b9917668ad58fc551f37b398f1ce3890.mkv",
+  "section_sha256": "b9a811695480e9f6dfdcb4ba4657078b182ad7319737e3559053f2e520086ba0",
+  "bytes": 713901,
+  "duration_seconds": 3.6253582766439907,
+  "container_duration_seconds": 3.625,
+  "decoded_audio_end_seconds": 3.6253582766439907,
+  "decoded_video_end_seconds": 3.6246660000000066,
+  "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+  "decode_ok": true,
+  "audio_ok": true,
+  "video_frames": 87,
+  "source_time_mapping": {
+    "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+    "video_offset_seconds": 31.708333,
+    "max_frame_mapping_error_seconds": 0.0003340000000022769,
+    "source_container_start_time_seconds": 0.0,
+    "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+    "audio_offset_seconds": 31.708344671201814,
+    "audio_boundary_uncertainty_seconds": 0.001,
+    "audio_encoder": "flac_no_AAC_priming",
+    "container": "matroska",
+    "asr_phase_uncertainty_preserved": true
+  },
+  "encoding_seconds": 1.4181820824742317,
+  "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+  "frame_crop_from_original": {
+    "x": 238,
+    "y": 0,
+    "width": 580,
+    "height": 480
+  },
+  "cache_hit": false
+}

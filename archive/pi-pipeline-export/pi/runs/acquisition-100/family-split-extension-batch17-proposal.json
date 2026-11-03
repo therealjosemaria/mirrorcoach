@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-02T13:13:56.715727+00:00",
+  "authoritative_parent": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v1.json",
+  "authoritative_parent_sha256": "aeeaad02ae0bc560973c5de7662a75304bb13016a1e2381bee93a1db82d51cb8",
+  "frozen_parent_modified": false,
+  "status": "separate reservation/proposal; integration worker to accept as versioned split extension before training prep",
+  "new_source_count": 4,
+  "entries": [
+    {
+      "source_id": "RoyfbpR5nmA",
+      "source_family_id": "UCqWBkQ0b8gEqK6E9dR0QNSQ",
+      "publisher": "Fitness by Vivi",
+      "source_sha256": "0040ba6d008682847560c90873606f6041ac5c0f5f2f7a1933918b4f6e3c0f46",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/RoyfbpR5nmA-registered.mp4",
+      "intended_role": "final_test",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCqWBkQ0b8gEqK6E9dR0QNSQ",
+        "Fitness by Vivi"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true,
+      "seal": "No ASR, teacher selection, training extraction, or student inference for tuning."
+    },
+    {
+      "source_id": "vE6z5hARhKs",
+      "source_family_id": "UCKk_D7EWit8HUmM3l-49UqQ",
+      "publisher": "DeportesUncomo",
+      "source_sha256": "0ff1c79aef764f15d46d34d04173d183c1be4ee1688af11feb30921d3866ef91",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/vE6z5hARhKs-registered.mp4",
+      "intended_role": "final_test",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCKk_D7EWit8HUmM3l-49UqQ",
+        "DeportesUncomo",
+        "Raul, DeportesUncomo trainer; surname not verified"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true,
+      "seal": "No ASR, teacher selection, training extraction, or student inference for tuning.",
+      "saved_target_range_seconds": [
+        194,
+        197
+      ],
+      "timing_note": "Saved local video differs slightly from approximate public storyboard timing; use original-video coordinates for downstream alignment."
+    },
+    {
+      "source_id": "oas5rJiC61w",
+      "source_family_id": "UC3ZcuTKcbBGq0SUwqkwWeEQ",
+      "publisher": "Cu\u00eddatePlus",
+      "source_sha256": "90210c28180ec3556f24e754bc85f1f1c30e0bfeafa660f9bea35ebdb1b7a84e",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/oas5rJiC61w-registered.mp4",
+      "intended_role": "validation",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UC3ZcuTKcbBGq0SUwqkwWeEQ",
+        "Cu\u00eddatePlus",
+        "Victor Tellez",
+        "vtellez_coach"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true
+    },
+    {
+      "source_id": "aUpuffoGm_A",
+      "source_family_id": "UCNt_Rs-4zNCcr0Tag-Tk9ng",
+      "publisher": "Seric Andr\u00e9s",
+      "source_sha256": "540d74975057777447959e183d84dbbb9bda581694e71f3edd682119d561e85b",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/aUpuffoGm_A-registered.mp4",
+      "intended_role": "training_pool",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCNt_Rs-4zNCcr0Tag-Tk9ng",
+        "Seric Andr\u00e9s"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true,
+      "saved_target_range_seconds": [
+        15.5,
+        18.5
+      ]
+    }
+  ],
+  "combined_source_count_if_integrated": 61,
+  "combined_training_pool_if_integrated": 43,
+  "combined_diagnostic_sources": 6,
+  "combined_validation_if_integrated": 5,
+  "combined_sealed_final_test_if_integrated": 7,
+  "planning_validation_total_including_diagnostics": 11,
+  "remaining_deficits_if_integrated": {
+    "training": 27,
+    "validation_including_monitoring": 4,
+    "sealed_final_test": 8,
+    "total": 39
+  },
+  "base_model_pretraining_exposure": "unknown; public footage not guaranteed absent",
+  "family_grouping": "Transitive known person/publisher/repost/near-duplicate components take precedence over exact percentages; frozen unrelated sources unchanged."
+}

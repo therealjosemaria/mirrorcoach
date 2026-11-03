@@ -1,0 +1,471 @@
+{
+  "license_metadata": "/Users/josemosciaro/meta_pt/benchmarks/private/offline/dc020/zenodo-record.json",
+  "license_metadata_sha256": "f48475ca431e33f4375f68220718478201dc469ccb68c4980e33b9d23bd0a3ce",
+  "candidates": [
+    {
+      "id": "w05",
+      "video": "/Users/josemosciaro/meta_pt/benchmarks/private/offline/dc020/review/squats-original.mp4",
+      "video_sha256": "631d88ab49f695af71bfdf380339a7d3b1c251a63de6d18ac12be31af91d80c3",
+      "duration_seconds": 6.0,
+      "frames": 96,
+      "fps": 16.0,
+      "source_recording": "mmfit-w05",
+      "source_url": "https://zenodo.org/api/records/7672767/files/w05_rgb.mp4/content",
+      "source_window_seconds": [
+        94.0,
+        100.0
+      ],
+      "source_receipt_sha256": "53ad124d529f0ae9985646e7951d81c072a96413d51b6cdce7d8c2cf5488af97",
+      "rights": "MM-Fit RGB v2 CC BY4.0 retained original metadata/attribution; local analysis permitted",
+      "source_label_evidence": "Earlier cycle selected source interval using dataset squat activity annotations; not technique quality",
+      "person_group": "unresolved; workout ID is a recording ID, not a participant ID",
+      "known_person_relation": "w05 author test-subject group differs from w16 training group; relation to w20 unaudited",
+      "expert_or_user_technique_acceptance": "not_found_in_accessible_review_records",
+      "prior_use": "inspected_development_after_DC020",
+      "fresh_evaluation_eligible": false,
+      "positive_bank_admission": false,
+      "valid_four_angle_frames": 96,
+      "feature_frames": 96,
+      "generated_complete_eligible_cycles": 1,
+      "rejected_complete_cycles": [
+        {
+          "record_index": 0,
+          "reason": "Stale or future cycle evidence"
+        }
+      ],
+      "estimated_foot_point_out_of_frame_fraction": 0.0,
+      "frames_with_any_estimated_foot_point_outside": 0,
+      "minimum_estimated_foot_visibility": 0.8696767091751099,
+      "median_generated_cycle_duration_seconds": 1.5625,
+      "feature_sha256": "cbf681be914ce6110d3dc4fc4b9bd61ac026e4c74dd35a0d57ade5cd842e5ac8",
+      "cache_sha256": "7df97bb076e34ed7266b81bf2d1f9771bb5bcb7f7d3a78296176a715683b5a8f",
+      "metadata_sha256": "8a2cfb61e8bcae6b7c6323c88a6ab3853053d040ddae357dc47b529fbde92558",
+      "replay_sha256": "06dfe2f2ad2e7f3120b3f9a6133e6115deb9d1cbe09a471932c78a9cdbb70fd4",
+      "evidence_sheet": "/Users/josemosciaro/meta_pt/benchmarks/offline-results/DC-034/w05-evidence.png",
+      "evidence_sheet_sha256": "0b7f3b313d5d5ae7b82254f2e6c618640b6c6f27c6ec4ff0df8e8622f46ac254",
+      "evidence_frames": [
+        {
+          "frame_index": 12,
+          "seconds": 0.75
+        },
+        {
+          "frame_index": 26,
+          "seconds": 1.625
+        },
+        {
+          "frame_index": 41,
+          "seconds": 2.5625
+        },
+        {
+          "frame_index": 55,
+          "seconds": 3.4375
+        },
+        {
+          "frame_index": 70,
+          "seconds": 4.375
+        },
+        {
+          "frame_index": 84,
+          "seconds": 5.25
+        }
+      ],
+      "measurement_limits": "Generated cycles and estimated visibility/contact coordinates are not count/technique/foot-contact truth; whole-frame review still required.",
+      "assistant_visual_observation": "Bodyweight lowering/rising, hands held in front, frontal view; whole body/shoes visible in selected frames. Plausible continuous squat candidate, no technique verdict.",
+      "candidate_recommendation": "Potential frontal positive review; only one fully bounded fresh generated cycle in existing trace.",
+      "visual_evidence_scope": "Six evenly spaced source frames inspected by assistant; full video decoded for integrity, not qualified full-motion technique review.",
+      "qualified_acceptance_status": "unresolved; generated narration and assistant observations do not qualify",
+      "proposed_motion_context": {
+        "exercise": "squat-like_bodyweight_demonstration_observed",
+        "loading": "no_external_load_visible_in_sampled_frames",
+        "range_mode": "unresolved_until_qualified_whole_clip_acceptance",
+        "view": "frontal_or_near_frontal",
+        "context_is_assistant_observation_not_expert_acceptance": true
+      }
+    },
+    {
+      "id": "w13",
+      "video": "/Users/josemosciaro/meta_pt/benchmarks/private/offline/dc026/mmfit13-unseen-squats-wide.mp4",
+      "video_sha256": "6e7d37edc380937831adce497ee50f4de00fb6092d8d3c9e92f0727710c5f1b9",
+      "duration_seconds": 6.0,
+      "frames": 96,
+      "fps": 16.0,
+      "source_recording": "mmfit-w13",
+      "source_url": "https://zenodo.org/api/records/7672767/files/w13_rgb.mp4/content",
+      "source_window_seconds": [
+        182.0,
+        188.0
+      ],
+      "source_receipt_sha256": "15e30882d8b64b9004e991cfbbc2140ba2eeda386e0919e35e2cb061673e1a09",
+      "rights": "MM-Fit RGB v2 CC BY4.0 retained original metadata/attribution; local analysis permitted",
+      "source_label_evidence": "Earlier cycle selected source interval using dataset squat activity annotations; not technique quality",
+      "person_group": "unresolved; workout ID is a recording ID, not a participant ID",
+      "known_person_relation": "No authoritative candidate-to-bank or candidate-to-candidate person mapping recovered",
+      "expert_or_user_technique_acceptance": "not_found_in_accessible_review_records",
+      "prior_use": "inspected_development_after_DC026",
+      "fresh_evaluation_eligible": false,
+      "positive_bank_admission": false,
+      "valid_four_angle_frames": 96,
+      "feature_frames": 96,
+      "generated_complete_eligible_cycles": 2,
+      "rejected_complete_cycles": [],
+      "estimated_foot_point_out_of_frame_fraction": 0.0,
+      "frames_with_any_estimated_foot_point_outside": 0,
+      "minimum_estimated_foot_visibility": 0.8318192958831787,
+      "median_generated_cycle_duration_seconds": 1.84375,
+      "feature_sha256": "19d4fe38a6caf60b207471c67e9086035de804c6b3e36fac6a8d67a04e0e7f8b",
+      "cache_sha256": "e4808014ed418cba605a6a9867db7c8a4d8c974417389908a840cbdef1a6caa0",
+      "metadata_sha256": "cb8970adb27801a0e2e7867152c9fb790a58cb1a3c285a8b7e690f1cd1b794e1",
+      "replay_sha256": "1c6ffbdd8717cb1653c44c9e1283467e57af3f9e442829fe755146da4742ca6d",
+      "evidence_sheet": "/Users/josemosciaro/meta_pt/benchmarks/offline-results/DC-034/w13-evidence.png",
+      "evidence_sheet_sha256": "715818707aed46638ee4d6a1df4bd7530ac9b229df9bf6462cb04647e86f99b8",
+      "evidence_frames": [
+        {
+          "frame_index": 12,
+          "seconds": 0.75
+        },
+        {
+          "frame_index": 26,
+          "seconds": 1.625
+        },
+        {
+          "frame_index": 41,
+          "seconds": 2.5625
+        },
+        {
+          "frame_index": 55,
+          "seconds": 3.4375
+        },
+        {
+          "frame_index": 70,
+          "seconds": 4.375
+        },
+        {
+          "frame_index": 84,
+          "seconds": 5.25
+        }
+      ],
+      "measurement_limits": "Generated cycles and estimated visibility/contact coordinates are not count/technique/foot-contact truth; whole-frame review still required.",
+      "assistant_visual_observation": "Bodyweight lowering/rising with arms forward, oblique frontal view; whole body and shoes/floor visible in selected frames. Plausible squat candidate, no technique verdict.",
+      "candidate_recommendation": "Potential oblique-view positive review; two fully bounded generated cycles; view is not identical to w05.",
+      "visual_evidence_scope": "Six evenly spaced source frames inspected by assistant; full video decoded for integrity, not qualified full-motion technique review.",
+      "qualified_acceptance_status": "unresolved; generated narration and assistant observations do not qualify",
+      "proposed_motion_context": {
+        "exercise": "squat-like_bodyweight_demonstration_observed",
+        "loading": "no_external_load_visible_in_sampled_frames",
+        "range_mode": "unresolved_until_qualified_whole_clip_acceptance",
+        "view": "oblique",
+        "context_is_assistant_observation_not_expert_acceptance": true
+      }
+    },
+    {
+      "id": "w01",
+      "video": "/Users/josemosciaro/meta_pt/benchmarks/private/offline/dc030/w01.mp4",
+      "video_sha256": "656d107bf44c74635fce2a3d344acc62247082f25ed5dbe42106aa037ce4157d",
+      "duration_seconds": 12.0,
+      "frames": 192,
+      "fps": 16.0,
+      "source_recording": "mmfit-w01",
+      "source_url": "https://zenodo.org/api/records/7672767/files/w01_rgb.mp4/content",
+      "source_window_seconds": [
+        70.0,
+        82.0
+      ],
+      "source_receipt_sha256": "b76cfb2454989db2b9ff0770f52e09a88eedcc43e2d9de324171997cfcc2fab2",
+      "rights": "MM-Fit RGB v2 CC BY4.0 retained original metadata/attribution; local analysis permitted",
+      "source_label_evidence": "Earlier cycle selected source interval using dataset squat activity annotations; not technique quality",
+      "person_group": "unresolved; workout ID is a recording ID, not a participant ID",
+      "known_person_relation": "No authoritative candidate-to-bank or candidate-to-candidate person mapping recovered",
+      "expert_or_user_technique_acceptance": "not_found_in_accessible_review_records",
+      "prior_use": "inspected_development_after_DC030",
+      "fresh_evaluation_eligible": false,
+      "positive_bank_admission": false,
+      "valid_four_angle_frames": 192,
+      "feature_frames": 192,
+      "generated_complete_eligible_cycles": 7,
+      "rejected_complete_cycles": [],
+      "estimated_foot_point_out_of_frame_fraction": 0.2899305555555556,
+      "frames_with_any_estimated_foot_point_outside": 191,
+      "minimum_estimated_foot_visibility": 0.7815499305725098,
+      "median_generated_cycle_duration_seconds": 1.5625,
+      "feature_sha256": "d9ec9e63cb82be2b0ff91c2df62599a4c26ae5b53297b22db9754cf8a639491f",
+      "cache_sha256": "140216cd219ecbfed91390dc2384cd237653321bfde7e5133cba460c27699691",
+      "metadata_sha256": "ff90beff2cfc485fe8e8259ce856ff81a8e7ffbc523777eb27eda90b1f0af104",
+      "replay_sha256": "90377beab5fbd49bb64b68710e2568c74e954112bb00fd609ef96c783b59220d",
+      "evidence_sheet": "/Users/josemosciaro/meta_pt/benchmarks/offline-results/DC-034/w01-evidence.png",
+      "evidence_sheet_sha256": "32c3afe6caeaea0f79048b9fa571dcf78d45fbb053ccd4829efc5ae4c92b2f36",
+      "evidence_frames": [
+        {
+          "frame_index": 24,
+          "seconds": 1.5
+        },
+        {
+          "frame_index": 53,
+          "seconds": 3.3125
+        },
+        {
+          "frame_index": 82,
+          "seconds": 5.125
+        },
+        {
+          "frame_index": 110,
+          "seconds": 6.875
+        },
+        {
+          "frame_index": 139,
+          "seconds": 8.6875
+        },
+        {
+          "frame_index": 168,
+          "seconds": 10.5
+        }
+      ],
+      "measurement_limits": "Generated cycles and estimated visibility/contact coordinates are not count/technique/foot-contact truth; whole-frame review still required.",
+      "assistant_visual_observation": "Bodyweight squat-like lowering/rising with arms forward. Shoes/floor intersect the bottom image boundary in sampled frames.",
+      "candidate_recommendation": "Exclude from whole-body/contact reference admission; lower-body-angle diagnostic only until suitable original framing exists.",
+      "visual_evidence_scope": "Six evenly spaced source frames inspected by assistant; full video decoded for integrity, not qualified full-motion technique review.",
+      "qualified_acceptance_status": "unresolved; generated narration and assistant observations do not qualify",
+      "proposed_motion_context": {
+        "exercise": "squat-like_bodyweight_demonstration_observed",
+        "loading": "no_external_load_visible_in_sampled_frames",
+        "range_mode": "unresolved_until_qualified_whole_clip_acceptance",
+        "view": "frontal_or_near_frontal",
+        "context_is_assistant_observation_not_expert_acceptance": true
+      }
+    },
+    {
+      "id": "w02",
+      "video": "/Users/josemosciaro/meta_pt/benchmarks/private/offline/dc030/w02.mp4",
+      "video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+      "duration_seconds": 12.0,
+      "frames": 192,
+      "fps": 16.0,
+      "source_recording": "mmfit-w02",
+      "source_url": "https://zenodo.org/api/records/7672767/files/w02_rgb.mp4/content",
+      "source_window_seconds": [
+        83.0,
+        95.0
+      ],
+      "source_receipt_sha256": "b76cfb2454989db2b9ff0770f52e09a88eedcc43e2d9de324171997cfcc2fab2",
+      "rights": "MM-Fit RGB v2 CC BY4.0 retained original metadata/attribution; local analysis permitted",
+      "source_label_evidence": "Earlier cycle selected source interval using dataset squat activity annotations; not technique quality",
+      "person_group": "unresolved; workout ID is a recording ID, not a participant ID",
+      "known_person_relation": "No authoritative candidate-to-bank or candidate-to-candidate person mapping recovered",
+      "expert_or_user_technique_acceptance": "not_found_in_accessible_review_records",
+      "prior_use": "inspected_development_after_DC030",
+      "fresh_evaluation_eligible": false,
+      "positive_bank_admission": false,
+      "valid_four_angle_frames": 192,
+      "feature_frames": 192,
+      "generated_complete_eligible_cycles": 5,
+      "rejected_complete_cycles": [],
+      "estimated_foot_point_out_of_frame_fraction": 0.0,
+      "frames_with_any_estimated_foot_point_outside": 0,
+      "minimum_estimated_foot_visibility": 0.8787074089050293,
+      "median_generated_cycle_duration_seconds": 1.5,
+      "feature_sha256": "f9e7ad55108ac27b53ac6313523d5e5396fcf76514e2f28f60005ab42d3e148a",
+      "cache_sha256": "c952d321ac972e84d13860e79788d67eb06e4079de184cbbf264798c979b1095",
+      "metadata_sha256": "aa4bb01b632d3f515448f125efd20d9f5954e956ed4ed35b43464ff6b38b5a4b",
+      "replay_sha256": "eabf307bccb17cf29b4b8832736054118ed4e967e373a75e176a9fc66c508f05",
+      "evidence_sheet": "/Users/josemosciaro/meta_pt/benchmarks/offline-results/DC-034/w02-evidence.png",
+      "evidence_sheet_sha256": "8acb16ae761af315f2287b55c5c7e5d611e9d47187c18ec50655ff1771ba2def",
+      "evidence_frames": [
+        {
+          "frame_index": 24,
+          "seconds": 1.5
+        },
+        {
+          "frame_index": 53,
+          "seconds": 3.3125
+        },
+        {
+          "frame_index": 82,
+          "seconds": 5.125
+        },
+        {
+          "frame_index": 110,
+          "seconds": 6.875
+        },
+        {
+          "frame_index": 139,
+          "seconds": 8.6875
+        },
+        {
+          "frame_index": 168,
+          "seconds": 10.5
+        }
+      ],
+      "measurement_limits": "Generated cycles and estimated visibility/contact coordinates are not count/technique/foot-contact truth; whole-frame review still required.",
+      "assistant_visual_observation": "Bodyweight lowering/rising with hands/arms in front; frontal view. Shoes approach lower boundary but remain visible in selected frames; later selected frames show standing/rest.",
+      "candidate_recommendation": "Potential frontal positive review with five generated cycles; verify intended range and entire shoe/floor support, not dataset title alone.",
+      "visual_evidence_scope": "Six evenly spaced source frames inspected by assistant; full video decoded for integrity, not qualified full-motion technique review.",
+      "qualified_acceptance_status": "unresolved; generated narration and assistant observations do not qualify",
+      "proposed_motion_context": {
+        "exercise": "squat-like_bodyweight_demonstration_observed",
+        "loading": "no_external_load_visible_in_sampled_frames",
+        "range_mode": "unresolved_until_qualified_whole_clip_acceptance",
+        "view": "frontal_or_near_frontal",
+        "context_is_assistant_observation_not_expert_acceptance": true
+      }
+    },
+    {
+      "id": "w17",
+      "video": "/Users/josemosciaro/meta_pt/benchmarks/private/offline/dc030/w17.mp4",
+      "video_sha256": "d1fd01b19b99c1933d0a2d2c6aeda25d607a601443ac0f723ac2ce505b930b4b",
+      "duration_seconds": 12.0,
+      "frames": 192,
+      "fps": 16.0,
+      "source_recording": "mmfit-w17",
+      "source_url": "https://zenodo.org/api/records/7672767/files/w17_rgb.mp4/content",
+      "source_window_seconds": [
+        76.0,
+        88.0
+      ],
+      "source_receipt_sha256": "b76cfb2454989db2b9ff0770f52e09a88eedcc43e2d9de324171997cfcc2fab2",
+      "rights": "MM-Fit RGB v2 CC BY4.0 retained original metadata/attribution; local analysis permitted",
+      "source_label_evidence": "Earlier cycle selected source interval using dataset squat activity annotations; not technique quality",
+      "person_group": "unresolved; workout ID is a recording ID, not a participant ID",
+      "known_person_relation": "No authoritative candidate-to-bank or candidate-to-candidate person mapping recovered",
+      "expert_or_user_technique_acceptance": "not_found_in_accessible_review_records",
+      "prior_use": "inspected_development_after_DC030",
+      "fresh_evaluation_eligible": false,
+      "positive_bank_admission": false,
+      "valid_four_angle_frames": 192,
+      "feature_frames": 192,
+      "generated_complete_eligible_cycles": 5,
+      "rejected_complete_cycles": [],
+      "estimated_foot_point_out_of_frame_fraction": 0.0,
+      "frames_with_any_estimated_foot_point_outside": 0,
+      "minimum_estimated_foot_visibility": 0.7611428499221802,
+      "median_generated_cycle_duration_seconds": 1.4375,
+      "feature_sha256": "e87bd4e69e3c4d97a83811e369d5c4be636f59f0a6380e537043afa6b613fa75",
+      "cache_sha256": "6c1c9dfec446810daa20444d80fb36b834e976b881cc80e2d872ba7d37774112",
+      "metadata_sha256": "91aaeef4c4339a3eb51cda0ff43a8574ff31593d1620994dc19565c5866e6a59",
+      "replay_sha256": "1da29fd6b679ad93a0946b3e4ce7754f7fa69d74eb4fdaaee276e5c3393c31ee",
+      "evidence_sheet": "/Users/josemosciaro/meta_pt/benchmarks/offline-results/DC-034/w17-evidence.png",
+      "evidence_sheet_sha256": "575fddaa620680144db981af16e46791b032b2a1156afadfd821c00c9d3efb0d",
+      "evidence_frames": [
+        {
+          "frame_index": 24,
+          "seconds": 1.5
+        },
+        {
+          "frame_index": 53,
+          "seconds": 3.3125
+        },
+        {
+          "frame_index": 82,
+          "seconds": 5.125
+        },
+        {
+          "frame_index": 110,
+          "seconds": 6.875
+        },
+        {
+          "frame_index": 139,
+          "seconds": 8.6875
+        },
+        {
+          "frame_index": 168,
+          "seconds": 10.5
+        }
+      ],
+      "measurement_limits": "Generated cycles and estimated visibility/contact coordinates are not count/technique/foot-contact truth; whole-frame review still required.",
+      "assistant_visual_observation": "Unloaded lowering/rising, frontal view; visible torso/shoes/floor in selected frames. Sampled lowering appears shallower than w13; these sparse frames do not establish intended depth or full range.",
+      "candidate_recommendation": "Keep variation/range unresolved; not automatic continuous full-range bank admission and not labelled wrong.",
+      "visual_evidence_scope": "Six evenly spaced source frames inspected by assistant; full video decoded for integrity, not qualified full-motion technique review.",
+      "qualified_acceptance_status": "unresolved; generated narration and assistant observations do not qualify",
+      "proposed_motion_context": {
+        "exercise": "squat-like_bodyweight_demonstration_observed",
+        "loading": "no_external_load_visible_in_sampled_frames",
+        "range_mode": "unresolved_until_qualified_whole_clip_acceptance",
+        "view": "frontal_or_near_frontal",
+        "context_is_assistant_observation_not_expert_acceptance": true
+      }
+    },
+    {
+      "id": "w19",
+      "video": "/Users/josemosciaro/meta_pt/benchmarks/private/offline/dc030/w19.mp4",
+      "video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+      "duration_seconds": 12.0,
+      "frames": 192,
+      "fps": 16.0,
+      "source_recording": "mmfit-w19",
+      "source_url": "https://zenodo.org/api/records/7672767/files/w19_rgb.mp4/content",
+      "source_window_seconds": [
+        33.0,
+        45.0
+      ],
+      "source_receipt_sha256": "b76cfb2454989db2b9ff0770f52e09a88eedcc43e2d9de324171997cfcc2fab2",
+      "rights": "MM-Fit RGB v2 CC BY4.0 retained original metadata/attribution; local analysis permitted",
+      "source_label_evidence": "Earlier cycle selected source interval using dataset squat activity annotations; not technique quality",
+      "person_group": "unresolved; workout ID is a recording ID, not a participant ID",
+      "known_person_relation": "No authoritative candidate-to-bank or candidate-to-candidate person mapping recovered",
+      "expert_or_user_technique_acceptance": "not_found_in_accessible_review_records",
+      "prior_use": "inspected_development_after_DC030",
+      "fresh_evaluation_eligible": false,
+      "positive_bank_admission": false,
+      "valid_four_angle_frames": 192,
+      "feature_frames": 192,
+      "generated_complete_eligible_cycles": 6,
+      "rejected_complete_cycles": [],
+      "estimated_foot_point_out_of_frame_fraction": 0.0,
+      "frames_with_any_estimated_foot_point_outside": 0,
+      "minimum_estimated_foot_visibility": 0.8041781783103943,
+      "median_generated_cycle_duration_seconds": 1.5625,
+      "feature_sha256": "d65823298cee17c8f3745d85d1209c46825690b298f1f75001a9e27b4f5451a8",
+      "cache_sha256": "6b4a5fa2fa2d0fa1d0e0b03f741faef7eed293a71eaa9405b20c442be6bc6887",
+      "metadata_sha256": "428a846f25a7ad452907c0300262cfd7de8af5aac50a0297bd0d76e3be590dc2",
+      "replay_sha256": "06df1fbbfe86e1c264a05eaea72b2885701545586bd70930663d171f1ce81950",
+      "evidence_sheet": "/Users/josemosciaro/meta_pt/benchmarks/offline-results/DC-034/w19-evidence.png",
+      "evidence_sheet_sha256": "0c89f44ccb61a2764e248ada9b9b59c5bc85cacef4a585a706f05062664b4a00",
+      "evidence_frames": [
+        {
+          "frame_index": 24,
+          "seconds": 1.5
+        },
+        {
+          "frame_index": 53,
+          "seconds": 3.3125
+        },
+        {
+          "frame_index": 82,
+          "seconds": 5.125
+        },
+        {
+          "frame_index": 110,
+          "seconds": 6.875
+        },
+        {
+          "frame_index": 139,
+          "seconds": 8.6875
+        },
+        {
+          "frame_index": 168,
+          "seconds": 10.5
+        }
+      ],
+      "measurement_limits": "Generated cycles and estimated visibility/contact coordinates are not count/technique/foot-contact truth; whole-frame review still required.",
+      "assistant_visual_observation": "Unloaded squat-like lowering/rising with arms forward, oblique view; whole body/shoes/floor visible in sampled frames.",
+      "candidate_recommendation": "Potential oblique-view positive review with six generated cycles; no contact/heel or technique acceptance inferred.",
+      "visual_evidence_scope": "Six evenly spaced source frames inspected by assistant; full video decoded for integrity, not qualified full-motion technique review.",
+      "qualified_acceptance_status": "unresolved; generated narration and assistant observations do not qualify",
+      "proposed_motion_context": {
+        "exercise": "squat-like_bodyweight_demonstration_observed",
+        "loading": "no_external_load_visible_in_sampled_frames",
+        "range_mode": "unresolved_until_qualified_whole_clip_acceptance",
+        "view": "oblique",
+        "context_is_assistant_observation_not_expert_acceptance": true
+      }
+    }
+  ],
+  "candidate_count": 6,
+  "source_seconds": 60.0,
+  "qualified_accepted_candidates": 0,
+  "fresh_evaluation_candidates": 0,
+  "model_comparison_performed": false,
+  "reason": "No prior qualified technique acceptance; all six inspected development and incomplete person mapping. No eligible prospective split.",
+  "audit_script": "scripts/audit_positive_candidates.py",
+  "audit_script_sha256": "b533b6a5d5eb22918ac3f5ad8cdece3d645f32ad977df02412f645aa7adca9b1",
+  "visual_observations_are_manual_separate_from_reproducible_integrity_audit": true,
+  "reproduced_integrity_and_image_hashes_match": true
+}

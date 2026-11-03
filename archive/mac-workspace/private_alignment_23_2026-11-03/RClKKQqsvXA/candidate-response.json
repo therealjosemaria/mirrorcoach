@@ -1,0 +1,112 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "RClKKQqsvXA",
+      "source_family": "UCndvbnArPZw7jHRmE9qBcFg",
+      "split": "development",
+      "rights_status": "license_unknown_user_authorized_private_project_preparation_not_cleared",
+      "declared_context": "How to Perform the Bodyweight Squat - Exercise Tutorial;source assertions conditional;visualstateunknown;privatepreparationnotmodeladmission",
+      "segments": [
+        {
+          "id": "RClKKQqsvXA-p9-11",
+          "start": 38.2,
+          "end": 50.92,
+          "text": "As you can see we're just doing an apartment here and what you want to first do is kind of get a slightly wider than hip stance here. You can go more narrow, if you just go to hip what happens is when you come back if",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "RClKKQqsvXA-p24-27",
+          "start": 88.4,
+          "end": 101.9,
+          "text": "And when you bring it down, your body down, you're going to kind of sit down just like so. You can put your hands in front of you so that way you balance. You're going to sit right between your legs here. So you keep your hips back just a bit so you're going to keep some tension in the hands.",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "RClKKQqsvXA-p33-36",
+          "start": 116.76,
+          "end": 129.48,
+          "text": "You're going to bend forward, your back is going to bend, and you're going to lose balance. So get a little bit wider stance, and really if you want to get comfortable in the squat position, get in that squat position and kind of sit down and really just get used to that",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "transcript-led-ranges-v1",
+    "prompt_sha256": "f251186906685a9c59792bd29de419c6edc861974e8df64c9ad3da143fa52582",
+    "max_output_tokens": 1400
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "RClKKQqsvXA-p9-11",
+        "support": "get a slightly wider than hip stance here",
+        "instruction_paraphrase": "Adopt a stance slightly wider than hip-width.",
+        "exercise": "Bodyweight Squat",
+        "variant": "Standard",
+        "phase": "Setup",
+        "applicability": "Initial positioning for squat depth",
+        "uncertainty": "ASR unverified; 'apartment' likely transcription error for 'apron' or similar, but stance cue is clear.",
+        "relevance_score": 3,
+        "relevance_reason": "Explicit setup instruction for stance width.",
+        "candidate_segment_ids": [
+          "RClKKQqsvXA-p9-11"
+        ],
+        "start": 38.2,
+        "end": 50.92,
+        "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+      },
+      {
+        "segment_id": "RClKKQqsvXA-p24-27",
+        "support": "put your hands in front of you so that way you balance",
+        "instruction_paraphrase": "Extend hands forward to assist with balance during the descent.",
+        "exercise": "Bodyweight Squat",
+        "variant": "Standard",
+        "phase": "Execution",
+        "applicability": "Balance assistance during squat movement",
+        "uncertainty": "ASR unverified; 'sit down' implies depth, but hand position is the explicit cue.",
+        "relevance_score": 2,
+        "relevance_reason": "Explicit balance cue using hands, common in beginner tutorials.",
+        "candidate_segment_ids": [
+          "RClKKQqsvXA-p24-27"
+        ],
+        "start": 88.4,
+        "end": 101.9,
+        "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+      },
+      {
+        "segment_id": "RClKKQqsvXA-p33-36",
+        "support": "get a little bit wider stance, and really if you want to get comfortable in the squat position",
+        "instruction_paraphrase": "Widen stance to improve comfort and stability in the squat position.",
+        "exercise": "Bodyweight Squat",
+        "variant": "Standard",
+        "phase": "Setup",
+        "applicability": "Adjustment for comfort and balance",
+        "uncertainty": "ASR unverified; context implies correcting balance issues mentioned prior.",
+        "relevance_score": 2,
+        "relevance_reason": "Explicit adjustment cue for stance width to aid comfort.",
+        "candidate_segment_ids": [
+          "RClKKQqsvXA-p33-36"
+        ],
+        "start": 116.76,
+        "end": 129.48,
+        "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+      }
+    ],
+    "abstentions": []
+  },
+  "response_model": "Qwen/Qwen3.8-27B-FP8",
+  "response_id": "chatcmpl-8dc1f9ac4cb3588d",
+  "usage": {
+    "prompt_tokens": 721,
+    "total_tokens": 1309,
+    "completion_tokens": 588,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_seconds": 6.37811908358708,
+  "cache_hit": false,
+  "validation": "schema, exact support, timestamps and coverage only; semantic appropriateness not independently verified"
+}

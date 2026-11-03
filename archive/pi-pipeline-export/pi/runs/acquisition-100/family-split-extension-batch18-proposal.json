@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-02T13:39:29.310580+00:00",
+  "authoritative_parent": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v2.json",
+  "authoritative_parent_sha256": "32f60c1ecbde3c66cbfceb1ff0f313aa5065d8d6d64278c10f9df533c265f6c3",
+  "frozen_parent_modified": false,
+  "status": "separate reservation/proposal; integration worker to accept as versioned split extension before training prep",
+  "new_source_count": 8,
+  "entries": [
+    {
+      "source_id": "IaInMN_WZDM",
+      "source_family_id": "UCjdxelARHGq3-3dN_neMOAQ",
+      "publisher": "AskDoctorJo",
+      "source_sha256": "392115b71f7652d5069821a6964afa21f931182cc922db6ced39ca6ccd57fa06",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/IaInMN_WZDM-registered.mp4",
+      "intended_role": "final_test",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCjdxelARHGq3-3dN_neMOAQ",
+        "AskDoctorJo"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true,
+      "seal": "No ASR, teacher selection, training extraction, or student inference for tuning."
+    },
+    {
+      "source_id": "iIIqHDGH0B8",
+      "source_family_id": "UCpXCrn_wGaA1XC0o91bmaHA",
+      "publisher": "Shapeshift Wellness",
+      "source_sha256": "db77bc543d0a4f0b6ff34d2072b10873437104cda5db0289c1f70ac9a522b8a3",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/iIIqHDGH0B8-registered.mp4",
+      "intended_role": "training_pool",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCpXCrn_wGaA1XC0o91bmaHA",
+        "Shapeshift Wellness"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true
+    },
+    {
+      "source_id": "oN0mB5oLXHY",
+      "source_family_id": "UCmVPDTBuR2S35eg6gOgDKxw",
+      "publisher": "Mathew Hawkes",
+      "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/oN0mB5oLXHY-registered.mp4",
+      "intended_role": "training_pool",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCmVPDTBuR2S35eg6gOgDKxw",
+        "Mathew Hawkes"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true
+    },
+    {
+      "source_id": "90zm6D6FHH0",
+      "source_family_id": "UCYl9AzsVwS_4Swt4VZ1dhuQ",
+      "publisher": "Barts Health NHS Trust",
+      "source_sha256": "5e554934cf73b585993869a10558c4dbc4c75648e510780e3255af7bfce9214a",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/90zm6D6FHH0-registered.mp4",
+      "intended_role": "final_test",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCYl9AzsVwS_4Swt4VZ1dhuQ",
+        "Barts Health NHS Trust"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true,
+      "seal": "No ASR, teacher selection, training extraction, or student inference for tuning."
+    },
+    {
+      "source_id": "6NrRS08ZpIk",
+      "source_family_id": "UCiFio83cHZZPbHp8_ZHGCdw",
+      "publisher": "CHI Health",
+      "source_sha256": "40dfbc60ceadc4232c295769355f01cd136ea0eef5f55280fac4432e85881859",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/6NrRS08ZpIk-registered.mp4",
+      "intended_role": "training_pool",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCiFio83cHZZPbHp8_ZHGCdw",
+        "CHI Health"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true
+    },
+    {
+      "source_id": "GvrvBJYaOSM",
+      "source_family_id": "UCETjVynIKVaS0SHfbYK8t9g",
+      "publisher": "Nuffield Health",
+      "source_sha256": "c31083c8e5e757a297d9a647d6311b627198636bdef92e67cdced2fe4f528fa5",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/GvrvBJYaOSM-registered.mp4",
+      "intended_role": "validation",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UCETjVynIKVaS0SHfbYK8t9g",
+        "Nuffield Health"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true
+    },
+    {
+      "source_id": "K6rQt3EgYa0",
+      "source_family_id": "UC7FZruxRdH9Y-3jMfgUDsLw",
+      "publisher": "BlenderBottle",
+      "source_sha256": "b0bd9a598804f6f58869e1c23181ef0d16ce5ca8735c0089e20d1d77420a4055",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/K6rQt3EgYa0-registered.mp4",
+      "intended_role": "final_test",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UC7FZruxRdH9Y-3jMfgUDsLw",
+        "BlenderBottle"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true,
+      "seal": "No ASR, teacher selection, training extraction, or student inference for tuning."
+    },
+    {
+      "source_id": "WTaypN04omQ",
+      "source_family_id": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+      "publisher": "Athletic Expression",
+      "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "video_path_pi": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/WTaypN04omQ-registered.mp4",
+      "intended_role": "training_pool",
+      "status": "reserved_new_family_pending_integration_versioned_extension",
+      "project_exposure": "acquisition previews and saved-media decode/context/content-dedup QA only; no ASR, university teacher or student model run",
+      "known_related_component_labels": [
+        "UC3UHwZ02ro0nOyt5WUPcgYQ",
+        "Athletic Expression"
+      ],
+      "component_limits": "Known publisher/explicit-person labels only. No known cross-component relation found; not verified person-disjoint. Merge transitive related-person/repost/near-duplicate components before split acceptance; collect more groups if percentages conflict.",
+      "source_scope": "qualifies source with useful ordinary passages, not whole-video training",
+      "no_training_preparation_until_authority_updated": true
+    }
+  ],
+  "combined_source_count_if_integrated": 69,
+  "combined_training_pool_if_integrated": 47,
+  "combined_diagnostic_sources": 6,
+  "combined_validation_if_integrated": 6,
+  "combined_sealed_final_test_if_integrated": 10,
+  "planning_validation_total_including_diagnostics": 12,
+  "remaining_deficits_if_integrated": {
+    "training": 23,
+    "validation_including_monitoring": 3,
+    "sealed_final_test": 5,
+    "total": 31
+  },
+  "base_model_pretraining_exposure": "unknown; public footage not guaranteed absent",
+  "family_grouping": "Transitive known person/publisher/repost/near-duplicate components take precedence over exact percentages; frozen unrelated sources unchanged."
+}

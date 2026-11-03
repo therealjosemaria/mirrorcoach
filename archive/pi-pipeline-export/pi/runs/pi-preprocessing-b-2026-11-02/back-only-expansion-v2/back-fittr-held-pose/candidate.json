@@ -1,0 +1,200 @@
+{
+  "unit_id": "back-fittr-held-pose",
+  "source_id": "Ul2idJKmpAc",
+  "family": "UCANHPTFjTMoL45WjQ2qaokg",
+  "publisher": "FITTR",
+  "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "trunk_back"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Maintain a neutral spine."
+  },
+  "supports": [
+    {
+      "segment_id": 4,
+      "source_context_segment_ids": [
+        "4"
+      ],
+      "source_quote": "keeping a neutral spine",
+      "English_support": "keeping a neutral spine",
+      "raw_teacher_cue": "Maintain a neutral spine.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    32.0,
+    35.0
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/Ul2idJKmpAc.response.json",
+  "raw_teacher_sha256": "5d150d249f9a718956168ab5c0ce4706b04fb9cee5ff2433172a2eecb6ae7617",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/Ul2idJKmpAc/raw-asr.json",
+  "raw_transcript_sha256": "70e7c5d479a757930e3f3d9fe0087fd0edac55bdfbcb4ab474f220125481e75e",
+  "original_instruction_windows": [
+    {
+      "id": 4,
+      "start": 20.0,
+      "end": 24.0,
+      "text": " Raise your arms in front of your chest, keeping a neutral spine."
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Back-only visible window selected independently of narration timing; original spoken instruction retained separately; excludes loads, cuts or answer captions where appropriate",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-held-pose/frames/frame-01.jpg",
+        "sha256": "6a484981ad34013066279c4c23424db20c0a2c033006df009680544a10fd540d",
+        "section_pts_seconds": 1.5,
+        "source_pts_seconds": 32.0
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-held-pose/frames/frame-02.jpg",
+        "sha256": "fc548b737af9dd95d957a3cfb9e9077d14d4bc3304e43d31af911fc2e659a98f",
+        "section_pts_seconds": 1.917,
+        "source_pts_seconds": 32.417
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-held-pose/frames/frame-03.jpg",
+        "sha256": "0e227ce3fd9395eb87c99d016582f9d48bae7a40ba62a308e7893fc43b2a796c",
+        "section_pts_seconds": 2.333,
+        "source_pts_seconds": 32.833
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-held-pose/frames/frame-04.jpg",
+        "sha256": "f5dfdd30ffe72109245a947a416c63595073887a804f74f4bd32f9cfa5b67a17",
+        "section_pts_seconds": 2.75,
+        "source_pts_seconds": 33.25
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-held-pose/frames/frame-05.jpg",
+        "sha256": "f791d3fbe3e6e434f3c237fe83f8018c6a0f5a1a4d0f4ec0140eaf45a932c7b7",
+        "section_pts_seconds": 3.208,
+        "source_pts_seconds": 33.708
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-held-pose/frames/frame-06.jpg",
+        "sha256": "4cac0211e08babaee97cd716dcdba518c417584faae0c40c1c1bfbe33e8b6d8f",
+        "section_pts_seconds": 3.625,
+        "source_pts_seconds": 34.125
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-held-pose/frames/frame-07.jpg",
+        "sha256": "9402950feb52e84e9875079ecda9d8ad6f489af3152cbef32a19d4fc2f4db298",
+        "section_pts_seconds": 4.042,
+        "source_pts_seconds": 34.542
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-fittr-held-pose/frames/frame-08.jpg",
+        "sha256": "baddd1f1b568682405254c9d8a4c9d46dd430302edc69351a7269d6a605354ec",
+        "section_pts_seconds": 4.458,
+        "source_pts_seconds": 34.958
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+      "start_us": 30500000,
+      "end_us": 36500000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop": {
+        "x": 0,
+        "y": 0,
+        "width": 854,
+        "height": 400
+      }
+    },
+    "source_id": "Ul2idJKmpAc",
+    "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+    "source_url": "https://www.youtube.com/watch?v=Ul2idJKmpAc",
+    "source_family": "UCANHPTFjTMoL45WjQ2qaokg",
+    "source_start": 30.5,
+    "source_end": 36.5,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/Ul2idJKmpAc/cache/89a308957726404476c363d4919274ebf887b28a2b6fd57486e7065830643b7b.mkv",
+    "section_sha256": "6dd2d6260dab7a322476503b24861d2e6683563f37656bf29a5c03117e0acc9e",
+    "bytes": 1166039,
+    "duration_seconds": 6.000081632653061,
+    "container_duration_seconds": 6.0,
+    "decoded_audio_end_seconds": 6.000081632653061,
+    "decoded_video_end_seconds": 5.999666999999997,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 144,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 30.5,
+      "max_frame_mapping_error_seconds": 0.0003330000000048017,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 30.5,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.695888434536755,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": {
+      "x": 0,
+      "y": 0,
+      "width": 854,
+      "height": 400
+    },
+    "cache_hit": false,
+    "selection_ids": [
+      "back-fittr-held-pose"
+    ],
+    "transcript_links": [
+      {
+        "id": 7,
+        "source_start": 29.0,
+        "source_end": 34.0,
+        "included_source_start": 30.5,
+        "included_source_end": 34.0,
+        "text": " Inhale on the way down, continue going down until your thighs are parallel to the floor.",
+        "section_audio_start": 0,
+        "section_audio_end": 3.5,
+        "section_video_start": 0,
+        "section_video_end": 3.5,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 8,
+        "source_start": 34.0,
+        "source_end": 39.0,
+        "included_source_start": 34.0,
+        "included_source_end": 36.5,
+        "text": " Hold the position for a second, then exhale and push back to the starting position.",
+        "section_audio_start": 3.5,
+        "section_audio_end": 6.0,
+        "section_video_start": 3.5,
+        "section_video_end": 6.0,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "back-fittr-held-pose",
+      "start": 32.0,
+      "end": 35.0,
+      "text": "Raise your arms in front of your chest, keeping a neutral spine.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

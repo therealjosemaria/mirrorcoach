@@ -1,0 +1,86 @@
+{
+  "source_id": "rMvwVtlqjTE",
+  "audio_sha256": "b2e6613365d2f4347515390f5256ce163470ee7530b94ca5d36cf18a20b86dae",
+  "raw_asr": {
+    "text": " you you you",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 26.5,
+        "end": 27.9,
+        "text": " you",
+        "tokens": [
+          50363,
+          345,
+          50466
+        ],
+        "temperature": 0,
+        "avg_logprob": -0.46174752712249756,
+        "compression_ratio": 0.2727272727272727,
+        "no_speech_prob": 0.9490897059440613,
+        "words": [
+          {
+            "word": " you",
+            "start": 26.5,
+            "end": 27.9,
+            "probability": 0.494873046875
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 3000,
+        "start": 56.5,
+        "end": 57.9,
+        "text": " you",
+        "tokens": [
+          50363,
+          345,
+          50466
+        ],
+        "temperature": 0,
+        "avg_logprob": -0.46174752712249756,
+        "compression_ratio": 0.2727272727272727,
+        "no_speech_prob": 0.9490897059440613,
+        "words": [
+          {
+            "word": " you",
+            "start": 56.5,
+            "end": 57.9,
+            "probability": 0.494873046875
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "seek": 6000,
+        "start": 60.0,
+        "end": 60.08,
+        "text": " you",
+        "tokens": [
+          50363,
+          345,
+          50466
+        ],
+        "temperature": 0,
+        "avg_logprob": -0.899959921836853,
+        "compression_ratio": 0.2727272727272727,
+        "no_speech_prob": 0.8231099843978882,
+        "words": [
+          {
+            "word": " you",
+            "start": 60.0,
+            "end": 60.08,
+            "probability": 0.043701171875
+          }
+        ]
+      }
+    ],
+    "language": "en"
+  },
+  "seconds": 1.0037900833413005,
+  "expected_language": "en_fromsourcecontext_notindependentlydetected",
+  "language_caveat": "English-only model,source context expects English;not independent language detection. Hindi-caption source excluded. Reject non-English/no-speech hallucinations during alignment.",
+  "review_status": "machine ASR not subjectively listened;not automatic training admission;preserve raw uncertainty"
+}

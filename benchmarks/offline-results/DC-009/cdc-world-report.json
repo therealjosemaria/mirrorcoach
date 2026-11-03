@@ -1,0 +1,124 @@
+{
+  "title": "CDC Half Squat - 17 seconds, two complete repetitions plus a partial",
+  "contract": {
+    "video_sha256": "b1e1d67ec240af91d1fc25a4e63d4850bdc1ce5fb626fb4adca2a126f73944ba",
+    "mediapipe": "0.10.21",
+    "configuration": {
+      "model_complexity": 1,
+      "smooth_landmarks": true,
+      "min_detection_confidence": 0.5,
+      "min_tracking_confidence": 0.5
+    },
+    "model_assets": {
+      "modules/pose_landmark/pose_landmark_full.tflite": {
+        "sha256": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+        "bytes": 6440512
+      },
+      "modules/pose_detection/pose_detection.tflite": {
+        "sha256": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c",
+        "bytes": 2959046
+      }
+    }
+  },
+  "frames": 272,
+  "cache_reused": false,
+  "extraction_or_load_wall_seconds": 4.756974041927606,
+  "process_seconds_this_run": 4.548439165810123,
+  "first_extraction_process_seconds": 4.548439165810123,
+  "features": {
+    "left_knee": {
+      "usable_frames": 272,
+      "minimum_degrees": 66.27957191143007,
+      "maximum_degrees": 158.96046822730884
+    },
+    "right_knee": {
+      "usable_frames": 272,
+      "minimum_degrees": 68.5217548446281,
+      "maximum_degrees": 172.1717849339979
+    },
+    "left_hip": {
+      "usable_frames": 272,
+      "minimum_degrees": 70.33296067604388,
+      "maximum_degrees": 162.34193669374034
+    },
+    "right_hip": {
+      "usable_frames": 272,
+      "minimum_degrees": 70.54782705095293,
+      "maximum_degrees": 159.42662886034987
+    }
+  },
+  "phase_proposals": {
+    "status": "algorithm_proposals_not_reviewed_boundaries",
+    "side": "right",
+    "configuration": {
+      "ema_alpha": 0.25,
+      "velocity_degrees_per_second": 5.0,
+      "confirm_frames": 3,
+      "standing_angle_for_phase_only": 150
+    },
+    "segments": [
+      {
+        "phase": "descent",
+        "start": 0.0625,
+        "end": 3.3125,
+        "confirmed_at": 0.1875
+      },
+      {
+        "phase": "bottom_hold",
+        "start": 3.3125,
+        "end": 3.8125,
+        "confirmed_at": 3.4375
+      },
+      {
+        "phase": "ascent",
+        "start": 3.8125,
+        "end": 5.8125,
+        "confirmed_at": 3.9375
+      },
+      {
+        "phase": "standing",
+        "start": 5.8125,
+        "end": 7.25,
+        "confirmed_at": 5.9375
+      },
+      {
+        "phase": "descent",
+        "start": 7.25,
+        "end": 10.0625,
+        "confirmed_at": 7.375
+      },
+      {
+        "phase": "bottom_hold",
+        "start": 10.0625,
+        "end": 10.9375,
+        "confirmed_at": 10.1875
+      },
+      {
+        "phase": "ascent",
+        "start": 10.9375,
+        "end": 12.8125,
+        "confirmed_at": 11.0625
+      },
+      {
+        "phase": "standing",
+        "start": 12.8125,
+        "end": 14.125,
+        "confirmed_at": 12.9375
+      },
+      {
+        "phase": "descent",
+        "start": 14.125,
+        "end": 16.75,
+        "confirmed_at": 14.25
+      },
+      {
+        "phase": "bottom_hold",
+        "start": 16.75,
+        "end": 17.0,
+        "confirmed_at": 16.875
+      }
+    ],
+    "limits": "Native estimated 3D-angle velocity phases in playback time; model smoothing and EMA can bias boundaries. Not reviewed timing, anatomical thresholds or a universal tempo target."
+  },
+  "limits": "Monocular pretrained 3D estimates, not calibrated joint anatomy or validated coaching. Phase proposals reuse prior settings and are not reviewed tempo labels. Preserve clip-specific censored endpoints from review metadata. No count or correctness score."
+}

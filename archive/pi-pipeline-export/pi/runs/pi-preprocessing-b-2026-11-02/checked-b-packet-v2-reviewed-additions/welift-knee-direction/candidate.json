@@ -1,0 +1,184 @@
+{
+  "unit_id": "welift-knee-direction",
+  "source_id": "B1-PSPaVhFs",
+  "family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+  "publisher": "We Lift You",
+  "source_sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "knees"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Keep your knees from caving inward."
+  },
+  "supports": [
+    {
+      "segment_id": 8,
+      "source_context_segment_ids": [
+        "8"
+      ],
+      "source_quote": "Don't let your knees cave in throughout the movement",
+      "English_support": "Don't let your knees cave in throughout the movement",
+      "raw_teacher_cue": "Prevent knees from caving in throughout the movement.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    39.32,
+    46.52
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/B1-PSPaVhFs.response.json",
+  "raw_teacher_sha256": "b9151c0e8a5d06ec43bcb60b77f509112f6af72627e770a4e423de2946d31686",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/B1-PSPaVhFs/raw-asr.json",
+  "raw_transcript_sha256": "bb3375e5ac1c4307f120e80614de75bad173655f8cbdd1b54ab4055385c6e5e7",
+  "original_instruction_windows": [
+    {
+      "id": 8,
+      "start": 39.32,
+      "end": 46.52,
+      "text": " Don't let your knees cave in throughout the movement as it will risk some injuries."
+    }
+  ],
+  "visual_recut": false,
+  "visual_recut_reason": null,
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-knee-direction/frames/frame-01.jpg",
+        "sha256": "91f13d1e94cc0bcb31760caad509ca9edded51b6bf3f029e54ce467985d63948",
+        "section_pts_seconds": 1.5,
+        "source_pts_seconds": 39.333333
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-knee-direction/frames/frame-02.jpg",
+        "sha256": "eb985e3871ed0f3b531ffa1b25338e24efa09507996c7a4deaadb5a8f8b313db",
+        "section_pts_seconds": 2.533,
+        "source_pts_seconds": 40.366333000000004
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-knee-direction/frames/frame-03.jpg",
+        "sha256": "ead62a0cc0818892f9014e771dfd98377ccf73272bb40a0d15d597a90f885f50",
+        "section_pts_seconds": 3.533,
+        "source_pts_seconds": 41.366333000000004
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-knee-direction/frames/frame-04.jpg",
+        "sha256": "395a5e3b1390308b8cbb3adf051d59b4c33f7a83ffd709756273193161a56650",
+        "section_pts_seconds": 4.567,
+        "source_pts_seconds": 42.400333
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-knee-direction/frames/frame-05.jpg",
+        "sha256": "db75e1b72dc310b413862ea7f78a875c48b62d3478d7271f0ed18b55e12fbf3d",
+        "section_pts_seconds": 5.6,
+        "source_pts_seconds": 43.433333000000005
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-knee-direction/frames/frame-06.jpg",
+        "sha256": "42c12b889896e0bc2973f9beb3964bfae59961c7225c98af8c01b21036578068",
+        "section_pts_seconds": 6.633,
+        "source_pts_seconds": 44.466333000000006
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-knee-direction/frames/frame-07.jpg",
+        "sha256": "5540ecc0aa36f6533322bdf08365b8727df8805a7cc66826732ecb58cf0d4c8e",
+        "section_pts_seconds": 7.633,
+        "source_pts_seconds": 45.466333000000006
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/welift-knee-direction/frames/frame-08.jpg",
+        "sha256": "20b9630ac7affaab9b3f86c74027f7aec475f425baf95ffe3c3bc4a2ddfee526",
+        "section_pts_seconds": 8.667,
+        "source_pts_seconds": 46.500333000000005
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475",
+      "start_us": 37833333,
+      "end_us": 48033333,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "B1-PSPaVhFs",
+    "source_sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475",
+    "source_url": "https://www.youtube.com/watch?v=B1-PSPaVhFs",
+    "source_family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+    "source_start": 37.833333,
+    "source_end": 48.033333,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/B1-PSPaVhFs/cache/725366941b07f006f2ee29b13eac565626f24bba70ab80acd71632ddd5efa1de.mkv",
+    "section_sha256": "0c5de75c5b1982d4a15304ba30fbbd744cca42857d64cd40796f9752c4c50258",
+    "bytes": 1427600,
+    "duration_seconds": 10.2,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 306,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 37.833333,
+      "max_frame_mapping_error_seconds": 0.0003340000000022769,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 37.833333333333336,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.7539409026503563,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "cache_hit": true,
+    "selection_ids": [
+      "welift-knee-direction"
+    ],
+    "transcript_links": [
+      {
+        "id": 7,
+        "source_start": 33.6,
+        "source_end": 39.32,
+        "included_source_start": 37.833333,
+        "included_source_end": 39.32,
+        "text": " Keep pushing through your heels and don't go on your toes.",
+        "section_audio_start": 0,
+        "section_audio_end": 1.4866666666666646,
+        "section_video_start": 0,
+        "section_video_end": 1.486666999999997,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 8,
+        "source_start": 39.32,
+        "source_end": 46.52,
+        "included_source_start": 39.32,
+        "included_source_end": 46.52,
+        "text": " Don't let your knees cave in throughout the movement as it will risk some injuries.",
+        "section_audio_start": 1.4866666666666646,
+        "section_audio_end": 8.686666666666667,
+        "section_video_start": 1.486666999999997,
+        "section_video_end": 8.686667,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "welift-knee-direction",
+      "start": 39.32,
+      "end": 46.52,
+      "text": "Don't let your knees cave in throughout the movement as it will risk some injuries.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

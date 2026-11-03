@@ -1,0 +1,83 @@
+{
+  "status": "proposed;awaiting_numeric_report_delivery;no_weight_updates",
+  "parent_checkpoint": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152",
+  "parent_step": 152,
+  "additional_updates": 54,
+  "final_step": 206,
+  "new_rows": 5,
+  "replay_rows": 22,
+  "total_rows": 27,
+  "unique_source_videos": 12,
+  "source_families": 12,
+  "unique_ranges": 27,
+  "overlap_note": "Emily setup0-8.68 overlaps replay0-4 with distinct explicit setup versus movement-coaching intent;not independent footage.",
+  "new_topics": {
+    "stance_feet": 2,
+    "knees": 1,
+    "trunk_back": 3
+  },
+  "training_language": "English only;8 replay rows translated including2non-null cues;no bilingual duplication",
+  "batch_size": 1,
+  "gradient_accumulation": 1,
+  "epochs": 2,
+  "sampler": "Seeded full shuffle once per epoch;each row exactly2exposures,no replacement.",
+  "seed": 20261103,
+  "optimizer": {
+    "type": "Adam",
+    "state": "exact152restore",
+    "learning_rate": 2e-05,
+    "schedule": "constant",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "bias_correction": false,
+    "gradient_clipping": null
+  },
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "effective_scale": 2,
+    "dropout": 0,
+    "layers": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "parameters": 229376,
+    "frozen": "base+vision"
+  },
+  "loss": "Unweighted completion-only;no pressure-task training",
+  "input_sampling": "8exact Pi-reviewed frames per new unit with actual measured source/section PTS;8existing replay frames unchanged. No arbitrary first4seconds truncation.",
+  "dataset_sha256": "59c5a32790a9155d6c26e3a143909bdd2cb015ede43d3ce25cf20693df998ce4",
+  "replay_sha256": "5c3ba8cc31de7d6a51006f935f0501bc931c3f1806c3a9ae34fb3c56a379c26d",
+  "authority_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "budget_reason": "Two complete passes is a conservative small-data heuristic,not proven optimum.5new units get10updates,22preservationrows44updates;avoid oversampling5targets to prior152budget.",
+  "comparison": "SameEnglish development8,Schoolmonitoring10,newdev3 plus4secondary limitation windows;no sealed final assets.",
+  "baseline_English": {
+    "old_activity": "6/8",
+    "School_activity": "7/10",
+    "School_supported_cue_precision": "1/3emitted",
+    "School_opportunity_coverage": "1/2",
+    "School_unwanted_held_cues": "2/2"
+  },
+  "acceptance": {
+    "old_activity_min": 6,
+    "school_activity_min": 7,
+    "old_standing_nocue": "2/2preserved",
+    "school_usable_coverage_min": 2,
+    "school_usable_precision_min": 0.5,
+    "school_unwanted_held_cues_max": 1,
+    "unsupported_unilateral_or_clinical_claims_max": 0,
+    "assessment_and_fade_no_new_inappropriate_cue": true,
+    "English_output": true
+  },
+  "early_stop": "Check after each27update pass;stop for >=2net oldEnglishactivity loss,nonfinite,unsupported necessary-correction/pressure claim or sustained memorypressure;no arbitrary wall cap.",
+  "limitations": "B is a small content+language scope intervention,not pure causal pressure ablation,not100video model,notindependent finaltest. Training examples cannot establish generalization."
+}

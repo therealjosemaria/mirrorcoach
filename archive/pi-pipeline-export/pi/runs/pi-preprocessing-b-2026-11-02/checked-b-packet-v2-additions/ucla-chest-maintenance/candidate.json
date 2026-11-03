@@ -1,0 +1,189 @@
+{
+  "unit_id": "ucla-chest-maintenance",
+  "source_id": "zhGVm7IBPuY",
+  "family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+  "publisher": "UCLA",
+  "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "trunk_back"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Keep your chest tall."
+  },
+  "supports": [
+    {
+      "segment_id": 3,
+      "source_context_segment_ids": [
+        "2",
+        "3"
+      ],
+      "source_quote": "chest remains tall",
+      "English_support": "chest remains tall",
+      "raw_teacher_cue": "Keep chest tall",
+      "cross_segment_support_repaired_from_adjacent_original_text": true
+    }
+  ],
+  "visual_window_source_seconds": [
+    29.82,
+    45.14
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/zhGVm7IBPuY.response.json",
+  "raw_teacher_sha256": "f567f9356583539e2930cead7af391f7a56853ae06a712339542e0c88cdb2870",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/zhGVm7IBPuY/raw-asr.json",
+  "raw_transcript_sha256": "60cad400e3114d573b3e1d1a70d92d4f271e65157f00b2b5881a45f56b41a715",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-chest-maintenance/frames/frame-01.jpg",
+        "sha256": "eaabfdd29a48c3f6e03ab92e95e21b63b42962bac101f1ca4a5632a520e20cff",
+        "section_pts_seconds": 1.502,
+        "source_pts_seconds": 29.830299999999998
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-chest-maintenance/frames/frame-02.jpg",
+        "sha256": "c091f3d06353356ce9ba674f83dcc74c75fdecd2520e8545eee6833c419c5fb6",
+        "section_pts_seconds": 3.67,
+        "source_pts_seconds": 31.9983
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-chest-maintenance/frames/frame-03.jpg",
+        "sha256": "a28dc5dfc7e2a815a83c39cf8fe6458bfb45329f7b50481f73ca9a11568718b0",
+        "section_pts_seconds": 5.873,
+        "source_pts_seconds": 34.201299999999996
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-chest-maintenance/frames/frame-04.jpg",
+        "sha256": "4be2aa8affe1d1e102b39d818b79557b038c84fcd485b74bfcf009157fd0669b",
+        "section_pts_seconds": 8.041,
+        "source_pts_seconds": 36.369299999999996
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-chest-maintenance/frames/frame-05.jpg",
+        "sha256": "f9954adcac4ebd1a42474f773b4d947f49c3bd9e4d5670aed63679f8250103f5",
+        "section_pts_seconds": 10.244,
+        "source_pts_seconds": 38.5723
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-chest-maintenance/frames/frame-06.jpg",
+        "sha256": "4bf43f82080380f623d02bc53911adf5e0b8ce97c79f9cfbf8e52f2d9f36f4d4",
+        "section_pts_seconds": 12.412,
+        "source_pts_seconds": 40.7403
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-chest-maintenance/frames/frame-07.jpg",
+        "sha256": "9f74b929089c4319efa590ee7aa4b5d7019ae8202325c027e1e17580f1aeb8d4",
+        "section_pts_seconds": 14.615,
+        "source_pts_seconds": 42.9433
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/ucla-chest-maintenance/frames/frame-08.jpg",
+        "sha256": "d14c0fee6a8bfa0d2197423ad6c35496253c81ba278858aae6092b5fc346934d",
+        "section_pts_seconds": 16.783,
+        "source_pts_seconds": 45.1113
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "start_us": 28328300,
+      "end_us": 46646600,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "zhGVm7IBPuY",
+    "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+    "source_url": "https://www.youtube.com/watch?v=zhGVm7IBPuY",
+    "source_family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+    "source_start": 28.3283,
+    "source_end": 46.6466,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/zhGVm7IBPuY/cache/657127d77b2dc2081dbb726f29ca547b1f4843fbe57584c4e6af23854900ca9d.mkv",
+    "section_sha256": "fe5503f6399591c054aea7abf2a0f21eef9578c2264616f6d021734c33400c3e",
+    "bytes": 3692409,
+    "duration_seconds": 18.319,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 549,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 28.3283,
+      "max_frame_mapping_error_seconds": 0.0005000000000023874,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 28.32832199546485,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 4.629827748984098,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "cache_hit": false,
+    "selection_ids": [
+      "ucla-chest-maintenance"
+    ],
+    "transcript_links": [
+      {
+        "id": 1,
+        "source_start": 19.88,
+        "source_end": 29.82,
+        "included_source_start": 28.3283,
+        "included_source_end": 29.82,
+        "text": " back, sit down and back, pressing your hips backward and down, standing, open the",
+        "section_audio_start": 0,
+        "section_audio_end": 1.4916780045351494,
+        "section_video_start": 0,
+        "section_video_end": 1.4917000000000016,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 2,
+        "source_start": 29.82,
+        "source_end": 39.68,
+        "included_source_start": 29.82,
+        "included_source_end": 39.68,
+        "text": " hips and repeat. Make sure that the hips always go down and back and the chest",
+        "section_audio_start": 1.4916780045351494,
+        "section_audio_end": 11.351678004535149,
+        "section_video_start": 1.4917000000000016,
+        "section_video_end": 11.351700000000001,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 3,
+        "source_start": 39.68,
+        "source_end": 45.14,
+        "included_source_start": 39.68,
+        "included_source_end": 45.14,
+        "text": " remains tall. Continue for prescribed amount of reps.",
+        "section_audio_start": 11.351678004535149,
+        "section_audio_end": 16.81167800453515,
+        "section_video_start": 11.351700000000001,
+        "section_video_end": 16.811700000000002,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "ucla-chest-maintenance",
+      "start": 29.82,
+      "end": 45.14,
+      "text": "hips and repeat. Make sure that the hips always go down and back and the chest remains tall. Continue for prescribed amount of reps.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

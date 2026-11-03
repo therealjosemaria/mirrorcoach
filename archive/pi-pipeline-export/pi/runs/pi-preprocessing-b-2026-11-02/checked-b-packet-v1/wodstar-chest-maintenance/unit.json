@@ -1,0 +1,184 @@
+{
+  "unit_id": "wodstar-chest-maintenance",
+  "source_id": "3gqTBy0KlxM",
+  "family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+  "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+  "assigned_role": "training_pool",
+  "language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-01.jpg",
+        "sha256": "2622e761749254e2246b45106438e5e8e178a2acfaa5e7d1dd83daca02b7419f",
+        "section_pts_seconds": 1.502,
+        "source_pts_seconds": 21.0215
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-02.jpg",
+        "sha256": "fe2f3327320789162b8132093af0fc5859768f90d8cf057bf0cfc10e02ab0650",
+        "section_pts_seconds": 2.211,
+        "source_pts_seconds": 21.7305
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-03.jpg",
+        "sha256": "46070f7cddb4808b6db61e68c06ced064b21c8ac593019fa8b3c75ebb0d0290b",
+        "section_pts_seconds": 2.92,
+        "source_pts_seconds": 22.439500000000002
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-04.jpg",
+        "sha256": "3744c07394bb7f616f643cb9c6b35d2ebef5e2a70206cb61808c9ea337b3e036",
+        "section_pts_seconds": 3.629,
+        "source_pts_seconds": 23.148500000000002
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-05.jpg",
+        "sha256": "955bd6fc81665550671f148a8afb104b57d573a305c5e676d214798b25a85d8e",
+        "section_pts_seconds": 4.338,
+        "source_pts_seconds": 23.8575
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-06.jpg",
+        "sha256": "e5e7556148f17a34a6b6ef1cdb8a2de328d67e9926d9a56a58f40a898f8d7339",
+        "section_pts_seconds": 5.047,
+        "source_pts_seconds": 24.5665
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-07.jpg",
+        "sha256": "496dbd690c9b7ce52489f3546826a20f35a59e9fb27263edd7988bd174f5d655",
+        "section_pts_seconds": 5.756,
+        "source_pts_seconds": 25.2755
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-08.jpg",
+        "sha256": "4a5550ef2b631f195e1dc92ad9c8c7d026dc39f15c0b94c76d9ef3a86ce0e2a4",
+        "section_pts_seconds": 6.465,
+        "source_pts_seconds": 25.9845
+      }
+    ]
+  },
+  "target": {
+    "activity": "squat_transition",
+    "phase": "standing_descent_bottom_hold",
+    "cue": "Keep your chest lifted."
+  },
+  "cue_categories": [
+    "trunk_back"
+  ],
+  "speech_act": "affirmative_conditional_instruction_or_maintenance",
+  "support_load": "unsupported_unloaded_bodyweight",
+  "intended_person": "single woman in dark sports top and shorts",
+  "instruction_evidence": {
+    "segment_ids": [
+      6
+    ],
+    "original_quotes": [
+      "lifting the chest"
+    ],
+    "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts/3gqTBy0KlxM/raw-asr.json",
+    "raw_transcript_sha256": "24b52c24297f1fa3c1202d5b2e7e824ceec3145de6fedb8f09f25950715a7422",
+    "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/3gqTBy0KlxM.response.json",
+    "raw_teacher_sha256": "bda8b855c0ee90842b405c1e79fe5a90468c6e21e00b329d856ee4038f044cb4"
+  },
+  "visual_window_source_seconds": [
+    21,
+    26
+  ],
+  "visual_alignment_evidence": "All8selectedframes show standing then lowering then bottom hold. Maintenance cue, never continued lowering.",
+  "section": {
+    "identity": {
+      "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "start_us": 19519500,
+      "end_us": 27527500,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "3gqTBy0KlxM",
+    "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+    "source_url": "https://www.youtube.com/watch?v=3gqTBy0KlxM",
+    "source_family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+    "source_start": 19.5195,
+    "source_end": 27.5275,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/wodstar-chest-maintenance/cache/d2bef56e26446913b7f9acac7a8c01b9ec8d44900d5c5c6e909f92154373ed05.mkv",
+    "section_sha256": "b2c27b5f8dfe4ebfb949cf0b64f1b589d497f33df3d7d855bb886c2f16bc3a14",
+    "bytes": 1357004,
+    "duration_seconds": 8.008,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 192,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 19.5195,
+      "max_frame_mapping_error_seconds": 0.0005000000000023874,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 19.519501133786846,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.5770456083118916,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "cache_hit": false,
+    "selection_ids": [
+      "visual-window"
+    ],
+    "transcript_links": [
+      {
+        "id": 5,
+        "source_start": 19.0,
+        "source_end": 21.0,
+        "included_source_start": 19.5195,
+        "included_source_end": 21.0,
+        "text": "[Music]",
+        "section_audio_start": 0,
+        "section_audio_end": 1.4804988662131535,
+        "section_video_start": 0,
+        "section_video_end": 1.4804999999999993,
+        "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+        "words": []
+      },
+      {
+        "id": 6,
+        "source_start": 21.0,
+        "source_end": 26.0,
+        "included_source_start": 21.0,
+        "included_source_end": 26.0,
+        "text": "Keep the arch in the lower back by lifting the chest for a good lumbar curve.",
+        "section_audio_start": 1.4804988662131535,
+        "section_audio_end": 6.4804988662131535,
+        "section_video_start": 1.4804999999999993,
+        "section_video_end": 6.480499999999999,
+        "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+        "words": []
+      },
+      {
+        "id": 7,
+        "source_start": 26.0,
+        "source_end": 28.0,
+        "included_source_start": 26.0,
+        "included_source_end": 27.5275,
+        "text": "[Music]",
+        "section_audio_start": 6.4804988662131535,
+        "section_audio_end": 8.007998866213153,
+        "section_video_start": 6.480499999999999,
+        "section_video_end": 8.008,
+        "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+        "words": []
+      }
+    ]
+  },
+  "framing": "feet knees trunk visible; side/oblique view does not establish 3D or clinical correctness",
+  "pressure_targets": false,
+  "model_schema_mapping": "neutral preparation unit; integration owner must map to current compact model schema before fitting",
+  "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+  "selected_frame_visual_review": {
+    "all_8_actual_selected_frames_reviewed": true,
+    "review_contact_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/selected-frame-review.jpg",
+    "review_contact_sha256": "d5a9c3cd78c45dc2bfe2a85425167835593e8b3cc90c6654a1c278bf1357f5a4",
+    "review_scope": "actor, visibility, loading/support and coarse activity/phase; not clinical correctness or hidden pressure"
+  }
+}

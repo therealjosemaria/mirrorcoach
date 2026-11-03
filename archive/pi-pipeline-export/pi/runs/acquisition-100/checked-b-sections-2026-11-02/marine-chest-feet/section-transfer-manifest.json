@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "551837",
+  "source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+  "source_bytes": 1870340,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/551837.mp4",
+  "source_family": "USMC_FFI_2017_Holfinger",
+  "source_context": null,
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts/551837/raw-asr.json",
+    "sha256": "174bdace2ac75c4ab80cdd0b0d9ffca902f1c6c36527e64eab100d75e6569903"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/marine-chest-feet/teacher-packet.json",
+    "packet_sha256": "81787f7c64553923776d214036d3feae79e16d79fb11a5a5c9852437cba3bb4a",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/marine-chest-feet/validated-selection.json",
+    "selection_sha256": "fc49ae700534163ccb8bd9262733ec3cf0df28f160625ea053769676eb8d8e25",
+    "response_model": null,
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 1,
+  "context_padding_seconds": 1.5,
+  "merged_section_count": 1,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+        "start_us": 14001633,
+        "end_us": 23310933,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+      },
+      "source_id": "551837",
+      "source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "source_url": "https://www.dvidshub.net/video/551837/stationary-squat",
+      "source_family": "USMC_FFI_2017_Holfinger",
+      "source_start": 14.001633,
+      "source_end": 23.310933,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/marine-chest-feet/cache/ac72fac76ab1874989407421a706026bdd70d55545afc6e0d3697acb09f49932.mkv",
+      "section_sha256": "866f8971e784d7acf24f44aa0f28ff925d36ad24de31736a9cff70af84e170b4",
+      "bytes": 1088472,
+      "duration_seconds": 9.309,
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 279,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 14.001633,
+        "max_frame_mapping_error_seconds": 0.0005000000000023874,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 14.001645833333333,
+        "audio_boundary_uncertainty_seconds": 2.0833333333333333e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 1.1202137237414718,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "cache_hit": false,
+      "selection_ids": [
+        "visual-window"
+      ],
+      "transcript_links": [
+        {
+          "id": 1,
+          "source_start": 8.16,
+          "source_end": 14.52,
+          "included_source_start": 14.001633,
+          "included_source_end": 14.52,
+          "text": " Execution. The Marine will drop the hips down toward the deck while trying to externally rotate the feet.",
+          "section_audio_start": 0,
+          "section_audio_end": 0.5183541666666667,
+          "section_video_start": 0,
+          "section_video_end": 0.5183669999999996,
+          "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+          "words": [
+            {
+              "word": " the",
+              "start": 13.98,
+              "end": 14.24,
+              "probability": 0.99609375,
+              "section_audio_start": 0,
+              "section_audio_end": 0.2383541666666673
+            },
+            {
+              "word": " feet.",
+              "start": 14.24,
+              "end": 14.52,
+              "probability": 0.9990234375,
+              "section_audio_start": 0.2383541666666673,
+              "section_audio_end": 0.5183541666666667
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "source_start": 15.48,
+          "source_end": 21.8,
+          "included_source_start": 15.48,
+          "included_source_end": 21.8,
+          "text": " Referred to as tearing the newspaper as a descent. They will keep the chest up and the feet flat on the deck.",
+          "section_audio_start": 1.4783541666666675,
+          "section_audio_end": 7.798354166666668,
+          "section_video_start": 1.4783670000000004,
+          "section_video_end": 7.798367000000001,
+          "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+          "words": [
+            {
+              "word": " Referred",
+              "start": 15.48,
+              "end": 15.48,
+              "probability": 0.69091796875,
+              "section_audio_start": 1.4783541666666675,
+              "section_audio_end": 1.4783541666666675
+            },
+            {
+              "word": " to",
+              "start": 15.48,
+              "end": 15.8,
+              "probability": 0.99365234375,
+              "section_audio_start": 1.4783541666666675,
+              "section_audio_end": 1.7983541666666678
+            },
+            {
+              "word": " as",
+              "start": 15.8,
+              "end": 16.04,
+              "probability": 0.99658203125,
+              "section_audio_start": 1.7983541666666678,
+              "section_audio_end": 2.0383541666666662
+            },
+            {
+              "word": " tearing",
+              "start": 16.04,
+              "end": 16.38,
+              "probability": 0.74072265625,
+              "section_audio_start": 2.0383541666666662,
+              "section_audio_end": 2.378354166666666
+            },
+            {
+              "word": " the",
+              "start": 16.38,
+              "end": 16.58,
+              "probability": 0.98876953125,
+              "section_audio_start": 2.378354166666666,
+              "section_audio_end": 2.5783541666666654
+            },
+            {
+              "word": " newspaper",
+              "start": 16.58,
+              "end": 16.96,
+              "probability": 0.98779296875,
+              "section_audio_start": 2.5783541666666654,
+              "section_audio_end": 2.958354166666668
+            },
+            {
+              "word": " as",
+              "start": 16.96,
+              "end": 17.56,
+              "probability": 0.94921875,
+              "section_audio_start": 2.958354166666668,
+              "section_audio_end": 3.558354166666666
+            },
+            {
+              "word": " a",
+              "start": 17.56,
+              "end": 17.72,
+              "probability": 0.53173828125,
+              "section_audio_start": 3.558354166666666,
+              "section_audio_end": 3.718354166666666
+            },
+            {
+              "word": " descent.",
+              "start": 17.72,
+              "end": 18.08,
+              "probability": 0.62744140625,
+              "section_audio_start": 3.718354166666666,
+              "section_audio_end": 4.078354166666665
+            },
+            {
+              "word": " They",
+              "start": 18.96,
+              "end": 19.26,
+              "probability": 0.994140625,
+              "section_audio_start": 4.958354166666668,
+              "section_audio_end": 5.258354166666669
+            },
+            {
+              "word": " will",
+              "start": 19.26,
+              "end": 19.36,
+              "probability": 0.99658203125,
+              "section_audio_start": 5.258354166666669,
+              "section_audio_end": 5.3583541666666665
+            },
+            {
+              "word": " keep",
+              "start": 19.36,
+              "end": 19.54,
+              "probability": 0.99853515625,
+              "section_audio_start": 5.3583541666666665,
+              "section_audio_end": 5.538354166666666
+            },
+            {
+              "word": " the",
+              "start": 19.54,
+              "end": 19.7,
+              "probability": 0.9970703125,
+              "section_audio_start": 5.538354166666666,
+              "section_audio_end": 5.698354166666666
+            },
+            {
+              "word": " chest",
+              "start": 19.7,
+              "end": 19.94,
+              "probability": 0.99755859375,
+              "section_audio_start": 5.698354166666666,
+              "section_audio_end": 5.938354166666668
+            },
+            {
+              "word": " up",
+              "start": 19.94,
+              "end": 20.28,
+              "probability": 0.99658203125,
+              "section_audio_start": 5.938354166666668,
+              "section_audio_end": 6.278354166666668
+            },
+            {
+              "word": " and",
+              "start": 20.28,
+              "end": 20.58,
+              "probability": 0.9453125,
+              "section_audio_start": 6.278354166666668,
+              "section_audio_end": 6.578354166666665
+            },
+            {
+              "word": " the",
+              "start": 20.58,
+              "end": 20.72,
+              "probability": 0.95654296875,
+              "section_audio_start": 6.578354166666665,
+              "section_audio_end": 6.718354166666666
+            },
+            {
+              "word": " feet",
+              "start": 20.72,
+              "end": 20.94,
+              "probability": 0.9990234375,
+              "section_audio_start": 6.718354166666666,
+              "section_audio_end": 6.938354166666668
+            },
+            {
+              "word": " flat",
+              "start": 20.94,
+              "end": 21.18,
+              "probability": 0.9970703125,
+              "section_audio_start": 6.938354166666668,
+              "section_audio_end": 7.178354166666667
+            },
+            {
+              "word": " on",
+              "start": 21.18,
+              "end": 21.36,
+              "probability": 0.9970703125,
+              "section_audio_start": 7.178354166666667,
+              "section_audio_end": 7.3583541666666665
+            },
+            {
+              "word": " the",
+              "start": 21.36,
+              "end": 21.5,
+              "probability": 0.99853515625,
+              "section_audio_start": 7.3583541666666665,
+              "section_audio_end": 7.498354166666667
+            },
+            {
+              "word": " deck.",
+              "start": 21.5,
+              "end": 21.8,
+              "probability": 0.99853515625,
+              "section_audio_start": 7.498354166666667,
+              "section_audio_end": 7.798354166666668
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "source_start": 22.96,
+          "source_end": 26.14,
+          "included_source_start": 22.96,
+          "included_source_end": 23.310933,
+          "text": " Driving through the heels, the Marine will return to the starting position.",
+          "section_audio_start": 8.958354166666668,
+          "section_audio_end": 9.309,
+          "section_video_start": 8.958367,
+          "section_video_end": 9.309,
+          "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+          "words": [
+            {
+              "word": " Driving",
+              "start": 22.96,
+              "end": 23.04,
+              "probability": 0.9892578125,
+              "section_audio_start": 8.958354166666668,
+              "section_audio_end": 9.038354166666666
+            },
+            {
+              "word": " through",
+              "start": 23.04,
+              "end": 23.38,
+              "probability": 0.994140625,
+              "section_audio_start": 9.038354166666666,
+              "section_audio_end": 9.309
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "section_payload_bytes": 1088472,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/marine-chest-feet/cache/ac72fac76ab1874989407421a706026bdd70d55545afc6e0d3697acb09f49932.mkv",
+      "sha256": "866f8971e784d7acf24f44aa0f28ff925d36ad24de31736a9cff70af84e170b4",
+      "bytes": 1088472,
+      "source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "source_start": 14.001633,
+      "source_end": 23.310933
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "authoritative_family_split_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "assigned_role": "training_pool"
+  },
+  "transcript_link_count": 3,
+  "payload_reduction_bytes": 781868,
+  "payload_reduction_percent": 41.80352235422436
+}

@@ -1,0 +1,233 @@
+{
+  "unit_id": "canberra-knee-direction",
+  "source_id": "Lk7l09-m1LU",
+  "family": "UCx0iVVV9Oj20rI_rrjyc5Dw",
+  "publisher": "Canberra Physio & Pilates Postnatal",
+  "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "knees"
+  ],
+  "target": {
+    "activity": "squat",
+    "phase": "repeated_squat_cycles",
+    "cue": "Direct your knees outward toward your toes, without collapsing inward."
+  },
+  "supports": [
+    {
+      "segment_id": 6,
+      "source_context_segment_ids": [
+        "6"
+      ],
+      "source_quote": "Drive the knees out towards your toes, don't let them collapse in",
+      "English_support": "Drive the knees out towards your toes, don't let them collapse in.",
+      "raw_teacher_cue": "Drive knees out towards toes, preventing them from collapsing inward.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    37.24,
+    41.96
+  ],
+  "speech_act": "maintenance_instruction",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/Lk7l09-m1LU.response.json",
+  "raw_teacher_sha256": "24a83d8df47e600b65029d349cdbdd0196d851fd5dc107aa68bf3d4271bb6921",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/Lk7l09-m1LU/raw-asr.json",
+  "raw_transcript_sha256": "ec82b4e5a3d72d452d8a1e5188817fe5787053e9cc85d46c447be2b5fdf3c722",
+  "original_instruction_windows": [
+    {
+      "id": 6,
+      "start": 37.24,
+      "end": 41.96,
+      "text": " Drive the knees out towards your toes, don't let them collapse in."
+    }
+  ],
+  "visual_recut": false,
+  "visual_recut_reason": null,
+  "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-knee-direction/frames/frame-01.jpg",
+        "sha256": "5a5fa55a7e696cc09694280d13db89b988089e06544443eac3b022da9225dfd7",
+        "section_pts_seconds": 8.7,
+        "source_pts_seconds": 37.266667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-knee-direction/frames/frame-02.jpg",
+        "sha256": "129a219cfc5bd284ff0af72ceeaab9af4be166c8fd588682007f0e56ff0c138e",
+        "section_pts_seconds": 9.367,
+        "source_pts_seconds": 37.933667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-knee-direction/frames/frame-03.jpg",
+        "sha256": "cf1f5ee6cf9f5889fae3c4d2d22eec00005b250b2eb008f935f09a3855f24428",
+        "section_pts_seconds": 10.033,
+        "source_pts_seconds": 38.599667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-knee-direction/frames/frame-04.jpg",
+        "sha256": "93b3ad0e997cbbef0f38a2a2a5554e99b0ae4dcff738f4e147cb0cfee0d86e06",
+        "section_pts_seconds": 10.7,
+        "source_pts_seconds": 39.266667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-knee-direction/frames/frame-05.jpg",
+        "sha256": "57517137da5fe1cfd6a66bf3ccfe394cc48263499786de43d181211283472ebe",
+        "section_pts_seconds": 11.367,
+        "source_pts_seconds": 39.933667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-knee-direction/frames/frame-06.jpg",
+        "sha256": "d8278d1e9005749ec01a240ead0eef59d8bb0ea201050e2ffc6b76cbedb8e406",
+        "section_pts_seconds": 12.033,
+        "source_pts_seconds": 40.599667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-knee-direction/frames/frame-07.jpg",
+        "sha256": "fc9d75ba5c638ff3736afe55eff1aec775e59c73c1e7d2befebb180e8dc69044",
+        "section_pts_seconds": 12.7,
+        "source_pts_seconds": 41.266667
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/canberra-knee-direction/frames/frame-08.jpg",
+        "sha256": "a44a0a30b0b6baa12e410f86cd145f5b5480d8b064a7c5b734d14fec43369891",
+        "section_pts_seconds": 13.367,
+        "source_pts_seconds": 41.933667
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "start_us": 28566667,
+      "end_us": 43466667,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop": {
+        "x": 244,
+        "y": 44,
+        "width": 152,
+        "height": 272
+      }
+    },
+    "source_id": "Lk7l09-m1LU",
+    "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+    "source_url": "https://www.youtube.com/watch?v=Lk7l09-m1LU",
+    "source_family": "Canberra Physio & Pilates Postnatal",
+    "source_start": 28.566667,
+    "source_end": 43.466667,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/Lk7l09-m1LU/cache/ce1927dbd11ad42adb6b01dd27e467d5316fffb2649258354323ada0196521bc.mkv",
+    "section_sha256": "03a9980eb28f3b0aca06aba15741ccab04a69330865118d85161e9cddac557d5",
+    "bytes": 1763112,
+    "duration_seconds": 14.9,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 447,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 28.566667,
+      "max_frame_mapping_error_seconds": 0.0003340000000022769,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 28.566689342403627,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.2931492235511541,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": {
+      "x": 244,
+      "y": 44,
+      "width": 152,
+      "height": 272
+    },
+    "cache_hit": true,
+    "selection_ids": [
+      "canberra-chest-maintenance",
+      "canberra-knee-direction"
+    ],
+    "transcript_links": [
+      {
+        "id": 4,
+        "source_start": 22.68,
+        "source_end": 30.04,
+        "included_source_start": 28.566667,
+        "included_source_end": 30.04,
+        "text": " Take at the hips first, so you sit back rather than letting your knees come over your toes.",
+        "section_audio_start": 0,
+        "section_audio_end": 1.4733106575963717,
+        "section_video_start": 0,
+        "section_video_end": 1.4733330000000002,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 5,
+        "source_start": 30.04,
+        "source_end": 37.24,
+        "included_source_start": 30.04,
+        "included_source_end": 37.24,
+        "text": " Your chest should be up and open, eyes looking ahead to keep neck and spine alignment.",
+        "section_audio_start": 1.4733106575963717,
+        "section_audio_end": 8.673310657596375,
+        "section_video_start": 1.4733330000000002,
+        "section_video_end": 8.673333000000003,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 6,
+        "source_start": 37.24,
+        "source_end": 41.96,
+        "included_source_start": 37.24,
+        "included_source_end": 41.96,
+        "text": " Drive the knees out towards your toes, don't let them collapse in.",
+        "section_audio_start": 8.673310657596375,
+        "section_audio_end": 13.393310657596373,
+        "section_video_start": 8.673333000000003,
+        "section_video_end": 13.393333000000002,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 7,
+        "source_start": 41.96,
+        "source_end": 47.8,
+        "included_source_start": 41.96,
+        "included_source_end": 43.466667,
+        "text": " Only go as low down as feels comfortable that you can do with correct technique and control.",
+        "section_audio_start": 13.393310657596373,
+        "section_audio_end": 14.899977657596374,
+        "section_video_start": 13.393333000000002,
+        "section_video_end": 14.9,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "canberra-knee-direction",
+      "start": 37.24,
+      "end": 41.96,
+      "text": "Drive the knees out towards your toes, don't let them collapse in.",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ],
+  "intended_person": "central woman in teal top, isolated by original-pixel crop x244,y44,width152,height272",
+  "visual_alignment_evidence": "All8actualcroppedframes show central front-view squat cycles. Other triptych views excluded; knees-out instruction does not assert a visible fault.",
+  "support_load": "unsupported_unloaded_bodyweight",
+  "applicability": "Conditional instruction for this source demonstration; not a universal stance/range rule or assessment of a current defect.",
+  "framing": "Target body region visible; 2D views do not establish hidden pressure, muscle activation or clinical/3D spinal correctness.",
+  "source_language_evidence": "Source-bound machine transcript with native quote; language metadata and semantic quality reviewed for these selected instructions.",
+  "model_input_language": "English task and actual image frames only; native source quotes remain sidecar evidence.",
+  "selected_frames_reviewed": 8
+}

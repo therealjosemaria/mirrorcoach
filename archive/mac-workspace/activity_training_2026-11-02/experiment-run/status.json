@@ -1,0 +1,99 @@
+{
+  "status": "running",
+  "events": [
+    {
+      "event": "started",
+      "elapsed": 0.015620000194758177
+    },
+    {
+      "event": "evaluation_progress",
+      "elapsed": 27.413513250183314
+    },
+    {
+      "event": "evaluation_progress",
+      "elapsed": 47.07926195813343
+    },
+    {
+      "event": "evaluation_complete",
+      "elapsed": 47.079553958028555
+    },
+    {
+      "event": "evaluation_progress",
+      "elapsed": 69.94138537487015
+    },
+    {
+      "event": "evaluation_progress",
+      "elapsed": 94.15148966619745
+    },
+    {
+      "event": "evaluation_complete",
+      "elapsed": 105.8790525002405
+    },
+    {
+      "event": "training_prepared",
+      "elapsed": 124.39998620795086
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 152.27063025021926
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 180.23715154081583
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 208.07457099994645
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 238.4419204578735
+    },
+    {
+      "event": "optimizer_updates",
+      "elapsed": 301.34274516580626
+    }
+  ],
+  "memory_before": 63,
+  "swap_before": "vm.swapusage: total = 6144.00M  used = 4412.38M  free = 1731.62M  (encrypted)",
+  "plan": {
+    "dataset_sha256": "2d218d061388722f7ab24b0630b2e4f72e04a4cf27fab268814002c05560cc53",
+    "train_windows": 38,
+    "train_families": 11,
+    "development_windows": 8,
+    "development_families": 3,
+    "validation_windows": 10,
+    "validation_families": 1,
+    "epochs": 2,
+    "updates": 152,
+    "tasks": [
+      "coach",
+      "pressure"
+    ],
+    "evaluation_languages": [
+      "en",
+      "es"
+    ],
+    "rank": 8,
+    "lr": 0.0001,
+    "base_initialization": "clean;prior smoke/teacher pilots regressed on standing;no resumption",
+    "seed": 20261102,
+    "final_test": "LanceGoyke sealed;no access",
+    "max_runtime_seconds": 1800,
+    "validation_policy": "once per model;no tuning or selection on validation",
+    "source_licenses": "original dataset provenance retained;no Nunzi input",
+    "training_languages": {
+      "en": 24,
+      "es": 14
+    }
+  },
+  "event": "optimizer_updates",
+  "model": "base",
+  "split": "validation",
+  "responses": 40,
+  "examples": 76,
+  "windows": 38,
+  "trainable_parameters": 229376,
+  "updates": 100,
+  "last_loss": 0.012823511846363544
+}

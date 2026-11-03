@@ -1,0 +1,1606 @@
+{
+  "schema_version": 1,
+  "source_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "source_count": 3,
+  "family_count": 3,
+  "distinct_visual_windows": 5,
+  "checked_supervision_units": 5,
+  "frame_count": 40,
+  "section_count": 5,
+  "section_payload_bytes": 5916377,
+  "cue_category_unit_counts": {
+    "stance_feet": 2,
+    "knees": 1,
+    "trunk_back": 3
+  },
+  "activity_counts": {
+    "standing_setup": 1,
+    "squat_transition": 2,
+    "squat": 1,
+    "squat_hold": 1
+  },
+  "phase_counts": {
+    "standing_setup": 1,
+    "standing_to_descent": 1,
+    "standing_descent_bottom_hold": 1,
+    "repeated_squat_cycles": 1,
+    "bottom_hold": 1
+  },
+  "target_language": "English only",
+  "Spanish_output_examples": 0,
+  "observed_defect_correction_examples": 0,
+  "new_training_weight_updates": 0,
+  "frozen_data_modified": false,
+  "heldout_processed": 0,
+  "units": [
+    {
+      "unit_id": "emily-standing-stance",
+      "source_id": "AjS8ibRzTiU",
+      "family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "assigned_role": "training_pool",
+      "language": "en",
+      "instruction_language": "en",
+      "target_language": "en",
+      "training_input": {
+        "task": "Describe the visible activity and give supported coaching guidance in English.",
+        "frames": [
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-01.jpg",
+            "sha256": "2e32c0ac866bed1fe48752849e8cc9c3fb353f6426e4c6ebac935e2699e7f084",
+            "section_pts_seconds": 0.0,
+            "source_pts_seconds": 0.0
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-02.jpg",
+            "sha256": "2cdb303db009d05cd64c12a899ab60ee74603c2286dad5a61c9bb71540b6e735",
+            "section_pts_seconds": 1.24,
+            "source_pts_seconds": 1.24
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-03.jpg",
+            "sha256": "d9dd19edd8fb991c0408791d970883f7bd7dc03eeac5734f012a4d268f9233e5",
+            "section_pts_seconds": 2.48,
+            "source_pts_seconds": 2.48
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-04.jpg",
+            "sha256": "695f010187189eb74884a3566c0847f6239b047ddf5d24ec71f312420f8ac45a",
+            "section_pts_seconds": 3.72,
+            "source_pts_seconds": 3.72
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-05.jpg",
+            "sha256": "3517296950f66e2eba7b39c5bb97f0af19aa1adbd97ba67d37b1b91ac26915db",
+            "section_pts_seconds": 4.92,
+            "source_pts_seconds": 4.92
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-06.jpg",
+            "sha256": "4cfe1da3e91d95f75813b416469071884e708230fc280b99a5d9d7e116ee30d4",
+            "section_pts_seconds": 6.16,
+            "source_pts_seconds": 6.16
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-07.jpg",
+            "sha256": "de10572415002cee5db8976f82f34955b953b7ad1216ab18c2d112034ca3efb6",
+            "section_pts_seconds": 7.4,
+            "source_pts_seconds": 7.4
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-standing-stance/frames/frame-08.jpg",
+            "sha256": "06d918746feb7bc59292500284833a70200038b37930d845419b405ab6f333b8",
+            "section_pts_seconds": 8.64,
+            "source_pts_seconds": 8.64
+          }
+        ]
+      },
+      "target": {
+        "activity": "standing_setup",
+        "phase": "standing_setup",
+        "cue": "Stand with feet hip-width apart or slightly wider, with toes forward or slightly outward."
+      },
+      "cue_categories": [
+        "stance_feet"
+      ],
+      "speech_act": "affirmative_conditional_instruction_or_maintenance",
+      "support_load": "unsupported_unloaded_bodyweight",
+      "intended_person": "single woman in green top",
+      "instruction_evidence": {
+        "segment_ids": [
+          0,
+          1
+        ],
+        "original_quotes": [
+          "feet parallel hip width apart or a little bit wider",
+          "toes pointing forward or slightly out to the side"
+        ],
+        "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts/AjS8ibRzTiU/raw-asr.json",
+        "raw_transcript_sha256": "40783ed638a70ab022bcf16baf320fd7be365029782550b1fa3d26bd75d42ced",
+        "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/AjS8ibRzTiU.response.json",
+        "raw_teacher_sha256": "3f65facacd5dc096f0ec5d9d70fc6b9f85c12680354a016eb673109349482ad7"
+      },
+      "visual_window_source_seconds": [
+        0,
+        8.68
+      ],
+      "visual_alignment_evidence": "Native review rows0,1 show standing instruction throughout; no squat motion label.",
+      "section": {
+        "identity": {
+          "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+          "start_us": 0,
+          "end_us": 10200000,
+          "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+        },
+        "source_id": "AjS8ibRzTiU",
+        "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+        "source_url": "https://www.youtube.com/watch?v=AjS8ibRzTiU",
+        "source_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+        "source_start": 0.0,
+        "source_end": 10.2,
+        "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/emily-standing-stance/cache/c0d9fd1319cef88944ac04304ff7875240b95359fb3cdfecf56f293241131c2d.mkv",
+        "section_sha256": "d33ca26ecfea632ffe89abc26c054836819268615028496f13cc1785609b208e",
+        "bytes": 1431741,
+        "duration_seconds": 10.2,
+        "decode_ok": true,
+        "audio_ok": true,
+        "video_frames": 255,
+        "source_time_mapping": {
+          "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+          "video_offset_seconds": 0.0,
+          "max_frame_mapping_error_seconds": 0.0,
+          "source_container_start_time_seconds": 0.0,
+          "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+          "audio_offset_seconds": 0.0,
+          "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+          "audio_encoder": "flac_no_AAC_priming",
+          "container": "matroska",
+          "asr_phase_uncertainty_preserved": true
+        },
+        "encoding_seconds": 1.1546515980735421,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+        "cache_hit": false,
+        "selection_ids": [
+          "visual-window"
+        ],
+        "transcript_links": [
+          {
+            "id": 0,
+            "source_start": 0.0,
+            "source_end": 3.96,
+            "included_source_start": 0.0,
+            "included_source_end": 3.96,
+            "text": " For the body weight squat, begin with your feet parallel hip width apart or a little bit wider,",
+            "section_audio_start": 0,
+            "section_audio_end": 3.96,
+            "section_video_start": 0,
+            "section_video_end": 3.96,
+            "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+            "words": [
+              {
+                "word": " For",
+                "start": 0.0,
+                "end": 0.28,
+                "probability": 0.8203125,
+                "section_audio_start": 0,
+                "section_audio_end": 0.28
+              },
+              {
+                "word": " the",
+                "start": 0.28,
+                "end": 0.38,
+                "probability": 0.9970703125,
+                "section_audio_start": 0.28,
+                "section_audio_end": 0.38
+              },
+              {
+                "word": " body",
+                "start": 0.38,
+                "end": 0.6,
+                "probability": 0.95263671875,
+                "section_audio_start": 0.38,
+                "section_audio_end": 0.6
+              },
+              {
+                "word": " weight",
+                "start": 0.6,
+                "end": 0.82,
+                "probability": 0.619140625,
+                "section_audio_start": 0.6,
+                "section_audio_end": 0.82
+              },
+              {
+                "word": " squat,",
+                "start": 0.82,
+                "end": 1.1,
+                "probability": 0.9990234375,
+                "section_audio_start": 0.82,
+                "section_audio_end": 1.1
+              },
+              {
+                "word": " begin",
+                "start": 1.26,
+                "end": 1.36,
+                "probability": 0.99462890625,
+                "section_audio_start": 1.26,
+                "section_audio_end": 1.36
+              },
+              {
+                "word": " with",
+                "start": 1.36,
+                "end": 1.56,
+                "probability": 0.99755859375,
+                "section_audio_start": 1.36,
+                "section_audio_end": 1.56
+              },
+              {
+                "word": " your",
+                "start": 1.56,
+                "end": 1.7,
+                "probability": 0.99169921875,
+                "section_audio_start": 1.56,
+                "section_audio_end": 1.7
+              },
+              {
+                "word": " feet",
+                "start": 1.7,
+                "end": 1.9,
+                "probability": 0.80810546875,
+                "section_audio_start": 1.7,
+                "section_audio_end": 1.9
+              },
+              {
+                "word": " parallel",
+                "start": 1.9,
+                "end": 2.36,
+                "probability": 0.99267578125,
+                "section_audio_start": 1.9,
+                "section_audio_end": 2.36
+              },
+              {
+                "word": " hip",
+                "start": 2.36,
+                "end": 2.62,
+                "probability": 0.79296875,
+                "section_audio_start": 2.36,
+                "section_audio_end": 2.62
+              },
+              {
+                "word": " width",
+                "start": 2.62,
+                "end": 2.76,
+                "probability": 0.86083984375,
+                "section_audio_start": 2.62,
+                "section_audio_end": 2.76
+              },
+              {
+                "word": " apart",
+                "start": 2.76,
+                "end": 3.06,
+                "probability": 0.9970703125,
+                "section_audio_start": 2.76,
+                "section_audio_end": 3.06
+              },
+              {
+                "word": " or",
+                "start": 3.06,
+                "end": 3.28,
+                "probability": 0.8330078125,
+                "section_audio_start": 3.06,
+                "section_audio_end": 3.28
+              },
+              {
+                "word": " a",
+                "start": 3.28,
+                "end": 3.36,
+                "probability": 0.99560546875,
+                "section_audio_start": 3.28,
+                "section_audio_end": 3.36
+              },
+              {
+                "word": " little",
+                "start": 3.36,
+                "end": 3.52,
+                "probability": 0.998046875,
+                "section_audio_start": 3.36,
+                "section_audio_end": 3.52
+              },
+              {
+                "word": " bit",
+                "start": 3.52,
+                "end": 3.68,
+                "probability": 0.9951171875,
+                "section_audio_start": 3.52,
+                "section_audio_end": 3.68
+              },
+              {
+                "word": " wider,",
+                "start": 3.68,
+                "end": 3.96,
+                "probability": 0.99853515625,
+                "section_audio_start": 3.68,
+                "section_audio_end": 3.96
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "source_start": 4.0,
+            "source_end": 8.68,
+            "included_source_start": 4.0,
+            "included_source_end": 8.68,
+            "text": " that's more comfortable, toes pointing forward or slightly out to the side. From here, squeeze",
+            "section_audio_start": 4.0,
+            "section_audio_end": 8.68,
+            "section_video_start": 4.0,
+            "section_video_end": 8.68,
+            "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+            "words": [
+              {
+                "word": " that's",
+                "start": 4.0,
+                "end": 4.28,
+                "probability": 0.9541015625,
+                "section_audio_start": 4.0,
+                "section_audio_end": 4.28
+              },
+              {
+                "word": " more",
+                "start": 4.28,
+                "end": 4.44,
+                "probability": 0.99755859375,
+                "section_audio_start": 4.28,
+                "section_audio_end": 4.44
+              },
+              {
+                "word": " comfortable,",
+                "start": 4.44,
+                "end": 4.92,
+                "probability": 0.99951171875,
+                "section_audio_start": 4.44,
+                "section_audio_end": 4.92
+              },
+              {
+                "word": " toes",
+                "start": 5.38,
+                "end": 5.46,
+                "probability": 0.99365234375,
+                "section_audio_start": 5.38,
+                "section_audio_end": 5.46
+              },
+              {
+                "word": " pointing",
+                "start": 5.46,
+                "end": 5.74,
+                "probability": 0.9970703125,
+                "section_audio_start": 5.46,
+                "section_audio_end": 5.74
+              },
+              {
+                "word": " forward",
+                "start": 5.74,
+                "end": 6.16,
+                "probability": 0.99853515625,
+                "section_audio_start": 5.74,
+                "section_audio_end": 6.16
+              },
+              {
+                "word": " or",
+                "start": 6.16,
+                "end": 6.34,
+                "probability": 0.97216796875,
+                "section_audio_start": 6.16,
+                "section_audio_end": 6.34
+              },
+              {
+                "word": " slightly",
+                "start": 6.34,
+                "end": 6.62,
+                "probability": 0.99951171875,
+                "section_audio_start": 6.34,
+                "section_audio_end": 6.62
+              },
+              {
+                "word": " out",
+                "start": 6.62,
+                "end": 6.98,
+                "probability": 0.99755859375,
+                "section_audio_start": 6.62,
+                "section_audio_end": 6.98
+              },
+              {
+                "word": " to",
+                "start": 6.98,
+                "end": 7.14,
+                "probability": 0.998046875,
+                "section_audio_start": 6.98,
+                "section_audio_end": 7.14
+              },
+              {
+                "word": " the",
+                "start": 7.14,
+                "end": 7.26,
+                "probability": 0.9912109375,
+                "section_audio_start": 7.14,
+                "section_audio_end": 7.26
+              },
+              {
+                "word": " side.",
+                "start": 7.26,
+                "end": 7.56,
+                "probability": 0.994140625,
+                "section_audio_start": 7.26,
+                "section_audio_end": 7.56
+              },
+              {
+                "word": " From",
+                "start": 8.02,
+                "end": 8.12,
+                "probability": 0.98779296875,
+                "section_audio_start": 8.02,
+                "section_audio_end": 8.12
+              },
+              {
+                "word": " here,",
+                "start": 8.12,
+                "end": 8.42,
+                "probability": 0.99951171875,
+                "section_audio_start": 8.12,
+                "section_audio_end": 8.42
+              },
+              {
+                "word": " squeeze",
+                "start": 8.52,
+                "end": 8.68,
+                "probability": 0.9990234375,
+                "section_audio_start": 8.52,
+                "section_audio_end": 8.68
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "source_start": 8.68,
+            "source_end": 14.44,
+            "included_source_start": 8.68,
+            "included_source_end": 10.2,
+            "text": " your glutes, engage your core, draw your shoulders down and back. Inhale as we lower, exhale as we",
+            "section_audio_start": 8.68,
+            "section_audio_end": 10.2,
+            "section_video_start": 8.68,
+            "section_video_end": 10.2,
+            "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+            "words": [
+              {
+                "word": " your",
+                "start": 8.68,
+                "end": 8.9,
+                "probability": 0.998046875,
+                "section_audio_start": 8.68,
+                "section_audio_end": 8.9
+              },
+              {
+                "word": " glutes,",
+                "start": 8.9,
+                "end": 9.2,
+                "probability": 0.984375,
+                "section_audio_start": 8.9,
+                "section_audio_end": 9.2
+              },
+              {
+                "word": " engage",
+                "start": 9.3,
+                "end": 9.54,
+                "probability": 0.9970703125,
+                "section_audio_start": 9.3,
+                "section_audio_end": 9.54
+              },
+              {
+                "word": " your",
+                "start": 9.54,
+                "end": 9.78,
+                "probability": 0.998046875,
+                "section_audio_start": 9.54,
+                "section_audio_end": 9.78
+              },
+              {
+                "word": " core,",
+                "start": 9.78,
+                "end": 10.02,
+                "probability": 0.998046875,
+                "section_audio_start": 9.78,
+                "section_audio_end": 10.02
+              }
+            ]
+          }
+        ]
+      },
+      "framing": "feet knees trunk visible; side/oblique view does not establish 3D or clinical correctness",
+      "pressure_targets": false,
+      "model_schema_mapping": "neutral preparation unit; integration owner must map to current compact model schema before fitting",
+      "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+      "selected_frame_visual_review": {
+        "all_8_actual_selected_frames_reviewed": true,
+        "review_contact_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/selected-frame-review.jpg",
+        "review_contact_sha256": "d5a9c3cd78c45dc2bfe2a85425167835593e8b3cc90c6654a1c278bf1357f5a4",
+        "review_scope": "actor, visibility, loading/support and coarse activity/phase; not clinical correctness or hidden pressure"
+      }
+    },
+    {
+      "unit_id": "wodstar-knee-tracking",
+      "source_id": "3gqTBy0KlxM",
+      "family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+      "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "assigned_role": "training_pool",
+      "language": "en",
+      "instruction_language": "en",
+      "target_language": "en",
+      "training_input": {
+        "task": "Describe the visible activity and give supported coaching guidance in English.",
+        "frames": [
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-01.jpg",
+            "sha256": "74b46523e5646bae9934649f2a41f8698a889a70d7f6db67fee00200150e7bcb",
+            "section_pts_seconds": 1.502,
+            "source_pts_seconds": 13.0135
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-02.jpg",
+            "sha256": "ae1ab1425ee865a5a00c5a5b8a006d09ce7087027855e4a0846d83ad236c65b0",
+            "section_pts_seconds": 1.919,
+            "source_pts_seconds": 13.4305
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-03.jpg",
+            "sha256": "ab767303d118102d14f429d8db39d63cf9f03a67d92247bf3346f00ded5f9ecd",
+            "section_pts_seconds": 2.336,
+            "source_pts_seconds": 13.8475
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-04.jpg",
+            "sha256": "ab5139c0e4473e42ba589c39ee3af39ce705d1362977fe618d1801e367202763",
+            "section_pts_seconds": 2.753,
+            "source_pts_seconds": 14.2645
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-05.jpg",
+            "sha256": "00810a7ff4d51746e26620ba4c94feab1269ddd644c32bb003ba0f17f651c975",
+            "section_pts_seconds": 3.212,
+            "source_pts_seconds": 14.7235
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-06.jpg",
+            "sha256": "b9333691b786e7630fafd31aa3f3a84eca4118d8b72ada7a6a1e7caa12386346",
+            "section_pts_seconds": 3.629,
+            "source_pts_seconds": 15.1405
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-07.jpg",
+            "sha256": "3843afb7cbd0d740753e07be155e429ba0d1fad1bc4d1221301098d9b2289477",
+            "section_pts_seconds": 4.046,
+            "source_pts_seconds": 15.557500000000001
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-knee-tracking/frames/frame-08.jpg",
+            "sha256": "e0bca11ff25a9b289ab47069e93c8d68a2c15f9cee4b2c1b0a65c9aa61545361",
+            "section_pts_seconds": 4.463,
+            "source_pts_seconds": 15.974499999999999
+          }
+        ]
+      },
+      "target": {
+        "activity": "squat_transition",
+        "phase": "standing_to_descent",
+        "cue": "Keep your knees tracking outward over your toes."
+      },
+      "cue_categories": [
+        "knees"
+      ],
+      "speech_act": "affirmative_conditional_instruction_or_maintenance",
+      "support_load": "unsupported_unloaded_bodyweight",
+      "intended_person": "single woman in dark sports top and shorts",
+      "instruction_evidence": {
+        "segment_ids": [
+          3
+        ],
+        "original_quotes": [
+          "Keep the knees tracking out over the toes."
+        ],
+        "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts/3gqTBy0KlxM/raw-asr.json",
+        "raw_transcript_sha256": "24b52c24297f1fa3c1202d5b2e7e824ceec3145de6fedb8f09f25950715a7422",
+        "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/3gqTBy0KlxM.response.json",
+        "raw_teacher_sha256": "bda8b855c0ee90842b405c1e79fe5a90468c6e21e00b329d856ee4038f044cb4"
+      },
+      "visual_window_source_seconds": [
+        13,
+        16
+      ],
+      "visual_alignment_evidence": "Native row0 at13.3,14.5,15.7s shows standing then descent; teacher concentric phase rejected and replaced by observed transition. Positive conditional instruction, no fault asserted.",
+      "section": {
+        "identity": {
+          "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+          "start_us": 11511500,
+          "end_us": 17517500,
+          "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+        },
+        "source_id": "3gqTBy0KlxM",
+        "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+        "source_url": "https://www.youtube.com/watch?v=3gqTBy0KlxM",
+        "source_family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+        "source_start": 11.5115,
+        "source_end": 17.5175,
+        "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/wodstar-knee-tracking/cache/ce7af180fd7a84a3d3696671e525cc32397d93af663138bc9a915714a9c938b0.mkv",
+        "section_sha256": "9a8bc52e1de01c95ca57e74bd1741acb0aec3f8dbaca732b8311a8edd2eb4aa9",
+        "bytes": 1061912,
+        "duration_seconds": 6.006,
+        "decode_ok": true,
+        "audio_ok": true,
+        "video_frames": 144,
+        "source_time_mapping": {
+          "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+          "video_offset_seconds": 11.5115,
+          "max_frame_mapping_error_seconds": 0.0005000000000023874,
+          "source_container_start_time_seconds": 0.0,
+          "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+          "audio_offset_seconds": 11.511519274376417,
+          "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+          "audio_encoder": "flac_no_AAC_priming",
+          "container": "matroska",
+          "asr_phase_uncertainty_preserved": true
+        },
+        "encoding_seconds": 1.1930221151560545,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+        "cache_hit": false,
+        "selection_ids": [
+          "visual-window"
+        ],
+        "transcript_links": [
+          {
+            "id": 2,
+            "source_start": 10.0,
+            "source_end": 13.0,
+            "included_source_start": 11.5115,
+            "included_source_end": 13.0,
+            "text": "[Music]",
+            "section_audio_start": 0,
+            "section_audio_end": 1.4884807256235835,
+            "section_video_start": 0,
+            "section_video_end": 1.4885000000000002,
+            "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+            "words": []
+          },
+          {
+            "id": 3,
+            "source_start": 13.0,
+            "source_end": 16.0,
+            "included_source_start": 13.0,
+            "included_source_end": 16.0,
+            "text": "Keep the knees tracking out over the toes.",
+            "section_audio_start": 1.4884807256235835,
+            "section_audio_end": 4.4884807256235835,
+            "section_video_start": 1.4885000000000002,
+            "section_video_end": 4.4885,
+            "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+            "words": []
+          },
+          {
+            "id": 4,
+            "source_start": 16.0,
+            "source_end": 19.0,
+            "included_source_start": 16.0,
+            "included_source_end": 17.5175,
+            "text": "Maintain balance of weight in the heels.",
+            "section_audio_start": 4.4884807256235835,
+            "section_audio_end": 6.005980725623582,
+            "section_video_start": 4.4885,
+            "section_video_end": 6.0059999999999985,
+            "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+            "words": []
+          }
+        ]
+      },
+      "framing": "feet knees trunk visible; side/oblique view does not establish 3D or clinical correctness",
+      "pressure_targets": false,
+      "model_schema_mapping": "neutral preparation unit; integration owner must map to current compact model schema before fitting",
+      "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+      "selected_frame_visual_review": {
+        "all_8_actual_selected_frames_reviewed": true,
+        "review_contact_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/selected-frame-review.jpg",
+        "review_contact_sha256": "d5a9c3cd78c45dc2bfe2a85425167835593e8b3cc90c6654a1c278bf1357f5a4",
+        "review_scope": "actor, visibility, loading/support and coarse activity/phase; not clinical correctness or hidden pressure"
+      }
+    },
+    {
+      "unit_id": "wodstar-chest-maintenance",
+      "source_id": "3gqTBy0KlxM",
+      "family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+      "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "assigned_role": "training_pool",
+      "language": "en",
+      "instruction_language": "en",
+      "target_language": "en",
+      "training_input": {
+        "task": "Describe the visible activity and give supported coaching guidance in English.",
+        "frames": [
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-01.jpg",
+            "sha256": "2622e761749254e2246b45106438e5e8e178a2acfaa5e7d1dd83daca02b7419f",
+            "section_pts_seconds": 1.502,
+            "source_pts_seconds": 21.0215
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-02.jpg",
+            "sha256": "fe2f3327320789162b8132093af0fc5859768f90d8cf057bf0cfc10e02ab0650",
+            "section_pts_seconds": 2.211,
+            "source_pts_seconds": 21.7305
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-03.jpg",
+            "sha256": "46070f7cddb4808b6db61e68c06ced064b21c8ac593019fa8b3c75ebb0d0290b",
+            "section_pts_seconds": 2.92,
+            "source_pts_seconds": 22.439500000000002
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-04.jpg",
+            "sha256": "3744c07394bb7f616f643cb9c6b35d2ebef5e2a70206cb61808c9ea337b3e036",
+            "section_pts_seconds": 3.629,
+            "source_pts_seconds": 23.148500000000002
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-05.jpg",
+            "sha256": "955bd6fc81665550671f148a8afb104b57d573a305c5e676d214798b25a85d8e",
+            "section_pts_seconds": 4.338,
+            "source_pts_seconds": 23.8575
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-06.jpg",
+            "sha256": "e5e7556148f17a34a6b6ef1cdb8a2de328d67e9926d9a56a58f40a898f8d7339",
+            "section_pts_seconds": 5.047,
+            "source_pts_seconds": 24.5665
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-07.jpg",
+            "sha256": "496dbd690c9b7ce52489f3546826a20f35a59e9fb27263edd7988bd174f5d655",
+            "section_pts_seconds": 5.756,
+            "source_pts_seconds": 25.2755
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/wodstar-chest-maintenance/frames/frame-08.jpg",
+            "sha256": "4a5550ef2b631f195e1dc92ad9c8c7d026dc39f15c0b94c76d9ef3a86ce0e2a4",
+            "section_pts_seconds": 6.465,
+            "source_pts_seconds": 25.9845
+          }
+        ]
+      },
+      "target": {
+        "activity": "squat_transition",
+        "phase": "standing_descent_bottom_hold",
+        "cue": "Keep your chest lifted."
+      },
+      "cue_categories": [
+        "trunk_back"
+      ],
+      "speech_act": "affirmative_conditional_instruction_or_maintenance",
+      "support_load": "unsupported_unloaded_bodyweight",
+      "intended_person": "single woman in dark sports top and shorts",
+      "instruction_evidence": {
+        "segment_ids": [
+          6
+        ],
+        "original_quotes": [
+          "lifting the chest"
+        ],
+        "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts/3gqTBy0KlxM/raw-asr.json",
+        "raw_transcript_sha256": "24b52c24297f1fa3c1202d5b2e7e824ceec3145de6fedb8f09f25950715a7422",
+        "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/3gqTBy0KlxM.response.json",
+        "raw_teacher_sha256": "bda8b855c0ee90842b405c1e79fe5a90468c6e21e00b329d856ee4038f044cb4"
+      },
+      "visual_window_source_seconds": [
+        21,
+        26
+      ],
+      "visual_alignment_evidence": "All8selectedframes show standing then lowering then bottom hold. Maintenance cue, never continued lowering.",
+      "section": {
+        "identity": {
+          "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+          "start_us": 19519500,
+          "end_us": 27527500,
+          "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+        },
+        "source_id": "3gqTBy0KlxM",
+        "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+        "source_url": "https://www.youtube.com/watch?v=3gqTBy0KlxM",
+        "source_family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+        "source_start": 19.5195,
+        "source_end": 27.5275,
+        "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/wodstar-chest-maintenance/cache/d2bef56e26446913b7f9acac7a8c01b9ec8d44900d5c5c6e909f92154373ed05.mkv",
+        "section_sha256": "b2c27b5f8dfe4ebfb949cf0b64f1b589d497f33df3d7d855bb886c2f16bc3a14",
+        "bytes": 1357004,
+        "duration_seconds": 8.008,
+        "decode_ok": true,
+        "audio_ok": true,
+        "video_frames": 192,
+        "source_time_mapping": {
+          "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+          "video_offset_seconds": 19.5195,
+          "max_frame_mapping_error_seconds": 0.0005000000000023874,
+          "source_container_start_time_seconds": 0.0,
+          "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+          "audio_offset_seconds": 19.519501133786846,
+          "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+          "audio_encoder": "flac_no_AAC_priming",
+          "container": "matroska",
+          "asr_phase_uncertainty_preserved": true
+        },
+        "encoding_seconds": 1.5770456083118916,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+        "cache_hit": false,
+        "selection_ids": [
+          "visual-window"
+        ],
+        "transcript_links": [
+          {
+            "id": 5,
+            "source_start": 19.0,
+            "source_end": 21.0,
+            "included_source_start": 19.5195,
+            "included_source_end": 21.0,
+            "text": "[Music]",
+            "section_audio_start": 0,
+            "section_audio_end": 1.4804988662131535,
+            "section_video_start": 0,
+            "section_video_end": 1.4804999999999993,
+            "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+            "words": []
+          },
+          {
+            "id": 6,
+            "source_start": 21.0,
+            "source_end": 26.0,
+            "included_source_start": 21.0,
+            "included_source_end": 26.0,
+            "text": "Keep the arch in the lower back by lifting the chest for a good lumbar curve.",
+            "section_audio_start": 1.4804988662131535,
+            "section_audio_end": 6.4804988662131535,
+            "section_video_start": 1.4804999999999993,
+            "section_video_end": 6.480499999999999,
+            "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+            "words": []
+          },
+          {
+            "id": 7,
+            "source_start": 26.0,
+            "source_end": 28.0,
+            "included_source_start": 26.0,
+            "included_source_end": 27.5275,
+            "text": "[Music]",
+            "section_audio_start": 6.4804988662131535,
+            "section_audio_end": 8.007998866213153,
+            "section_video_start": 6.480499999999999,
+            "section_video_end": 8.008,
+            "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+            "words": []
+          }
+        ]
+      },
+      "framing": "feet knees trunk visible; side/oblique view does not establish 3D or clinical correctness",
+      "pressure_targets": false,
+      "model_schema_mapping": "neutral preparation unit; integration owner must map to current compact model schema before fitting",
+      "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+      "selected_frame_visual_review": {
+        "all_8_actual_selected_frames_reviewed": true,
+        "review_contact_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/selected-frame-review.jpg",
+        "review_contact_sha256": "d5a9c3cd78c45dc2bfe2a85425167835593e8b3cc90c6654a1c278bf1357f5a4",
+        "review_scope": "actor, visibility, loading/support and coarse activity/phase; not clinical correctness or hidden pressure"
+      }
+    },
+    {
+      "unit_id": "marine-chest-feet",
+      "source_id": "551837",
+      "family": "USMC_FFI_2017_Holfinger",
+      "source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "assigned_role": "training_pool",
+      "language": "en",
+      "instruction_language": "en",
+      "target_language": "en",
+      "training_input": {
+        "task": "Describe the visible activity and give supported coaching guidance in English.",
+        "frames": [
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/marine-chest-feet/frames/frame-01.jpg",
+            "sha256": "a5ffe477396470fecaa37fb6b618a6057c8deadfaa1a0aa05d0685c464b39590",
+            "section_pts_seconds": 1.502,
+            "source_pts_seconds": 15.503633
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/marine-chest-feet/frames/frame-02.jpg",
+            "sha256": "ce33b9b5db2b7467195256ac8eb6c716b9f1c52d17e6ce81bc336500b96e46bb",
+            "section_pts_seconds": 2.402,
+            "source_pts_seconds": 16.403633
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/marine-chest-feet/frames/frame-03.jpg",
+            "sha256": "7199a4de69b8ae50fd0b15a79fd7ff42cc5de66e275dbf695370fe644be8d71d",
+            "section_pts_seconds": 3.303,
+            "source_pts_seconds": 17.304633
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/marine-chest-feet/frames/frame-04.jpg",
+            "sha256": "94bc52dc49604f17dea3455964a4afc877267fa6e6bb3781389acba39b9db620",
+            "section_pts_seconds": 4.204,
+            "source_pts_seconds": 18.205633
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/marine-chest-feet/frames/frame-05.jpg",
+            "sha256": "cf5d9fb64efee06a20058157f29cc5200a6932339339bcd9131a3c4dc87a19cd",
+            "section_pts_seconds": 5.072,
+            "source_pts_seconds": 19.073633
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/marine-chest-feet/frames/frame-06.jpg",
+            "sha256": "675bc182ea9436637a075fd94c5b441c22f3995804db15655eaa59700921faf0",
+            "section_pts_seconds": 5.973,
+            "source_pts_seconds": 19.974633
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/marine-chest-feet/frames/frame-07.jpg",
+            "sha256": "7022b5dd89aa2f2b32385210921aa0f5fbc78289bf94fa3c92eec43512929f00",
+            "section_pts_seconds": 6.874,
+            "source_pts_seconds": 20.875633
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/marine-chest-feet/frames/frame-08.jpg",
+            "sha256": "8fa798ac8372a6fcd417fe39755024e776d22a443111bc89a68260ae4d0b02c8",
+            "section_pts_seconds": 7.774,
+            "source_pts_seconds": 21.775633
+          }
+        ]
+      },
+      "target": {
+        "activity": "squat",
+        "phase": "repeated_squat_cycles",
+        "cue": "Keep your chest up and your feet flat on the ground."
+      },
+      "cue_categories": [
+        "trunk_back",
+        "stance_feet"
+      ],
+      "speech_act": "affirmative_conditional_instruction_or_maintenance",
+      "support_load": "unsupported_unloaded_bodyweight",
+      "intended_person": "single man in green shirt and shorts",
+      "instruction_evidence": {
+        "segment_ids": [
+          2
+        ],
+        "original_quotes": [
+          "keep the chest up",
+          "feet flat on the deck"
+        ],
+        "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts/551837/raw-asr.json",
+        "raw_transcript_sha256": "174bdace2ac75c4ab80cdd0b0d9ffca902f1c6c36527e64eab100d75e6569903",
+        "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/551837.response.json",
+        "raw_teacher_sha256": "eaaaff70d66bb764f0f510a0251ae54c654cf783a849012551056632b13c6836"
+      },
+      "visual_window_source_seconds": [
+        15.48,
+        21.8
+      ],
+      "visual_alignment_evidence": "All8selectedframes show two cycles with standing transitions; keep chest and visible flat-foot geometry maintenance, no pressure claim.",
+      "section": {
+        "identity": {
+          "source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+          "start_us": 14001633,
+          "end_us": 23310933,
+          "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+        },
+        "source_id": "551837",
+        "source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+        "source_url": "https://www.dvidshub.net/video/551837/stationary-squat",
+        "source_family": "USMC_FFI_2017_Holfinger",
+        "source_start": 14.001633,
+        "source_end": 23.310933,
+        "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/marine-chest-feet/cache/ac72fac76ab1874989407421a706026bdd70d55545afc6e0d3697acb09f49932.mkv",
+        "section_sha256": "866f8971e784d7acf24f44aa0f28ff925d36ad24de31736a9cff70af84e170b4",
+        "bytes": 1088472,
+        "duration_seconds": 9.309,
+        "decode_ok": true,
+        "audio_ok": true,
+        "video_frames": 279,
+        "source_time_mapping": {
+          "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+          "video_offset_seconds": 14.001633,
+          "max_frame_mapping_error_seconds": 0.0005000000000023874,
+          "source_container_start_time_seconds": 0.0,
+          "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+          "audio_offset_seconds": 14.001645833333333,
+          "audio_boundary_uncertainty_seconds": 2.0833333333333333e-05,
+          "audio_encoder": "flac_no_AAC_priming",
+          "container": "matroska",
+          "asr_phase_uncertainty_preserved": true
+        },
+        "encoding_seconds": 1.1202137237414718,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+        "cache_hit": false,
+        "selection_ids": [
+          "visual-window"
+        ],
+        "transcript_links": [
+          {
+            "id": 1,
+            "source_start": 8.16,
+            "source_end": 14.52,
+            "included_source_start": 14.001633,
+            "included_source_end": 14.52,
+            "text": " Execution. The Marine will drop the hips down toward the deck while trying to externally rotate the feet.",
+            "section_audio_start": 0,
+            "section_audio_end": 0.5183541666666667,
+            "section_video_start": 0,
+            "section_video_end": 0.5183669999999996,
+            "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+            "words": [
+              {
+                "word": " the",
+                "start": 13.98,
+                "end": 14.24,
+                "probability": 0.99609375,
+                "section_audio_start": 0,
+                "section_audio_end": 0.2383541666666673
+              },
+              {
+                "word": " feet.",
+                "start": 14.24,
+                "end": 14.52,
+                "probability": 0.9990234375,
+                "section_audio_start": 0.2383541666666673,
+                "section_audio_end": 0.5183541666666667
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "source_start": 15.48,
+            "source_end": 21.8,
+            "included_source_start": 15.48,
+            "included_source_end": 21.8,
+            "text": " Referred to as tearing the newspaper as a descent. They will keep the chest up and the feet flat on the deck.",
+            "section_audio_start": 1.4783541666666675,
+            "section_audio_end": 7.798354166666668,
+            "section_video_start": 1.4783670000000004,
+            "section_video_end": 7.798367000000001,
+            "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+            "words": [
+              {
+                "word": " Referred",
+                "start": 15.48,
+                "end": 15.48,
+                "probability": 0.69091796875,
+                "section_audio_start": 1.4783541666666675,
+                "section_audio_end": 1.4783541666666675
+              },
+              {
+                "word": " to",
+                "start": 15.48,
+                "end": 15.8,
+                "probability": 0.99365234375,
+                "section_audio_start": 1.4783541666666675,
+                "section_audio_end": 1.7983541666666678
+              },
+              {
+                "word": " as",
+                "start": 15.8,
+                "end": 16.04,
+                "probability": 0.99658203125,
+                "section_audio_start": 1.7983541666666678,
+                "section_audio_end": 2.0383541666666662
+              },
+              {
+                "word": " tearing",
+                "start": 16.04,
+                "end": 16.38,
+                "probability": 0.74072265625,
+                "section_audio_start": 2.0383541666666662,
+                "section_audio_end": 2.378354166666666
+              },
+              {
+                "word": " the",
+                "start": 16.38,
+                "end": 16.58,
+                "probability": 0.98876953125,
+                "section_audio_start": 2.378354166666666,
+                "section_audio_end": 2.5783541666666654
+              },
+              {
+                "word": " newspaper",
+                "start": 16.58,
+                "end": 16.96,
+                "probability": 0.98779296875,
+                "section_audio_start": 2.5783541666666654,
+                "section_audio_end": 2.958354166666668
+              },
+              {
+                "word": " as",
+                "start": 16.96,
+                "end": 17.56,
+                "probability": 0.94921875,
+                "section_audio_start": 2.958354166666668,
+                "section_audio_end": 3.558354166666666
+              },
+              {
+                "word": " a",
+                "start": 17.56,
+                "end": 17.72,
+                "probability": 0.53173828125,
+                "section_audio_start": 3.558354166666666,
+                "section_audio_end": 3.718354166666666
+              },
+              {
+                "word": " descent.",
+                "start": 17.72,
+                "end": 18.08,
+                "probability": 0.62744140625,
+                "section_audio_start": 3.718354166666666,
+                "section_audio_end": 4.078354166666665
+              },
+              {
+                "word": " They",
+                "start": 18.96,
+                "end": 19.26,
+                "probability": 0.994140625,
+                "section_audio_start": 4.958354166666668,
+                "section_audio_end": 5.258354166666669
+              },
+              {
+                "word": " will",
+                "start": 19.26,
+                "end": 19.36,
+                "probability": 0.99658203125,
+                "section_audio_start": 5.258354166666669,
+                "section_audio_end": 5.3583541666666665
+              },
+              {
+                "word": " keep",
+                "start": 19.36,
+                "end": 19.54,
+                "probability": 0.99853515625,
+                "section_audio_start": 5.3583541666666665,
+                "section_audio_end": 5.538354166666666
+              },
+              {
+                "word": " the",
+                "start": 19.54,
+                "end": 19.7,
+                "probability": 0.9970703125,
+                "section_audio_start": 5.538354166666666,
+                "section_audio_end": 5.698354166666666
+              },
+              {
+                "word": " chest",
+                "start": 19.7,
+                "end": 19.94,
+                "probability": 0.99755859375,
+                "section_audio_start": 5.698354166666666,
+                "section_audio_end": 5.938354166666668
+              },
+              {
+                "word": " up",
+                "start": 19.94,
+                "end": 20.28,
+                "probability": 0.99658203125,
+                "section_audio_start": 5.938354166666668,
+                "section_audio_end": 6.278354166666668
+              },
+              {
+                "word": " and",
+                "start": 20.28,
+                "end": 20.58,
+                "probability": 0.9453125,
+                "section_audio_start": 6.278354166666668,
+                "section_audio_end": 6.578354166666665
+              },
+              {
+                "word": " the",
+                "start": 20.58,
+                "end": 20.72,
+                "probability": 0.95654296875,
+                "section_audio_start": 6.578354166666665,
+                "section_audio_end": 6.718354166666666
+              },
+              {
+                "word": " feet",
+                "start": 20.72,
+                "end": 20.94,
+                "probability": 0.9990234375,
+                "section_audio_start": 6.718354166666666,
+                "section_audio_end": 6.938354166666668
+              },
+              {
+                "word": " flat",
+                "start": 20.94,
+                "end": 21.18,
+                "probability": 0.9970703125,
+                "section_audio_start": 6.938354166666668,
+                "section_audio_end": 7.178354166666667
+              },
+              {
+                "word": " on",
+                "start": 21.18,
+                "end": 21.36,
+                "probability": 0.9970703125,
+                "section_audio_start": 7.178354166666667,
+                "section_audio_end": 7.3583541666666665
+              },
+              {
+                "word": " the",
+                "start": 21.36,
+                "end": 21.5,
+                "probability": 0.99853515625,
+                "section_audio_start": 7.3583541666666665,
+                "section_audio_end": 7.498354166666667
+              },
+              {
+                "word": " deck.",
+                "start": 21.5,
+                "end": 21.8,
+                "probability": 0.99853515625,
+                "section_audio_start": 7.498354166666667,
+                "section_audio_end": 7.798354166666668
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "source_start": 22.96,
+            "source_end": 26.14,
+            "included_source_start": 22.96,
+            "included_source_end": 23.310933,
+            "text": " Driving through the heels, the Marine will return to the starting position.",
+            "section_audio_start": 8.958354166666668,
+            "section_audio_end": 9.309,
+            "section_video_start": 8.958367,
+            "section_video_end": 9.309,
+            "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+            "words": [
+              {
+                "word": " Driving",
+                "start": 22.96,
+                "end": 23.04,
+                "probability": 0.9892578125,
+                "section_audio_start": 8.958354166666668,
+                "section_audio_end": 9.038354166666666
+              },
+              {
+                "word": " through",
+                "start": 23.04,
+                "end": 23.38,
+                "probability": 0.994140625,
+                "section_audio_start": 9.038354166666666,
+                "section_audio_end": 9.309
+              }
+            ]
+          }
+        ]
+      },
+      "framing": "feet knees trunk visible; side/oblique view does not establish 3D or clinical correctness",
+      "pressure_targets": false,
+      "model_schema_mapping": "neutral preparation unit; integration owner must map to current compact model schema before fitting",
+      "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+      "selected_frame_visual_review": {
+        "all_8_actual_selected_frames_reviewed": true,
+        "review_contact_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/selected-frame-review.jpg",
+        "review_contact_sha256": "d5a9c3cd78c45dc2bfe2a85425167835593e8b3cc90c6654a1c278bf1357f5a4",
+        "review_scope": "actor, visibility, loading/support and coarse activity/phase; not clinical correctness or hidden pressure"
+      }
+    },
+    {
+      "unit_id": "emily-bottom-hold-trunk",
+      "source_id": "AjS8ibRzTiU",
+      "family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "assigned_role": "training_pool",
+      "language": "en",
+      "instruction_language": "en",
+      "target_language": "en",
+      "training_input": {
+        "task": "Describe the visible activity and give supported coaching guidance in English.",
+        "frames": [
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-bottom-hold-trunk/frames/frame-01.jpg",
+            "sha256": "93245b791ebc72f3e67184d5e0c22d40a16256b306054905a3dd122181ff535b",
+            "section_pts_seconds": 1.48,
+            "source_pts_seconds": 124.4
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-bottom-hold-trunk/frames/frame-02.jpg",
+            "sha256": "8677df6f15c324ac91f7fd8f4e388b8d98a5003aa5fc46072e8ac3ef84afe40e",
+            "section_pts_seconds": 2.04,
+            "source_pts_seconds": 124.96000000000001
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-bottom-hold-trunk/frames/frame-03.jpg",
+            "sha256": "75508917da92c6749cd4eae257ff98d7ea5a2eabfb417b0a8fe08d5e9261e3c8",
+            "section_pts_seconds": 2.6,
+            "source_pts_seconds": 125.52
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-bottom-hold-trunk/frames/frame-04.jpg",
+            "sha256": "8a85c7b79ae30098104fd381f8b1dd6cf605822c4b1f02fe7036df4479b65245",
+            "section_pts_seconds": 3.16,
+            "source_pts_seconds": 126.08
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-bottom-hold-trunk/frames/frame-05.jpg",
+            "sha256": "5ebde0261485130d9b1823ebb08c031383f7ef5aaadc391e898bb9edaf310a93",
+            "section_pts_seconds": 3.76,
+            "source_pts_seconds": 126.68
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-bottom-hold-trunk/frames/frame-06.jpg",
+            "sha256": "5d088f052c218145f40a21d1a1a408ac985d54d53c75a3c835e8fe617ddd65fc",
+            "section_pts_seconds": 4.32,
+            "source_pts_seconds": 127.24000000000001
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-bottom-hold-trunk/frames/frame-07.jpg",
+            "sha256": "06eacf3c38014a2539627cc64b9a8ddc8aae5469d05362f6b4ad09331dab5393",
+            "section_pts_seconds": 4.88,
+            "source_pts_seconds": 127.8
+          },
+          {
+            "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-bottom-hold-trunk/frames/frame-08.jpg",
+            "sha256": "de255647e3604f8aac40ce5aa2cd79e483389ffe47c60b3f270a08d6f20cce25",
+            "section_pts_seconds": 5.44,
+            "source_pts_seconds": 128.36
+          }
+        ]
+      },
+      "target": {
+        "activity": "squat_hold",
+        "phase": "bottom_hold",
+        "cue": "Maintain your upright torso position."
+      },
+      "cue_categories": [
+        "trunk_back"
+      ],
+      "speech_act": "affirmative_conditional_instruction_or_maintenance",
+      "support_load": "unsupported_unloaded_bodyweight",
+      "intended_person": "single woman in green top",
+      "instruction_evidence": {
+        "segment_ids": [
+          23
+        ],
+        "original_quotes": [
+          "torso is maintaining that upright position"
+        ],
+        "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts/AjS8ibRzTiU/raw-asr.json",
+        "raw_transcript_sha256": "40783ed638a70ab022bcf16baf320fd7be365029782550b1fa3d26bd75d42ced",
+        "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/AjS8ibRzTiU.response.json",
+        "raw_teacher_sha256": "3f65facacd5dc096f0ec5d9d70fc6b9f85c12680354a016eb673109349482ad7"
+      },
+      "visual_window_source_seconds": [
+        124.4,
+        128.4
+      ],
+      "visual_alignment_evidence": "Native row6 at124.74 and127.78s shows bottom hold; standing transition at130.82s excluded from training window. Maintain position, never keep lowering.",
+      "section": {
+        "identity": {
+          "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+          "start_us": 122920000,
+          "end_us": 129920000,
+          "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+        },
+        "source_id": "AjS8ibRzTiU",
+        "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+        "source_url": "https://www.youtube.com/watch?v=AjS8ibRzTiU",
+        "source_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+        "source_start": 122.92,
+        "source_end": 129.92,
+        "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/emily-bottom-hold-trunk/cache/ba31ec6df9c6e3407d98cb0f33ad45d0f510234dd95f62f93ad75eb9720410d9.mkv",
+        "section_sha256": "9e106a6946bbeb6d6946900cee850e03e3f5292592cb1930c6cf3e3e3d65e9e6",
+        "bytes": 977248,
+        "duration_seconds": 7.0,
+        "decode_ok": true,
+        "audio_ok": true,
+        "video_frames": 175,
+        "source_time_mapping": {
+          "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+          "video_offset_seconds": 122.92,
+          "max_frame_mapping_error_seconds": 2.842170943040401e-14,
+          "source_container_start_time_seconds": 0.0,
+          "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+          "audio_offset_seconds": 122.92,
+          "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+          "audio_encoder": "flac_no_AAC_priming",
+          "container": "matroska",
+          "asr_phase_uncertainty_preserved": true
+        },
+        "encoding_seconds": 2.0775175634771585,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+        "cache_hit": false,
+        "selection_ids": [
+          "visual-window"
+        ],
+        "transcript_links": [
+          {
+            "id": 22,
+            "source_start": 118.08,
+            "source_end": 123.98,
+            "included_source_start": 122.92,
+            "included_source_end": 123.98,
+            "text": " get to the bottom and push your weight into your heels you should be able to feel that you're kind",
+            "section_audio_start": 0,
+            "section_audio_end": 1.0600000000000023,
+            "section_video_start": 0,
+            "section_video_end": 1.0600000000000023,
+            "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+            "words": [
+              {
+                "word": " to",
+                "start": 122.0,
+                "end": 122.94,
+                "probability": 0.998046875,
+                "section_audio_start": 0,
+                "section_audio_end": 0.01999999999999602
+              },
+              {
+                "word": " feel",
+                "start": 122.94,
+                "end": 123.24,
+                "probability": 0.9990234375,
+                "section_audio_start": 0.01999999999999602,
+                "section_audio_end": 0.3199999999999932
+              },
+              {
+                "word": " that",
+                "start": 123.24,
+                "end": 123.46,
+                "probability": 0.9921875,
+                "section_audio_start": 0.3199999999999932,
+                "section_audio_end": 0.539999999999992
+              },
+              {
+                "word": " you're",
+                "start": 123.46,
+                "end": 123.78,
+                "probability": 0.98828125,
+                "section_audio_start": 0.539999999999992,
+                "section_audio_end": 0.8599999999999994
+              },
+              {
+                "word": " kind",
+                "start": 123.78,
+                "end": 123.98,
+                "probability": 0.9599609375,
+                "section_audio_start": 0.8599999999999994,
+                "section_audio_end": 1.0600000000000023
+              }
+            ]
+          },
+          {
+            "id": 23,
+            "source_start": 123.98,
+            "source_end": 131.58,
+            "included_source_start": 123.98,
+            "included_source_end": 129.92,
+            "text": " of pressing back and that your torso is maintaining that upright position. As a quick last note if you",
+            "section_audio_start": 1.0600000000000023,
+            "section_audio_end": 6.999999999999986,
+            "section_video_start": 1.0600000000000023,
+            "section_video_end": 6.999999999999986,
+            "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+            "words": [
+              {
+                "word": " of",
+                "start": 123.98,
+                "end": 124.08,
+                "probability": 0.99951171875,
+                "section_audio_start": 1.0600000000000023,
+                "section_audio_end": 1.1599999999999966
+              },
+              {
+                "word": " pressing",
+                "start": 124.08,
+                "end": 124.6,
+                "probability": 0.99951171875,
+                "section_audio_start": 1.1599999999999966,
+                "section_audio_end": 1.6799999999999926
+              },
+              {
+                "word": " back",
+                "start": 124.6,
+                "end": 124.94,
+                "probability": 0.9990234375,
+                "section_audio_start": 1.6799999999999926,
+                "section_audio_end": 2.019999999999996
+              },
+              {
+                "word": " and",
+                "start": 124.94,
+                "end": 125.46,
+                "probability": 0.98046875,
+                "section_audio_start": 2.019999999999996,
+                "section_audio_end": 2.539999999999992
+              },
+              {
+                "word": " that",
+                "start": 125.46,
+                "end": 125.56,
+                "probability": 0.994140625,
+                "section_audio_start": 2.539999999999992,
+                "section_audio_end": 2.6400000000000006
+              },
+              {
+                "word": " your",
+                "start": 125.56,
+                "end": 125.7,
+                "probability": 0.99658203125,
+                "section_audio_start": 2.6400000000000006,
+                "section_audio_end": 2.780000000000001
+              },
+              {
+                "word": " torso",
+                "start": 125.7,
+                "end": 126.16,
+                "probability": 0.99951171875,
+                "section_audio_start": 2.780000000000001,
+                "section_audio_end": 3.239999999999995
+              },
+              {
+                "word": " is",
+                "start": 126.16,
+                "end": 127.04,
+                "probability": 0.99609375,
+                "section_audio_start": 3.239999999999995,
+                "section_audio_end": 4.1200000000000045
+              },
+              {
+                "word": " maintaining",
+                "start": 127.04,
+                "end": 127.7,
+                "probability": 0.99267578125,
+                "section_audio_start": 4.1200000000000045,
+                "section_audio_end": 4.780000000000001
+              },
+              {
+                "word": " that",
+                "start": 127.7,
+                "end": 127.92,
+                "probability": 0.98583984375,
+                "section_audio_start": 4.780000000000001,
+                "section_audio_end": 5.0
+              },
+              {
+                "word": " upright",
+                "start": 127.92,
+                "end": 128.3,
+                "probability": 0.99169921875,
+                "section_audio_start": 5.0,
+                "section_audio_end": 5.38000000000001
+              },
+              {
+                "word": " position.",
+                "start": 128.3,
+                "end": 128.84,
+                "probability": 0.9990234375,
+                "section_audio_start": 5.38000000000001,
+                "section_audio_end": 5.920000000000002
+              }
+            ]
+          }
+        ]
+      },
+      "framing": "feet knees trunk visible; side/oblique view does not establish 3D or clinical correctness",
+      "pressure_targets": false,
+      "model_schema_mapping": "neutral preparation unit; integration owner must map to current compact model schema before fitting",
+      "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+      "selected_frame_visual_review": {
+        "all_8_actual_selected_frames_reviewed": true,
+        "review_contact_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/selected-frame-review.jpg",
+        "review_contact_sha256": "d5a9c3cd78c45dc2bfe2a85425167835593e8b3cc90c6654a1c278bf1357f5a4",
+        "review_scope": "actor, visibility, loading/support and coarse activity/phase; not clinical correctness or hidden pressure"
+      }
+    }
+  ],
+  "section_format": "Matroska H264/FLAC; lossless audio avoids AAC priming and MP4 discard edit; actual decoded frame count and PTS mapping checked per section",
+  "source_language": "These first3sources have English speech; source translations not needed for this packet",
+  "readiness": "checked neutral supervision units; training owner must map compact activity/phase/cue schema and reject if incompatible; not fitted or independently evaluated"
+}

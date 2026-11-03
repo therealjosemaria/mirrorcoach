@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "recording": "marine",
+      "frames": 224,
+      "outputs_records_partials_exactly_unchanged": true
+    },
+    {
+      "recording": "mmfit16",
+      "frames": 384,
+      "outputs_records_partials_exactly_unchanged": true
+    },
+    {
+      "recording": "mmfit20",
+      "frames": 448,
+      "outputs_records_partials_exactly_unchanged": true
+    }
+  ],
+  "motion_model_sha256": "73b6bbff01ccfae3bc5a9e2f12047080c219f415c2ba652c7a48f56d9405161d",
+  "posture_model_sha256": "d6ccc7f91453f2bd07fbdd6b8a7c24dc26d5e8df269a823d5b2c4c19eac63938",
+  "invalid_input_cases": 11,
+  "limits": "Software regression only; no tuning or extra model-accuracy evidence."
+}

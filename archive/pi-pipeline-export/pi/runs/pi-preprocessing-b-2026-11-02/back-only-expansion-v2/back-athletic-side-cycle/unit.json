@@ -1,0 +1,234 @@
+{
+  "unit_id": "back-athletic-side-cycle",
+  "source_id": "WTaypN04omQ",
+  "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+  "publisher": "Athletic Expression",
+  "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+  "assigned_role": "training_pool",
+  "source_language": "en-orig",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "trunk_back"
+  ],
+  "target": {
+    "activity": "squat",
+    "phase": "squat_cycle",
+    "cue": "Keep your back straight."
+  },
+  "supports": [
+    {
+      "segment_id": 21,
+      "source_context_segment_ids": [
+        "21",
+        "23"
+      ],
+      "source_quote": "our back we're are nice flat back right nice straight back",
+      "English_support": "our back we're are nice flat back right nice straight back",
+      "raw_teacher_cue": "Keep back flat and straight",
+      "cross_segment_support_repaired_from_adjacent_original_text": true
+    }
+  ],
+  "visual_window_source_seconds": [
+    23.1,
+    25.5
+  ],
+  "speech_act": "maintenance_instruction",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/WTaypN04omQ.response.json",
+  "raw_teacher_sha256": "b6409b5b03887884794e5b0b2d408b8b62195f32c95ab9028ba7857ffbd7b326",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/WTaypN04omQ/raw-asr.json",
+  "raw_transcript_sha256": "9230d467bf9c4c6d0faf45691f96d7d5b18d8dc2c1486153b3f636b6781fdc97",
+  "original_instruction_windows": [
+    {
+      "id": 21,
+      "start": 22.92,
+      "end": 25.0,
+      "text": "our back we're are nice flat back right"
+    },
+    {
+      "id": 23,
+      "start": 25.0,
+      "end": 28.119,
+      "text": "nice straight back if I go too low"
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Back-only visible window selected independently of narration timing; original spoken instruction retained separately; excludes loads, cuts or answer captions where appropriate",
+  "readiness": "checked_supervision_unit_ready_for_training_owner_schema_mapping",
+  "training_input": {
+    "task": "For single man in gray top and maroon trousers, describe the visible activity and phase, then give one back or trunk posture cue in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-athletic-side-cycle/frames/frame-01.jpg",
+        "sha256": "a297cd5184e02eba289d6407247d23253c7ddcf74018f4392881d6fc416f0a3d",
+        "section_pts_seconds": 1.5,
+        "source_pts_seconds": 23.1
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-athletic-side-cycle/frames/frame-02.jpg",
+        "sha256": "68764f187c165e9358cf0bad5d409179e337ec35eb2da9da3f5714c40caaa7cf",
+        "section_pts_seconds": 1.833,
+        "source_pts_seconds": 23.433
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-athletic-side-cycle/frames/frame-03.jpg",
+        "sha256": "e79420e708c68dcac4b908bc157dbcdfb653873729fb534be80f4d0962b91038",
+        "section_pts_seconds": 2.167,
+        "source_pts_seconds": 23.767000000000003
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-athletic-side-cycle/frames/frame-04.jpg",
+        "sha256": "e37facdf9f4e3c454d48365bbf6eb537a26fd01912ff30b00658a224704e944a",
+        "section_pts_seconds": 2.5,
+        "source_pts_seconds": 24.1
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-athletic-side-cycle/frames/frame-05.jpg",
+        "sha256": "f69b4c51b3e303aa48c47179141121201f3d764a2ecb670a4f5b173ccad4a6b4",
+        "section_pts_seconds": 2.867,
+        "source_pts_seconds": 24.467000000000002
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-athletic-side-cycle/frames/frame-06.jpg",
+        "sha256": "1b80095086bf8c025d2c4e3d60ee79ce64b5d8312a577ce33fea01c0c396f843",
+        "section_pts_seconds": 3.2,
+        "source_pts_seconds": 24.8
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-athletic-side-cycle/frames/frame-07.jpg",
+        "sha256": "4659a1acfbbc3f7258e4c7c43cda0f880d8506a908db05830db1fc1abcbe8eaf",
+        "section_pts_seconds": 3.533,
+        "source_pts_seconds": 25.133000000000003
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-athletic-side-cycle/frames/frame-08.jpg",
+        "sha256": "ba1f8b35df4285e9700dc2e0c99a612e8f80a2080f21784d614f7efb821e7476",
+        "section_pts_seconds": 3.867,
+        "source_pts_seconds": 25.467000000000002
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "start_us": 21600000,
+      "end_us": 27000000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "WTaypN04omQ",
+    "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+    "source_url": "https://www.youtube.com/watch?v=WTaypN04omQ",
+    "source_family": "Athletic Expression",
+    "source_start": 21.6,
+    "source_end": 27.0,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/WTaypN04omQ/cache/52a70d2d7e5a8cb71b6269f2ce9305802a1a8720afc2f0af951117eb183d3a0c.mkv",
+    "section_sha256": "9c09063f13522b8d457cd9459c8231d01e5895abe35edfe4927266336e3a7a6d",
+    "bytes": 1129587,
+    "duration_seconds": 5.400332999999999,
+    "container_duration_seconds": 5.4,
+    "decoded_audio_end_seconds": 5.4000204081632655,
+    "decoded_video_end_seconds": 5.400332999999999,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 162,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 21.6,
+      "max_frame_mapping_error_seconds": 0.00033300000000124896,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 21.600022675736962,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.8397506885230541,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": null,
+    "cache_hit": false,
+    "selection_ids": [
+      "back-athletic-side-cycle"
+    ],
+    "transcript_links": [
+      {
+        "id": 17,
+        "source_start": 19.119,
+        "source_end": 21.64,
+        "included_source_start": 21.6,
+        "included_source_end": 21.64,
+        "text": "keeping that good tension now from the",
+        "section_audio_start": 0,
+        "section_audio_end": 0.03997732426303813,
+        "section_video_start": 0,
+        "section_video_end": 0.03999999999999915,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 19,
+        "source_start": 21.64,
+        "source_end": 22.92,
+        "included_source_start": 21.64,
+        "included_source_end": 22.92,
+        "text": "side we're going to talk about depth and",
+        "section_audio_start": 0.03997732426303813,
+        "section_audio_end": 1.3199773242630393,
+        "section_video_start": 0.03999999999999915,
+        "section_video_end": 1.3200000000000003,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 21,
+        "source_start": 22.92,
+        "source_end": 25.0,
+        "included_source_start": 22.92,
+        "included_source_end": 25.0,
+        "text": "our back we're are nice flat back right",
+        "section_audio_start": 1.3199773242630393,
+        "section_audio_end": 3.3999773242630376,
+        "section_video_start": 1.3200000000000003,
+        "section_video_end": 3.3999999999999986,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 23,
+        "source_start": 25.0,
+        "source_end": 28.119,
+        "included_source_start": 25.0,
+        "included_source_end": 27.0,
+        "text": "nice straight back if I go too low",
+        "section_audio_start": 3.3999773242630376,
+        "section_audio_end": 5.399977324263038,
+        "section_video_start": 3.3999999999999986,
+        "section_video_end": 5.399999999999999,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "back-athletic-side-cycle",
+      "start": 23.1,
+      "end": 25.5,
+      "text": "our back we're are nice flat back right nice straight back if I go too low",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ],
+  "intended_person": "single man in gray top and maroon trousers",
+  "variant": "ordinary_unloaded_bodyweight_squat",
+  "posture_correctness_label": "Not asserted: source-prescribed qualitative instruction, not a universal spinal angle, diagnosis or detected defect.",
+  "visual_alignment_evidence": "All8actualframes show one side-view squat repetition with torso silhouette visible. Window is the first source-prescribed flat-back demonstration, excluding later deeper contrast discussion. Instruction is conditional, not an observed-defect or clinical label.",
+  "support_load": "unsupported_unloaded_bodyweight",
+  "applicability": "Conditional instruction for this source demonstration; not a universal stance/range rule or assessment of a current defect.",
+  "framing": "Target body region visible; 2D views do not establish hidden pressure, muscle activation or clinical/3D spinal correctness.",
+  "source_language_evidence": "Source-bound machine transcript with native quote; language metadata and semantic quality reviewed for these selected instructions.",
+  "model_input_language": "English task and actual image frames only; native source quotes remain sidecar evidence.",
+  "selected_frames_reviewed": 8
+}

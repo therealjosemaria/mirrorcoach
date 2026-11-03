@@ -1,0 +1,261 @@
+{
+  "model": "FitCoach fitness encoder/classifier; frozen weights",
+  "source_revision": "a573ee0b98938b81c1b3e19f94c5fab5d1856f26",
+  "checkpoint_sha256": "81354a5a074e5fabeb17271462aa644afb6fe4a91371dc426ef9f4406a96aef5",
+  "label_sha256": "721e0b155fcc3211cdba84a804b59e483c2f615d35a693a90360b4f5b5b5a741",
+  "original_checkpoint_bytes": 157515969,
+  "inference_checkpoint_bytes": 73231597,
+  "inference_checkpoint_sha256": "b4e9c89f2683f107f60cd91672060ad1de07edc86ce9b70a4082d2d245bd2d7e",
+  "loaded_tensors": 184,
+  "excluded_detector_tensors": [
+    "module.cnn_detector_bloc.0.conv.bias",
+    "module.cnn_detector_bloc.0.conv.weight",
+    "module.cnn_detector_bloc.1.conv.bias",
+    "module.cnn_detector_bloc.1.conv.weight",
+    "module.cnn_detector_bloc.2.conv.bias",
+    "module.cnn_detector_bloc.2.conv.weight",
+    "module.cnn_detector_bloc.3.conv.bias",
+    "module.cnn_detector_bloc.3.conv.weight",
+    "module.cnn_detector_bloc.4.conv.bias",
+    "module.cnn_detector_bloc.4.conv.weight",
+    "module.detector_1.0.conv.bias",
+    "module.detector_1.0.conv.weight",
+    "module.detector_1.1.conv.bias",
+    "module.detector_1.1.conv.weight",
+    "module.detector_2.0.conv.bias",
+    "module.detector_2.0.conv.weight",
+    "module.detector_2.1.conv.bias",
+    "module.detector_2.1.conv.weight",
+    "module.upsampler.0.conv.bias",
+    "module.upsampler.0.conv.weight"
+  ],
+  "parameter_count": 18293087,
+  "class_count": 3031,
+  "curl_labels": [],
+  "torch": "2.15.0",
+  "host": "macOS-26.6.1-arm64-arm-64bit",
+  "device": "cpu",
+  "threads": 4,
+  "results": [
+    {
+      "video": "benchmarks/private/offline/videos/12minuteathlete-air-squat-motion.mp4",
+      "video_sha256": "62e7eae866c96b902dcf6f8acf6dea59012761b5f874cbdd3d89e67fbbedb1c7",
+      "horizontal_flip": false,
+      "sample_fps": 16,
+      "sampled_frames": 96,
+      "prediction_steps": 24,
+      "processed_video_seconds": 6.039366666666667,
+      "elapsed_seconds": 29.62903175014071,
+      "sampled_frames_per_wall_second": 3.2400653794413676,
+      "frame_call_ms_median": 0.2689789980649948,
+      "frame_call_ms_p95": 1100.7161774905398,
+      "top_mean_labels": [
+        {
+          "label": "standing",
+          "mean_sigmoid_score": 0.9921483993530273
+        },
+        {
+          "label": "fully_visible",
+          "mean_sigmoid_score": 0.8037827610969543
+        },
+        {
+          "label": "user_too_close",
+          "mean_sigmoid_score": 0.3137640655040741
+        },
+        {
+          "label": "fully_visible_not_h_centered",
+          "mean_sigmoid_score": 0.12167748063802719
+        },
+        {
+          "label": "fully_visible_not_v_centered",
+          "mean_sigmoid_score": 0.09541159123182297
+        },
+        {
+          "label": "user_too_far",
+          "mean_sigmoid_score": 0.050771865993738174
+        },
+        {
+          "label": "head_not_visible",
+          "mean_sigmoid_score": 0.021621907129883766
+        },
+        {
+          "label": "counting - background",
+          "mean_sigmoid_score": 0.01008425559848547
+        },
+        {
+          "label": "right_not_visible_upright",
+          "mean_sigmoid_score": 0.0052335518412292
+        },
+        {
+          "label": "feet_not_visible",
+          "mean_sigmoid_score": 0.004483004566282034
+        }
+      ],
+      "top_label_families": [
+        {
+          "label_family": "standing",
+          "mean_max_variant_score": 0.9921483993530273
+        },
+        {
+          "label_family": "fully_visible",
+          "mean_max_variant_score": 0.8037827610969543
+        },
+        {
+          "label_family": "user_too_close",
+          "mean_max_variant_score": 0.31376412510871887
+        },
+        {
+          "label_family": "fully_visible_not_h_centered",
+          "mean_max_variant_score": 0.1216774582862854
+        },
+        {
+          "label_family": "fully_visible_not_v_centered",
+          "mean_max_variant_score": 0.09541159123182297
+        },
+        {
+          "label_family": "user_too_far",
+          "mean_max_variant_score": 0.050771865993738174
+        },
+        {
+          "label_family": "head_not_visible",
+          "mean_max_variant_score": 0.021621912717819214
+        },
+        {
+          "label_family": "counting",
+          "mean_max_variant_score": 0.01008425559848547
+        },
+        {
+          "label_family": "right_not_visible_upright",
+          "mean_max_variant_score": 0.005233552306890488
+        },
+        {
+          "label_family": "feet_not_visible",
+          "mean_max_variant_score": 0.004483005031943321
+        }
+      ],
+      "timeline": [
+        {
+          "seconds": 0.20020000000000002,
+          "top_label": "standing",
+          "sigmoid_score": 0.9979471564292908
+        },
+        {
+          "seconds": 0.46713333333333334,
+          "top_label": "standing",
+          "sigmoid_score": 0.995646059513092
+        },
+        {
+          "seconds": 0.7007,
+          "top_label": "standing",
+          "sigmoid_score": 0.9844356179237366
+        },
+        {
+          "seconds": 0.9676333333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9681744575500488
+        },
+        {
+          "seconds": 1.2012,
+          "top_label": "standing",
+          "sigmoid_score": 0.9477382898330688
+        },
+        {
+          "seconds": 1.4681333333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9948705434799194
+        },
+        {
+          "seconds": 1.7017,
+          "top_label": "standing",
+          "sigmoid_score": 0.9942637085914612
+        },
+        {
+          "seconds": 1.9686333333333335,
+          "top_label": "standing",
+          "sigmoid_score": 0.9945924878120422
+        },
+        {
+          "seconds": 2.2022,
+          "top_label": "standing",
+          "sigmoid_score": 0.995461642742157
+        },
+        {
+          "seconds": 2.469133333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9974998831748962
+        },
+        {
+          "seconds": 2.7027,
+          "top_label": "standing",
+          "sigmoid_score": 0.9986107349395752
+        },
+        {
+          "seconds": 2.9696333333333333,
+          "top_label": "standing",
+          "sigmoid_score": 0.9985717535018921
+        },
+        {
+          "seconds": 3.2032000000000003,
+          "top_label": "standing",
+          "sigmoid_score": 0.9980685114860535
+        },
+        {
+          "seconds": 3.4701333333333335,
+          "top_label": "standing",
+          "sigmoid_score": 0.9974943399429321
+        },
+        {
+          "seconds": 3.7037,
+          "top_label": "standing",
+          "sigmoid_score": 0.9968389272689819
+        },
+        {
+          "seconds": 3.9706333333333332,
+          "top_label": "standing",
+          "sigmoid_score": 0.9959449172019958
+        },
+        {
+          "seconds": 4.2042,
+          "top_label": "standing",
+          "sigmoid_score": 0.9944884777069092
+        },
+        {
+          "seconds": 4.437766666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9956236481666565
+        },
+        {
+          "seconds": 4.7047,
+          "top_label": "standing",
+          "sigmoid_score": 0.995136559009552
+        },
+        {
+          "seconds": 4.938266666666666,
+          "top_label": "standing",
+          "sigmoid_score": 0.9945961833000183
+        },
+        {
+          "seconds": 5.2052000000000005,
+          "top_label": "standing",
+          "sigmoid_score": 0.995060384273529
+        },
+        {
+          "seconds": 5.438766666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.9947498440742493
+        },
+        {
+          "seconds": 5.7057,
+          "top_label": "standing",
+          "sigmoid_score": 0.9940723776817322
+        },
+        {
+          "seconds": 5.939266666666667,
+          "top_label": "standing",
+          "sigmoid_score": 0.991675853729248
+        }
+      ],
+      "limits": "Uncalibrated scores; no expert form labels, rep counts or Pi/audio latency measurement."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "_cejdPlc4qw",
+      "source_family": "UCALHtFFTBZZzei2ODpGnJ5w",
+      "split": "development",
+      "rights_status": "Creative Commons Attribution license (reuse allowed)",
+      "declared_context": "cardio-calisthenic air squat with demonstrationholds; pace/footdirectioninstructionsconditional; footdirectiondiffersfromEmily,doNOTresolveconflictbymajority",
+      "segments": [
+        {
+          "id": "paul-3-4",
+          "start": 14.28,
+          "end": 22.0,
+          "text": "that mean? That means we have our feet at hip width apart, our feet are facing forward, we don't have our feet turned outward like ducks, we drive our knees",
+          "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth"
+        },
+        {
+          "id": "paul-7-7",
+          "start": 31.94,
+          "end": 37.0,
+          "text": "of the movement. So feet through the floor, knees driving out, sink those hips down low,",
+          "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth"
+        },
+        {
+          "id": "paul-8-8",
+          "start": 37.54,
+          "end": 43.08,
+          "text": "abs nice and tight. We want to exhale as we come up, deep breath in as we go back down.",
+          "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "source-cues-v1",
+    "prompt_sha256": "4696758ff24c9632d40a6001b8469aa97fea8e69d796175d5bd242ec26d915f6",
+    "max_output_tokens": 1600
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "paul-3-4",
+        "support": "feet at hip width apart, our feet are facing forward, we don't have our feet turned outward",
+        "instruction_paraphrase": "Position feet hip-width apart facing forward, avoiding outward toe rotation.",
+        "exercise": "air squat",
+        "variant": "cardio-calisthenic",
+        "phase": "stance_instruction_spans_standing_and_squat_cycles",
+        "applicability": "conditional; foot direction differs from Emily, do not resolve conflict by majority",
+        "uncertainty": "machine English ASR not listened; source instruction not universal biomechanical truth",
+        "start": 14.28,
+        "end": 22.0,
+        "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth"
+      },
+      {
+        "segment_id": "paul-7-7",
+        "support": "knees driving out",
+        "instruction_paraphrase": "Direct knees outward during this instructor\u2019s air-squat demonstration.",
+        "exercise": "air squat",
+        "variant": "cardio-calisthenic",
+        "phase": "instruction_spans_multiple_movement_phases",
+        "applicability": "conditional; pace/foot direction instructions",
+        "uncertainty": "machine English ASR not listened; source instruction not universal biomechanical truth",
+        "start": 31.94,
+        "end": 37.0,
+        "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth"
+      }
+    ],
+    "abstentions": []
+  },
+  "response_model": "Qwen/Qwen3.8-27B-FP8",
+  "response_id": "chatcmpl-a7eeb146e88ab60e",
+  "usage": {
+    "prompt_tokens": 511,
+    "total_tokens": 953,
+    "completion_tokens": 442,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_seconds": 4.907180500216782,
+  "cache_hit": false,
+  "validation": "schema, exact support, timestamps and coverage only; semantic appropriateness not independently verified",
+  "local_derivation": {
+    "original_cached_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/aligned-batch-2026-11-02/batch02/_cejdPlc4qw/teacher-extraction.json",
+    "original_sha256": "7bf081c606abea1a6edc1488e56908d5b4a83e0d1936d16e041ff10bba79d4e8",
+    "kind": "geometry_only_subset_and_exact_support_narrowing",
+    "new_university_request": false,
+    "excluded_targets": [
+      "foot_pressure",
+      "muscle_activation",
+      "breathing"
+    ],
+    "do_not_interpret_as_new_teacher_response": true
+  }
+}

@@ -1,0 +1,578 @@
+{
+  "events": [
+    {
+      "event": "started",
+      "elapsed": 0.009792708326131105,
+      "packet_sha256": "52f921e03b8b38a90efd04c1de39e089d83738d6dc5237fd179fca411108b619",
+      "fit_rows": 6,
+      "development_rows": 6,
+      "max_updates_per_arm": 48,
+      "parent_hashes": {
+        "adapters.safetensors": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+        "optimizer_state.safetensors": "1affe19a413637349e02e96ac2394430357c1fa2ab00ed92a2fa3bbac056a56a"
+      }
+    },
+    {
+      "event": "restored",
+      "elapsed": 3.0718244169838727,
+      "arm": "control",
+      "global_step": 152,
+      "effective_lr": 1.9999999494757503e-05,
+      "parent_hashes": {
+        "adapters.safetensors": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+        "optimizer_state.safetensors": "1affe19a413637349e02e96ac2394430357c1fa2ab00ed92a2fa3bbac056a56a"
+      }
+    },
+    {
+      "event": "preflight_complete",
+      "elapsed": 3.591635917313397,
+      "arm": "control",
+      "rows": 12,
+      "all_visual_tokens_288": true,
+      "fit_targets": [
+        {
+          "activity": "squat",
+          "cue": "Keep your chest lifted.",
+          "correction": null,
+          "unknown": "Necessary correction is not established."
+        },
+        {
+          "activity": "squat",
+          "cue": "Keep your chest up.",
+          "correction": null,
+          "unknown": "Necessary correction is not established."
+        },
+        {
+          "activity": "hold",
+          "cue": "Keep your torso steady in this hold.",
+          "correction": null,
+          "unknown": "Necessary correction is not established."
+        },
+        {
+          "activity": "standing",
+          "cue": "Keep your chest up.",
+          "correction": null,
+          "unknown": "Necessary correction is not established."
+        },
+        {
+          "activity": "standing",
+          "cue": null,
+          "correction": null,
+          "unknown": "Necessary correction is not established."
+        },
+        {
+          "activity": "insufficient_view",
+          "cue": null,
+          "correction": null,
+          "unknown": "The full torso is not visible."
+        }
+      ]
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 11.495232250075787,
+      "arm": "control",
+      "label": "baseline-development",
+      "complete": 2,
+      "total": 6,
+      "supported": 0
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 19.125396833289415,
+      "arm": "control",
+      "label": "baseline-fit",
+      "complete": 0,
+      "total": 6,
+      "supported": 0
+    },
+    {
+      "event": "retention",
+      "elapsed": 28.97595512494445,
+      "arm": "control",
+      "label": "baseline",
+      "same_six_preserved": true,
+      "correct": 6
+    },
+    {
+      "event": "learning_check",
+      "elapsed": 38.92766237538308,
+      "arm": "control",
+      "updates": 6,
+      "global_step": 158,
+      "latest_loss": 0.7787513732910156
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 46.833937083370984,
+      "arm": "control",
+      "label": "fit-after-6",
+      "complete": 0,
+      "total": 6,
+      "supported": 0
+    },
+    {
+      "event": "retention",
+      "elapsed": 56.619466667063534,
+      "arm": "control",
+      "label": "after-6",
+      "same_six_preserved": true,
+      "correct": 6
+    },
+    {
+      "event": "learning_check",
+      "elapsed": 66.26406470825896,
+      "arm": "control",
+      "updates": 12,
+      "global_step": 164,
+      "latest_loss": 0.45375481247901917
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 74.19222524994984,
+      "arm": "control",
+      "label": "fit-after-12",
+      "complete": 0,
+      "total": 6,
+      "supported": 0
+    },
+    {
+      "event": "retention",
+      "elapsed": 84.0563215422444,
+      "arm": "control",
+      "label": "after-12",
+      "same_six_preserved": true,
+      "correct": 6
+    },
+    {
+      "event": "learning_check",
+      "elapsed": 104.40091304201633,
+      "arm": "control",
+      "updates": 24,
+      "global_step": 176,
+      "latest_loss": 1.1037780046463013
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 112.4229606250301,
+      "arm": "control",
+      "label": "fit-after-24",
+      "complete": 3,
+      "total": 6,
+      "supported": 3
+    },
+    {
+      "event": "retention",
+      "elapsed": 122.42134337499738,
+      "arm": "control",
+      "label": "after-24",
+      "same_six_preserved": true,
+      "correct": 6
+    },
+    {
+      "event": "learning_check",
+      "elapsed": 162.04458512505516,
+      "arm": "control",
+      "updates": 48,
+      "global_step": 200,
+      "latest_loss": 0.18253764510154724
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 169.75460762530565,
+      "arm": "control",
+      "label": "fit-after-48",
+      "complete": 3,
+      "total": 6,
+      "supported": 3
+    },
+    {
+      "event": "retention",
+      "elapsed": 181.46207191701978,
+      "arm": "control",
+      "label": "after-48",
+      "same_six_preserved": false,
+      "correct": 5
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 189.41839258326218,
+      "arm": "control",
+      "label": "terminal-development",
+      "complete": 3,
+      "total": 6,
+      "supported": 3
+    },
+    {
+      "event": "arm_complete",
+      "elapsed": 203.9827983751893,
+      "arm": "control",
+      "result": {
+        "updates": 48,
+        "global_step": 200,
+        "stop_reason": "same-case_retention_regression",
+        "optimizer_seconds": 78.86482416884974,
+        "base_frozen": true,
+        "adapter_tensors_changed": 16,
+        "reload_exact": true,
+        "baseline_complete": 2,
+        "terminal_complete": 3,
+        "terminal_supported_cues": 3,
+        "terminal_unsupported": 3,
+        "peak_mlx_bytes": 5136372786
+      }
+    },
+    {
+      "event": "restored",
+      "elapsed": 205.86685041710734,
+      "arm": "paired",
+      "global_step": 152,
+      "effective_lr": 1.9999999494757503e-05,
+      "parent_hashes": {
+        "adapters.safetensors": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+        "optimizer_state.safetensors": "1affe19a413637349e02e96ac2394430357c1fa2ab00ed92a2fa3bbac056a56a"
+      }
+    },
+    {
+      "event": "preflight_complete",
+      "elapsed": 206.32863966701552,
+      "arm": "paired",
+      "rows": 12,
+      "all_visual_tokens_288": true,
+      "fit_targets": [
+        {
+          "activity": "squat",
+          "cue": "Keep your chest lifted.",
+          "correction": null,
+          "unknown": "Necessary correction is not established."
+        },
+        {
+          "activity": "squat",
+          "cue": "Keep your chest up.",
+          "correction": null,
+          "unknown": "Necessary correction is not established."
+        },
+        {
+          "activity": "hold",
+          "cue": "Keep your torso steady in this hold.",
+          "correction": null,
+          "unknown": "Necessary correction is not established."
+        },
+        {
+          "activity": "standing",
+          "cue": "Keep your chest up.",
+          "correction": null,
+          "unknown": "Necessary correction is not established."
+        },
+        {
+          "activity": "standing",
+          "cue": null,
+          "correction": null,
+          "unknown": "Necessary correction is not established."
+        },
+        {
+          "activity": "insufficient_view",
+          "cue": null,
+          "correction": null,
+          "unknown": "The full torso is not visible."
+        }
+      ]
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 214.2674082503654,
+      "arm": "paired",
+      "label": "baseline-development",
+      "complete": 2,
+      "total": 6,
+      "supported": 0
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 222.0759922079742,
+      "arm": "paired",
+      "label": "baseline-fit",
+      "complete": 0,
+      "total": 6,
+      "supported": 0
+    },
+    {
+      "event": "retention",
+      "elapsed": 232.02087300037965,
+      "arm": "paired",
+      "label": "baseline",
+      "same_six_preserved": true,
+      "correct": 6
+    },
+    {
+      "event": "learning_check",
+      "elapsed": 241.94366100011393,
+      "arm": "paired",
+      "updates": 6,
+      "global_step": 158,
+      "latest_loss": 0.7511231303215027
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 249.92225558310747,
+      "arm": "paired",
+      "label": "fit-after-6",
+      "complete": 0,
+      "total": 6,
+      "supported": 0
+    },
+    {
+      "event": "retention",
+      "elapsed": 259.8499877923168,
+      "arm": "paired",
+      "label": "after-6",
+      "same_six_preserved": true,
+      "correct": 6
+    },
+    {
+      "event": "learning_check",
+      "elapsed": 269.79126670816913,
+      "arm": "paired",
+      "updates": 12,
+      "global_step": 164,
+      "latest_loss": 0.45065099000930786
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 277.79498100001365,
+      "arm": "paired",
+      "label": "fit-after-12",
+      "complete": 0,
+      "total": 6,
+      "supported": 0
+    },
+    {
+      "event": "retention",
+      "elapsed": 287.78789808321744,
+      "arm": "paired",
+      "label": "after-12",
+      "same_six_preserved": true,
+      "correct": 6
+    },
+    {
+      "event": "learning_check",
+      "elapsed": 307.0994347501546,
+      "arm": "paired",
+      "updates": 24,
+      "global_step": 176,
+      "latest_loss": 1.1070382595062256
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 315.1036396250129,
+      "arm": "paired",
+      "label": "fit-after-24",
+      "complete": 2,
+      "total": 6,
+      "supported": 2
+    },
+    {
+      "event": "retention",
+      "elapsed": 325.15876787528396,
+      "arm": "paired",
+      "label": "after-24",
+      "same_six_preserved": true,
+      "correct": 6
+    },
+    {
+      "event": "learning_check",
+      "elapsed": 363.74787262501195,
+      "arm": "paired",
+      "updates": 48,
+      "global_step": 200,
+      "latest_loss": 0.18097630143165588
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 371.62218195805326,
+      "arm": "paired",
+      "label": "fit-after-48",
+      "complete": 3,
+      "total": 6,
+      "supported": 3
+    },
+    {
+      "event": "retention",
+      "elapsed": 381.5137845422141,
+      "arm": "paired",
+      "label": "after-48",
+      "same_six_preserved": false,
+      "correct": 5
+    },
+    {
+      "event": "evaluation",
+      "elapsed": 389.33492362499237,
+      "arm": "paired",
+      "label": "terminal-development",
+      "complete": 3,
+      "total": 6,
+      "supported": 3
+    },
+    {
+      "event": "arm_complete",
+      "elapsed": 403.6942656249739,
+      "arm": "paired",
+      "result": {
+        "updates": 48,
+        "global_step": 200,
+        "stop_reason": "same-case_retention_regression",
+        "optimizer_seconds": 76.99335358152166,
+        "base_frozen": true,
+        "adapter_tensors_changed": 16,
+        "reload_exact": true,
+        "baseline_complete": 2,
+        "terminal_complete": 3,
+        "terminal_supported_cues": 3,
+        "terminal_unsupported": 3,
+        "peak_mlx_bytes": 5136372806
+      }
+    },
+    {
+      "event": "complete",
+      "elapsed": 403.69490025006235,
+      "results": {
+        "control": {
+          "updates": 48,
+          "global_step": 200,
+          "stop_reason": "same-case_retention_regression",
+          "optimizer_seconds": 78.86482416884974,
+          "base_frozen": true,
+          "adapter_tensors_changed": 16,
+          "reload_exact": true,
+          "baseline_complete": 2,
+          "terminal_complete": 3,
+          "terminal_supported_cues": 3,
+          "terminal_unsupported": 3,
+          "peak_mlx_bytes": 5136372786
+        },
+        "paired": {
+          "updates": 48,
+          "global_step": 200,
+          "stop_reason": "same-case_retention_regression",
+          "optimizer_seconds": 76.99335358152166,
+          "base_frozen": true,
+          "adapter_tensors_changed": 16,
+          "reload_exact": true,
+          "baseline_complete": 2,
+          "terminal_complete": 3,
+          "terminal_supported_cues": 3,
+          "terminal_unsupported": 3,
+          "peak_mlx_bytes": 5136372806
+        }
+      },
+      "total_seconds": 403.69489866727963,
+      "status": "complete"
+    }
+  ],
+  "status": "complete",
+  "packet_sha256": "52f921e03b8b38a90efd04c1de39e089d83738d6dc5237fd179fca411108b619",
+  "fit_rows": 6,
+  "development_rows": 6,
+  "max_updates_per_arm": 48,
+  "parent_hashes": {
+    "adapters.safetensors": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+    "optimizer_state.safetensors": "1affe19a413637349e02e96ac2394430357c1fa2ab00ed92a2fa3bbac056a56a"
+  },
+  "event": "complete",
+  "arm": "paired",
+  "global_step": 200,
+  "effective_lr": 1.9999999494757503e-05,
+  "rows": 12,
+  "all_visual_tokens_288": true,
+  "fit_targets": [
+    {
+      "activity": "squat",
+      "cue": "Keep your chest lifted.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    {
+      "activity": "squat",
+      "cue": "Keep your chest up.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    {
+      "activity": "hold",
+      "cue": "Keep your torso steady in this hold.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    {
+      "activity": "standing",
+      "cue": "Keep your chest up.",
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    {
+      "activity": "standing",
+      "cue": null,
+      "correction": null,
+      "unknown": "Necessary correction is not established."
+    },
+    {
+      "activity": "insufficient_view",
+      "cue": null,
+      "correction": null,
+      "unknown": "The full torso is not visible."
+    }
+  ],
+  "label": "terminal-development",
+  "complete": 3,
+  "total": 6,
+  "supported": 3,
+  "same_six_preserved": false,
+  "correct": 5,
+  "updates": 48,
+  "latest_loss": 0.18097630143165588,
+  "result": {
+    "updates": 48,
+    "global_step": 200,
+    "stop_reason": "same-case_retention_regression",
+    "optimizer_seconds": 76.99335358152166,
+    "base_frozen": true,
+    "adapter_tensors_changed": 16,
+    "reload_exact": true,
+    "baseline_complete": 2,
+    "terminal_complete": 3,
+    "terminal_supported_cues": 3,
+    "terminal_unsupported": 3,
+    "peak_mlx_bytes": 5136372806
+  },
+  "results": {
+    "control": {
+      "updates": 48,
+      "global_step": 200,
+      "stop_reason": "same-case_retention_regression",
+      "optimizer_seconds": 78.86482416884974,
+      "base_frozen": true,
+      "adapter_tensors_changed": 16,
+      "reload_exact": true,
+      "baseline_complete": 2,
+      "terminal_complete": 3,
+      "terminal_supported_cues": 3,
+      "terminal_unsupported": 3,
+      "peak_mlx_bytes": 5136372786
+    },
+    "paired": {
+      "updates": 48,
+      "global_step": 200,
+      "stop_reason": "same-case_retention_regression",
+      "optimizer_seconds": 76.99335358152166,
+      "base_frozen": true,
+      "adapter_tensors_changed": 16,
+      "reload_exact": true,
+      "baseline_complete": 2,
+      "terminal_complete": 3,
+      "terminal_supported_cues": 3,
+      "terminal_unsupported": 3,
+      "peak_mlx_bytes": 5136372806
+    }
+  },
+  "total_seconds": 403.69489866727963
+}

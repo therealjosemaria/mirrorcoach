@@ -1,0 +1,274 @@
+{
+  "status": "succeeded",
+  "events": [
+    {
+      "event": "started",
+      "elapsed": 0.01629379205405712
+    },
+    {
+      "event": "optimizer_state_restored",
+      "elapsed": 2.031593124847859
+    },
+    {
+      "event": "resumed_update_proved",
+      "elapsed": 3.9256272087804973
+    },
+    {
+      "event": "uninterrupted_equivalence_verified",
+      "elapsed": 12.189193000085652
+    },
+    {
+      "event": "representative_batches_ready",
+      "elapsed": 16.058371083810925
+    },
+    {
+      "event": "representative_optimizer_update",
+      "elapsed": 17.912904666736722
+    },
+    {
+      "event": "representative_optimizer_update",
+      "elapsed": 19.43094337498769
+    },
+    {
+      "event": "representative_optimizer_update",
+      "elapsed": 20.918136584106833
+    },
+    {
+      "event": "representative_optimizer_update",
+      "elapsed": 22.391500083729625
+    },
+    {
+      "event": "representative_optimizer_update",
+      "elapsed": 23.84023620886728
+    },
+    {
+      "event": "representative_optimizer_update",
+      "elapsed": 25.285541333723813
+    },
+    {
+      "event": "representative_optimizer_update",
+      "elapsed": 26.73151700012386
+    },
+    {
+      "event": "representative_optimizer_update",
+      "elapsed": 28.203421249985695
+    },
+    {
+      "event": "representative_optimizer_update",
+      "elapsed": 29.757263708859682
+    },
+    {
+      "event": "representative_optimizer_update",
+      "elapsed": 31.55406616674736
+    },
+    {
+      "event": "all_checks_succeeded",
+      "elapsed": 42.24142745882273
+    }
+  ],
+  "swap_before": "vm.swapusage: total = 6144.00M  used = 4478.62M  free = 1665.38M  (encrypted)",
+  "memory_free_before": 66,
+  "event": "all_checks_succeeded",
+  "restored_global_step": 20,
+  "resumed_update": {
+    "global_step": 21,
+    "loss": 0.2812002897262573,
+    "gradient_l2": 2.302415132522583,
+    "seconds": 0.6805221671238542,
+    "peak_mlx_bytes": 2117137165,
+    "memory_free_percent": 47
+  },
+  "adapter_step20": {
+    "exact": true,
+    "max_abs_difference": 0.0
+  },
+  "optimizer_step20": {
+    "exact": true,
+    "max_abs_difference": 0.0
+  },
+  "adapter_step21": {
+    "exact": true,
+    "max_abs_difference": 0.0
+  },
+  "optimizer_step21": {
+    "exact": true,
+    "max_abs_difference": 0.0
+  },
+  "representative_examples": [
+    {
+      "id": "w02",
+      "frames": 8,
+      "tokens": 546,
+      "supervised_tokens": 91,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          20
+        ]
+      ],
+      "target": "The person moves through a bodyweight squat with the hips and knees bending during lowering. A source-aligned next-repetition cue is to bend at the hips and knees as you lower. This is a general instruction for the selected movement,not evidence that the person performed it incorrectly. The camera alone does not establish foot-pressure distribution,three-dimensional knee direction or one universally correct depth. A separate pulse or hold drill would need its own intended movement target."
+    },
+    {
+      "id": "w19",
+      "frames": 8,
+      "tokens": 546,
+      "supervised_tokens": 91,
+      "video_grid_thw": [
+        [
+          4,
+          12,
+          20
+        ]
+      ],
+      "target": "The person moves through a bodyweight squat with the hips and knees bending during lowering. A source-aligned next-repetition cue is to bend at the hips and knees as you lower. This is a general instruction for the selected movement,not evidence that the person performed it incorrectly. The camera alone does not establish foot-pressure distribution,three-dimensional knee direction or one universally correct depth. A separate pulse or hold drill would need its own intended movement target."
+    }
+  ],
+  "representative_losses_before": [
+    3.527700662612915,
+    3.505650758743286
+  ],
+  "representative_steps": [
+    {
+      "global_step": 22,
+      "loss": 3.527700662612915,
+      "gradient_l2": 2.04130220413208,
+      "seconds": 1.8448912911117077,
+      "peak_mlx_bytes": 4551760136,
+      "memory_free_percent": 37,
+      "example": "w02",
+      "frames": 8,
+      "tokens": 546,
+      "supervised_tokens": 91
+    },
+    {
+      "global_step": 23,
+      "loss": 3.4697091579437256,
+      "gradient_l2": 1.9232299327850342,
+      "seconds": 1.5094014583155513,
+      "peak_mlx_bytes": 4551760136,
+      "memory_free_percent": 44,
+      "example": "w19",
+      "frames": 8,
+      "tokens": 546,
+      "supervised_tokens": 91
+    },
+    {
+      "global_step": 24,
+      "loss": 3.449434757232666,
+      "gradient_l2": 1.8170766830444336,
+      "seconds": 1.4780987496487796,
+      "peak_mlx_bytes": 4551760136,
+      "memory_free_percent": 45,
+      "example": "w02",
+      "frames": 8,
+      "tokens": 546,
+      "supervised_tokens": 91
+    },
+    {
+      "global_step": 25,
+      "loss": 3.3555452823638916,
+      "gradient_l2": 1.7322279214859009,
+      "seconds": 1.4650747501291335,
+      "peak_mlx_bytes": 4551760136,
+      "memory_free_percent": 44,
+      "example": "w19",
+      "frames": 8,
+      "tokens": 546,
+      "supervised_tokens": 91
+    },
+    {
+      "global_step": 26,
+      "loss": 3.3104233741760254,
+      "gradient_l2": 1.6925849914550781,
+      "seconds": 1.4408074161037803,
+      "peak_mlx_bytes": 4551760136,
+      "memory_free_percent": 46,
+      "example": "w02",
+      "frames": 8,
+      "tokens": 546,
+      "supervised_tokens": 91
+    },
+    {
+      "global_step": 27,
+      "loss": 3.1946585178375244,
+      "gradient_l2": 1.617287039756775,
+      "seconds": 1.4378603752702475,
+      "peak_mlx_bytes": 4551760136,
+      "memory_free_percent": 44,
+      "example": "w19",
+      "frames": 8,
+      "tokens": 546,
+      "supervised_tokens": 91
+    },
+    {
+      "global_step": 28,
+      "loss": 3.133424758911133,
+      "gradient_l2": 1.614696979522705,
+      "seconds": 1.4373046671971679,
+      "peak_mlx_bytes": 4551760136,
+      "memory_free_percent": 46,
+      "example": "w02",
+      "frames": 8,
+      "tokens": 546,
+      "supervised_tokens": 91
+    },
+    {
+      "global_step": 29,
+      "loss": 3.0138955116271973,
+      "gradient_l2": 1.5539604425430298,
+      "seconds": 1.4628623332828283,
+      "peak_mlx_bytes": 4551760136,
+      "memory_free_percent": 47,
+      "example": "w19",
+      "frames": 8,
+      "tokens": 546,
+      "supervised_tokens": 91
+    },
+    {
+      "global_step": 30,
+      "loss": 2.9484219551086426,
+      "gradient_l2": 1.572218894958496,
+      "seconds": 1.5442315419204533,
+      "peak_mlx_bytes": 4551760136,
+      "memory_free_percent": 46,
+      "example": "w02",
+      "frames": 8,
+      "tokens": 546,
+      "supervised_tokens": 91
+    },
+    {
+      "global_step": 31,
+      "loss": 2.8194713592529297,
+      "gradient_l2": 1.5293413400650024,
+      "seconds": 1.7890738327987492,
+      "peak_mlx_bytes": 4551760136,
+      "memory_free_percent": 45,
+      "example": "w19",
+      "frames": 8,
+      "tokens": 546,
+      "supervised_tokens": 91
+    }
+  ],
+  "resume_step20_to21_verified": true,
+  "uninterrupted_continuation_equivalent": true,
+  "representative_losses_after": [
+    2.74212646484375,
+    2.709306240081787
+  ],
+  "representative_reloaded_losses": [
+    2.74212646484375,
+    2.709306240081787
+  ],
+  "warm_mean_seconds_per_microstep": 1.5069142082938924,
+  "warm_median_seconds_per_microstep": 1.463968541705981,
+  "representative_peak_mlx_bytes": 4551760136,
+  "process_peak_rss_bytes": 3113107456,
+  "swap_after": "vm.swapusage: total = 6144.00M  used = 4539.69M  free = 1604.31M  (encrypted)",
+  "memory_free_after": 41,
+  "elapsed_seconds": 42.24135116674006,
+  "original_checkpoint_and_base_unchanged": true,
+  "latest_checkpoint": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/resume_representative_2026-11-02/verified-run/representative-step31",
+  "active_process": false,
+  "limitations": "2repeated permitted examples;mechanics/performance only,not coached form quality or heldout evaluation"
+}

@@ -1,0 +1,71 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "NGttLyYktTw",
+      "source_family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+      "split": "development",
+      "rights_status": "license_unknown_user_authorized_private_project_preparation_not_cleared",
+      "declared_context": "Air Squat Tutorial | Proper Form & Benefits | Squat Workout at Home | cult fit | @cult.official;source assertions conditional;visualstateunknown;privatepreparationnotmodeladmission",
+      "segments": [
+        {
+          "id": "NGttLyYktTw-p4-6",
+          "start": 16.22,
+          "end": 31.16,
+          "text": "Start with your feet shoulder width apart. Keep your chest upright in the entire move. Hinge your hips back and lower down till your hips are below your knees.",
+          "asr_uncertainty": "localEnglishASRlanguagehypothesis;platformHindi-captionmismatchquarantined;machineunverified"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "transcript-led-ranges-v1",
+    "prompt_sha256": "f251186906685a9c59792bd29de419c6edc861974e8df64c9ad3da143fa52582",
+    "max_output_tokens": 1400
+  },
+  "response": {
+    "id": "chatcmpl-b3745460228a2a0b",
+    "object": "chat.completion",
+    "created": 1793606516,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"records\": [\n    {\n      \"segment_id\": \"NGttLyYktTw-p4-6\",\n      \"support\": \"Start with your feet shoulder width apart. Keep your chest upright in the entire move. Hinge your hips back and lower down till your hips are below your knees.\",\n      \"instruction_paraphrase\": \"Position feet shoulder-width apart, maintain upright chest, hinge hips back, and descend until hips are below knees.\",\n      \"exercise\": \"Squat\",\n      \"variant\": \"Air Squat\",\n      \"phase\": \"Setup and Descent\",\n      \"applicability\": \"General air squat form\",\n      \"uncertainty\": \"ASR language mismatch; visual state unknown\",\n      \"relevance_score\": 3,\n      \"relevance_reason\": \"Explicit setup and movement cues for air squat\",\n      \"candidate_segment_ids\": [\n        \"NGttLyYktTw-p4-6\"\n      ]\n    }\n  ],\n  \"abstentions\": []\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 487,
+      "total_tokens": 712,
+      "completion_tokens": 225,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "error_type": "ValueError",
+  "validation_reason": "Support is not a faithful short source span",
+  "latency_seconds": 2.618201958015561,
+  "status": "rejected_output_not_training_admitted"
+}

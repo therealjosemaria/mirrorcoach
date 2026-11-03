@@ -17,3 +17,17 @@ DerivedData/
 .env
 .env.*
 !.env.example
+
+# Portable archives preserve text evidence, not full source/ASR/log/weight caches.
+archive/**/training-transcripts*/
+archive/**/asr-cache/
+archive/**/captions*.json
+archive/**/*.srt
+archive/**/*.json3
+archive/**/*.log
+archive/**/*.safetensors
+archive/**/*.mp4
+archive/**/*.mkv
+archive/**/*.jpg
+archive/**/*.png
+archive/**/.ssh/

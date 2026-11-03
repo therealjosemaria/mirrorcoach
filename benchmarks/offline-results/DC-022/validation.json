@@ -1,0 +1,151 @@
+{
+  "default_reference_regressions": [
+    {
+      "recording": "marine",
+      "accepted_records_exactly_unchanged": true
+    },
+    {
+      "recording": "mmfit16",
+      "accepted_records_exactly_unchanged": true
+    },
+    {
+      "recording": "mmfit20",
+      "accepted_records_exactly_unchanged": true
+    }
+  ],
+  "w05_records": [
+    {
+      "generated_at": 3.4375,
+      "causal_detected_boundaries": {
+        "ascent_start": 0.9375,
+        "bottom_reached": 0.875,
+        "descent_start": 0.3125,
+        "standing_reached": 3.4375
+      },
+      "causal_durations_seconds": {
+        "descent": 0.5625,
+        "bottom_hold": 0.0625,
+        "ascent": 2.5,
+        "total": 3.125
+      },
+      "fully_bounded_cycle": false,
+      "status": "return_alignment_censored",
+      "top_pause_before_seconds": null,
+      "causal_top_pause_before_seconds": null,
+      "refined_boundaries": null,
+      "refined_durations_seconds": null,
+      "rejected_refined_boundaries": {
+        "ascent_start": 0.875,
+        "bottom_reached": 0.875,
+        "descent_start": 0.1875,
+        "standing_reached": 1.6875
+      },
+      "rejection_reason": "Alignment does not support a sufficiently recent detected return"
+    },
+    {
+      "generated_at": 5.0,
+      "causal_detected_boundaries": {
+        "ascent_start": 4.25,
+        "bottom_reached": 4.1875,
+        "descent_start": 3.5625,
+        "standing_reached": 5.0
+      },
+      "causal_durations_seconds": {
+        "descent": 0.625,
+        "bottom_hold": 0.0625,
+        "ascent": 0.75,
+        "total": 1.4375
+      },
+      "fully_bounded_cycle": true,
+      "status": "completed_with_past_only_refinement",
+      "top_pause_before_seconds": null,
+      "causal_top_pause_before_seconds": null,
+      "refined_boundaries": {
+        "ascent_start": 4.1875,
+        "bottom_reached": 4.125,
+        "descent_start": 3.25,
+        "standing_reached": 5.0
+      },
+      "refined_durations_seconds": {
+        "descent": 0.875,
+        "bottom_hold": 0.0625,
+        "ascent": 0.8125,
+        "total": 1.75
+      },
+      "alignment_mean_squared_distance": 0.008780358109277128,
+      "source_frame_time_max": 5.0,
+      "posture_reference_distance_summary": {
+        "median": 1.1565559212598286,
+        "maximum": 4.432524236781534,
+        "status": "uncalibrated_difference_not_form_judgement"
+      },
+      "tempo_ratio_to_reviewed_reference": {
+        "descent": 0.7954545454545455,
+        "bottom_hold": 0.6249999999999994,
+        "ascent": 0.7386363636363638,
+        "total": 0.7608695652173914
+      },
+      "accepted_tempo_comparison": {
+        "status": "descriptive_comparison_only",
+        "metrics": {
+          "descent": {
+            "observed_seconds": 0.875,
+            "mean_seconds": 1.028125,
+            "descriptive_sd_seconds": 0.18799414053368793,
+            "median_seconds": 1.125,
+            "p10_seconds": 0.6875,
+            "p90_seconds": 1.1875,
+            "observed_min_seconds": 0.625,
+            "observed_max_seconds": 1.375,
+            "difference_from_mean_seconds": -0.15312499999999996,
+            "descriptive_standard_deviations_from_mean": -0.814520067302632,
+            "within_observed_training_range": true
+          },
+          "bottom_hold": {
+            "observed_seconds": 0.0625,
+            "mean_seconds": 0.0625,
+            "descriptive_sd_seconds": 0.0625,
+            "median_seconds": 0.0,
+            "p10_seconds": 0.0,
+            "p90_seconds": 0.125,
+            "observed_min_seconds": 0.0,
+            "observed_max_seconds": 0.125,
+            "difference_from_mean_seconds": 0.0,
+            "descriptive_standard_deviations_from_mean": 0.0,
+            "within_observed_training_range": true
+          },
+          "ascent": {
+            "observed_seconds": 0.8125,
+            "mean_seconds": 1.0921875,
+            "descriptive_sd_seconds": 0.10642219502411139,
+            "median_seconds": 1.125,
+            "p10_seconds": 0.9375,
+            "p90_seconds": 1.1875,
+            "observed_min_seconds": 0.9375,
+            "observed_max_seconds": 1.25,
+            "difference_from_mean_seconds": -0.2796875000000001,
+            "descriptive_standard_deviations_from_mean": -2.6280936973404194,
+            "within_observed_training_range": false
+          },
+          "total": {
+            "observed_seconds": 1.75,
+            "mean_seconds": 2.1828125000000003,
+            "descriptive_sd_seconds": 0.33464869056033975,
+            "median_seconds": 2.375,
+            "p10_seconds": 1.625,
+            "p90_seconds": 2.5,
+            "observed_min_seconds": 1.625,
+            "observed_max_seconds": 2.625,
+            "difference_from_mean_seconds": -0.43281250000000027,
+            "descriptive_standard_deviations_from_mean": -1.2933339116770302,
+            "within_observed_training_range": true
+          }
+        },
+        "limits": "Inside/outside observed range is not right/wrong. No correctness, safety or normality probability."
+      }
+    }
+  ],
+  "w05_late_label_excluded_from_training": true,
+  "prefix_checks_passed": true,
+  "limits": "Invalid label suppressed, missed true transition not recovered. Posture coaching validity unresolved."
+}

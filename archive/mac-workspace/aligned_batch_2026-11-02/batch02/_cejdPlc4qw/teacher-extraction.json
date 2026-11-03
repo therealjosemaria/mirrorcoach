@@ -1,0 +1,97 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "_cejdPlc4qw",
+      "source_family": "UCALHtFFTBZZzei2ODpGnJ5w",
+      "split": "development",
+      "rights_status": "Creative Commons Attribution license (reuse allowed)",
+      "declared_context": "cardio-calisthenic air squat with demonstrationholds; pace/footdirectioninstructionsconditional; footdirectiondiffersfromEmily,doNOTresolveconflictbymajority",
+      "segments": [
+        {
+          "id": "paul-3-4",
+          "start": 14.28,
+          "end": 22.0,
+          "text": "that mean? That means we have our feet at hip width apart, our feet are facing forward, we don't have our feet turned outward like ducks, we drive our knees",
+          "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth"
+        },
+        {
+          "id": "paul-7-7",
+          "start": 31.94,
+          "end": 37.0,
+          "text": "of the movement. So feet through the floor, knees driving out, sink those hips down low,",
+          "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth"
+        },
+        {
+          "id": "paul-8-8",
+          "start": 37.54,
+          "end": 43.08,
+          "text": "abs nice and tight. We want to exhale as we come up, deep breath in as we go back down.",
+          "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "source-cues-v1",
+    "prompt_sha256": "4696758ff24c9632d40a6001b8469aa97fea8e69d796175d5bd242ec26d915f6",
+    "max_output_tokens": 1600
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "paul-3-4",
+        "support": "feet at hip width apart, our feet are facing forward, we don't have our feet turned outward",
+        "instruction_paraphrase": "Position feet hip-width apart facing forward, avoiding outward toe rotation.",
+        "exercise": "air squat",
+        "variant": "cardio-calisthenic",
+        "phase": "setup",
+        "applicability": "conditional; foot direction differs from Emily, do not resolve conflict by majority",
+        "uncertainty": "machine English ASR not listened; source instruction not universal biomechanical truth",
+        "start": 14.28,
+        "end": 22.0,
+        "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth"
+      },
+      {
+        "segment_id": "paul-7-7",
+        "support": "feet through the floor, knees driving out, sink those hips down low",
+        "instruction_paraphrase": "Drive feet through the floor, push knees outward, and lower hips.",
+        "exercise": "air squat",
+        "variant": "cardio-calisthenic",
+        "phase": "descent",
+        "applicability": "conditional; pace/foot direction instructions",
+        "uncertainty": "machine English ASR not listened; source instruction not universal biomechanical truth",
+        "start": 31.94,
+        "end": 37.0,
+        "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth"
+      },
+      {
+        "segment_id": "paul-8-8",
+        "support": "abs nice and tight. We want to exhale as we come up, deep breath in as we go back down",
+        "instruction_paraphrase": "Keep abs tight; exhale on ascent and inhale on descent.",
+        "exercise": "air squat",
+        "variant": "cardio-calisthenic",
+        "phase": "full cycle",
+        "applicability": "conditional; pace/foot direction instructions",
+        "uncertainty": "machine English ASR not listened; source instruction not universal biomechanical truth",
+        "start": 37.54,
+        "end": 43.08,
+        "asr_uncertainty": "machineEnglishASRnotlistened; sourceinstructionnotuniversalbiomechanicaltruth"
+      }
+    ],
+    "abstentions": []
+  },
+  "response_model": "Qwen/Qwen3.8-27B-FP8",
+  "response_id": "chatcmpl-a7eeb146e88ab60e",
+  "usage": {
+    "prompt_tokens": 511,
+    "total_tokens": 953,
+    "completion_tokens": 442,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_seconds": 4.907180500216782,
+  "cache_hit": false,
+  "validation": "schema, exact support, timestamps and coverage only; semantic appropriateness not independently verified"
+}

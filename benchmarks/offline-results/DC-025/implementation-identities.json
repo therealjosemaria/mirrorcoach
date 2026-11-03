@@ -1,0 +1,46 @@
+{
+  "artifacts": {
+    "mirrorcoach/posture_guidance.py": {
+      "sha256": "1b98e3b781c394c92e82a21e1b83916b57302efa612b0eed2015e7a571435696",
+      "bytes": 12153
+    },
+    "scripts/replay_posture_guidance.py": {
+      "sha256": "c8f4da1972fa6e39406c95dc58ef8c0f917ff61a73fd0863da00793c73616d71",
+      "bytes": 5245
+    },
+    "scripts/replay_coaching_components.py": {
+      "sha256": "1c099177e029a52299fef379557ec16877c893c723a0a1015b4ecc4e81b4a306",
+      "bytes": 7348
+    },
+    "scripts/render_guidance_prototype.py": {
+      "sha256": "e8031c5b5e4ae7102f749ab5b49de94d8e35f884e3ad72501bd9ad0782e0e696",
+      "bytes": 6775
+    },
+    "benchmarks/offline-results/DC-025/guidance-model.json": {
+      "sha256": "619a7e255719325138d0de3742aa370e5828517ba1e0f85440bbc3a4e22275bc",
+      "bytes": 2794
+    }
+  },
+  "final_equivalence_checks": [
+    {
+      "recording": "marine",
+      "final_code_matches_saved_real_guidance": true
+    },
+    {
+      "recording": "mmfit16",
+      "final_code_matches_saved_real_guidance": true
+    },
+    {
+      "recording": "mmfit20",
+      "final_code_matches_saved_real_guidance": true
+    },
+    {
+      "recording": "mmfit05",
+      "final_code_matches_saved_real_guidance": true
+    },
+    {
+      "recording": "marine-pixel-mirror",
+      "final_code_matches_saved_real_guidance": true
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+    "start_us": 46000000,
+    "end_us": 51100000,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop": {
+      "x": 146,
+      "y": 0,
+      "width": 344,
+      "height": 360
+    }
+  },
+  "source_id": "jQr-Zo4m0os",
+  "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+  "source_url": "https://www.youtube.com/watch?v=jQr-Zo4m0os",
+  "source_family": "ScottHermanFitness",
+  "source_start": 46.0,
+  "source_end": 51.1,
+  "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/foot-only-v2-sections-2026-11-02/jQr-Zo4m0os/cache/e95a3a1bebdb8b17574c00d524ff4250750d2033d7a9e6c4cfebf2e36a8e8799.mkv",
+  "section_sha256": "92881170c99c2944e7aea2644ef6cfaef0c7306521272ed34934efb8f1ffd91d",
+  "bytes": 1034347,
+  "duration_seconds": 5.100489795918367,
+  "container_duration_seconds": 5.1,
+  "decoded_audio_end_seconds": 5.100489795918367,
+  "decoded_video_end_seconds": 5.100332999999999,
+  "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+  "decode_ok": true,
+  "audio_ok": true,
+  "video_frames": 153,
+  "source_time_mapping": {
+    "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+    "video_offset_seconds": 46.0,
+    "max_frame_mapping_error_seconds": 0.0003330000000048017,
+    "source_container_start_time_seconds": 0.0,
+    "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+    "audio_offset_seconds": 46.0,
+    "audio_boundary_uncertainty_seconds": 0.001,
+    "audio_encoder": "flac_no_AAC_priming",
+    "container": "matroska",
+    "asr_phase_uncertainty_preserved": true
+  },
+  "encoding_seconds": 1.5788161186501384,
+  "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+  "frame_crop_from_original": {
+    "x": 146,
+    "y": 0,
+    "width": 344,
+    "height": 360
+  },
+  "cache_hit": false
+}

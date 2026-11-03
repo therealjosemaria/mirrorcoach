@@ -1,0 +1,94 @@
+{
+  "policy": "bestvalidatedplusonepreviousvalidatedrollback;temporarycandidate;preservesmalllineagemetadata",
+  "best_coaching_checkpoint": null,
+  "reason": "No checkpoint has passed source-grounded coaching cue validation. Candidate152 improved narrow activity/abstention;do not promote as generalcoach.",
+  "base": "retain pretrained base as recovery anchor",
+  "items": [
+    {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/adapter-run-03",
+      "bytes": 2795036,
+      "role": "experimental_not_live_validated",
+      "deletion": "none_authorized_here;proposeonly"
+    },
+    {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/resume_representative_2026-11-02/checkpoint-from-pi",
+      "bytes": 2785097,
+      "role": "experimental_not_live_validated",
+      "deletion": "none_authorized_here;proposeonly"
+    },
+    {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/resume_representative_2026-11-02/verified-run/representative-step31",
+      "bytes": 2784546,
+      "role": "mechanics_resume_receipt_only;not_quality_validated",
+      "deletion": "none_authorized_here;proposeonly"
+    },
+    {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/resume_representative_2026-11-02/verified-run/resumed-step21",
+      "bytes": 2784546,
+      "role": "experimental_not_live_validated",
+      "deletion": "none_authorized_here;proposeonly"
+    },
+    {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/teacher_student_2026-11-02/experiment-run/teacher-student-step51",
+      "bytes": 2784562,
+      "role": "experimental_not_live_validated",
+      "deletion": "none_authorized_here;proposeonly"
+    },
+    {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/corrective_teacher_student_2026-11-02/experiment-run/clean-base-teacher-step60",
+      "bytes": 2784562,
+      "role": "experimental_not_live_validated",
+      "deletion": "none_authorized_here;proposeonly"
+    },
+    {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152",
+      "bytes": 2784616,
+      "role": "retain_latest_activity_abstention_experimental_reference;not_coaching_validated",
+      "deletion": "none_authorized_here;proposeonly"
+    },
+    {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/intermediate-step120",
+      "bytes": 2784616,
+      "role": "experimental_not_live_validated",
+      "deletion": "none_authorized_here;proposeonly"
+    },
+    {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/intermediate-step40",
+      "bytes": 2784615,
+      "role": "experimental_not_live_validated",
+      "deletion": "none_authorized_here;proposeonly"
+    },
+    {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/intermediate-step140",
+      "bytes": 2784616,
+      "role": "experimental_not_live_validated",
+      "deletion": "none_authorized_here;proposeonly"
+    },
+    {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/intermediate-step20",
+      "bytes": 2784615,
+      "role": "experimental_not_live_validated",
+      "deletion": "none_authorized_here;proposeonly"
+    },
+    {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/intermediate-step80",
+      "bytes": 2784615,
+      "role": "experimental_not_live_validated",
+      "deletion": "none_authorized_here;proposeonly"
+    },
+    {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/intermediate-step60",
+      "bytes": 2784615,
+      "role": "experimental_not_live_validated",
+      "deletion": "none_authorized_here;proposeonly"
+    },
+    {
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/intermediate-step100",
+      "bytes": 2784616,
+      "role": "experimental_not_live_validated",
+      "deletion": "none_authorized_here;proposeonly"
+    }
+  ],
+  "proposal": "Keep152experimentalreference andbase;step31mayretainmechanicsresumeproof;oldfailed51/60,interruptedrecoverycheckpointsand152intermediatesarepotentialredundantweightcandidatesafterverifiedbackupandspecificconfirmation,notdeleted",
+  "next_cycle": "choosebestnarrowcapabilitycheckpointwithcontrolleddatareadiness;do notautomaticresetorblindlatestresume"
+}

@@ -1,0 +1,112 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "4KmY44Xsg2w",
+      "source_family": "UCW6EenBHb_KF-eaFRE3gXnA",
+      "split": "development",
+      "rights_status": "license_unknown_user_authorized_private_project_preparation_not_cleared",
+      "declared_context": "The Basic Squat - Balance Exercise - CORE Chiropractic;source assertions conditional;visualstateunknown;privatepreparationnotmodeladmission",
+      "segments": [
+        {
+          "id": "4KmY44Xsg2w-p1-3",
+          "start": 5.26,
+          "end": 18.1,
+          "text": "that you've been working on so that you can demand your your ankles, your knees, and your hips and then keeping your body upright while you do the squat. So ideally you're getting in a position where your feet, I'm going to use no shoes",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "4KmY44Xsg2w-p21-25",
+          "start": 62.14,
+          "end": 72.98,
+          "text": "and then as you go down, you're dropping your pelvis and you're continuing to push your knees out as you go down. So you want to be able to go all the way down,",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        },
+        {
+          "id": "4KmY44Xsg2w-p46-49",
+          "start": 150.52,
+          "end": 162.94,
+          "text": "And from here, you're going down and up, same position, so you're really pushing those knees out. You're getting good support with your feet. You're strengthening those feet because we've been doing some feet exercises as well, and",
+          "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "transcript-led-ranges-v1",
+    "prompt_sha256": "f251186906685a9c59792bd29de419c6edc861974e8df64c9ad3da143fa52582",
+    "max_output_tokens": 1400
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "4KmY44Xsg2w-p1-3",
+        "support": "demand your your ankles, your knees, and your hips and then keeping your body upright",
+        "instruction_paraphrase": "Maintain an upright body position while engaging ankles, knees, and hips during the squat.",
+        "exercise": "Squat",
+        "variant": "Basic",
+        "phase": "Execution",
+        "applicability": "General squat form",
+        "uncertainty": "ASR unverified; 'demand' likely means engage/activate",
+        "relevance_score": 2,
+        "relevance_reason": "Explicit instruction on posture and joint engagement",
+        "candidate_segment_ids": [
+          "4KmY44Xsg2w-p1-3"
+        ],
+        "start": 5.26,
+        "end": 18.1,
+        "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+      },
+      {
+        "segment_id": "4KmY44Xsg2w-p21-25",
+        "support": "dropping your pelvis and you're continuing to push your knees out as you go down",
+        "instruction_paraphrase": "Drop the pelvis and push knees outward while descending.",
+        "exercise": "Squat",
+        "variant": "Basic",
+        "phase": "Descent",
+        "applicability": "Squat depth and knee tracking",
+        "uncertainty": "ASR unverified",
+        "relevance_score": 3,
+        "relevance_reason": "Specific actionable cue for descent mechanics",
+        "candidate_segment_ids": [
+          "4KmY44Xsg2w-p21-25"
+        ],
+        "start": 62.14,
+        "end": 72.98,
+        "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+      },
+      {
+        "segment_id": "4KmY44Xsg2w-p46-49",
+        "support": "pushing those knees out. You're getting good support with your feet",
+        "instruction_paraphrase": "Push knees out and maintain foot support during the movement.",
+        "exercise": "Squat",
+        "variant": "Basic",
+        "phase": "Execution",
+        "applicability": "Knee tracking and foot stability",
+        "uncertainty": "ASR unverified",
+        "relevance_score": 2,
+        "relevance_reason": "Reinforces knee and foot cues",
+        "candidate_segment_ids": [
+          "4KmY44Xsg2w-p46-49"
+        ],
+        "start": 150.52,
+        "end": 162.94,
+        "asr_uncertainty": "localEnglishonlyASRnotheard;machineunverified"
+      }
+    ],
+    "abstentions": []
+  },
+  "response_model": "Qwen/Qwen3.8-27B-FP8",
+  "response_id": "chatcmpl-b07bb3ae7b974ae4",
+  "usage": {
+    "prompt_tokens": 688,
+    "total_tokens": 1256,
+    "completion_tokens": 568,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_seconds": 6.2306284587830305,
+  "cache_hit": false,
+  "validation": "schema, exact support, timestamps and coverage only; semantic appropriateness not independently verified"
+}

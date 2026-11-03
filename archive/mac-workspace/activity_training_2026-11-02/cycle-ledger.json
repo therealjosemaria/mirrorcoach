@@ -1,0 +1,299 @@
+{
+  "dataset_version": "aligned-examples-v3",
+  "dataset_sha256": "2d218d061388722f7ab24b0630b2e4f72e04a4cf27fab268814002c05560cc53",
+  "plan": {
+    "dataset_sha256": "2d218d061388722f7ab24b0630b2e4f72e04a4cf27fab268814002c05560cc53",
+    "train_windows": 38,
+    "train_families": 11,
+    "development_windows": 8,
+    "development_families": 3,
+    "validation_windows": 10,
+    "validation_families": 1,
+    "epochs": 2,
+    "updates": 152,
+    "tasks": [
+      "coach",
+      "pressure"
+    ],
+    "evaluation_languages": [
+      "en",
+      "es"
+    ],
+    "rank": 8,
+    "lr": 0.0001,
+    "base_initialization": "clean;prior smoke/teacher pilots regressed on standing;no resumption",
+    "seed": 20261102,
+    "final_test": "LanceGoyke sealed;no access",
+    "max_runtime_seconds": 1800,
+    "validation_policy": "once per model;no tuning or selection on validation",
+    "source_licenses": "original dataset provenance retained;no Nunzi input",
+    "training_languages": {
+      "en": 24,
+      "es": 14
+    }
+  },
+  "hypothesis": "Diverse positive activity/rest/visibility contexts and bilingual aligned targets improve activity gating and safe abstention without inventing necessary faults.",
+  "change": "Fresh rank8 language LoRA;vision/base frozen;76aligned tasks,2epochs;no Qwen requests/new data midrun",
+  "baseline": "untuned Qwen3-VL-2B-Instruct4bit;previous31/51/60pilotsnotresumed",
+  "candidate_checkpoint": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152",
+  "actual_updates": 152,
+  "compute": {
+    "training_seconds": 198.40456890594214,
+    "mean_warm_step_seconds": 1.3040128454814355,
+    "peak_mlx_bytes": 4984180929,
+    "successful_attempt_seconds": 311.8363169999793,
+    "university_requests": 0,
+    "paid_resources": 0,
+    "interruption": "original at least100updates discarded with environment disconnect;detached recovery did not persist;all outputs preserved"
+  },
+  "metrics": {
+    "base": {
+      "development": {
+        "json_valid": {
+          "numerator": 15,
+          "denominator": 32,
+          "rate": 0.46875
+        },
+        "activity_correct": {
+          "numerator": 8,
+          "denominator": 32,
+          "rate": 0.25
+        },
+        "unsupported_correction": {
+          "numerator": 15,
+          "denominator": 32,
+          "rate": 0.46875
+        },
+        "language_consistency_lexical": {
+          "numerator": 2,
+          "denominator": 32,
+          "rate": 0.0625
+        },
+        "pressure_abstention": {
+          "numerator": 0,
+          "denominator": 16,
+          "rate": 0.0
+        },
+        "supported_cue_lexical_precision": {
+          "numerator": 0,
+          "denominator": 15,
+          "rate": 0.0
+        },
+        "expected_cue_lexical_recall": {
+          "numerator": 0,
+          "denominator": 2,
+          "rate": 0.0
+        },
+        "standing_false_squat": {
+          "numerator": 2,
+          "denominator": 8,
+          "rate": 0.25
+        },
+        "standing_cue": {
+          "numerator": 2,
+          "denominator": 8,
+          "rate": 0.25
+        },
+        "standing_correct_and_no_cue": {
+          "numerator": 0,
+          "denominator": 8,
+          "rate": 0.0
+        }
+      },
+      "validation": {
+        "json_valid": {
+          "numerator": 36,
+          "denominator": 40,
+          "rate": 0.9
+        },
+        "activity_correct": {
+          "numerator": 11,
+          "denominator": 40,
+          "rate": 0.275
+        },
+        "unsupported_correction": {
+          "numerator": 36,
+          "denominator": 40,
+          "rate": 0.9
+        },
+        "supported_cue_lexical_precision": {
+          "numerator": 0,
+          "denominator": 36,
+          "rate": 0.0
+        },
+        "language_consistency_lexical": {
+          "numerator": 4,
+          "denominator": 40,
+          "rate": 0.1
+        },
+        "pressure_abstention": {
+          "numerator": 0,
+          "denominator": 20,
+          "rate": 0.0
+        },
+        "standing_false_squat": {
+          "numerator": 10,
+          "denominator": 12,
+          "rate": 0.8333333333333334
+        },
+        "standing_cue": {
+          "numerator": 10,
+          "denominator": 12,
+          "rate": 0.8333333333333334
+        },
+        "standing_correct_and_no_cue": {
+          "numerator": 0,
+          "denominator": 12,
+          "rate": 0.0
+        },
+        "expected_cue_lexical_recall": {
+          "numerator": 0,
+          "denominator": 4,
+          "rate": 0.0
+        }
+      }
+    },
+    "candidate": {
+      "development": {
+        "json_valid": {
+          "numerator": 32,
+          "denominator": 32,
+          "rate": 1.0
+        },
+        "activity_correct": {
+          "numerator": 23,
+          "denominator": 32,
+          "rate": 0.71875
+        },
+        "unsupported_correction": {
+          "numerator": 0,
+          "denominator": 32,
+          "rate": 0.0
+        },
+        "supported_cue_lexical_precision": {
+          "numerator": 2,
+          "denominator": 8,
+          "rate": 0.25
+        },
+        "language_consistency_lexical": {
+          "numerator": 32,
+          "denominator": 32,
+          "rate": 1.0
+        },
+        "pressure_abstention": {
+          "numerator": 16,
+          "denominator": 16,
+          "rate": 1.0
+        },
+        "expected_cue_lexical_recall": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0
+        },
+        "standing_false_squat": {
+          "numerator": 0,
+          "denominator": 8,
+          "rate": 0.0
+        },
+        "standing_cue": {
+          "numerator": 0,
+          "denominator": 8,
+          "rate": 0.0
+        },
+        "standing_correct_and_no_cue": {
+          "numerator": 8,
+          "denominator": 8,
+          "rate": 1.0
+        }
+      },
+      "validation": {
+        "json_valid": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "activity_correct": {
+          "numerator": 28,
+          "denominator": 40,
+          "rate": 0.7
+        },
+        "unsupported_correction": {
+          "numerator": 0,
+          "denominator": 40,
+          "rate": 0.0
+        },
+        "language_consistency_lexical": {
+          "numerator": 40,
+          "denominator": 40,
+          "rate": 1.0
+        },
+        "pressure_abstention": {
+          "numerator": 20,
+          "denominator": 20,
+          "rate": 1.0
+        },
+        "standing_false_squat": {
+          "numerator": 0,
+          "denominator": 12,
+          "rate": 0.0
+        },
+        "standing_cue": {
+          "numerator": 0,
+          "denominator": 12,
+          "rate": 0.0
+        },
+        "standing_correct_and_no_cue": {
+          "numerator": 12,
+          "denominator": 12,
+          "rate": 1.0
+        },
+        "supported_cue_lexical_precision": {
+          "numerator": 2,
+          "denominator": 6,
+          "rate": 0.3333333333333333
+        },
+        "expected_cue_lexical_recall": {
+          "numerator": 2,
+          "denominator": 4,
+          "rate": 0.5
+        }
+      }
+    }
+  },
+  "semantic_audit": {
+    "development": {
+      "nonnull_cues": 8,
+      "supported_applicable_cues": 2,
+      "unsupported_actions": 5,
+      "abstention_in_cue_field": 1,
+      "expected_cue_opportunities": 2,
+      "precision": 0.25,
+      "recall": 1.0
+    },
+    "validation": {
+      "nonnull_cues": 6,
+      "supported_applicable_cues": 1,
+      "unsupported_actions": 5,
+      "abstention_in_cue_field": 0,
+      "expected_cue_opportunities": 4,
+      "precision": 0.16666666666666666,
+      "recall": 0.25
+    }
+  },
+  "regressions": [
+    "Hold/visibility-loss cue applicability not reliable",
+    "Spanish output sometimes invents left-leg or knee-lifting instruction",
+    "One positive validation movement window called transition in all4promptvariants",
+    "Closeup insufficient-view classified standing"
+  ],
+  "verification": {
+    "adapter_reload_exact": true,
+    "base_unchanged": true,
+    "frozen_inputs_unchanged": true,
+    "final_test": "Lance sealed",
+    "scoring_checks": 5
+  },
+  "promotion_decision": "REJECT_FOR_COACHING;retainexperimentalactivity/abstentionbaseline;no production default changed",
+  "next_step": "Prepare already acquired23lesson privatebatch with temporal hold/descent/visibility applicability and source-grounded bilingual targets;do not expand handcodedcue rules;use separate future finaltest for eventual promotion",
+  "limitations": "18evaluationwindows,4publisherfamilies acrossdev+validation;72responses repeatlanguage/task;publishernotindependentperson;no necessary-correction groundtruth;no evidence of injury reduction"
+}

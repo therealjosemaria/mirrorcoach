@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "K8ovxSsUON0",
+      "source_family": "UClUvbX0fRNEQh1g3NzryrFg",
+      "source_sha256": "675d89ea5fb2578a60ea86331d2e1c8a97dfdc16cd82b78c87dce4c43e1607ff",
+      "segments": [
+        {
+          "id": "back-plymouth-cycle",
+          "start": 105.4,
+          "end": 109.7,
+          "text": "So what I want to focus on on this next rep, she's going to take this rib cage and tuck it down in my pelvic bone, okay?",
+          "asr_uncertainty": "Original instruction segment times retained separately; source-supported later visual demonstration recut after QA."
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "back-plymouth-cycle",
+        "start": 105.4,
+        "end": 109.7,
+        "support": "she's going to take this rib cage and tuck it down in my pelvic bone",
+        "instruction_paraphrase": "Keep your rib cage down toward your pelvis."
+      }
+    ]
+  },
+  "local_derivation": {
+    "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/K8ovxSsUON0.response.json",
+    "raw_teacher_sha256": "98fd4a5310e8699ac079bb684816e29c64bcdaa4189f58752adea1b4a79db235",
+    "reason": "Exclude camera cut/answer callout or fading frames, using actual source-frame bounds",
+    "new_university_requests": 0
+  }
+}

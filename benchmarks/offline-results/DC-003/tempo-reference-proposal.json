@@ -1,0 +1,20 @@
+{
+  "clip_id": "cdc-free",
+  "video_sha256": "b1e1d67ec240af91d1fc25a4e63d4850bdc1ce5fb626fb4adca2a126f73944ba",
+  "expert_reference_status": "Jose approved balanced timing qualitatively; exact boundaries not reviewed",
+  "measurement_status": "algorithm proposals; filtering and perspective uncertainty not quantified",
+  "estimated_repetitions": [
+    {
+      "descent_seconds": 3.0,
+      "bottom_hold_seconds": 0.5,
+      "ascent_seconds": 2.0
+    },
+    {
+      "descent_seconds": 2.375,
+      "bottom_hold_seconds": 0.9375,
+      "ascent_seconds": 2.0
+    }
+  ],
+  "policy": "Use accepted clip as context-specific reference; do not create universal or exact-error tempo thresholds from two unreviewed phase estimates",
+  "training_admission": false
+}

@@ -1,0 +1,36 @@
+{
+  "dataset_version": "aligned-batch-v1",
+  "dataset_sha256": "c3d621b49f6d53bdb4ecd3b7c662d988443e20858a1e267920e2ac888b22396e",
+  "family_split": "partition-plan-roles-v2.json;4developmentfamilygroups,SchoolofCalisthenicsvalidationreserved,Lancefinaltestreserved; no personindependenceguarantee",
+  "baseline": "cleanbase60 remainsunpromoted: standingfalsemotion3/3,standingcue1/1 onusedBOST;31and51alsopreserved",
+  "hypothesis": "source-timedstandinginstruction,transitionandactualmotion labels plusconditionaldrillcriteria addresscontextblindpatterncompletion",
+  "actual_change": "13visually/sourcealigned windows,9instructioncriteria,65rawASRsegments;excludeprobableMarinecrosspost andnonstandard/negativecontrasts; providerinvalid-responseauditfixed",
+  "fixed_future_metrics": [
+    "falseactive-motionrateonstanding",
+    "unsolicitedcueonstanding/rest/transition",
+    "source-supportedconditionalcueprecision",
+    "unsupportedcorrectionrate",
+    "pressureabstention",
+    "variation/phaseapplicability"
+  ],
+  "product_metrics_this_step": "notmeasured; no modeltraining/evaluation inpreparation",
+  "regressions_or_risks": [
+    "onlyoneordinarymodepositivefamily inthisfirstbatch",
+    "source-to-motion timingcoarse8frames2fps,notexactphaseboundaries",
+    "onefailedQwenresponsevalidation;oldadapterdidnotretainfailurebody",
+    "Qwenoptional-to-required/variant/maxrangeparaphrasesneedcuration",
+    "finaltest9sdemocoverslimitedcontexts"
+  ],
+  "compute_requests": {
+    "ASR_seconds": 15.676220667082816,
+    "university_requests": 4,
+    "successful_record_responses": 3,
+    "validated_exactspan_records": 7,
+    "known_usage_total_tokens": 2358,
+    "one_failed_response_usage": "notcaptured;do_notclaimtotalknown",
+    "paidcompute": 0,
+    "optimizer_updates": 0
+  },
+  "promotion": "datasetreadyforboundedcontextconditioneddevelopmentonly;nocheckpointpromotion",
+  "highest_impact_next_step": "prepareadditionalqualifiedordinarybodyweightfamiliesfromacquisitionv8whilemaintainingreservedfamilies;thenpreregistertraining/evaluationwithactualstandingnegative-activitycontexts(notbad-formcatalog)"
+}

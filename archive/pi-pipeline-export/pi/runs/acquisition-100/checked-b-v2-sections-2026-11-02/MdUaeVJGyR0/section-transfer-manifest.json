@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "MdUaeVJGyR0",
+  "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+  "source_bytes": 1932070,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/MdUaeVJGyR0-480p.mp4",
+  "source_family": "UCPDohXN6jIefij0p3hA_4vw",
+  "source_context": "full_recording_retained_including_standing_rest_and_transitions",
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/MdUaeVJGyR0/raw-asr.json",
+    "sha256": "6e2a6805f1f76ed09134f4d39b4fa7bf13576b765d30f4adbe51c22bd90ef920"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/MdUaeVJGyR0/packet.json",
+    "packet_sha256": "4c54a64acef21b474b5855eeba894c4b7fb466f3a8f7e3e440e137080942af7b",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/MdUaeVJGyR0/validated-source-selection.json",
+    "selection_sha256": "27532fd91fb9a9132f4488606df36bc364e02db0c7d4fe7e2045fb84f2d14c5e",
+    "response_model": null,
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 2,
+  "context_padding_seconds": 1.5,
+  "merged_section_count": 2,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+        "start_us": 16725042,
+        "end_us": 22605917,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+      },
+      "source_id": "MdUaeVJGyR0",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "source_url": "https://www.youtube.com/watch?v=MdUaeVJGyR0",
+      "source_family": "UCPDohXN6jIefij0p3hA_4vw",
+      "source_start": 16.725042,
+      "source_end": 22.605917,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/MdUaeVJGyR0/cache/ad9dbe028e1954830432b7e1ea6d2dd070435c4ba72448cdfafe81cadfc76864.mkv",
+      "section_sha256": "74d56c3b0c67daa69d58d810fde4cd199d37c4c629a6e59aaf2f064d5b098654",
+      "bytes": 539505,
+      "duration_seconds": 5.88,
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 141,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 16.725042,
+        "max_frame_mapping_error_seconds": 0.0004999999999988347,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 16.725056689342402,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 1.0128634246066213,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop_from_original": null,
+      "cache_hit": true,
+      "selection_ids": [
+        "washington-stance-chest"
+      ],
+      "transcript_links": [
+        {
+          "id": 2,
+          "source_start": 16.72,
+          "source_end": 18.2,
+          "included_source_start": 16.725042,
+          "included_source_end": 18.2,
+          "text": " your body weight.",
+          "section_audio_start": 0,
+          "section_audio_end": 1.474943310657597,
+          "section_video_start": 0,
+          "section_video_end": 1.4749580000000009,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 3,
+          "source_start": 18.2,
+          "source_end": 21.08,
+          "included_source_start": 18.2,
+          "included_source_end": 21.08,
+          "text": " Feet underneath your shoulders, chest is going to stay up.",
+          "section_audio_start": 1.474943310657597,
+          "section_audio_end": 4.354943310657596,
+          "section_video_start": 1.4749580000000009,
+          "section_video_end": 4.354958,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 4,
+          "source_start": 21.08,
+          "source_end": 24.56,
+          "included_source_start": 21.08,
+          "included_source_end": 22.605917,
+          "text": " We're going to push our hips down and back and we're going to drive our knees out so",
+          "section_audio_start": 4.354943310657596,
+          "section_audio_end": 5.88,
+          "section_video_start": 4.354958,
+          "section_video_end": 5.88,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        }
+      ]
+    },
+    {
+      "identity": {
+        "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+        "start_us": 26151125,
+        "end_us": 46004292,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+      },
+      "source_id": "MdUaeVJGyR0",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "source_url": "https://www.youtube.com/watch?v=MdUaeVJGyR0",
+      "source_family": "UCPDohXN6jIefij0p3hA_4vw",
+      "source_start": 26.151125,
+      "source_end": 46.004292,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/MdUaeVJGyR0/cache/aa0f79e3ff223aa9b65ad8ee8771cfb8324176fccfae0db4724b5d4d83d10240.mkv",
+      "section_sha256": "6decf49310a295ee421f07d4a3c77aaeffda87de25b85bf351d041b9e4cda7e3",
+      "bytes": 1946387,
+      "duration_seconds": 19.853489795918367,
+      "container_duration_seconds": 19.957,
+      "decoded_audio_end_seconds": 19.853489795918367,
+      "decoded_video_end_seconds": 19.852708999999997,
+      "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 476,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 26.151125,
+        "max_frame_mapping_error_seconds": 0.0005000000000023874,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 26.15113378684807,
+        "audio_boundary_uncertainty_seconds": 0.001,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 2.372940751723945,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop_from_original": null,
+      "cache_hit": false,
+      "selection_ids": [
+        "washington-knee-direction"
+      ],
+      "transcript_links": [
+        {
+          "id": 5,
+          "source_start": 24.56,
+          "source_end": 27.64,
+          "included_source_start": 26.151125,
+          "included_source_end": 27.64,
+          "text": " you can use your hands in front or above you for help.",
+          "section_audio_start": 0,
+          "section_audio_end": 1.4888662131519297,
+          "section_video_start": 0,
+          "section_video_end": 1.4888750000000002,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 6,
+          "source_start": 27.64,
+          "source_end": 32.0,
+          "included_source_start": 27.64,
+          "included_source_end": 32.0,
+          "text": " So we're going to drive down and back to about a parallel position and up.",
+          "section_audio_start": 1.4888662131519297,
+          "section_audio_end": 5.848866213151929,
+          "section_video_start": 1.4888750000000002,
+          "section_video_end": 5.848875,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 7,
+          "source_start": 32.0,
+          "source_end": 44.88,
+          "included_source_start": 32.0,
+          "included_source_end": 44.88,
+          "text": " So we're going to come down here and up from the side, down and back and up.",
+          "section_audio_start": 5.848866213151929,
+          "section_audio_end": 18.72886621315193,
+          "section_video_start": 5.848875,
+          "section_video_end": 18.728875000000002,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 8,
+          "source_start": 44.88,
+          "source_end": 48.88,
+          "included_source_start": 44.88,
+          "included_source_end": 46.004292,
+          "text": " And if that's too low you can always put an object under there and return to the tap squat.",
+          "section_audio_start": 18.72886621315193,
+          "section_audio_end": 19.85315821315193,
+          "section_video_start": 18.728875000000002,
+          "section_video_end": 19.853167,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        }
+      ]
+    }
+  ],
+  "section_payload_bytes": 2485892,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/MdUaeVJGyR0/cache/ad9dbe028e1954830432b7e1ea6d2dd070435c4ba72448cdfafe81cadfc76864.mkv",
+      "sha256": "74d56c3b0c67daa69d58d810fde4cd199d37c4c629a6e59aaf2f064d5b098654",
+      "bytes": 539505,
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "source_start": 16.725042,
+      "source_end": 22.605917
+    },
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/MdUaeVJGyR0/cache/aa0f79e3ff223aa9b65ad8ee8771cfb8324176fccfae0db4724b5d4d83d10240.mkv",
+      "sha256": "6decf49310a295ee421f07d4a3c77aaeffda87de25b85bf351d041b9e4cda7e3",
+      "bytes": 1946387,
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "source_start": 26.151125,
+      "source_end": 46.004292
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "authoritative_family_split_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "assigned_role": "training_pool"
+  },
+  "transcript_link_count": 7,
+  "payload_reduction_bytes": -553822,
+  "payload_reduction_percent": -28.664696413691015
+}

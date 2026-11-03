@@ -1,3 +1,6 @@
+> **Continue the training project:** [Portable training handoff](docs/TRAINING_HANDOFF.md).
+> Current Pi/Mac/university architecture, all attempt records, checkpoints and recovery.
+
 # Mirror PT
 
 Mirror PT is the product name; existing `mirrorcoach` package and CLI identifiers

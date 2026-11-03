@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "AjS8ibRzTiU",
+  "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+  "source_bytes": 6849613,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/AjS8ibRzTiU-480p.mp4",
+  "source_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+  "source_context": "full recording retained; adjacent standing/rest/transition timestamps remain source time, not cut away",
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts/AjS8ibRzTiU/raw-asr.json",
+    "sha256": "40783ed638a70ab022bcf16baf320fd7be365029782550b1fa3d26bd75d42ced"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-bottom-hold-trunk/teacher-packet.json",
+    "packet_sha256": "d0c6103877f00e88cc1e33aa7ae5ab3bab8af8d69a4992a2d0b1a9d4971a662d",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/emily-bottom-hold-trunk/validated-selection.json",
+    "selection_sha256": "918fd545ee3e41aa3e3d3f74143a8e3f59254b06cb3cc9f9dcdbb2f79e8fa69e",
+    "response_model": null,
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 1,
+  "context_padding_seconds": 1.5,
+  "merged_section_count": 1,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+        "start_us": 122920000,
+        "end_us": 129920000,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+      },
+      "source_id": "AjS8ibRzTiU",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "source_url": "https://www.youtube.com/watch?v=AjS8ibRzTiU",
+      "source_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "source_start": 122.92,
+      "source_end": 129.92,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/emily-bottom-hold-trunk/cache/ba31ec6df9c6e3407d98cb0f33ad45d0f510234dd95f62f93ad75eb9720410d9.mkv",
+      "section_sha256": "9e106a6946bbeb6d6946900cee850e03e3f5292592cb1930c6cf3e3e3d65e9e6",
+      "bytes": 977248,
+      "duration_seconds": 7.0,
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 175,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 122.92,
+        "max_frame_mapping_error_seconds": 2.842170943040401e-14,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 122.92,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 2.0775175634771585,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "cache_hit": false,
+      "selection_ids": [
+        "visual-window"
+      ],
+      "transcript_links": [
+        {
+          "id": 22,
+          "source_start": 118.08,
+          "source_end": 123.98,
+          "included_source_start": 122.92,
+          "included_source_end": 123.98,
+          "text": " get to the bottom and push your weight into your heels you should be able to feel that you're kind",
+          "section_audio_start": 0,
+          "section_audio_end": 1.0600000000000023,
+          "section_video_start": 0,
+          "section_video_end": 1.0600000000000023,
+          "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+          "words": [
+            {
+              "word": " to",
+              "start": 122.0,
+              "end": 122.94,
+              "probability": 0.998046875,
+              "section_audio_start": 0,
+              "section_audio_end": 0.01999999999999602
+            },
+            {
+              "word": " feel",
+              "start": 122.94,
+              "end": 123.24,
+              "probability": 0.9990234375,
+              "section_audio_start": 0.01999999999999602,
+              "section_audio_end": 0.3199999999999932
+            },
+            {
+              "word": " that",
+              "start": 123.24,
+              "end": 123.46,
+              "probability": 0.9921875,
+              "section_audio_start": 0.3199999999999932,
+              "section_audio_end": 0.539999999999992
+            },
+            {
+              "word": " you're",
+              "start": 123.46,
+              "end": 123.78,
+              "probability": 0.98828125,
+              "section_audio_start": 0.539999999999992,
+              "section_audio_end": 0.8599999999999994
+            },
+            {
+              "word": " kind",
+              "start": 123.78,
+              "end": 123.98,
+              "probability": 0.9599609375,
+              "section_audio_start": 0.8599999999999994,
+              "section_audio_end": 1.0600000000000023
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "source_start": 123.98,
+          "source_end": 131.58,
+          "included_source_start": 123.98,
+          "included_source_end": 129.92,
+          "text": " of pressing back and that your torso is maintaining that upright position. As a quick last note if you",
+          "section_audio_start": 1.0600000000000023,
+          "section_audio_end": 6.999999999999986,
+          "section_video_start": 1.0600000000000023,
+          "section_video_end": 6.999999999999986,
+          "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved",
+          "words": [
+            {
+              "word": " of",
+              "start": 123.98,
+              "end": 124.08,
+              "probability": 0.99951171875,
+              "section_audio_start": 1.0600000000000023,
+              "section_audio_end": 1.1599999999999966
+            },
+            {
+              "word": " pressing",
+              "start": 124.08,
+              "end": 124.6,
+              "probability": 0.99951171875,
+              "section_audio_start": 1.1599999999999966,
+              "section_audio_end": 1.6799999999999926
+            },
+            {
+              "word": " back",
+              "start": 124.6,
+              "end": 124.94,
+              "probability": 0.9990234375,
+              "section_audio_start": 1.6799999999999926,
+              "section_audio_end": 2.019999999999996
+            },
+            {
+              "word": " and",
+              "start": 124.94,
+              "end": 125.46,
+              "probability": 0.98046875,
+              "section_audio_start": 2.019999999999996,
+              "section_audio_end": 2.539999999999992
+            },
+            {
+              "word": " that",
+              "start": 125.46,
+              "end": 125.56,
+              "probability": 0.994140625,
+              "section_audio_start": 2.539999999999992,
+              "section_audio_end": 2.6400000000000006
+            },
+            {
+              "word": " your",
+              "start": 125.56,
+              "end": 125.7,
+              "probability": 0.99658203125,
+              "section_audio_start": 2.6400000000000006,
+              "section_audio_end": 2.780000000000001
+            },
+            {
+              "word": " torso",
+              "start": 125.7,
+              "end": 126.16,
+              "probability": 0.99951171875,
+              "section_audio_start": 2.780000000000001,
+              "section_audio_end": 3.239999999999995
+            },
+            {
+              "word": " is",
+              "start": 126.16,
+              "end": 127.04,
+              "probability": 0.99609375,
+              "section_audio_start": 3.239999999999995,
+              "section_audio_end": 4.1200000000000045
+            },
+            {
+              "word": " maintaining",
+              "start": 127.04,
+              "end": 127.7,
+              "probability": 0.99267578125,
+              "section_audio_start": 4.1200000000000045,
+              "section_audio_end": 4.780000000000001
+            },
+            {
+              "word": " that",
+              "start": 127.7,
+              "end": 127.92,
+              "probability": 0.98583984375,
+              "section_audio_start": 4.780000000000001,
+              "section_audio_end": 5.0
+            },
+            {
+              "word": " upright",
+              "start": 127.92,
+              "end": 128.3,
+              "probability": 0.99169921875,
+              "section_audio_start": 5.0,
+              "section_audio_end": 5.38000000000001
+            },
+            {
+              "word": " position.",
+              "start": 128.3,
+              "end": 128.84,
+              "probability": 0.9990234375,
+              "section_audio_start": 5.38000000000001,
+              "section_audio_end": 5.920000000000002
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "section_payload_bytes": 977248,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-sections-2026-11-02/emily-bottom-hold-trunk/cache/ba31ec6df9c6e3407d98cb0f33ad45d0f510234dd95f62f93ad75eb9720410d9.mkv",
+      "sha256": "9e106a6946bbeb6d6946900cee850e03e3f5292592cb1930c6cf3e3e3d65e9e6",
+      "bytes": 977248,
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "source_start": 122.92,
+      "source_end": 129.92
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "authoritative_family_split_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "assigned_role": "training_pool"
+  },
+  "transcript_link_count": 2,
+  "payload_reduction_bytes": 5872365,
+  "payload_reduction_percent": 85.73279979467453
+}

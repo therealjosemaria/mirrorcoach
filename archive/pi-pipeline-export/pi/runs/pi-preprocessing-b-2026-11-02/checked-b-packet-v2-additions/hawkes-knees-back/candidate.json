@@ -1,0 +1,214 @@
+{
+  "unit_id": "hawkes-knees-back",
+  "source_id": "oN0mB5oLXHY",
+  "family": "UCmVPDTBuR2S35eg6gOgDKxw",
+  "publisher": "Mathew Hawkes",
+  "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "knees",
+    "trunk_back"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Keep your knees tracking over your feet and your back reasonably straight."
+  },
+  "supports": [
+    {
+      "segment_id": 9,
+      "source_context_segment_ids": [
+        "9"
+      ],
+      "source_quote": "Your knees should follow the plane of your feet",
+      "English_support": "Your knees should follow the plane of your feet",
+      "raw_teacher_cue": "Keep knees tracking over the feet.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    },
+    {
+      "segment_id": 9,
+      "source_context_segment_ids": [
+        "9",
+        "10"
+      ],
+      "source_quote": "Your back should stay reasonably straight throughout",
+      "English_support": "Your back should stay reasonably straight throughout",
+      "raw_teacher_cue": "Keep your back reasonably straight.",
+      "cross_segment_support_repaired_from_adjacent_original_text": true
+    }
+  ],
+  "visual_window_source_seconds": [
+    51.6,
+    59.18
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/oN0mB5oLXHY.response.json",
+  "raw_teacher_sha256": "670a7ad45bf8b6bb5e903d7f03794eaf21685c319c62eb3a0128a915bc22eecd",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/oN0mB5oLXHY/raw-asr.json",
+  "raw_transcript_sha256": "7fbed3034127404e58d8ed3a9dae13f189ee0ac39658435dda70f11bc7774acf",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-knees-back/frames/frame-01.jpg",
+        "sha256": "008f5d5e8a68ff7cb46bad305613638efa13aca61cf53bccacd802659dc3e908",
+        "section_pts_seconds": 1.52,
+        "source_pts_seconds": 51.64
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-knees-back/frames/frame-02.jpg",
+        "sha256": "d67c7ac60c5558a450a72034024835c9de59d6a34d2e94b84ac6ebe462cc1b0f",
+        "section_pts_seconds": 2.6,
+        "source_pts_seconds": 52.72
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-knees-back/frames/frame-03.jpg",
+        "sha256": "0566473ef8acc76815b2bd581062ed061726c9aea0adff90ad709f4e5597d807",
+        "section_pts_seconds": 3.68,
+        "source_pts_seconds": 53.8
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-knees-back/frames/frame-04.jpg",
+        "sha256": "ca5ae4088ddabda3829eb2d182b6f6ba2fe1120f0ef5e3a80efd5ef47c28b301",
+        "section_pts_seconds": 4.76,
+        "source_pts_seconds": 54.879999999999995
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-knees-back/frames/frame-05.jpg",
+        "sha256": "9898e2f5e33193c274a699a6a655808f272de2be7011d544c46abcb16ac5397f",
+        "section_pts_seconds": 5.8,
+        "source_pts_seconds": 55.919999999999995
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-knees-back/frames/frame-06.jpg",
+        "sha256": "a35f918b954b550b81aae6cd478cadfc00f88dfc41751eebcbdaa7889aa6c6b1",
+        "section_pts_seconds": 6.88,
+        "source_pts_seconds": 57.0
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-knees-back/frames/frame-07.jpg",
+        "sha256": "91902836442e6d832f254fe6c8c4a302418b7dc8fe2b475dd14f9df57e55ce90",
+        "section_pts_seconds": 7.96,
+        "source_pts_seconds": 58.08
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/hawkes-knees-back/frames/frame-08.jpg",
+        "sha256": "b02a6350a062867590aa34f920f0c21cddfcdc0f41af14c9b9cf98d85592a5ca",
+        "section_pts_seconds": 9.04,
+        "source_pts_seconds": 59.16
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "start_us": 50120000,
+      "end_us": 60680000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "oN0mB5oLXHY",
+    "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+    "source_url": "https://www.youtube.com/watch?v=oN0mB5oLXHY",
+    "source_family": "Mathew Hawkes",
+    "source_start": 50.12,
+    "source_end": 60.68,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/oN0mB5oLXHY/cache/387a25f2d869fd59ed435923d81fd68ee5775c93038bfd9310f0ef7321cb711b.mkv",
+    "section_sha256": "f4e071fb5049a129e78ffbd00cc0a3d3d57c8aeb1c2d9d8dc54ff94b8d58038c",
+    "bytes": 1977735,
+    "duration_seconds": 10.56,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 264,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 50.12,
+      "max_frame_mapping_error_seconds": 7.105427357601002e-15,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 50.12,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.5519726211205125,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "cache_hit": false,
+    "selection_ids": [
+      "hawkes-knees-back"
+    ],
+    "transcript_links": [
+      {
+        "id": 8,
+        "source_start": 45.64,
+        "source_end": 51.6,
+        "included_source_start": 50.12,
+        "included_source_end": 51.6,
+        "text": " the top. Next take a breath in and squat down under control by bending your hips and knees.",
+        "section_audio_start": 0,
+        "section_audio_end": 1.480000000000004,
+        "section_video_start": 0,
+        "section_video_end": 1.480000000000004,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 9,
+        "source_start": 51.6,
+        "source_end": 55.46,
+        "included_source_start": 51.6,
+        "included_source_end": 55.46,
+        "text": " Your knees should follow the plane of your feet. Your back should stay reasonably straight",
+        "section_audio_start": 1.480000000000004,
+        "section_audio_end": 5.340000000000003,
+        "section_video_start": 1.480000000000004,
+        "section_video_end": 5.340000000000003,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 10,
+        "source_start": 55.46,
+        "source_end": 59.18,
+        "included_source_start": 55.46,
+        "included_source_end": 59.18,
+        "text": " throughout and you should be sinking your hips down and backwards. You should feel your",
+        "section_audio_start": 5.340000000000003,
+        "section_audio_end": 9.060000000000002,
+        "section_video_start": 5.340000000000003,
+        "section_video_end": 9.060000000000002,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 11,
+        "source_start": 59.18,
+        "source_end": 63.94,
+        "included_source_start": 59.18,
+        "included_source_end": 60.68,
+        "text": " weight through your mid-fought to the back part of your heels rather than your toes.",
+        "section_audio_start": 9.060000000000002,
+        "section_audio_end": 10.56,
+        "section_video_start": 9.060000000000002,
+        "section_video_end": 10.56,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "hawkes-knees-back",
+      "start": 51.6,
+      "end": 59.18,
+      "text": "Your knees should follow the plane of your feet. Your back should stay reasonably straight throughout and you should be sinking your hips down and backwards. You should feel your",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

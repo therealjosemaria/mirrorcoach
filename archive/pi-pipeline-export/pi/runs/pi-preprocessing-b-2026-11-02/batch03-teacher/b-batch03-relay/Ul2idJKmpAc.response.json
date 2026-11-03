@@ -1,0 +1,48 @@
+{
+  "source_id": "Ul2idJKmpAc",
+  "request_cache_key": "9544fa50b95d9a864d2883bafce336fe2fdadffdaeb60bfa989adbf82e9958f8",
+  "raw_response": {
+    "id": "chatcmpl-9b291cef5e1effee",
+    "object": "chat.completion",
+    "created": 1793639807,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"Ul2idJKmpAc\",\n  \"records\": [\n    {\n      \"segment_id\": 3,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"feet shoulder with the part, those pointing slightly outwards\",\n      \"support_english\": \"feet shoulder width apart, toes pointing slightly outwards\",\n      \"cue_en\": \"Stand with feet shoulder-width apart, toes pointing slightly out.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 4,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"keeping a neutral spine\",\n      \"support_english\": \"keeping a neutral spine\",\n      \"cue_en\": \"Maintain a neutral spine.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 6,\n      \"category\": \"knees\",\n      \"original_support\": \"Bend your knees\",\n      \"support_english\": \"Bend your knees\",\n      \"cue_en\": \"Bend your knees.\",\n      \"instruction_phase\": \"lowering\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 7,\n      \"category\": \"knees\",\n      \"original_support\": \"continue going down until your thighs are parallel to the floor\",\n      \"support_english\": \"continue going down until your thighs are parallel to the floor\",\n      \"cue_en\": \"Descend until thighs are parallel to the floor.\",\n      \"instruction_phase\": \"lowering\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"low\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 0,\n      \"reason\": \"Title/label, not an instruction\"\n    },\n    {\n      \"segment_id\": 1,\n      \"reason\": \"Anatomical description, not a geometric instruction\"\n    },\n    {\n      \"segment_id\": 2,\n      \"reason\": \"Narrative transition, not an instruction\"\n    },\n    {\n      \"segment_id\": 5,\n      \"reason\": \"Narrative label, not an instruction\"\n    },\n    {\n      \"segment_id\": 8,\n      \"reason\": \"Timing/breathing instruction, not geometric\"\n    },\n    {\n      \"segment_id\": 9,\n      \"reason\": \"Volume instruction, not geometric\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 738,
+      "total_tokens": 1404,
+      "completion_tokens": 666,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 7.236674916930497,
+  "status": "raw_pending_Pi_validation"
+}

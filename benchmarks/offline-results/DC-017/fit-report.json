@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "posture-model": {
+      "bytes": 76576,
+      "sha256": "bf02d929a55f4c401d9d1a0bf31e6ae473fe0750f5d575909edd3092e4aa1bbe"
+    },
+    "tempo-model": {
+      "bytes": 2918,
+      "sha256": "54ed18596836cf464477c30e4fd4c60fe598566e2848c41966fd6206e71206fe"
+    }
+  },
+  "fit_wall_seconds": 0.08037333283573389,
+  "posture_banks": 82,
+  "training_sources": [
+    "marine-bodyweight",
+    "mmfit-w16"
+  ],
+  "added_cycles": 10,
+  "source_reviews": "Whole-clip acceptance; aligned boundaries are generated, not new expert labels",
+  "limits": "No evaluation footage used in fitting; no universal tempo or correct-form threshold."
+}

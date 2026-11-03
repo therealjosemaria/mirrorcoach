@@ -1,0 +1,54 @@
+{
+  "title": "MM-Fit Workout 20 - White T-shirt Squats - 28-second reserved probe",
+  "video_sha256": "ede6daf21a4f653432ed2fbe53b16b9f1f404e3c506b1a0f68111ed884770d5f",
+  "query_feature_sha256": "7b312452d6f83be80471d7d319db48c4f673738257db15758bbc719e881d2f67",
+  "input_transform": "identity",
+  "evaluation_role": "reserved_recording_probe",
+  "motion_model_sha256": "73b6bbff01ccfae3bc5a9e2f12047080c219f415c2ba652c7a48f56d9405161d",
+  "posture_model_sha256": "d6ccc7f91453f2bd07fbdd6b8a7c24dc26d5e8df269a823d5b2c4c19eac63938",
+  "frames": 448,
+  "completed_bounded_cycles": 10,
+  "prefix_checks_passed": true,
+  "combined_component_wall_seconds_excluding_pose_extraction": 0.10155920800752938,
+  "first_rep_development_refined_errors_seconds": null,
+  "first_rep_development_refined_mae_seconds": null,
+  "partial_at_stream_end": null,
+  "limits": "Past-only post-rep summaries, not instantaneous phase truth or capture-to-audible latency. Posture distances/tempo ratios are uncalibrated research outputs, not correct/incorrect judgements. See evaluation role; no technique-quality accuracy without independent labels.",
+  "median_estimated_durations_seconds": {
+    "descent": 1.125,
+    "bottom_hold": 0.0,
+    "ascent": 1.09375,
+    "total": 2.1875
+  },
+  "posture_per_rep_median_distance_range": [
+    3.1510773064082915,
+    3.999459127381522
+  ],
+  "source_set_annotation": {
+    "activity": "squats",
+    "repetitions": 10,
+    "start_frame": 2178,
+    "end_frame": 2976,
+    "assumed_camera_fps": 30,
+    "clip_start_seconds": 72,
+    "clip_interval_seconds": [
+      0.6,
+      27.2
+    ],
+    "limits": "Coarse source set/count annotation, not independent phase or technique truth"
+  },
+  "estimated_set_interval_seconds": [
+    0.4375,
+    27.0
+  ],
+  "coarse_set_boundary_differences_seconds": [
+    -0.16249999999999998,
+    -0.1999999999999993
+  ],
+  "pose_coverage": {
+    "left_knee": 448,
+    "right_knee": 448,
+    "left_hip": 448,
+    "right_hip": 448
+  }
+}

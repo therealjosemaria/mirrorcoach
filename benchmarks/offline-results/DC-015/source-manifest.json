@@ -1,0 +1,53 @@
+{
+  "dataset": "MM-Fit RGB v2",
+  "workout_id": "w20",
+  "source_record_url": "https://zenodo.org/records/7672767",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "creators": [
+    "David Str\u00f6mb\u00e4ck",
+    "Sangxia Huang",
+    "Valentin Radu"
+  ],
+  "source_interval_seconds": [
+    72,
+    100
+  ],
+  "download": {
+    "source_url": "https://zenodo.org/api/records/7672767/files/w20_rgb.mp4/content",
+    "source_bytes": 962022405,
+    "requested_start_seconds": 72.0,
+    "requested_duration_seconds": 28.0,
+    "upstream_payload_bytes": 10790102,
+    "max_upstream_payload_bytes": 30000000,
+    "output_bytes": 3783524,
+    "sha256": "dfe04a8c9a8b5d4bdd2ccc2160d2af65386ee94c0ad8d1a97adf2f03e1d39bb9",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "16/1",
+          "nb_frames": "448"
+        }
+      ],
+      "format": {
+        "duration": "28.000000"
+      }
+    },
+    "wall_seconds": 40.9008087918628,
+    "proxy_errors": [],
+    "transform": "Accurate-seek trim, CFR16fps, max width960 preserving aspect, H264 CRF20, audio removed; no speed change",
+    "limits": "Upstream response payload budget, not TCP/TLS overhead. Source clock/frame-offset assumptions require visual verification."
+  },
+  "crop": {
+    "sha256": "ede6daf21a4f653432ed2fbe53b16b9f1f404e3c506b1a0f68111ed884770d5f",
+    "bytes": 1572886,
+    "transform": "x320 y60 width400 height480 of 960x540 prepared excerpt; CFR16 H264 CRF20, no audio, no speed change"
+  },
+  "evaluation_role": "reserved_recording_probe_frozen_before_inspection",
+  "review_status": "Technique and tempo suitability unreviewed; no training admission",
+  "author_grouping": "w20 in authors cross-subject test; w16 in training, paper section5.1.2"
+}

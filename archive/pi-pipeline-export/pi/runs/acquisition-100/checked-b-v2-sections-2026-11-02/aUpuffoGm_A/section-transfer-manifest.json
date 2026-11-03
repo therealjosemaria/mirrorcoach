@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "aUpuffoGm_A",
+  "source_sha256": "540d74975057777447959e183d84dbbb9bda581694e71f3edd682119d561e85b",
+  "source_bytes": 2693937,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/aUpuffoGm_A-registered.mp4",
+  "source_family": "Seric Andr\u00e9s",
+  "source_context": "Spanish Seric Andres short ordinary unsupported 90-degree squat tutorial. Wide standing and bottom-phase inserted around15-18seconds verified with feet,knees,trunk visible. Most other shots crop body parts; use only verified useful interval, preserve source-specific90-degree goal.",
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/aUpuffoGm_A/raw-asr.json",
+    "sha256": "41e87fcef3cf38198cb9e333c172cb432859ff53f0ad3d6450a3e54d19fa1dc8"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/aUpuffoGm_A/packet.json",
+    "packet_sha256": "2336a95f160e0edaea854851f40337ef57e10e9f95a6ce400f36ddc15e8b2373",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/aUpuffoGm_A/validated-source-selection.json",
+    "selection_sha256": "932f8050a53df47fafe56df907634d8725d7f798352a87de064df33df66a16ce",
+    "response_model": null,
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 1,
+  "context_padding_seconds": 1.5,
+  "merged_section_count": 1,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "540d74975057777447959e183d84dbbb9bda581694e71f3edd682119d561e85b",
+        "start_us": 0,
+        "end_us": 7800000,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+      },
+      "source_id": "aUpuffoGm_A",
+      "source_sha256": "540d74975057777447959e183d84dbbb9bda581694e71f3edd682119d561e85b",
+      "source_url": "https://www.youtube.com/watch?v=aUpuffoGm_A",
+      "source_family": "Seric Andr\u00e9s",
+      "source_start": 0.0,
+      "source_end": 7.8,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/aUpuffoGm_A/cache/37f507ac0c5414bd6884ca5d85e5ca2f57e3d5a2bbad1c2b2110b0badb1152ee.mkv",
+      "section_sha256": "f7eddbe666cd58d025cfe2ed0225b2b58567cc5c1ad81bd308926b2dec98a31b",
+      "bytes": 2394410,
+      "duration_seconds": 7.8,
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 234,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 0.0,
+        "max_frame_mapping_error_seconds": 0.0003330000000003608,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 0.0,
+        "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 2.459630194120109,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "cache_hit": true,
+      "selection_ids": [
+        "seric-stance-translated"
+      ],
+      "transcript_links": [
+        {
+          "id": 0,
+          "source_start": 0,
+          "source_end": 6.3,
+          "included_source_start": 0.0,
+          "included_source_end": 6.3,
+          "text": " Centadillas a 90 grados vamos a colocar los pies a una distancia superior a la cadera rodillas",
+          "section_audio_start": 0,
+          "section_audio_end": 6.3,
+          "section_video_start": 0,
+          "section_video_end": 6.3,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 1,
+          "source_start": 6.3,
+          "source_end": 13.16,
+          "included_source_start": 6.3,
+          "included_source_end": 7.8,
+          "text": " apuntando hacia el tercer dedo y procedemos a bajar cadera a 90 grados a nivel de la rodilla",
+          "section_audio_start": 6.3,
+          "section_audio_end": 7.8,
+          "section_video_start": 6.3,
+          "section_video_end": 7.8,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        }
+      ]
+    }
+  ],
+  "section_payload_bytes": 2394410,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/aUpuffoGm_A/cache/37f507ac0c5414bd6884ca5d85e5ca2f57e3d5a2bbad1c2b2110b0badb1152ee.mkv",
+      "sha256": "f7eddbe666cd58d025cfe2ed0225b2b58567cc5c1ad81bd308926b2dec98a31b",
+      "bytes": 2394410,
+      "source_sha256": "540d74975057777447959e183d84dbbb9bda581694e71f3edd682119d561e85b",
+      "source_start": 0.0,
+      "source_end": 7.8
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "authoritative_family_split_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "assigned_role": "training_pool"
+  },
+  "transcript_link_count": 2,
+  "payload_reduction_bytes": 299527,
+  "payload_reduction_percent": 11.118559936628065
+}

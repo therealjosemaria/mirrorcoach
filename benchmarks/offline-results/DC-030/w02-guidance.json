@@ -1,0 +1,504 @@
+{
+  "title": "MM-Fit w02 - new recording - 12 seconds",
+  "video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+  "guidance_model_sha256": "619a7e255719325138d0de3742aa370e5828517ba1e0f85440bbc3a4e22275bc",
+  "component_report_sha256": "eabf307bccb17cf29b4b8832736054118ed4e967e373a75e176a9fc66c508f05",
+  "prefix_checks_passed": true,
+  "corrective_candidates": 5,
+  "reinforcement_candidates": 0,
+  "candidate_texts": [
+    "To match this squat reference, try a little more knee bend.",
+    "To match this squat reference, try a little more knee bend.",
+    "To match this squat reference, try a little more knee bend.",
+    "To match this squat reference, try a little more knee bend.",
+    "To match this squat reference, try a little more knee bend."
+  ],
+  "cycles": [
+    {
+      "generated_at": 2.0,
+      "measurement": {
+        "features_degrees": {
+          "left_knee_bend": 62.93459057240614,
+          "left_hip_minus_knee": 7.559573495748552,
+          "right_knee_bend": 55.17661281361811,
+          "right_hip_minus_knee": 6.914091892914328
+        },
+        "support_window_spans_degrees": {
+          "left_knee_bend": 7.415138487380872,
+          "left_hip_minus_knee": 16.773635256501777,
+          "right_knee_bend": 6.620100227333367,
+          "right_hip_minus_knee": 17.292503751817478
+        },
+        "neutral_angles_degrees": {
+          "left_knee_degrees": 163.64314419276704,
+          "right_knee_degrees": 165.8786091704654,
+          "left_hip_degrees": 176.07685407440252,
+          "right_hip_degrees": 171.70751038460398
+        },
+        "bottom_angles_degrees": {
+          "left_knee_degrees": 100.7085536203609,
+          "right_knee_degrees": 110.7019963568473,
+          "left_hip_degrees": 105.58269000624783,
+          "right_hip_degrees": 109.61680567807154
+        },
+        "neutral_frame_times": [
+          1.875,
+          1.9375,
+          2.0
+        ],
+        "bottom_frame_times": [
+          0.875,
+          0.9375,
+          1.0
+        ],
+        "generated_at": 2.0,
+        "standing_reached": 2.0,
+        "limits": "Relative estimated angles, not calibrated anatomy. Standing and bottom events are inferred; window spans are not calibrated pose uncertainty."
+      },
+      "guidance": {
+        "candidate_text": "To match this squat reference, try a little more knee bend.",
+        "corrective": true,
+        "validation_status": "research_draft_not_independently_validated",
+        "not_assessed": [
+          "foot loading",
+          "knee tracking",
+          "spinal shape",
+          "pain or mobility"
+        ],
+        "reference_source_id": "mmfit-w16",
+        "comparison_orientation": "bilateral_swap",
+        "measured_features_degrees": {
+          "left_knee_bend": 55.17661281361811,
+          "right_knee_bend": 62.93459057240614,
+          "left_hip_minus_knee": 6.914091892914328,
+          "right_hip_minus_knee": 7.559573495748552
+        },
+        "reference_limits_degrees": {
+          "left_hip_minus_knee": {
+            "maximum": 20.94640219079419,
+            "measurement_margin": 21.012820735080965,
+            "minimum": 2.557901294177711
+          },
+          "left_knee_bend": {
+            "maximum": 84.41768641859353,
+            "measurement_margin": 9.727281013782118,
+            "minimum": 74.09146146254123
+          },
+          "right_hip_minus_knee": {
+            "maximum": 13.675647865523757,
+            "measurement_margin": 17.81368401865278,
+            "minimum": -1.3460589637907105
+          },
+          "right_knee_bend": {
+            "maximum": 87.46444489409846,
+            "measurement_margin": 10.533778064240565,
+            "minimum": 77.73537908444004
+          }
+        },
+        "outside_direction": {
+          "left_knee_bend": -1,
+          "right_knee_bend": -1,
+          "left_hip_minus_knee": 0,
+          "right_hip_minus_knee": 0
+        },
+        "supported_component": "bilateral knee-bend shortfall relative to every accepted pattern",
+        "status": "reference_knee_bend_suggestion"
+      },
+      "tempo_seconds": {
+        "descent": 0.875,
+        "bottom_hold": 0.0,
+        "ascent": 1.0625,
+        "total": 1.9375
+      }
+    },
+    {
+      "generated_at": 3.9375,
+      "measurement": {
+        "features_degrees": {
+          "left_knee_bend": 59.223743846694944,
+          "left_hip_minus_knee": 3.546371957352463,
+          "right_knee_bend": 52.388059661821615,
+          "right_hip_minus_knee": 9.800103604366981
+        },
+        "support_window_spans_degrees": {
+          "left_knee_bend": 6.4692568723388035,
+          "left_hip_minus_knee": 19.969230072796435,
+          "right_knee_bend": 5.532171768957639,
+          "right_hip_minus_knee": 15.151895703518633
+        },
+        "neutral_angles_degrees": {
+          "left_knee_degrees": 165.1332606323369,
+          "right_knee_degrees": 165.5762873151313,
+          "left_hip_degrees": 171.7405735685442,
+          "right_hip_degrees": 171.52027930344988
+        },
+        "bottom_angles_degrees": {
+          "left_knee_degrees": 105.90951678564197,
+          "right_knee_degrees": 113.1882276533097,
+          "left_hip_degrees": 108.97045776449679,
+          "right_hip_degrees": 109.33211603726129
+        },
+        "neutral_frame_times": [
+          3.8125,
+          3.875,
+          3.9375
+        ],
+        "bottom_frame_times": [
+          2.9375,
+          3.0,
+          3.0625
+        ],
+        "generated_at": 3.9375,
+        "standing_reached": 3.9375,
+        "limits": "Relative estimated angles, not calibrated anatomy. Standing and bottom events are inferred; window spans are not calibrated pose uncertainty."
+      },
+      "guidance": {
+        "candidate_text": "To match this squat reference, try a little more knee bend.",
+        "corrective": true,
+        "validation_status": "research_draft_not_independently_validated",
+        "not_assessed": [
+          "foot loading",
+          "knee tracking",
+          "spinal shape",
+          "pain or mobility"
+        ],
+        "reference_source_id": "mmfit-w16",
+        "comparison_orientation": "bilateral_swap",
+        "measured_features_degrees": {
+          "left_knee_bend": 52.388059661821615,
+          "right_knee_bend": 59.223743846694944,
+          "left_hip_minus_knee": 9.800103604366981,
+          "right_hip_minus_knee": 3.546371957352463
+        },
+        "reference_limits_degrees": {
+          "left_hip_minus_knee": {
+            "maximum": 20.94640219079419,
+            "measurement_margin": 21.012820735080965,
+            "minimum": 2.557901294177711
+          },
+          "left_knee_bend": {
+            "maximum": 84.41768641859353,
+            "measurement_margin": 9.727281013782118,
+            "minimum": 74.09146146254123
+          },
+          "right_hip_minus_knee": {
+            "maximum": 13.675647865523757,
+            "measurement_margin": 17.81368401865278,
+            "minimum": -1.3460589637907105
+          },
+          "right_knee_bend": {
+            "maximum": 87.46444489409846,
+            "measurement_margin": 10.533778064240565,
+            "minimum": 77.73537908444004
+          }
+        },
+        "outside_direction": {
+          "left_knee_bend": -1,
+          "right_knee_bend": -1,
+          "left_hip_minus_knee": 0,
+          "right_hip_minus_knee": 0
+        },
+        "supported_component": "bilateral knee-bend shortfall relative to every accepted pattern",
+        "status": "reference_knee_bend_suggestion"
+      },
+      "tempo_seconds": {
+        "descent": 0.5625,
+        "bottom_hold": 0.0,
+        "ascent": 0.9375,
+        "total": 1.5
+      }
+    },
+    {
+      "generated_at": 6.0625,
+      "measurement": {
+        "features_degrees": {
+          "left_knee_bend": 60.31619084817157,
+          "left_hip_minus_knee": 2.4655478490783764,
+          "right_knee_bend": 52.68032320531027,
+          "right_hip_minus_knee": 7.76101614201994
+        },
+        "support_window_spans_degrees": {
+          "left_knee_bend": 5.133585810793619,
+          "left_hip_minus_knee": 16.60846036465027,
+          "right_knee_bend": 4.3965288320583085,
+          "right_hip_minus_knee": 9.247095823187735
+        },
+        "neutral_angles_degrees": {
+          "left_knee_degrees": 164.69121734894097,
+          "right_knee_degrees": 165.82904046581882,
+          "left_hip_degrees": 170.60496774489073,
+          "right_hip_degrees": 171.80821534807882
+        },
+        "bottom_angles_degrees": {
+          "left_knee_degrees": 104.3750265007694,
+          "right_knee_degrees": 113.14871726050855,
+          "left_hip_degrees": 107.82322904764078,
+          "right_hip_degrees": 111.3668760007486
+        },
+        "neutral_frame_times": [
+          5.875,
+          5.9375,
+          6.0
+        ],
+        "bottom_frame_times": [
+          5.0625,
+          5.125,
+          5.1875
+        ],
+        "generated_at": 6.0625,
+        "standing_reached": 6.0,
+        "limits": "Relative estimated angles, not calibrated anatomy. Standing and bottom events are inferred; window spans are not calibrated pose uncertainty."
+      },
+      "guidance": {
+        "candidate_text": "To match this squat reference, try a little more knee bend.",
+        "corrective": true,
+        "validation_status": "research_draft_not_independently_validated",
+        "not_assessed": [
+          "foot loading",
+          "knee tracking",
+          "spinal shape",
+          "pain or mobility"
+        ],
+        "reference_source_id": "mmfit-w16",
+        "comparison_orientation": "bilateral_swap",
+        "measured_features_degrees": {
+          "left_knee_bend": 52.68032320531027,
+          "right_knee_bend": 60.31619084817157,
+          "left_hip_minus_knee": 7.76101614201994,
+          "right_hip_minus_knee": 2.4655478490783764
+        },
+        "reference_limits_degrees": {
+          "left_hip_minus_knee": {
+            "maximum": 20.94640219079419,
+            "measurement_margin": 21.012820735080965,
+            "minimum": 2.557901294177711
+          },
+          "left_knee_bend": {
+            "maximum": 84.41768641859353,
+            "measurement_margin": 9.727281013782118,
+            "minimum": 74.09146146254123
+          },
+          "right_hip_minus_knee": {
+            "maximum": 13.675647865523757,
+            "measurement_margin": 17.81368401865278,
+            "minimum": -1.3460589637907105
+          },
+          "right_knee_bend": {
+            "maximum": 87.46444489409846,
+            "measurement_margin": 10.533778064240565,
+            "minimum": 77.73537908444004
+          }
+        },
+        "outside_direction": {
+          "left_knee_bend": -1,
+          "right_knee_bend": -1,
+          "left_hip_minus_knee": 0,
+          "right_hip_minus_knee": 0
+        },
+        "supported_component": "bilateral knee-bend shortfall relative to every accepted pattern",
+        "status": "reference_knee_bend_suggestion"
+      },
+      "tempo_seconds": {
+        "descent": 0.625,
+        "bottom_hold": 0.0,
+        "ascent": 0.875,
+        "total": 1.5
+      }
+    },
+    {
+      "generated_at": 8.1875,
+      "measurement": {
+        "features_degrees": {
+          "left_knee_bend": 53.95498376287608,
+          "left_hip_minus_knee": 7.880681052719822,
+          "right_knee_bend": 51.292705019771304,
+          "right_hip_minus_knee": 12.759809897840611
+        },
+        "support_window_spans_degrees": {
+          "left_knee_bend": 6.555576481263714,
+          "left_hip_minus_knee": 17.735212200143735,
+          "right_knee_bend": 4.45265617392829,
+          "right_hip_minus_knee": 14.385306901341607
+        },
+        "neutral_angles_degrees": {
+          "left_knee_degrees": 163.87659650224288,
+          "right_knee_degrees": 165.92437514981333,
+          "left_hip_degrees": 172.20944372149148,
+          "right_hip_degrees": 173.21565765074288
+        },
+        "bottom_angles_degrees": {
+          "left_knee_degrees": 109.9216127393668,
+          "right_knee_degrees": 114.63167013004202,
+          "left_hip_degrees": 110.37377890589558,
+          "right_hip_degrees": 109.16314273313097
+        },
+        "neutral_frame_times": [
+          8.0625,
+          8.125,
+          8.1875
+        ],
+        "bottom_frame_times": [
+          7.1875,
+          7.25,
+          7.3125
+        ],
+        "generated_at": 8.1875,
+        "standing_reached": 8.1875,
+        "limits": "Relative estimated angles, not calibrated anatomy. Standing and bottom events are inferred; window spans are not calibrated pose uncertainty."
+      },
+      "guidance": {
+        "candidate_text": "To match this squat reference, try a little more knee bend.",
+        "corrective": true,
+        "validation_status": "research_draft_not_independently_validated",
+        "not_assessed": [
+          "foot loading",
+          "knee tracking",
+          "spinal shape",
+          "pain or mobility"
+        ],
+        "reference_source_id": "mmfit-w16",
+        "comparison_orientation": "bilateral_swap",
+        "measured_features_degrees": {
+          "left_knee_bend": 51.292705019771304,
+          "right_knee_bend": 53.95498376287608,
+          "left_hip_minus_knee": 12.759809897840611,
+          "right_hip_minus_knee": 7.880681052719822
+        },
+        "reference_limits_degrees": {
+          "left_hip_minus_knee": {
+            "maximum": 20.94640219079419,
+            "measurement_margin": 21.012820735080965,
+            "minimum": 2.557901294177711
+          },
+          "left_knee_bend": {
+            "maximum": 84.41768641859353,
+            "measurement_margin": 9.727281013782118,
+            "minimum": 74.09146146254123
+          },
+          "right_hip_minus_knee": {
+            "maximum": 13.675647865523757,
+            "measurement_margin": 17.81368401865278,
+            "minimum": -1.3460589637907105
+          },
+          "right_knee_bend": {
+            "maximum": 87.46444489409846,
+            "measurement_margin": 10.533778064240565,
+            "minimum": 77.73537908444004
+          }
+        },
+        "outside_direction": {
+          "left_knee_bend": -1,
+          "right_knee_bend": -1,
+          "left_hip_minus_knee": 0,
+          "right_hip_minus_knee": 0
+        },
+        "supported_component": "bilateral knee-bend shortfall relative to every accepted pattern",
+        "status": "reference_knee_bend_suggestion"
+      },
+      "tempo_seconds": {
+        "descent": 0.6875,
+        "bottom_hold": 0.0,
+        "ascent": 0.9375,
+        "total": 1.625
+      }
+    },
+    {
+      "generated_at": 10.3125,
+      "measurement": {
+        "features_degrees": {
+          "left_knee_bend": 58.8249645270386,
+          "left_hip_minus_knee": 9.282201732593592,
+          "right_knee_bend": 53.451364229705106,
+          "right_hip_minus_knee": 4.896435587600735
+        },
+        "support_window_spans_degrees": {
+          "left_knee_bend": 5.39050903133311,
+          "left_hip_minus_knee": 24.130450342571237,
+          "right_knee_bend": 2.876081613088303,
+          "right_hip_minus_knee": 14.182092174854233
+        },
+        "neutral_angles_degrees": {
+          "left_knee_degrees": 164.07722452390328,
+          "right_knee_degrees": 166.36224915990962,
+          "left_hip_degrees": 171.7698833148357,
+          "right_hip_degrees": 171.11800736702656
+        },
+        "bottom_angles_degrees": {
+          "left_knee_degrees": 105.25225999686468,
+          "right_knee_degrees": 112.91088493020452,
+          "left_hip_degrees": 103.66271705520352,
+          "right_hip_degrees": 112.77020754972072
+        },
+        "neutral_frame_times": [
+          10.1875,
+          10.25,
+          10.3125
+        ],
+        "bottom_frame_times": [
+          9.3125,
+          9.375,
+          9.4375
+        ],
+        "generated_at": 10.3125,
+        "standing_reached": 10.3125,
+        "limits": "Relative estimated angles, not calibrated anatomy. Standing and bottom events are inferred; window spans are not calibrated pose uncertainty."
+      },
+      "guidance": {
+        "candidate_text": "To match this squat reference, try a little more knee bend.",
+        "corrective": true,
+        "validation_status": "research_draft_not_independently_validated",
+        "not_assessed": [
+          "foot loading",
+          "knee tracking",
+          "spinal shape",
+          "pain or mobility"
+        ],
+        "reference_source_id": "mmfit-w16",
+        "comparison_orientation": "bilateral_swap",
+        "measured_features_degrees": {
+          "left_knee_bend": 53.451364229705106,
+          "right_knee_bend": 58.8249645270386,
+          "left_hip_minus_knee": 4.896435587600735,
+          "right_hip_minus_knee": 9.282201732593592
+        },
+        "reference_limits_degrees": {
+          "left_hip_minus_knee": {
+            "maximum": 20.94640219079419,
+            "measurement_margin": 21.012820735080965,
+            "minimum": 2.557901294177711
+          },
+          "left_knee_bend": {
+            "maximum": 84.41768641859353,
+            "measurement_margin": 9.727281013782118,
+            "minimum": 74.09146146254123
+          },
+          "right_hip_minus_knee": {
+            "maximum": 13.675647865523757,
+            "measurement_margin": 17.81368401865278,
+            "minimum": -1.3460589637907105
+          },
+          "right_knee_bend": {
+            "maximum": 87.46444489409846,
+            "measurement_margin": 10.533778064240565,
+            "minimum": 77.73537908444004
+          }
+        },
+        "outside_direction": {
+          "left_knee_bend": -1,
+          "right_knee_bend": -1,
+          "left_hip_minus_knee": 0,
+          "right_hip_minus_knee": 0
+        },
+        "supported_component": "bilateral knee-bend shortfall relative to every accepted pattern",
+        "status": "reference_knee_bend_suggestion"
+      },
+      "tempo_seconds": {
+        "descent": 0.5625,
+        "bottom_hold": 0.0,
+        "ascent": 0.9375,
+        "total": 1.5
+      }
+    }
+  ],
+  "limits": "Offline draft posture feedback in supplied squat context, not automatic activity recognition. No expert cue-usefulness/safety validation; only listed posture features assessed. No live speech."
+}

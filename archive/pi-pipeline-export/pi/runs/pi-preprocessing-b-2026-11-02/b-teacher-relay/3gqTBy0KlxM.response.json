@@ -1,0 +1,48 @@
+{
+  "source_id": "3gqTBy0KlxM",
+  "request_cache_key": "b0a6b3a36fdf730b1470fccc74efc3306ecf10f18ee3513499859910332d494c",
+  "raw_response": {
+    "id": "chatcmpl-8926ff5588c23d12",
+    "object": "chat.completion",
+    "created": 1793635913,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"3gqTBy0KlxM\",\n  \"records\": [\n    {\n      \"segment_id\": 1,\n      \"category\": \"trunk_back\",\n      \"support\": \"Send the hips back and down, descending to the bottom or squat, with the crease of the hips below the knee.\",\n      \"cue_en\": \"Send the hips back and down, descending to the bottom or squat, with the crease of the hips below the knee.\",\n      \"cue_es\": \"Env\u00eda las caderas hacia atr\u00e1s y hacia abajo, descendiendo hasta el fondo o sentadilla, con el pliegue de las caderas por debajo de la rodilla.\",\n      \"spoken_phase\": \"eccentric\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"explicit\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 3,\n      \"category\": \"knees\",\n      \"support\": \"Keep the knees tracking out over the toes.\",\n      \"cue_en\": \"Keep the knees tracking out over the toes.\",\n      \"cue_es\": \"Mant\u00e9n las rodillas siguiendo hacia afuera sobre los dedos de los pies.\",\n      \"spoken_phase\": \"concentric\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"explicit\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 6,\n      \"category\": \"trunk_back\",\n      \"support\": \"Keep the arch in the lower back by lifting the chest for a good lumbar curve.\",\n      \"cue_en\": \"Keep the arch in the lower back by lifting the chest for a good lumbar curve.\",\n      \"cue_es\": \"Mant\u00e9n el arco en la parte baja de la espalda levantando el pecho para una buena curva lumbar.\",\n      \"spoken_phase\": \"concentric\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"explicit\",\n      \"uncertainty\": \"none\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 0,\n      \"reason\": \"music\"\n    },\n    {\n      \"segment_id\": 2,\n      \"reason\": \"music\"\n    },\n    {\n      \"segment_id\": 4,\n      \"reason\": \"secondary_category_arms_feet\"\n    },\n    {\n      \"segment_id\": 5,\n      \"reason\": \"music\"\n    },\n    {\n      \"segment_id\": 7,\n      \"reason\": \"music\"\n    },\n    {\n      \"segment_id\": 8,\n      \"reason\": \"secondary_category_arms\"\n    },\n    {\n      \"segment_id\": 9,\n      \"reason\": \"music\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 627,
+      "total_tokens": 1264,
+      "completion_tokens": 637,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 6.859166166745126,
+  "status": "raw_unvalidated_until_Pi_checks"
+}

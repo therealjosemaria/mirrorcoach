@@ -1,0 +1,38 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "3gqTBy0KlxM",
+      "source_family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+      "split": "training_pool",
+      "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "segments": [
+        {
+          "id": "visual-window",
+          "start": 13,
+          "end": 16,
+          "text": "Keep the knees tracking out over the toes.",
+          "asr_uncertainty": "original ASR source-bound; instruction-time and visual-window distinction preserved"
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "visual-window",
+        "start": 13,
+        "end": 16,
+        "support": "Keep the knees tracking out over the toes.",
+        "instruction_paraphrase": "Keep your knees tracking outward over your toes.",
+        "phase": "standing_to_descent"
+      }
+    ]
+  },
+  "local_derivation": {
+    "kind": "validated university selection with source-specific visual-window recut and English-only target",
+    "raw_response_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/3gqTBy0KlxM.response.json",
+    "raw_response_sha256": "bda8b855c0ee90842b405c1e79fe5a90468c6e21e00b329d856ee4038f044cb4",
+    "no_new_university_request": true,
+    "does_not_claim_raw_teacher_phase_is_ground_truth": true
+  }
+}

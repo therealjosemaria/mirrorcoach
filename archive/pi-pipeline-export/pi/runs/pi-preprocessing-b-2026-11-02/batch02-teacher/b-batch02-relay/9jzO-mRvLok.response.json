@@ -1,0 +1,48 @@
+{
+  "source_id": "9jzO-mRvLok",
+  "request_cache_key": "51310e813a962b9b43469bbbad9fe561d6ac989f1edfd481f1dc4774f32d42bf",
+  "raw_response": {
+    "id": "chatcmpl-bc4fe676fadaf716",
+    "object": "chat.completion",
+    "created": 1793638162,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"9jzO-mRvLok\",\n  \"records\": [\n    {\n      \"segment_id\": 3,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"shoulder-width apart with the toe\",\n      \"support_english\": \"shoulder-width apart with the toe\",\n      \"cue_en\": \"Place feet shoulder-width apart.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 5,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"slightly turned out\",\n      \"support_english\": \"slightly turned out\",\n      \"cue_en\": \"Turn toes slightly out.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 7,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"maintain lumbar\",\n      \"support_english\": \"maintain lumbar\",\n      \"cue_en\": \"Maintain lumbar curve.\",\n      \"instruction_phase\": \"execution\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 11,\n      \"category\": \"knees\",\n      \"original_support\": \"thighs are parallel with the floor\",\n      \"support_english\": \"thighs are parallel with the floor\",\n      \"cue_en\": \"Squat until thighs are parallel with the floor.\",\n      \"instruction_phase\": \"lowering\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"low\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 17,\n      \"reason\": \"Excludes invisible foot pressure/weight distribution ('weight is on the heels').\"\n    },\n    {\n      \"segment_id\": 19,\n      \"reason\": \"Excludes bracing/muscle activation and general posture ('chest is held high').\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 749,
+      "total_tokens": 1283,
+      "completion_tokens": 534,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 5.945582958869636,
+  "status": "raw_pending_Pi_validation"
+}

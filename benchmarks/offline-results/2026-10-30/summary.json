@@ -1,0 +1,38 @@
+{
+  "pose_rac": [
+    {
+      "variant": "poserac-squat.json",
+      "single_frame_count": 2,
+      "whole_clip_count": 2,
+      "detected_fraction": 1.0,
+      "pose_seconds": 12.232157541904598,
+      "single_frame_model_seconds": 0.6804914579261094
+    },
+    {
+      "variant": "poserac-squat-flipped.json",
+      "single_frame_count": 2,
+      "whole_clip_count": 3,
+      "detected_fraction": 1.0,
+      "pose_seconds": 12.221486499998719,
+      "single_frame_model_seconds": 0.6929068751633167
+    },
+    {
+      "variant": "poserac-squat-body-mp4.json",
+      "single_frame_count": 2,
+      "whole_clip_count": 3,
+      "detected_fraction": 1.0,
+      "pose_seconds": 11.942070875084028,
+      "single_frame_model_seconds": 0.8421150411013514
+    },
+    {
+      "variant": "poserac-squat-body-webm.json",
+      "single_frame_count": 2,
+      "whole_clip_count": 2,
+      "detected_fraction": 1.0,
+      "pose_seconds": 11.951572499936447,
+      "single_frame_model_seconds": 0.8388989169616252
+    }
+  ],
+  "manual_visual_observation": "One clear slow squat with a bottom hold in the motion excerpt. Provisional visual review, not trainer labels.",
+  "deployment": "Mac CPU development tests only; Pi not accessed; no training or phone/glasses session"
+}

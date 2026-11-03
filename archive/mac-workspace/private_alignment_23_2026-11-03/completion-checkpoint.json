@@ -1,0 +1,41 @@
+{
+  "new_sources_processed": 15,
+  "new_admitted_ranges": 15,
+  "new_cue_targets": 12,
+  "candidate_to_admission_wall_seconds": 879.9682669639587,
+  "wall_definition": "filetimesfromcandidatepromptfreeze toadmittedmanifest;includesmanualassistantreview,loaderimplementation/tests,messages;notpuremachineprocessing",
+  "accepted_new_cue_targets_per_minute": 0.8182113231015969,
+  "university_calls": 12,
+  "university_latency_sum_seconds": 74.6095592500642,
+  "university_tokens": {
+    "prompt_tokens": 7676,
+    "completion_tokens": 6840,
+    "total_tokens": 14516
+  },
+  "university_validated_sources": 4,
+  "university_rejected_sources": 8,
+  "rejection_reasons": {
+    "supportnotfaithfulshortsourcespan": 5,
+    "unknownorrepeatedsupport": 3
+  },
+  "retry_requests": 0,
+  "local_qwen_inference_comparison_calls": 0,
+  "preview_seconds": 1.6096629588864744,
+  "new_preview_frames": 120,
+  "pose_runs": 0,
+  "roles": {
+    "setup": 15,
+    "positive_demonstration": 27,
+    "rest_transition": 5
+  },
+  "variable_ranges_duration_min": 5.5,
+  "variable_ranges_duration_max": 21,
+  "loader_tests_focused": 11,
+  "repository_tests": 254,
+  "training_run_started": false,
+  "blockers": [],
+  "next_training_anchor": "152adapterasbestmeasuredactivity/abstentiondevelopmentanchor;notvalidatedcoachingmodel;preservepriorcheckpoint;noautomaticcleanreset",
+  "batching_recommendation": "Configureduniversitycontextunknown;donotbatch20/33fulltranscripts.Initialnextbatch2sources,<=1500inputtokens,<=1400outputtokens,<=2records/source,source/segmentIDnamespacing;notbenchmarkedthisturn;12single-sourcecallsalreadyshow8strictoutputfailuressoavoidlargeoutputbatches",
+  "model_sampling": "16framesoverexplicitrange,maxside384;nominaltimes;notexactphaseboundaries",
+  "priority_limiter": "sourceattributionandphase/applicabilityreview,notoptimizerthroughput"
+}

@@ -1,0 +1,29 @@
+# Future section transfers and source split
+
+The verified inventory remains 57 qualified preparation sources (34 full-body candidates plus 23 private lessons requiring passage alignment), not 87 training-ready videos. The frozen family split has 42 training-pool sources, six exposed diagnostics, four validation sources and five sealed final-test sources. Only 31 recordings historically supplied weight updates; the current best used 11.
+
+The confirmed objective is 100 qualified unique sources allocated 70/15/15. A planning interpretation counts the six diagnostics once within monitoring/validation: 28 additional training, five additional validation and ten additional sealed-test sources are needed. This is a plan, not a mutation of frozen assignments. Reused monitoring is not clean validation. Family independence and exposure history take precedence over exact percentages.
+
+## Implemented path
+
+Full sources remain on Pi. Timestamped captions or cached ASR and the existing authorized university text-only Qwen selection produce source-coordinate instruction ranges. `pi_section_transfer.py` validates the cached teacher packet and support text, checks the authoritative frozen family split, pads and merges overlaps, and extracts compact H264/AAC sections with original audio. It verifies decoding and frame-level source timestamp mapping and links transcript/word timestamps. The cache is keyed by source SHA256, bounds and encoding recipe, with locks and atomic publication. `transfer_sections_to_mac.py` accepts only section-cache allowlist entries and checks SHA256, decode and audio. Source video paths cannot be transferred through it.
+
+Training extraction refuses validation, diagnostics, final-test and unassigned sources. Future sources first require an explicit versioned family allocation; related sources inherit existing family restrictions. The authority is `runs/split-audit-2026-11-03/family-split-v1.json`, SHA256 `aeeaad02ae0bc560973c5de7662a75304bb13016a1e2381bee93a1db82d51cb8`. Policy pins that hash and fails closed if it changes. The current frozen training data and source originals were not modified.
+
+## Verified result
+
+The already-trained Paul Sandburg source `_cejdPlc4qw` reused an existing `Qwen/Qwen3.8-27B-FP8` transcript-selection result; no new university request or local Qwen call was made. Three selected ranges merged into two sections with 1.5 seconds context padding and seven transcript links. Payload fell from 2,506,013 to 1,295,215 bytes (48.3157% fewer). Both clips were actually transferred to Mac, decoded and hash-checked. A repeat transferred zero video bytes using two cache hits. Original measured SCP time was 0.559 seconds; no full-video speed baseline was measured, so a speedup is not claimed. AAC boundary uncertainty and ASR uncertainty remain recorded.
+
+Ten section-transfer unit tests and 14 registry tests pass. Real frozen-role checks block all 15 non-training sources, including all five sealed finals. `section-transfer-verification-results.json` records this. The Pi trial is `runs/acquisition-100/section-transfer-trial-2026-11-02/`; Mac verification is `acquisition-100/section-transfer-verification/` in this task directory.
+
+The reconciled `unexposed-family-candidates-v2.json` combines 94 audited artifact files with the frozen split and reports no family-role conflicts. Sixteen newly collected families were project-unexposed at audit time, plus previously sealed Lance. All 57 are now allocated; none is an unassigned clean reserve. Public footage's base-model pretraining exposure remains unknown. The five final families remain sealed.
+
+## Remaining implementation boundary
+
+Pi has FFmpeg but no installed ASR runtime and no university API credential in its process environment. Existing timed captions/cached ASR work without full-video transfer. For uncaptioned sources without timed ASR, an audio-only export to existing Mac ASR and text return is still needed; that fallback was not implemented or tested here. University calls should continue through the existing authorized text client, without copying credentials or uploading media. Spanish candidates must use multilingual transcription rather than an English-only model.
+
+Batch 17 contains eight storyboard-preview candidates, no full-video download or admission. Continue actual standing/bottom feet-knees-trunk and support/loading checks before fetching; the registry now requires that structured evidence. Do not count preview candidates toward 100.
+
+## Git integration handoff
+
+The training/integration worker owns commits and pushes; this worker did not write Git. Suggested code deliverables from `runs/acquisition-100/`: `pi_section_transfer.py`, `transfer_sections_to_mac.py`, `test_pi_section_transfer.py`, `audit_family_exposure.py`, `acquisition_registry.py`, `acquire_registered_batch.py`, `test_acquisition_registry.py`, `preview_guarded_candidates.py`, `verify_registered_batch_content.py`. Review changed files against the existing repository before copying. Preserve unrelated edits. Track this handoff, policy schema and compact verification summaries as appropriate. Do not commit videos, preview images, model weights, credential files, large transcript/media caches or environment-specific secrets. Collection provenance and split manifests remain on Pi; retain durable code/documentation references in Git.

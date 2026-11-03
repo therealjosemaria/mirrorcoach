@@ -1,0 +1,1774 @@
+{
+  "canonical_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "canonical_counts": {
+    "training_pool": {
+      "recordings": 70,
+      "families": 65,
+      "known_components": 65
+    },
+    "development_diagnostic": {
+      "recordings": 6,
+      "families": 6,
+      "known_components": 6
+    },
+    "validation": {
+      "recordings": 9,
+      "families": 9,
+      "known_components": 9
+    },
+    "final_test": {
+      "recordings": 15,
+      "families": 15,
+      "known_components": 15
+    }
+  },
+  "source_hashes_verified": 100,
+  "source_count": 100,
+  "source_media_bytes": 489171089,
+  "source_check_failures": [],
+  "registry_record_count": 282,
+  "registry_status_counts": {
+    "downloaded": 131,
+    "trashed": 5,
+    "rejected": 41,
+    "candidate": 95,
+    "failed": 10
+  },
+  "registry_candidates_are_not_pending_collection_authorization": true,
+  "collection_complete_stop_new_acquisition": true,
+  "transcript_status_counts": {
+    "source_transcript_normalized_requires_English_translation_and_instruction_alignment": 54,
+    "low_information_machine_transcript_needs_review": 4,
+    "no_spoken_instruction_detected_needs_onscreen_review": 12
+  },
+  "transcript_worker_record_running": false,
+  "teacher_response_files": 26,
+  "teacher_responses": [
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/551837.response.json",
+      "sha256": "eaaaff70d66bb764f0f510a0251ae54c654cf783a849012551056632b13c6836",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/mqYI2gZwHdg.response.json",
+      "sha256": "361b5e15fba959c2e22fac26c4897c29664130145e32d27d7c89c634d6cf959e",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/_cejdPlc4qw.response.json",
+      "sha256": "9cab1449dee04f9a7580d18ecdeb429003b11d8664c49fe04e3b6a9695353506",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/JjI2zj6eSxI.response.json",
+      "sha256": "5574f7744a74782721f61dd965907971c11aae5728a205218e8336ec5882b2a2",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/2t3Ab7a2ZM4.response.json",
+      "sha256": "a513cddf02c13ac2ce13754b02a1b19a26aad4f327d1f54ec3536d351758942d",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/AjS8ibRzTiU.response.json",
+      "sha256": "3f65facacd5dc096f0ec5d9d70fc6b9f85c12680354a016eb673109349482ad7",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/8uoaYwS6iFM.response.json",
+      "sha256": "8beb2f0880cb88be4ba1a2cc3cb33fc52e6f285b40e2116615c4abdf598cd9f4",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/b-teacher-relay/3gqTBy0KlxM.response.json",
+      "sha256": "bda8b855c0ee90842b405c1e79fe5a90468c6e21e00b329d856ee4038f044cb4",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/K8ovxSsUON0.response.json",
+      "sha256": "98fd4a5310e8699ac079bb684816e29c64bcdaa4189f58752adea1b4a79db235",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/NGttLyYktTw.response.json",
+      "sha256": "2261a42d08de38f9fa513cc6be276b298ce1ef0df567d6cb01c6e619398fe624",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/xqvCmoLULNY.response.json",
+      "sha256": "f8c5a383744efbed452d6044cff594425e4c36e4f9a13a3f1bdc84c0721d691e",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/d6JniqUD92Y.response.json",
+      "sha256": "cd53224a1f5353556a5a3f8b72c7ebf2e8fcc2190ac20bc0e8e9caa241eacf3f",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/TJ3Vdv0Acaw.response.json",
+      "sha256": "98be82536598fc9e73d05060b0999de48c4d74bf5069c885b6406a77a292040c",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/WTaypN04omQ.response.json",
+      "sha256": "b6409b5b03887884794e5b0b2d408b8b62195f32c95ab9028ba7857ffbd7b326",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/jQr-Zo4m0os.response.json",
+      "sha256": "eb900c47c2db88defa4fd64f73369cfbfed3f7433304a91eea3868f52699f324",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/BADXwVRkyO8.response.json",
+      "sha256": "87a7c3023c0b2a08703a14ca09003773dd48b0247f0657b8b8bf051ef46bf9be",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/Ul2idJKmpAc.response.json",
+      "sha256": "5d150d249f9a718956168ab5c0ce4706b04fb9cee5ff2433172a2eecb6ae7617",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/t_QsjDtqHN4.response.json",
+      "sha256": "82eac83748180ae7b6939e2db5dfc7d1eb0f7052aa2b8698c584c2fa7d7ecebb",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/aUpuffoGm_A.response.json",
+      "sha256": "61e5f6119b056348daf0a97bc4b80b4e209ddff0826fc784122c5cc2ab21cd7e",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/zhGVm7IBPuY.response.json",
+      "sha256": "f567f9356583539e2930cead7af391f7a56853ae06a712339542e0c88cdb2870",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/oN0mB5oLXHY.response.json",
+      "sha256": "670a7ad45bf8b6bb5e903d7f03794eaf21685c319c62eb3a0128a915bc22eecd",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/9jzO-mRvLok.response.json",
+      "sha256": "ef04be276f09c3b7b9f18ad5adcc998cbc1e5c032d99852d8946b5d132d09dab",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/MdUaeVJGyR0.response.json",
+      "sha256": "b2a987428cf8bd6f4a4bb2c070741006cf50d4139a93b1a6f5af9aca930cd1f1",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/P-yaD24bUE8.response.json",
+      "sha256": "044b3c97fdef9a76429e6d1e2af9381494dd08ac17f3b0ba943a4017cdd8022e",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/B1-PSPaVhFs.response.json",
+      "sha256": "b9151c0e8a5d06ec43bcb60b77f509112f6af72627e770a4e423de2946d31686",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/Lk7l09-m1LU.response.json",
+      "sha256": "24a83d8df47e600b65029d349cdbdd0196d851fd5dc107aa68bf3d4271bb6921",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "finish_reason": "stop",
+      "no_new_request_made_by_archive": true
+    }
+  ],
+  "prepared_packets": [
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/packet.json",
+      "sha256": "e7b4520791a8725b7cc1757fb37997dcb873b7e12a1f8ebbc30cf800113c9492",
+      "units": 8,
+      "source_ids": [
+        "K8ovxSsUON0",
+        "NGttLyYktTw",
+        "Ul2idJKmpAc",
+        "WTaypN04omQ",
+        "d6JniqUD92Y",
+        "jQr-Zo4m0os",
+        "t_QsjDtqHN4"
+      ],
+      "family_count": 7,
+      "readiness": "checked back-only additions; integration owner maps compact model schema before fitting; active back-v1 snapshot unchanged",
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-dual-view-pilot-v1/packet.json",
+      "sha256": "52f921e03b8b38a90efd04c1de39e089d83738d6dc5237fd179fca411108b619",
+      "units": 12,
+      "source_ids": [
+        "3gqTBy0KlxM",
+        "551837",
+        "AjS8ibRzTiU",
+        "MdUaeVJGyR0",
+        "WTaypN04omQ",
+        "jQr-Zo4m0os",
+        "t_QsjDtqHN4"
+      ],
+      "family_count": 7,
+      "readiness": "CHECKED_PAIRED_FRAME_PACKET_PREPARATION_COMPLETE_ANCESTRY_AUDIT_PENDING",
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v1/packet.json",
+      "sha256": "7cf419142702e735cd0be2c5725f89f9a37b95c364b9bf2d442fa7fe15b0a2e5",
+      "units": 5,
+      "source_ids": [
+        "3gqTBy0KlxM",
+        "551837",
+        "AjS8ibRzTiU"
+      ],
+      "family_count": 3,
+      "readiness": "checked neutral supervision units; training owner must map compact activity/phase/cue schema and reject if incompatible; not fitted or independently evaluated",
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/packet.json",
+      "sha256": "fe35d00476e1e0d9d6af89b12d1838deb15a7907e556f3cdd48f09a3ca531d40",
+      "units": 8,
+      "source_ids": [
+        "BADXwVRkyO8",
+        "NGttLyYktTw",
+        "TJ3Vdv0Acaw",
+        "Ul2idJKmpAc",
+        "WTaypN04omQ",
+        "d6JniqUD92Y",
+        "jQr-Zo4m0os",
+        "xqvCmoLULNY"
+      ],
+      "family_count": 8,
+      "readiness": "checked foot-only additions; integration owner maps compact model schema before fitting; active foot-v1 snapshot unchanged",
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-fallback-v1/packet.json",
+      "sha256": "1282fd750e230562af997b2d494c4291b8cd4967c1fec100ba8ac3f58b7266c1",
+      "units": 10,
+      "source_ids": [
+        "551837",
+        "9jzO-mRvLok",
+        "AjS8ibRzTiU",
+        "B1-PSPaVhFs",
+        "MdUaeVJGyR0",
+        "P-yaD24bUE8",
+        "aUpuffoGm_A",
+        "oN0mB5oLXHY",
+        "zhGVm7IBPuY"
+      ],
+      "family_count": 9,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/packet.json",
+      "sha256": "27424825c82b6c3c1af2ff214bc2ad0ab0f34764056dceca12d76bcb56e91f1c",
+      "units": 14,
+      "source_ids": [
+        "9jzO-mRvLok",
+        "B1-PSPaVhFs",
+        "Lk7l09-m1LU",
+        "MdUaeVJGyR0",
+        "P-yaD24bUE8",
+        "aUpuffoGm_A",
+        "oN0mB5oLXHY",
+        "zhGVm7IBPuY"
+      ],
+      "family_count": 8,
+      "readiness": "checked neutral supervision units; integration owner maps compact model schema before fitting",
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-pilot-v1/packet.json",
+      "sha256": "af229febe3dd3199ca4d393e95a90dafbfd2f0c5d3683bdff66c13e01b1ca4ba",
+      "units": 7,
+      "source_ids": [
+        "3gqTBy0KlxM",
+        "551837",
+        "AjS8ibRzTiU",
+        "Lk7l09-m1LU",
+        "MdUaeVJGyR0",
+        "oN0mB5oLXHY",
+        "zhGVm7IBPuY"
+      ],
+      "family_count": 7,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/B1-PSPaVhFs/packet.json",
+      "sha256": "adb9a72789d3956d541ef63d54d0fa4171d5ed930f4498e9ea0e38e767fe5a4c",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/P-yaD24bUE8/packet.json",
+      "sha256": "39df6dc8861519af81b8584c7d8fe5505b94812b0b096582fcb971ec770b1b06",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/oN0mB5oLXHY/packet.json",
+      "sha256": "f479b39b4c0e0f29664beec795310a53b77cecd6fbb06978c2e49ab10a4dc2b8",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/zhGVm7IBPuY/packet.json",
+      "sha256": "8a2587be6917ba6f60950f6f881d71aa1a31abac463578430761c1cf71758124",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/MdUaeVJGyR0/packet.json",
+      "sha256": "4c54a64acef21b474b5855eeba894c4b7fb466f3a8f7e3e440e137080942af7b",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/9jzO-mRvLok/packet.json",
+      "sha256": "ba5f2152ad823c3139d82aa0ab883488eb5e452b29d124337936597ddff7a2b2",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/Lk7l09-m1LU/packet.json",
+      "sha256": "af773d138039a51c903b16e2e5f28aba68aaf067a7f4631878da56bdcb6a4f2c",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/aUpuffoGm_A/packet.json",
+      "sha256": "2336a95f160e0edaea854851f40337ef57e10e9f95a6ce400f36ddc15e8b2373",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/Ul2idJKmpAc/packet.json",
+      "sha256": "f9214eee5be6e073e0f95745c13e1733b811131448d6d0986dc32da97c943903",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/d6JniqUD92Y/packet.json",
+      "sha256": "6a9d705952e530f674d2349dfc065d00a36673f00d90e4b12f6bb8c8a9b232d0",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/BADXwVRkyO8/packet.json",
+      "sha256": "6333ad66059a06dd965ad94a3620219fe0f8bfe83d0bf207a7fbe56a0c1d40f1",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/NGttLyYktTw/packet.json",
+      "sha256": "b73efb1423c2ff72c934c32abb2b9a19db41c90ccd27b843e78490b14389aee4",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/TJ3Vdv0Acaw/packet.json",
+      "sha256": "ed2b2091b0a62e9d7b83e2980c19db4f470d0e21ffce79ede4aeddd2a670d98e",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/WTaypN04omQ/packet.json",
+      "sha256": "cd62c21f8e47605c43b944af4f2a18dd103746b6638aa5d9a68d898635e45a74",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/xqvCmoLULNY/packet.json",
+      "sha256": "c4947a2c858835cc555fd3b83639165264409f54a1df3fd69f0d1d3dea143121",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/jQr-Zo4m0os/packet.json",
+      "sha256": "8711294d0f19114aacb69108e371fb306425bcf05ad9028abb8a91dca98fea78",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/visual-recut/packet.json",
+      "sha256": "6731de5bd26d40c12a6201c3c2ea0ab6ed345278626be8f1af0ad7df5c981ed8",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-fitness4life-cycles/visual-recut-held/packet.json",
+      "sha256": "eac6ad63edd108dbff235bcd256d2f7f89be1e1eaeee6457195538236f56e80f",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/B1-PSPaVhFs/packet.json",
+      "sha256": "adb9a72789d3956d541ef63d54d0fa4171d5ed930f4498e9ea0e38e767fe5a4c",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/P-yaD24bUE8/packet.json",
+      "sha256": "39df6dc8861519af81b8584c7d8fe5505b94812b0b096582fcb971ec770b1b06",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/oN0mB5oLXHY/packet.json",
+      "sha256": "d11e1d4898600031edbcb6e187cdaed060f405e7b125da0346493f65aa29a49f",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/zhGVm7IBPuY/packet.json",
+      "sha256": "ed4e6d2645db8aabfd80636b6c0222769b67707df2ec33418473e7b599564302",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/MdUaeVJGyR0/packet.json",
+      "sha256": "93d74ee9d69859bce2d02dd54642f5ee1ef3d102c5137cad3f22cca01fb9723f",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/9jzO-mRvLok/packet.json",
+      "sha256": "ba5f2152ad823c3139d82aa0ab883488eb5e452b29d124337936597ddff7a2b2",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/Lk7l09-m1LU/packet.json",
+      "sha256": "af773d138039a51c903b16e2e5f28aba68aaf067a7f4631878da56bdcb6a4f2c",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-additions/aUpuffoGm_A/packet.json",
+      "sha256": "2336a95f160e0edaea854851f40337ef57e10e9f95a6ce400f36ddc15e8b2373",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/K8ovxSsUON0/packet.json",
+      "sha256": "af70d15b3e1b995657dd24edc9d2c5474a489264daf95357726fdc47de96d5d8",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/Ul2idJKmpAc/packet.json",
+      "sha256": "3c008acdc0c8370b37e3aa5a8e6eceacdef098d1db764abf4bc3f6b96cafa95a",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/d6JniqUD92Y/packet.json",
+      "sha256": "ea59802af399b5fd50e4970b711b43c87bbf35f7f7f3deb658b6791bc2050b04",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/t_QsjDtqHN4/packet.json",
+      "sha256": "eaab21dc22c5ea9554263408fdd649f5606ed0dc209c393b003a082c53ce1654",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/NGttLyYktTw/packet.json",
+      "sha256": "253c3e59d8bd32bd487eaa5313bb75be18621802d36e8c10973e97047b0898a9",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/WTaypN04omQ/packet.json",
+      "sha256": "491d7fd07f6639689b56ae14c73b5a36657e35c42a1294bd7982e79b17c9620e",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/jQr-Zo4m0os/packet.json",
+      "sha256": "c8a4d759842b1a7eb1b9106b387ed8fa33693dab7562c4dc8201ad199a093fe5",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-cult-profile-hold/visual-recut/packet.json",
+      "sha256": "c8754e9b3dfcbfbd129b22cb41d4629b35c009373e2d7e1c467a0490499ac32e",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    },
+    {
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-cycle/visual-recut/packet.json",
+      "sha256": "468741a7d1a213ad77a70387de9ef5722e1f2754e8e4612400f55ead83c03fec",
+      "units": 0,
+      "source_ids": [],
+      "family_count": 0,
+      "readiness": null,
+      "reuse_warning": "Overlapping/derived focused packets; do not add unit totals across packets as independent videos."
+    }
+  ],
+  "source_files": [
+    {
+      "source_id": "551837",
+      "canonical_family": "USMC_FFI_2017_Holfinger",
+      "known_related_component_id": "component:551837",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/551837.mp4",
+      "bytes": 1870340,
+      "expected_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "actual_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "verified": true
+    },
+    {
+      "source_id": "AjS8ibRzTiU",
+      "canonical_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "known_related_component_id": "component:AjS8ibRzTiU",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/AjS8ibRzTiU-480p.mp4",
+      "bytes": 6849613,
+      "expected_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "actual_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "verified": true
+    },
+    {
+      "source_id": "zawXRtyOTuA",
+      "canonical_family": "UC70MtD0pYH8CznQZ8HUWsoQ",
+      "known_related_component_id": "component:zawXRtyOTuA",
+      "assigned_role": "development_diagnostic",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/zawXRtyOTuA-480p.mp4",
+      "bytes": 1615557,
+      "expected_sha256": "ab79ee0edb7b7f4bcde1d842b17f1b8b2a6665c9705b6ce9d295a55b22f9ed66",
+      "actual_sha256": "ab79ee0edb7b7f4bcde1d842b17f1b8b2a6665c9705b6ce9d295a55b22f9ed66",
+      "verified": true
+    },
+    {
+      "source_id": "0KtrNQre5rQ",
+      "canonical_family": "UCKIPOflZbfGRM8-IehI775w",
+      "known_related_component_id": "component:0KtrNQre5rQ",
+      "assigned_role": "validation",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/0KtrNQre5rQ-480p.mp4",
+      "bytes": 23184590,
+      "expected_sha256": "d8d348bbc6996c12cd5929d13204fa8827a988ae4e1ec4535cc66e435ef35145",
+      "actual_sha256": "d8d348bbc6996c12cd5929d13204fa8827a988ae4e1ec4535cc66e435ef35145",
+      "verified": true
+    },
+    {
+      "source_id": "mqYI2gZwHdg",
+      "canonical_family": "UCC21yx8sI8vV2lcgsKJs51g",
+      "known_related_component_id": "component:mqYI2gZwHdg",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/mqYI2gZwHdg-480p.mp4",
+      "bytes": 3736832,
+      "expected_sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "actual_sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "verified": true
+    },
+    {
+      "source_id": "alMQkEhX0I8",
+      "canonical_family": "UCWkprE8kGlmh2Em4lgDh58A",
+      "known_related_component_id": "component:alMQkEhX0I8",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/alMQkEhX0I8-480p.mp4",
+      "bytes": 488892,
+      "expected_sha256": "5aa3405d6fc2cccb77ca30beacf0cda72359da1d54f98781d473b2672fc0ab8d",
+      "actual_sha256": "5aa3405d6fc2cccb77ca30beacf0cda72359da1d54f98781d473b2672fc0ab8d",
+      "verified": true
+    },
+    {
+      "source_id": "_cejdPlc4qw",
+      "canonical_family": "UCALHtFFTBZZzei2ODpGnJ5w",
+      "known_related_component_id": "component:_cejdPlc4qw",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/_cejdPlc4qw-480p.mp4",
+      "bytes": 2506013,
+      "expected_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "actual_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "verified": true
+    },
+    {
+      "source_id": "B5qiRNa2BBM",
+      "canonical_family": "UCcf215MCeKPhNEzVlIjjp-w",
+      "known_related_component_id": "component:B5qiRNa2BBM",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/B5qiRNa2BBM-480p.mp4",
+      "bytes": 379820,
+      "expected_sha256": "5e17f606d7519d3c9c2f971d05a1a006685f3e09d962be14dbc7ae89ab839b1a",
+      "actual_sha256": "5e17f606d7519d3c9c2f971d05a1a006685f3e09d962be14dbc7ae89ab839b1a",
+      "verified": true
+    },
+    {
+      "source_id": "3R2OsX6JMAs",
+      "canonical_family": "UCY-yLExd-G6XW7oM8cVhzIw",
+      "known_related_component_id": "component:3R2OsX6JMAs",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3R2OsX6JMAs-480p.mp4",
+      "bytes": 705836,
+      "expected_sha256": "9cba4aca89f14436d67184f1d8e022e41bd0b19fed1bc62dae1a9c99859a3238",
+      "actual_sha256": "9cba4aca89f14436d67184f1d8e022e41bd0b19fed1bc62dae1a9c99859a3238",
+      "verified": true
+    },
+    {
+      "source_id": "MtCmspiA6Pc",
+      "canonical_family": "UCHScrkDLgGZQBX_89SYX4Uw",
+      "known_related_component_id": "component:MtCmspiA6Pc",
+      "assigned_role": "development_diagnostic",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/MtCmspiA6Pc-480p.mp4",
+      "bytes": 656959,
+      "expected_sha256": "cc269d9f000250490d482886e1f901725bea3b33e1ebaa70e50e1c3be300a960",
+      "actual_sha256": "cc269d9f000250490d482886e1f901725bea3b33e1ebaa70e50e1c3be300a960",
+      "verified": true
+    },
+    {
+      "source_id": "9Jg8CGu0VHE",
+      "canonical_family": "UCen0PcgSmq0VRUpnFmKDFNw",
+      "known_related_component_id": "component:9Jg8CGu0VHE",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/9Jg8CGu0VHE-480p.mp4",
+      "bytes": 429457,
+      "expected_sha256": "a54c7f4887980e3546b536e0840615e289b757d2d9206b578f9d593dfc9c35fe",
+      "actual_sha256": "a54c7f4887980e3546b536e0840615e289b757d2d9206b578f9d593dfc9c35fe",
+      "verified": true
+    },
+    {
+      "source_id": "aznbQpkS2Wc",
+      "canonical_family": "UCmUcStXNJDGeEtGh3H5_L9g",
+      "known_related_component_id": "component:aznbQpkS2Wc",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/aznbQpkS2Wc-480p.mp4",
+      "bytes": 712581,
+      "expected_sha256": "61f119561aeb668fe2bdaccaf50edaf2e9c6e28dd483e535f20a3d6e75964ff9",
+      "actual_sha256": "61f119561aeb668fe2bdaccaf50edaf2e9c6e28dd483e535f20a3d6e75964ff9",
+      "verified": true
+    },
+    {
+      "source_id": "YvTlg_gW4B4",
+      "canonical_family": "UCo4SAkSR7dpKUBmI4_HdGWg",
+      "known_related_component_id": "component:YvTlg_gW4B4",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/YvTlg_gW4B4-480p.mp4",
+      "bytes": 17747387,
+      "expected_sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "actual_sha256": "08b16f081f5803d133ee31940e48b97b0129facff510dd9be8176a7a51c30a88",
+      "verified": true
+    },
+    {
+      "source_id": "AO99m52vrTM",
+      "canonical_family": "UCztZqjnY6Lr_vJZENqJmLfQ",
+      "known_related_component_id": "component:AO99m52vrTM",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/AO99m52vrTM-480p.mp4",
+      "bytes": 2907706,
+      "expected_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "actual_sha256": "c7787066cc46e4ae099373d69355cd91b37b7790f3684916037f5b0323f26a07",
+      "verified": true
+    },
+    {
+      "source_id": "FoQzGbnn9Cg",
+      "canonical_family": "UCu_cu1jydm-RMCpOhmzmEDw",
+      "known_related_component_id": "component:FoQzGbnn9Cg",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/FoQzGbnn9Cg-480p.mp4",
+      "bytes": 15781987,
+      "expected_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "actual_sha256": "39fdbd3c5842fb98659d3f74a297ea51eb1221a0f6cae98b0ad96511e8716f4d",
+      "verified": true
+    },
+    {
+      "source_id": "xsjkOnpLuFg",
+      "canonical_family": "UC2f2ItdaZK4X4r4SWJBHD1A",
+      "known_related_component_id": "component:xsjkOnpLuFg",
+      "assigned_role": "development_diagnostic",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/xsjkOnpLuFg-480p.mp4",
+      "bytes": 1974857,
+      "expected_sha256": "73d5c2e1d2a145139edf82b483afd4d921864a1232406f31ed5fdf94591f1819",
+      "actual_sha256": "73d5c2e1d2a145139edf82b483afd4d921864a1232406f31ed5fdf94591f1819",
+      "verified": true
+    },
+    {
+      "source_id": "mOAnotMbBls",
+      "canonical_family": "UC9UmAKhoPASFQJn1hJJcv1A",
+      "known_related_component_id": "component:mOAnotMbBls",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/mOAnotMbBls-480p.mp4",
+      "bytes": 6446984,
+      "expected_sha256": "a8c43a137401ae9fb0103746d6ac770290510f9368db63bb1295d1ecd73958da",
+      "actual_sha256": "a8c43a137401ae9fb0103746d6ac770290510f9368db63bb1295d1ecd73958da",
+      "verified": true
+    },
+    {
+      "source_id": "DlS-GAF8Edg",
+      "canonical_family": "UCLg_-2eODOn18V7LOOC9rNg",
+      "known_related_component_id": "component:DlS-GAF8Edg",
+      "assigned_role": "validation",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/DlS-GAF8Edg-registered.mp4",
+      "bytes": 12262682,
+      "expected_sha256": "763051690afa0b4550e8a333cf23ddf65ffb6aadd563cb37dee1ef95892ac214",
+      "actual_sha256": "763051690afa0b4550e8a333cf23ddf65ffb6aadd563cb37dee1ef95892ac214",
+      "verified": true
+    },
+    {
+      "source_id": "HFnSsLIB7a4",
+      "canonical_family": "UC9BNGVGr_lvbn3d23ckuVOA",
+      "known_related_component_id": "component:HFnSsLIB7a4",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/HFnSsLIB7a4-registered.mp4",
+      "bytes": 21987564,
+      "expected_sha256": "1dd32773a2b03c018e6a258f1681dac36e8d8faf2aa38bba43b138a0d19d6148",
+      "actual_sha256": "1dd32773a2b03c018e6a258f1681dac36e8d8faf2aa38bba43b138a0d19d6148",
+      "verified": true
+    },
+    {
+      "source_id": "JjI2zj6eSxI",
+      "canonical_family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "known_related_component_id": "component:C_VtOYc6j5c",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/JjI2zj6eSxI-registered.mp4",
+      "bytes": 9047698,
+      "expected_sha256": "4151d9d2cd27b104f29105b6415b561af7799c401a4b5bbb0a6c3bdbb273f7e7",
+      "actual_sha256": "4151d9d2cd27b104f29105b6415b561af7799c401a4b5bbb0a6c3bdbb273f7e7",
+      "verified": true
+    },
+    {
+      "source_id": "BMZiC83SpF8",
+      "canonical_family": "UCQfuVTFgdPvZzINuSsiDEAA",
+      "known_related_component_id": "component:BMZiC83SpF8",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/BMZiC83SpF8-registered.mp4",
+      "bytes": 8271513,
+      "expected_sha256": "381a0e3c273ec80ef33b80962abcfab0418295451255ec438597a2cc34a95744",
+      "actual_sha256": "381a0e3c273ec80ef33b80962abcfab0418295451255ec438597a2cc34a95744",
+      "verified": true
+    },
+    {
+      "source_id": "Z4h17vtgH7k",
+      "canonical_family": "UCTfXYIfOhduKD7Mo9O_oKDA",
+      "known_related_component_id": "component:Z4h17vtgH7k",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/Z4h17vtgH7k-registered.mp4",
+      "bytes": 4707464,
+      "expected_sha256": "e296c8a1868cdb1cd26f49279e7c6e716f28b1535d5ccf78cbff2c64323e23a2",
+      "actual_sha256": "e296c8a1868cdb1cd26f49279e7c6e716f28b1535d5ccf78cbff2c64323e23a2",
+      "verified": true
+    },
+    {
+      "source_id": "4FyUPiHoOm4",
+      "canonical_family": "UCIy1LT0ETbIBJ8pASCsjaVw",
+      "known_related_component_id": "component:4FyUPiHoOm4",
+      "assigned_role": "validation",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/4FyUPiHoOm4-registered.mp4",
+      "bytes": 11124391,
+      "expected_sha256": "71688c69bcb8490e3c407d5cbc6e97abe9192b1a224143114619a8470b7984c4",
+      "actual_sha256": "71688c69bcb8490e3c407d5cbc6e97abe9192b1a224143114619a8470b7984c4",
+      "verified": true
+    },
+    {
+      "source_id": "d6JniqUD92Y",
+      "canonical_family": "UCa46M147OvDWTr6ZkCB2PYw",
+      "known_related_component_id": "component:d6JniqUD92Y",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/d6JniqUD92Y-registered.mp4",
+      "bytes": 5747384,
+      "expected_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "actual_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "verified": true
+    },
+    {
+      "source_id": "jMPYt0Vha9g",
+      "canonical_family": "UCQuheb03vPaywDPlOfqm3jA",
+      "known_related_component_id": "component:jMPYt0Vha9g",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/jMPYt0Vha9g-registered.mp4",
+      "bytes": 1649533,
+      "expected_sha256": "52df45ae2578db42497244b82aba806de11e64acacbaff630c609663ea1f6412",
+      "actual_sha256": "52df45ae2578db42497244b82aba806de11e64acacbaff630c609663ea1f6412",
+      "verified": true
+    },
+    {
+      "source_id": "IHApHfNA2Ag",
+      "canonical_family": "UCZ0l8OzzQvaG2eOMqiOiZjw",
+      "known_related_component_id": "component:IHApHfNA2Ag",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/IHApHfNA2Ag-registered.mp4",
+      "bytes": 1173794,
+      "expected_sha256": "99a089848bb9561936ee055acceab177db31c7531ded49c20ff97277698ec2c5",
+      "actual_sha256": "99a089848bb9561936ee055acceab177db31c7531ded49c20ff97277698ec2c5",
+      "verified": true
+    },
+    {
+      "source_id": "Lk7l09-m1LU",
+      "canonical_family": "UCx0iVVV9Oj20rI_rrjyc5Dw",
+      "known_related_component_id": "component:Lk7l09-m1LU",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/Lk7l09-m1LU-registered.mp4",
+      "bytes": 2345582,
+      "expected_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "actual_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "verified": true
+    },
+    {
+      "source_id": "t_QsjDtqHN4",
+      "canonical_family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "known_related_component_id": "component:t_QsjDtqHN4",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/t_QsjDtqHN4-registered.mp4",
+      "bytes": 4655437,
+      "expected_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "actual_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "verified": true
+    },
+    {
+      "source_id": "MnPuHBh48bA",
+      "canonical_family": "UC_ruB7qtdk4KufASPRuWhZA",
+      "known_related_component_id": "component:MnPuHBh48bA",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/MnPuHBh48bA-registered.mp4",
+      "bytes": 9795068,
+      "expected_sha256": "af618debf241aa3529de6741e2e329c6a8d6c61d8fa6905eafc3631f67ed0d41",
+      "actual_sha256": "af618debf241aa3529de6741e2e329c6a8d6c61d8fa6905eafc3631f67ed0d41",
+      "verified": true
+    },
+    {
+      "source_id": "O_1-Ux2EXkQ",
+      "canonical_family": "UCFR6DPCyhnAkVv-RncP6y2Q",
+      "known_related_component_id": "component:O_1-Ux2EXkQ",
+      "assigned_role": "validation",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/O_1-Ux2EXkQ-registered.mp4",
+      "bytes": 3702213,
+      "expected_sha256": "331adf46c2546a036d28d343cbd1d45344cb7ff496724225ff0d534cfdbefeed",
+      "actual_sha256": "331adf46c2546a036d28d343cbd1d45344cb7ff496724225ff0d534cfdbefeed",
+      "verified": true
+    },
+    {
+      "source_id": "LyidZ42Iy9Q",
+      "canonical_family": "UCF11Yrx9bAy2Q6j6lgo0JwQ",
+      "known_related_component_id": "component:LyidZ42Iy9Q",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/LyidZ42Iy9Q-registered.mp4",
+      "bytes": 1132734,
+      "expected_sha256": "3aa9b6ba116b79dd8995d1cc6e25c1fb9b1571c5e84293bfdc80b248bc36ec48",
+      "actual_sha256": "3aa9b6ba116b79dd8995d1cc6e25c1fb9b1571c5e84293bfdc80b248bc36ec48",
+      "verified": true
+    },
+    {
+      "source_id": "otzWCWpuW-A",
+      "canonical_family": "UCy_cuwmA9gnABoe-YIT0tyQ",
+      "known_related_component_id": "component:otzWCWpuW-A",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/otzWCWpuW-A-registered.mp4",
+      "bytes": 8931613,
+      "expected_sha256": "6dcb2c90098424fe3aa245456d805fe03d58388311b1f5f4be7953f77b6762b1",
+      "actual_sha256": "6dcb2c90098424fe3aa245456d805fe03d58388311b1f5f4be7953f77b6762b1",
+      "verified": true
+    },
+    {
+      "source_id": "cB0cOX7gePg",
+      "canonical_family": "UCGku32OWE9nnRKrJiA4UlKA",
+      "known_related_component_id": "component:cB0cOX7gePg",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/cB0cOX7gePg-registered.mp4",
+      "bytes": 19401318,
+      "expected_sha256": "4f7fa1f79fe7446c5808db0c6e189f5963d3b975b236bb167be16e066d606764",
+      "actual_sha256": "4f7fa1f79fe7446c5808db0c6e189f5963d3b975b236bb167be16e066d606764",
+      "verified": true
+    },
+    {
+      "source_id": "k3joOwL4cvg",
+      "canonical_family": "UCxIfAaGzy56yQWEX5mHARpw",
+      "known_related_component_id": "component:k3joOwL4cvg",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/k3joOwL4cvg-registered.mp4",
+      "bytes": 2999897,
+      "expected_sha256": "2cd73f5ffbd706b63b1df9b3d9fd9b557caf09aa9cda0a90143f7d8578d7a9e1",
+      "actual_sha256": "2cd73f5ffbd706b63b1df9b3d9fd9b557caf09aa9cda0a90143f7d8578d7a9e1",
+      "verified": true
+    },
+    {
+      "source_id": "8uoaYwS6iFM",
+      "canonical_family": "IUHealth_TavioHenson",
+      "known_related_component_id": "component:8uoaYwS6iFM",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/IUHealth-480p.mp4",
+      "bytes": 6467366,
+      "expected_sha256": "e15c09f8411343326ac22e3533907520d650013ccb708f67da9ff7458ff9d16a",
+      "actual_sha256": "e15c09f8411343326ac22e3533907520d650013ccb708f67da9ff7458ff9d16a",
+      "verified": true
+    },
+    {
+      "source_id": "P-yaD24bUE8",
+      "canonical_family": "UCIvSfdLy4M2v3EUHcw0_xaw",
+      "known_related_component_id": "component:P-yaD24bUE8",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/P-yaD24bUE8-480p.mp4",
+      "bytes": 3119796,
+      "expected_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "actual_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "verified": true
+    },
+    {
+      "source_id": "2t3Ab7a2ZM4",
+      "canonical_family": "UC90wt9iHiKWtSUFf1fvIU1g",
+      "known_related_component_id": "component:2t3Ab7a2ZM4",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/2t3Ab7a2ZM4-480p.mp4",
+      "bytes": 3989740,
+      "expected_sha256": "146734e0c73fcbaf124772bd564a1b0aa995ffdd19c5de32fa542ebd5faf79ce",
+      "actual_sha256": "146734e0c73fcbaf124772bd564a1b0aa995ffdd19c5de32fa542ebd5faf79ce",
+      "verified": true
+    },
+    {
+      "source_id": "xqvCmoLULNY",
+      "canonical_family": "UCM1Nde-9eorUhq-teaWlgUA",
+      "known_related_component_id": "component:xqvCmoLULNY",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/xqvCmoLULNY-480p.mp4",
+      "bytes": 2072627,
+      "expected_sha256": "b09d574027ae5a1538d994c963822f7fe96910016e5314a900fc5dc0298450e2",
+      "actual_sha256": "b09d574027ae5a1538d994c963822f7fe96910016e5314a900fc5dc0298450e2",
+      "verified": true
+    },
+    {
+      "source_id": "l83R5PblSMA",
+      "canonical_family": "UCBbB-PR9CsGcMnswP04TbhQ",
+      "known_related_component_id": "component:l83R5PblSMA",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/l83R5PblSMA-480p.mp4",
+      "bytes": 1521045,
+      "expected_sha256": "7633b74e992de6f1e02efd990238f97d2012bb073e3886d30eaf6984ea308fcd",
+      "actual_sha256": "7633b74e992de6f1e02efd990238f97d2012bb073e3886d30eaf6984ea308fcd",
+      "verified": true
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "canonical_family": "UCANHPTFjTMoL45WjQ2qaokg",
+      "known_related_component_id": "component:Ul2idJKmpAc",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/Ul2idJKmpAc-480p.mp4",
+      "bytes": 2744882,
+      "expected_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+      "actual_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+      "verified": true
+    },
+    {
+      "source_id": "m0GcZ24pK6k",
+      "canonical_family": "UC4gDcpliWW_W3d09E3Ihp-Q",
+      "known_related_component_id": "component:m0GcZ24pK6k",
+      "assigned_role": "development_diagnostic",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/m0GcZ24pK6k-480p.mp4",
+      "bytes": 981649,
+      "expected_sha256": "02b520fd174f07a4fd1dd8be2f5c877d0c0b75da6f0fb494bfc00f46ff7e3606",
+      "actual_sha256": "02b520fd174f07a4fd1dd8be2f5c877d0c0b75da6f0fb494bfc00f46ff7e3606",
+      "verified": true
+    },
+    {
+      "source_id": "H1H1WKSm5CU",
+      "canonical_family": "UCVGc6lazG7F15H1YUmpZLlQ",
+      "known_related_component_id": "component:H1H1WKSm5CU",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/H1H1WKSm5CU-480p.mp4",
+      "bytes": 6322947,
+      "expected_sha256": "fcd79039e2b623123d48a10230a1d8825707facd6f0058f5bb2c926fe3c29d52",
+      "actual_sha256": "fcd79039e2b623123d48a10230a1d8825707facd6f0058f5bb2c926fe3c29d52",
+      "verified": true
+    },
+    {
+      "source_id": "ckvHymGK3s0",
+      "canonical_family": "UCQfuVTFgdPvZzINuSsiDEAA",
+      "known_related_component_id": "component:BMZiC83SpF8",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/ckvHymGK3s0-480p.mp4",
+      "bytes": 3756581,
+      "expected_sha256": "a551b8d48c31fcf8458c1dc257c9042bbfc1438e0279ac531794c4b0276b166d",
+      "actual_sha256": "a551b8d48c31fcf8458c1dc257c9042bbfc1438e0279ac531794c4b0276b166d",
+      "verified": true
+    },
+    {
+      "source_id": "YaXPRqUwItQ",
+      "canonical_family": "UC8QZDYMwbYyjW71pWK30gog",
+      "known_related_component_id": "component:YaXPRqUwItQ",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/YaXPRqUwItQ-480p.mp4",
+      "bytes": 6963099,
+      "expected_sha256": "8918d6242cd084952572729b514c58988b8671e42b278bf471132779f071d7f0",
+      "actual_sha256": "8918d6242cd084952572729b514c58988b8671e42b278bf471132779f071d7f0",
+      "verified": true
+    },
+    {
+      "source_id": "NGttLyYktTw",
+      "canonical_family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+      "known_related_component_id": "component:NGttLyYktTw",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/NGttLyYktTw-480p.mp4",
+      "bytes": 1428719,
+      "expected_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+      "actual_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+      "verified": true
+    },
+    {
+      "source_id": "4KmY44Xsg2w",
+      "canonical_family": "UCW6EenBHb_KF-eaFRE3gXnA",
+      "known_related_component_id": "component:4KmY44Xsg2w",
+      "assigned_role": "development_diagnostic",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/4KmY44Xsg2w-480p.mp4",
+      "bytes": 9952141,
+      "expected_sha256": "28441c6146dbe6818c6eb4e288c6910aed93009dd3869bba3e9b46ebfd8b61a3",
+      "actual_sha256": "28441c6146dbe6818c6eb4e288c6910aed93009dd3869bba3e9b46ebfd8b61a3",
+      "verified": true
+    },
+    {
+      "source_id": "RClKKQqsvXA",
+      "canonical_family": "UCndvbnArPZw7jHRmE9qBcFg",
+      "known_related_component_id": "component:RClKKQqsvXA",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/RClKKQqsvXA-480p.mp4",
+      "bytes": 11691093,
+      "expected_sha256": "309e03b622ed9b87f69311f548168313367838f08c28e5e5e0989fbbb358a519",
+      "actual_sha256": "309e03b622ed9b87f69311f548168313367838f08c28e5e5e0989fbbb358a519",
+      "verified": true
+    },
+    {
+      "source_id": "rMvwVtlqjTE",
+      "canonical_family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "known_related_component_id": "component:C_VtOYc6j5c",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/rMvwVtlqjTE-480p.mp4",
+      "bytes": 1510145,
+      "expected_sha256": "9a87d799ba27c1ea2a5b3600a68de1323f5a9412087913fceb975911fa255f63",
+      "actual_sha256": "9a87d799ba27c1ea2a5b3600a68de1323f5a9412087913fceb975911fa255f63",
+      "verified": true
+    },
+    {
+      "source_id": "BADXwVRkyO8",
+      "canonical_family": "UCCyANo4b8WOJJeI1AFcVgWw",
+      "known_related_component_id": "component:BADXwVRkyO8",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/BADXwVRkyO8-480p.mp4",
+      "bytes": 5340641,
+      "expected_sha256": "39b7bcad62b0ec1e8dd29782eed13ae977bcc11cb47fee6f396aa22635ccb4ab",
+      "actual_sha256": "39b7bcad62b0ec1e8dd29782eed13ae977bcc11cb47fee6f396aa22635ccb4ab",
+      "verified": true
+    },
+    {
+      "source_id": "3gqTBy0KlxM",
+      "canonical_family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+      "known_related_component_id": "component:3gqTBy0KlxM",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3gqTBy0KlxM-480p.mp4",
+      "bytes": 894628,
+      "expected_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "actual_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "verified": true
+    },
+    {
+      "source_id": "MdUaeVJGyR0",
+      "canonical_family": "UCPDohXN6jIefij0p3hA_4vw",
+      "known_related_component_id": "component:MdUaeVJGyR0",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/MdUaeVJGyR0-480p.mp4",
+      "bytes": 1932070,
+      "expected_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "actual_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "verified": true
+    },
+    {
+      "source_id": "iiKn5FiVUjI",
+      "canonical_family": "UCCgDGih2kSp0A6W_0cVYuaQ",
+      "known_related_component_id": "component:iiKn5FiVUjI",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/iiKn5FiVUjI-480p.mp4",
+      "bytes": 465211,
+      "expected_sha256": "e7cd5b9f5c1e47877ce215d683e150096e29e34b02a764d311eed46e9b70f15c",
+      "actual_sha256": "e7cd5b9f5c1e47877ce215d683e150096e29e34b02a764d311eed46e9b70f15c",
+      "verified": true
+    },
+    {
+      "source_id": "TJ3Vdv0Acaw",
+      "canonical_family": "UCAsEmv7e4bcKbyVYcrDJxWA",
+      "known_related_component_id": "component:TJ3Vdv0Acaw",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/TJ3Vdv0Acaw-480p.mp4",
+      "bytes": 5079770,
+      "expected_sha256": "f99a084d28755b7b70ee633139b399db0a47b39705c45d07edfe8275a7343934",
+      "actual_sha256": "f99a084d28755b7b70ee633139b399db0a47b39705c45d07edfe8275a7343934",
+      "verified": true
+    },
+    {
+      "source_id": "zhGVm7IBPuY",
+      "canonical_family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+      "known_related_component_id": "component:zhGVm7IBPuY",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/zhGVm7IBPuY-480p.mp4",
+      "bytes": 4904803,
+      "expected_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "actual_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "verified": true
+    },
+    {
+      "source_id": "B1-PSPaVhFs",
+      "canonical_family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+      "known_related_component_id": "component:B1-PSPaVhFs",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/B1-PSPaVhFs-480p.mp4",
+      "bytes": 2561949,
+      "expected_sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475",
+      "actual_sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475",
+      "verified": true
+    },
+    {
+      "source_id": "K8ovxSsUON0",
+      "canonical_family": "UClUvbX0fRNEQh1g3NzryrFg",
+      "known_related_component_id": "component:K8ovxSsUON0",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/K8ovxSsUON0-480p.mp4",
+      "bytes": 6625646,
+      "expected_sha256": "675d89ea5fb2578a60ea86331d2e1c8a97dfdc16cd82b78c87dce4c43e1607ff",
+      "actual_sha256": "675d89ea5fb2578a60ea86331d2e1c8a97dfdc16cd82b78c87dce4c43e1607ff",
+      "verified": true
+    },
+    {
+      "source_id": "kLmOTbcqi1w",
+      "canonical_family": "UCqMqoIcwsxD4Jtloc05UuiA",
+      "known_related_component_id": "component:kLmOTbcqi1w",
+      "assigned_role": "development_diagnostic",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/kLmOTbcqi1w-480p.mp4",
+      "bytes": 2807649,
+      "expected_sha256": "f925b7d624fb580f700ac119a3bb862ca7031f3715941590647a98d9d4ea9433",
+      "actual_sha256": "f925b7d624fb580f700ac119a3bb862ca7031f3715941590647a98d9d4ea9433",
+      "verified": true
+    },
+    {
+      "source_id": "RoyfbpR5nmA",
+      "canonical_family": "UCqWBkQ0b8gEqK6E9dR0QNSQ",
+      "known_related_component_id": "component:RoyfbpR5nmA",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/RoyfbpR5nmA-registered.mp4",
+      "bytes": 5120396,
+      "expected_sha256": "0040ba6d008682847560c90873606f6041ac5c0f5f2f7a1933918b4f6e3c0f46",
+      "actual_sha256": "0040ba6d008682847560c90873606f6041ac5c0f5f2f7a1933918b4f6e3c0f46",
+      "verified": true
+    },
+    {
+      "source_id": "vE6z5hARhKs",
+      "canonical_family": "UCKk_D7EWit8HUmM3l-49UqQ",
+      "known_related_component_id": "component:vE6z5hARhKs",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/vE6z5hARhKs-registered.mp4",
+      "bytes": 9219834,
+      "expected_sha256": "0ff1c79aef764f15d46d34d04173d183c1be4ee1688af11feb30921d3866ef91",
+      "actual_sha256": "0ff1c79aef764f15d46d34d04173d183c1be4ee1688af11feb30921d3866ef91",
+      "verified": true
+    },
+    {
+      "source_id": "oas5rJiC61w",
+      "canonical_family": "UC3ZcuTKcbBGq0SUwqkwWeEQ",
+      "known_related_component_id": "component:oas5rJiC61w",
+      "assigned_role": "validation",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/oas5rJiC61w-registered.mp4",
+      "bytes": 13970620,
+      "expected_sha256": "90210c28180ec3556f24e754bc85f1f1c30e0bfeafa660f9bea35ebdb1b7a84e",
+      "actual_sha256": "90210c28180ec3556f24e754bc85f1f1c30e0bfeafa660f9bea35ebdb1b7a84e",
+      "verified": true
+    },
+    {
+      "source_id": "aUpuffoGm_A",
+      "canonical_family": "UCNt_Rs-4zNCcr0Tag-Tk9ng",
+      "known_related_component_id": "component:aUpuffoGm_A",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/aUpuffoGm_A-registered.mp4",
+      "bytes": 2693937,
+      "expected_sha256": "540d74975057777447959e183d84dbbb9bda581694e71f3edd682119d561e85b",
+      "actual_sha256": "540d74975057777447959e183d84dbbb9bda581694e71f3edd682119d561e85b",
+      "verified": true
+    },
+    {
+      "source_id": "IaInMN_WZDM",
+      "canonical_family": "UCjdxelARHGq3-3dN_neMOAQ",
+      "known_related_component_id": "component:IaInMN_WZDM",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/IaInMN_WZDM-registered.mp4",
+      "bytes": 678672,
+      "expected_sha256": "392115b71f7652d5069821a6964afa21f931182cc922db6ced39ca6ccd57fa06",
+      "actual_sha256": "392115b71f7652d5069821a6964afa21f931182cc922db6ced39ca6ccd57fa06",
+      "verified": true
+    },
+    {
+      "source_id": "iIIqHDGH0B8",
+      "canonical_family": "UCpXCrn_wGaA1XC0o91bmaHA",
+      "known_related_component_id": "component:iIIqHDGH0B8",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/iIIqHDGH0B8-registered.mp4",
+      "bytes": 10097197,
+      "expected_sha256": "db77bc543d0a4f0b6ff34d2072b10873437104cda5db0289c1f70ac9a522b8a3",
+      "actual_sha256": "db77bc543d0a4f0b6ff34d2072b10873437104cda5db0289c1f70ac9a522b8a3",
+      "verified": true
+    },
+    {
+      "source_id": "oN0mB5oLXHY",
+      "canonical_family": "UCmVPDTBuR2S35eg6gOgDKxw",
+      "known_related_component_id": "component:oN0mB5oLXHY",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/oN0mB5oLXHY-registered.mp4",
+      "bytes": 3082182,
+      "expected_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "actual_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "verified": true
+    },
+    {
+      "source_id": "90zm6D6FHH0",
+      "canonical_family": "UCYl9AzsVwS_4Swt4VZ1dhuQ",
+      "known_related_component_id": "component:90zm6D6FHH0",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/90zm6D6FHH0-registered.mp4",
+      "bytes": 1031763,
+      "expected_sha256": "5e554934cf73b585993869a10558c4dbc4c75648e510780e3255af7bfce9214a",
+      "actual_sha256": "5e554934cf73b585993869a10558c4dbc4c75648e510780e3255af7bfce9214a",
+      "verified": true
+    },
+    {
+      "source_id": "6NrRS08ZpIk",
+      "canonical_family": "UCiFio83cHZZPbHp8_ZHGCdw",
+      "known_related_component_id": "component:6NrRS08ZpIk",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/6NrRS08ZpIk-registered.mp4",
+      "bytes": 6610477,
+      "expected_sha256": "40dfbc60ceadc4232c295769355f01cd136ea0eef5f55280fac4432e85881859",
+      "actual_sha256": "40dfbc60ceadc4232c295769355f01cd136ea0eef5f55280fac4432e85881859",
+      "verified": true
+    },
+    {
+      "source_id": "GvrvBJYaOSM",
+      "canonical_family": "UCETjVynIKVaS0SHfbYK8t9g",
+      "known_related_component_id": "component:GvrvBJYaOSM",
+      "assigned_role": "validation",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/GvrvBJYaOSM-registered.mp4",
+      "bytes": 1000428,
+      "expected_sha256": "c31083c8e5e757a297d9a647d6311b627198636bdef92e67cdced2fe4f528fa5",
+      "actual_sha256": "c31083c8e5e757a297d9a647d6311b627198636bdef92e67cdced2fe4f528fa5",
+      "verified": true
+    },
+    {
+      "source_id": "K6rQt3EgYa0",
+      "canonical_family": "UC7FZruxRdH9Y-3jMfgUDsLw",
+      "known_related_component_id": "component:K6rQt3EgYa0",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/K6rQt3EgYa0-registered.mp4",
+      "bytes": 4648906,
+      "expected_sha256": "b0bd9a598804f6f58869e1c23181ef0d16ce5ca8735c0089e20d1d77420a4055",
+      "actual_sha256": "b0bd9a598804f6f58869e1c23181ef0d16ce5ca8735c0089e20d1d77420a4055",
+      "verified": true
+    },
+    {
+      "source_id": "WTaypN04omQ",
+      "canonical_family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+      "known_related_component_id": "component:WTaypN04omQ",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/WTaypN04omQ-registered.mp4",
+      "bytes": 3164063,
+      "expected_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "actual_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "verified": true
+    },
+    {
+      "source_id": "2CvBYklSOGo",
+      "canonical_family": "UCrOVRYVOhMwNeMNguzQrxfw",
+      "known_related_component_id": "component:2CvBYklSOGo",
+      "assigned_role": "validation",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/2CvBYklSOGo-registered.mp4",
+      "bytes": 6342636,
+      "expected_sha256": "9533991d91719df9b2ee9a5ab87a3cc983131056617a26500e6c47c6d66d1367",
+      "actual_sha256": "9533991d91719df9b2ee9a5ab87a3cc983131056617a26500e6c47c6d66d1367",
+      "verified": true
+    },
+    {
+      "source_id": "slGZIAdS4ks",
+      "canonical_family": "UCDyedB6ASAAaLSl8z8wpUQw",
+      "known_related_component_id": "component:slGZIAdS4ks",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/slGZIAdS4ks-registered.mp4",
+      "bytes": 1876575,
+      "expected_sha256": "9fd7bd84f7f5824ff56104b384df0da399dd7ba3e73bb25973725d9811a74819",
+      "actual_sha256": "9fd7bd84f7f5824ff56104b384df0da399dd7ba3e73bb25973725d9811a74819",
+      "verified": true
+    },
+    {
+      "source_id": "UXJrBgI2RxA",
+      "canonical_family": "UCSpVHeDGr9UbREhRca0qwsA",
+      "known_related_component_id": "component:UXJrBgI2RxA",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/UXJrBgI2RxA-registered.mp4",
+      "bytes": 2847499,
+      "expected_sha256": "f2a328285c7654e6aa7278c61fe82cf703a31f6499b9c105de127705113c64aa",
+      "actual_sha256": "f2a328285c7654e6aa7278c61fe82cf703a31f6499b9c105de127705113c64aa",
+      "verified": true
+    },
+    {
+      "source_id": "jGQ8_IMPQOY",
+      "canonical_family": "UCSpVHeDGr9UbREhRca0qwsA",
+      "known_related_component_id": "component:UXJrBgI2RxA",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/jGQ8_IMPQOY-registered.mp4",
+      "bytes": 4437420,
+      "expected_sha256": "b5ae10c123af949d899d0c24257a81952acdd493b08585d6f685604d12893bab",
+      "actual_sha256": "b5ae10c123af949d899d0c24257a81952acdd493b08585d6f685604d12893bab",
+      "verified": true
+    },
+    {
+      "source_id": "EnsHHTYU7no",
+      "canonical_family": "UCWsYQMu3Yt96kS-oYYso8jA",
+      "known_related_component_id": "component:EnsHHTYU7no",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/EnsHHTYU7no-registered.mp4",
+      "bytes": 524833,
+      "expected_sha256": "a504bda98bbbe1fff6aa886550117b4097273a850e85ac497ccaf2303a4d19f2",
+      "actual_sha256": "a504bda98bbbe1fff6aa886550117b4097273a850e85ac497ccaf2303a4d19f2",
+      "verified": true
+    },
+    {
+      "source_id": "nMLe0iv77Mw",
+      "canonical_family": "UCmGKSd-m_3xB_8xHAMargeg",
+      "known_related_component_id": "component:nMLe0iv77Mw",
+      "assigned_role": "validation",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/nMLe0iv77Mw-registered.mp4",
+      "bytes": 1878316,
+      "expected_sha256": "638e9cb445d27fad6c751d905dd922591f9e9c81c900d3e578d5c7ece20f3bd8",
+      "actual_sha256": "638e9cb445d27fad6c751d905dd922591f9e9c81c900d3e578d5c7ece20f3bd8",
+      "verified": true
+    },
+    {
+      "source_id": "lNwH67XzjVM",
+      "canonical_family": "UC-4T81Cn4j7wW8sBLE3yaZw",
+      "known_related_component_id": "component:lNwH67XzjVM",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/lNwH67XzjVM-registered.mp4",
+      "bytes": 1776557,
+      "expected_sha256": "e774c44fb902e981b83f70eea1656dff5577bbaf55dc060d075aae9ad45f0f59",
+      "actual_sha256": "e774c44fb902e981b83f70eea1656dff5577bbaf55dc060d075aae9ad45f0f59",
+      "verified": true
+    },
+    {
+      "source_id": "hkbGJH0FG-w",
+      "canonical_family": "UCkIGrE5QHJlrLb9YeWpCWyg",
+      "known_related_component_id": "component:hkbGJH0FG-w",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/hkbGJH0FG-w-registered.mp4",
+      "bytes": 6300798,
+      "expected_sha256": "2f24d6a2294f8676b52ada7595b9d96b6a9e5f64eeb96e496b35213de2c081af",
+      "actual_sha256": "2f24d6a2294f8676b52ada7595b9d96b6a9e5f64eeb96e496b35213de2c081af",
+      "verified": true
+    },
+    {
+      "source_id": "wwBLDi9ohfs",
+      "canonical_family": "UCegdlL7OY2hqKEZyVT3Xd4w",
+      "known_related_component_id": "component:wwBLDi9ohfs",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/wwBLDi9ohfs-registered.mp4",
+      "bytes": 2458585,
+      "expected_sha256": "ee9016856029b6d0cbe5998130a945936432b874173cff13c0bacb0d4f5bf530",
+      "actual_sha256": "ee9016856029b6d0cbe5998130a945936432b874173cff13c0bacb0d4f5bf530",
+      "verified": true
+    },
+    {
+      "source_id": "s7i94Okznns",
+      "canonical_family": "UCHyG8OOEKeI7LzL35u-0PMw",
+      "known_related_component_id": "component:s7i94Okznns",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/s7i94Okznns-registered.mp4",
+      "bytes": 8761081,
+      "expected_sha256": "94daafcb1f57341f9c7b6c96f6f8bcb2370307c5f0b692cd7dc74f8e9562b33f",
+      "actual_sha256": "94daafcb1f57341f9c7b6c96f6f8bcb2370307c5f0b692cd7dc74f8e9562b33f",
+      "verified": true
+    },
+    {
+      "source_id": "1Tdm1czsrRc",
+      "canonical_family": "UCfc5d3a0c_a2LdU_PVHm89g",
+      "known_related_component_id": "component:1Tdm1czsrRc",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/1Tdm1czsrRc-registered.mp4",
+      "bytes": 835384,
+      "expected_sha256": "12e282a2fa896f0cf52c772f2f40854d61bb2e5740b33714eb2207323a366da8",
+      "actual_sha256": "12e282a2fa896f0cf52c772f2f40854d61bb2e5740b33714eb2207323a366da8",
+      "verified": true
+    },
+    {
+      "source_id": "BfVfYHp-XwI",
+      "canonical_family": "UC8l55a9htW9_ErUnASKpYHw",
+      "known_related_component_id": "component:BfVfYHp-XwI",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/BfVfYHp-XwI-registered.mp4",
+      "bytes": 1874092,
+      "expected_sha256": "b94401cf7bb5d9d9e5b945d9db075ef5dced04bff7af5f1cb9e561721c8af7b4",
+      "actual_sha256": "b94401cf7bb5d9d9e5b945d9db075ef5dced04bff7af5f1cb9e561721c8af7b4",
+      "verified": true
+    },
+    {
+      "source_id": "-m7Fw3hWNW0",
+      "canonical_family": "UCWkBQwn_KudkwTtVl5XvZ5w",
+      "known_related_component_id": "component:-m7Fw3hWNW0",
+      "assigned_role": "final_test",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/-m7Fw3hWNW0-registered.mp4",
+      "bytes": 6132591,
+      "expected_sha256": "94d7734bdae8ca91afe9e315d9d1fd0fb57e8d8fd9e3288c4915ce021b1061cf",
+      "actual_sha256": "94d7734bdae8ca91afe9e315d9d1fd0fb57e8d8fd9e3288c4915ce021b1061cf",
+      "verified": true
+    },
+    {
+      "source_id": "C9aaOKVs33o",
+      "canonical_family": "UC5ub5QoESoA3ly_pnqZVsqA",
+      "known_related_component_id": "component:C9aaOKVs33o",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/C9aaOKVs33o-registered.mp4",
+      "bytes": 10189044,
+      "expected_sha256": "de851ec1b6b8d259436588eac45398e465fdddc06ec61cca04cc41e6d8583247",
+      "actual_sha256": "de851ec1b6b8d259436588eac45398e465fdddc06ec61cca04cc41e6d8583247",
+      "verified": true
+    },
+    {
+      "source_id": "LI4VnIgwkG8",
+      "canonical_family": "UCRKk-Vqbj4Uhe1SQSREFFrw",
+      "known_related_component_id": "component:LI4VnIgwkG8",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/LI4VnIgwkG8-registered.mp4",
+      "bytes": 8326281,
+      "expected_sha256": "b865e41e46ac00046ea0b189e3bb23cb9bcbdeef02b721451f2137aff7d121af",
+      "actual_sha256": "b865e41e46ac00046ea0b189e3bb23cb9bcbdeef02b721451f2137aff7d121af",
+      "verified": true
+    },
+    {
+      "source_id": "wj1B_AuIBFU",
+      "canonical_family": "UC7Q8UwUfkyXVjNy22o8ntNQ",
+      "known_related_component_id": "component:wj1B_AuIBFU",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/wj1B_AuIBFU-registered.mp4",
+      "bytes": 1207670,
+      "expected_sha256": "b678f981beaf773e8b8ad47ce6d33db63497a294a46d720b3829a75fbfdffe38",
+      "actual_sha256": "b678f981beaf773e8b8ad47ce6d33db63497a294a46d720b3829a75fbfdffe38",
+      "verified": true
+    },
+    {
+      "source_id": "r0kHBKP02y0",
+      "canonical_family": "UCJHhI0LA2vVOE-V9GtC13JA",
+      "known_related_component_id": "component:r0kHBKP02y0",
+      "assigned_role": "validation",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/r0kHBKP02y0-registered.mp4",
+      "bytes": 1808476,
+      "expected_sha256": "4f41f6dada3765a1291e0fef79f3bafd13d4d8b549765954eb9af42c73e58a55",
+      "actual_sha256": "4f41f6dada3765a1291e0fef79f3bafd13d4d8b549765954eb9af42c73e58a55",
+      "verified": true
+    },
+    {
+      "source_id": "VlBAp3zchVM",
+      "canonical_family": "UCcgvgLgtPf0SikgS6pOTupw",
+      "known_related_component_id": "component:VlBAp3zchVM",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/VlBAp3zchVM-registered.mp4",
+      "bytes": 1926032,
+      "expected_sha256": "bf5704a233a30fa4d916f0eb879c0a3dd11d2db52162d87a804e3e14107658bf",
+      "actual_sha256": "bf5704a233a30fa4d916f0eb879c0a3dd11d2db52162d87a804e3e14107658bf",
+      "verified": true
+    },
+    {
+      "source_id": "OMsKuGqWZuA",
+      "canonical_family": "UCT9CgZo1Olw_kBbP-7uceKw",
+      "known_related_component_id": "component:OMsKuGqWZuA",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/OMsKuGqWZuA-registered.mp4",
+      "bytes": 1690247,
+      "expected_sha256": "553694fc77989e1fc58e5bed18149326b5f764ee317522cc537f2165c5ca26a3",
+      "actual_sha256": "553694fc77989e1fc58e5bed18149326b5f764ee317522cc537f2165c5ca26a3",
+      "verified": true
+    },
+    {
+      "source_id": "TzeD7vRnThs",
+      "canonical_family": "UCIwQwvTTa4vMmRB3Aa26B1Q",
+      "known_related_component_id": "component:TzeD7vRnThs",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/TzeD7vRnThs-registered.mp4",
+      "bytes": 3324127,
+      "expected_sha256": "0a3bf8d7cd1fc06cef403f5634333feb587c943e6185ca61e0aa55aa80efef9c",
+      "actual_sha256": "0a3bf8d7cd1fc06cef403f5634333feb587c943e6185ca61e0aa55aa80efef9c",
+      "verified": true
+    },
+    {
+      "source_id": "a_fb6Kz7FQg",
+      "canonical_family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "known_related_component_id": "component:C_VtOYc6j5c",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/a_fb6Kz7FQg-registered.mp4",
+      "bytes": 476243,
+      "expected_sha256": "e0ed737a06537be49aff270a7fff7e178ab5e34a59368d2243d834e47f078566",
+      "actual_sha256": "e0ed737a06537be49aff270a7fff7e178ab5e34a59368d2243d834e47f078566",
+      "verified": true
+    },
+    {
+      "source_id": "9jzO-mRvLok",
+      "canonical_family": "UC0c1gOh_U3TaONypVyMWvdg",
+      "known_related_component_id": "component:9jzO-mRvLok",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/9jzO-mRvLok-registered.mp4",
+      "bytes": 1973870,
+      "expected_sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+      "actual_sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+      "verified": true
+    },
+    {
+      "source_id": "jQr-Zo4m0os",
+      "canonical_family": "UCEtMRF1ywKMc4sf3EXYyDzw",
+      "known_related_component_id": "component:jQr-Zo4m0os",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/jQr-Zo4m0os-registered.mp4",
+      "bytes": 6124799,
+      "expected_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "actual_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "verified": true
+    },
+    {
+      "source_id": "iczbNSZEGIU",
+      "canonical_family": "UCNRMF4aKRFUCdzvJVBEMFdQ",
+      "known_related_component_id": "component:iczbNSZEGIU",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/iczbNSZEGIU-registered.mp4",
+      "bytes": 16860410,
+      "expected_sha256": "d05b31d36b155706da597d65cfdfcbe6993be33fec959d14413fa13361bda633",
+      "actual_sha256": "d05b31d36b155706da597d65cfdfcbe6993be33fec959d14413fa13361bda633",
+      "verified": true
+    },
+    {
+      "source_id": "xuf1czJv-XI",
+      "canonical_family": "UCPEAYzwc7QJg4DL5x6U3AEQ",
+      "known_related_component_id": "component:xuf1czJv-XI",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/xuf1czJv-XI-registered.mp4",
+      "bytes": 4077679,
+      "expected_sha256": "9c7c3a8cf2295c48d80b38284fe62d12f5c4fdda2345f77340be362cb8b64313",
+      "actual_sha256": "9c7c3a8cf2295c48d80b38284fe62d12f5c4fdda2345f77340be362cb8b64313",
+      "verified": true
+    },
+    {
+      "source_id": "qHpnfBfNglc",
+      "canonical_family": "UCx3OuVURpwh-UYamOrw-b4A",
+      "known_related_component_id": "component:qHpnfBfNglc",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/qHpnfBfNglc-registered.mp4",
+      "bytes": 8754908,
+      "expected_sha256": "36f996d82f16830df77543f979d49556d37abc11def432a4d23416891066a82a",
+      "actual_sha256": "36f996d82f16830df77543f979d49556d37abc11def432a4d23416891066a82a",
+      "verified": true
+    },
+    {
+      "source_id": "C_VtOYc6j5c",
+      "canonical_family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "known_related_component_id": "component:C_VtOYc6j5c",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/C_VtOYc6j5c-registered.mp4",
+      "bytes": 659081,
+      "expected_sha256": "b8aab144eba8ad976f470818826a654c0a6667e1717fdbbaee33b47299f84058",
+      "actual_sha256": "b8aab144eba8ad976f470818826a654c0a6667e1717fdbbaee33b47299f84058",
+      "verified": true
+    },
+    {
+      "source_id": "1kuST7SGrfY",
+      "canonical_family": "UCaUpUfTpXzbuHCUC1eVNcRQ",
+      "known_related_component_id": "component:1kuST7SGrfY",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/1kuST7SGrfY-registered.mp4",
+      "bytes": 1012050,
+      "expected_sha256": "3e58330b74b1902fde50acde5c99217b9c60124bfe866b7c460a2a983a2eee3a",
+      "actual_sha256": "3e58330b74b1902fde50acde5c99217b9c60124bfe866b7c460a2a983a2eee3a",
+      "verified": true
+    },
+    {
+      "source_id": "d8KXVntvekw",
+      "canonical_family": "UCC6hmRFRy2VP2VyZRNB-lwQ",
+      "known_related_component_id": "component:d8KXVntvekw",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/d8KXVntvekw-registered.mp4",
+      "bytes": 1096597,
+      "expected_sha256": "6add2d275a50dfd7853ee98847e96cf7248400a237d9d1557bf826cdf77684dd",
+      "actual_sha256": "6add2d275a50dfd7853ee98847e96cf7248400a237d9d1557bf826cdf77684dd",
+      "verified": true
+    },
+    {
+      "source_id": "FU-52jZsvFc",
+      "canonical_family": "UCCpKbXGaAyPdA-CL7UvO5Zg",
+      "known_related_component_id": "component:FU-52jZsvFc",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/FU-52jZsvFc-registered.mp4",
+      "bytes": 1512055,
+      "expected_sha256": "521529f7bb088619e7674e0efcbb8223fb0cd08c3d28debea54bb3866c5118e0",
+      "actual_sha256": "521529f7bb088619e7674e0efcbb8223fb0cd08c3d28debea54bb3866c5118e0",
+      "verified": true
+    },
+    {
+      "source_id": "3fWITYtl3Ws",
+      "canonical_family": "UC3JD6MuajsM_VcYUnW_zXfQ",
+      "known_related_component_id": "component:3fWITYtl3Ws",
+      "assigned_role": "training_pool",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/3fWITYtl3Ws-registered.mp4",
+      "bytes": 721185,
+      "expected_sha256": "ff9c54a2788d3603684462fcefd09c5c9b61494c3a8b60fa39a9cd2f410b4e18",
+      "actual_sha256": "ff9c54a2788d3603684462fcefd09c5c9b61494c3a8b60fa39a9cd2f410b4e18",
+      "verified": true
+    }
+  ],
+  "disk_free_bytes": 75283595264,
+  "limitations": [
+    "GitHub CLI unauthenticated on Mac and unavailable on Pi; live private-main comparison delegated to integration owner.",
+    "Raw platform metadata and signed URLs not exported; source identity, URLs, hashes and rights/provenance retained in registry/manifests.",
+    "Prepared image/media bundles are external Pi/Mac assets; Git contains recipes and manifests, not pixels/weights."
+  ]
+}

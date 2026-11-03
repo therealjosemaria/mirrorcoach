@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "recordings": [
+    {
+      "id": "marine-bodyweight",
+      "role": "accepted_reference_training_and_development",
+      "sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+      "grouping": "All recuts, flips, windows and overlays stay in the same source group",
+      "dc033_role": "inspected_representation_diagnostic_development_not_fresh_holdout"
+    },
+    {
+      "id": "cdc-free",
+      "role": "separate_half_squat_context_and_representation_probe",
+      "grouping": "Excluded from Marine posture/tempo fitting"
+    },
+    {
+      "id": "mmfit-w16",
+      "role": "accepted_reference_development_after_DC010_failure_inspection",
+      "grouping": "All clips/crops/overlays from workout16 grouped; never a subsequent held-out test",
+      "technique_review": "accepted_whole_clip_by_Jose_2026-10-31",
+      "review_record": "benchmarks/reviews/mmfit-w16-jose-review.json",
+      "dc033_role": "inspected_representation_diagnostic_development_not_fresh_holdout",
+      "author_participant_id": 5,
+      "participant_mapping_evidence": "DC036 official EDA.ipynb Workout-Participant ID mapping; benchmarks/offline-results/DC-036/participant-provenance.json"
+    },
+    {
+      "id": "dvids-517502",
+      "role": "shared_source_reupload_candidate",
+      "grouping": "Treat with primary Marine source, not independent data"
+    },
+    {
+      "id": "mmfit-w20",
+      "role": "known_posture_policy_validation_not_independent_final_test",
+      "author_subject_grouping": "Paper section5.1.2 places w20 in cross-subject test and w16 in training; source identity grouping supported by publication",
+      "frozen_motion_model_sha256": "73b6bbff01ccfae3bc5a9e2f12047080c219f415c2ba652c7a48f56d9405161d",
+      "frozen_posture_model_sha256": "d6ccc7f91453f2bd07fbdd6b8a7c24dc26d5e8df269a823d5b2c4c19eac63938",
+      "limits": "No fresh-test or independent corrective accuracy claim. Need separate final feedback set.",
+      "technique_review": "accepted_whole_clip_by_Jose_2026-10-31",
+      "review_record": "benchmarks/reviews/mmfit-w20-jose-review.json",
+      "guidance_use": "Whole-clip acceptance informed DC023\u2013025 policy development; never fitted envelope ranges or statistics from w20",
+      "dc033_role": "inspected_representation_diagnostic_development_not_fresh_holdout",
+      "dc033_bank_fit": false,
+      "author_participant_id": 9,
+      "participant_mapping_evidence": "DC036 official EDA.ipynb Workout-Participant ID mapping; benchmarks/offline-results/DC-036/participant-provenance.json"
+    },
+    {
+      "id": "mmfit-w00",
+      "role": "rejected_before_inference",
+      "reason": "MP4 indexing decode failure; no body inspection or pose inference",
+      "author_participant_id": 2,
+      "participant_mapping_evidence": "DC036 official EDA.ipynb Workout-Participant ID mapping; benchmarks/offline-results/DC-036/participant-provenance.json"
+    },
+    {
+      "id": "mmfit-w05",
+      "role": "development_after_DC020_frozen_feedback_failure",
+      "grouping": "All w05 crops,frames,windows grouped. Author test-subject group distinct from w16; distinctness from w20 unaudited.",
+      "technique_review": "not reviewed",
+      "initial_frozen_record": "benchmarks/offline-results/DC-020/frozen-policy.json",
+      "author_participant_id": 2,
+      "participant_mapping_evidence": "DC036 official EDA.ipynb Workout-Participant ID mapping; benchmarks/offline-results/DC-036/participant-provenance.json"
+    },
+    {
+      "id": "mmfit-w13",
+      "role": "DC026_frozen_new_recording_probe_now_inspected_not_untouched_final_test",
+      "sha256": "6e7d37edc380937831adce497ee50f4de00fb6092d8d3c9e92f0727710c5f1b9",
+      "source_window_seconds": [
+        182,
+        188
+      ],
+      "grouping": "All w13 crops,frames,windows and narration share source group. Do not infer person independence from recording number.",
+      "technique_review": "No independent expert component/cue review",
+      "frozen_record": "benchmarks/offline-results/DC-026/evaluation-lock.json",
+      "visual_protocol": "benchmarks/offline-results/DC-026/component-protocol-lock.json",
+      "numeric_fitting": "Excluded; models unchanged",
+      "author_participant_id": 4,
+      "participant_mapping_evidence": "DC036 official EDA.ipynb Workout-Participant ID mapping; benchmarks/offline-results/DC-036/participant-provenance.json"
+    },
+    {
+      "id": "mmfit-w02",
+      "role": "provisional_typical_motion_development_DC035_not_expert_accepted",
+      "author_participant_id": 1,
+      "participant_mapping_evidence": "DC036 official EDA notebook"
+    },
+    {
+      "id": "mmfit-w19",
+      "role": "provisional_typical_motion_development_DC035_not_expert_accepted",
+      "author_participant_id": 8,
+      "participant_mapping_evidence": "DC036 official EDA notebook"
+    },
+    {
+      "id": "mmfit-w12",
+      "role": "DC036_frozen_new_recording_evaluation_now_consumed_validation_never_bank_fit",
+      "sha256": "c75156051ce847964cb5b2484bf138eb7ce830f50e2fe6f21faedb65f4f76be0",
+      "author_participant_id": 3,
+      "source_window_seconds": [
+        192.75,
+        200.75
+      ],
+      "frozen_lock": "benchmarks/offline-results/DC-036/evaluation-lock.json",
+      "result": "benchmarks/offline-results/DC-036/frozen-evaluation.json",
+      "technique_review": "dataset exercise label and assistant visibility/context only; no expert acceptance",
+      "grouping": "All w12 derivatives and future windows same participant3/source group, no fresh-test reuse",
+      "bank_fit": false
+    }
+  ],
+  "rules": "Unknown person mapping never establishes independence. New evaluation recordings must be reserved before inspecting outcomes; algorithm changes consume a test as development."
+}

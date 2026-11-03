@@ -1,0 +1,48 @@
+{
+  "source_id": "jQr-Zo4m0os",
+  "request_cache_key": "21df4ad7b699002081c18f3a951545fec3d237bfe9332929f99b2b4eaf33eeab",
+  "raw_response": {
+    "id": "chatcmpl-a02bb03b2356d866",
+    "object": "chat.completion",
+    "created": 1793639877,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"jQr-Zo4m0os\",\n  \"records\": [\n    {\n      \"segment_id\": 33,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"standing with your feet shoulder width apart\",\n      \"support_english\": \"standing with your feet shoulder width apart\",\n      \"cue_en\": \"Stand with feet shoulder-width apart.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 37,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"keeping your chest up and your spine straight\",\n      \"support_english\": \"keeping your chest up and your spine straight\",\n      \"cue_en\": \"Keep chest up and spine straight.\",\n      \"instruction_phase\": \"maintenance\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 39,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"drop your hips back below your knees\",\n      \"support_english\": \"drop your hips back below your knees\",\n      \"cue_en\": \"Drop hips back below knees.\",\n      \"instruction_phase\": \"lowering\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 57,\n      \"category\": \"knees\",\n      \"original_support\": \"push your knees out\",\n      \"support_english\": \"push your knees out\",\n      \"cue_en\": \"Push knees out.\",\n      \"instruction_phase\": \"maintenance\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 59,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"keep your feet straight throughout the entire movement\",\n      \"support_english\": \"keep your feet straight throughout the entire movement\",\n      \"cue_en\": \"Keep feet straight throughout the movement.\",\n      \"instruction_phase\": \"maintenance\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"ordinary unloaded unsupported squats\",\n      \"uncertainty\": \"none\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 41,\n      \"reason\": \"Arms are secondary and not a primary geometric instruction for the squat pattern itself in this context.\"\n    },\n    {\n      \"segment_id\": 45,\n      \"reason\": \"Instruction focuses on foot pressure/weight distribution ('push through the soles and heels'), which is excluded.\"\n    },\n    {\n      \"segment_id\": 55,\n      \"reason\": \"Instruction focuses on hip extension mechanics/muscle activation rather than visible geometric positioning.\"\n    },\n    {\n      \"segment_id\": 65,\n      \"reason\": \"Instruction focuses on head/neck position ('chin tucked') and shoulder blades, which are not in the specified categories (stance_feet, knees, trunk_back) or are considered secondary/upper body details not central to the squat geometry categories provided.\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 1844,
+      "total_tokens": 2631,
+      "completion_tokens": 787,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 8.488865124993026,
+  "status": "raw_pending_Pi_validation"
+}

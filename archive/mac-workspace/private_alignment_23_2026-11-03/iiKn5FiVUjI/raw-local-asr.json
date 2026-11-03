@@ -1,0 +1,53 @@
+{
+  "source_id": "iiKn5FiVUjI",
+  "audio_sha256": "04bd2966052e897fb80116cc99776a093497f380eb95289354114f62dc806611",
+  "raw_asr": {
+    "text": " Thanks for watching!",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 5.539999999999999,
+        "end": 9.6,
+        "text": " Thanks for watching!",
+        "tokens": [
+          50363,
+          6930,
+          329,
+          4964,
+          0,
+          50835
+        ],
+        "temperature": 0,
+        "avg_logprob": -0.8727640424455915,
+        "compression_ratio": 0.7142857142857143,
+        "no_speech_prob": 0.24551379680633545,
+        "words": [
+          {
+            "word": " Thanks",
+            "start": 5.539999999999999,
+            "end": 6.9399999999999995,
+            "probability": 0.00745391845703125
+          },
+          {
+            "word": " for",
+            "start": 6.9399999999999995,
+            "end": 8.34,
+            "probability": 0.88525390625
+          },
+          {
+            "word": " watching!",
+            "start": 8.34,
+            "end": 9.6,
+            "probability": 0.97314453125
+          }
+        ]
+      }
+    ],
+    "language": "en"
+  },
+  "seconds": 0.3922837497666478,
+  "expected_language": "en_fromsourcecontext_notindependentlydetected",
+  "language_caveat": "English-only model,source context expects English;not independent language detection. Hindi-caption source excluded. Reject non-English/no-speech hallucinations during alignment.",
+  "review_status": "machine ASR not subjectively listened;not automatic training admission;preserve raw uncertainty"
+}

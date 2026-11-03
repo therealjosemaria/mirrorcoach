@@ -1,0 +1,228 @@
+{
+  "unit_id": "navy-stance",
+  "source_id": "9jzO-mRvLok",
+  "family": "UC0c1gOh_U3TaONypVyMWvdg",
+  "publisher": "Royal Navy",
+  "source_sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+  "assigned_role": "training_pool",
+  "source_language": "en-orig",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "stance_feet"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Keep feet shoulder-width apart with toes turned slightly outward."
+  },
+  "supports": [
+    {
+      "segment_id": 3,
+      "source_context_segment_ids": [
+        "3"
+      ],
+      "source_quote": "shoulder-width apart with the toe",
+      "English_support": "shoulder-width apart with the toe",
+      "raw_teacher_cue": "Place feet shoulder-width apart.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    },
+    {
+      "segment_id": 5,
+      "source_context_segment_ids": [
+        "5"
+      ],
+      "source_quote": "slightly turned out",
+      "English_support": "slightly turned out",
+      "raw_teacher_cue": "Turn toes slightly out.",
+      "cross_segment_support_repaired_from_adjacent_original_text": false
+    }
+  ],
+  "visual_window_source_seconds": [
+    13.18,
+    16.81
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/9jzO-mRvLok.response.json",
+  "raw_teacher_sha256": "ef04be276f09c3b7b9f18ad5adcc998cbc1e5c032d99852d8946b5d132d09dab",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/9jzO-mRvLok/raw-asr.json",
+  "raw_transcript_sha256": "7f1f860673ce2164c78fa63cec0f4c1a765888059fcfaa1b32e6bbbd29c59884",
+  "original_instruction_windows": [
+    {
+      "id": 3,
+      "start": 13.18,
+      "end": 14.559,
+      "text": "shoulder-width apart with the toe"
+    },
+    {
+      "id": 5,
+      "start": 14.559,
+      "end": 16.81,
+      "text": "slightly turned out keep the eyes"
+    }
+  ],
+  "visual_recut": false,
+  "visual_recut_reason": null,
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/navy-stance/frames/frame-01.jpg",
+        "sha256": "2da9f03032537412473cdb58bc669ed0dcb23e74373c01c1477e409dedca9ad7",
+        "section_pts_seconds": 1.52,
+        "source_pts_seconds": 13.2
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/navy-stance/frames/frame-02.jpg",
+        "sha256": "15b6ddc397bfcaed7810eb852cccf4e9302cbef5efd88f5792df759a38462db8",
+        "section_pts_seconds": 2.04,
+        "source_pts_seconds": 13.719999999999999
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/navy-stance/frames/frame-03.jpg",
+        "sha256": "8f0842dd91dddad6114182cb981c15952a100dba871ce9f49c60d10a15842bb5",
+        "section_pts_seconds": 2.56,
+        "source_pts_seconds": 14.24
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/navy-stance/frames/frame-04.jpg",
+        "sha256": "dadad7e7be0ff67701c4574695aa5a3f9034465d679a6033d78691a51e103ee2",
+        "section_pts_seconds": 3.08,
+        "source_pts_seconds": 14.76
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/navy-stance/frames/frame-05.jpg",
+        "sha256": "4190edbcfe96a105781056eb2ba13863f90ae05a9e33d66d0199f6728b61167f",
+        "section_pts_seconds": 3.56,
+        "source_pts_seconds": 15.24
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/navy-stance/frames/frame-06.jpg",
+        "sha256": "caed3e28f1f9f568e3139b3375fd5a3b14953215f5aac835dc1e95a67883da7d",
+        "section_pts_seconds": 4.08,
+        "source_pts_seconds": 15.76
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/navy-stance/frames/frame-07.jpg",
+        "sha256": "8e28ce474864e1b34dba50f2533e26f31523ee8089ef1339e833b302e4d24c73",
+        "section_pts_seconds": 4.6,
+        "source_pts_seconds": 16.28
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/navy-stance/frames/frame-08.jpg",
+        "sha256": "d0ddafb3a64ae8d5d0c584ffbe4f90712d41db5a66db144f7d6dd627e58d4a35",
+        "section_pts_seconds": 5.12,
+        "source_pts_seconds": 16.8
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+      "start_us": 11680000,
+      "end_us": 18320000,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "9jzO-mRvLok",
+    "source_sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+    "source_url": "https://www.youtube.com/watch?v=9jzO-mRvLok",
+    "source_family": "Royal Navy",
+    "source_start": 11.68,
+    "source_end": 18.32,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/checked-b-v2-sections-2026-11-02/9jzO-mRvLok/cache/211e53fafe7dfa472070e083c3042c6c7f587f8bf6711f942f8cf7fb58c43a89.mkv",
+    "section_sha256": "a7b46719988dc9db7c0651cabb81f155e652c55ad9e4bd7b2033f8e4f32ea67d",
+    "bytes": 1409806,
+    "duration_seconds": 6.64,
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 166,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 11.68,
+      "max_frame_mapping_error_seconds": 3.552713678800501e-15,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 11.68,
+      "audio_boundary_uncertainty_seconds": 2.2675736961451248e-05,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 1.2087316690012813,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "cache_hit": true,
+    "selection_ids": [
+      "navy-stance"
+    ],
+    "transcript_links": [
+      {
+        "id": 1,
+        "source_start": 9.9,
+        "source_end": 13.18,
+        "included_source_start": 11.68,
+        "included_source_end": 13.18,
+        "text": "air squat place the fee is",
+        "section_audio_start": 0,
+        "section_audio_end": 1.5,
+        "section_video_start": 0,
+        "section_video_end": 1.5,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 3,
+        "source_start": 13.18,
+        "source_end": 14.559,
+        "included_source_start": 13.18,
+        "included_source_end": 14.559,
+        "text": "shoulder-width apart with the toe",
+        "section_audio_start": 1.5,
+        "section_audio_end": 2.8789999999999996,
+        "section_video_start": 1.5,
+        "section_video_end": 2.8789999999999996,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 5,
+        "source_start": 14.559,
+        "source_end": 16.81,
+        "included_source_start": 14.559,
+        "included_source_end": 16.81,
+        "text": "slightly turned out keep the eyes",
+        "section_audio_start": 2.8789999999999996,
+        "section_audio_end": 5.129999999999999,
+        "section_video_start": 2.8789999999999996,
+        "section_video_end": 5.129999999999999,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 7,
+        "source_start": 16.81,
+        "source_end": 18.49,
+        "included_source_start": 16.81,
+        "included_source_end": 18.32,
+        "text": "looking forward and maintain lumbar",
+        "section_audio_start": 5.129999999999999,
+        "section_audio_end": 6.64,
+        "section_video_start": 5.129999999999999,
+        "section_video_end": 6.64,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "navy-stance",
+      "start": 13.18,
+      "end": 16.81,
+      "text": "shoulder-width apart with the toe slightly turned out keep the eyes",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

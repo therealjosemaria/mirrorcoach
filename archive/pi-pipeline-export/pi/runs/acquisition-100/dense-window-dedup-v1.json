@@ -1,0 +1,17 @@
+{
+  "method": "Dense1fps 9x8gray signatures; slide8second windows across all offsets; >=6of8dHash distances<=8and mean gray difference<=3/255 flags review. No face recognition.",
+  "scope": "Prior12preparation candidates, canonical548443 and new batches06/07. Global inventory not exhaustively screened.",
+  "limitations": "Coarse1fps can miss temporal resampling, crops or changed framing. Threshold flags are not automatic independent-source rejection without review.",
+  "flags": [
+    {
+      "source_a": "548443",
+      "source_b": "517502",
+      "a_start_seconds": 4,
+      "b_start_seconds": 21,
+      "duration_seconds": 8,
+      "hash_matches": 8,
+      "mean_gray_difference_0_255": 0.14930555555555555,
+      "state": "content_match_candidate_requires_source_review"
+    }
+  ]
+}

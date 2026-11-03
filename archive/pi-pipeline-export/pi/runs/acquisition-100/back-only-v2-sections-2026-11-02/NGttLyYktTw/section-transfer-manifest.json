@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "NGttLyYktTw",
+  "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+  "source_bytes": 1428719,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/NGttLyYktTw-480p.mp4",
+  "source_family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+  "source_context": "full_recording_retained_including_standing_rest_and_transitions",
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/NGttLyYktTw/raw-asr.json",
+    "sha256": "ec7da7bc897b5e1bf22583f81a0fe59cd6a6ea26b4c1a982e1a5039147fbf2d9"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/NGttLyYktTw/packet.json",
+    "packet_sha256": "253c3e59d8bd32bd487eaa5313bb75be18621802d36e8c10973e97047b0898a9",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/NGttLyYktTw/validated-source-selection.json",
+    "selection_sha256": "88430c657d3ece993deffcc2610700c8f27ca3b81ba61222c2b9ee5a97765429",
+    "response_model": null,
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 1,
+  "context_padding_seconds": 0.1,
+  "merged_section_count": 1,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+        "start_us": 30320000,
+        "end_us": 32120000,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+      },
+      "source_id": "NGttLyYktTw",
+      "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+      "source_url": "https://www.youtube.com/watch?v=NGttLyYktTw",
+      "source_family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+      "source_start": 30.32,
+      "source_end": 32.12,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/NGttLyYktTw/cache/4b4822badea9f15af2281f95dce1d2936dc15f9df26d9d33b9c0a8263c532359.mkv",
+      "section_sha256": "3e33cbbe9bb03aa0d11bcd6bd7e6416a53efecc7fe94cabeb07abec188ccf9c8",
+      "bytes": 331032,
+      "duration_seconds": 1.7999999999999992,
+      "container_duration_seconds": 1.8,
+      "decoded_audio_end_seconds": 1.7996734693877552,
+      "decoded_video_end_seconds": 1.7999999999999992,
+      "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 45,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 30.32,
+        "max_frame_mapping_error_seconds": 3.552713678800501e-15,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 30.32,
+        "audio_boundary_uncertainty_seconds": 0.001,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 1.153485832735896,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop_from_original": null,
+      "cache_hit": false,
+      "selection_ids": [
+        "back-cult-profile-hold"
+      ],
+      "transcript_links": [
+        {
+          "id": 4,
+          "source_start": 27.0,
+          "source_end": 32.0,
+          "included_source_start": 30.32,
+          "included_source_end": 32.0,
+          "text": " Hinge your hips back and lower down till your hips are below your knees.",
+          "section_audio_start": 0,
+          "section_audio_end": 1.6799999999999997,
+          "section_video_start": 0,
+          "section_video_end": 1.6799999999999997,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        },
+        {
+          "id": 5,
+          "source_start": 32.0,
+          "source_end": 50.0,
+          "included_source_start": 32.0,
+          "included_source_end": 32.12,
+          "text": " Maintain a neutral spine and ensure that all of your weight is on your heels and not on your toes.",
+          "section_audio_start": 1.6799999999999997,
+          "section_audio_end": 1.7999999999999972,
+          "section_video_start": 1.6799999999999997,
+          "section_video_end": 1.7999999999999972,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        }
+      ]
+    }
+  ],
+  "section_payload_bytes": 331032,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/NGttLyYktTw/cache/4b4822badea9f15af2281f95dce1d2936dc15f9df26d9d33b9c0a8263c532359.mkv",
+      "sha256": "3e33cbbe9bb03aa0d11bcd6bd7e6416a53efecc7fe94cabeb07abec188ccf9c8",
+      "bytes": 331032,
+      "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+      "source_start": 30.32,
+      "source_end": 32.12
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "authoritative_family_split_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "assigned_role": "training_pool"
+  },
+  "transcript_link_count": 2,
+  "payload_reduction_bytes": 1097687,
+  "payload_reduction_percent": 76.83015344514912
+}

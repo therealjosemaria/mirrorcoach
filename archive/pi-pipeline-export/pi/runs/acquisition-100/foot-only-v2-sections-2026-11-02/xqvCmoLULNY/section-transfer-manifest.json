@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "purpose": "future_section_only_transfer; not active frozen training data admission",
+  "source_id": "xqvCmoLULNY",
+  "source_sha256": "b09d574027ae5a1538d994c963822f7fe96910016e5314a900fc5dc0298450e2",
+  "source_bytes": 2072627,
+  "source_path_pi_only": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/xqvCmoLULNY-480p.mp4",
+  "source_family": "UCM1Nde-9eorUhq-teaWlgUA",
+  "source_context": "full_recording_retained_including_standing_rest_and_transitions",
+  "partition_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915"
+  },
+  "transcript_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/xqvCmoLULNY/raw-asr.json",
+    "sha256": "59a1f77813b2991817b7964c8e45ffd28da9f52dfc61288877fc060b8cf96f1a"
+  },
+  "teacher_evidence": {
+    "packet": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/xqvCmoLULNY/packet.json",
+    "packet_sha256": "c4947a2c858835cc555fd3b83639165264409f54a1df3fd69f0d1d3dea143121",
+    "selection": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/xqvCmoLULNY/validated-source-selection.json",
+    "selection_sha256": "9226cbdf49d7b2ee9f0a540f40018dd7108e6758baee30deeea5d6ada34c952e",
+    "response_model": null,
+    "new_university_requests": 0,
+    "cached_selection_reused": true
+  },
+  "requested_instruction_ranges": 1,
+  "context_padding_seconds": 0.3,
+  "merged_section_count": 1,
+  "sections": [
+    {
+      "identity": {
+        "source_sha256": "b09d574027ae5a1538d994c963822f7fe96910016e5314a900fc5dc0298450e2",
+        "start_us": 26526500,
+        "end_us": 28611917,
+        "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+        "frame_crop": {
+          "x": 238,
+          "y": 0,
+          "width": 392,
+          "height": 480
+        }
+      },
+      "source_id": "xqvCmoLULNY",
+      "source_sha256": "b09d574027ae5a1538d994c963822f7fe96910016e5314a900fc5dc0298450e2",
+      "source_url": "https://www.youtube.com/watch?v=xqvCmoLULNY",
+      "source_family": "UCM1Nde-9eorUhq-teaWlgUA",
+      "source_start": 26.5265,
+      "source_end": 28.611917,
+      "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/foot-only-v2-sections-2026-11-02/xqvCmoLULNY/cache/32798e7b8f7991d765decfc3e0d4a8397a6d03f3f35bfa9a6740aaae029f10f4.mkv",
+      "section_sha256": "683180a5299d1417308c94d4baaa15c382cfa4cca1a58303dfb81f71a243e004",
+      "bytes": 389946,
+      "duration_seconds": 2.0857089999999974,
+      "container_duration_seconds": 2.085,
+      "decoded_audio_end_seconds": 2.0851133786848073,
+      "decoded_video_end_seconds": 2.0857089999999974,
+      "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+      "decode_ok": true,
+      "audio_ok": true,
+      "video_frames": 50,
+      "source_time_mapping": {
+        "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+        "video_offset_seconds": 26.5265,
+        "max_frame_mapping_error_seconds": 0.0004999999999988347,
+        "source_container_start_time_seconds": 0.0,
+        "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+        "audio_offset_seconds": 26.526507936507937,
+        "audio_boundary_uncertainty_seconds": 0.001,
+        "audio_encoder": "flac_no_AAC_priming",
+        "container": "matroska",
+        "asr_phase_uncertainty_preserved": true
+      },
+      "encoding_seconds": 1.0798660079017282,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+      "frame_crop_from_original": {
+        "x": 238,
+        "y": 0,
+        "width": 392,
+        "height": 480
+      },
+      "cache_hit": false,
+      "selection_ids": [
+        "foot-xhit-wide-transition"
+      ],
+      "transcript_links": [
+        {
+          "id": 6,
+          "source_start": 24.56,
+          "source_end": 29.2,
+          "included_source_start": 26.5265,
+          "included_source_end": 28.611917,
+          "text": " and from here, push back up in the starting position.",
+          "section_audio_start": 0,
+          "section_audio_end": 2.0854090634920617,
+          "section_video_start": 0,
+          "section_video_end": 2.0854169999999996,
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+          "words": []
+        }
+      ]
+    }
+  ],
+  "section_payload_bytes": 389946,
+  "video_transfer_allowlist": [
+    {
+      "pi_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/foot-only-v2-sections-2026-11-02/xqvCmoLULNY/cache/32798e7b8f7991d765decfc3e0d4a8397a6d03f3f35bfa9a6740aaae029f10f4.mkv",
+      "sha256": "683180a5299d1417308c94d4baaa15c382cfa4cca1a58303dfb81f71a243e004",
+      "bytes": 389946,
+      "source_sha256": "b09d574027ae5a1538d994c963822f7fe96910016e5314a900fc5dc0298450e2",
+      "source_start": 26.5265,
+      "source_end": 28.611917
+    }
+  ],
+  "full_source_video_transfer_allowed": false,
+  "original_preserved": true,
+  "active_training_dataset_modified": false,
+  "authoritative_family_split_evidence": {
+    "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/split-audit-2026-11-03/family-split-v4.json",
+    "sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "assigned_role": "training_pool"
+  },
+  "transcript_link_count": 1,
+  "payload_reduction_bytes": 1682681,
+  "payload_reduction_percent": 81.1859056163989
+}

@@ -1,0 +1,48 @@
+{
+  "source_id": "551837",
+  "request_cache_key": "198997bf2e9a6280b28d96eb3cc93c406126613ced6ea50b4e46137b6624d140",
+  "raw_response": {
+    "id": "chatcmpl-af938a25c294efc0",
+    "object": "chat.completion",
+    "created": 1793635936,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"551837\",\n  \"records\": [\n    {\n      \"segment_id\": 0,\n      \"category\": \"stance_feet\",\n      \"support\": \"feet shoulder-width apart\",\n      \"cue_en\": \"feet shoulder-width apart\",\n      \"cue_es\": \"pies separadas al ancho de los hombros\",\n      \"spoken_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"start\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 1,\n      \"category\": \"stance_feet\",\n      \"support\": \"externally rotate the feet\",\n      \"cue_en\": \"externally rotate the feet\",\n      \"cue_es\": \"rotar externamente los pies\",\n      \"spoken_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"descent\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 2,\n      \"category\": \"trunk_back\",\n      \"support\": \"keep the chest up\",\n      \"cue_en\": \"keep the chest up\",\n      \"cue_es\": \"mantener el pecho arriba\",\n      \"spoken_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"descent\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 2,\n      \"category\": \"stance_feet\",\n      \"support\": \"feet flat on the deck\",\n      \"cue_en\": \"feet flat on the deck\",\n      \"cue_es\": \"pies planos en el suelo\",\n      \"spoken_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"descent\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 3,\n      \"category\": \"stance_feet\",\n      \"support\": \"Driving through the heels\",\n      \"cue_en\": \"drive through the heels\",\n      \"cue_es\": \"empujar a trav\u00e9s de los talones\",\n      \"spoken_phase\": \"ascent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"ascent\",\n      \"uncertainty\": \"none\"\n    }\n  ],\n  \"rejections\": []\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 460,
+      "total_tokens": 1004,
+      "completion_tokens": 544,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 5.8555685840547085,
+  "status": "raw_unvalidated_until_Pi_checks"
+}

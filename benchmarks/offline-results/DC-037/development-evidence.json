@@ -1,0 +1,1026 @@
+{
+  "role": "inspected_development_counterfactual_drill_evaluation_not_user_session",
+  "events": [
+    {
+      "source_id": "marine-bodyweight",
+      "source_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+      "last_input_seconds": 2.4375,
+      "cycle_id": "marine-bodyweight-cycle-0",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "reviewed_source_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 2.4375,
+      "evidence_end_seconds": 2.4375,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9430904984474182,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.875,
+        "bottom_hold": 0.125,
+        "ascent": 1.0625,
+        "total": 2.0625
+      },
+      "refined_durations_seconds": {
+        "descent": 1.125,
+        "bottom_hold": 0.125,
+        "ascent": 1.125,
+        "total": 2.375
+      },
+      "feature_alignment_provenance": {
+        "review_path": "benchmarks/offline-results/DC-003/marine-bodyweight-jose-review.json",
+        "review_sha256": "0d71acc3c74a87c2211676a986d489724128242fcc4135e91bf6ca0426ee7bb5",
+        "reviewer": "Jose",
+        "scope": "whole_clip_acceptance_only_phase_marks_generated",
+        "feature_sha256": "97e777d5e20d51f1675630611d586194587c1939e6b0465a160979edaf3e9c51",
+        "metadata_sha256": "6612e544eea43c7e4d4519e3ebf233b4da683f616901deccb6109c088cebf714",
+        "replay_sha256": "9cbea229abb86fbeaf3ebc684903a1c2fc4af75bbfb8a2a5336e612b6be9defb",
+        "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "accepted_reference_development"
+    },
+    {
+      "source_id": "marine-bodyweight",
+      "source_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+      "last_input_seconds": 5.5,
+      "cycle_id": "marine-bodyweight-cycle-1",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "reviewed_source_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 5.5,
+      "evidence_end_seconds": 5.5,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.947231650352478,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.875,
+        "bottom_hold": 0.375,
+        "ascent": 0.9375,
+        "total": 2.1875
+      },
+      "refined_durations_seconds": {
+        "descent": 1.1875,
+        "bottom_hold": 0.125,
+        "ascent": 1.1875,
+        "total": 2.5
+      },
+      "feature_alignment_provenance": {
+        "review_path": "benchmarks/offline-results/DC-003/marine-bodyweight-jose-review.json",
+        "review_sha256": "0d71acc3c74a87c2211676a986d489724128242fcc4135e91bf6ca0426ee7bb5",
+        "reviewer": "Jose",
+        "scope": "whole_clip_acceptance_only_phase_marks_generated",
+        "feature_sha256": "97e777d5e20d51f1675630611d586194587c1939e6b0465a160979edaf3e9c51",
+        "metadata_sha256": "6612e544eea43c7e4d4519e3ebf233b4da683f616901deccb6109c088cebf714",
+        "replay_sha256": "9cbea229abb86fbeaf3ebc684903a1c2fc4af75bbfb8a2a5336e612b6be9defb",
+        "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "accepted_reference_development"
+    },
+    {
+      "source_id": "marine-bodyweight",
+      "source_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+      "last_input_seconds": 8.5,
+      "cycle_id": "marine-bodyweight-cycle-2",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "reviewed_source_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 8.5,
+      "evidence_end_seconds": 8.5,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9522098898887634,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.75,
+        "bottom_hold": 0.4375,
+        "ascent": 0.9375,
+        "total": 2.125
+      },
+      "refined_durations_seconds": {
+        "descent": 1.125,
+        "bottom_hold": 0.125,
+        "ascent": 1.1875,
+        "total": 2.4375
+      },
+      "feature_alignment_provenance": {
+        "review_path": "benchmarks/offline-results/DC-003/marine-bodyweight-jose-review.json",
+        "review_sha256": "0d71acc3c74a87c2211676a986d489724128242fcc4135e91bf6ca0426ee7bb5",
+        "reviewer": "Jose",
+        "scope": "whole_clip_acceptance_only_phase_marks_generated",
+        "feature_sha256": "97e777d5e20d51f1675630611d586194587c1939e6b0465a160979edaf3e9c51",
+        "metadata_sha256": "6612e544eea43c7e4d4519e3ebf233b4da683f616901deccb6109c088cebf714",
+        "replay_sha256": "9cbea229abb86fbeaf3ebc684903a1c2fc4af75bbfb8a2a5336e612b6be9defb",
+        "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "accepted_reference_development"
+    },
+    {
+      "source_id": "marine-bodyweight",
+      "source_video_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+      "last_input_seconds": 11.5,
+      "cycle_id": "marine-bodyweight-cycle-3",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "reviewed_source_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 11.5,
+      "evidence_end_seconds": 11.5,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9558606743812561,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.9375,
+        "bottom_hold": 0.125,
+        "ascent": 1.125,
+        "total": 2.1875
+      },
+      "refined_durations_seconds": {
+        "descent": 1.1875,
+        "bottom_hold": 0.125,
+        "ascent": 1.1875,
+        "total": 2.5
+      },
+      "feature_alignment_provenance": {
+        "review_path": "benchmarks/offline-results/DC-003/marine-bodyweight-jose-review.json",
+        "review_sha256": "0d71acc3c74a87c2211676a986d489724128242fcc4135e91bf6ca0426ee7bb5",
+        "reviewer": "Jose",
+        "scope": "whole_clip_acceptance_only_phase_marks_generated",
+        "feature_sha256": "97e777d5e20d51f1675630611d586194587c1939e6b0465a160979edaf3e9c51",
+        "metadata_sha256": "6612e544eea43c7e4d4519e3ebf233b4da683f616901deccb6109c088cebf714",
+        "replay_sha256": "9cbea229abb86fbeaf3ebc684903a1c2fc4af75bbfb8a2a5336e612b6be9defb",
+        "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "accepted_reference_development"
+    },
+    {
+      "source_id": "mmfit-w16",
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "last_input_seconds": 3.1875,
+      "cycle_id": "mmfit-w16-cycle-0",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 3.1875,
+      "evidence_end_seconds": 3.125,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9626510739326477,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 1.0,
+        "bottom_hold": 0.1875,
+        "ascent": 1.1875,
+        "total": 2.375
+      },
+      "refined_durations_seconds": {
+        "descent": 1.375,
+        "bottom_hold": 0.0,
+        "ascent": 1.25,
+        "total": 2.625
+      },
+      "feature_alignment_provenance": {
+        "review_path": "benchmarks/reviews/mmfit-w16-jose-review.json",
+        "review_sha256": "40cf0a59d459e4bc8402d7341c1efc089fa5f15a6363ba4720b0381b1b05a4a8",
+        "reviewer": "Jose",
+        "scope": "whole_clip_acceptance_only_phase_marks_generated",
+        "feature_sha256": "de40d39b4bcf9172715103bae3a161bb5ae47abf436634830a7ca0770ac1508d",
+        "metadata_sha256": "cb8ebc0cad59a230c6667bd7bd171c92cc1f850a73c7571e4ba96109e43ec3a3",
+        "replay_sha256": "6da8368b9fc7b8bc47659ac04c7fb611bb2ba342a38d53e65129cf0db41ee7a0",
+        "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "accepted_reference_development"
+    },
+    {
+      "source_id": "mmfit-w16",
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "last_input_seconds": 5.5,
+      "cycle_id": "mmfit-w16-cycle-1",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 5.5,
+      "evidence_end_seconds": 5.375,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9587771892547607,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 1.0,
+        "bottom_hold": 0.0625,
+        "ascent": 1.0,
+        "total": 2.0625
+      },
+      "refined_durations_seconds": {
+        "descent": 1.0,
+        "bottom_hold": 0.0,
+        "ascent": 1.0,
+        "total": 2.0
+      },
+      "feature_alignment_provenance": {
+        "review_path": "benchmarks/reviews/mmfit-w16-jose-review.json",
+        "review_sha256": "40cf0a59d459e4bc8402d7341c1efc089fa5f15a6363ba4720b0381b1b05a4a8",
+        "reviewer": "Jose",
+        "scope": "whole_clip_acceptance_only_phase_marks_generated",
+        "feature_sha256": "de40d39b4bcf9172715103bae3a161bb5ae47abf436634830a7ca0770ac1508d",
+        "metadata_sha256": "cb8ebc0cad59a230c6667bd7bd171c92cc1f850a73c7571e4ba96109e43ec3a3",
+        "replay_sha256": "6da8368b9fc7b8bc47659ac04c7fb611bb2ba342a38d53e65129cf0db41ee7a0",
+        "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "accepted_reference_development"
+    },
+    {
+      "source_id": "mmfit-w16",
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "last_input_seconds": 7.5625,
+      "cycle_id": "mmfit-w16-cycle-2",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 7.5625,
+      "evidence_end_seconds": 7.5625,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.962378740310669,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.75,
+        "bottom_hold": 0.0625,
+        "ascent": 0.875,
+        "total": 1.6875
+      },
+      "refined_durations_seconds": {
+        "descent": 0.875,
+        "bottom_hold": 0.0,
+        "ascent": 1.0,
+        "total": 1.875
+      },
+      "feature_alignment_provenance": {
+        "review_path": "benchmarks/reviews/mmfit-w16-jose-review.json",
+        "review_sha256": "40cf0a59d459e4bc8402d7341c1efc089fa5f15a6363ba4720b0381b1b05a4a8",
+        "reviewer": "Jose",
+        "scope": "whole_clip_acceptance_only_phase_marks_generated",
+        "feature_sha256": "de40d39b4bcf9172715103bae3a161bb5ae47abf436634830a7ca0770ac1508d",
+        "metadata_sha256": "cb8ebc0cad59a230c6667bd7bd171c92cc1f850a73c7571e4ba96109e43ec3a3",
+        "replay_sha256": "6da8368b9fc7b8bc47659ac04c7fb611bb2ba342a38d53e65129cf0db41ee7a0",
+        "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "accepted_reference_development"
+    },
+    {
+      "source_id": "mmfit-w16",
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "last_input_seconds": 9.8125,
+      "cycle_id": "mmfit-w16-cycle-3",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 9.8125,
+      "evidence_end_seconds": 9.75,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9567957520484924,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.75,
+        "bottom_hold": 0.0625,
+        "ascent": 0.875,
+        "total": 1.6875
+      },
+      "refined_durations_seconds": {
+        "descent": 0.875,
+        "bottom_hold": 0.0,
+        "ascent": 0.9375,
+        "total": 1.8125
+      },
+      "feature_alignment_provenance": {
+        "review_path": "benchmarks/reviews/mmfit-w16-jose-review.json",
+        "review_sha256": "40cf0a59d459e4bc8402d7341c1efc089fa5f15a6363ba4720b0381b1b05a4a8",
+        "reviewer": "Jose",
+        "scope": "whole_clip_acceptance_only_phase_marks_generated",
+        "feature_sha256": "de40d39b4bcf9172715103bae3a161bb5ae47abf436634830a7ca0770ac1508d",
+        "metadata_sha256": "cb8ebc0cad59a230c6667bd7bd171c92cc1f850a73c7571e4ba96109e43ec3a3",
+        "replay_sha256": "6da8368b9fc7b8bc47659ac04c7fb611bb2ba342a38d53e65129cf0db41ee7a0",
+        "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "accepted_reference_development"
+    },
+    {
+      "source_id": "mmfit-w16",
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "last_input_seconds": 11.9375,
+      "cycle_id": "mmfit-w16-cycle-4",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 11.9375,
+      "evidence_end_seconds": 11.8125,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9582069516181946,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.6875,
+        "bottom_hold": 0.125,
+        "ascent": 0.875,
+        "total": 1.6875
+      },
+      "refined_durations_seconds": {
+        "descent": 0.6875,
+        "bottom_hold": 0.0,
+        "ascent": 0.9375,
+        "total": 1.625
+      },
+      "feature_alignment_provenance": {
+        "review_path": "benchmarks/reviews/mmfit-w16-jose-review.json",
+        "review_sha256": "40cf0a59d459e4bc8402d7341c1efc089fa5f15a6363ba4720b0381b1b05a4a8",
+        "reviewer": "Jose",
+        "scope": "whole_clip_acceptance_only_phase_marks_generated",
+        "feature_sha256": "de40d39b4bcf9172715103bae3a161bb5ae47abf436634830a7ca0770ac1508d",
+        "metadata_sha256": "cb8ebc0cad59a230c6667bd7bd171c92cc1f850a73c7571e4ba96109e43ec3a3",
+        "replay_sha256": "6da8368b9fc7b8bc47659ac04c7fb611bb2ba342a38d53e65129cf0db41ee7a0",
+        "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "accepted_reference_development"
+    },
+    {
+      "source_id": "mmfit-w16",
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "last_input_seconds": 13.9375,
+      "cycle_id": "mmfit-w16-cycle-5",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 13.9375,
+      "evidence_end_seconds": 13.9375,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9561625719070435,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.625,
+        "bottom_hold": 0.125,
+        "ascent": 0.8125,
+        "total": 1.5625
+      },
+      "refined_durations_seconds": {
+        "descent": 0.625,
+        "bottom_hold": 0.0,
+        "ascent": 1.0,
+        "total": 1.625
+      },
+      "feature_alignment_provenance": {
+        "review_path": "benchmarks/reviews/mmfit-w16-jose-review.json",
+        "review_sha256": "40cf0a59d459e4bc8402d7341c1efc089fa5f15a6363ba4720b0381b1b05a4a8",
+        "reviewer": "Jose",
+        "scope": "whole_clip_acceptance_only_phase_marks_generated",
+        "feature_sha256": "de40d39b4bcf9172715103bae3a161bb5ae47abf436634830a7ca0770ac1508d",
+        "metadata_sha256": "cb8ebc0cad59a230c6667bd7bd171c92cc1f850a73c7571e4ba96109e43ec3a3",
+        "replay_sha256": "6da8368b9fc7b8bc47659ac04c7fb611bb2ba342a38d53e65129cf0db41ee7a0",
+        "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "accepted_reference_development"
+    },
+    {
+      "source_id": "mmfit-w16",
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "last_input_seconds": 16.25,
+      "cycle_id": "mmfit-w16-cycle-6",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 16.25,
+      "evidence_end_seconds": 16.25,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9614569544792175,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.6875,
+        "bottom_hold": 0.125,
+        "ascent": 0.9375,
+        "total": 1.75
+      },
+      "refined_durations_seconds": {
+        "descent": 0.9375,
+        "bottom_hold": 0.0,
+        "ascent": 1.125,
+        "total": 2.0625
+      },
+      "feature_alignment_provenance": {
+        "review_path": "benchmarks/reviews/mmfit-w16-jose-review.json",
+        "review_sha256": "40cf0a59d459e4bc8402d7341c1efc089fa5f15a6363ba4720b0381b1b05a4a8",
+        "reviewer": "Jose",
+        "scope": "whole_clip_acceptance_only_phase_marks_generated",
+        "feature_sha256": "de40d39b4bcf9172715103bae3a161bb5ae47abf436634830a7ca0770ac1508d",
+        "metadata_sha256": "cb8ebc0cad59a230c6667bd7bd171c92cc1f850a73c7571e4ba96109e43ec3a3",
+        "replay_sha256": "6da8368b9fc7b8bc47659ac04c7fb611bb2ba342a38d53e65129cf0db41ee7a0",
+        "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "accepted_reference_development"
+    },
+    {
+      "source_id": "mmfit-w16",
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "last_input_seconds": 18.1875,
+      "cycle_id": "mmfit-w16-cycle-7",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 18.1875,
+      "evidence_end_seconds": 18.1875,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9614655375480652,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.625,
+        "bottom_hold": 0.0625,
+        "ascent": 0.8125,
+        "total": 1.5
+      },
+      "refined_durations_seconds": {
+        "descent": 0.875,
+        "bottom_hold": 0.0,
+        "ascent": 0.9375,
+        "total": 1.8125
+      },
+      "feature_alignment_provenance": {
+        "review_path": "benchmarks/reviews/mmfit-w16-jose-review.json",
+        "review_sha256": "40cf0a59d459e4bc8402d7341c1efc089fa5f15a6363ba4720b0381b1b05a4a8",
+        "reviewer": "Jose",
+        "scope": "whole_clip_acceptance_only_phase_marks_generated",
+        "feature_sha256": "de40d39b4bcf9172715103bae3a161bb5ae47abf436634830a7ca0770ac1508d",
+        "metadata_sha256": "cb8ebc0cad59a230c6667bd7bd171c92cc1f850a73c7571e4ba96109e43ec3a3",
+        "replay_sha256": "6da8368b9fc7b8bc47659ac04c7fb611bb2ba342a38d53e65129cf0db41ee7a0",
+        "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "accepted_reference_development"
+    },
+    {
+      "source_id": "mmfit-w16",
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "last_input_seconds": 20.4375,
+      "cycle_id": "mmfit-w16-cycle-8",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 20.4375,
+      "evidence_end_seconds": 20.4375,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9592441320419312,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.625,
+        "bottom_hold": 0.125,
+        "ascent": 0.875,
+        "total": 1.625
+      },
+      "refined_durations_seconds": {
+        "descent": 0.8125,
+        "bottom_hold": 0.0,
+        "ascent": 0.9375,
+        "total": 1.75
+      },
+      "feature_alignment_provenance": {
+        "review_path": "benchmarks/reviews/mmfit-w16-jose-review.json",
+        "review_sha256": "40cf0a59d459e4bc8402d7341c1efc089fa5f15a6363ba4720b0381b1b05a4a8",
+        "reviewer": "Jose",
+        "scope": "whole_clip_acceptance_only_phase_marks_generated",
+        "feature_sha256": "de40d39b4bcf9172715103bae3a161bb5ae47abf436634830a7ca0770ac1508d",
+        "metadata_sha256": "cb8ebc0cad59a230c6667bd7bd171c92cc1f850a73c7571e4ba96109e43ec3a3",
+        "replay_sha256": "6da8368b9fc7b8bc47659ac04c7fb611bb2ba342a38d53e65129cf0db41ee7a0",
+        "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "accepted_reference_development"
+    },
+    {
+      "source_id": "mmfit-w16",
+      "source_video_sha256": "f5c72db4051fe15ba1c209bf935cfcbbffca2ddb7298642dcd4de0c891045c8b",
+      "last_input_seconds": 22.6875,
+      "cycle_id": "mmfit-w16-cycle-9",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 22.6875,
+      "evidence_end_seconds": 22.6875,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9576266407966614,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.6875,
+        "bottom_hold": 0.125,
+        "ascent": 0.875,
+        "total": 1.6875
+      },
+      "refined_durations_seconds": {
+        "descent": 0.9375,
+        "bottom_hold": 0.0,
+        "ascent": 1.0,
+        "total": 1.9375
+      },
+      "feature_alignment_provenance": {
+        "review_path": "benchmarks/reviews/mmfit-w16-jose-review.json",
+        "review_sha256": "40cf0a59d459e4bc8402d7341c1efc089fa5f15a6363ba4720b0381b1b05a4a8",
+        "reviewer": "Jose",
+        "scope": "whole_clip_acceptance_only_phase_marks_generated",
+        "feature_sha256": "de40d39b4bcf9172715103bae3a161bb5ae47abf436634830a7ca0770ac1508d",
+        "metadata_sha256": "cb8ebc0cad59a230c6667bd7bd171c92cc1f850a73c7571e4ba96109e43ec3a3",
+        "replay_sha256": "6da8368b9fc7b8bc47659ac04c7fb611bb2ba342a38d53e65129cf0db41ee7a0",
+        "motion_model_sha256": "9a4c4d88f8b64eff35de278f7046eb63a686bf613602b86ca99ed174f6091c01"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "accepted_reference_development"
+    },
+    {
+      "source_id": "mmfit-w02",
+      "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+      "last_input_seconds": 2.0,
+      "cycle_id": "mmfit-w02-cycle-0",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 2.0,
+      "evidence_end_seconds": 2.0,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9809494614601135,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.625,
+        "bottom_hold": 0.125,
+        "ascent": 0.875,
+        "total": 1.625
+      },
+      "refined_durations_seconds": {
+        "descent": 0.875,
+        "bottom_hold": 0.0,
+        "ascent": 1.0625,
+        "total": 1.9375
+      },
+      "feature_alignment_provenance": {
+        "source_feature_sha256": "f9e7ad55108ac27b53ac6313523d5e5396fcf76514e2f28f60005ab42d3e148a",
+        "phase_trace_sha256": "eabf307bccb17cf29b4b8832736054118ed4e967e373a75e176a9fc66c508f05",
+        "scope": "provisional demonstration, not validated best practice"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "provisional_demonstration_development"
+    },
+    {
+      "source_id": "mmfit-w02",
+      "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+      "last_input_seconds": 3.9375,
+      "cycle_id": "mmfit-w02-cycle-1",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 3.9375,
+      "evidence_end_seconds": 3.9375,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9814148545265198,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.4375,
+        "bottom_hold": 0.125,
+        "ascent": 0.75,
+        "total": 1.3125
+      },
+      "refined_durations_seconds": {
+        "descent": 0.5625,
+        "bottom_hold": 0.0,
+        "ascent": 0.9375,
+        "total": 1.5
+      },
+      "feature_alignment_provenance": {
+        "source_feature_sha256": "f9e7ad55108ac27b53ac6313523d5e5396fcf76514e2f28f60005ab42d3e148a",
+        "phase_trace_sha256": "eabf307bccb17cf29b4b8832736054118ed4e967e373a75e176a9fc66c508f05",
+        "scope": "provisional demonstration, not validated best practice"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "provisional_demonstration_development"
+    },
+    {
+      "source_id": "mmfit-w02",
+      "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+      "last_input_seconds": 6.0625,
+      "cycle_id": "mmfit-w02-cycle-2",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 6.0625,
+      "evidence_end_seconds": 6.0,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9809131622314453,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.5,
+        "bottom_hold": 0.125,
+        "ascent": 0.75,
+        "total": 1.375
+      },
+      "refined_durations_seconds": {
+        "descent": 0.625,
+        "bottom_hold": 0.0,
+        "ascent": 0.875,
+        "total": 1.5
+      },
+      "feature_alignment_provenance": {
+        "source_feature_sha256": "f9e7ad55108ac27b53ac6313523d5e5396fcf76514e2f28f60005ab42d3e148a",
+        "phase_trace_sha256": "eabf307bccb17cf29b4b8832736054118ed4e967e373a75e176a9fc66c508f05",
+        "scope": "provisional demonstration, not validated best practice"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "provisional_demonstration_development"
+    },
+    {
+      "source_id": "mmfit-w02",
+      "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+      "last_input_seconds": 8.1875,
+      "cycle_id": "mmfit-w02-cycle-3",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 8.1875,
+      "evidence_end_seconds": 8.1875,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9794608354568481,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.5,
+        "bottom_hold": 0.0625,
+        "ascent": 0.8125,
+        "total": 1.375
+      },
+      "refined_durations_seconds": {
+        "descent": 0.6875,
+        "bottom_hold": 0.0,
+        "ascent": 0.9375,
+        "total": 1.625
+      },
+      "feature_alignment_provenance": {
+        "source_feature_sha256": "f9e7ad55108ac27b53ac6313523d5e5396fcf76514e2f28f60005ab42d3e148a",
+        "phase_trace_sha256": "eabf307bccb17cf29b4b8832736054118ed4e967e373a75e176a9fc66c508f05",
+        "scope": "provisional demonstration, not validated best practice"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "provisional_demonstration_development"
+    },
+    {
+      "source_id": "mmfit-w02",
+      "source_video_sha256": "69f251355657ace6f1a096949c04e4a62214e6485e259e538fb49e92b53d6526",
+      "last_input_seconds": 10.3125,
+      "cycle_id": "mmfit-w02-cycle-4",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 10.3125,
+      "evidence_end_seconds": 10.3125,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9790089130401611,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.4375,
+        "bottom_hold": 0.0625,
+        "ascent": 0.8125,
+        "total": 1.3125
+      },
+      "refined_durations_seconds": {
+        "descent": 0.5625,
+        "bottom_hold": 0.0,
+        "ascent": 0.9375,
+        "total": 1.5
+      },
+      "feature_alignment_provenance": {
+        "source_feature_sha256": "f9e7ad55108ac27b53ac6313523d5e5396fcf76514e2f28f60005ab42d3e148a",
+        "phase_trace_sha256": "eabf307bccb17cf29b4b8832736054118ed4e967e373a75e176a9fc66c508f05",
+        "scope": "provisional demonstration, not validated best practice"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "provisional_demonstration_development"
+    },
+    {
+      "source_id": "mmfit-w19",
+      "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+      "last_input_seconds": 2.375,
+      "cycle_id": "mmfit-w19-cycle-0",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 2.375,
+      "evidence_end_seconds": 2.375,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9720401167869568,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.625,
+        "bottom_hold": 0.0625,
+        "ascent": 0.75,
+        "total": 1.4375
+      },
+      "refined_durations_seconds": {
+        "descent": 0.875,
+        "bottom_hold": 0.0,
+        "ascent": 0.875,
+        "total": 1.75
+      },
+      "feature_alignment_provenance": {
+        "source_feature_sha256": "d65823298cee17c8f3745d85d1209c46825690b298f1f75001a9e27b4f5451a8",
+        "phase_trace_sha256": "06df1fbbfe86e1c264a05eaea72b2885701545586bd70930663d171f1ce81950",
+        "scope": "provisional demonstration, not validated best practice"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "provisional_demonstration_development"
+    },
+    {
+      "source_id": "mmfit-w19",
+      "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+      "last_input_seconds": 4.0625,
+      "cycle_id": "mmfit-w19-cycle-1",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 4.0625,
+      "evidence_end_seconds": 3.9375,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9739063382148743,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.5,
+        "bottom_hold": 0.0625,
+        "ascent": 0.6875,
+        "total": 1.25
+      },
+      "refined_durations_seconds": {
+        "descent": 0.75,
+        "bottom_hold": 0.0,
+        "ascent": 0.6875,
+        "total": 1.4375
+      },
+      "feature_alignment_provenance": {
+        "source_feature_sha256": "d65823298cee17c8f3745d85d1209c46825690b298f1f75001a9e27b4f5451a8",
+        "phase_trace_sha256": "06df1fbbfe86e1c264a05eaea72b2885701545586bd70930663d171f1ce81950",
+        "scope": "provisional demonstration, not validated best practice"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "provisional_demonstration_development"
+    },
+    {
+      "source_id": "mmfit-w19",
+      "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+      "last_input_seconds": 5.75,
+      "cycle_id": "mmfit-w19-cycle-2",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 5.75,
+      "evidence_end_seconds": 5.75,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9795122146606445,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.5625,
+        "bottom_hold": 0.0625,
+        "ascent": 0.6875,
+        "total": 1.3125
+      },
+      "refined_durations_seconds": {
+        "descent": 0.75,
+        "bottom_hold": 0.0,
+        "ascent": 0.8125,
+        "total": 1.5625
+      },
+      "feature_alignment_provenance": {
+        "source_feature_sha256": "d65823298cee17c8f3745d85d1209c46825690b298f1f75001a9e27b4f5451a8",
+        "phase_trace_sha256": "06df1fbbfe86e1c264a05eaea72b2885701545586bd70930663d171f1ce81950",
+        "scope": "provisional demonstration, not validated best practice"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "provisional_demonstration_development"
+    },
+    {
+      "source_id": "mmfit-w19",
+      "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+      "last_input_seconds": 7.375,
+      "cycle_id": "mmfit-w19-cycle-3",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 7.375,
+      "evidence_end_seconds": 7.375,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9773746132850647,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.5,
+        "bottom_hold": 0.0625,
+        "ascent": 0.6875,
+        "total": 1.25
+      },
+      "refined_durations_seconds": {
+        "descent": 0.5625,
+        "bottom_hold": 0.0,
+        "ascent": 0.8125,
+        "total": 1.375
+      },
+      "feature_alignment_provenance": {
+        "source_feature_sha256": "d65823298cee17c8f3745d85d1209c46825690b298f1f75001a9e27b4f5451a8",
+        "phase_trace_sha256": "06df1fbbfe86e1c264a05eaea72b2885701545586bd70930663d171f1ce81950",
+        "scope": "provisional demonstration, not validated best practice"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "provisional_demonstration_development"
+    },
+    {
+      "source_id": "mmfit-w19",
+      "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+      "last_input_seconds": 8.9375,
+      "cycle_id": "mmfit-w19-cycle-4",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 8.9375,
+      "evidence_end_seconds": 8.9375,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9786936640739441,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.5,
+        "bottom_hold": 0.0625,
+        "ascent": 0.6875,
+        "total": 1.25
+      },
+      "refined_durations_seconds": {
+        "descent": 0.75,
+        "bottom_hold": 0.0,
+        "ascent": 0.8125,
+        "total": 1.5625
+      },
+      "feature_alignment_provenance": {
+        "source_feature_sha256": "d65823298cee17c8f3745d85d1209c46825690b298f1f75001a9e27b4f5451a8",
+        "phase_trace_sha256": "06df1fbbfe86e1c264a05eaea72b2885701545586bd70930663d171f1ce81950",
+        "scope": "provisional demonstration, not validated best practice"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "provisional_demonstration_development"
+    },
+    {
+      "source_id": "mmfit-w19",
+      "source_video_sha256": "c264f401bc09aa68ac5cd844eb4ee1012ade454f496e54f515cec7bee5f47dbd",
+      "last_input_seconds": 10.625,
+      "cycle_id": "mmfit-w19-cycle-5",
+      "context": {
+        "exercise": "squat",
+        "loading": "bodyweight",
+        "range_mode": "continuous_complete_cycle"
+      },
+      "context_scope": "continuous complete lowering/rising cycle; target depth not asserted",
+      "activity_support": "dataset_interval_and_visual_context",
+      "fully_bounded_cycle": true,
+      "generated_at": 10.625,
+      "evidence_end_seconds": 10.625,
+      "source_fps": 16,
+      "minimum_anchor_visibility": 0.9791224002838135,
+      "feature_cycle_status": "valid_complete_fresh_gap_checked",
+      "causal_durations_seconds": {
+        "descent": 0.5,
+        "bottom_hold": 0.0625,
+        "ascent": 0.75,
+        "total": 1.3125
+      },
+      "refined_durations_seconds": {
+        "descent": 0.75,
+        "bottom_hold": 0.0,
+        "ascent": 0.875,
+        "total": 1.625
+      },
+      "feature_alignment_provenance": {
+        "source_feature_sha256": "d65823298cee17c8f3745d85d1209c46825690b298f1f75001a9e27b4f5451a8",
+        "phase_trace_sha256": "06df1fbbfe86e1c264a05eaea72b2885701545586bd70930663d171f1ce81950",
+        "scope": "provisional demonstration, not validated best practice"
+      },
+      "cycle_feature_scope": "frozen complete-cycle feature validity verified in DC032/035",
+      "positive_reference_role": "provisional_demonstration_development"
+    }
+  ],
+  "input_bank_sha256": "f60f9063cff2217455e2e072c2653240bcfc371cc309deb758f489c31842b2a4"
+}

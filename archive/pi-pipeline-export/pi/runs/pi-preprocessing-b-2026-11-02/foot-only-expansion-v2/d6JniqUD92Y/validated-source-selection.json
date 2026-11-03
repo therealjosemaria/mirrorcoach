@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "d6JniqUD92Y",
+      "source_family": "UCa46M147OvDWTr6ZkCB2PYw",
+      "split": "training_pool",
+      "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "segments": [
+        {
+          "id": "foot-fitness4life-cycles",
+          "start": 65.0,
+          "end": 73.5,
+          "text": "you're going to start with approximately your feet around shoulder width apart,",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "foot-fitness4life-cycles",
+        "start": 65.0,
+        "end": 73.5,
+        "support": "feet around shoulder width apart",
+        "instruction_paraphrase": "Keep your feet about shoulder-width apart.",
+        "phase": "requires_visual_review"
+      }
+    ]
+  },
+  "local_derivation": {
+    "raw_response_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/d6JniqUD92Y.response.json",
+    "raw_response_sha256": "cd53224a1f5353556a5a3f8b72c7ebf2e8fcc2190ac20bc0e8e9caa241eacf3f",
+    "kind": "exact native support validated; multiple clauses combined or visibly geometric clause narrowed; English targets",
+    "new_teacher_requests": false
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "identity": {
+    "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+    "start_us": 63530133,
+    "end_us": 75008267,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+  },
+  "source_id": "d6JniqUD92Y",
+  "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+  "source_url": "https://www.youtube.com/watch?v=d6JniqUD92Y",
+  "source_family": "Fitness4Life Physical Therapy",
+  "source_start": 63.530133,
+  "source_end": 75.008267,
+  "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/d6JniqUD92Y/cache/c964dc3a22bdca9f1739e0dfcd1a48496c591f4f0ee866c4e2d8cf6034bc3607.mkv",
+  "section_sha256": "517597aeddee18e31c83759de1d2ad8a7ddd2ccc23e0384f43aeab55561ef811",
+  "bytes": 2159941,
+  "duration_seconds": 11.478366999999999,
+  "container_duration_seconds": 11.478,
+  "decoded_audio_end_seconds": 11.47775283446712,
+  "decoded_video_end_seconds": 11.478366999999999,
+  "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+  "decode_ok": true,
+  "audio_ok": true,
+  "video_frames": 344,
+  "source_time_mapping": {
+    "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+    "video_offset_seconds": 63.530133,
+    "max_frame_mapping_error_seconds": 0.0005000000000023874,
+    "source_container_start_time_seconds": 0.0,
+    "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+    "audio_offset_seconds": 63.53013605442177,
+    "audio_boundary_uncertainty_seconds": 0.001,
+    "audio_encoder": "flac_no_AAC_priming",
+    "container": "matroska",
+    "asr_phase_uncertainty_preserved": true
+  },
+  "encoding_seconds": 2.925354190170765,
+  "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+  "frame_crop_from_original": null,
+  "cache_hit": false
+}

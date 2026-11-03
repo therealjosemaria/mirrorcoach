@@ -1,0 +1,26 @@
+{
+  "scope": "Accepted Marine development clip; phase-conditioned reference residuals, not fault labels or probabilities",
+  "per_phase": {
+    "standing": {
+      "frames": 60,
+      "median_absolute_angle_difference_degrees": 1.3646131554046796,
+      "maximum": 4.515411037329216
+    },
+    "descent": {
+      "frames": 70,
+      "median_absolute_angle_difference_degrees": 3.111923802411531,
+      "maximum": 7.9663192229327535
+    },
+    "bottom_hold": {
+      "frames": 19,
+      "median_absolute_angle_difference_degrees": 3.208612682018007,
+      "maximum": 4.256343995837325
+    },
+    "ascent": {
+      "frames": 75,
+      "median_absolute_angle_difference_degrees": 2.038164171891369,
+      "maximum": 6.0894511946422085
+    }
+  },
+  "limits": "A large residual may reflect timing, detector or legitimate posture difference. No correction threshold selected."
+}

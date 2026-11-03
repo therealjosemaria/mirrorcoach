@@ -1,0 +1,210 @@
+{
+  "unit_id": "back-plymouth-standing",
+  "source_id": "K8ovxSsUON0",
+  "family": "UClUvbX0fRNEQh1g3NzryrFg",
+  "publisher": "Plymouth Crossfit Lower Town",
+  "source_sha256": "675d89ea5fb2578a60ea86331d2e1c8a97dfdc16cd82b78c87dce4c43e1607ff",
+  "assigned_role": "training_pool",
+  "source_language": "en",
+  "instruction_language": "en",
+  "target_language": "en",
+  "cue_categories": [
+    "trunk_back"
+  ],
+  "target": {
+    "activity": "pending_visual_review",
+    "phase": "pending_visual_review",
+    "cue": "Keep your rib cage down toward your pelvis."
+  },
+  "supports": [
+    {
+      "segment_id": 29,
+      "source_context_segment_ids": [
+        "29",
+        "30"
+      ],
+      "source_quote": "she's going to take this rib cage and tuck it down in my pelvic bone",
+      "English_support": "she's going to take this rib cage and tuck it down in my pelvic bone",
+      "raw_teacher_cue": "Tuck rib cage down toward pelvic bone.",
+      "cross_segment_support_repaired_from_adjacent_original_text": true
+    }
+  ],
+  "visual_window_source_seconds": [
+    93.8,
+    100.0
+  ],
+  "speech_act": "conditional_instruction_or_maintenance_no_observed_defect_claim",
+  "pressure_targets": false,
+  "raw_teacher_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch03-teacher/b-batch03-relay/K8ovxSsUON0.response.json",
+  "raw_teacher_sha256": "98fd4a5310e8699ac079bb684816e29c64bcdaa4189f58752adea1b4a79db235",
+  "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/K8ovxSsUON0/raw-asr.json",
+  "raw_transcript_sha256": "92da23e15c33be83d38c57110bd9001d31d0a7b2fbc56abc2bafef2ccdc7a5fd",
+  "original_instruction_windows": [
+    {
+      "id": 29,
+      "start": 89.96,
+      "end": 93.08,
+      "text": " So what I want to focus on on this next rep, she's going to take this rib cage and tuck it"
+    },
+    {
+      "id": 30,
+      "start": 93.08,
+      "end": 95.04,
+      "text": " down in my pelvic bone, okay?"
+    }
+  ],
+  "visual_recut": true,
+  "visual_recut_reason": "Back-only visible window selected independently of narration timing; original spoken instruction retained separately; excludes loads, cuts or answer captions where appropriate",
+  "readiness": "candidate_not_training_admitted",
+  "training_input": {
+    "task": "Describe the visible activity and give supported coaching guidance in English.",
+    "frames": [
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-standing/frames/frame-01.jpg",
+        "sha256": "590d011d9fd6aa0676df3ac9eb74f37ed4fad0712e4cdf4fb36dd95306094e06",
+        "section_pts_seconds": 0.501,
+        "source_pts_seconds": 93.802542
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-standing/frames/frame-02.jpg",
+        "sha256": "b856e3cfe60139521ddc4b608618edfc348ffe3c4a9f5da48cbf59bfb54e4cd5",
+        "section_pts_seconds": 1.376,
+        "source_pts_seconds": 94.677542
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-standing/frames/frame-03.jpg",
+        "sha256": "d218a8b4f308af5bc722c8fd2e5af22fa32b9cf64180c353c6f250ef7e4928a6",
+        "section_pts_seconds": 2.252,
+        "source_pts_seconds": 95.553542
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-standing/frames/frame-04.jpg",
+        "sha256": "62d4e317a3e2d45d0bec52850f53447314b21b30e3c6392041d4b4f999014ae2",
+        "section_pts_seconds": 3.128,
+        "source_pts_seconds": 96.429542
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-standing/frames/frame-05.jpg",
+        "sha256": "f1378bc0cdbb801583d7adfbed03bedb9f120f8c838e39cf935d6307ebbd504e",
+        "section_pts_seconds": 4.046,
+        "source_pts_seconds": 97.347542
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-standing/frames/frame-06.jpg",
+        "sha256": "580711a564de46b1bf3a6d2dadf4fdae19ef293691264053401a3f4ecef989c7",
+        "section_pts_seconds": 4.922,
+        "source_pts_seconds": 98.223542
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-standing/frames/frame-07.jpg",
+        "sha256": "fb877d154249c4f5172995562f5bdada1da9a80446458c9ce08c75e325a5b978",
+        "section_pts_seconds": 5.797,
+        "source_pts_seconds": 99.098542
+      },
+      {
+        "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/back-only-expansion-v2/back-plymouth-standing/frames/frame-08.jpg",
+        "sha256": "29048592f1e29158d98d16ea7d5b9842968c4c24d39c508c058dd68c6f58a0cc",
+        "section_pts_seconds": 6.673,
+        "source_pts_seconds": 99.974542
+      }
+    ]
+  },
+  "section": {
+    "identity": {
+      "source_sha256": "675d89ea5fb2578a60ea86331d2e1c8a97dfdc16cd82b78c87dce4c43e1607ff",
+      "start_us": 93301542,
+      "end_us": 100517083,
+      "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1"
+    },
+    "source_id": "K8ovxSsUON0",
+    "source_sha256": "675d89ea5fb2578a60ea86331d2e1c8a97dfdc16cd82b78c87dce4c43e1607ff",
+    "source_url": "https://www.youtube.com/watch?v=K8ovxSsUON0",
+    "source_family": "UClUvbX0fRNEQh1g3NzryrFg",
+    "source_start": 93.301542,
+    "source_end": 100.517083,
+    "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/K8ovxSsUON0/cache/76cc25f23fe8658a304ffbcc33f7e8eae9b4f283d3a6d8b5c9b9a53f479df8bd.mkv",
+    "section_sha256": "e2f798540bbf67a5cc4cb791d8f0674a269a871e2eced29506445bcf06c3f12a",
+    "bytes": 1296646,
+    "duration_seconds": 7.215736961451247,
+    "container_duration_seconds": 7.216,
+    "decoded_audio_end_seconds": 7.215736961451247,
+    "decoded_video_end_seconds": 7.215708,
+    "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+    "decode_ok": true,
+    "audio_ok": true,
+    "video_frames": 173,
+    "source_time_mapping": {
+      "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+      "video_offset_seconds": 93.301542,
+      "max_frame_mapping_error_seconds": 0.0005000000000023874,
+      "source_container_start_time_seconds": 0.0,
+      "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+      "audio_offset_seconds": 93.30156462585035,
+      "audio_boundary_uncertainty_seconds": 0.001,
+      "audio_encoder": "flac_no_AAC_priming",
+      "container": "matroska",
+      "asr_phase_uncertainty_preserved": true
+    },
+    "encoding_seconds": 2.289996411651373,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop_from_original": null,
+    "cache_hit": false,
+    "selection_ids": [
+      "back-plymouth-standing"
+    ],
+    "transcript_links": [
+      {
+        "id": 30,
+        "source_start": 93.08,
+        "source_end": 95.04,
+        "included_source_start": 93.301542,
+        "included_source_end": 95.04,
+        "text": " down in my pelvic bone, okay?",
+        "section_audio_start": 0,
+        "section_audio_end": 1.7384353741496597,
+        "section_video_start": 0,
+        "section_video_end": 1.7384580000000085,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 31,
+        "source_start": 95.04,
+        "source_end": 97.84,
+        "included_source_start": 95.04,
+        "included_source_end": 97.84,
+        "text": " That's going to keep my midline nice tight, keep it nice and braised and make sure that",
+        "section_audio_start": 1.7384353741496597,
+        "section_audio_end": 4.538435374149657,
+        "section_video_start": 1.7384580000000085,
+        "section_video_end": 4.538458000000006,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      },
+      {
+        "id": 32,
+        "source_start": 97.84,
+        "source_end": 102.08,
+        "included_source_start": 97.84,
+        "included_source_end": 100.517083,
+        "text": " I'm using my midline through my entire lift and now over extending and exerting that force",
+        "section_audio_start": 4.538435374149657,
+        "section_audio_end": 7.215518374149653,
+        "section_video_start": 4.538458000000006,
+        "section_video_end": 7.215541000000002,
+        "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved.",
+        "words": []
+      }
+    ]
+  },
+  "source_family_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "original_spoken_instruction_segments": [
+    {
+      "id": "back-plymouth-standing",
+      "start": 93.8,
+      "end": 100.0,
+      "text": "So what I want to focus on on this next rep, she's going to take this rib cage and tuck it down in my pelvic bone, okay?",
+      "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "synthetic-prep-fixture-v1",
+      "source_family": "task-generated-fixture",
+      "split": "development",
+      "rights_status": "task-generated synthetic text; no third-party transcript",
+      "segments": [
+        {
+          "id": "s1",
+          "start": 0,
+          "end": 4,
+          "text": "For this standard bodyweight squat, bend your hips and knees as you lower.",
+          "asr_uncertainty": "synthetic; no ASR"
+        },
+        {
+          "id": "s2",
+          "start": 4,
+          "end": 8,
+          "text": "For this pulse drill, stay low rather than returning fully to standing.",
+          "asr_uncertainty": "synthetic; no ASR"
+        },
+        {
+          "id": "s3",
+          "start": 8,
+          "end": 10,
+          "text": "Like and follow for more videos.",
+          "asr_uncertainty": "synthetic; no ASR"
+        }
+      ]
+    },
+    "base_url": "http://10.167.60.148:8000/v1",
+    "requested_model": "campus-qwen",
+    "prompt_version": "source-cues-v1",
+    "prompt_sha256": "4696758ff24c9632d40a6001b8469aa97fea8e69d796175d5bd242ec26d915f6",
+    "max_output_tokens": 1200
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "s1",
+        "support": "bend your hips and knees as you lower",
+        "instruction_paraphrase": "Lower the body by bending the hips and knees.",
+        "exercise": "squat",
+        "variant": "standard bodyweight",
+        "phase": "lowering",
+        "applicability": "general",
+        "uncertainty": "none",
+        "start": 0,
+        "end": 4,
+        "asr_uncertainty": "synthetic; no ASR"
+      },
+      {
+        "segment_id": "s2",
+        "support": "stay low rather than returning fully to standing",
+        "instruction_paraphrase": "Maintain a low position without fully standing up.",
+        "exercise": "squat",
+        "variant": "pulse drill",
+        "phase": "bottom hold",
+        "applicability": "pulse drill",
+        "uncertainty": "none",
+        "start": 4,
+        "end": 8,
+        "asr_uncertainty": "synthetic; no ASR"
+      }
+    ],
+    "abstentions": [
+      {
+        "segment_id": "s3",
+        "reason": "marketing content"
+      }
+    ]
+  },
+  "response_model": "Qwen/Qwen3.8-27B-FP8",
+  "response_id": "chatcmpl-a880765fd44e7f04",
+  "usage": {
+    "prompt_tokens": 353,
+    "total_tokens": 595,
+    "completion_tokens": 242,
+    "prompt_tokens_details": null,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "latency_seconds": 3.01033041626215,
+  "cache_hit": false,
+  "validation": "schema, exact support, timestamps and coverage only; semantic appropriateness not independently verified"
+}

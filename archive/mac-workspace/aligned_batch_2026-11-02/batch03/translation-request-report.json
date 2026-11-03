@@ -1,0 +1,39 @@
+{
+  "budget_requests": 3,
+  "attempts": 3,
+  "output_token_caps": [
+    1800,
+    3000,
+    4500
+  ],
+  "results": [
+    {
+      "id": "AO99m52vrTM",
+      "status": "failed_not_fabricated",
+      "error_type": "AssertionError",
+      "seconds": 8.155067583080381
+    },
+    {
+      "id": "YvTlg_gW4B4",
+      "status": "translated",
+      "segments": 56,
+      "uncertain_segments": 13,
+      "seconds": 27.296813916414976,
+      "usage": {
+        "prompt_tokens": 1809,
+        "total_tokens": 4421,
+        "completion_tokens": 2612,
+        "prompt_tokens_details": null,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "id": "FoQzGbnn9Cg",
+      "status": "failed_not_fabricated",
+      "error_type": "HTTPError",
+      "seconds": 30.254666458349675
+    }
+  ]
+}

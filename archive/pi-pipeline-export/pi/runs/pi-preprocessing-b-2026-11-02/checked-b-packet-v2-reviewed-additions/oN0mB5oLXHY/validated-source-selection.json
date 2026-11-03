@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "oN0mB5oLXHY",
+      "source_family": "UCmVPDTBuR2S35eg6gOgDKxw",
+      "split": "training_pool",
+      "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "segments": [
+        {
+          "id": "hawkes-stance",
+          "start": 26.5,
+          "end": 35.3,
+          "text": "squats slightly differently, but as a guide, start in standing with your feet at about hip to shoulder width apart. Have your feet in a natural, relaxed forward pointing direction.",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        },
+        {
+          "id": "hawkes-knees-back",
+          "start": 51.6,
+          "end": 59.18,
+          "text": "Your knees should follow the plane of your feet. Your back should stay reasonably straight throughout and you should be sinking your hips down and backwards. You should feel your",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "hawkes-stance",
+        "start": 26.5,
+        "end": 35.3,
+        "support": "start in standing with your feet at about hip to shoulder width apart",
+        "instruction_paraphrase": "Stand with feet hip- to shoulder-width apart, pointing naturally forward.",
+        "phase": "requires_visual_review"
+      },
+      {
+        "segment_id": "hawkes-knees-back",
+        "start": 51.6,
+        "end": 59.18,
+        "support": "Your knees should follow the plane of your feet",
+        "instruction_paraphrase": "Keep your knees tracking over your feet and your back reasonably straight.",
+        "phase": "requires_visual_review"
+      }
+    ]
+  },
+  "local_derivation": {
+    "raw_response_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/oN0mB5oLXHY.response.json",
+    "raw_response_sha256": "670a7ad45bf8b6bb5e903d7f03794eaf21685c319c62eb3a0128a915bc22eecd",
+    "kind": "exact native support validated; multiple clauses combined or visibly geometric clause narrowed; English targets",
+    "new_teacher_requests": false
+  }
+}

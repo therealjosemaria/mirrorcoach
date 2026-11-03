@@ -1,0 +1,48 @@
+{
+  "source_id": "K8ovxSsUON0",
+  "request_cache_key": "ea3a3bdd0270950ba67a1e500134a658fb291b64bb5a552257f435cbd5395393",
+  "raw_response": {
+    "id": "chatcmpl-873840ae7d4d32f6",
+    "object": "chat.completion",
+    "created": 1793639871,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"K8ovxSsUON0\",\n  \"records\": [\n    {\n      \"segment_id\": 11,\n      \"category\": \"knees\",\n      \"original_support\": \"her knees shot forward, they didn't track over her toes.\",\n      \"support_english\": \"her knees shot forward, they didn't track over her toes.\",\n      \"cue_en\": \"Ensure knees track over toes.\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"correction\",\n      \"applicability\": \"air squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 17,\n      \"category\": \"knees\",\n      \"original_support\": \"I'm going to ask her to kind of track her knees out\",\n      \"support_english\": \"I'm going to ask her to kind of track her knees out\",\n      \"cue_en\": \"Track knees outward.\",\n      \"instruction_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"air squat\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 29,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"she's going to take this rib cage and tuck it down in my pelvic bone\",\n      \"support_english\": \"she's going to take this rib cage and tuck it down in my pelvic bone\",\n      \"cue_en\": \"Tuck rib cage down toward pelvic bone.\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"air squat\",\n      \"uncertainty\": \"none\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 15,\n      \"reason\": \"Invisible foot pressure/bracing ('screw those feet in the ground').\"\n    },\n    {\n      \"segment_id\": 19,\n      \"reason\": \"Invisible weight distribution ('weights in the midfoot').\"\n    },\n    {\n      \"segment_id\": 34,\n      \"reason\": \"Bracing/muscle activation ('brace that core').\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 1989,
+      "total_tokens": 2498,
+      "completion_tokens": 509,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 5.655093417037278,
+  "status": "raw_pending_Pi_validation"
+}

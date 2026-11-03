@@ -1,0 +1,48 @@
+{
+  "source_id": "zhGVm7IBPuY",
+  "request_cache_key": "1dfb20753281edd611014b0a32c8cb3723e694dbfdcf26fd87b2d79465487743",
+  "raw_response": {
+    "id": "chatcmpl-95e1a6fd6a6e65fb",
+    "object": "chat.completion",
+    "created": 1793638175,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"zhGVm7IBPuY\",\n  \"records\": [\n    {\n      \"segment_id\": 0,\n      \"category\": \"stance_feet\",\n      \"original_support\": \"place your feet shoulder with a part\",\n      \"support_english\": \"place your feet shoulder width apart\",\n      \"cue_en\": \"Place feet shoulder-width apart\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"unloaded squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 0,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"chest lifted, shoulders back\",\n      \"support_english\": \"chest lifted, shoulders back\",\n      \"cue_en\": \"Lift chest and pull shoulders back\",\n      \"instruction_phase\": \"setup\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"unloaded squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 1,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"pressing your hips backward and down\",\n      \"support_english\": \"pressing your hips backward and down\",\n      \"cue_en\": \"Press hips backward and down\",\n      \"instruction_phase\": \"eccentric\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"unloaded squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 2,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"hips always go down and back\",\n      \"support_english\": \"hips always go down and back\",\n      \"cue_en\": \"Keep hips moving down and back\",\n      \"instruction_phase\": \"eccentric\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"unloaded squat\",\n      \"uncertainty\": \"low\"\n    },\n    {\n      \"segment_id\": 3,\n      \"category\": \"trunk_back\",\n      \"original_support\": \"chest remains tall\",\n      \"support_english\": \"chest remains tall\",\n      \"cue_en\": \"Keep chest tall\",\n      \"instruction_phase\": \"maintenance\",\n      \"speech_act\": \"imperative\",\n      \"applicability\": \"unloaded squat\",\n      \"uncertainty\": \"low\"\n    }\n  ],\n  \"rejections\": []\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 504,
+      "total_tokens": 1067,
+      "completion_tokens": 563,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 6.1497315829619765,
+  "status": "raw_pending_Pi_validation"
+}

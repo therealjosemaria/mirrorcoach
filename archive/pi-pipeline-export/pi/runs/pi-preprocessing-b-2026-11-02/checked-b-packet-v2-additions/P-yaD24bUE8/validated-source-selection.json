@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "packet": {
+      "source_id": "P-yaD24bUE8",
+      "source_family": "UCIvSfdLy4M2v3EUHcw0_xaw",
+      "split": "training_pool",
+      "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "segments": [
+        {
+          "id": "runna-toe-direction",
+          "start": 12.16,
+          "end": 16.8,
+          "text": "part and our toes angled away from us ever so slightly. Steph's going to keep her feet really",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        },
+        {
+          "id": "runna-heels-grounded",
+          "start": 41.52,
+          "end": 46.64,
+          "text": "sure that at the bottom of the squat we keep those heels glued down towards the floor.",
+          "asr_uncertainty": "Source-bound machine transcript or original-language captions; source display/ASR timing uncertainty preserved."
+        }
+      ]
+    }
+  },
+  "output": {
+    "records": [
+      {
+        "segment_id": "runna-toe-direction",
+        "start": 12.16,
+        "end": 16.8,
+        "support": "our toes angled away from us ever so slightly",
+        "instruction_paraphrase": "Angle your toes slightly outward.",
+        "phase": "requires_visual_review"
+      },
+      {
+        "segment_id": "runna-heels-grounded",
+        "start": 41.52,
+        "end": 46.64,
+        "support": "at the bottom of the squat we keep those heels glued down towards the floor",
+        "instruction_paraphrase": "Keep your heels on the floor at the bottom.",
+        "phase": "requires_visual_review"
+      }
+    ]
+  },
+  "local_derivation": {
+    "raw_response_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/batch02-teacher/b-batch02-relay/P-yaD24bUE8.response.json",
+    "raw_response_sha256": "044b3c97fdef9a76429e6d1e2af9381494dd08ac17f3b0ba943a4017cdd8022e",
+    "kind": "exact native support validated; multiple clauses combined or visibly geometric clause narrowed; English targets",
+    "new_teacher_requests": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "source_id": "_cejdPlc4qw",
+  "request_cache_key": "0e478586b11307f2820e68af84b67f748b1373a638323226f9a5a842d591d924",
+  "raw_response": {
+    "id": "chatcmpl-8ed1ab6db674248d",
+    "object": "chat.completion",
+    "created": 1793635953,
+    "model": "Qwen/Qwen3.8-27B-FP8",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"source_id\": \"_cejdPlc4qw\",\n  \"records\": [\n    {\n      \"segment_id\": 3,\n      \"category\": \"stance_feet\",\n      \"support\": \"feet at hip width apart\",\n      \"cue_en\": \"Place feet at hip width apart.\",\n      \"cue_es\": \"Coloca los pies a la anchura de las caderas.\",\n      \"spoken_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 4,\n      \"category\": \"stance_feet\",\n      \"support\": \"feet are facing forward\",\n      \"cue_en\": \"Face feet forward.\",\n      \"cue_es\": \"Apunta los pies hacia adelante.\",\n      \"spoken_phase\": \"setup\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 4,\n      \"category\": \"stance_feet\",\n      \"support\": \"we don't have our feet turned outward like ducks\",\n      \"cue_en\": \"Do not turn feet outward.\",\n      \"cue_es\": \"No gires los pies hacia afuera.\",\n      \"spoken_phase\": \"setup\",\n      \"speech_act\": \"correction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 4,\n      \"category\": \"knees\",\n      \"support\": \"we drive our knees outward\",\n      \"cue_en\": \"Drive knees outward.\",\n      \"cue_es\": \"Empuja las rodillas hacia afuera.\",\n      \"spoken_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 6,\n      \"category\": \"trunk_back\",\n      \"support\": \"nice tight core squeezing the glutes and abdomen\",\n      \"cue_en\": \"Keep core tight, squeezing glutes and abdomen.\",\n      \"cue_es\": \"Mant\u00e9n el core apretado, contrayendo gl\u00fateos y abdomen.\",\n      \"spoken_phase\": \"ascent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 6,\n      \"category\": \"trunk_back\",\n      \"support\": \"Good posture at the top of the movement\",\n      \"cue_en\": \"Maintain good posture at the top.\",\n      \"cue_es\": \"Mant\u00e9n una buena postura en la parte superior.\",\n      \"spoken_phase\": \"top\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 7,\n      \"category\": \"stance_feet\",\n      \"support\": \"feet through the floor\",\n      \"cue_en\": \"Press feet through the floor.\",\n      \"cue_es\": \"Empuja los pies a trav\u00e9s del suelo.\",\n      \"spoken_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 7,\n      \"category\": \"knees\",\n      \"support\": \"knees driving out\",\n      \"cue_en\": \"Drive knees out.\",\n      \"cue_es\": \"Empuja las rodillas hacia afuera.\",\n      \"spoken_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 7,\n      \"category\": \"trunk_back\",\n      \"support\": \"sink those hips down low\",\n      \"cue_en\": \"Sink hips down low.\",\n      \"cue_es\": \"Baja las caderas hacia abajo.\",\n      \"spoken_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    },\n    {\n      \"segment_id\": 8,\n      \"category\": \"trunk_back\",\n      \"support\": \"abs nice and tight\",\n      \"cue_en\": \"Keep abs tight.\",\n      \"cue_es\": \"Mant\u00e9n los abdominales apretados.\",\n      \"spoken_phase\": \"descent\",\n      \"speech_act\": \"instruction\",\n      \"applicability\": \"general\",\n      \"uncertainty\": \"none\"\n    }\n  ],\n  \"rejections\": [\n    {\n      \"segment_id\": 0,\n      \"reason\": \"General description of exercise type, no specific body part instruction.\"\n    },\n    {\n      \"segment_id\": 1,\n      \"reason\": \"General pacing instruction, no specific body part instruction.\"\n    },\n    {\n      \"segment_id\": 2,\n      \"reason\": \"General quality instruction, no specific body part instruction.\"\n    },\n    {\n      \"segment_id\": 5,\n      \"reason\": \"Explanation of purpose ('create that torque in our hips') rather than direct instruction on a primary category body part action.\"\n    },\n    {\n      \"segment_id\": 8,\n      \"reason\": \"Breathing instruction ('exhale as we come up, deep breath in as we go back down') is not a primary category (stance_feet, knees, trunk_back) instruction.\"\n    }\n  ]\n}",
+          "refusal": null,
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "stop",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-0.29.0-85427ff8",
+    "usage": {
+      "prompt_tokens": 707,
+      "total_tokens": 1990,
+      "completion_tokens": 1283,
+      "prompt_tokens_details": null,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "latency_seconds": 13.46407741587609,
+  "status": "raw_unvalidated_until_Pi_checks"
+}

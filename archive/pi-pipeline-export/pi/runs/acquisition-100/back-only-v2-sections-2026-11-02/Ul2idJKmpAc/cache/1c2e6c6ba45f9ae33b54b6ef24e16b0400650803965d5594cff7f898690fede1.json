@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+    "start_us": 20500000,
+    "end_us": 25500000,
+    "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+    "frame_crop": {
+      "x": 0,
+      "y": 0,
+      "width": 854,
+      "height": 400
+    }
+  },
+  "source_id": "Ul2idJKmpAc",
+  "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+  "source_url": "https://www.youtube.com/watch?v=Ul2idJKmpAc",
+  "source_family": "UCANHPTFjTMoL45WjQ2qaokg",
+  "source_start": 20.5,
+  "source_end": 25.5,
+  "section_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/back-only-v2-sections-2026-11-02/Ul2idJKmpAc/cache/1c2e6c6ba45f9ae33b54b6ef24e16b0400650803965d5594cff7f898690fede1.mkv",
+  "section_sha256": "da185b6537ff0280f4d95c80d6d984c1a9255d854354e49acd6f9e9cf50beb04",
+  "bytes": 958705,
+  "duration_seconds": 4.999979591836734,
+  "container_duration_seconds": 5.0,
+  "decoded_audio_end_seconds": 4.999979591836734,
+  "decoded_video_end_seconds": 4.9996670000000005,
+  "container_duration_note": "FLAC final-block metadata can overstate duration; actual decoded sample count and full source video PTS are verified",
+  "decode_ok": true,
+  "audio_ok": true,
+  "video_frames": 120,
+  "source_time_mapping": {
+    "video": "source_normalized_seconds = section_video_pts_seconds + video_offset_seconds",
+    "video_offset_seconds": 20.5,
+    "max_frame_mapping_error_seconds": 0.00033300000000124896,
+    "source_container_start_time_seconds": 0.0,
+    "audio": "source_normalized_seconds = section_audio_pts_seconds + audio_offset_seconds",
+    "audio_offset_seconds": 20.5,
+    "audio_boundary_uncertainty_seconds": 0.001,
+    "audio_encoder": "flac_no_AAC_priming",
+    "container": "matroska",
+    "asr_phase_uncertainty_preserved": true
+  },
+  "encoding_seconds": 1.4564397037029266,
+  "recipe": "h264-crf20-veryfast-flac-mkv-frame-aligned-v1",
+  "frame_crop_from_original": {
+    "x": 0,
+    "y": 0,
+    "width": 854,
+    "height": 400
+  },
+  "cache_hit": false
+}
