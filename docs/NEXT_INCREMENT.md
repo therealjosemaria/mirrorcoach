@@ -1,3 +1,19 @@
+# Current blocker: pose runtime availability before stance evaluation
+
+The authorized implementation is tested,but the one attempt stopped before pose
+initialization:chosen MLX interpreter lacked MediaPipe. Read
+`../benchmarks/training-runs/2026-11-04/stance-reference-run-v1/RESULTS.md`.
+Zero detections;all three cases unmeasured;no coaching gain. No retry/training or
+installation. Frozen task unchanged,native-dimension wording erratum recorded.
+
+Next proposed step is runtime recovery:locate existing matching MediaPipe0.10.21,
+verify interpreter/version/assets,or propose exact restoration if unavailable.
+No new data,model change,threshold tuning or training. Existing package/version
+lookup must precede another model attempt;dependencies require authorization.
+No automatic new attempt or budget extension follows this stop.
+
+## Frozen task and earlier guidance (preserved)
+
 # Frozen proposal: one reference-relative squat setup instruction
 
 Read `../benchmarks/training-runs/2026-11-03/stance-reference-task-v1/JUSTIFICATION.md`

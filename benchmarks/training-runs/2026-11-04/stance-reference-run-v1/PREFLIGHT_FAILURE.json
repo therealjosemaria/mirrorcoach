@@ -1,0 +1,19 @@
+{
+  "stage": "Python import before constructor",
+  "interpreter": "/tmp/mirrorpt-vision-venv/bin/python",
+  "error": "ModuleNotFoundError: No module named mediapipe",
+  "cause": "Agent selected the existing MLX environment without first checking pose-package availability.",
+  "constructor_attempts": 0,
+  "image_process_calls": 0,
+  "retry": false,
+  "metadata_only_followup": {
+    "mirrorpt_vision_venv": "MediaPipe absent by failed import",
+    "mirrorpt_research_venv": "find_spec returned None",
+    "bounded_file_search_roots": [
+      "/Users/josemosciaro/meta_pt",
+      "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3",
+      "/private/tmp"
+    ],
+    "bounded_file_search_result": "No mediapipe/__init__.py found;not proof it is absent from every location on Mac."
+  }
+}

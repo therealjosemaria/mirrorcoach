@@ -5,6 +5,16 @@
 **Current task:** bounded development resumed by Jose after the archive;
 latest repaired-task run stopped at47updates and was rejected. Incumbent remains step152.
 
+## Latest continuation on 4 November
+
+**Stance implementation tested; runtime preflight stopped before inference.**
+Read `../benchmarks/training-runs/2026-11-04/stance-reference-run-v1/RESULTS.md`.
+Agent selected MLX Python without MediaPipe;import failed before constructor or
+process call. Zero detections;all3cases unmeasured.415tests+four subtests pass,
+two optional skips,existing warning. No runtime retry,training,install or acquisition.
+Frozen criteria/source hashes unchanged;native-size wording clarified in run plan.
+Next proposed work is matching pose-runtime discovery/recovery;no automatic rerun.
+
 ## Latest continuation on 3 November
 
 **Sourced stance-reference task frozen; no implementation or model execution.**

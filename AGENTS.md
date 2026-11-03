@@ -1,18 +1,17 @@
 # Mirror PT: current agent instructions
 
-Current source-verification planning cycle:stance-reference-task-v1 under
-benchmarks/training-runs/2026-11-03. Read JUSTIFICATION.md,TASK.json and FREEZE.json.
-Selected relationship is visible stance width relative to a chosen positive
-reference:Royal Navy13.20s narrower setup versus14.76s wider reference,and an
-existing feet-not-visible control. Official Royal Navy written setup guidance
-corroborates the instruction;individual presenter credentials/direct live video
-page attribution are not verified. Exact Pi video/ASR and frame hashes checked.
-Task and3-case pass criteria frozen;no implementation,inference or training.
-Await user authorization before execution. Do not substitute a generic reminder,
-descending/standing classifier,exact anatomical width or universal form verdict.
-Original failed knee panel and all historical scores stay unchanged. Previous
-posture-recalibration-v1 review remains required context;412tests is historical,
-not a new result from this document-only cycle.
+Latest authorized stance implementation/attempt:see
+benchmarks/training-runs/2026-11-04/stance-reference-run-v1/RESULTS.md.
+Frozen3-case stance task and source images remain unchanged. Implemented projected
+ankle/shoulder stance proxy plus cue policy;415tests+four subtests pass,not coaching
+accuracy. Runtime import failed before constructor/detection because the agent
+selected MLX Python without MediaPipe. Zero images processed;S1/S2/S3unmeasured.
+No runtime retry,training,package install or new acquisition. Existing matching
+pose environment not found in bounded project/tmp search;global absence unproven.
+Next proposal is runtime recovery only,not a new model/data/threshold experiment.
+Locate and verify interpreter/package/assets BEFORE another bounded attempt.
+Do not automatically install dependencies or restart. See original stance task
+under2026-11-03and its source-verification limits;no universal stance/safety claim.
 
 This file and `docs/TRAINING_HANDOFF.md` supersede historical next-action notes.
 Read the handoff, `docs/TRAINING_PROTOCOL.md`, and the latest committed cycle
@@ -206,7 +205,7 @@ commit afterward. Git history and compact reproducibility records are durable
 project memory. Never claim an unverified push succeeded.
 
 Run `.venv/bin/python -m pytest -q` after meaningful Python changes. Integration
-tests require loopback permission. Latest development suite:412tests plus four
+tests require loopback permission. Latest development suite:415tests plus four
 subtests and two optional Pillow tests skipped there but passed in the existing
 image environment (archival348), with one pre-existing configuration warning. These are engineering
 tests, not a neural quality benchmark. Do not install new dependencies, incur
