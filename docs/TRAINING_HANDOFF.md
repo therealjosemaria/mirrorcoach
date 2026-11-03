@@ -7,6 +7,21 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 3 November
 
+**Retention analysis and next settings proposal, without model execution.** Read
+`../benchmarks/training-runs/2026-11-03/retention-isolation-proposal-v1/ANALYSIS.md`
+and PROPOSED_SETTINGS.md. Saved evidence localizes the observed flip to checks
+24–47, not an exact causal update. Shared16LoRA tensors remained mutable for both
+tasks despite replay.25positive/22null targets and the largest norm on replay do
+not support a simple null-majority/new-cue-dominance diagnosis. Full-answer scoring
+with zero direct unknown loss is a separate design risk, not proven causality.
+Proposal: immutable152activity state and separate posture copy on one frozen base;
+9posture rows,5families,fresh bias-corrected Adam2e-5/full-completion loss,4passes/36updates,
+posture then activity checks0/6/12/24/36. Stop at24if0/7complete positive cues;
+preserve existing7/7positive,2/2null and exposed diagnostic quality requirements.
+Both raw outputs must remain visible; do not copy activity labels into a wrong
+posture prediction. No broader activity, routing, latency or coaching validation
+is claimed. This is a proposal for user review, not another authorized run.
+
 **Approved repaired-task execution completed and rejected at preservation stop.**
 Read `../benchmarks/training-runs/2026-11-03/repaired-task-run-v1/RESULTS.md` first.
 The consuming runner passed actual pixel/grid/time/mask preflight for47training

@@ -1,0 +1,37 @@
+{
+  "scope": "Scalar constant unit-gradient arithmetic, not model training or measured neural update magnitude",
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "epsilon": 1e-08,
+  "checks": [
+    {
+      "step": 1,
+      "uncorrected_step_over_declared_lr": 3.1622766601686934,
+      "bias_corrected_step_over_declared_lr": 0.9999999900000002
+    },
+    {
+      "step": 6,
+      "uncorrected_step_over_declared_lr": 6.056635329527705,
+      "bias_corrected_step_over_declared_lr": 0.9999999900000002
+    },
+    {
+      "step": 12,
+      "uncorrected_step_over_declared_lr": 6.568519651197915,
+      "bias_corrected_step_over_declared_lr": 0.9999999900000002
+    },
+    {
+      "step": 24,
+      "uncorrected_step_over_declared_lr": 5.974281086203845,
+      "bias_corrected_step_over_declared_lr": 0.9999999900000002
+    },
+    {
+      "step": 36,
+      "uncorrected_step_over_declared_lr": 5.196885211610175,
+      "bias_corrected_step_over_declared_lr": 0.9999999900000002
+    }
+  ],
+  "model_calls": 0,
+  "optimizer_updates": 0
+}

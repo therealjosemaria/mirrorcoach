@@ -17,6 +17,14 @@ Read benchmarks/training-runs/2026-11-03/repaired-task-run-v1/RESULTS.md first,
 then the unchanged repaired-task-v1/CONTRACT.md,EVALUATION_LOCK.json and settings.
 No automatic extension or restart. Preserve exposed roles and historical scores.
 
+Latest planning: retention-isolation-proposal-v1 analyzes saved traces and proposes
+an immutable152activity route plus an independent posture adapter. Read its
+ANALYSIS.md and PROPOSED_SETTINGS.md before further work. Proposed9posture rows,
+fresh Adam with bias correction/full-completion loss,36update ceiling,checks0/6/12/24/36; no new model
+calls, implementation or training occurred in that planning cycle. Await the
+user's settings review; never reinterpret the prior94update approval as approval
+of this different architecture/objective. Historical criteria and199rejection stay.
+
 ## Product and learning contract
 
 Build an offline-tested personal trainer for standard bodyweight squats, eventually

@@ -1,0 +1,113 @@
+{
+  "scope": "Analysis of saved evidence only; zero new model/processor/teacher calls or updates",
+  "inputs": {
+    "benchmarks/training-runs/2026-11-03/repaired-task-run-v1/evidence/training-steps.json": "670167b76184395ddcb46a672e50d8d5e01f060b09a01394cf75a40a54bb7f7f",
+    "benchmarks/training-runs/2026-11-03/repaired-task-run-v1/evidence/baseline-retention.json": "2b8b33653defc4f3bbf3bffff650f44ec611bbae7d5ce3b92d9e968be8192b9b",
+    "benchmarks/training-runs/2026-11-03/repaired-task-run-v1/evidence/retention-after-12.json": "ab80dcb8a75863fbe0d9a9d2217a9eddc07e205c7e4812dbceb61c63cd74214e",
+    "benchmarks/training-runs/2026-11-03/repaired-task-run-v1/evidence/retention-after-24.json": "8ef3e86048c8b4dc83829947412ee4f3b4adbb716873c250830b44eb4cff19a4",
+    "benchmarks/training-runs/2026-11-03/repaired-task-run-v1/evidence/retention-after-47.json": "43b104e4f6f807f4f10c5c2c0cf9210f3616ada2fccaedc931db58eff3a6f653",
+    "benchmarks/training-runs/2026-11-03/repaired-task-run-v1/evidence/baseline-fit.json": "8501eacd03660e40870ec89746619581d71541cde4d028aa38ab90d26f8cff76",
+    "benchmarks/training-runs/2026-11-03/repaired-task-run-v1/evidence/processor-mask-receipts.compact.json": "ec2ca1a2dbcc527b5e97989544bacfd96dd6dd157f0613e5adcd9f13a68a070a",
+    "benchmarks/training-runs/2026-11-03/repaired-task-v1/frozen/packet.json": "4395515f42b974414a0024f4608d36f25773ec52af5e7d89060ac0316006f47f",
+    "benchmarks/training-runs/2026-11-03/repaired-task-v1/frozen/posture-rubric.json": "04b09ac00683bb33acfdc80e2a9351f1b05cb28d454d1a552031245df7828b68"
+  },
+  "retention": [
+    {
+      "update": 0,
+      "correct": 6,
+      "standing_silent": 2
+    },
+    {
+      "update": 12,
+      "correct": 6,
+      "standing_silent": 2
+    },
+    {
+      "update": 24,
+      "correct": 6,
+      "standing_silent": 2
+    },
+    {
+      "update": 47,
+      "correct": 5,
+      "standing_silent": 2
+    }
+  ],
+  "regression_observed_interval": {
+    "after_update": 24,
+    "by_update": 47,
+    "exact_update": null,
+    "limits": "Only endpoint observations; no saved intermediate checkpoints or per-case logit margins."
+  },
+  "failed_case": "zawXRtyOTuA-2-6",
+  "activity_transition": [
+    "squat",
+    "insufficient_view"
+  ],
+  "cue_transition": [
+    "Lower the hips into the squat.",
+    null
+  ],
+  "activity_targets": {
+    "low_position": 2,
+    "standing": 13,
+    "squat": 21,
+    "insufficient_view": 3,
+    "transition": 6,
+    "hold": 2
+  },
+  "cue_targets": {
+    "positive": 25,
+    "null": 22
+  },
+  "groups": {
+    "new_posture": {
+      "updates": 9,
+      "mean_observed_loss": 1.964750260942512,
+      "gradient_l2_min": 1.2390419244766235,
+      "gradient_l2_max": 15.605875015258789
+    },
+    "replay": {
+      "updates": 38,
+      "mean_observed_loss": 0.5944980391742367,
+      "gradient_l2_min": 0.9037672281265259,
+      "gradient_l2_max": 33.25257873535156
+    }
+  },
+  "large_gradient_updates_after24": [
+    {
+      "update": 30,
+      "id": "aznbQpkS2Wc-1-5",
+      "gradient_l2": 29.120256423950195
+    },
+    {
+      "update": 34,
+      "id": "AjS8ibRzTiU-0-4",
+      "gradient_l2": 25.560579299926758
+    },
+    {
+      "update": 44,
+      "id": "YvTlg_gW4B4-140-144",
+      "gradient_l2": 33.25257873535156
+    },
+    {
+      "update": 46,
+      "id": "FoQzGbnn9Cg-118-122",
+      "gradient_l2": 20.192432403564453
+    }
+  ],
+  "objective": {
+    "activity_weight": 0.5,
+    "cue_weight": 0.5,
+    "unknown_direct_weight": 0,
+    "syntax_direct_weight": 0
+  },
+  "supported_mechanism": "Both tasks changed the same16late-language q/v LoRA tensors; replay imposed no exact frozen-function constraint.",
+  "causal_limits": [
+    "Per-row aggregate norms/loss do not measure gradient conflict or identify the culprit update.",
+    "No evidence that null targets were a majority:25positive/22null.",
+    "Largest gradient was on replay, not new posture.",
+    "No terminal posture outputs were collected; learning versus forgetting tradeoff is unmeasured.",
+    "Unknown evaluation versus zero direct supervision is a mismatch risk, not proof of the activity regression cause."
+  ]
+}

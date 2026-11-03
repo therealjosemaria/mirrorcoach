@@ -1,0 +1,244 @@
+{
+  "status": "proposal_only_wait_for_user_review_before_model_calls_or_training",
+  "hypothesis": "Preserve original activity function by parameter/path isolation; learn specific posture feedback in a separate adapter without mutating that function. Not a claim of unified single-adapter retention or established new-view accuracy.",
+  "identity": "isolated-posture-v1-proposed-from-152",
+  "model": {
+    "base": {
+      "repo": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+      "revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+      "model_sha256": "4750d95a2162829e127a94e83ac350d498d02070aab216c4687da48804a06ffb",
+      "frozen": true
+    },
+    "activity_adapter_step": 152,
+    "activity_adapter_sha256": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+    "activity_optimizer_updates": 0,
+    "activity_base_and_adapter_immutable": true,
+    "posture_initialization": "Independent exact copy of152adapter weights, not rejected199 and not fresh/random model weights",
+    "posture_initial_sha256": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+    "posture_optimizer": "fresh Adam step0; no inherited152moments",
+    "posture_final_optimizer_step_max": 36,
+    "step_naming": "parent152,posture_updates0..36; do not call fresh-Adam terminal a resumed step188"
+  },
+  "data": {
+    "previous_rows": 47,
+    "proposed_fit_rows": 9,
+    "positive_rows": 7,
+    "null_rows": 2,
+    "source_recordings": 5,
+    "canonical_families": 5,
+    "new_fit_ids": [
+      "back-only-emily-bottom-hold-trunk:repaired-v1",
+      "runna-toe-direction:repaired-v1",
+      "runna-heels-grounded:repaired-v1",
+      "ucla-chest-maintenance:repaired-v1",
+      "washington-stance-chest:repaired-v1",
+      "washington-knee-direction:repaired-v1",
+      "hawkes-knees-back:repaired-v1",
+      "emily-standing-outro:repaired-v1",
+      "washington-no-actor-intro:repaired-v1"
+    ],
+    "source_packet": "benchmarks/training-runs/2026-11-03/repaired-task-v1/frozen/packet.json",
+    "source_packet_sha256": "4395515f42b974414a0024f4608d36f25773ec52af5e7d89060ac0316006f47f",
+    "rubric_path": "benchmarks/training-runs/2026-11-03/repaired-task-v1/frozen/posture-rubric.json",
+    "rubric_sha256": "04b09ac00683bb33acfdc80e2a9351f1b05cb28d454d1a552031245df7828b68",
+    "source_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "replay_optimizer_rows_previous": 38,
+    "replay_optimizer_rows_proposed": 0,
+    "old_replay_role": "historical training_pool,not fresh validation; unchanged assets/labels",
+    "protected_activity_cases": 8,
+    "preserve_same_correct_cases": [
+      "zawXRtyOTuA-2-6",
+      "zawXRtyOTuA-12-16",
+      "MtCmspiA6Pc-2-6",
+      "xsjkOnpLuFg-3-7",
+      "xsjkOnpLuFg-20-24",
+      "xsjkOnpLuFg-28-32"
+    ],
+    "standing_silence_ids": [
+      "xsjkOnpLuFg-3-7",
+      "xsjkOnpLuFg-20-24"
+    ],
+    "exposed_coaching_diagnostic_rows": 8,
+    "exposed_coaching_families": 3,
+    "official_validation_used": 0,
+    "sealed_final_used": 0,
+    "pressure_tasks": 0,
+    "tempo_training_rows": 0
+  },
+  "batch": {
+    "previous": 1,
+    "proposed": 1,
+    "accumulation": 1,
+    "effective_batch": 1
+  },
+  "exposure": {
+    "previous_ceiling": 94,
+    "previous_actual": 47,
+    "previous_max_passes": 2,
+    "proposed_max_updates": 36,
+    "proposed_max_passes": 4,
+    "each_row_exposures": 4,
+    "seeds": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "sampling": "Without replacement within each pass; no row amplification",
+    "order_path": "benchmarks/training-runs/2026-11-03/retention-isolation-proposal-v1/proposed-order.json",
+    "order_sha256": "0fc2bddd907b351695393ce92531dcf773eb8e293d488c13a7a866803753538f",
+    "budget_status": "Bounded feasibility heuristic, not optimal LR/epoch estimate; more direct posture exposures, fewer total updates."
+  },
+  "optimizer": {
+    "name": "Adam",
+    "previous_lr": 2e-05,
+    "proposed_lr": 2e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "bias_correction": true,
+    "weight_decay": 0,
+    "warmup": 0,
+    "schedule": null,
+    "previous_state": "resumed152moments",
+    "proposed_state": "fresh step0 for separate posture objective",
+    "reason": "Fresh posture moments for the new full-response objective; enable bias correction so fresh-state startup does not inherit uncorrected Adam scaling. This is a proposed engineering choice, not a proven cause/cure.",
+    "previous_bias_correction": false
+  },
+  "clipping": {
+    "previous": null,
+    "proposed": null,
+    "log_gradient_norms": true,
+    "memory_limit_gib": 6,
+    "cache_limit_mib": 256,
+    "minimum_measured_free_percent": 20,
+    "no_concurrent_mlx_jobs": true
+  },
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "actual_scale": 2,
+    "dropout": 0,
+    "layers": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "trainable_posture_tensors": 16,
+    "frozen_activity_tensors": 16,
+    "base_vision_frozen": true,
+    "quantization_bits": 4
+  },
+  "objective": {
+    "previous": "0.5mean CE(activity value)+0.5mean CE(cue value); unknown/syntax0",
+    "proposed": "Mean cross entropy over all assistant completion tokens, including activity,cue,correction,unknown,JSON syntax and assistant end; prompt/visual placeholders0",
+    "reason": "Supervise the entire existing scored response. Full completion loss is not a novel or proven cure; earlier uniform-loss attempts also failed.",
+    "posture_output_schema": "Same frozen four-field JSON; activity is this branch observed state, never overwritten using frozen activity output",
+    "primary_quality_metric": "Complete source-supported specific posture response, not loss or schema alone"
+  },
+  "inputs": {
+    "new_full_body_sequence_count": 1,
+    "distinct_instants": [
+      4,
+      6,
+      8
+    ],
+    "canvas": [
+      384,
+      192
+    ],
+    "verified_grids": [
+      [
+        2,
+        12,
+        24
+      ],
+      [
+        3,
+        12,
+        24
+      ],
+      [
+        4,
+        12,
+        24
+      ]
+    ],
+    "merged_visual_tokens": [
+      144,
+      216,
+      288
+    ],
+    "activity_monitoring": "Original eight cached inputs and exact legacy prompt/tokenization, unchanged",
+    "use_checked_receipts": "Reverify identity and runtime; reuse previously checked packet/frame recipes; new full-completion mask needs one actual preflight."
+  },
+  "architecture": {
+    "shared_base_copies": 1,
+    "adapter_states": 2,
+    "execution": "Sequential explicit adapter switching; no merged-weight arithmetic, no concurrent double-base loading",
+    "routing": "Activity request always frozen152; posture request separate trainable copy. No oracle phase/source/transcript to route. Runtime cache discarded between adapter identities.",
+    "ownership": "Activity owner frozen; posture branch raw activity/cue/unknown still independently scored. Record disagreements, do not replace a wrong posture state with152output.",
+    "limits": "This protects the old routed function with unchanged inputs/prompt/weights, not old activity accuracy on new views or universal coaching. A joined deployment gate remains separate."
+  },
+  "evaluation": {
+    "posture_and_activity_checks": [
+      0,
+      6,
+      12,
+      24,
+      36
+    ],
+    "first_posture_check_updates": 6,
+    "previous_first_posture_check_updates": 47,
+    "fit_rows_per_check": 9,
+    "activity_rows_per_check": 8,
+    "posture_quality_evaluated_first": true,
+    "stop_after_both_checks_at_point": true,
+    "rationale": "At each check record posture first, then verify restored activity path; no next optimizer update after failed preservation. This prevents a failed retention gate from leaving posture unmeasured again.",
+    "activity_checks": "Same6/6correct and2/2standing silence; exact original activity baseline responses after switching, immutable adapter/base hashes, no mixing from posture output",
+    "posture_fit_required": "7/7positive complete and2/2null complete under unchanged rubric; invalid/unverified additions fail",
+    "learning_floor": "At24updates,if0/7positive complete,stop instead of spending final12updates",
+    "diagnostic_after_terminal_fit_only": "At least5/6positive complete,2/2null complete,8/8activity,zero unsupported/unverified additions, valid English/schema; exposed only",
+    "raw_semantic_audit": true,
+    "checkpoints_for_selection": "Terminal36only;ifearlystopped,rejected diagnostic artifact; no picking best from6/12/24",
+    "generation_temperature": 0,
+    "max_new_tokens": 110,
+    "max_generations": 93,
+    "model_calls_now": 0
+  },
+  "preflight": [
+    "Verify original frozen data/rubric/code identities and source roles; never alter old199score.",
+    "Implement/test independent adapter state storage and explicit routing; parameters, optimizers and KV cache cannot leak across identities.",
+    "Prove round-trip activity adapter restoration and unchanged base; use exact old inputs/prompts; fail before training on any mismatch.",
+    "Only posture tensors enter gradient/optimizer; frozen152files and saved state fingerprints unchanged at every check.",
+    "Verify entire assistant completion mask and actual frames/timing/grids without source-label leakage.",
+    "Measure peak memory and switching overhead; one base is a design target, not proven MLX/Pi throughput."
+  ],
+  "stop": {
+    "retention_failure": "Any fixed activity mismatch, frozen hash change or routing/cache leak stops before the next update; posture measurement at that same check is already recorded.",
+    "nonfinite_zero_gradient_or_resource_stall": "stop",
+    "no_posture_progress_at24": "reject at24; no additional exposure",
+    "terminal_failure": "reject at36; no extra epochs or rubric relaxation",
+    "incumbent_remains": "step152",
+    "live_release": false
+  },
+  "methodological_scope": "Isolation+task-focused data+full-response loss+fresh optimizer is a package feasibility test, not single-factor causal attribution. Preservation through frozen routing is not learned forgetting resistance; posture still must improve.",
+  "costs": {
+    "paid_compute": 0,
+    "new_teacher_calls": 0,
+    "new_source_downloads": 0,
+    "new_asr": 0,
+    "new_dependencies": 0,
+    "new_model_weights": 0,
+    "new_checkpoint_directories_now": 0,
+    "actual_model_calls_now": 0,
+    "actual_updates_now": 0
+  }
+}

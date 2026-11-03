@@ -12,6 +12,11 @@ Read CONTRACT.md, EVALUATION_LOCK.json and PROPOSED_SETTINGS.md. Jose subsequent
 approved execution; the implemented runner passed preflight then stopped at47updates
 on a6/6to5/6preservation regression. Read repaired-task-run-v1/RESULTS.md. The
 frozen criteria remain unchanged; candidate199is rejected and no extension follows.
+A later saved-evidence analysis proposes parameter/path isolation in
+retention-isolation-proposal-v1/ANALYSIS.md and PROPOSED_SETTINGS.md. That proposal
+has not run and needs the user's settings review before new model execution.
+It must not overwrite the original rubric, score199again to rescue it, or claim
+frozen routing alone establishes useful posture or new-view recognition accuracy.
 The original protocol is preserved in `history/` for historical interpretation.
 
 ## 1. Start from the actual state

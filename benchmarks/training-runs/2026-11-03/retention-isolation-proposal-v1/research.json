@@ -1,0 +1,24 @@
+{
+  "search_tool": "Exa Search",
+  "queries": 3,
+  "requested_results_screened": 15,
+  "unique_primary_studies_selected": 3,
+  "source_quality": "Original author papers; mirrors/blogs excluded from evidence",
+  "studies": [
+    {
+      "title": "Progressive Neural Networks",
+      "url": "https://arxiv.org/abs/1606.04671",
+      "use": "Parameter-isolation principle: preserve old paths while adding trainable capacity. We do not implement full progressive columns or claim its RL results transfer to coaching."
+    },
+    {
+      "title": "Learning without Forgetting",
+      "url": "https://arxiv.org/abs/1606.09282",
+      "use": "Alternative shared-model distillation constraint. Empirical retention, not a per-case guarantee; would add a teacher objective and tuning burden."
+    },
+    {
+      "title": "S-LoRA: Serving Thousands of Concurrent LoRA Adapters",
+      "url": "https://arxiv.org/abs/2311.03285",
+      "use": "Shared-base/multiple-adapter serving principle. Its CUDA serving results do not establish MLX hot-swap correctness, Pi speed or two-task live latency."
+    }
+  ]
+}
