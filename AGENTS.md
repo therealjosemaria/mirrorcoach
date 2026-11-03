@@ -1,5 +1,14 @@
 # Mirror PT: current agent instructions
 
+Current user-authorized milestone: build the ten-case posture decision panel and
+freeze criteria before testing;no training. Read posture-decision-panel-v1 under
+benchmarks/training-runs/2026-11-03 and the coaching-milestone-first section of
+docs/TRAINING_PROTOCOL.md. One knee-direction decision;ten review cases from
+existing footage. Structural panel is complete but0/6needed-correction opportunities
+are supported. Do not manufacture labels from trainer narration or score unknowns
+as silence successes. Model testing blocked by admission;no automatic training or
+pelvis-height/timing detour. Existing positive-learning principles remain intact.
+
 This file and `docs/TRAINING_HANDOFF.md` supersede historical next-action notes.
 Read the handoff, `docs/TRAINING_PROTOCOL.md`, and the latest committed cycle
 results before changing the project. Jose resumed bounded development after the
@@ -192,7 +201,7 @@ commit afterward. Git history and compact reproducibility records are durable
 project memory. Never claim an unverified push succeeded.
 
 Run `.venv/bin/python -m pytest -q` after meaningful Python changes. Integration
-tests require loopback permission. Latest development suite:406tests plus four
+tests require loopback permission. Latest development suite:410tests plus four
 subtests and two optional Pillow tests skipped there but passed in the existing
 image environment (archival348), with one pre-existing configuration warning. These are engineering
 tests, not a neural quality benchmark. Do not install new dependencies, incur

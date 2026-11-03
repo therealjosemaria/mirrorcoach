@@ -1,4 +1,28 @@
-# Next increment: one visible knee-bend observation
+# Current milestone: one grounded squat-posture coaching decision
+
+The user approved building a ten-case panel and updating the anti-drift protocol,
+without training. The current target is one knee-direction correction, not another
+pose/tempo proxy. See
+`../benchmarks/training-runs/2026-11-03/posture-decision-panel-v1/`.
+
+Ten existing-footage review cases are selected;criteria,prompt,source ranges and
+case roles frozen before candidate testing. Structural allocation6/2/1/1 is intact,
+but0/6needed-correction opportunities are admitted. Four demonstrations support
+teaching,not observed defects;two trainer-lesson windows clip the feet. The accepted
+CDC/Marine variations,standing and insufficient-view controls remain distinct.
+Unknown candidates are not negative labels or scored successes. No model tested,
+trained or automatically authorized through a failed admission gate.
+
+Next useful work must resolve supported applicability examples for this same
+decision or explicitly reassess the selected decision. No new acquisition,manual
+timestamps,training,alternate model or pelvis/timing diagnostic automatically
+follows. High-level review of the named clips may help; no external judge is a
+blanket prerequisite for positive-reference learning.
+
+Historical observation/timing proposals below are retained for interpretation;
+they do not override this milestone or authorize execution.
+
+## Historical next-action notes
 
 Latest authorized Marine static2Dextraction completed45/45poses,but tempo reference
 not accepted. Dense low-squat review found projected hip–knee span6–8pixels and

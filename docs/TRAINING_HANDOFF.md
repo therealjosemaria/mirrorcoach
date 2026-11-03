@@ -7,6 +7,18 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 3 November
 
+**Posture decision panel frozen; evidence admission blocks model testing.**
+User approved ten existing-footage cases,one useful posture decision and protocol
+anti-drift update,no training. Knee direction chosen from existing trainer sources.
+Six opportunity candidates remain unresolved:four positive demonstrations do not
+establish a needed correction;two BOST lesson windows clip the feet. Two accepted
+variations,one standing and one insufficient-view case complete ten cases across
+nine recordings. Criteria,prompt,ranges/roles hash-frozen before candidate testing.
+See `../benchmarks/training-runs/2026-11-03/posture-decision-panel-v1/`.
+No model run or coaching score. Protocol now subordinates diagnostics to a real
+coaching milestone,requires reuse review and stops rolling prerequisite chains.
+No pelvis/timing detour or training is automatically authorized by this panel.
+
 **Marine static2Dcompleted; projected-knee tempo reference not accepted.**
 Read `../benchmarks/training-runs/2026-11-03/marine-static2d-reference-v1/RESULTS.md`.
 Same Athletic staticFull/settings,45nativefirst-rep frames,45poses,min visibility

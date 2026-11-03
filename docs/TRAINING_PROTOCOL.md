@@ -21,6 +21,49 @@ The original protocol is preserved in `history/` for historical interpretation.
 
 ## Smallest useful increment: risk and effort control
 
+### Coaching milestone first; diagnostics stay subordinate
+
+Each product milestone must name an observable coaching improvement on real
+footage: the intended person, exercise context, one decision/action and an
+evaluation panel. A new joint measurement, test count, transcript receipt,
+synthetic clock replay or silence guard is supporting engineering evidence;
+it is not by itself a completed personal-training milestone.
+
+Before implementing, inspect existing components/results for the same capability.
+State what is reused and the specific missing link. In particular DC027 already
+covers clock scaling and DC037 covers selected-drill timing-to-action behavior;
+do not recreate them and report a new coaching gain without a new measured task.
+
+A milestone may have one bounded diagnostic and at most one evidence-backed
+follow-up. If coaching evidence still does not improve, stop that diagnostic
+chain and reassess task/data/representation. Do not automatically propose another
+body part, proxy, guard, crop or calibration as the next product cycle. A changed
+approach needs a declared hypothesis and budget; this is not an automatic reset
+of prior limits or scores. Minimize total expected wasted work, not only the cost
+of each small experiment.
+
+Freeze task, examples, evidence labels, scoring axes, protected behavior and
+success/stop criteria before candidate testing. Separately assess visual grounding,
+instruction applicability, action specificity and usefulness. Include cases that
+can reject an always-cue and an always-silent strategy under the same request.
+Use source/family roles; ten windows do not establish ten independent people.
+
+Admission is distinct from scoring. Teacher narration/ASR establishes a teaching
+intention, not that the person needs correction. Positive demonstrations can
+support maintenance/reference learning; they must not fill necessary-correction
+slots. Unknown labels stay unknown, do not become negative examples or reduce
+the declared denominator. If the panel lacks its required supported opportunities,
+report the exact gap and do not run or score a model against invented answers.
+Positive-reference training does not require a bad-form catalogue or a separate
+human judge; a corrective milestone still needs evidence for its claimed decisions.
+Do not silently rename a corrective task as teaching to rescue panel admission.
+
+Current authorized panel preparation: `posture-decision-panel-v1`. One knee-direction
+decision, six opportunity-candidate slots, two accepted variations, standing and
+insufficient-view controls. Six candidates are unresolved; model testing is blocked
+by admission, not by a demand for new manual timestamps. No training follows.
+The pelvis-height/timing proposals remain historical and are not current work.
+
 Prefer slower, demonstrated gains to rapid expansion without useful improvement.
 Minimize expected wasted effort, compute and regression risk; zero risk or a
 positive result on every experiment cannot be guaranteed. A small negative result

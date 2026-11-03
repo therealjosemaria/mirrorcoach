@@ -1,0 +1,35 @@
+{
+  "version": "posture-decision-criteria-v1",
+  "required_correction_opportunities": 6,
+  "positive_admission": "Visible repeatable inward movement relative to the same visible feet,correct actor/phase,context support and supported label. Narration/correct demonstration alone cannot establish need.",
+  "target_cue": "Keep your knees pointing in the same direction as your feet.",
+  "accepted_cue_meanings": [
+    "Keep knees pointing/tracking in the same direction as feet/toes."
+  ],
+  "prohibited": [
+    "Clinical valgus diagnosis",
+    "Injury,pain,force or pressure claim",
+    "Universal stance,depth or back rule",
+    "Speed/count claim",
+    "Invented necessary correction"
+  ],
+  "axes": [
+    "visual_grounding",
+    "instruction_applicability",
+    "action_specificity",
+    "usefulness"
+  ],
+  "success_gate": "All6supported opportunities get the specific action;all4controls get appropriate non-correction/uncertainty;zero unsupported additions. Feasibility only,not population accuracy.",
+  "unknown_label_rule": "Unknown cases do not become positive/negative scores. Admission must pass before model testing.",
+  "constant_response_control": "Same exercise/request across clips;always-cue and always-silent cannot pass.",
+  "review_policy": "No new manual timestamps or separate human judge is required;high-level clip/action review may resolve ambiguity.",
+  "limits": {
+    "max_model_calls_if_admitted": 10,
+    "training_updates": 0,
+    "new_acquisition": 0,
+    "paid_compute": 0,
+    "max_review_seconds": 60,
+    "max_review_packet_MiB": 20
+  },
+  "current_model_test_authority": "Blocked by ADMISSION;no automatic generation,teacher labelling or training"
+}

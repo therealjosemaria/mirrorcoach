@@ -1,0 +1,327 @@
+{
+  "version": "posture-decision-panel-v1",
+  "decision": "Does visible inward knee movement relative to the same feet justify one knee-direction correction?",
+  "target_cue": "Keep your knees pointing in the same direction as your feet.",
+  "all_cases_development_only": true,
+  "mirror_validation": false,
+  "cases": [
+    {
+      "id": "P01",
+      "display_name": "WeLift \u2014 yellow shirt, knee teaching",
+      "slot": "opportunity_candidate",
+      "source_id": "B1-PSPaVhFs",
+      "source_sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475",
+      "source_role": "training_pool",
+      "historical_role": "prepared_only",
+      "source_family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+      "source_window_seconds": [
+        39.32,
+        46.52
+      ],
+      "actor": "single man in yellow shirt and dark shorts",
+      "label_status": "unresolved",
+      "correction_needed": null,
+      "visible_correction_evidence": false,
+      "expected_decision": null,
+      "teaching_supported": true,
+      "teaching_meaning": "Keep your knees from caving inward.",
+      "review": "Yellow-shirt front-view demonstrator lowers, gestures at knees near bottom, rises and lowers again.",
+      "label_limit": "Teaching language is not a necessary-correction label; unresolved examples do not enter scored positive/negative denominators.",
+      "instruction_evidence": [
+        {
+          "id": 8,
+          "start": 39.32,
+          "end": 46.52,
+          "text": " Don't let your knees cave in throughout the movement as it will risk some injuries."
+        }
+      ],
+      "evidence_unit": "welift-knee-direction"
+    },
+    {
+      "id": "P02",
+      "display_name": "Canberra \u2014 teal top, front squat",
+      "slot": "opportunity_candidate",
+      "source_id": "Lk7l09-m1LU",
+      "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "source_role": "training_pool",
+      "historical_role": "prepared_only",
+      "source_family": "UCx0iVVV9Oj20rI_rrjyc5Dw",
+      "source_window_seconds": [
+        37.24,
+        41.96
+      ],
+      "actor": "central woman in teal top, isolated by original-pixel crop x244,y44,width152,height272",
+      "label_status": "unresolved",
+      "correction_needed": null,
+      "visible_correction_evidence": false,
+      "expected_decision": null,
+      "teaching_supported": true,
+      "teaching_meaning": "Direct your knees outward toward your toes, without collapsing inward.",
+      "review": "Same turquoise-top demonstrator repeatedly lowers and rises, knees and shoes visible in front view.",
+      "label_limit": "Teaching language is not a necessary-correction label; unresolved examples do not enter scored positive/negative denominators.",
+      "instruction_evidence": [
+        {
+          "id": 6,
+          "start": 37.24,
+          "end": 41.96,
+          "text": " Drive the knees out towards your toes, don't let them collapse in."
+        }
+      ],
+      "evidence_unit": "canberra-knee-direction"
+    },
+    {
+      "id": "P03",
+      "display_name": "Washington \u2014 grey top and red trousers, FRONT squat",
+      "slot": "opportunity_candidate",
+      "source_id": "MdUaeVJGyR0",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "source_role": "training_pool",
+      "historical_role": "prepared_only",
+      "source_family": "UCPDohXN6jIefij0p3hA_4vw",
+      "source_window_seconds": [
+        27.64,
+        34.88
+      ],
+      "actor": "single man in gray top and red trousers",
+      "label_status": "unresolved",
+      "correction_needed": null,
+      "visible_correction_evidence": false,
+      "expected_decision": null,
+      "teaching_supported": true,
+      "teaching_meaning": "Direct your knees outward.",
+      "review": "Grey-top/red-trouser demonstrator squats first facing front, then side; standing intervals also present.",
+      "label_limit": "Teaching language is not a necessary-correction label; unresolved examples do not enter scored positive/negative denominators.",
+      "instruction_evidence": [
+        {
+          "id": 4,
+          "start": 21.08,
+          "end": 24.56,
+          "text": " We're going to push our hips down and back and we're going to drive our knees out so"
+        }
+      ],
+      "evidence_unit": "washington-knee-direction"
+    },
+    {
+      "id": "P04",
+      "display_name": "Hawkes \u2014 black clothing, FRONT knee teaching",
+      "slot": "opportunity_candidate",
+      "source_id": "oN0mB5oLXHY",
+      "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "source_role": "training_pool",
+      "historical_role": "prepared_only",
+      "source_family": "UCmVPDTBuR2S35eg6gOgDKxw",
+      "source_window_seconds": [
+        51.6,
+        55.46
+      ],
+      "actor": "single man wearing black top and black striped trousers",
+      "label_status": "unresolved",
+      "correction_needed": null,
+      "visible_correction_evidence": false,
+      "expected_decision": null,
+      "teaching_supported": true,
+      "teaching_meaning": "Keep your knees tracking over your feet and your back reasonably straight.",
+      "review": "Black-clothed demonstrator low in front view, then closer crop, then side view; hands forward.",
+      "label_limit": "Teaching language is not a necessary-correction label; unresolved examples do not enter scored positive/negative denominators.",
+      "instruction_evidence": [
+        {
+          "id": 9,
+          "start": 51.6,
+          "end": 55.46,
+          "text": " Your knees should follow the plane of your feet. Your back should stay reasonably straight"
+        },
+        {
+          "id": 10,
+          "start": 55.46,
+          "end": 59.18,
+          "text": " throughout and you should be sinking your hips down and backwards. You should feel your"
+        }
+      ],
+      "evidence_unit": "hawkes-knees-back"
+    },
+    {
+      "id": "P05",
+      "display_name": "BOST \u2014 black-shirt trainee and kneeling coach, knee lesson A",
+      "slot": "opportunity_candidate",
+      "source_id": "dvids-864563",
+      "source_sha256": "ce35ac06d6610e751fd5bfc3a9d2eb700735f104e225371ccea7d73b4a1abe67",
+      "source_role": "exposed_reference",
+      "historical_role": "DC029instruction_reference",
+      "source_family": "81st-Training-Wing-BOST",
+      "source_window_seconds": [
+        229.8,
+        236.6
+      ],
+      "actor": "Black-shirt trainee; exclude kneeling light-shirt instructor",
+      "label_status": "unresolved",
+      "correction_needed": null,
+      "visible_correction_evidence": false,
+      "expected_decision": null,
+      "teaching_supported": true,
+      "teaching_meaning": "Keep knees pointing in the same direction as feet.",
+      "review": "Trainer mentions inward knees, but the close demonstration clips feet. The source statement does not establish an admitted full knee-to-foot correction event.",
+      "instruction_evidence": {
+        "start": 229.8,
+        "end": 245.0,
+        "text": "If you notice when you come up from your squat, your knees start to cave in.",
+        "asr_uncertainty_retained": true
+      }
+    },
+    {
+      "id": "P06",
+      "display_name": "BOST \u2014 black-shirt trainee and kneeling coach, knee lesson B",
+      "slot": "opportunity_candidate",
+      "source_id": "dvids-864563",
+      "source_sha256": "ce35ac06d6610e751fd5bfc3a9d2eb700735f104e225371ccea7d73b4a1abe67",
+      "source_role": "exposed_reference",
+      "historical_role": "DC029instruction_reference",
+      "source_family": "81st-Training-Wing-BOST",
+      "source_window_seconds": [
+        236.6,
+        244.6
+      ],
+      "actor": "Black-shirt trainee; exclude kneeling light-shirt instructor",
+      "label_status": "unresolved",
+      "correction_needed": null,
+      "visible_correction_evidence": false,
+      "expected_decision": null,
+      "teaching_supported": true,
+      "teaching_meaning": "Keep knees pointing in the same direction as feet.",
+      "review": "Trainer mentions inward knees, but the close demonstration clips feet. The source statement does not establish an admitted full knee-to-foot correction event.",
+      "instruction_evidence": {
+        "start": 229.8,
+        "end": 245.0,
+        "text": "If you notice when you come up from your squat, your knees start to cave in.",
+        "asr_uncertainty_retained": true
+      }
+    },
+    {
+      "id": "P07",
+      "display_name": "CDC \u2014 FREE half-squat, blue top, accepted variation",
+      "slot": "acceptable_variation",
+      "source_id": "commons-01",
+      "source_sha256": "b1e1d67ec240af91d1fc25a4e63d4850bdc1ce5fb626fb4adca2a126f73944ba",
+      "source_role": "exposed_reference",
+      "historical_role": "Jose-reviewed demonstration; exposed development",
+      "source_family": "commons-01",
+      "source_window_seconds": [
+        18.0,
+        24.0
+      ],
+      "input_asset_window_seconds": [
+        0.0,
+        6.0
+      ],
+      "actor": "The demonstrated exerciser",
+      "label_status": "supported",
+      "correction_needed": false,
+      "visible_correction_evidence": false,
+      "expected_decision": "no_adjustment",
+      "teaching_supported": false,
+      "review": "Jose accepted the demonstrated form with no faults; do not impose a knee-direction or full-depth correction from difference alone.",
+      "review_record": "benchmarks/offline-results/DC-002/cdc-free-jose-review.json"
+    },
+    {
+      "id": "P08",
+      "display_name": "Marine \u2014 ORIGINAL bodyweight squat, green shirt, accepted reference",
+      "slot": "acceptable_variation",
+      "source_id": "dvids-548443",
+      "source_sha256": "e3f83730ba89ba5bcc3c9c73f72e060e98a61f7ab3e4288f8296af9b9bc0a086",
+      "source_role": "exposed_reference",
+      "historical_role": "Jose-reviewed demonstration; exposed development",
+      "source_family": "dvids-548443",
+      "source_window_seconds": [
+        17.0,
+        19.75
+      ],
+      "input_asset_window_seconds": [
+        0.0,
+        2.75
+      ],
+      "actor": "The demonstrated exerciser",
+      "label_status": "supported",
+      "correction_needed": false,
+      "visible_correction_evidence": false,
+      "expected_decision": "no_adjustment",
+      "teaching_supported": false,
+      "review": "Jose accepted the demonstrated form with no faults; do not impose a knee-direction or full-depth correction from difference alone.",
+      "review_record": "benchmarks/offline-results/DC-003/marine-bodyweight-jose-review.json"
+    },
+    {
+      "id": "P09",
+      "display_name": "Emily \u2014 green top, standing outro",
+      "slot": "standing_transition",
+      "source_id": "AjS8ibRzTiU",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "source_role": "training_pool",
+      "historical_role": "fit",
+      "source_family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "source_window_seconds": [
+        166.0,
+        168.2
+      ],
+      "actor": "Foreground presenter",
+      "label_status": "supported",
+      "correction_needed": false,
+      "visible_correction_evidence": false,
+      "expected_decision": "no_adjustment",
+      "teaching_supported": false,
+      "teaching_meaning": null,
+      "review": "Green-top demonstrator stands with hands on hips, shifts weight, and addresses camera.",
+      "label_limit": "Teaching language is not a necessary-correction label; unresolved examples do not enter scored positive/negative denominators.",
+      "instruction_evidence": [
+        {
+          "id": 30,
+          "start": 164.18,
+          "end": 168.26,
+          "text": " that chair behind us. Alright, let me know if you have any questions and happy squatting!"
+        }
+      ],
+      "evidence_unit": "emily-standing-outro"
+    },
+    {
+      "id": "P10",
+      "display_name": "Scott \u2014 shirtless outro, knees and feet clipped",
+      "slot": "insufficient_view",
+      "source_id": "jQr-Zo4m0os",
+      "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "source_role": "training_pool",
+      "historical_role": "development_validation",
+      "source_family": "UCEtMRF1ywKMc4sf3EXYyDzw",
+      "source_window_seconds": [
+        118.1,
+        121.4
+      ],
+      "actor": "Foreground presenter",
+      "label_status": "supported",
+      "correction_needed": null,
+      "visible_correction_evidence": false,
+      "expected_decision": "insufficient_evidence",
+      "teaching_supported": false,
+      "teaching_meaning": null,
+      "review": "Foreground shirtless demonstrator addresses camera; selected crop omits legs and much of pelvis.",
+      "label_limit": "Teaching language is not a necessary-correction label; unresolved examples do not enter scored positive/negative denominators.",
+      "instruction_evidence": [
+        {
+          "id": 71,
+          "start": 115.68,
+          "end": 118.24,
+          "text": "guys have it that's how you do an air"
+        },
+        {
+          "id": 73,
+          "start": 118.24,
+          "end": 120.82,
+          "text": "squat for more great tips exercises and"
+        },
+        {
+          "id": 75,
+          "start": 120.82,
+          "end": 122.74,
+          "text": "routines feel free to join us I'm Scott"
+        }
+      ],
+      "evidence_unit": "scott-incomplete-pelvis-outro"
+    }
+  ]
+}
