@@ -1,9 +1,18 @@
-# Current task: one selected squat torso-inclination pattern
+# Current result: fourth prototype component gives selected-pattern feedback
 
 Preselected bodyweight squat only: stance width, foot direction, hip positioning
 and back posture. Two English outcomes: specific affirmation or sourced-practice
 adjustment. No tempo, glasses, counts or exercise recognition. Feet/hips assess
 current practice without a runtime trainer target image.
+
+[Latest actual test](../benchmarks/training-runs/2026-11-04/torso-inclination-feedback-v1/RESULTS.md):
+Healthfx67.300s receives **"Good. Keep your chest lifted."** Two separately labelled
+synthetic extra-forward anglecontrols receive **"Lift your chest a little."**
+Real affirmation1/1,synthetic direction2/2;real required-adjustment accuracy remains
+unmeasured. No new image/model calls,training,downloads or retuning. Ten new policy
+tests and504fullsuite+4subtests pass,two optional skips,existing warning.
+104protectedfiles unchanged. Four components now have real positive feedback
+examples:4/4prototypecoverage,not full real correction or combined-video validation.
 
 Latest user clarification chooses hip-to-shoulder torso inclination toward a
 professionally demonstrated pattern,not spinal rounding. Three workers completed
@@ -17,7 +26,8 @@ Emily's cached upright-torso cue supports qualitative maintenance,but her obliqu
 view cannot define a side-view sagittal-angle range. Athletic demonstrates that
 forward torso lean and narrated straight/flat back can coexist. Source speech and
 presenter qualifications were not independently reverified in this preparation.
-No new back-coaching output or angle-band accuracy was established.
+That preparation established no coaching output;the separate latest test above
+now adds one real specific affirmation. Source verification limits remain.
 
 Current status:
 
@@ -26,21 +36,23 @@ Current status:
   Real not-following accuracy remains unmeasured.
 - **Feet:** Form First and woman-only Runna crop affirmed. Original wrong-person
   stop and Navy unrun remain frozen. Real adjustment accuracy remains unmeasured.
-- **Back:** projected torso-inclination measurement now tested on existing caches;
-  selected-pattern coaching remains untested. Earlier spine-head smoke preserved;
-  no spinal-curvature or anatomical-point accuracy established.
+- **Torso inclination:** one selected-pattern real affirmation plus two synthetic
+  direction checks pass. Real required-adjustment accuracy remains unmeasured.
+  Earlier spine-head smoke preserved;spinalrounding is outside current scope.
 
-Next prerequisite:freeze one already-reviewed near-side Healthfx pattern at a
-specified squat depth/context,including a match tolerance and its uncertainty or
-heuristic status,before scoring a separate current observation. Existing measured
-examples remain calibration/development evidence,not fresh validation. A trainer
-need not state degrees for visible approved execution to define a selected target.
-Do not pool standing/bottom/views into one universal angle,or turn another valid
-variation into an alleged defect. Future claims must stay selected-pattern-relative.
+Completed criterion:Healthfx65.666667s low-position reference27.02464degrees;
+experimental band23.55278–30.63817from +/-1deliveredpixel midpoint sensitivity.
+Current67.300s measures30.04530degrees. Both values were already exposed before
+criterionfreeze;this is not blindvalidation. The band is a numerical heuristic,
+not calibrated detector uncertainty or a professionally prescribed angle range.
 Reference preparation is offline;no second trainer image is needed at runtime.
+Supplied exercise/view/depth context is required;automatic recognition is not tested.
 
-The evaluation proposal remains unready until its remaining inputs/criterion are
-fixed. This preparation authorizes no new image call,training,retuning or model/
-body-asset download. HMR2GPU/SMPL work is unnecessary for the current inclination
-task;its earlier result remains separate. Preserve the other components and old
-rejected branches. No manual user timestamping or wrong-form catalogue required.
+Next evidence gap:one real supported adjustment opportunity at comparable low-
+squat context,with expected direction independent of this policy. Do not mistake
+a different acceptable style/depth/view for a fault or use synthetic controls as
+real correction accuracy. Complete-video four-component performance remains open.
+No new image call,training,retuning,acquisition or model work follows automatically.
+HMR2GPU/SMPL work is unnecessary;spinalrounding stays outscope. Preserve the other
+components and rejected branches. No manual user timestamping or wrong-form
+catalogue is required.

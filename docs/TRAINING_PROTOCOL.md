@@ -1,5 +1,17 @@
 # Training and development protocol
 
+Latest torso-inclination-feedback-v1 lesson: a source-grounded two-message policy
+can be tested on existing geometry without further training. One real positive
+affirmation and two synthetic angle-direction controls pass;do not combine them
+into three real coaching successes. Freeze target/context/sensitivity assumptions
+before execution and report any prior exposure of reference/current values. A
+pixel perturbation envelope is not calibrated detector uncertainty or a universal
+professional angle range. Preserve opposite-direction/context rejection internally
+without adding a third user-facing response. Allfourprototypecomponents having
+positive examples is not full4/4correctionvalidation or combined-video readiness.
+Next useful evidence is a real supported adjustment opportunity at comparable
+context;do not reopen spinalrounding or GPU/model work for the current user goal.
+
 Latest scope clarification: torso inclination (hip-to-shoulder line) is distinct
 from spinal curvature. Use the simplest existing measurement that answers the
 selected coaching question;do not require heavy spine-model/GPU/body-asset work

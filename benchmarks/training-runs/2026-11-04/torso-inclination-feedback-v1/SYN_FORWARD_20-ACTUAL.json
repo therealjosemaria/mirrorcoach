@@ -1,0 +1,19 @@
+{
+  "id": "SYN_FORWARD_20",
+  "kind": "synthetic_direction_control",
+  "prediction": {
+    "outcome": "adjustment",
+    "message": "Lift your chest a little.",
+    "relationship": "more_forward_than_selected_pattern",
+    "adjustment_direction": "less_forward_lean",
+    "evidence": {
+      "current_degrees": 47.024640429944,
+      "target_degrees": 27.024640429944,
+      "minimum_degrees": 23.55277958610673,
+      "maximum_degrees": 30.63816690985974,
+      "criterion_id": "healthfx_low_nearside_v1"
+    },
+    "scope": "Selected-pattern consistency; not general squat correctness"
+  },
+  "passed": true
+}

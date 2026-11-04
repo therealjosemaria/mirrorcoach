@@ -8,7 +8,25 @@ coaching outcomes only:affirmation or sourced-practice adjustment. Current-perso
 assessment for feet/hips requires no trainer target image or paired-demo prerequisite.
 Read [NEXT_INCREMENT.md](NEXT_INCREMENT.md). No tempo,glasses,count or recognition.
 
-## Current: clarified torso-inclination preparation completed by three workers
+## Current: torso-inclination partial feedback baseline passes
+
+Read torso-inclination-feedback-v1/RESULTS.md under4Novembertraining-runs. User
+approved testing inclination and excluded spinalrounding. New isolated policy
+gives"Good. Keep your chest lifted." on real Healthfx67.300s;two synthetic
+extra-forward anglecontrols give"Lift your chest a little." Zero new model calls,
+training,downloads or retunes. Target27.02464degrees from selected65.666667s low
+frame;band23.55278–30.63817from +/-1deliveredpixel midpoint perturbations. Explicit
+experimental sensitivity heuristic,not true modelerror/professionaluniversalrange.
+Both measurements alreadyexposed before criterionfreeze;not blindvalidation.
+Supplied exercise/view/position context,no automatic context detection tested.
+10newpolicytests and504fullsuite+4subtests pass,two skips,existing warning.
+104protectedfiles preserved. All four components now have real positive feedback
+examples(4/4prototypecoverage);real correctionvalidation for feet/hips/torso and
+combined-video performance remain open. Keep these denominators separate. Next
+gap is a real supported adjustment at comparable context,not more anatomy/models.
+No automatic nextcalls/training/newsource follows. Spinalrounding remains outscope.
+
+## Previous: clarified torso-inclination preparation completed by three workers
 
 The user's target is overall hip-to-shoulder inclination toward a professionally
 demonstrated squat pattern,not spinal rounding. See torso-inclination-v1/RESULTS.md:

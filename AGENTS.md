@@ -1,5 +1,25 @@
 # Mirror PT: current agent instructions
 
+Latest user-authorized torso-inclination-feedback-v1 PASSED its partial baseline:
+one real Healthfx67.300s positive =>"Good. Keep your chest lifted.";two explicitly
+synthetic anglecontrols =>"Lift your chest a little." No new model calls/training.
+Read its RESULTS.md,CONTRACT.json,SUMMARY.json and VERIFICATION.json. Selected
+same-view low-squat reference65.666667s,target27.02464degrees,experimental band
+23.55278–30.63817degrees from +/-1deliveredpixel midpoint sensitivity. This is
+not calibrated pose error,universal technique or independent/blindvalidation;
+both reference/current angles were exposed before criteria preparation. No
+post-testretuning. Runtime uses currentgeometry+storedcriterion,known exercise/
+view/position context;automatic context detection is not validated. Below-band
+opposite-direction cases stop internally;do not issue the chestlift cue there.
+New mirrorcoach/torso_inclination.py is isolated,no productionroute enabled.
+10newpolicytests+504fullsuite+4subtests pass,two skips,existingwarning.
+104protectedfiles and old components unchanged. Four components now each have
+real positive example feedback:4/4prototypecoverage,NOT full real correction or
+combined-video validation. Foot/hip/torso real required-adjustment accuracy remains
+unmeasured. Next gap is a real supported adjustment at comparable context;no
+automatic calls/sourceacquisition/training follows. Spinal rounding is explicitly
+out of the user's scope;do not reopen HMR2/SMPL/GPU work for this inclination task.
+
 Latest user clarification selects TORSO INCLINATION: hip-midpoint to shoulder-
 midpoint lean toward a professionally demonstrated pattern,not spinal rounding.
 Three workers completed source/cached-geometry/evaluation preparation under

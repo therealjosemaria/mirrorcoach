@@ -6,12 +6,13 @@
 Mirror PT is the product name; existing `mirrorcoach` package and CLI identifiers
 are retained for compatibility.
 
-**Latest clarified task:** torso inclination from hip to shoulder,using existing
-pose geometry toward a selected demonstrated squat pattern. Three workers prepared
-source evidence,measured six cached poses and proposed evaluation;no new inference
-or training. No back-coaching accuracy or universal acceptable angle established.
-See [inclination preparation](benchmarks/training-runs/2026-11-04/torso-inclination-v1/RESULTS.md)
-and [next task](docs/NEXT_INCREMENT.md). Spinal rounding is a separate question.
+**Latest tested increment:** selected squat torso-inclination feedback gives
+"Good. Keep your chest lifted." on one existing real positive frame;two synthetic
+extra-forward anglecontrols give"Lift your chest a little." No new inference or
+training. All four components now have real positive feedback examples;this is
+4/4prototypecoverage,not full real correction or combined-video validation.
+See [actual inclination feedback](benchmarks/training-runs/2026-11-04/torso-inclination-feedback-v1/RESULTS.md)
+and [next task](docs/NEXT_INCREMENT.md). Spinalrounding is outside current scope.
 
 **Current direction (4 November 2026):** preselected squat posture:stance width,
 foot direction,hip positioning and back posture. Stance's narrow offline milestone
@@ -33,7 +34,7 @@ and [current handoff](docs/TRAINING_HANDOFF.md).
 one nonrepeating cue in an exposed offline replay; also one narrow hip-back
 movement teaching event on Healthfx footage with three controls. General posture
 assessment and a reliable integrated personal trainer remain unvalidated. The
-latest engineering suite has 494 passing tests plus four subtests (two optional
+latest engineering suite has 504 passing tests plus four subtests (two optional
 skips);that count is not coaching accuracy.
 
 **Earlier hardware/prototype evidence:** Gen 1 glasses video and simultaneous app
