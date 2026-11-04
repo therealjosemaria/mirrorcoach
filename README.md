@@ -7,19 +7,21 @@ Mirror PT is the product name; existing `mirrorcoach` package and CLI identifier
 are retained for compatibility.
 
 **Current direction (4 November 2026):** an offline-tested personal trainer for
-bodyweight squats, with posture during movement first. The next proposed task is
-source-grounded hip-back guidance during descent; it has not run. Tempo work is
-deferred. No training or deployment is underway.
+bodyweight squats, with posture during movement first. A first-source hip-back teaching task
+passes four frozen cases: grounded descent instruction, quiet ascent/upright and
+clipped-view abstention. Different-recording evidence is still pending. Tempo
+work is deferred. No training or deployment is underway.
 
 Start with [current agent guidance](AGENTS.md), the [posture milestone](docs/POSTURE_MILESTONE.md),
 [next bounded task](docs/NEXT_INCREMENT.md), [development protocol](docs/TRAINING_PROTOCOL.md)
 and [current handoff](docs/TRAINING_HANDOFF.md).
 
 **Demonstrated so far:** a narrow reference-relative stance setup component and
-one nonrepeating cue in an exposed offline replay. This does not establish posture
-assessment during a squat or a reliable integrated personal trainer. The latest
-historical engineering suite has 422 tests plus four subtests (two optional skips);
-that count is not coaching accuracy and was not rerun for this documentation reset.
+one nonrepeating cue in an exposed offline replay; also one narrow hip-back
+movement teaching event on Healthfx footage with three controls. General posture
+assessment and a reliable integrated personal trainer remain unvalidated. The
+latest engineering suite has 431 passing tests plus four subtests (two optional
+skips);that count is not coaching accuracy.
 
 **Earlier hardware/prototype evidence:** Gen 1 glasses video and simultaneous app
 speech worked on iPhone. Live form coaching remains deferred and unvalidated.

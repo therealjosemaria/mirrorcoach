@@ -2,12 +2,26 @@
 
 **Archive date:** 3 November 2026 (UTC).
 **Repository:** `therealjosemaria/mirrorcoach`, private, branch `main`.
-**Current task:** posture-first recalibration completed; source-supported movement
-teaching task proposed, not executed. See [POSTURE_MILESTONE.md](POSTURE_MILESTONE.md)
-and [NEXT_INCREMENT.md](NEXT_INCREMENT.md). Speed work is deferred. Step152 remains
-the narrow incumbent; rejected training branches remain rejected.
+**Current task:** first-source hip-back movement teaching passes4/4frozen cases.
+See [POSTURE_MILESTONE.md](POSTURE_MILESTONE.md) (OPEN) and [NEXT_INCREMENT.md](NEXT_INCREMENT.md).
+A different-recording check is proposed,not run. Speed work is deferred. Step152
+remains the narrow incumbent; rejected training branches remain rejected.
 
-## Current direction: posture during the movement
+## Latest result: first-source movement teaching passes
+
+Read `../benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/RESULTS.md`.
+Healthfx side-view prisoner squat passes all4frozen cases: grounded hip-back/knee
+bending during descent gives the affirmative instruction;ascent and upright still
+are silent;clipped feet give cannot-assess. Four new pose calls,two exact cached
+poses,no retries/training/new acquisition/retuning. Foreground-chain overlays
+reviewed.431tests+four subtests pass,two optional skips,existing warning. Working
+stance and semantic task/source freezes unchanged. Isolated geometry-to-action
+component added,no default deployment or live integration. Positive first-source
+coaching event,not a necessary-correction or general posture-accuracy result.
+Parent remains OPEN pending a separately bounded different-recording check.
+No next experiment automatically authorized.
+
+## Previous posture-first recalibration
 
 Read `../benchmarks/training-runs/2026-11-04/posture-priority-reset-v1/RESULTS.md`.
 Jose approved the five-point recalibration: posture first, preserve working stance,

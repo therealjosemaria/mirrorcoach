@@ -2,7 +2,9 @@
 
 Current priority: posture during squat movement; see POSTURE_MILESTONE.md and
 NEXT_INCREMENT.md. Speed-source work is deferred. The 4 November reset defined
-a task only; no new inference, implementation or training was executed.
+a task only. The subsequently authorized hip-back-guidance-v1 passes4/4frozen
+first-source cases with four new pose calls/two cached poses and no training.
+The parent remains OPEN pending different-recording evidence;no automatic next run.
 
 Historical training context: Jose resumed bounded development after the archive on3November.
 The authorized field-balanced pilot completed and was rejected. This document

@@ -1,0 +1,50 @@
+{
+  "base_commit": "8290494f9860c483f87f45ef92df182f8d44abf9",
+  "source_task_and_parent_freeze_unchanged": true,
+  "code_and_plan_lock_pass": true,
+  "protected_stance_and_prior_result_files_unchanged": 87,
+  "all_four_frozen_cases_pass": true,
+  "new_pose_calls": 4,
+  "cached_pose_reuse": 2,
+  "private_raw_and_overlay_hashes_checked": 6,
+  "private_media_ignored_not_published": true,
+  "publication_paths": [
+    "mirrorcoach/hip_back_guidance.py",
+    "scripts/run_hip_back_guidance.py",
+    "tests/test_hip_back_guidance.py",
+    "AGENTS.md",
+    "README.md",
+    "docs/TRAINING_HANDOFF.md",
+    "docs/TRAINING_PROTOCOL.md",
+    "docs/NEXT_INCREMENT.md",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/CODE_LOCK.json",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/PLAN.json",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/POSE_EVIDENCE.json",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/RESULTS.md",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/SUMMARY.json",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/controls-attempt.json",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/controls-results.json",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/controls-review.json",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/motion-attempt.json",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/motion-results.json",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/motion-review.json",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/preflight-attempt.json",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/preflight.json",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/VERIFICATION.json"
+  ],
+  "engineering_tests": "431 passed; 4 subtests; 2 optional skips; 1 pre-existing warning",
+  "local_links_checked": 24,
+  "new_broken_links": 0,
+  "existing_missing_link": [
+    {
+      "path": "docs/TRAINING_HANDOFF.md",
+      "target": "archives/2026-11-03/network-readiness-v1/TRIAL12_RESULT.md",
+      "pre_existing": true
+    }
+  ],
+  "publication_secret_pattern_scan": "pass for explicit scope only",
+  "elapsed_seconds_at_prepublication_checks": 528.818615,
+  "parent_status": "OPEN",
+  "remote_publication": "pending; verify after ref update",
+  "index_sha256_before_publication": "f39224e0c4d7500296c96865f620d6bb15d1cf4caaa5b5115b42431a52324aa6"
+}

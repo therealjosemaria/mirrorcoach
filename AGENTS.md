@@ -1,20 +1,22 @@
 # Mirror PT: current agent instructions
 
-Current priority (4 November): posture during the squat, not another speed task.
-Read docs/POSTURE_MILESTONE.md and docs/NEXT_INCREMENT.md first. Working stance
-setup/reference comparison and causal one-cue replay are preserved unchanged;
-they do not close the movement-posture milestone. Speed-source admission is on
-hold. The latest posture-priority-reset-v1 is source review and task definition,
-not an inference, implementation or training run. Source-supported candidate:
-hips moving back as knees bend during descent in an unloaded side-view squat.
-No observed defect, universal technique or injury/safety claim is established.
-Before any execution use the frozen TASK.md and obtain the relevant run authority;
-this reset authorizes no model calls, training, new acquisition or checkpoint work.
-At cycle start justify the highest-priority unmet posture gap; at closure report
-parent status, direct coaching gain, regressions and total effort. A child pass
-cannot close the parent milestone or authorize a pivot to tempo. Historical
-speed/stance and rejected training scores remain unchanged. Earlier next-action
-notes below are historical and cannot override these current directions.
+Latest authorized posture task: hip-back-guidance-v1 passes4/4frozen Healthfx
+cases. Read benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/RESULTS.md,
+PLAN.json,SUMMARY.json and POSE_EVIDENCE.json. Four new pose calls,two exact cached
+poses;zero retries,training,new acquisition or threshold changes. Foreground
+model-left hip/knee/foot overlays reviewed. Descent supports the affirmative
+instruction “As you lower, move your hips back”;ascent/upright are silent and
+clipped feet cannot be assessed. This is guided reference practice,not evidence
+that a demonstrator needs correction.431tests+four subtests pass,two optional
+skips,existing warning. Stance code/results and frozen source/task stay unchanged.
+
+Posture remains first;speed work is deferred. docs/POSTURE_MILESTONE.md remains
+OPEN:one different existing recording still needs the same movement-coaching
+check before this parent can close. Next proposed step is bounded Washington
+side-view transfer,not automatically authorized. No training,model swap,new
+acquisition or rejected-weight restart follows. Keep source exposure/variant/view
+limits explicit. Parent status and actual coaching gain must be reported separately
+from engineering passes and total effort at each cycle closure.
 
 This file and `docs/TRAINING_HANDOFF.md` supersede historical next-action notes.
 Read the handoff, `docs/TRAINING_PROTOCOL.md`, and the latest committed cycle

@@ -1,0 +1,100 @@
+{
+  "started_at_utc": "2026-11-04T01:30:51+00:00",
+  "base_commit": "8290494f9860c483f87f45ef92df182f8d44abf9",
+  "parent": "docs/POSTURE_MILESTONE.md",
+  "question": "Ground hip-back teaching in the visible movement relationship, distinguish descent/ascent and applicable visibility.",
+  "one_change": "Isolated projected hip-relative-ankle and knee-bend measurement to affirmative instruction; stance unchanged.",
+  "clip_name": "Healthfx \u2014 Body Squat, a physiotherapy perspective \u2014 side-view prisoner squat",
+  "source_id": "t_QsjDtqHN4",
+  "roles": [
+    "training_pool",
+    "development_validation",
+    "exposed_development_not_training_or_fresh_test"
+  ],
+  "maximum_elapsed_seconds": 3600,
+  "maximum_pose_calls_authorized": 6,
+  "maximum_new_pose_calls": 4,
+  "cached_poses": {
+    "full0": {
+      "path": "benchmarks/training-runs/2026-11-03/knee-landmark-inspection-v1/A.json",
+      "sha256": "65b34836a086dcb98e4c5ec644a41ed29f35ae2165841bbf0b2e3f56d02484b4"
+    },
+    "full2": {
+      "path": "benchmarks/training-runs/2026-11-03/knee-landmark-inspection-v1/B.json",
+      "sha256": "5f7b9f167cb42e3c3b8ef7c43c38789771a22b74aff2dab0b3927876a386ed19"
+    }
+  },
+  "cache_compatibility": {
+    "contract_sha256": "4c934db43c4f8d1211784bb9c0d35f8a817920d3537406c415d6cb5c5abbbf7f",
+    "same_input_assets_pose_configuration": true,
+    "entire_dependency_environment_equivalence_claimed": false
+  },
+  "images": {
+    "full0": {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-0.jpg",
+      "sha256": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f",
+      "source_pts_seconds": 64.6
+    },
+    "full1": {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-1.jpg",
+      "sha256": "beef5b787eb5fd04b055c020a8247a59fca16e60e2b5a58f4a7c7df6e26086fd",
+      "source_pts_seconds": 65.666667
+    },
+    "full2": {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-2.jpg",
+      "sha256": "0873ef581a18c0c796f04041553e7d0045c9c4a9e8d876ae5365df6fb619f39a",
+      "source_pts_seconds": 67.3
+    },
+    "full3": {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-3.jpg",
+      "sha256": "4622dae894a60e5bea101aac2a178349a45ffe14315a0d81534ad3bd8a113dea",
+      "source_pts_seconds": 68.366667
+    },
+    "torso0": {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-4.jpg",
+      "sha256": "1eab9f4432187adff7926b0acaff036f892c2072de90c2e28397cec90c832498",
+      "source_pts_seconds": 64.6
+    },
+    "torso1": {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-5.jpg",
+      "sha256": "4328a5b7990ca59550640b553453cd29926144700707b32305f8303c6ecdc881",
+      "source_pts_seconds": 65.666667
+    }
+  },
+  "private_directory": "benchmarks/private/hip-back-guidance-v1",
+  "mediapipe_version": "0.10.21",
+  "interpreter": "/private/tmp/mirrorpt-pose-0.10.21/bin/python",
+  "assets": {
+    "modules/pose_landmark/pose_landmark_full.tflite": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+    "modules/pose_detection/pose_detection.tflite": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c"
+  },
+  "pose_configuration": {
+    "static_image_mode": true,
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "enable_segmentation": false,
+    "min_detection_confidence": 0.5
+  },
+  "rules": {
+    "minimum_visibility": 0.8,
+    "image_margin_pixels": 2.0,
+    "minimum_segment_pixels": 10.0,
+    "minimum_hip_delta_pixels": 3.0,
+    "minimum_bend_delta_degrees": 10.0,
+    "upright_minimum_degrees": 150.0
+  },
+  "side": "model_left_23_25_27_29_31_locked_from_historical_foreground_leg_selection",
+  "facing": "image_left_source_fixed",
+  "guided_practice": true,
+  "semantic_freeze": {
+    "benchmarks/training-runs/2026-11-04/posture-priority-reset-v1/TASK.md": "b1ac1f3cb0390747d043eac07be5265912969ec736825bd5d588a466be2f4725",
+    "benchmarks/training-runs/2026-11-04/posture-priority-reset-v1/SOURCE_REVIEW.json": "bcd6f13df388560b96e60cd327c0762ccc411e2f184b8aa2167af3e190dfaecf",
+    "docs/POSTURE_MILESTONE.md": "76b910249880557be3b76c475c699e6cfc37bb1c5eecba9777f469f368de3be5"
+  },
+  "training_updates": 0,
+  "new_acquisition": 0,
+  "paid_compute": 0,
+  "early_check": "H1/H2 plus overlays before H3/H4; stop on placement/geometry/case failure, cap, or regression.",
+  "protected": "Existing stance implementation and prior task/results unchanged.",
+  "scope_limits": "Projected relationship in one exposed unloaded side view; no necessary correction, anatomical accuracy, tracking, tempo, generalization or live-latency claim."
+}
