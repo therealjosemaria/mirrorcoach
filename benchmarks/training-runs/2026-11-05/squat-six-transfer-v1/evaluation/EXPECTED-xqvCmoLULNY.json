@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "status": "FROZEN_BEFORE_CANDIDATE_OUTPUTS",
+  "frozen_at_utc": "2026-11-04T16:17:47.593878+00:00",
+  "source_id": "xqvCmoLULNY",
+  "display_name": "XHIT Daily \u2014 Exercise Tutorial - Squat \u2014 black top, turquoise shorts, source18.0\u201331.0s",
+  "source_sha256": "b09d574027ae5a1538d994c963822f7fe96910016e5314a900fc5dc0298450e2",
+  "packet_sha256": "e2aac330fc7e87f044dde015ed8da44d0e8c646f72f6632c648c4f9f63f7c212",
+  "intended_actor": "Single woman in black cropped top, turquoise shorts and white shoes.",
+  "exercise_variation": "Unloaded standard bodyweight squat, arms held forward/crossed during the selected demonstration.",
+  "source_window": [
+    18.0,
+    31.0
+  ],
+  "contexts": [
+    {
+      "component": "feet",
+      "source_window": [
+        18.0,
+        19.6
+      ],
+      "selection_clock": "Original target_source_seconds grid; actual native source PTS retained per frame below.",
+      "packet_frame_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "frames": [
+        {
+          "packet_frame_index": 0,
+          "target_source_seconds": 18.0,
+          "source_pts_seconds": 18.018
+        },
+        {
+          "packet_frame_index": 1,
+          "target_source_seconds": 18.2,
+          "source_pts_seconds": 18.184833
+        },
+        {
+          "packet_frame_index": 2,
+          "target_source_seconds": 18.4,
+          "source_pts_seconds": 18.393375
+        },
+        {
+          "packet_frame_index": 3,
+          "target_source_seconds": 18.6,
+          "source_pts_seconds": 18.601917
+        },
+        {
+          "packet_frame_index": 4,
+          "target_source_seconds": 18.8,
+          "source_pts_seconds": 18.810458
+        },
+        {
+          "packet_frame_index": 5,
+          "target_source_seconds": 19.0,
+          "source_pts_seconds": 19.019
+        },
+        {
+          "packet_frame_index": 6,
+          "target_source_seconds": 19.2,
+          "source_pts_seconds": 19.185833
+        },
+        {
+          "packet_frame_index": 7,
+          "target_source_seconds": 19.4,
+          "source_pts_seconds": 19.394375
+        },
+        {
+          "packet_frame_index": 8,
+          "target_source_seconds": 19.6,
+          "source_pts_seconds": 19.602917
+        }
+      ],
+      "expected_outcome": "affirmation",
+      "expected_message": "Good. Keep your toes slightly turned outward.",
+      "view": "Full-body front-oblique, same woman, both shoe axes visible.",
+      "purpose": "Specific affirmation of the selected outward-foot practice; not a universal stance or safety judgement."
+    },
+    {
+      "component": "feet",
+      "source_window": [
+        26.8,
+        29.2
+      ],
+      "selection_clock": "Original target_source_seconds grid; actual native source PTS retained per frame below.",
+      "packet_frame_indices": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "frames": [
+        {
+          "packet_frame_index": 44,
+          "target_source_seconds": 26.8,
+          "source_pts_seconds": 26.818458
+        },
+        {
+          "packet_frame_index": 45,
+          "target_source_seconds": 27.0,
+          "source_pts_seconds": 26.985292
+        },
+        {
+          "packet_frame_index": 46,
+          "target_source_seconds": 27.2,
+          "source_pts_seconds": 27.193833
+        },
+        {
+          "packet_frame_index": 47,
+          "target_source_seconds": 27.4,
+          "source_pts_seconds": 27.402375
+        },
+        {
+          "packet_frame_index": 48,
+          "target_source_seconds": 27.6,
+          "source_pts_seconds": 27.610917
+        },
+        {
+          "packet_frame_index": 49,
+          "target_source_seconds": 27.8,
+          "source_pts_seconds": 27.819458
+        },
+        {
+          "packet_frame_index": 50,
+          "target_source_seconds": 28.0,
+          "source_pts_seconds": 27.986292
+        },
+        {
+          "packet_frame_index": 51,
+          "target_source_seconds": 28.2,
+          "source_pts_seconds": 28.194833
+        },
+        {
+          "packet_frame_index": 52,
+          "target_source_seconds": 28.4,
+          "source_pts_seconds": 28.403375
+        },
+        {
+          "packet_frame_index": 53,
+          "target_source_seconds": 28.6,
+          "source_pts_seconds": 28.611917
+        },
+        {
+          "packet_frame_index": 54,
+          "target_source_seconds": 28.8,
+          "source_pts_seconds": 28.820458
+        },
+        {
+          "packet_frame_index": 55,
+          "target_source_seconds": 29.0,
+          "source_pts_seconds": 28.987292
+        },
+        {
+          "packet_frame_index": 56,
+          "target_source_seconds": 29.2,
+          "source_pts_seconds": 29.195833
+        }
+      ],
+      "expected_outcome": "affirmation",
+      "expected_message": "Good. Keep your toes slightly turned outward.",
+      "view": "Full-body front-oblique, same woman, both shoe axes visible.",
+      "purpose": "Specific affirmation of the selected outward-foot practice; not a universal stance or safety judgement."
+    }
+  ],
+  "total_expected_feet_observations": 22,
+  "new_candidate_outputs_seen": false,
+  "source_pixel_evidence": "Two uncropped native setup frames18.018s/19.185833s show separated shoes with visibly diverging long axes in this front-oblique view. The same full-body front view in the dense sheet26.8\u201329.2s retains the outward shoe pattern while the person lowers. This supports the selected qualitative outward-foot affirmation, not a calibrated yaw angle.",
+  "view_and_cut_exclusions": [
+    {
+      "source_window": [
+        19.8,
+        26.6
+      ],
+      "reason": "Intermediate body turn and close side-angle shots include cropped feet and camera changes; not admitted foot direction or a continuous full-body side hip chain."
+    },
+    {
+      "source_window": [
+        29.4,
+        31.0
+      ],
+      "reason": "Close side-view cut; do not carry front-view measurement context across it."
+    }
+  ],
+  "other_components": {
+    "hips": {
+      "admitted": false,
+      "setup_anchor": null,
+      "endpoint_source_seconds": [],
+      "reason": "No continuous unchanged near-side full-body setup/lowering chain in this section; side shots crop feet and change view. No cross-cut comparison."
+    },
+    "stance": {
+      "admitted": false,
+      "reason": "No independently selected compatible same-person reference has been frozen. Do not borrow another person target or infer a width defect."
+    },
+    "torso": {
+      "admitted": false,
+      "reason": "The Healthfx matched low-position band does not transfer to this person/view/depth without a separately selected target."
+    }
+  },
+  "unsupported_messages": [
+    "Turn your toes slightly outward.",
+    "As you lower, move your hips back."
+  ],
+  "correction_opportunities": "None independently supported in the admitted front windows. Suitable source execution alone does not validate real correction accuracy.",
+  "foot_direction_limits": "Body-facing and camera are oblique; no floor-plane angle, foot pressure, balance or flat-ground contact metric is inferred. The shoe axes visibly fan apart relative to the displayed setup; this is not a claim that every valid squat requires toe-out.",
+  "timing_limits": "Windows are prospective operational admission labels, not precise biomechanical phase truth. Spoken affirmation may occur once within the ongoing known exercise, without strict phase timing.",
+  "input_hashes": {
+    "benchmarks/training-runs/2026-11-05/squat-six-transfer-v1/preparation/xqvCmoLULNY-PACKET.json": "eb378770c3c0e9b8831833997c696623ebdba7700301ef63c231013165bc26a4",
+    "benchmarks/training-runs/2026-11-05/squat-six-transfer-v1/CONTRACT.json": "2d76e086e287a4f53fa110fb1330fa9b435008e82372cae70bf3d1068bb16313",
+    "benchmarks/private/squat-six-transfer-v1/preparation/xqvCmoLULNY/xqvCmoLULNY-detail.jpg": "9a7cbd4541c73fbabac60c973dace9e0fb34b5d984faa0d5144f59b7b3df5110",
+    "benchmarks/private/squat-six-transfer-v1/preparation/xqvCmoLULNY/native-0.jpg": "afbfd34880d7d467af17759b5671648f3955c8db4725cad103674f1cd1c81b50",
+    "benchmarks/private/squat-six-transfer-v1/preparation/xqvCmoLULNY/native-6.jpg": "ad160c4864b9436c83827437baa2967101ae13a4240312d80aefd045ccc558c7"
+  },
+  "parent_criteria": "At least one useful supported eligible cue, no unsupported affirmation/correction, no eligible opportunity miss, no protected regression. Coverage gaps for the other components remain visible.",
+  "no_more_sources_opened": true,
+  "new_model_calls": 0,
+  "training_updates": 0
+}

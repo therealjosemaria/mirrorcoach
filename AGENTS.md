@@ -1,5 +1,20 @@
 # Mirror PT: current agent instructions
 
+Latest squat-six-transfer-v1 stopped on XHIT, first of the six authorized sources.
+Frozen visible outward-foot expectation:8/22supported affirmations,14/22unsupported
+"Turn your toes slightly outward." corrections. First proposed cue is wrong;
+no new audio.22pose calls,44packet frames skipped before inference,no retries or
+training. Five later recordings remain unopened/unrun in this cycle. Read
+2026-11-05/squat-six-transfer-v1/RESULTS.md,CONTRACT.json,EVALUATION_RULES.json,
+SCORE-xqvCmoLULNY.json and evaluation/POST_RESULT_AUDIT.json. Left estimated3D
+outward sign crosses zero despite stable visible shoe/2Daxes; precise cause is
+unisolated. Do not label a form fault,retune or rescue with continuity:initial
+classification was already wrong. Healthfx/PureGym/FITTR/stance controls unchanged;
+596priorfiles/index and11case hashes preserved.576combinedtests+4subtests pass,
+two skips,existingwarning;engineering pass does not rescue coaching failure.
+Proposed next:cached camera-conditioned shoe-axis measurement audit with XHIT
+and preserved positive controls. NOT executed;no automatic new calls or training.
+
 Latest visible-leg-lock-v1 PASSED the user-authorized cachedPureGym task:setup3.6
 keepsoldleftifusable,otherwiseusable right;right24/26/28/30/32selectedonce and
 lockedthrough17postsetup samples.3earliersamples remainpreselection.4/4frozen

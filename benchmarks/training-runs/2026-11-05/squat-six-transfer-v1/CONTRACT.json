@@ -1,0 +1,70 @@
+{
+  "task": "squat-six-transfer-v1",
+  "frozen_at_utc": "2026-11-04T16:13:47.862826+00:00",
+  "authorization": "User approved updated frozen criteria, remaining six recordings, workers, no training, stop on any regression.",
+  "parent": "Useful source-grounded English squat posture feedback; existing20source development cycle continuation under new prospective criteria.",
+  "sources": [
+    {
+      "source_id": "xqvCmoLULNY",
+      "display_name": "XHIT Daily — Exercise Tutorial - Squat",
+      "official_role": "training_pool",
+      "source_sha256": "b09d574027ae5a1538d994c963822f7fe96910016e5314a900fc5dc0298450e2"
+    },
+    {
+      "source_id": "B1-PSPaVhFs",
+      "display_name": "We Lift You — How to: Bodyweight Squats (Air squats)",
+      "official_role": "training_pool",
+      "source_sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475"
+    },
+    {
+      "source_id": "iiKn5FiVUjI",
+      "display_name": "OPEX Fitness — Air Squat - OPEX Exercise Library",
+      "official_role": "training_pool",
+      "source_sha256": "e7cd5b9f5c1e47877ce215d683e150096e29e34b02a764d311eed46e9b70f15c"
+    },
+    {
+      "source_id": "3gqTBy0KlxM",
+      "display_name": "Wodstar — How to Do an Air Squat by Wodstar",
+      "official_role": "training_pool",
+      "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92"
+    },
+    {
+      "source_id": "BADXwVRkyO8",
+      "display_name": "KJ - Support Team — How to do Air Squats (Feat Coach Addie)",
+      "official_role": "training_pool",
+      "source_sha256": "39b7bcad62b0ec1e8dd29782eed13ae977bcc11cb47fee6f396aa22635ccb4ab"
+    },
+    {
+      "source_id": "B5qiRNa2BBM",
+      "display_name": "Nick Korderas — c1 ex3 Air Squats",
+      "official_role": "training_pool",
+      "source_sha256": "5e17f606d7519d3c9c2f971d05a1a006685f3e09d962be14dbc7ae89ab839b1a"
+    }
+  ],
+  "original_manifest_sha256": "8421c0d4f13bb13f321cf190adb78468101e1eb08370a7a5d8a54461b623c561",
+  "rules": {
+    "hips": "Supplied near-side squat/view/facing; choose historical model-left at reviewed setup if unchanged measure says observable, else usable model-right, else uncovered. Lock selected leg until reviewed context ends. Hip-back policy unchanged,10degree bending,0.8visibility,2pxmargin,10pxsegments. No future/outcome-dependent selection or switching on occlusion.",
+    "feet": "Unchanged body-relative world outward-sign policy with0.6image/world visibility. Independently reviewed clear toe direction required; overlapping side-view shoes alone do not suffice. Suitable forward feet must not receive unsupported outward instruction or inaccurate outward-specific praise. No post-result context exclusion.",
+    "stance": "Unchanged selected same-person reference +/-10%. No independently selected compatible target means uncovered, not a fault or invented affirmative. Existing continuity state and observed repositioning behavior preserved.",
+    "torso": "Unchanged matched-context selected Healthfx low-angle criterion. Do not borrow it for another person/view/depth or invent a universal angle."
+  },
+  "eligibility": "For each recording, beforemodel inspect first clear unloaded standard squat section <=15s, freeze actor, view/cuts, setup, lowering endpoints/foot windows, visible positive/action evidence and expected words. No post-outcome crop/window/rule replacements. Clearly unassessable source recorded ineligible without modelcalls; do not replace.",
+  "evaluation": "Assess actual raw predictions separately from one proposed cue per component. Require at least one supported useful eligible cue per assessable recording, zero unsupported affirmation/correction and no protected regression. Silent/missing output on an eligible opportunity is a coverage failure. Report stance/torso coverage gaps separately; do not call a narrow pass all4components.",
+  "sequence": "Fixed source order, one source at a time. Next source content/inference opens only after preceding scoring and preservation PASS. Any failed expected cue, supported opportunity miss, leg identity mismatch, protected change or cap violation stopsremaining sources. No retries, retuning, failedsource replacements or training.",
+  "protected": "Healthfx exact all4componentoutputs/fiveoldspoken events, PureGymlocked4/4, FITTR17/17, stancecontinuity, original0/4failure/71poseledger, source roles, alloldcode/results and unrelatedstaging.",
+  "caps": {
+    "selected_recordings": 6,
+    "max_frames_per_recording": 75,
+    "hz": 5,
+    "max_seconds_per_recording": 15,
+    "new_pose_calls": 450,
+    "inference_retries": 0,
+    "training_updates": 0,
+    "new_acquisition": 0,
+    "new_dependencies": 0,
+    "paid_compute": 0,
+    "private_transfer_bytes": 15000000,
+    "wall_minutes": 90
+  },
+  "limits": "Source/view/phase/actor context is supplied. No automaticexercise recognition, livepipeline, tempo/counts, spinalrounding, newreferenceband or realcorrectionaccuracy claim from positive-onlyclips. Oldcycle scores remain unchanged; this prospective parent hasitsown record."
+}

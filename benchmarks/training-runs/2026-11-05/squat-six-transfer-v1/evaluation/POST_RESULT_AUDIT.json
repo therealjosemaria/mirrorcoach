@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "audited_at_utc": "2026-11-04T16:24:04.433371+00:00",
+  "status": "FAIL_CONFIRMED_UNDER_UNCHANGED_FROZEN_CRITERIA",
+  "source_id": "xqvCmoLULNY",
+  "expected_sha256": "1d82f562fdaad4620f2b1fec2c6650343b4ce89d87eec07828ac928568b7d02a",
+  "score_sha256": "def266cf5a27dd22124ecc9373d68ff22bf1eec4bd75792fc089aecee34c173c",
+  "actual_counts": {
+    "usable": 22,
+    "supported_affirmations": 8,
+    "unsupported_corrections_under_frozen_labels": 14,
+    "unavailable": 0,
+    "first_context_unsupported": 3,
+    "first_context_total": 9,
+    "second_context_unsupported": 11,
+    "second_context_total": 13
+  },
+  "first_proposed_cue": "Turn your toes slightly outward.",
+  "first_proposed_cue_supported": false,
+  "actual_speech_delivered": false,
+  "remaining_five_opened_by_reviewer": false,
+  "diagnosis": {
+    "implementation_branch": "Every unsupported correction coincides with nonpositive model-left outward component; model-right is positive in all22. The branch executes its declared rule, but that primitive is not established as reliable observed foot yaw here.",
+    "model_left_component_range": [
+      -0.172012050235494,
+      0.06598347993352502
+    ],
+    "model_right_component_range": [
+      0.46822881245713016,
+      0.6643816145616027
+    ],
+    "cached_pair_comparison": [
+      {
+        "frame": 0,
+        "source_seconds": 18.018,
+        "native_image_size": [
+          854,
+          480
+        ],
+        "image_axes": {
+          "model-left": {
+            "heel_native_image_xy": [
+              601.4772276878357,
+              411.6537094116211
+            ],
+            "toe_native_image_xy": [
+              580.2120004892349,
+              423.12798500061035
+            ],
+            "estimated_image_visibility": [
+              0.8908116221427917,
+              0.9942504167556763
+            ]
+          },
+          "model-right": {
+            "heel_native_image_xy": [
+              528.9554042816162,
+              404.79434967041016
+            ],
+            "toe_native_image_xy": [
+              498.75233232975006,
+              407.89395332336426
+            ],
+            "estimated_image_visibility": [
+              0.9392399191856384,
+              0.9896271228790283
+            ]
+          }
+        },
+        "body_relative_components": {
+          "left": -0.0593804084764744,
+          "right": 0.5281288829709551
+        }
+      },
+      {
+        "frame": 6,
+        "source_seconds": 19.185833,
+        "native_image_size": [
+          854,
+          480
+        ],
+        "image_axes": {
+          "model-left": {
+            "heel_native_image_xy": [
+              602.0924336910248,
+              413.4481716156006
+            ],
+            "toe_native_image_xy": [
+              582.0184745788574,
+              423.1417179107666
+            ],
+            "estimated_image_visibility": [
+              0.9033457636833191,
+              0.9952259063720703
+            ]
+          },
+          "model-right": {
+            "heel_native_image_xy": [
+              529.1352932453156,
+              405.51658630371094
+            ],
+            "toe_native_image_xy": [
+              498.4561823606491,
+              408.5507297515869
+            ],
+            "estimated_image_visibility": [
+              0.9482570290565491,
+              0.9928176403045654
+            ]
+          }
+        },
+        "body_relative_components": {
+          "left": 0.05049672181739311,
+          "right": 0.48576907409784864
+        }
+      }
+    ],
+    "visible_pair_result": "The uncropped native18.018/19.185833s pixels show no obvious foot repositioning. Their cached image heel/toe axes also remain almost unchanged, while the 3D body-relative classification flips from adjustment to affirmation.",
+    "wrong_actor": "No wrong-person evidence: one woman is visible, cached image foot points lie plausibly on her shoes. This is narrower than proving all body landmarks accurate.",
+    "candidate_causes": "Monocular world-depth inference, estimated foot-axis placement and estimated body-lateral orientation can each affect the sign in an oblique view. This audit does not isolate or calibrate their individual errors.",
+    "not_established": [
+      "A real inward-foot defect",
+      "A general failure of the pose model",
+      "Calibrated floor-plane yaw or foot-pressure error",
+      "Which latent world axis is the causal source of the bias"
+    ]
+  },
+  "independent_label_qualification": "Frozen qualitative labels remain unchanged. Native pixels visibly show separated, fanning shoe axes consistent with the selected outward-foot practice; no new physical toe angle or universal correctness claim is justified. Perspective and body-facing mean these22labels are not independently calibrated per-foot floor-plane yaw truth. This qualification does not convert any failed prediction into a pass or alter eligibility.",
+  "continuity_implication": "Retaining an already established state could suppress later sign flips, but cannot validate or repair an initially unsupported outward-direction classification. Do not hide the first proposed correction with retrospective smoothing.",
+  "next_bounded_hypothesis": {
+    "proposal_only": true,
+    "question": "Can a camera-conditioned visible-shoe-axis measurement provide stable evidence of the selected outward-foot practice where the monocular world/body-axis sign flips?",
+    "reuse": "The same frozen XHIT pixels/points and existing FITTR positive control only; no new sources, inference or training needed to prepare a comparison.",
+    "prospective_controls": "Before implementation, freeze expected shoe-axis observations and camera/body-facing applicability. Preserve the failed22-case baseline and previous FITTR outputs; keep invalid directions internal. Positive-only stability cannot establish real correction discrimination.",
+    "stop": "If body-facing or floor-plane assumptions remain unresolvable from existing evidence, report the measurement gap rather than retune the current sign threshold or infer a fault.",
+    "not_executed": "No changed foot rule, smoothing, threshold, reference band or training was executed by this audit."
+  },
+  "private_overlay_sha256": "c019ea75367b0db0474adaaf68cbdfd41231fa19494e27d8cd4188742edafd40",
+  "new_pose_calls": 0,
+  "new_sources": 0,
+  "training_updates": 0,
+  "checks": "22predictions and context indices counted;14left-nonpositive branches verified;rightpositive22/22;frozen expected-file hash unchanged;cached ledger hash unchanged by diagnostic."
+}

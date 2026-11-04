@@ -1,5 +1,14 @@
 # Training and development protocol
 
+Latest transfer lesson: source-reviewed toe-out can disagree with a confident
+3Dfoot/body-axis sign. XHIT gives14unsupported corrections/22usable samples;
+stop expansion even when preserved controls and engineering tests pass. Freeze
+eligible frame indices before inference; skip model calls on cropped/cut frames.
+Keep raw interpretation separate from queued advice and do not suppress errors
+out of the evaluation. Continuity retains an established state; it cannot validate
+an initially wrong classification. Audit image shoe landmarks and measurement
+semantics before threshold retuning, broader sampling or general training.
+
 Latest visible-leg-lock lesson: fix a measured integration assumption before
 training or weakening evidence gates. At setup retain the historical leg if usable,
 otherwise choose the other usable leg once; lock identity through the movement.

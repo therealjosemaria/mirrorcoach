@@ -1,4 +1,19 @@
-# Current: setup-selected locked leg passes cached PureGym hip task
+# Current: six-source continuation stopped at XHIT foot-direction failure
+
+[Actual result](../benchmarks/training-runs/2026-11-05/squat-six-transfer-v1/RESULTS.md):
+XHIT expected outward-foot affirmation;8/22supported,14/22unsupported corrections,
+all22usable.22calls only,44unscored packet frames not inferred;remaining5stopped.
+Healthfx/PureGym/FITTR/stance preservation exact.576combinedtests+4subtests pass,
+two skips,existingwarning. Initial proposed correction was wrong; retaining it
+with continuity would not solve this measurement failure. Original scores frozen.
+
+Next proposed task:cached-only camera-conditioned shoe-axis measurement audit,
+using the same XHIT pixels/landmarks and existing FITTR/Healthfx controls. Verify
+landmark alignment and what projection can establish before choosing a new rule.
+No changed foot criterion, training or additional inference is automatically
+authorized. Do not reopen the5remaining sources merely to average away this miss.
+
+## Previous: setup-selected locked leg passes cached PureGym hip task
 
 [Latest result](../benchmarks/training-runs/2026-11-05/visible-leg-lock-v1/RESULTS.md):
 PureGymrightchain selectedonce from3.6s setup,lockedthrough17postsetup samples;

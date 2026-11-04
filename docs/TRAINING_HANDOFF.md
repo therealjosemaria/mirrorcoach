@@ -1,5 +1,18 @@
 # Mirror PT — portable training and pipeline handoff
 
+## Latest: remaining-six continuation stopped at XHIT foot feature failure
+
+Read `../benchmarks/training-runs/2026-11-05/squat-six-transfer-v1/RESULTS.md` and
+its frozen criteria, SCORE-xqvCmoLULNY.json and independent post-result audit.
+XHIT has8supported affirmations/14unsupported corrections in22usable samples;
+first proposed cue wrong.22calls,no retries/training/new audio.44cropped/cut
+packet frames skipped before model;later5sources unopened/unrun in this cycle.
+Exact previous Healthfx/PureGym/FITTR/stance controls preserved;596priorfiles,
+case locks and index unchanged.576combinedtests+4subtests pass,two skips,existing
+warning. Proposed cached shoe-axis audit is not executed or automatic approval
+for a changed rule,newmodel or further inference. Continuity cannot validate an
+initially wrong state. Broad personal-trainer reliability remains open.
+
 ## Latest: cached visible-leg lock restores PureGym hip feedback
 
 Read `../benchmarks/training-runs/2026-11-05/visible-leg-lock-v1/RESULTS.md`,
