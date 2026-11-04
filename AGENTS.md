@@ -1,5 +1,18 @@
 # Mirror PT: current agent instructions
 
+## Evidence Continuity Principle
+
+Retain the last clearly observed state until clear evidence shows a change,
+within the same person, exercise and continuous observation context. Temporary
+occlusion, missing landmarks or detection jitter are not evidence of poor form.
+For squat stance, establish foot placement during setup and retain that assessment
+through the set unless actual repositioning is observed. Do not mistake changing
+estimated ankle coordinates for moving feet. Never assume correctness for a state
+that was not established, or carry a fixed-state assumption into moving joints.
+See docs/EVIDENCE_CONTINUITY_PRINCIPLE.md for limits and reassessment rules.
+This is a prospective coaching rule, not an implemented or validated runtime fix;
+historical measurements, criteria and results remain unchanged.
+
 Latest four-component-measurement-v2 COMPLETE:math/currentreferenceoverlay+audio,
 112dense5Hzsamples from one existingHealthfxrecording,6exactcachedanchors,
 110newdetections,no training/retuning. Independentlyadmitted49/50s narrower

@@ -1,5 +1,20 @@
 # Training and development protocol
 
+## Evidence Continuity Principle
+
+**Retain the last clearly observed state until clear evidence shows a change.**
+Uncertainty alone must never become an accusation of poor form. Apply continuity
+only to a property expected to persist in the established person/exercise context:
+for example, squat foot placement through a set, not hip or torso position during
+the movement. Brief occlusion or landmark jitter does not establish a change.
+Keep observed measurements separate from retained state and spoken coaching.
+Do not invent an initial correct state, produce fresh claims from hidden evidence,
+or silently carry state across person changes, cuts or invalidating view changes.
+Reassess on clear repositioning or changed context. Preserve raw flags and old
+scores; document and test any future implementation as a separate bounded task.
+Read [the principle and squat example](EVIDENCE_CONTINUITY_PRINCIPLE.md).
+This documentation change runs no inference or training and changes no thresholds.
+
 Latest dense-replay lesson:publish actualper-rep criterionmatches and eligible
 coverage,notonlygoodcheckpoints. V2exposes mixedrates despite v1fourpositive
 moments;preservebothhistoricalscores. Outside a heuristicband is not independent
