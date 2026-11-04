@@ -6,6 +6,13 @@
 Mirror PT is the product name; existing `mirrorcoach` package and CLI identifiers
 are retained for compatibility.
 
+**Latest measured replay:** current/referencegeometry,bands andper-repcounts now
+overlaythecompleteHealthfxfront/side demonstration,with1realstance-wideningcue
+and4spokenaffirmations.112denseobservations,110newposes,notraining/retuning.
+Some samples fall outside storedcriteria;those are notvalidatedformfaults or
+accuracyfigures. See [actual rates and limits](benchmarks/training-runs/2026-11-04/four-component-measurement-v2/RESULTS.md).
+Combinedchecks:541tests+4subtests(528main+13metric/overlay),twooptional skips.
+
 **Latest joint replay:** one continuous23.8sHealthfx front/side demonstration has
 four appropriate selected affirmations with sequentialEnglishspeech and captions.
 Two newfrontdetections,threecachedsideposes,no training. These are fourchecked

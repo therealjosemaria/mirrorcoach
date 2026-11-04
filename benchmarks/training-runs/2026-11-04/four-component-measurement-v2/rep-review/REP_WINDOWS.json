@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "status": "visual_source_segmentation_only_no_pose_inference",
+  "created_at_utc": "2026-11-04T11:06:56.161354+00:00",
+  "source": {
+    "name": "Healthfx — Body Squat, a physiotherapy perspective — full front and side unloaded demonstrations",
+    "source_id": "t_QsjDtqHN4",
+    "original_source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+    "current_clip_path": "/Users/josemosciaro/meta_pt/benchmarks/private/four-component-set-replay-v1/healthfx-full-demonstrations-35-85.mp4",
+    "current_clip_sha256": "a4b1562df2e4a013937571549707491cc25faaa725affe5f420cab5291c7cb21",
+    "source_clip_interval": [
+      35,
+      85
+    ],
+    "clip_time_to_source": "source_seconds = clip_seconds +35",
+    "official_role": "training_pool",
+    "exposure": "Already exposed demonstration/research footage,not fresh validation."
+  },
+  "review": {
+    "source_interval": [
+      49,
+      72.8
+    ],
+    "native_review_clip_fps": 15,
+    "sample_rate_hz": 5,
+    "sample_step_seconds": 0.2,
+    "sample_count": 120,
+    "sampled_source_times": [
+      49.0,
+      49.2,
+      49.4,
+      49.6,
+      49.8,
+      50.0,
+      50.2,
+      50.4,
+      50.6,
+      50.8,
+      51.0,
+      51.2,
+      51.4,
+      51.6,
+      51.8,
+      52.0,
+      52.2,
+      52.4,
+      52.6,
+      52.8,
+      53.0,
+      53.2,
+      53.4,
+      53.6,
+      53.8,
+      54.0,
+      54.2,
+      54.4,
+      54.6,
+      54.8,
+      55.0,
+      55.2,
+      55.4,
+      55.6,
+      55.8,
+      56.0,
+      56.2,
+      56.4,
+      56.6,
+      56.8,
+      57.0,
+      57.2,
+      57.4,
+      57.6,
+      57.8,
+      58.0,
+      58.2,
+      58.4,
+      58.6,
+      58.8,
+      59.0,
+      59.2,
+      59.4,
+      59.6,
+      59.8,
+      60.0,
+      60.2,
+      60.4,
+      60.6,
+      60.8,
+      61.0,
+      61.2,
+      61.4,
+      61.6,
+      61.8,
+      62.0,
+      62.2,
+      62.4,
+      62.6,
+      62.8,
+      63.0,
+      63.2,
+      63.4,
+      63.6,
+      63.8,
+      64.0,
+      64.2,
+      64.4,
+      64.6,
+      64.8,
+      65.0,
+      65.2,
+      65.4,
+      65.6,
+      65.8,
+      66.0,
+      66.2,
+      66.4,
+      66.6,
+      66.8,
+      67.0,
+      67.2,
+      67.4,
+      67.6,
+      67.8,
+      68.0,
+      68.2,
+      68.4,
+      68.6,
+      68.8,
+      69.0,
+      69.2,
+      69.4,
+      69.6,
+      69.8,
+      70.0,
+      70.2,
+      70.4,
+      70.6,
+      70.8,
+      71.0,
+      71.2,
+      71.4,
+      71.6,
+      71.8,
+      72.0,
+      72.2,
+      72.4,
+      72.6,
+      72.8
+    ],
+    "recipe": "Existing clip seek14seconds;select every third15fps frame,120frames;resize320x180 for review only.",
+    "input_for_labels": "Visual current source samples only;no pose coordinates,angleband,stance classifier or periodicity counter.",
+    "contact_sheets": [
+      {
+        "path": "/private/tmp/mirrorpt-healthfx-rep-review-contact-01.jpg",
+        "sha256": "d2d3a60f3be35d531169d09d733e6d4ef8923f042f3638abbf74c05eb69253eb"
+      },
+      {
+        "path": "/private/tmp/mirrorpt-healthfx-rep-review-contact-02.jpg",
+        "sha256": "6597cfebb68c3dfc7fcd103df55e8859524696cc3fd0253e248b64f387b5c2f7"
+      },
+      {
+        "path": "/private/tmp/mirrorpt-healthfx-rep-review-contact-03.jpg",
+        "sha256": "8097a44ff32b7f210e9aec547dfe47399ea0dbdeb7fcd5d14ab17418b9e1d77a"
+      },
+      {
+        "path": "/private/tmp/mirrorpt-healthfx-rep-review-contact-04.jpg",
+        "sha256": "d3e7eae4f6b86ca21caef14e8cbe3b8b5ced500712bf79abff66af3fcfd0f8b5"
+      },
+      {
+        "path": "/private/tmp/mirrorpt-healthfx-rep-review-contact-05.jpg",
+        "sha256": "9bafd624edc4c9f9413ae66875b38ea50ff144019a11cf42e82cd2c2c420dc83"
+      },
+      {
+        "path": "/private/tmp/mirrorpt-healthfx-rep-review-contact-06.jpg",
+        "sha256": "8041c4d9d1bcdfdc4f6a6b1960bde5256b976a87b87bf2f7df3c46fe77a60201"
+      }
+    ],
+    "uncertainty": "Sampling grid0.2seconds plus ambiguous gradual movement/low hold. Event brackets are qualitative operational intervals,not guaranteed confidence intervals or independently verified timestamp error."
+  },
+  "complete_rep_count": 4,
+  "front_complete_rep_count": 2,
+  "side_complete_rep_count": 2,
+  "repetitions": [
+    {
+      "id": "F1",
+      "view": "front",
+      "source_window": [
+        53.4,
+        58.8
+      ],
+      "descent_start": [
+        53.4,
+        54.0
+      ],
+      "bottom_reached": [
+        54.8,
+        55.6
+      ],
+      "ascent_start": [
+        57.4,
+        58.0
+      ],
+      "standing_reached": [
+        58.4,
+        58.8
+      ],
+      "conservative_low_core": [
+        55.6,
+        57.2
+      ],
+      "review": "Clear descent into a low squat,extended low demonstration,then return to standing. Preparatory shallow movement before this window is excluded.",
+      "complete_visible_cycle": true,
+      "events_are": "Approximate visually reviewed operational brackets,not independently calibrated ground-truth boundaries.",
+      "clip_window": [
+        18.4,
+        23.8
+      ],
+      "event_midpoints_source_seconds": {
+        "descent_start": 53.7,
+        "bottom_reached": 55.2,
+        "ascent_start": 57.7,
+        "standing_reached": 58.6
+      },
+      "event_midpoints_clip_seconds": {
+        "descent_start": 18.7,
+        "bottom_reached": 20.2,
+        "ascent_start": 22.7,
+        "standing_reached": 23.6
+      }
+    },
+    {
+      "id": "F2",
+      "view": "front",
+      "source_window": [
+        59.2,
+        63.0
+      ],
+      "descent_start": [
+        59.2,
+        59.6
+      ],
+      "bottom_reached": [
+        60.4,
+        61.0
+      ],
+      "ascent_start": [
+        61.8,
+        62.2
+      ],
+      "standing_reached": [
+        62.6,
+        63.0
+      ],
+      "conservative_low_core": [
+        61.0,
+        61.8
+      ],
+      "review": "Second front-view full squat. Standing return is visible before turning to the side.",
+      "complete_visible_cycle": true,
+      "events_are": "Approximate visually reviewed operational brackets,not independently calibrated ground-truth boundaries.",
+      "clip_window": [
+        24.2,
+        28.0
+      ],
+      "event_midpoints_source_seconds": {
+        "descent_start": 59.4,
+        "bottom_reached": 60.7,
+        "ascent_start": 62.0,
+        "standing_reached": 62.8
+      },
+      "event_midpoints_clip_seconds": {
+        "descent_start": 24.4,
+        "bottom_reached": 25.7,
+        "ascent_start": 27.0,
+        "standing_reached": 27.8
+      }
+    },
+    {
+      "id": "S1",
+      "view": "near_side_image_left",
+      "source_window": [
+        64.2,
+        68.4
+      ],
+      "descent_start": [
+        64.2,
+        64.6
+      ],
+      "bottom_reached": [
+        66.2,
+        66.8
+      ],
+      "ascent_start": [
+        67.2,
+        67.6
+      ],
+      "standing_reached": [
+        68.0,
+        68.4
+      ],
+      "conservative_low_core": [
+        66.6,
+        67.2
+      ],
+      "review": "First side-view full squat after stable side setup.64.6s is already early lowering;65.667s is low,but later samples show the lowest region before rising.",
+      "complete_visible_cycle": true,
+      "events_are": "Approximate visually reviewed operational brackets,not independently calibrated ground-truth boundaries.",
+      "clip_window": [
+        29.2,
+        33.4
+      ],
+      "event_midpoints_source_seconds": {
+        "descent_start": 64.4,
+        "bottom_reached": 66.5,
+        "ascent_start": 67.4,
+        "standing_reached": 68.2
+      },
+      "event_midpoints_clip_seconds": {
+        "descent_start": 29.4,
+        "bottom_reached": 31.5,
+        "ascent_start": 32.4,
+        "standing_reached": 33.2
+      }
+    },
+    {
+      "id": "S2",
+      "view": "near_side_image_left",
+      "source_window": [
+        68.4,
+        72.0
+      ],
+      "descent_start": [
+        68.4,
+        68.8
+      ],
+      "bottom_reached": [
+        70.2,
+        70.6
+      ],
+      "ascent_start": [
+        71.0,
+        71.2
+      ],
+      "standing_reached": [
+        71.6,
+        72.0
+      ],
+      "conservative_low_core": [
+        70.6,
+        71.0
+      ],
+      "review": "Second side-view full squat. Lowest region around70.6–71.0s,then standing before the demonstrator turns back toward the camera.",
+      "complete_visible_cycle": true,
+      "events_are": "Approximate visually reviewed operational brackets,not independently calibrated ground-truth boundaries.",
+      "clip_window": [
+        33.4,
+        37.0
+      ],
+      "event_midpoints_source_seconds": {
+        "descent_start": 68.6,
+        "bottom_reached": 70.4,
+        "ascent_start": 71.1,
+        "standing_reached": 71.8
+      },
+      "event_midpoints_clip_seconds": {
+        "descent_start": 33.6,
+        "bottom_reached": 35.4,
+        "ascent_start": 36.1,
+        "standing_reached": 36.8
+      }
+    }
+  ],
+  "excluded_intervals": [
+    {
+      "source_interval": [
+        49,
+        53.4
+      ],
+      "reason": "Setup/talking and small shallow knee/head/torso adjustment;not admitted as a full low-squat demonstration repetition. Not a bad-form judgement."
+    },
+    {
+      "source_interval": [
+        63,
+        64.2
+      ],
+      "reason": "Turn to side/repositioning;not a repetition."
+    },
+    {
+      "source_interval": [
+        72,
+        72.8
+      ],
+      "reason": "End of side demonstration/turn toward camera and step/reset;not another squat."
+    }
+  ],
+  "transition_uncertainty": {
+    "front_to_side": [
+      63.0,
+      64.6
+    ],
+    "note": "View labels are stable for the actual rep windows;turn/reset boundary is approximate. Do not use transitional frames as either view for angle/stance acceptance."
+  },
+  "acceptance_use": "Root may evaluate per-rep components on separately extracted dense pose observations. These rep labels are independent from candidate measurements. A low-position torso-angle band applies only in the matched low-context,not the standing parts of these windows.",
+  "not_claimed": [
+    "Independent count/phase ground truth",
+    "Timing/tempo recommendation",
+    "Universal knee or torso-angle target",
+    "Form correctness inferred from this segmentation",
+    "All four components observable in both front and side views"
+  ],
+  "actual_new_pose_calls": 0,
+  "actual_model_calls": 0,
+  "training_updates": 0,
+  "provided_view_context": {
+    "front": [
+      49,
+      63.3
+    ],
+    "turn": [
+      63.3,
+      64.6
+    ],
+    "side": [
+      64.6,
+      72.8
+    ],
+    "note": "Supplied approximate context. Broad operational rep windows retain onset uncertainty and some upright setup;component view admission may retain the conservative supplied64.6s side boundary."
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-11-04T11:04:14+00:00",
+  "completed_at_utc": "2026-11-04T11:07:30.094655+00:00",
+  "status": "ADMITTED_REAL_REFERENCE_RELATIVE_STANCE_WIDENING_OPPORTUNITY;NO_NEW_POSE_TEST",
+  "question": "Does existingHealthfxsetup provide a real visible opportunity for the already-sourced widening suggestion before matching the selectedstance?",
+  "source": {
+    "source_id": "t_QsjDtqHN4",
+    "publisher": "Healthfx Physiotherapy",
+    "title": "Body Squat, a physiotherapy perspective",
+    "source_video_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+    "registered_source_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/t_QsjDtqHN4-registered.mp4",
+    "official_role": "training_pool",
+    "family": "UC3_26FatDlv_e6CyFYn9QHg",
+    "collection_source_count": 100,
+    "split_path": "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-03/family-split-v4.json",
+    "split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+    "exposure": "Existing repeatedly exposed training-pool recording;not new source or freshvalidation."
+  },
+  "prepared_clip": {
+    "path": "/Users/josemosciaro/meta_pt/benchmarks/private/four-component-set-replay-v1/healthfx-full-demonstrations-35-85.mp4",
+    "sha256": "a4b1562df2e4a013937571549707491cc25faaa725affe5f420cab5291c7cb21",
+    "source_range_seconds": [
+      35,
+      85
+    ],
+    "duration_seconds": 50,
+    "frame_rate": "15/1",
+    "decoded_size": [
+      512,
+      288
+    ],
+    "packet_path": "/Users/josemosciaro/meta_pt/benchmarks/private/four-component-set-replay-v1/PACKET.json",
+    "packet_sha256": "e6b3d1611a4c7712f207310cf3a94fd1750eebd7d0713b5d66a4e182e1a322e3",
+    "source_time_mapping": "source_seconds=35+preparedframeindex/15;review sampling only,not a newly calibrated timingestimate."
+  },
+  "candidate": {
+    "admitted_source_window_seconds": [
+      49.0,
+      50.0
+    ],
+    "clip_window_seconds": [
+      14.0,
+      15.0
+    ],
+    "reviewed_admitted_samples_source_seconds": [
+      49.0,
+      50.0
+    ],
+    "expected_relationship": "narrower_than_selected_stance",
+    "expected_outcome": "adjustment",
+    "expected_message": "Move your feet a little farther apart.",
+    "basis": "Independent visual review of earlier close feet versus selected laterstance;no newposeoutput or numericwidth measurement used to label currentwindow.",
+    "meaning": "Practical selectedstance setupguidance,not diagnosis of badform/unsafepractice or failedrepetition.",
+    "context": "Same woman in blacktop/greytrousers,front-facing,handsbehindhead,known unloaded squat demonstration;standing/setup before frontdemonstrations.",
+    "view": "Same front camera and scene with no cut in thiswindow;preparedreview is uniformly smaller than nativeF1target.",
+    "unchanged_target": {
+      "source_seconds": 55.2,
+      "image_path": "/Users/josemosciaro/meta_pt/benchmarks/private/four-component-set-replay-v1/front-native-1.png",
+      "image_sha256": "8e458b7ee024c6dd5c0aeeb88df28313e02fbff5eb20aea83098f87b8536803e",
+      "native_size": [
+        640,
+        360
+      ],
+      "pose_record_path": "/Users/josemosciaro/meta_pt/benchmarks/private/four-component-set-replay-v1/F1-raw.json",
+      "pose_record_sha256": "624f0a227a95a2e485a132e00ec73131e429588dd1861add355db3a196639c88",
+      "normalised_ankle_to_shoulder_ratio": 1.4268941849057097,
+      "relative_match_tolerance": 0.1,
+      "absolute_ratio_match_band": [
+        1.2842047664151388,
+        1.569583603396281
+      ]
+    },
+    "where_target_reached": {
+      "visible_change_bracket_source_seconds": [
+        51,
+        52
+      ],
+      "visually_widened_retained_samples_source_seconds": [
+        52,
+        53
+      ],
+      "selected_target_confirmed_source_seconds": 55.2,
+      "exact_numeric_match_crossing": "UNMEASURED;do not equate first visually close sample with a validated0.9band crossing."
+    },
+    "limitations": "Target55.2is a low squat versus earlierstanding setup;shoulder depth/posture and pose estimation can affect projected normalization. Same-view visual support justifies testing the frozen stance rule,not retuning it to pass."
+  },
+  "transition_unscored_source_seconds": [
+    51.0
+  ],
+  "review_samples": [
+    {
+      "prepared_frame_index": 210,
+      "clip_seconds": 14.0,
+      "source_seconds": 49.0,
+      "rgb_sha256": "45770a1b93bac63d601b57c8508a339567f0bcb0e2ed82be4198d52b6f8d2a22",
+      "decoded_size": [
+        512,
+        288
+      ],
+      "visual_observation": "Hands behind head,standing/front setup;feet visibly closer together than selected55.2sstance. Expected widening toward chosen target."
+    },
+    {
+      "prepared_frame_index": 225,
+      "clip_seconds": 15.0,
+      "source_seconds": 50.0,
+      "rgb_sha256": "cccf477ef843509b5a6926269247ad1557fe3b0593bfd746c11fac17f267d883",
+      "decoded_size": [
+        512,
+        288
+      ],
+      "visual_observation": "Hands behind head,standing/front setup;feet visibly closer together than selected55.2sstance. Expected widening toward chosen target."
+    },
+    {
+      "prepared_frame_index": 240,
+      "clip_seconds": 16.0,
+      "source_seconds": 51.0,
+      "rgb_sha256": "d1e89618cd464c7364b27bea500951c6c0d74f130b9e61595047bec7b665ce8f",
+      "decoded_size": [
+        512,
+        288
+      ],
+      "visual_observation": "Foot adjustment in progress;transition,not scored as a settledtarget or precise thresholdcrossing."
+    },
+    {
+      "prepared_frame_index": 255,
+      "clip_seconds": 17.0,
+      "source_seconds": 52.0,
+      "rgb_sha256": "cf1275520ed5447129fadee3759343e49c5ebf4838bb4d1e622c7e7f76845669",
+      "decoded_size": [
+        512,
+        288
+      ],
+      "visual_observation": "Feet have widened and appear close to later selectedtarget;qualitative target-approach/retainedstance,not a calibrated10percentband label."
+    },
+    {
+      "prepared_frame_index": 270,
+      "clip_seconds": 18.0,
+      "source_seconds": 53.0,
+      "rgb_sha256": "a54a2115f9c368719c2bbeaa28308a067a5cd5c108d2747e687237aff099f46b",
+      "decoded_size": [
+        512,
+        288
+      ],
+      "visual_observation": "Feet have widened and appear close to later selectedtarget;qualitative target-approach/retainedstance,not a calibrated10percentband label."
+    },
+    {
+      "prepared_frame_index": 285,
+      "clip_seconds": 19.0,
+      "source_seconds": 54.0,
+      "rgb_sha256": "f1c86d4251ef079f3a5e64bfaa04b464389834e928dd066525d0dd7a85cd3229",
+      "decoded_size": [
+        512,
+        288
+      ],
+      "visual_observation": "Squat descent begins with visibly widened feet retained."
+    },
+    {
+      "prepared_frame_index": 303,
+      "clip_seconds": 20.2,
+      "source_seconds": 55.2,
+      "rgb_sha256": "016a1e1364ca4b390b2348cb2e2790078ba589c59a4b7460b70eb00e7d6a0382",
+      "decoded_size": [
+        512,
+        288
+      ],
+      "visual_observation": "Selected55.2slowfront target;widened feet retained. Native640x360F1is actual cachedmeasurementtarget."
+    }
+  ],
+  "cue_provenance": {
+    "existing_policy_path": "mirrorcoach/stance_feedback.py",
+    "existing_policy_sha256": "661762d308c37d58dbfd7db865e904e73103b6a4128c426826439c2c8c93480a",
+    "prior_stance_source_evidence_path": "benchmarks/training-runs/2026-11-03/stance-reference-task-v1/SOURCE_EVIDENCE.json",
+    "prior_stance_source_evidence_sha256": "376df395137b97e1312b200941b6850feb35c1153e7073b5826d2e1a5a640b15",
+    "status": "Existing approved source-grounded concise action paraphrase,not quotedHealthfxspeech and not a new qualificationclaim."
+  },
+  "current_execution": {
+    "new_pose_calls": 0,
+    "model_generations": 0,
+    "training_updates": 0,
+    "new_sources": 0,
+    "new_media_acquisition": 0,
+    "frame_review_only": true
+  },
+  "stop": "Admission only;no otherclips,posecalls,thresholdchanges or source expansion. Root owns futurefrozen test/evaluation and publication."
+}

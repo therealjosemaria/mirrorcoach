@@ -1,0 +1,25 @@
+{
+  "samples": 116,
+  "dense_samples": 112,
+  "offgrid_samples": 4,
+  "unique_sample_ids": true,
+  "shared_boundary_rep": "S2",
+  "contract_and_trace_unchanged": true,
+  "input_sha256": {
+    "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-04/four-component-measurement-v2/CONTRACT.json": "a7b6b7986d97bb6997b87784bb3c1146d67c0a46f93f75654a9e764e0af6ae49",
+    "/Users/josemosciaro/meta_pt/benchmarks/private/four-component-measurement-v2/POSE_TRACE.json": "05c885dae21a8065895f20c48918cd280fce67940fb969f999eb68d83d87735c"
+  },
+  "new_inference_calls": 0,
+  "training_updates": 0,
+  "protected_component_files_edited": false,
+  "tests": "test_metrics.py executed separately;parent runs full suite",
+  "isolated_tests_passed": 8,
+  "artifact_sha256": {
+    "metrics.py": "10cc7404267d923ff34dac5740a41decb157254d608452c64e6950051de98455",
+    "test_metrics.py": "a709329efe191ee57a5608f87ff3e7e3f7208417ba66935fbfec8b70925c68b1",
+    "MEASUREMENTS.json": "d9f0220b50c04638592845c367dbbcecf67e9e3b47900e5788bb07b84825fff7",
+    "PER_REP.json": "7ce5b0cda95af81c32b0d3caeb81d4caccf71ebbbaa731946b929012ee9529bc"
+  },
+  "early49_50_adjustment_preserved": true,
+  "scope_note": "Criterion match rates only;no Gaussian/model-accuracy or safety claim. Four offgridanchors are excluded from every rate denominator."
+}

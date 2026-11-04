@@ -1,5 +1,29 @@
 # Mirror PT: current agent instructions
 
+Latest four-component-measurement-v2 COMPLETE:math/currentreferenceoverlay+audio,
+112dense5Hzsamples from one existingHealthfxrecording,6exactcachedanchors,
+110newdetections,no training/retuning. Independentlyadmitted49/50s narrower
+setup gives real"Move your feet a little farther apart.";relativewidth0.5978/
+0.5845ofselectedtarget. Stablematch54.0/.2/.4s gives laterstanceaffirmation.
+Read RESULTS.md,PER_REP.json,MEASUREMENTS.json,SCHEDULE.json,MEDIA_VERIFICATION.json
+and VERIFICATION.json. Five spokenmessages(1realsetupcorrection+4affirmations),
+nooverlap;video/audio private,outofGit.541combinedtests+4subtests pass(528main,
+8metric,5overlay),two skips,existingwarning. Oldpolicies/results/index preserved.
+
+Actualrates:notallframesmatch. F1stance22/28,feet28/28;F2stance18/20,feet18/20;
+S1hips12/12,lowtorso1/4;S2hips10/10,lowtorso3/3. Othercomponents/viewN/A.100%
+eligiblecoverage is not full-rep/full-bodycoverage. Offgrid4anchors excluded.
+Thesearecriterion-matchrates,notcorrectnessaccuracy or anempiricalGaussian.
+S1torsodeparturesare≤1.107degrees beyondtheheuristicband,not5degrees or proof
+ofbadform. Stance/foot flagsnearstanding/turnsneedmeasurement/contextaudit;
+do notsilentlyretunecriteriaorvoiceeveryflagasavalidatedfault. Newcorrective
+speechfocuswas the independentlysupportedstance setup;otherdenseflagsretained.
+V1fourpositivecheckpoints did notestablishwhole-setacceptance. Nextsmallquality
+gap is stability/interpretationofexistingflaggedmeasurements,notanothermodel,
+sourcecollectionortrainingrun. Spinalrounding remainsoutscope.40minwallallowance
+was exceeded duringassembly;recordedhonestly,nomoreinference/searchfollowed,
+already-authorizedmedia/verificationcompleted. No automatic nextcalls/training.
+
 Latest four-component-set-replay-v1 completed on one continuous Healthfxsource
 49–72.8s:4selectedchecks agree with visible positive execution;4Englishspoken
 affirmations fit sequentially with1.6–4.647squietgaps,zerooverlap/discards.

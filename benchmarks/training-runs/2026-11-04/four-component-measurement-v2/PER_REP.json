@@ -1,0 +1,274 @@
+{
+  "reps": [
+    {
+      "rep_id": "F1",
+      "view": "front",
+      "source_window": [
+        53.4,
+        58.8
+      ],
+      "dense_samples": 28,
+      "components": {
+        "stance": {
+          "applicable": true,
+          "phase_expected_samples": 28,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 28,
+          "eligible_samples": 28,
+          "accepted": 22,
+          "rejected": 6,
+          "unavailable": 0,
+          "match_rate": 0.7857142857142857,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": false,
+          "all_matched": false,
+          "numeric": {
+            "ratio": {
+              "minimum": 1.1947378056046423,
+              "maximum": 1.462378532152678
+            },
+            "relative_ratio": {
+              "minimum": 0.8372995126359642,
+              "maximum": 1.0248682401416565
+            }
+          }
+        },
+        "feet": {
+          "applicable": true,
+          "phase_expected_samples": 28,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 28,
+          "eligible_samples": 28,
+          "accepted": 28,
+          "rejected": 0,
+          "unavailable": 0,
+          "match_rate": 1.0,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": true,
+          "all_matched": true,
+          "numeric": {
+            "left_outward": {
+              "minimum": 0.08336657621619287,
+              "maximum": 0.20256564845077224
+            },
+            "right_outward": {
+              "minimum": 0.2042739512154635,
+              "maximum": 0.5448865145277644
+            }
+          }
+        },
+        "hips": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        },
+        "torso": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        }
+      }
+    },
+    {
+      "rep_id": "F2",
+      "view": "front",
+      "source_window": [
+        59.2,
+        63.0
+      ],
+      "dense_samples": 20,
+      "components": {
+        "stance": {
+          "applicable": true,
+          "phase_expected_samples": 20,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 20,
+          "eligible_samples": 20,
+          "accepted": 18,
+          "rejected": 2,
+          "unavailable": 0,
+          "match_rate": 0.9,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": false,
+          "all_matched": false,
+          "numeric": {
+            "ratio": {
+              "minimum": 1.2186422017533238,
+              "maximum": 1.5089480455189712
+            },
+            "relative_ratio": {
+              "minimum": 0.8540522588462666,
+              "maximum": 1.0575052176126736
+            }
+          }
+        },
+        "feet": {
+          "applicable": true,
+          "phase_expected_samples": 20,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 20,
+          "eligible_samples": 20,
+          "accepted": 18,
+          "rejected": 2,
+          "unavailable": 0,
+          "match_rate": 0.9,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": false,
+          "all_matched": false,
+          "numeric": {
+            "left_outward": {
+              "minimum": -0.07397763637460762,
+              "maximum": 0.260293498814662
+            },
+            "right_outward": {
+              "minimum": 0.2580226093432271,
+              "maximum": 0.6815276983111113
+            }
+          }
+        },
+        "hips": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        },
+        "torso": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        }
+      }
+    },
+    {
+      "rep_id": "S1",
+      "view": "near_side_image_left",
+      "source_window": [
+        64.2,
+        68.4
+      ],
+      "dense_samples": 21,
+      "components": {
+        "stance": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        },
+        "feet": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        },
+        "hips": {
+          "applicable": true,
+          "phase_expected_samples": 14,
+          "precondition_excluded_samples": 2,
+          "expected_eligible_samples": 12,
+          "eligible_samples": 12,
+          "accepted": 12,
+          "rejected": 0,
+          "unavailable": 0,
+          "match_rate": 1.0,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": true,
+          "all_matched": true,
+          "numeric": {
+            "hip_back_pixels": {
+              "minimum": 6.0680694580078125,
+              "maximum": 16.580394744873047
+            },
+            "knee_bend_change": {
+              "minimum": 11.778281283829159,
+              "maximum": 87.10063439475503
+            }
+          }
+        },
+        "torso": {
+          "applicable": true,
+          "phase_expected_samples": 4,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 4,
+          "eligible_samples": 4,
+          "accepted": 1,
+          "rejected": 3,
+          "unavailable": 0,
+          "match_rate": 0.25,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": false,
+          "all_matched": false,
+          "numeric": {
+            "angle_degrees": {
+              "minimum": 30.21900851276745,
+              "maximum": 31.745017833524308
+            }
+          }
+        }
+      }
+    },
+    {
+      "rep_id": "S2",
+      "view": "near_side_image_left",
+      "source_window": [
+        68.4,
+        72.0
+      ],
+      "dense_samples": 19,
+      "components": {
+        "stance": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        },
+        "feet": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        },
+        "hips": {
+          "applicable": true,
+          "phase_expected_samples": 12,
+          "precondition_excluded_samples": 2,
+          "expected_eligible_samples": 10,
+          "eligible_samples": 10,
+          "accepted": 10,
+          "rejected": 0,
+          "unavailable": 0,
+          "match_rate": 1.0,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": true,
+          "all_matched": true,
+          "numeric": {
+            "hip_back_pixels": {
+              "minimum": 10.64370346069336,
+              "maximum": 21.61380386352539
+            },
+            "knee_bend_change": {
+              "minimum": 21.671839707468393,
+              "maximum": 88.86825633076413
+            }
+          }
+        },
+        "torso": {
+          "applicable": true,
+          "phase_expected_samples": 3,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 3,
+          "eligible_samples": 3,
+          "accepted": 3,
+          "rejected": 0,
+          "unavailable": 0,
+          "match_rate": 1.0,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": true,
+          "all_matched": true,
+          "numeric": {
+            "angle_degrees": {
+              "minimum": 28.361322220429727,
+              "maximum": 29.762514666575356
+            }
+          }
+        }
+      }
+    }
+  ],
+  "rate_meaning": "Frozen criterion/reference match rates among eligible dense observations;not accuracy,safety probability,Gaussian population range or unobserved between-frame behavior.",
+  "offgrid_samples_excluded": 4
+}

@@ -1,0 +1,32 @@
+{
+  "status": "implementation_mechanism_tests_only_render_not_executed_by_worker",
+  "tests_passed": 5,
+  "model_calls": 0,
+  "inference_calls": 0,
+  "new_cues": 0,
+  "actual_render_pending": "Root suppliesSCHEDULE.jsonandexecutesrendererwithpreparedposeenvironment.",
+  "output_dimensions": [
+    1120,
+    640
+  ],
+  "source_video_area_native": [
+    640,
+    360
+  ],
+  "video_top_offset": 60,
+  "source_window": [
+    49.0,
+    72.8
+  ],
+  "fps": 15,
+  "expected_frames": 357,
+  "past_only_dense_samples": true,
+  "phase_wrong_view_gray": true,
+  "turn_reset_disabled": true,
+  "per_rep_no_future_counts": true,
+  "initial_test_repair": "Fixtureduplicatekeywordfixed;renderlogicwasnotusedforinference.",
+  "files": {
+    "render_overlay.py": "2bf1a6a97d7652260e36f7ca5c033769adf9a38a4e5d3823653adc4ae0086ffc",
+    "test_overlay.py": "f7d59fcea1a37949cdf62edaab23d5240ecb68d1895243568069d256df281887"
+  }
+}

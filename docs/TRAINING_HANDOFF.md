@@ -3,12 +3,29 @@
 **Archive date:** 3 November 2026 (UTC).
 **Repository:** `therealjosemaria/mirrorcoach`, private, branch `main`.
 **Current task:** four-component preselected squat coach:preserved stance width,
-foot direction,hip positioning,and separate back/spine investigation. Two English
+foot direction,hip positioning,and torso inclination. Two English
 coaching outcomes only:affirmation or sourced-practice adjustment. Current-person
 assessment for feet/hips requires no trainer target image or paired-demo prerequisite.
 Read [NEXT_INCREMENT.md](NEXT_INCREMENT.md). No tempo,glasses,count or recognition.
 
-## Current: joint spoken replay completes; stronger measurement child authorized
+## Current: dense math replay and one real stance suggestion completed
+
+four-component-measurement-v2/RESULTS.md records112dense5Hzsamples,6exactcached
+anchors,110newposes,unchangedfourcriteria. RealHealthfx49/50narrowersetup passes
+widening expectation(relative0.5978/.5845target). Stablematching54.0/.2/.4then
+producesaffirmation. Video1120x640/23.8swithcurrent/referencegeometry,bounds,
+rollingper-repcounts andEnglishaudio:1realsetupcue+4affirmations,nooverlap.
+Allmedia/packets/rawposesprivate.541combinedtests+4subtests pass,two skips,
+existingwarning;528main+8metric+5overlay. Existingresults/policies/index unchanged.
+Actualcriterion-matchrates:frontF1stance22/28feet28/28,F2stance18/20feet18/20;
+sideS1hips12/12lowtorso1/4,S2hips10/10lowtorso3/3. Wrongview/phaseN/A;coverage
+denominators explicit. These are not qualityaccuracy or a fittedbellcurve. S1
+torsooutsidepointsareonly≤1.107degrees pastband. Do nottreatallflagsasrealform
+faults orretuneuntil100%. Nextqualitygap ismeasurement/contextstabilityonexisting
+flags;no broadtraining/sourceexpansion. Wallallowanceoverrunrecorded;110callcap
+respected,no furtherinference/search,authorizeddeliveryverificationfinished.
+
+## Previous: joint spoken replay completes; stronger measurement child authorized
 
 four-component-set-replay-v1/RESULTS.md records one real continuous Healthfx49–
 72.8sfront/side demonstration,4selectedpositivechecks and4sequentialEnglishcues.

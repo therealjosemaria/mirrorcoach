@@ -1,4 +1,28 @@
-# Current: joint replay complete; measurement and real-correction child requested
+# Current: math replay and real stance setup guidance completed
+
+[Latest measured replay](../benchmarks/training-runs/2026-11-04/four-component-measurement-v2/RESULTS.md):
+Healthfx49–72.8s,completefront/side demonstrations;current/referencegeometry,
+bands,rollingcounts,Englishaudio.1realsetupwideningcue+4affirmations,sequential.
+49/50s ratios0.5978/.5845ofselectedtargetgive"Move your feet a little farther
+apart.";stablematch54.0/.2/.4then gives"Good. Keep your feet at that width."
+112dense5Hzsamples,6pixel-identicalcaches,110newdetections,notraining/retuning.
+541combinedtests+4subtests pass,two skips,existingwarning. Media/rawposesoutofGit.
+
+Actualmatchrates:frontF1stance22/28feet28/28;F2stance18/20feet18/20;sideS1hips
+12/12lowtorso1/4;S2hips10/10lowtorso3/3. Othercomponents/viewnotassessed.
+See PER_REP.json forcoverage/preconditionexclusions. No fittedGaussian,universal
+angleortruepostureaccuracy claimed. Priorv1fourpositivepointswerenotfull-set
+acceptanceproof. S1torsooutliersare≤1.107degreesbeyondband,not5degrees;other
+flagsclusternearstanding/turns. Do notautomaticallyspeakthem asvalidatedfaults.
+
+Nextsmallqualitygap:inspecttheexistingflaggedmeasurementsagainstvisiblefoot/
+jointplacement andphasecontext;distinguish realmovement fromproxy/detector
+instability before changingcriteria. Retain the supportedrealsetupcue. No
+automaticnewmodelcalls,training,sourcecollectionorbroadercoachingexpansion.
+Thewallallowanceoverran duringassembly andisrecorded;reuse thesetoolsnexttime.
+Spinalrounding remainsexcluded. Historicaljoint/componentnotes belowpreserved.
+
+## Previous joint request and results
 
 [Joint replay](../benchmarks/training-runs/2026-11-04/four-component-set-replay-v1/RESULTS.md):
 one continuous23.8sHealthfxfront/side demonstration,4appropriate selected

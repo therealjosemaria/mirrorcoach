@@ -1,0 +1,335 @@
+{
+  "freeze_at_utc": "2026-11-04T11:22:17.449597+00:00",
+  "parent_increment": "INCREMENT.json",
+  "source_id": "t_QsjDtqHN4",
+  "source_name": "Healthfx \u2014 Body Squat,a physiotherapy perspective \u2014 setup plus twofront/twoside complete reps",
+  "source_role": "training_pool_already_exposed",
+  "packet_path": "benchmarks/private/four-component-measurement-v2/PACKET.json",
+  "packet_sha256": "4888f762d40ab4b6238da0aabef18133a7b100124abf5a67f225c46968c60bd7",
+  "packet_files": {
+    "front": {
+      "name": "front-canonical-5hz.mkv",
+      "bytes": 9563963,
+      "sha256": "3ea7c71f45c336a64180c178027284ca0cf9bd95065e67135a71b0baab8c9760"
+    },
+    "side": {
+      "name": "side-canonical-5hz.mkv",
+      "bytes": 2512150,
+      "sha256": "9eb6874d02471396a6077f86d26bca3d675eeea2a5f8b06c123422021ca8c1fe"
+    }
+  },
+  "cache_map": {
+    "front-1656": {
+      "raw": "benchmarks/private/four-component-set-replay-v1/F1-raw.json",
+      "image": "benchmarks/private/four-component-set-replay-v1/front-native-1.png",
+      "format": "world_and_image"
+    },
+    "front-1683": {
+      "raw": "benchmarks/private/four-component-set-replay-v1/F2-raw.json",
+      "image": "benchmarks/private/four-component-set-replay-v1/front-native-2.png",
+      "format": "world_and_image"
+    },
+    "side-1938": {
+      "raw": "benchmarks/private/hip-back-guidance-v1/full0.json",
+      "image": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-0.jpg",
+      "format": "image_only"
+    },
+    "side-1970": {
+      "raw": "benchmarks/private/hip-back-guidance-v1/full1.json",
+      "image": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-1.jpg",
+      "format": "image_only"
+    },
+    "side-2019": {
+      "raw": "benchmarks/private/hip-back-guidance-v1/full2.json",
+      "image": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-2.jpg",
+      "format": "image_only"
+    },
+    "side-2051": {
+      "raw": "benchmarks/private/hip-back-guidance-v1/full3.json",
+      "image": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-3.jpg",
+      "format": "image_only"
+    }
+  },
+  "configuration": {
+    "static_image_mode": true,
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "enable_segmentation": false,
+    "min_detection_confidence": 0.5
+  },
+  "model_assets": {
+    "modules/pose_landmark/pose_landmark_full.tflite": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+    "modules/pose_detection/pose_detection.tflite": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c"
+  },
+  "mediapipe": "0.10.21",
+  "max_new_pose_calls": 110,
+  "maximum_rss_bytes": 2147483648,
+  "early_cases": [
+    {
+      "id": "front-1470",
+      "source_pts_seconds": 49.0,
+      "expected": "adjustment",
+      "message": "Move your feet a little farther apart."
+    },
+    {
+      "id": "front-1500",
+      "source_pts_seconds": 50.0,
+      "expected": "adjustment",
+      "message": "Move your feet a little farther apart."
+    }
+  ],
+  "stance_reference_raw": "benchmarks/private/four-component-set-replay-v1/F1-raw.json",
+  "stance_rules": {
+    "minimum_visibility": 0.6,
+    "minimum_shoulder_span_pixels": 20,
+    "minimum_ankle_span_pixels": 10,
+    "relative_match_tolerance": 0.1
+  },
+  "stance_relative_tolerance": 0.1,
+  "stance_reference_ratio": 1.4268941849057097,
+  "foot_min_visibility": 0.6,
+  "hip_measure_rules": {
+    "minimum_visibility": 0.8,
+    "image_margin_pixels": 2.0,
+    "minimum_segment_pixels": 10.0,
+    "minimum_hip_delta_pixels": 3.0,
+    "minimum_bend_delta_degrees": 10.0,
+    "upright_minimum_degrees": 150.0
+  },
+  "hip_minimum_bend": 10.0,
+  "torso_criterion": {
+    "id": "healthfx_low_nearside_v1",
+    "exercise": "bodyweight_squat",
+    "view_context": "healthfx_fixed_nearside_image_left",
+    "position_context": "selected_low_squat",
+    "target_degrees": 27.024640429944,
+    "minimum_degrees": 23.55277958610673,
+    "maximum_degrees": 30.63816690985974,
+    "pixel_perturbation_per_midpoint_axis": 1.0,
+    "margin_kind": "Experimental pixel-sensitivity tolerance,not calibrated model error or professional universal posture range.",
+    "basis": "Each midpoint independently perturbed +/-1 delivered inputpixel in x/y;inverse scale restored before all16cornerangles. Selected before policy execution;known current measurement already exposed,not blindvalidation.",
+    "affirmation": "Good. Keep your chest lifted.",
+    "excess_forward_adjustment": "Lift your chest a little.",
+    "less_forward": "Outside this one-direction task;internal stop,no additional coaching outcome."
+  },
+  "rep_windows": [
+    {
+      "id": "F1",
+      "view": "front",
+      "source_window": [
+        53.4,
+        58.8
+      ],
+      "descent_start": [
+        53.4,
+        54.0
+      ],
+      "bottom_reached": [
+        54.8,
+        55.6
+      ],
+      "ascent_start": [
+        57.4,
+        58.0
+      ],
+      "standing_reached": [
+        58.4,
+        58.8
+      ],
+      "conservative_low_core": [
+        55.6,
+        57.2
+      ],
+      "review": "Clear descent into a low squat,extended low demonstration,then return to standing. Preparatory shallow movement before this window is excluded.",
+      "complete_visible_cycle": true,
+      "events_are": "Approximate visually reviewed operational brackets,not independently calibrated ground-truth boundaries.",
+      "clip_window": [
+        18.4,
+        23.8
+      ],
+      "event_midpoints_source_seconds": {
+        "descent_start": 53.7,
+        "bottom_reached": 55.2,
+        "ascent_start": 57.7,
+        "standing_reached": 58.6
+      },
+      "event_midpoints_clip_seconds": {
+        "descent_start": 18.7,
+        "bottom_reached": 20.2,
+        "ascent_start": 22.7,
+        "standing_reached": 23.6
+      }
+    },
+    {
+      "id": "F2",
+      "view": "front",
+      "source_window": [
+        59.2,
+        63.0
+      ],
+      "descent_start": [
+        59.2,
+        59.6
+      ],
+      "bottom_reached": [
+        60.4,
+        61.0
+      ],
+      "ascent_start": [
+        61.8,
+        62.2
+      ],
+      "standing_reached": [
+        62.6,
+        63.0
+      ],
+      "conservative_low_core": [
+        61.0,
+        61.8
+      ],
+      "review": "Second front-view full squat. Standing return is visible before turning to the side.",
+      "complete_visible_cycle": true,
+      "events_are": "Approximate visually reviewed operational brackets,not independently calibrated ground-truth boundaries.",
+      "clip_window": [
+        24.2,
+        28.0
+      ],
+      "event_midpoints_source_seconds": {
+        "descent_start": 59.4,
+        "bottom_reached": 60.7,
+        "ascent_start": 62.0,
+        "standing_reached": 62.8
+      },
+      "event_midpoints_clip_seconds": {
+        "descent_start": 24.4,
+        "bottom_reached": 25.7,
+        "ascent_start": 27.0,
+        "standing_reached": 27.8
+      }
+    },
+    {
+      "id": "S1",
+      "view": "near_side_image_left",
+      "source_window": [
+        64.2,
+        68.4
+      ],
+      "descent_start": [
+        64.2,
+        64.6
+      ],
+      "bottom_reached": [
+        66.2,
+        66.8
+      ],
+      "ascent_start": [
+        67.2,
+        67.6
+      ],
+      "standing_reached": [
+        68.0,
+        68.4
+      ],
+      "conservative_low_core": [
+        66.6,
+        67.2
+      ],
+      "review": "First side-view full squat after stable side setup.64.6s is already early lowering;65.667s is low,but later samples show the lowest region before rising.",
+      "complete_visible_cycle": true,
+      "events_are": "Approximate visually reviewed operational brackets,not independently calibrated ground-truth boundaries.",
+      "clip_window": [
+        29.2,
+        33.4
+      ],
+      "event_midpoints_source_seconds": {
+        "descent_start": 64.4,
+        "bottom_reached": 66.5,
+        "ascent_start": 67.4,
+        "standing_reached": 68.2
+      },
+      "event_midpoints_clip_seconds": {
+        "descent_start": 29.4,
+        "bottom_reached": 31.5,
+        "ascent_start": 32.4,
+        "standing_reached": 33.2
+      }
+    },
+    {
+      "id": "S2",
+      "view": "near_side_image_left",
+      "source_window": [
+        68.4,
+        72.0
+      ],
+      "descent_start": [
+        68.4,
+        68.8
+      ],
+      "bottom_reached": [
+        70.2,
+        70.6
+      ],
+      "ascent_start": [
+        71.0,
+        71.2
+      ],
+      "standing_reached": [
+        71.6,
+        72.0
+      ],
+      "conservative_low_core": [
+        70.6,
+        71.0
+      ],
+      "review": "Second side-view full squat. Lowest region around70.6\u201371.0s,then standing before the demonstrator turns back toward the camera.",
+      "complete_visible_cycle": true,
+      "events_are": "Approximate visually reviewed operational brackets,not independently calibrated ground-truth boundaries.",
+      "clip_window": [
+        33.4,
+        37.0
+      ],
+      "event_midpoints_source_seconds": {
+        "descent_start": 68.6,
+        "bottom_reached": 70.4,
+        "ascent_start": 71.1,
+        "standing_reached": 71.8
+      },
+      "event_midpoints_clip_seconds": {
+        "descent_start": 33.6,
+        "bottom_reached": 35.4,
+        "ascent_start": 36.1,
+        "standing_reached": 36.8
+      }
+    }
+  ],
+  "acceptance_definitions": {
+    "stance": "Frontdensevalidsampleswithin\u00b110%selectedratioband;wider-than-bandisnonmatchbutunsupportedcorrectiondirection.",
+    "feet": "Frontdensevalidimage/worldsampleseitherbothbodyrelativeoutwardcomponents>0ornot. Thisisnotcalibratedtoeangle.",
+    "hips": "Sidesamplesfromrevieweddescentstartlowerbracketthroughbottomreachedupperbracket;prefixcomparison to firstrep sample,eligibleonlyafter>=10degreesbend;acceptedifhipback>0.",
+    "torso": "Sidesamplesinsideindependentlyreviewedconservativelowcore;acceptedwithinunchanged23.55278\u201330.63817degreeband;otherphasesnotcompared.",
+    "coverage": "For eachrep/component,showexpectedeligibleview/phase samples,observableeligiblemeasurements,accepted,rejected,coverage,all-sampled-match. Missing/phase-mismatchnot silentlypraised.",
+    "sampling": "112dense5Hzsamples;4offgridanchorsarechecksnotrateobservations. Samplingdoesnotprovebetween-framebehavior.",
+    "meaning": "Criterion/reference-matchrates,notmodelaccuracy,safetyprobability or anempiricalGaussianbellcurve."
+  },
+  "voice_policy": {
+    "new_corrective_focus": "stance",
+    "correction": "Firstsuccessfuladmitted49ssetupwideningevent,validuntil52s;mustnotinventcorrectionforotherbodyparts.",
+    "stance_affirmation": "First3consecutivefrontdensematchingsamplesat/after52s(separated0.2s),knownsetup/exercise;validuntil63.3. Changedoutcomeallowedbyqueue.",
+    "other_affirmations": "Use unchangedsource-supportedfeet55.2,hips65.666667,torso67.3actualevents fromcompletedv1;do not claimtheymeanallframesaccepted.",
+    "queue": {
+      "pause_seconds": 1.6,
+      "max_age_seconds": 12.0,
+      "voice": "Samantha",
+      "language": "English",
+      "words_per_minute": 185,
+      "rules": "Oneutteranceatatime;readycorrectionsbeforequeuedpraise,nointerruption;latestpendingpercomponent,exactdedupe;finishbeforecontext/boutend;preserve rawpredictions. No inventedseverity/repclock."
+    },
+    "presentation_source_seconds": [
+      49.0,
+      72.8
+    ]
+  },
+  "stop": "Cachedpixel/config/protectedfilefailure=>zeronewposes. Earlyactual49/50wideningfailure=>stopremainingbatchwithoutretuning/retry. Latermissingpose=>recordunobservable,do not retry. Anybudget/time/wrongactorfailure stopsnewcalls. Preservealloldrecords.",
+  "training_updates": 0,
+  "new_sources": 0
+}

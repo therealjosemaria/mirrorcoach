@@ -1,5 +1,17 @@
 # Training and development protocol
 
+Latest dense-replay lesson:publish actualper-rep criterionmatches and eligible
+coverage,notonlygoodcheckpoints. V2exposes mixedrates despite v1fourpositive
+moments;preservebothhistoricalscores. Outside a heuristicband is not independent
+evidence ofwrongform. Tinyangledepartures/pose- or phase-dependent proxies need
+audit before automaticallyspeakingcorrections. Realnarrowersetupguidance canbe
+tested without findinganintentionallybadrep orfittinganassumedGaussian. Keep
+rawflags visible evenwhen the newspoken-correction scope is one admitted action.
+The measurementpass wasfast;assembly exceeded itswallallowance. Recordoverrun
+andstopfurthersearch/inference,finishauthorizedverification,andreuseexisting
+metric/renderer tools ratherthancreatingmoreframework nextcycle. Spinalrounding
+andnewmodeltraining remainoutscope;focusnextononeexistingmeasurementinstability.
+
 Latest jointreplay lesson:four appropriate sampled cues plus non-overlapping
 speech do not establish every rep stayed within a reference range. Preserve raw
 decisions separately from queued/spoken messages;quiet/expiry must not hide bad
