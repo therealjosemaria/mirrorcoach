@@ -1,29 +1,26 @@
 # Mirror PT: current agent instructions
 
-Latest authorized posture transfer: hip-back-transfer-v1 FAILED and stopped
-at2of4allowed new pose calls. Read its RESULTS.md,PLAN.json,SUMMARY.json and
-POSE_EVIDENCE.json under benchmarks/training-runs/2026-11-04/. Washington upright
-W3passes;descent W1misses the required teaching cue;ascent W2UNRUN. Estimated hip
-back14.57pixels and knee bend31.08degrees pass those conditions,but hip down1.65
-pixels misses the unchanged3-pixel phase gate. Actual output is unresolved/no cue.
-Do not call this a transfer pass,form fault or general model failure. No threshold,
-chain,source/model/configuration change or training. Four original Healthfx
-predictions are exactly preserved.431tests+four subtests pass,two skips,existing
-warning. A wrapper view-tag mismatch was fixed in zero-image preflight;initial
-attempt/code/lock retained. Zero image-inference retries and no additional calls.
+Latest authorized increment: exercise-context-teaching-v1 passes9/9frozen
+eligibility cases using six cached observations from two exposed sources. Read
+its RESULTS.md,CONTRACT.json,results.json and SUMMARY.json under
+benchmarks/training-runs/2026-11-04/. Six allowed teaching opportunities and three
+inapplicable contexts pass. Washington unresolved phase can retain its uncertainty
+while known ongoing squat context permits “As you lower, move your hips back.”
+Standing before/between sets and ascent are allowed;unknown/other/ended exercise
+contexts get no squat cue. Clipped-view uncertainty stays cannot-assess;no observed
+defect is claimed. New adapter returns teaching candidates,not live speech events.
+Zero new model calls/training/acquisition;all6legacy predictions exact and stance
+preserved.453tests+four subtests pass,two optional skips,existing warning.
 
-Posture remains first;speed is deferred. docs/POSTURE_MILESTONE.md remains OPEN.
-The prior Healthfx4/4first-source result and stance component remain preserved.
-Latest user clarification supersedes the strict cue-timing proposal:positive
-source-grounded teaching can be said before/during or between sets of the known
-ongoing squat exercise,including standing. Near execution is preferred,not a hard
-phase pass/fail gate. Do not hardcode three sets. Observed movement/defect claims
-still need evidence;exercise context is not inferred from a lone standing image.
-Original scores and phase-specific parent-v1 criteria remain frozen for historical
-interpretation,not retroactively rescued or current authority to reject standing
-in a known active exercise. Version the context-based parent/task before new
-implementation or evaluation. No automatic training,
-threshold retuning,inference,new acquisition or exercise expansion follows.
+Active parent is docs/POSTURE_MILESTONE_V2.md,OPEN. The original phase-specific
+POSTURE_MILESTONE.md and Washington W1failure/W3pass/W2unrun remain frozen history;
+no old score is rescued. Known context in the new cases is explicitly supplied,
+not inferred from the videos or proof of actual set counts. Do not hardcode three
+sets. Next proposed step is one bounded causal exercise-context-to-coaching replay
+with existing footage/evidence,not automatically authorized. No training,new
+inference,source acquisition,model/threshold change or exercise expansion follows.
+Posture remains first;speed is deferred. Separate eligibility,raw perception,
+actual cue delivery and general coaching quality in every report.
 
 This file and `docs/TRAINING_HANDOFF.md` supersede historical next-action notes.
 Read the handoff, `docs/TRAINING_PROTOCOL.md`, and the latest committed cycle

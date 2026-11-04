@@ -1,28 +1,30 @@
-# Next: exercise-context teaching, with raw posture evidence kept separate
+# Context-teaching policy passes; next proposal is a complete offline event
 
-Posture first;speed remains deferred. [POSTURE_MILESTONE.md](POSTURE_MILESTONE.md)
-is OPEN. Preserve the working stance component and Healthfx4/4result.
+Posture first;speed remains deferred. [Parent v2](POSTURE_MILESTONE_V2.md) remains
+OPEN. The phase-specific [parent v1](POSTURE_MILESTONE.md) and old scores are history.
 
-The [unchanged Washington test](../benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/RESULTS.md)
-ended W3pass,W1fail,W2unrun after2of4pose calls. Its strict phase gate required
-3pixels of hip-down movement;the estimate was1.65pixels despite14.57pixels hip
-back and31.08degrees knee bend. Those outputs/scores/rules remain historical.
+**Completed:** [exercise-context-teaching-v1](../benchmarks/training-runs/2026-11-04/exercise-context-teaching-v1/RESULTS.md),
+9/9frozen cases:6allowed opportunities,3inapplicable contexts. Known ongoing squat
+context permits “As you lower, move your hips back” while preparing,in a set or
+between sets. Standing/ascent/unresolved phase do not block general teaching.
+Unknown/other/ended exercise contexts receive no squat instruction. Unobservable
+pose remains cannot-assess;no observed fault is claimed. Six legacy predictions
+and stance preserved.453tests+four subtests pass,two optional skips,existing
+warning. No new model calls,training,acquisition or paid compute.
 
-**Latest user direction:** affirmative source-grounded advice is useful before,
-during or between sets of the same known ongoing exercise,including standing.
-Near preparation/execution is preferred,not a hard timing pass/fail requirement.
-Do not assume three sets. A lone standing image does not establish active context;
-a planned/selected exercise or previously established context can supply it.
+The contexts are explicit fixtures representing a selected exercise/session state,
+not inferred activity,automatic set tracking or labels of actual video sets. The
+adapter produces eligible candidates,not spoken events. The old Washington W1
+failure/W3pass/W2unrun remain unchanged;this is a new task,not a rescued old score.
 
-**Next proposed bounded task:** version cue applicability around known ongoing
-squat-exercise context using existing saved evidence. Separate raw movement/phase
-observations from eligibility to offer the general instruction “As you lower,
-move your hips back.” Include standing within the known squat context as an
-allowed teaching opportunity,with another/ended exercise as inapplicable context.
-Do not claim an observed defect without evidence or force a correction when the
-reference is already followed. No extra body-part targets,manual timestamps,
-training,model swap,new sources or phase-threshold sweep is needed to define this.
+**Next proposed bounded task:** use existing footage/cached observations for one
+causal exercise-context-to-coaching replay. Establish the selected squat context,
+carry it through standing/execution/between-set windows,and stop squat advice when
+the exercise ends or changes. Demonstrate one specific delivered instruction,
+separately from raw pose/phase quality;do not require precise phase timing or
+speak the same cue every frame. Reuse existing components before new code/models.
 
-This is a prospective task change,not a retroactive Washington pass. Freeze its
-criteria before routing changes/tests. No further model calls,training or new
-experiment ran after the clarification. See the [recorded user direction](../benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/USER_DIRECTION.json).
+Freeze exact events,criteria and caps before execution. No new model inference,
+training,source acquisition,voice refinement,live hardware or automatic next run
+is authorized by this proposal. This closes the eligibility child,not parent-v2
+or the wider personal-trainer objective.

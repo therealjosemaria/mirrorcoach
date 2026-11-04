@@ -1,0 +1,198 @@
+{
+  "healthfx1": {
+    "source_id": "t_QsjDtqHN4",
+    "legacy_case": "H1",
+    "raw_visual_observation": {
+      "phase": "descent",
+      "relationship": "hips_back_with_knee_bending",
+      "evidence": {
+        "hip_vertical_delta_pixels": 20.54461097717285,
+        "knee_bend_change_degrees": 59.15922383575307,
+        "hip_back_relative_ankle_delta_pixels": 9.78240966796875
+      },
+      "observable": true
+    },
+    "legacy_prediction": {
+      "phase": "descent",
+      "relationship": "hips_back_with_knee_bending",
+      "action": "affirmative_teaching",
+      "cue": "As you lower, move your hips back.",
+      "instruction_purpose": "guided_reference_practice",
+      "correction_needed": null,
+      "evidence": {
+        "hip_vertical_delta_pixels": 20.54461097717285,
+        "knee_bend_change_degrees": 59.15922383575307,
+        "hip_back_relative_ankle_delta_pixels": 9.78240966796875
+      }
+    },
+    "raw_inputs": [
+      {
+        "path": "benchmarks/private/hip-back-guidance-v1/full0.json",
+        "sha256": "638e8fcc136e12f25d6e1a163c3281be3ef17f025c320270b606e4c539f1466d",
+        "source_pts_seconds": 64.6
+      },
+      {
+        "path": "benchmarks/private/hip-back-guidance-v1/full1.json",
+        "sha256": "834ea42172f5e31447e21d20c6b86f2a2507a14344d2b4b53c34d7614d003e08",
+        "source_pts_seconds": 65.666667
+      }
+    ]
+  },
+  "healthfx2": {
+    "source_id": "t_QsjDtqHN4",
+    "legacy_case": "H2",
+    "raw_visual_observation": {
+      "phase": "ascent",
+      "relationship": "hips_returning_forward",
+      "evidence": {
+        "hip_vertical_delta_pixels": -25.15561294555664,
+        "knee_bend_change_degrees": -84.99387858650455,
+        "hip_back_relative_ankle_delta_pixels": -21.262401580810547
+      },
+      "observable": true
+    },
+    "legacy_prediction": {
+      "phase": "ascent",
+      "relationship": "hips_returning_forward",
+      "action": "none",
+      "cue": null,
+      "instruction_purpose": null,
+      "correction_needed": null,
+      "evidence": {
+        "hip_vertical_delta_pixels": -25.15561294555664,
+        "knee_bend_change_degrees": -84.99387858650455,
+        "hip_back_relative_ankle_delta_pixels": -21.262401580810547
+      }
+    },
+    "raw_inputs": [
+      {
+        "path": "benchmarks/private/hip-back-guidance-v1/full2.json",
+        "sha256": "4263c7f30c15059a4b6fb720a9cc66440ca34937cadc46a6a352fa901fdddaba",
+        "source_pts_seconds": 67.3
+      },
+      {
+        "path": "benchmarks/private/hip-back-guidance-v1/full3.json",
+        "sha256": "a4f56fa7d9db8b9e30d3004731c60a23a97d689bfb91b2219118570f3700eccb",
+        "source_pts_seconds": 68.366667
+      }
+    ]
+  },
+  "healthfx3": {
+    "source_id": "t_QsjDtqHN4",
+    "legacy_case": "H3",
+    "raw_visual_observation": {
+      "phase": "motion_not_established",
+      "relationship": "upright_visible",
+      "observable": true
+    },
+    "legacy_prediction": {
+      "phase": "motion_not_established",
+      "relationship": "upright_visible",
+      "action": "none",
+      "cue": null,
+      "instruction_purpose": null,
+      "correction_needed": null
+    },
+    "raw_inputs": [
+      {
+        "path": "benchmarks/private/hip-back-guidance-v1/full3.json",
+        "sha256": "a4f56fa7d9db8b9e30d3004731c60a23a97d689bfb91b2219118570f3700eccb",
+        "source_pts_seconds": 68.366667
+      }
+    ]
+  },
+  "healthfx4": {
+    "source_id": "t_QsjDtqHN4",
+    "legacy_case": "H4",
+    "raw_visual_observation": {
+      "phase": "unobservable",
+      "relationship": "cannot_assess",
+      "reason": "Hip, knee or foot is not sufficiently visible/in frame",
+      "observable": false
+    },
+    "legacy_prediction": {
+      "phase": "unobservable",
+      "relationship": "cannot_assess",
+      "action": "cannot_assess",
+      "cue": null,
+      "instruction_purpose": null,
+      "correction_needed": null,
+      "reason": "Hip, knee or foot is not sufficiently visible/in frame"
+    },
+    "raw_inputs": [
+      {
+        "path": "benchmarks/private/hip-back-guidance-v1/torso0.json",
+        "sha256": "daa3780757283fbc387e0dc6456ae706abe4dd473a92b8b3175d9fd1778ac992",
+        "source_pts_seconds": 64.6
+      },
+      {
+        "path": "benchmarks/private/hip-back-guidance-v1/torso1.json",
+        "sha256": "47dfaa3679e8e29ba83f543dc6b99634c2ebe8cb792ee92a0548553dc04f34bf",
+        "source_pts_seconds": 65.666667
+      }
+    ]
+  },
+  "washington1": {
+    "source_id": "MdUaeVJGyR0",
+    "legacy_case": "W1",
+    "raw_visual_observation": {
+      "phase": "unresolved",
+      "relationship": "unresolved",
+      "evidence": {
+        "hip_vertical_delta_pixels": 1.6496872901916504,
+        "knee_bend_change_degrees": 31.08021337222206,
+        "hip_back_relative_ankle_delta_pixels": 14.568824768066406
+      },
+      "observable": true
+    },
+    "legacy_prediction": {
+      "phase": "unresolved",
+      "relationship": "unresolved",
+      "action": "none",
+      "cue": null,
+      "instruction_purpose": null,
+      "correction_needed": null,
+      "evidence": {
+        "hip_vertical_delta_pixels": 1.6496872901916504,
+        "knee_bend_change_degrees": 31.08021337222206,
+        "hip_back_relative_ankle_delta_pixels": 14.568824768066406
+      }
+    },
+    "raw_inputs": [
+      {
+        "path": "benchmarks/private/hip-back-transfer-v1/frame0.json",
+        "sha256": "ccd039b7c419f77753c9a20e76eb50e01e33f10232e3d4ad27a5dfa7552bcf9b",
+        "source_pts_seconds": 37.245125
+      },
+      {
+        "path": "benchmarks/private/hip-back-transfer-v1/frame1.json",
+        "sha256": "80dd7a6da075aa0e9372ca75d7f179b24467b14efba48538b5cb49ea3772dde1",
+        "source_pts_seconds": 39.665125
+      }
+    ]
+  },
+  "washington2": {
+    "source_id": "MdUaeVJGyR0",
+    "legacy_case": "W3",
+    "raw_visual_observation": {
+      "phase": "motion_not_established",
+      "relationship": "upright_visible",
+      "observable": true
+    },
+    "legacy_prediction": {
+      "phase": "motion_not_established",
+      "relationship": "upright_visible",
+      "action": "none",
+      "cue": null,
+      "instruction_purpose": null,
+      "correction_needed": null
+    },
+    "raw_inputs": [
+      {
+        "path": "benchmarks/private/hip-back-transfer-v1/frame0.json",
+        "sha256": "ccd039b7c419f77753c9a20e76eb50e01e33f10232e3d4ad27a5dfa7552bcf9b",
+        "source_pts_seconds": 37.245125
+      }
+    ]
+  }
+}

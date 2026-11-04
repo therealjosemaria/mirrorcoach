@@ -2,12 +2,25 @@
 
 **Archive date:** 3 November 2026 (UTC).
 **Repository:** `therealjosemaria/mirrorcoach`, private, branch `main`.
-**Current task:** Washington transfer failed after2pose calls;W3upright passed,
-W1descent missed the cue,and W2ascent was not run. See [NEXT_INCREMENT.md](NEXT_INCREMENT.md).
-[POSTURE_MILESTONE.md](POSTURE_MILESTONE.md) remains OPEN. Speed work is deferred;
-step152 and rejected training lineage remain unchanged.
+**Current task:** exercise-context-teaching-v1 passes9/9frozen eligibility cases
+with zero new model calls/training. [Parent v2](POSTURE_MILESTONE_V2.md) remains
+OPEN;see [NEXT_INCREMENT.md](NEXT_INCREMENT.md). Posture first,speed deferred.
+Step152/rejected training lineage and historical phase-specific scores unchanged.
 
-## Latest result: unchanged Washington transfer failed
+## Latest result: known exercise-context teaching policy passes
+
+Read `../benchmarks/training-runs/2026-11-04/exercise-context-teaching-v1/RESULTS.md`.
+One isolated eligibility adapter allows the source-grounded hip-back instruction
+before/during/between sets of a known bodyweight-squat exercise. Exact phase is
+not a hard timing gate. Nine cases pass:6allowed opportunities,3blocked unknown/
+other/ended contexts. Raw phases/visibility and all6legacy predictions unchanged.
+No observed defects claimed.453engineering tests+4subtests pass,two optional
+skips,existing warning. Contexts are supplied fixtures,not automatic recognition
+or actual-source set labels. Zero new inference,training,media or paid compute.
+This passes the policy child only;parent-v2 awaits a complete context-to-coaching
+replay. No automatic next run or broader coaching validation is claimed.
+
+## Previous result: unchanged Washington transfer failed
 
 Read `../benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/RESULTS.md`.
 Same rules/core model/selected chain;native640x360. Hip-back14.57pixels and knee

@@ -1,15 +1,12 @@
 # Training and development protocol
 
-Current priority: posture during squat movement; see POSTURE_MILESTONE.md and
-NEXT_INCREMENT.md. Speed-source work is deferred. The 4 November reset defined
-a task only. The subsequently authorized hip-back-guidance-v1 passes4/4frozen
-first-source cases with four new pose calls/two cached poses and no training.
-The subsequent unchanged Washington transfer failed W1 after2pose calls:hip-down
-1.65pixels missed the3-pixel phase guard despite hip-back/knee-bend signals. W3
-passed,W2unrun;original4Healthfx cases identical. Parent remains OPEN. No automatic
-retuning,training or next run. User subsequently clarified set-context teaching
-opportunities below;version those criteria before new routing/evaluation. Read
-hip-back-transfer-v1/RESULTS.md.
+Current priority: posture teaching within the known ongoing exercise. Active
+parent:[POSTURE_MILESTONE_V2.md](POSTURE_MILESTONE_V2.md),OPEN. Latest child
+exercise-context-teaching-v1 passes9/9supplied-context eligibility cases with
+zero new model calls/training and6/6exact legacy predictions. This is policy
+routing evidence,not automatic set recognition or improved pose accuracy. The
+old Washington strict-phase failure and parent-v1 remain frozen history. No next
+run is automatically authorized;read NEXT_INCREMENT.md. Speed remains deferred.
 
 Historical training context: Jose resumed bounded development after the archive on3November.
 The authorized field-balanced pilot completed and was rejected. This document
@@ -34,7 +31,7 @@ The original protocol is preserved in `history/` for historical interpretation.
 
 ### Priority and parent milestone gate
 
-The active parent is [POSTURE_MILESTONE.md](POSTURE_MILESTONE.md). Posture during
+The active parent is [POSTURE_MILESTONE_V2.md](POSTURE_MILESTONE_V2.md). Posture during
 movement remains ahead of tempo/count work until this bounded parent passes or
 Jose explicitly changes priority after seeing the tradeoff. Preserve completed
 stance setup. A latest-next-action note is not evidence that a pivot is justified.

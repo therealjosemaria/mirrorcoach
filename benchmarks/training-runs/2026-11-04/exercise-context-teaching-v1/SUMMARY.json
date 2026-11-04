@@ -1,0 +1,33 @@
+{
+  "status": "eligibility_policy_pass",
+  "parent_v2_status": "OPEN",
+  "policy_cases": 9,
+  "allowed_opportunities_correct": 6,
+  "inapplicable_contexts_correct": 3,
+  "legacy_predictions_identical": 6,
+  "source_recordings": 2,
+  "unique_cached_observations": 6,
+  "context_origin": "explicit supplied fixtures;not automatic recognition or labels of actual sets in source videos",
+  "new_model_calls": 0,
+  "training_updates": 0,
+  "new_acquisition": 0,
+  "paid_compute": 0,
+  "pose_code_rules_thresholds_changed": false,
+  "observed_defect_claims": 0,
+  "speech_delivery_or_live_integration_tested": false,
+  "started_at_utc": "2026-11-04T03:13:23+00:00",
+  "evaluation_review_recorded_at_utc": "2026-11-04T03:22:31.022555+00:00",
+  "elapsed_seconds_through_evaluation_review": 548.022796,
+  "budget_seconds": 1800,
+  "engineering_tests": {
+    "passed": 453,
+    "subtests_passed": 4,
+    "optional_skips": 2,
+    "warnings": 1,
+    "warning": "pre-existing unknown asyncio_default_fixture_loop_scope config"
+  },
+  "actual_cue": "As you lower, move your hips back.",
+  "old_Washington_result": "W1failed/W3passed/W2unrun preserved;not rescored",
+  "bounded_gain": "Known ongoing-exercise context allows specific source-grounded teaching without exact phase gating;observations and uncertainty preserved.",
+  "remaining_gap": "Complete causal context-to-coaching replay;automatic context recognition,posture accuracy and live delivery remain unvalidated."
+}

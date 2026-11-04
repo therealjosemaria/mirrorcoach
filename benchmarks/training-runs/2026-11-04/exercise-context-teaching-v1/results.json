@@ -1,0 +1,254 @@
+{
+  "status": "policy_pass",
+  "rows": [
+    {
+      "case": "C2",
+      "observation_id": "washington1",
+      "context": {
+        "known": true,
+        "exercise": "bodyweight_squat",
+        "window": "in_set"
+      },
+      "prediction": {
+        "eligible": true,
+        "cue": "As you lower, move your hips back.",
+        "instruction_purpose": "source_grounded_affirmative_teaching",
+        "observed_correction": null,
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0"
+        ],
+        "visual_observation": {
+          "phase": "unresolved",
+          "relationship": "unresolved",
+          "evidence": {
+            "hip_vertical_delta_pixels": 1.6496872901916504,
+            "knee_bend_change_degrees": 31.08021337222206,
+            "hip_back_relative_ankle_delta_pixels": 14.568824768066406
+          },
+          "observable": true
+        },
+        "reason": "known_ongoing_squat_exercise"
+      },
+      "passed": true
+    },
+    {
+      "case": "C6",
+      "observation_id": "washington2",
+      "context": {
+        "known": false,
+        "exercise": "bodyweight_squat",
+        "window": "in_set"
+      },
+      "prediction": {
+        "eligible": false,
+        "cue": null,
+        "instruction_purpose": null,
+        "observed_correction": null,
+        "source_ids": [],
+        "visual_observation": {
+          "phase": "motion_not_established",
+          "relationship": "upright_visible",
+          "observable": true
+        },
+        "reason": "exercise_context_unknown"
+      },
+      "passed": true
+    },
+    {
+      "case": "C1",
+      "observation_id": "healthfx1",
+      "context": {
+        "known": true,
+        "exercise": "bodyweight_squat",
+        "window": "in_set"
+      },
+      "prediction": {
+        "eligible": true,
+        "cue": "As you lower, move your hips back.",
+        "instruction_purpose": "source_grounded_affirmative_teaching",
+        "observed_correction": null,
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0"
+        ],
+        "visual_observation": {
+          "phase": "descent",
+          "relationship": "hips_back_with_knee_bending",
+          "evidence": {
+            "hip_vertical_delta_pixels": 20.54461097717285,
+            "knee_bend_change_degrees": 59.15922383575307,
+            "hip_back_relative_ankle_delta_pixels": 9.78240966796875
+          },
+          "observable": true
+        },
+        "reason": "known_ongoing_squat_exercise"
+      },
+      "passed": true
+    },
+    {
+      "case": "C3",
+      "observation_id": "washington2",
+      "context": {
+        "known": true,
+        "exercise": "bodyweight_squat",
+        "window": "preparing"
+      },
+      "prediction": {
+        "eligible": true,
+        "cue": "As you lower, move your hips back.",
+        "instruction_purpose": "source_grounded_affirmative_teaching",
+        "observed_correction": null,
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0"
+        ],
+        "visual_observation": {
+          "phase": "motion_not_established",
+          "relationship": "upright_visible",
+          "observable": true
+        },
+        "reason": "known_ongoing_squat_exercise"
+      },
+      "passed": true
+    },
+    {
+      "case": "C4",
+      "observation_id": "washington2",
+      "context": {
+        "known": true,
+        "exercise": "bodyweight_squat",
+        "window": "between_sets",
+        "planned_sets": 5,
+        "set_index": 4
+      },
+      "prediction": {
+        "eligible": true,
+        "cue": "As you lower, move your hips back.",
+        "instruction_purpose": "source_grounded_affirmative_teaching",
+        "observed_correction": null,
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0"
+        ],
+        "visual_observation": {
+          "phase": "motion_not_established",
+          "relationship": "upright_visible",
+          "observable": true
+        },
+        "reason": "known_ongoing_squat_exercise"
+      },
+      "passed": true
+    },
+    {
+      "case": "C5",
+      "observation_id": "healthfx2",
+      "context": {
+        "known": true,
+        "exercise": "bodyweight_squat",
+        "window": "in_set"
+      },
+      "prediction": {
+        "eligible": true,
+        "cue": "As you lower, move your hips back.",
+        "instruction_purpose": "source_grounded_affirmative_teaching",
+        "observed_correction": null,
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0"
+        ],
+        "visual_observation": {
+          "phase": "ascent",
+          "relationship": "hips_returning_forward",
+          "evidence": {
+            "hip_vertical_delta_pixels": -25.15561294555664,
+            "knee_bend_change_degrees": -84.99387858650455,
+            "hip_back_relative_ankle_delta_pixels": -21.262401580810547
+          },
+          "observable": true
+        },
+        "reason": "known_ongoing_squat_exercise"
+      },
+      "passed": true
+    },
+    {
+      "case": "C7",
+      "observation_id": "washington1",
+      "context": {
+        "known": true,
+        "exercise": "leg_extension",
+        "window": "in_set"
+      },
+      "prediction": {
+        "eligible": false,
+        "cue": null,
+        "instruction_purpose": null,
+        "observed_correction": null,
+        "source_ids": [],
+        "visual_observation": {
+          "phase": "unresolved",
+          "relationship": "unresolved",
+          "evidence": {
+            "hip_vertical_delta_pixels": 1.6496872901916504,
+            "knee_bend_change_degrees": 31.08021337222206,
+            "hip_back_relative_ankle_delta_pixels": 14.568824768066406
+          },
+          "observable": true
+        },
+        "reason": "outside_selected_exercise"
+      },
+      "passed": true
+    },
+    {
+      "case": "C8",
+      "observation_id": "washington2",
+      "context": {
+        "known": true,
+        "exercise": "bodyweight_squat",
+        "window": "ended"
+      },
+      "prediction": {
+        "eligible": false,
+        "cue": null,
+        "instruction_purpose": null,
+        "observed_correction": null,
+        "source_ids": [],
+        "visual_observation": {
+          "phase": "motion_not_established",
+          "relationship": "upright_visible",
+          "observable": true
+        },
+        "reason": "no_known_ongoing_exercise_window"
+      },
+      "passed": true
+    },
+    {
+      "case": "C9",
+      "observation_id": "healthfx4",
+      "context": {
+        "known": true,
+        "exercise": "bodyweight_squat",
+        "window": "in_set"
+      },
+      "prediction": {
+        "eligible": true,
+        "cue": "As you lower, move your hips back.",
+        "instruction_purpose": "source_grounded_affirmative_teaching",
+        "observed_correction": null,
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0"
+        ],
+        "visual_observation": {
+          "phase": "unobservable",
+          "relationship": "cannot_assess",
+          "reason": "Hip, knee or foot is not sufficiently visible/in frame",
+          "observable": false
+        },
+        "reason": "known_ongoing_squat_exercise"
+      },
+      "passed": true
+    }
+  ],
+  "unrun": []
+}

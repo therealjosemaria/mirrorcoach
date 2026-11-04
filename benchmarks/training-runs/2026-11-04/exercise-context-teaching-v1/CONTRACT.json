@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-11-04T03:13:23+00:00",
+  "base_commit": "81fac7f13cbdc451a7ee93113a497d5f0f8dfee8",
+  "parent_version": "docs/POSTURE_MILESTONE_V2.md",
+  "question": "Can specific source-grounded hip-back teaching be offered throughout a known ongoing squat exercise without phase timing blocking it or manufacturing observed corrections?",
+  "one_change": "New instruction-eligibility adapter uses explicit exercise context; saved pose observations and original phase/visibility rules remain unchanged.",
+  "maximum_elapsed_seconds": 1800,
+  "maximum_new_model_calls": 0,
+  "training_updates": 0,
+  "new_acquisition": 0,
+  "paid_compute": 0,
+  "source_recordings": 2,
+  "unique_observation_records": 6,
+  "context_provenance": "Explicit evaluation fixtures representing known workout selection/session context. Not inferred from video and not claims about the recordings actual sets, exercise labels or transitions.",
+  "source_roles": "Both sources already exposed; retain official training_pool and prior Healthfx development_validation/Washington prepared_only roles. No fresh validation/training claim.",
+  "expected_cue": "As you lower, move your hips back.",
+  "instruction_type": "source_grounded_affirmative_teaching",
+  "source_ids": [
+    "t_QsjDtqHN4",
+    "MdUaeVJGyR0"
+  ],
+  "cases": [
+    {
+      "id": "C1",
+      "observation_id": "healthfx1",
+      "context": {
+        "known": true,
+        "exercise": "bodyweight_squat",
+        "window": "in_set"
+      },
+      "expected_eligible": true,
+      "expected_cue": "As you lower, move your hips back.",
+      "reason": "supported descent within known squat exercise"
+    },
+    {
+      "id": "C2",
+      "observation_id": "washington1",
+      "context": {
+        "known": true,
+        "exercise": "bodyweight_squat",
+        "window": "in_set"
+      },
+      "expected_eligible": true,
+      "expected_cue": "As you lower, move your hips back.",
+      "reason": "unresolved phase within known squat exercise"
+    },
+    {
+      "id": "C3",
+      "observation_id": "washington2",
+      "context": {
+        "known": true,
+        "exercise": "bodyweight_squat",
+        "window": "preparing"
+      },
+      "expected_eligible": true,
+      "expected_cue": "As you lower, move your hips back.",
+      "reason": "upright before a known squat set"
+    },
+    {
+      "id": "C4",
+      "observation_id": "washington2",
+      "context": {
+        "known": true,
+        "exercise": "bodyweight_squat",
+        "window": "between_sets",
+        "planned_sets": 5,
+        "set_index": 4
+      },
+      "expected_eligible": true,
+      "expected_cue": "As you lower, move your hips back.",
+      "reason": "upright between sets; supplied count is not a video label"
+    },
+    {
+      "id": "C5",
+      "observation_id": "healthfx2",
+      "context": {
+        "known": true,
+        "exercise": "bodyweight_squat",
+        "window": "in_set"
+      },
+      "expected_eligible": true,
+      "expected_cue": "As you lower, move your hips back.",
+      "reason": "ascent within known squat exercise"
+    },
+    {
+      "id": "C6",
+      "observation_id": "washington2",
+      "context": {
+        "known": false,
+        "exercise": "bodyweight_squat",
+        "window": "in_set"
+      },
+      "expected_eligible": false,
+      "expected_cue": null,
+      "reason": "standing does not establish an exercise context"
+    },
+    {
+      "id": "C7",
+      "observation_id": "washington1",
+      "context": {
+        "known": true,
+        "exercise": "leg_extension",
+        "window": "in_set"
+      },
+      "expected_eligible": false,
+      "expected_cue": null,
+      "reason": "squat instruction is not for another known exercise"
+    },
+    {
+      "id": "C8",
+      "observation_id": "washington2",
+      "context": {
+        "known": true,
+        "exercise": "bodyweight_squat",
+        "window": "ended"
+      },
+      "expected_eligible": false,
+      "expected_cue": null,
+      "reason": "the squat exercise has ended"
+    },
+    {
+      "id": "C9",
+      "observation_id": "healthfx4",
+      "context": {
+        "known": true,
+        "exercise": "bodyweight_squat",
+        "window": "in_set"
+      },
+      "expected_eligible": true,
+      "expected_cue": "As you lower, move your hips back.",
+      "reason": "general teaching may be offered, but clipped-view observation stays cannot-assess"
+    }
+  ],
+  "first_check": [
+    "C2",
+    "C6"
+  ],
+  "success": "9/9 policy cases, raw observations unchanged, observed_correction always null, correct source-supported cue/purpose only when eligible, exact 6/6 legacy predictions and protected source/code/results preserved.",
+  "stop": "Stop on early case failure, unsupported output, protected regression, changed criteria or effort cap; no model inference/training/scope expansion.",
+  "protected_files": {
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/motion-results.json": "bf6420640fd5cde982fd0b07a935f113724c7fa5d5f63adcfbf3a4f2cf374da8",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/controls-results.json": "4ee88620cec241e79aad4f05507e66346aba28414744bfdd51ac41e728a61167",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/PLAN.json": "3f44998a4c250099b178c963fc57e80a4a13a510f808d3bbfa512a78276ce9b0",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/POSE_EVIDENCE.json": "5cfd351358a27d7e9d93c2082bfb4c620b80b4a9544a2cceb9f644a30320d8e5",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/RESULTS.md": "57c1a02ec8ad80b7d16c61c903bd415c7b44558cb8b46482d0ea12120e1407dc",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/CODE_LOCK.json": "fc3c03aece24e6fe2cee2c33aae59f59b9fed202361e3455bb3d02681728511d",
+    "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/descent-result.json": "dda52d164a4044012373ca496527e466afed78009635040ab5b913f4d0b21448",
+    "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/upright-result.json": "77e842a96cf6fd50c840a4dbfc870f87b3af884e69e3e3882fc9ee29798dcc7f",
+    "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/PLAN.json": "d38c70f6e48b75c5abc36f1f9f67dfb69140440be5f8ce80bd18cf3515350765",
+    "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/POSE_EVIDENCE.json": "ad2c8595aae949a08a6bc258e0840acc3caa0577585104057d14ca2708ebc211",
+    "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/RESULTS.md": "2f218888e708f63db0222fe349f77bbf12331e7a265a972e61820af720c162da",
+    "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/CODE_LOCK.json": "26709c9a3f78dc7e79a8215e7ec7fd395fdc3c6c042c13908483250d65a8e29e"
+  },
+  "legacy_protection_manifest": "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/PLAN.json",
+  "parent_closure": "Child eligibility policy only; parent-v2 remains OPEN pending a complete context-to-coaching replay rather than isolated supplied-context cases."
+}
