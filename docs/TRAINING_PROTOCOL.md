@@ -1,5 +1,13 @@
 # Training and development protocol
 
+Latest user-authorized crop lesson:foot-runna-crop-v1 retains the intended woman
+and gets specific foot affirmation with unchangedmodel/rule,one detection. Freeze
+the exactsource,croprectangle,pixel/filehashes and transformed actorcoordinates
+before inference;preserve retainedpixels losslessly. Record this newtask separately
+from the originalfailed whole-image selection. A supplied fixedcrop can remove
+a distractor,but does not validate automaticsubjectselection or realcorrections.
+Stance and hip results remain protected. No further crop/retry automatically follows.
+
 Latest user clarification:feet/hips use professional-source practices as explicit
 criteria applied to CURRENT image/movement. A second trainer target image or a
 same-person paired demonstration is not required. Do not make a bad-form catalogue,

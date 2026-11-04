@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-11-04T08:00:25+00:00",
+  "maximum_seconds": 1800,
+  "question": "Does the single explicit woman-only crop resolve originalFD2wrong-person selection and yield grounded current-image foot feedback under unchanged rule?",
+  "source": {
+    "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/foot_position_training_2026-11-03/frames/foot-only-runna-toe-direction/7.jpg",
+    "sha256": "ec9a3bf096736bf592c613408f057d91c365f4da688cce6c33e4d2eee28f60c3",
+    "image_size": [
+      854,
+      480
+    ],
+    "source_id": "P-yaD24bUE8",
+    "source_seconds": 16.76,
+    "official_role": "training_pool",
+    "exposure": "Same exposed RunnaFD2image;not new source or fresh validation."
+  },
+  "crop": {
+    "path": "/Users/josemosciaro/meta_pt/benchmarks/private/foot-runna-crop-v1/runna-woman-crop.png",
+    "rectangle_ltrb": [
+      280,
+      25,
+      450,
+      480
+    ],
+    "image_size": [
+      170,
+      455
+    ],
+    "sha256": "b011ccb3799322455422d6c7bc1045e539e62877db5f5e54fbb073562c51511a",
+    "rgb_pixel_sha256": "8f0a0bc46d3b91c71f2aa65c765c0a832ca36a0ccfeb47692e446bc34f7958ff",
+    "transformation": "One exact integer pixel crop;RGBdecode to losslessPNG;no resize,rotation,padding or second crop.",
+    "review": "Original inspected before rectangle choice. Complete intended woman,shoulders/hips/bothshoes visible. Male trainer excluded. Tiny mirror-edge fragment is not a complete competing person."
+  },
+  "actor_mapping": {
+    "original_normalized_hip_box": [
+      0.25,
+      0.25,
+      0.53,
+      0.85
+    ],
+    "mapped_crop_normalized_hip_box": [
+      0,
+      0.2087912087912088,
+      1,
+      0.8417582417582418
+    ],
+    "method": "Intersect original intended-personhip box with crop in sourcepixels,then subtract croporigin and divide by cropsize. Same underlying source region;not a new actor threshold."
+  },
+  "expected": "affirmation",
+  "expected_message": "Good. Keep your toes slightly turned outward.",
+  "expected_evidence": "Same visibly slight-outwardshoe directions as originalRunna16.76s;crop retainedpixels exactly,not new pose labels from modeloutput.",
+  "messages": {
+    "affirmation": "Good. Keep your toes slightly turned outward.",
+    "adjustment": "Turn your toes slightly outward."
+  },
+  "basis": "u=normalize(shoulder_midpoint-ankle_midpoint);lateral=normalize(mean(left-minus-right shoulder and hip vectors) projected perpendicular to u);foot axes=normalized heel-to-toe projected perpendicular to u;left outward=dot(left_axis,lateral),right outward=-dot(right_axis,lateral).Both positive=>affirmation;otherwise=>practice suggestion.",
+  "limits": "This is a model-estimated body plane,not gravity/floor calibration or precise toe yaw/slightness magnitude. Three positive sources cannot establish correction accuracy. Model accuracy under camera changes is unverified. No whole-squat judgement.",
+  "minimum_visibility": 0.6,
+  "degenerate_vector_epsilon": 1e-08,
+  "configuration": {
+    "static_image_mode": true,
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "enable_segmentation": false,
+    "min_detection_confidence": 0.5
+  },
+  "mediapipe": "0.10.21",
+  "model_assets": {
+    "modules/pose_landmark/pose_landmark_full.tflite": {
+      "sha256": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+      "bytes": 6440512
+    },
+    "modules/pose_detection/pose_detection.tflite": {
+      "sha256": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c",
+      "bytes": 2959046
+    }
+  },
+  "caps": {
+    "new_pose_calls": 1,
+    "preflight_image_calls": 0,
+    "training_updates": 0,
+    "generative_calls": 0,
+    "new_videos": 0
+  },
+  "stop": "Exactlyoneimagecall;technicalfailure/wrongperson/geometryoroutputfailure stops withoutretry,crop/model/threshold/basischange. Preserve originalFD2failure andFD3unrun;do not claim fullcomponentpass.",
+  "baseline_contract_path": "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-04/foot-practice-baseline-v1/CONTRACT.json",
+  "baseline_contract_sha256": "3b9d535ddd67eab6d09930434c0a894a292bdb89a366152c3b92255589e03c21"
+}

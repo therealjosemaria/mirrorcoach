@@ -1,0 +1,42 @@
+{
+  "prediction": {
+    "outcome": "affirmation",
+    "message": "Good. Keep your toes slightly turned outward.",
+    "evidence": {
+      "model_left_outward_component": 0.4384836474357869,
+      "model_right_outward_component": 0.2075782758554166,
+      "estimated_up": [
+        0.029264329058452342,
+        -0.9909318633871992,
+        -0.1311397772177909
+      ],
+      "estimated_body_left": [
+        0.8258312324552448,
+        -0.04994688052025236,
+        0.5617010634027204
+      ],
+      "model_left_foot_axis": [
+        0.8682451973932729,
+        0.09020525274322573,
+        -0.487866057008527
+      ],
+      "model_right_foot_axis": [
+        0.3794664154636427,
+        0.1323880430557766,
+        -0.9156847959811477
+      ]
+    },
+    "assessed_practice": "outward foot direction in estimated body-relative plane"
+  },
+  "error": null,
+  "passed": true,
+  "new_pose_calls": 1,
+  "crop_hip_midpoint": [
+    0.42703554034233093,
+    0.4968598484992981
+  ],
+  "raw_sha256": "089341d1ee2c829249cb905cc403ffacc6d429460537370bbbdf8f454e8053ff",
+  "overlay_sha256": "1daa2b1608ab3d6edd0c67ddd34b5a375978e776e81bb5d746fabe2e4db15c4c",
+  "real_correction_accuracy": "UNMEASURED",
+  "full_foot_milestone": "NOT_ESTABLISHED"
+}

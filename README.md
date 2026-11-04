@@ -9,8 +9,9 @@ are retained for compatibility.
 **Current direction (4 November 2026):** preselected squat posture:stance width,
 foot direction,hip positioning and back posture. Stance's narrow offline milestone
 is preserved. New hip criterion affirms2real following windows;real adjustments
-remain unmeasured. Foot3D-features affirm1image,then stop on wrong-person selection
-in a second;third unrun. Spine estimator is feasibility only. No training. Feet/
+remain unmeasured. Foot3D-features affirm FormFirst and a separately authorized
+woman-onlyRunna crop;originalwrong-person stop/third unrun stay preserved.
+Spine estimator is feasibility only. No training. Feet/
 hips use sourced practices and current movement;no runtime trainer image required.
 See [current component results](benchmarks/training-runs/2026-11-04/squat-components-v1/RESULTS.md).
 

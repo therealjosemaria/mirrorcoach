@@ -1,5 +1,20 @@
 # Mirror PT: current agent instructions
 
+Latest separately authorized foot-runna-crop-v1 PASSED after exactly1detection:
+"Good. Keep your toes slightly turned outward." FrozenRunna16.76s crop
+[280,25,450,480]=>170x455losslessPNG,retainswoman's fullbody/bothshoes,excludes
+trainer. Samefoot rule/model/configuration;actorbox transformed to cropped pixel
+coordinates beforecall. Constructor0images,no retry/resize/training. Source/crop
+pixelhashes and42protected stance/hip/priorfoot files verified unchanged.
+3isolatedtests+494fullsuite tests+4subtests pass,two skips,existing warning.
+Read benchmarks/training-runs/2026-11-04/foot-runna-crop-v1/RESULTS.md and ACTUAL.json.
+OriginalFD2wrong-person failure andFD3UNRUN stay frozen;new positive does not
+retroactively rescue that run. Feet now have2selected positive examples including
+the croppedRunna;real adjustmentaccuracy and general automaticperson selection
+remain unvalidated. Stance/hip results preserved,no nextcall/training authorized.
+Back/spine remains candidatefeasibility,not installed/tested;see its plan before
+any setup. Samecoaching framework is reusable,but backmeasurement is not ready.
+
 Current user scope:preselected bodyweight squat,with4components:stance width,
 foot direction,hip positioning,and back posture. English only;two coaching
 outcomes:specific affirmation or sourced-practice adjustment. No tempo,glasses,

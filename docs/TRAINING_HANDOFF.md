@@ -8,6 +8,20 @@ coaching outcomes only:affirmation or sourced-practice adjustment. Current-perso
 assessment for feet/hips requires no trainer target image or paired-demo prerequisite.
 Read [NEXT_INCREMENT.md](NEXT_INCREMENT.md). No tempo,glasses,count or recognition.
 
+## Latest: one frozen Runna woman crop passes foot affirmation
+
+Read `../benchmarks/training-runs/2026-11-04/foot-runna-crop-v1/RESULTS.md`.
+User explicitly authorized crop and1detection. Frozen rectangle280,25,450,480
+retains170x455pixels without resize/rotation/re-encodingloss. Correct woman selected;
+actual output:"Good. Keep your toes slightly turned outward." Samepose assets,
+configuration and corefoot rule.3isolated tests and494fullsuite+4subtests pass,
+two optional skips,existing warning.42stance/hip/priorfoot protectedfiles unchanged.
+OriginalRunna failure/Navyunrun remain historical;this is a new task pass,not a
+rescore. Real foot adjustmentaccuracy stillunmeasured;manual frozen crop is not
+general persontracking. No training/newsource or automaticnext experiment.
+Back canreuse thecoachingstructure,butspine model assets/runtime/shapeassessment
+have not been verified;its candidateplan remains unexecuted.
+
 ## Latest: hip affirmation implemented; foot baseline stops on wrong person
 
 Read `../benchmarks/training-runs/2026-11-04/squat-components-v1/RESULTS.md`.
