@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "prepared_at_utc": "2026-11-04T15:39:50.905130+00:00",
+  "status": "NOT_EXECUTED_WAIT_ROOT_GATE_PASS",
+  "selection_sha256": "8421c0d4f13bb13f321cf190adb78468101e1eb08370a7a5d8a54461b623c561",
+  "source_order": [
+    "l83R5PblSMA",
+    "Ul2idJKmpAc",
+    "xqvCmoLULNY",
+    "B1-PSPaVhFs",
+    "iiKn5FiVUjI",
+    "3gqTBy0KlxM",
+    "BADXwVRkyO8",
+    "B5qiRNa2BBM"
+  ],
+  "early_check_sources": [
+    "l83R5PblSMA",
+    "Ul2idJKmpAc"
+  ],
+  "required_gate": "Explicit root continuity PASS plus frozen reference assessment protocol",
+  "max_test_sources": 8,
+  "max_section_seconds_each": 30,
+  "max_review_contact_frames_per_source": 16,
+  "max_packet_frame_hz": 5,
+  "max_packet_frames_each": 150,
+  "aggregate_mac_media_byte_cap": 20000000,
+  "video_format": "H264,CRF26,presetveryfast,yuv420p,noaudio",
+  "raster": "Full frame; preserve aspect ratio; maximum long side640; no person crop/blackpadding policy changes after scoring",
+  "native_frame_selection": "After section freeze, nearest native decoded PTS to5Hz section targets; retain native index/sourcePTS map; no image interpolation",
+  "section_selection": "First clear contiguous standalone standardbodyweight squat demonstration with setup where available; start/end/view/actor/context and componenteligible/noteligible frozen before pose inference. A source with no eligible passage remains notadmitted; no replacement.",
+  "review_boundary": "At most16uniformcoarsecontactframes tolocate standalone demonstration; no model outputs or inference used for admission. Exact smallwindow may be watched after root gate toconfirm context; do not inspect transcripts for coaching labels fromtest sources.",
+  "output_metadata": [
+    "source_id",
+    "registered_source_sha256",
+    "section_start_end",
+    "intended_actor",
+    "exercise_variation",
+    "view_windows",
+    "component_eligibility",
+    "expected_visible_coaching_opportunities",
+    "native_frame_pts_map",
+    "packet_sha256",
+    "packet_bytes"
+  ],
+  "no_new_acquisition": true,
+  "no_pose_calls": true,
+  "no_training": true,
+  "no_dependencies": true
+}

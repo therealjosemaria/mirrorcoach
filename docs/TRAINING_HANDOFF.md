@@ -1,5 +1,17 @@
 # Mirror PT — portable training and pipeline handoff
 
+## Latest: continuity passes; twenty-source expansion stops at early hip gap
+
+Read `../benchmarks/training-runs/2026-11-05/stance-continuity-v1/RESULTS.md`
+and `../benchmarks/training-runs/2026-11-05/squat-reference-expansion-v1/RESULTS.md`.
+Continuity retains supportedstance with suppliedvisiblechange/contextsignals,
+not automaticfoottracking. Expanded12reference review completed;only2of8tests
+opened. FITTRfeet17/17supportedaffirmations;PureGymhips0/4usable duefixedleft-leg
+visibility,notmissingwholepose. GateFAIL,remaining6UNRUN/unopened.71poses,no
+retry/training/chainchange.565combinedtests+4subtests pass,two skips,existingwarning.
+No broadernumericstance/torso bands justified. Proposednext:cached-only setup
+visiblelegselection andlocking,preserveHealthfx;notrunorautomaticallyapproved.
+
 **Archive date:** 3 November 2026 (UTC).
 **Repository:** `therealjosemaria/mirrorcoach`, private, branch `main`.
 **Current task:** four-component preselected squat coach:preserved stance width,

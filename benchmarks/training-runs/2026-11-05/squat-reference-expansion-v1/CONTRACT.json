@@ -1,0 +1,28 @@
+{
+  "task": "squat-reference-expansion-v1",
+  "freeze_stage": "Reference review completed; test source contents still unopened",
+  "parent": "Useful source-grounded English squat posture coaching; stance, feet, hip-back and torso inclination",
+  "source_count": 20,
+  "reference_sources": 12,
+  "development_test_sources": 8,
+  "split": "All training_pool; original roles/exposure unchanged. Disjoint known families/components between12reference and8test. Not official validation or final testing.",
+  "source_manifest": "selection/MANIFEST.json",
+  "source_manifest_sha256": "8421c0d4f13bb13f321cf190adb78468101e1eb08370a7a5d8a54461b623c561",
+  "reference_material": ["references/CUE_LIBRARY.json", "references/VISUAL_ADMISSION.json"],
+  "reference_findings": "Hinge deep mobility stretch excluded from standard-pattern aggregation, retained in12source denominator; no replacement. Forward or slightly outward feet are accepted alternatives in several sources. No universal torso/stance/foot-angle band justified.",
+  "baseline": "Preserve existing stance/foot/hip/torso policies and prior outputs. Continuity uses supplied reviewed change/context events. Do not call a changed rawratio a footmovement.",
+  "assessment_rules": {
+    "stance": "Unchanged selected same-person setup reference +/-10%. No global width threshold or automatic borrowed trainer target. If no independently selected compatible target, record an uncovered stance opportunity, not a faulty stance or invented affirmation.",
+    "feet": "Unchanged existing body-relative world landmark outward-sign policy, required image/world visibility>=0.6, only admitted single intended person with feet visible. Score any unsupported unsolicited correction of visibly acceptable forward feet as a coaching failure; do not post-hoc exclude it to save the sign rule.",
+    "hips": "Unchanged existing observable near-side hip/ankle/knee measurement and hip-back direction; >=10degree knee-bending evidence during independently admitted lowering, facing supplied. Explicitly wrong-view or non-lowering samples not scored as faults.",
+    "torso": "Preserve original Healthfx selected near-side low-position target and band. Do not transfer that source-specific band to arbitrary new people/views/depths or pool all12sources. Record missing comparable reference coverage. Geometry preparation is descriptive only, not an automatically approved new coaching criterion."
+  },
+  "test_admission": "After this freeze and continuityPASS, inspect source pixels without model outputs to freeze one<=30s standardbodyweight section, intended actor, views/cuts/repositioning, lowering windows, visible accepted patterns and potential action opportunities. Preserve titles and source times. No post-prediction crop/section/rule changes.",
+  "early_test_order": ["l83R5PblSMA", "Ul2idJKmpAc"],
+  "early_gate": "Run only these2first after packet hashes/context labels freeze. Require a useful supported eligible cue per assessable recording, zero unsupported corrections/affirmations and no protected regression. A systematic perception/applicability/coaching failure stopsremaining6; preserve failedoutputs, no retries/retuning. Ineligible source recorded, not replaced. Lack of component coverage remains a gap, not a pass of4components.",
+  "scoring": "Report actual raw predictions and delivered/proposed cue events separately; source-supported precision, visible applicable opportunities, supported useful events, uncovered components, failed/ineligible/unrun recordings. Do not use silent output as evidence of accuracy. Positive-only clips establish no real correction accuracy. No aggregate hides swapped regressions.",
+  "caps": {"total_selected_sources":20,"reference_new_pose_calls_max":66,"test_new_pose_calls_max":1200,"frames_per_test_max":150,"test_seconds_per_source_max":30,"test_hz":5,"private_transfer_bytes_max":30000000,"cycle_wall_minutes":120,"training_updates":0,"new_acquisition":0,"paid_compute":0,"image_inference_retries":0},
+  "protected": "Original policies, references, historical scores, official6diagnostic/9validation/15final roles, source hashes, stagingindex and unrelated network work",
+  "no_scope": "No new models/dependencies, training, strict phase-speech timing, tempo/counts, glasses/live integration, spinal rounding or new exercise",
+  "closure": "Publish scoped code/tests/compact evidence and lessons. Distinguish preparation, state-policy checks, actual coaching transfer and remaining coverage. Do not promise exponential improvement from sample count."
+}

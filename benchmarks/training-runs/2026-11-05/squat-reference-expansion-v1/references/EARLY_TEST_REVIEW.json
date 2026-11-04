@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "status": "FROZEN_BEFORE_CANDIDATE_OUTPUTS",
+  "frozen_at_utc": "2026-11-04T15:49:05.553924+00:00",
+  "reviewer": "Independent reference-review worker; no candidate outputs or pose landmarks inspected.",
+  "parent_contract_sha256": "18f647fc4896d1ead985c7643bd3bfbdad31ebbb5068736b21309da21ab28914",
+  "private_packet_sha256": "d671f1ee9a458cc690786ae1c9b0928ea0bd7e1d4bbe4e0d4a1f1e8b4a042511",
+  "reviewed_test_sources": 2,
+  "other_six_test_contents_read": false,
+  "source_asr_read": false,
+  "new_model_calls": 0,
+  "training_updates": 0,
+  "inputs": {
+    "l83R5PblSMA": {
+      "detail_sha256": "484d90b1ce51aab4aab8f1ffd6361820bb798a6fa51524024ff4f7fb755d7193",
+      "coarse_sha256": "0a9f5ebf56aa24e47eec5d28461e0dee930d66f5787e1f582ed07c9d6430ff51",
+      "packet_sha256": "1063e5fb5b9b0ee19b5f66ca7f8976b1c0911e6dd6646ef80fff2ce3ffa01ba9",
+      "packet_window": [
+        3.0,
+        6.8
+      ]
+    },
+    "Ul2idJKmpAc": {
+      "detail_sha256": "57197e3cb10aca3f33010fd5451f03f57b40f390a9bd544c2a4917d53d24d9d1",
+      "coarse_sha256": "c1022d5da1fd2f8190e8607eb995a453e091f6df2bfb70592a94e0682d440cb2",
+      "packet_sha256": "c52dd3343ff133371f0e205c3ab4e432413c74267054bafa95c1aef64137466b",
+      "packet_window": [
+        44.0,
+        54.0
+      ]
+    }
+  },
+  "cases": [
+    {
+      "source_id": "l83R5PblSMA",
+      "display_name": "PureGym \u2014 Leg exercise - How to bodyweight squat \u2014 black-clad woman, side view, source3.0\u20136.8s",
+      "intended_person": "Single woman in black top/trousers, facing image-right.",
+      "variation": "Unloaded standard bodyweight squat, arms travel forward while lowering.",
+      "source_window": [
+        3.0,
+        6.8
+      ],
+      "view": "Near-side, facing image-right; one continuous full-body shot.",
+      "source_clock_context": {
+        "standing_setup": [
+          3.0,
+          3.6
+        ],
+        "lowering": [
+          3.8,
+          4.6
+        ],
+        "low_region": [
+          4.8,
+          5.2
+        ],
+        "rising": [
+          5.4,
+          5.8
+        ],
+        "standing_return": [
+          6.0,
+          6.8
+        ]
+      },
+      "visible_evidence": "Across the20sampled frames she bends her knees and moves her pelvis back toward image-left while lowering, then rises. Both shoes remain apparently in place in these samples. No clear supported correction opportunity is visible.",
+      "components": {
+        "stance": {
+          "admitted": false,
+          "reason": "No independently selected same-person compatible stance target. Do not borrow another person reference or invent a width judgement."
+        },
+        "feet": {
+          "admitted_for_direction_claim": false,
+          "reason": "Both shoes are visible but overlap in near-side projection. Their outward orientation relative to the body is not independently clear enough here for either a directional correction or the literal outward-specific affirmation. This is not a label that the feet are wrong or straight.",
+          "expected_spoken_direction_claim": null
+        },
+        "hips": {
+          "admitted": true,
+          "facing": "image_right",
+          "first_observation_source_seconds": 3.6,
+          "lowering_endpoint_candidates": [
+            4.0,
+            4.2,
+            4.4,
+            4.6
+          ],
+          "minimum_numeric_bend_gate": "Keep unchanged10degree rule. Early small bend is not a faulty lowering judgement.",
+          "expected_outcome": "affirmation",
+          "expected_message": "Good. Your hips are moving back as you lower.",
+          "unsupported_message": "As you lower, move your hips back.",
+          "delivery_context": "May be delivered once within this known squat exercise, including standing afterward; no strict phase speech timing."
+        },
+        "torso": {
+          "admitted": false,
+          "reason": "The Healthfx selected low-angle target is not a compatible target for this different person. Visible chest/torso alone does not transfer that source-specific band."
+        }
+      },
+      "continuity_notes": "Do not report a stance change solely from fluctuating ankle estimates. No sampled foot repositioning observed. Reset after this section before later close-up crop; do not carry image calibration across the cut."
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "display_name": "FITTR \u2014 Bodyweight Squats | How To | Proper Form & Technique \u2014 pink-clad woman, final demonstration, source44.0\u201354.0s",
+      "intended_person": "Single woman in pink top/leggings and white boots.",
+      "variation": "Unloaded bodyweight squat with arms extended forward.",
+      "source_window": [
+        44.0,
+        54.0
+      ],
+      "scored_foot_window": [
+        48.8,
+        52.4
+      ],
+      "view": "Early oblique side view, then front-oblique view; title transition after52.8s.",
+      "source_clock_context": {
+        "partial_oblique_side_lowering": [
+          44.0,
+          45.2
+        ],
+        "low_then_rising": [
+          45.2,
+          47.4
+        ],
+        "view_transition_or_changed_obliquity": [
+          47.4,
+          48.8
+        ],
+        "front_oblique_demonstration": [
+          48.8,
+          52.4
+        ],
+        "exclude_transition_title": [
+          52.8,
+          54.0
+        ]
+      },
+      "visible_evidence": "In the final front-oblique demonstration both white shoes visibly angle outward. She lowers into a squat with feet separated and arms forward. No clear supported foot-direction correction opportunity is visible.",
+      "components": {
+        "stance": {
+          "admitted": false,
+          "reason": "No independently selected compatible same-person stance target. Wide-looking feet alone are not a defect or widening opportunity."
+        },
+        "feet": {
+          "admitted_for_direction_claim": true,
+          "source_window": [
+            48.8,
+            52.4
+          ],
+          "expected_outcome": "affirmation",
+          "expected_message": "Good. Keep your toes slightly turned outward.",
+          "unsupported_message": "Turn your toes slightly outward.",
+          "visibility_requirement": "Preserve original image/world minimum visibility0.6 and exact actor. A missing/ineligible estimate is an uncovered opportunity, not a supported correction."
+        },
+        "hips": {
+          "admitted": false,
+          "reason": "The early sequence begins already lowered and uses oblique view; later view changes and front-oblique movement are not the unchanged near-side hip task. Do not compare across cuts or manufacture a standing anchor."
+        },
+        "torso": {
+          "admitted": false,
+          "reason": "No independently selected comparable low-position torso target for this person/view; do not reuse the Healthfx band."
+        }
+      },
+      "continuity_notes": "Treat view changes as measurement-context changes. Title transitions end the observation context; do not carry a new movement claim across them."
+    }
+  ],
+  "early_gate_meaning": "At least one supported useful eligible cue per assessable recording, no unsupported spoken claim or protected regression. PureGym provides a hip affirmation opportunity; FITTR provides a foot affirmation opportunity. Internal uncovered components do not establish four-component success. No real correction accuracy can be established by these two positive examples.",
+  "independence_limits": "Sparse5Hz pixel review plus labeled source samples; no clinical, safety or universal correct-form judgement. Publisher title does not prove correctness or presenter qualification. View/phase boundaries are operational review labels, not independently calibrated ground truth."
+}

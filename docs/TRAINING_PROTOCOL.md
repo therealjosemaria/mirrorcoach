@@ -1,5 +1,14 @@
 # Training and development protocol
 
+Latest20source lesson:grow reference knowledge and independent transfer evidence,
+not just frame volume.12sources expose acceptabletoe/stancevariants and incompatible
+views;do not poolthem into universalbands. FITTR17eligiblefootaffirmationspass,
+PureGymhipcoveragefailsbecause a source-inheritedfixedleg isoccluded,despite a
+clearlytrackedotherleg. Inspect cachedchain/visibility before blamingthemodel or
+training. Stopremaining6atfailed earlygate;do notchangechains/thresholdsandrescore
+to rescue it. No newreferenceposebatch ran merelybecause45frameswereprepared.
+Count usefulevents,uncoveredopportunities and supportedcorrections separately.
+
 Latest continuity lesson:freeze independent visible-foot evidence before candidate
 state replay. Seven disputed planted-foot flags split into3reacquisition checks
 and4retention checks;the eighth62.8 point is a real pivot needing reset. Explicit

@@ -1,0 +1,645 @@
+{
+  "passed": false,
+  "cases": [
+    {
+      "source_id": "l83R5PblSMA",
+      "component": "hips",
+      "expected_observations": 4,
+      "usable": 0,
+      "supported": 0,
+      "unsupported": 0,
+      "uncovered": 4,
+      "passed": false,
+      "first_proposed_cue": null
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "expected_observations": 17,
+      "usable": 17,
+      "supported": 17,
+      "unsupported": 0,
+      "uncovered": 0,
+      "passed": true,
+      "first_proposed_cue": {
+        "source_id": "Ul2idJKmpAc",
+        "component": "feet",
+        "source_seconds": 49.0,
+        "eligible": true,
+        "outcome": "affirmation",
+        "message": "Good. Keep your toes slightly turned outward.",
+        "evidence": {
+          "model_left_outward_component": 0.07042668653558376,
+          "model_right_outward_component": 0.3996545628923624,
+          "estimated_up": [
+            0.005133298127095084,
+            -0.9999868120619166,
+            -0.0001579638674440999
+          ],
+          "estimated_body_left": [
+            0.6617386875122641,
+            0.0032785153638826207,
+            0.7497273909805849
+          ],
+          "model_left_foot_axis": [
+            0.7944594702079327,
+            0.004174184262968805,
+            -0.6073028292233369
+          ],
+          "model_right_foot_axis": [
+            0.4227730515543537,
+            0.0023134026351194076,
+            -0.9062326384806871
+          ]
+        }
+      }
+    }
+  ],
+  "note": "Raw eligibility-scored predictions, not delivered speech or clinical accuracy.",
+  "predictions": [
+    {
+      "source_id": "l83R5PblSMA",
+      "component": "hips",
+      "source_seconds": 4.0,
+      "eligible": false,
+      "outcome": null,
+      "message": null,
+      "reason": "Admitted observable movement required"
+    },
+    {
+      "source_id": "l83R5PblSMA",
+      "component": "hips",
+      "source_seconds": 4.2,
+      "eligible": false,
+      "outcome": null,
+      "message": null,
+      "reason": "Admitted observable movement required"
+    },
+    {
+      "source_id": "l83R5PblSMA",
+      "component": "hips",
+      "source_seconds": 4.4,
+      "eligible": false,
+      "outcome": null,
+      "message": null,
+      "reason": "Admitted observable movement required"
+    },
+    {
+      "source_id": "l83R5PblSMA",
+      "component": "hips",
+      "source_seconds": 4.6,
+      "eligible": false,
+      "outcome": null,
+      "message": null,
+      "reason": "Admitted observable movement required"
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 49.0,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.07042668653558376,
+        "model_right_outward_component": 0.3996545628923624,
+        "estimated_up": [
+          0.005133298127095084,
+          -0.9999868120619166,
+          -0.0001579638674440999
+        ],
+        "estimated_body_left": [
+          0.6617386875122641,
+          0.0032785153638826207,
+          0.7497273909805849
+        ],
+        "model_left_foot_axis": [
+          0.7944594702079327,
+          0.004174184262968805,
+          -0.6073028292233369
+        ],
+        "model_right_foot_axis": [
+          0.4227730515543537,
+          0.0023134026351194076,
+          -0.9062326384806871
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 49.208333,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.10833577618426592,
+        "model_right_outward_component": 0.38232406637650823,
+        "estimated_up": [
+          0.027259370431315433,
+          -0.9982634371647956,
+          -0.05222103736633771
+        ],
+        "estimated_body_left": [
+          0.6438545372888063,
+          -0.022427527179628284,
+          0.7648191556421845
+        ],
+        "model_left_foot_axis": [
+          0.829914142097341,
+          0.051720938818096786,
+          -0.5554884888407762
+        ],
+        "model_right_foot_axis": [
+          0.46040842041959407,
+          0.058907551440302824,
+          -0.8857505217554446
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 49.416667,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.11448698585042656,
+        "model_right_outward_component": 0.452805334095037,
+        "estimated_up": [
+          0.023506314949254578,
+          -0.9986245756744349,
+          -0.04686587262135762
+        ],
+        "estimated_body_left": [
+          0.7050523740350457,
+          -0.016675742051914855,
+          0.7089591451519361
+        ],
+        "model_left_foot_axis": [
+          0.7848245578261638,
+          0.047471914218113774,
+          -0.6178971037263684
+        ],
+        "model_right_foot_axis": [
+          0.3126905527186066,
+          0.05187090648366023,
+          -0.9484376770779911
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 49.583333,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.1659125233238362,
+        "model_right_outward_component": 0.3681379249616592,
+        "estimated_up": [
+          0.021023683567676737,
+          -0.9996900167871026,
+          0.013336981122012708
+        ],
+        "estimated_body_left": [
+          0.7151355017560197,
+          0.02435903189425038,
+          0.6985612726836072
+        ],
+        "model_left_foot_axis": [
+          0.8076363124551894,
+          0.00911869399809955,
+          -0.5896104105454316
+        ],
+        "model_right_foot_axis": [
+          0.3863343725642596,
+          -0.004180479805464427,
+          -0.9223493243690137
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 49.791667,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.11734981360073904,
+        "model_right_outward_component": 0.5088605464431296,
+        "estimated_up": [
+          0.003180207534232152,
+          -0.9995544005780749,
+          0.02967973323742407
+        ],
+        "estimated_body_left": [
+          0.734616352573107,
+          0.02247238392928688,
+          0.6781104677651859
+        ],
+        "model_left_foot_axis": [
+          0.7599945392796504,
+          -0.016873809290089213,
+          -0.6497103776492673
+        ],
+        "model_right_foot_axis": [
+          0.21024746242135237,
+          -0.02834813836448637,
+          -0.977237119432459
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 50.0,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.13829751303184779,
+        "model_right_outward_component": 0.4628303937422931,
+        "estimated_up": [
+          -0.003858584534484793,
+          -0.9992718012029992,
+          0.03796022452388857
+        ],
+        "estimated_body_left": [
+          0.7366419427658947,
+          0.022831449868344955,
+          0.6758974575000244
+        ],
+        "model_left_foot_axis": [
+          0.7716492255397364,
+          -0.027119802315146813,
+          -0.635469896254978
+        ],
+        "model_right_foot_axis": [
+          0.2585388687239883,
+          -0.03766674528122153,
+          -0.965266216988267
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 50.208333,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.24368815979805752,
+        "model_right_outward_component": 0.3119640306540125,
+        "estimated_up": [
+          0.051983225370954914,
+          -0.9949210511922624,
+          0.08619655546781645
+        ],
+        "estimated_body_left": [
+          0.8269935824954686,
+          0.09127117613477277,
+          0.554753266703573
+        ],
+        "model_left_foot_axis": [
+          0.7444554862024361,
+          -0.018924832673023157,
+          -0.6674038355983524
+        ],
+        "model_right_foot_axis": [
+          0.27387313751721937,
+          -0.06880113764557,
+          -0.9593017815083789
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 50.416667,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.2722548036397539,
+        "model_right_outward_component": 0.1709478972881377,
+        "estimated_up": [
+          0.07400332250123948,
+          -0.9911924351813732,
+          0.10982287875482381
+        ],
+        "estimated_body_left": [
+          0.8287005385399345,
+          0.12238403679959486,
+          0.546147933219799
+        ],
+        "model_left_foot_axis": [
+          0.7594393275171044,
+          -0.015362714876113837,
+          -0.6503967210956736
+        ],
+        "model_right_foot_axis": [
+          0.4049473553504249,
+          -0.07077007785644486,
+          -0.9115970795668937
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 50.583333,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.276351416416957,
+        "model_right_outward_component": 0.20645308240054974,
+        "estimated_up": [
+          0.07959525536564833,
+          -0.9913778202681832,
+          0.10408944616810586
+        ],
+        "estimated_body_left": [
+          0.8267960971696473,
+          0.12398850272522946,
+          0.5486666245517355
+        ],
+        "model_left_foot_axis": [
+          0.7636428065894334,
+          -0.006474300974493641,
+          -0.6456064957627866
+        ],
+        "model_right_foot_axis": [
+          0.3741508930982965,
+          -0.06707407844835321,
+          -0.9249390126889724
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 50.791667,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.3050915763696688,
+        "model_right_outward_component": 0.24112464174358558,
+        "estimated_up": [
+          0.05554209881704555,
+          -0.9940501414897622,
+          0.0936984069404669
+        ],
+        "estimated_body_left": [
+          0.8494326341700748,
+          0.09636557297680245,
+          0.5188235503056318
+        ],
+        "model_left_foot_axis": [
+          0.75890140995393,
+          -0.018952863122813815,
+          -0.6509296728137266
+        ],
+        "model_right_foot_axis": [
+          0.3044631232488839,
+          -0.0725119221671755,
+          -0.9497600895621781
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 51.0,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.3191101908555876,
+        "model_right_outward_component": 0.2702454239909063,
+        "estimated_up": [
+          0.04903328833876673,
+          -0.9965690675914123,
+          0.06667705868340823
+        ],
+        "estimated_body_left": [
+          0.8414105131840798,
+          0.07718456116677525,
+          0.534855954272546
+        ],
+        "model_left_foot_axis": [
+          0.7785333389488607,
+          -0.0036846095383408065,
+          -0.6275924344649865
+        ],
+        "model_right_foot_axis": [
+          0.2907555816015364,
+          -0.049624125897318995,
+          -0.9555096220847173
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 51.208333,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.31235558461486046,
+        "model_right_outward_component": 0.22609093130707228,
+        "estimated_up": [
+          0.05144813144488407,
+          -0.9932055208183797,
+          0.10438334726727824
+        ],
+        "estimated_body_left": [
+          0.8358166842674085,
+          0.1000289773001945,
+          0.5398191122964361
+        ],
+        "model_left_foot_axis": [
+          0.7803160665085882,
+          -0.025252349666799772,
+          -0.6248753117101602
+        ],
+        "model_right_foot_axis": [
+          0.34346874844562986,
+          -0.08054833012713189,
+          -0.9357035777183516
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 51.416667,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.30874011609063506,
+        "model_right_outward_component": 0.22836648766120254,
+        "estimated_up": [
+          0.052938608952954894,
+          -0.9925962200153415,
+          0.10931718846266417
+        ],
+        "estimated_body_left": [
+          0.8371501367539012,
+          0.10379318519608742,
+          0.5370350298069718
+        ],
+        "model_left_foot_axis": [
+          0.7762710094917363,
+          -0.02795796405785021,
+          -0.629779066076684
+        ],
+        "model_right_foot_axis": [
+          0.33884250332018506,
+          -0.08512089066282898,
+          -0.9369846273640124
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 51.583333,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.29234545952013424,
+        "model_right_outward_component": 0.25605359740498934,
+        "estimated_up": [
+          0.05347908659423647,
+          -0.9944882860505985,
+          0.0901833477155793
+        ],
+        "estimated_body_left": [
+          0.8121334568366907,
+          0.09586488491129248,
+          0.5755425024508889
+        ],
+        "model_left_foot_axis": [
+          0.7930562610143147,
+          -0.012580741065573327,
+          -0.6090184659107112
+        ],
+        "model_right_foot_axis": [
+          0.3536964391904303,
+          -0.06559242109264968,
+          -0.9330575883616266
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 51.791667,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.31700138187211896,
+        "model_right_outward_component": 0.20467282108858834,
+        "estimated_up": [
+          0.02801701376607684,
+          -0.9972389153132794,
+          0.0687720344647841
+        ],
+        "estimated_body_left": [
+          0.846753417948505,
+          0.060240243110415,
+          0.5285638677610516
+        ],
+        "model_left_foot_axis": [
+          0.772270266341307,
+          -0.022088335274131607,
+          -0.6349100260430168
+        ],
+        "model_right_foot_axis": [
+          0.3466936214160116,
+          -0.05483444405869798,
+          -0.9363742396148159
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 52.0,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.2951206101185187,
+        "model_right_outward_component": 0.2185126768414013,
+        "estimated_up": [
+          0.04643486427928175,
+          -0.9958211697313255,
+          0.07863842123478253
+        ],
+        "estimated_body_left": [
+          0.8460859834655641,
+          0.08105706510883118,
+          0.5268474739230053
+        ],
+        "model_left_foot_axis": [
+          0.7570658490919538,
+          -0.016275332497991766,
+          -0.6531358309653199
+        ],
+        "model_right_foot_axis": [
+          0.3333069817119421,
+          -0.058766093569698835,
+          -0.9409851232557465
+        ]
+      }
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "component": "feet",
+      "source_seconds": 52.208333,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence": {
+        "model_left_outward_component": 0.37524222785077854,
+        "model_right_outward_component": 0.3033674121606138,
+        "estimated_up": [
+          0.015341794282761338,
+          -0.9982120172343972,
+          0.05777021721458958
+        ],
+        "estimated_body_left": [
+          0.8568722011166903,
+          0.04290157496207583,
+          0.5137406795448572
+        ],
+        "model_left_foot_axis": [
+          0.7991805205535895,
+          -0.022480200492945645,
+          -0.6006705720721556
+        ],
+        "model_right_foot_axis": [
+          0.23106922243904476,
+          -0.05267353139648152,
+          -0.9715104289361176
+        ]
+      }
+    }
+  ],
+  "new_model_calls": 0,
+  "remaining_six_run": false,
+  "training_updates": 0,
+  "unsupported_stance_torso_bands_transferred": false
+}

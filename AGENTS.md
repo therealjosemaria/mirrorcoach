@@ -1,5 +1,19 @@
 # Mirror PT: current agent instructions
 
+Latest squat-reference-expansion-v1:12reference sources reviewed/72sparseframes,
+8development tests selected from training_pool;onlyearly2opened/tested. GateFAIL:
+FITTRfeet17/17eligible AFmatchesvisibleoutwardboots;PureGymhips0/4usable despite
+visiblebackmovement.71newposes,zero retries/training. Fixedmodel-leftkneeminvis
+0.3824–0.6629below0.8;otherlegchain0.9424–0.9917. No changedchaincoachingrun.
+Read 2026-11-05/squat-reference-expansion-v1/RESULTS.md,CONTRACT.json,EARLY_RESULTS.json,
+INFERENCE_LOCK.json andgeometry/PUREGYM_DIAGNOSIS.json.565combinedtests+4subtests,
+two skips,existingwarning;locks/537historicalfiles/index unchanged. Remaining6
+testcontents UNOPENED/UNRUN;no automaticextension,retuning,chainchange ortraining.
+12references reveal acceptedforward/slightoutfeet and mixedviews/depths;no
+universaltoe/stance/torso bandcreated.45native referenceframes prepared butnot
+inferred because no usefulpooledcriterionwasjustified. Nextproposal:cached-only
+visiblelegselectionatsetup,lockacrossmovement,preserveHealthfx;NOTexecuted.
+
 Latest stance-continuity-v1 PASSED supplied-evidence state replay: supported49s
 widening and54.4s affirmation preserved;3preconfirmation flags make no freshcue,
 4postconfirmation flags retain matching placement;realshoe pivot62.8 resets.

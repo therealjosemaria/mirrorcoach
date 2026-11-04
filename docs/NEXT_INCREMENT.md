@@ -1,4 +1,20 @@
-# Current: math replay and real stance setup guidance completed
+# Current: twenty-source expansion stopped at failed early coaching gate
+
+[Actual results](../benchmarks/training-runs/2026-11-05/squat-reference-expansion-v1/RESULTS.md):
+12reference sources reviewed;8development tests selected,only2opened. FITTR
+outwardfoot affirmation17/17eligible checks passes. PureGymhip opportunity0/4
+usable because fixedmodel-leftkneevisibility isbelow unchanged0.8;oppositeleg
+isclearlytracked.71newposes,noretries/training;remaining6UNRUN/unopened. No
+stance/torso cross-person target wasinvented.565combinedtests+4subtests pass,
+two skips,existingwarning. Policy/posecontext and fullcoaching validation distinct.
+
+Next proposed bounded task:inspect/select one visible leg atsetup fromcached
+PureGymlandmarks,lockitthroughdescent/ascent andprotectHealthfx. No newimages,
+modelcalls,training or thresholdlowering needed to investigate. This changed
+measurementtask is NOT executed or automaticallyauthorized byitsproposal.
+Preserve failedscores and allrawdata;do not continue6tests toaverageawaythemiss.
+
+## Previous: math replay and real stance setup guidance completed
 
 [Latest measured replay](../benchmarks/training-runs/2026-11-04/four-component-measurement-v2/RESULTS.md):
 Healthfx49–72.8s,completefront/side demonstrations;current/referencegeometry,

@@ -1,0 +1,932 @@
+{
+  "status": "CACHED_DIAGNOSIS_ONLY_FROZEN_RUN_UNCHANGED",
+  "at_utc": "2026-11-04T15:53:06.596709+00:00",
+  "source_id": "l83R5PblSMA",
+  "source_name": "PureGym \u2014 Leg exercise - How to bodyweight squat \u2014 black-clad woman, side view",
+  "original_hip_result": {
+    "usable": 0,
+    "expected": 4,
+    "passed": false
+  },
+  "anchor_seconds": 3.6,
+  "endpoint_seconds": [
+    4,
+    4.2,
+    4.4,
+    4.6
+  ],
+  "new_model_calls": 0,
+  "training_updates": 0,
+  "original_ledger_reserved_calls": 71,
+  "source_pose_rows": 20,
+  "no_pose_rows": 0,
+  "fixed_chain": [
+    23,
+    25,
+    27,
+    29,
+    31
+  ],
+  "diagnostic_other_chain": [
+    24,
+    26,
+    28,
+    30,
+    32
+  ],
+  "minimum_visibility_threshold": 0.8,
+  "image_margin_pixels": 2,
+  "fixed_chain_visibility_range": [
+    0.3823569416999817,
+    0.6629055142402649
+  ],
+  "other_chain_visibility_range": [
+    0.9424304962158203,
+    0.9917476177215576
+  ],
+  "exact_failure": "Every fixed model-left chain has knee25 below0.8; anchor3.6 and all4endpoints are unobservable. Some heel/ankle visibilities also fail. No requiredpoint lies outside2pixelmargin, and everyframe has a pose. hip_practice.assess rejects observable=False before facing-sign or movement direction is evaluated.",
+  "visual_interpretation": "Cached overlays are consistent with fixedmodel-left following the more occluded/overlapped leg while model-right follows the visibleforeground leg. Facingimage-right differs from the historical Healthfximage-left example; anatomicalside labels are not independently verified.",
+  "facing_logic": "hip_practice.assess supports image_right and flips hip-back sign; it is not reached in these failed observations.",
+  "alternate_chain_coaching_computed": false,
+  "original_scores_rescored": false,
+  "other_six_test_contents_read": false,
+  "selected_anchor_endpoint_diagnostics": [
+    {
+      "source_seconds": 3.6,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.5072023868560791,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9950960278511047,
+            "25": 0.5072023868560791,
+            "27": 0.6981213092803955,
+            "29": 0.7285757064819336,
+            "31": 0.8534621596336365
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9490588903427124,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9980530738830566,
+            "26": 0.9796252250671387,
+            "28": 0.9837835431098938,
+            "30": 0.9490588903427124,
+            "32": 0.9788249135017395
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 4.0,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.5857288837432861,
+          "low_visibility_indices": [
+            25,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9961560368537903,
+            "25": 0.5857288837432861,
+            "27": 0.8084114789962769,
+            "29": 0.7740773558616638,
+            "31": 0.8626188635826111
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9882579445838928,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9975542426109314,
+            "26": 0.99673992395401,
+            "28": 0.99695885181427,
+            "30": 0.9882579445838928,
+            "32": 0.9925966262817383
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 4.2,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.6444172859191895,
+          "low_visibility_indices": [
+            25,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9992188215255737,
+            "25": 0.6444172859191895,
+            "27": 0.8061882257461548,
+            "29": 0.7689284682273865,
+            "31": 0.8620479106903076
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9873390197753906,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9995833039283752,
+            "26": 0.9988875985145569,
+            "28": 0.9972508549690247,
+            "30": 0.9873390197753906,
+            "32": 0.9938144683837891
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 4.4,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.6629055142402649,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9993857145309448,
+            "25": 0.6629055142402649,
+            "27": 0.7980278134346008,
+            "29": 0.7586122155189514,
+            "31": 0.8467093110084534
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.983052134513855,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9996738433837891,
+            "26": 0.9989845156669617,
+            "28": 0.9964306950569153,
+            "30": 0.983052134513855,
+            "32": 0.9916973114013672
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 4.6,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.614697277545929,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9991891980171204,
+            "25": 0.614697277545929,
+            "27": 0.752906084060669,
+            "29": 0.7060006260871887,
+            "31": 0.8064482808113098
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9688077569007874,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.999470055103302,
+            "26": 0.9979934692382812,
+            "28": 0.9928092956542969,
+            "30": 0.9688077569007874,
+            "32": 0.9856041669845581
+          }
+        }
+      }
+    }
+  ],
+  "all_source_frame_diagnostics": [
+    {
+      "source_seconds": 3.0,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.5203946828842163,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9948352575302124,
+            "25": 0.5203946828842163,
+            "27": 0.6835129261016846,
+            "29": 0.7498125433921814,
+            "31": 0.8596550822257996
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9560668468475342,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9987176656723022,
+            "26": 0.9845244288444519,
+            "28": 0.9854094386100769,
+            "30": 0.9560668468475342,
+            "32": 0.98224937915802
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 3.2,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.5470868349075317,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9952675104141235,
+            "25": 0.5470868349075317,
+            "27": 0.6996372938156128,
+            "29": 0.76584792137146,
+            "31": 0.8673148155212402
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9544461369514465,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.998936116695404,
+            "26": 0.9852538704872131,
+            "28": 0.9857608675956726,
+            "30": 0.9544461369514465,
+            "32": 0.9824307560920715
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 3.4,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.5272716283798218,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9948757290840149,
+            "25": 0.5272716283798218,
+            "27": 0.6936595439910889,
+            "29": 0.772504985332489,
+            "31": 0.8682373762130737
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9573817849159241,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9986066222190857,
+            "26": 0.9833427667617798,
+            "28": 0.985926628112793,
+            "30": 0.9573817849159241,
+            "32": 0.9826633930206299
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 3.6,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.5072023868560791,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9950960278511047,
+            "25": 0.5072023868560791,
+            "27": 0.6981213092803955,
+            "29": 0.7285757064819336,
+            "31": 0.8534621596336365
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9490588903427124,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9980530738830566,
+            "26": 0.9796252250671387,
+            "28": 0.9837835431098938,
+            "30": 0.9490588903427124,
+            "32": 0.9788249135017395
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 3.8,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.3823569416999817,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9964847564697266,
+            "25": 0.3823569416999817,
+            "27": 0.7473645210266113,
+            "29": 0.7987872958183289,
+            "31": 0.8699773550033569
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9849969148635864,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9978811144828796,
+            "26": 0.987572193145752,
+            "28": 0.9952009916305542,
+            "30": 0.9849969148635864,
+            "32": 0.9917250871658325
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 4.0,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.5857288837432861,
+          "low_visibility_indices": [
+            25,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9961560368537903,
+            "25": 0.5857288837432861,
+            "27": 0.8084114789962769,
+            "29": 0.7740773558616638,
+            "31": 0.8626188635826111
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9882579445838928,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9975542426109314,
+            "26": 0.99673992395401,
+            "28": 0.99695885181427,
+            "30": 0.9882579445838928,
+            "32": 0.9925966262817383
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 4.2,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.6444172859191895,
+          "low_visibility_indices": [
+            25,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9992188215255737,
+            "25": 0.6444172859191895,
+            "27": 0.8061882257461548,
+            "29": 0.7689284682273865,
+            "31": 0.8620479106903076
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9873390197753906,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9995833039283752,
+            "26": 0.9988875985145569,
+            "28": 0.9972508549690247,
+            "30": 0.9873390197753906,
+            "32": 0.9938144683837891
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 4.4,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.6629055142402649,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9993857145309448,
+            "25": 0.6629055142402649,
+            "27": 0.7980278134346008,
+            "29": 0.7586122155189514,
+            "31": 0.8467093110084534
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.983052134513855,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9996738433837891,
+            "26": 0.9989845156669617,
+            "28": 0.9964306950569153,
+            "30": 0.983052134513855,
+            "32": 0.9916973114013672
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 4.6,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.614697277545929,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9991891980171204,
+            "25": 0.614697277545929,
+            "27": 0.752906084060669,
+            "29": 0.7060006260871887,
+            "31": 0.8064482808113098
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9688077569007874,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.999470055103302,
+            "26": 0.9979934692382812,
+            "28": 0.9928092956542969,
+            "30": 0.9688077569007874,
+            "32": 0.9856041669845581
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 4.8,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.6428853273391724,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9991492033004761,
+            "25": 0.6428853273391724,
+            "27": 0.7721201181411743,
+            "29": 0.7328284382820129,
+            "31": 0.8228209018707275
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9747412800788879,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9994789958000183,
+            "26": 0.997957706451416,
+            "28": 0.9940032362937927,
+            "30": 0.9747412800788879,
+            "32": 0.9881381392478943
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 5.0,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.6514084935188293,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9991410970687866,
+            "25": 0.6514084935188293,
+            "27": 0.779890239238739,
+            "29": 0.7400781512260437,
+            "31": 0.8308212757110596
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9763472676277161,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9994425177574158,
+            "26": 0.9982702732086182,
+            "28": 0.9944764971733093,
+            "30": 0.9763472676277161,
+            "32": 0.9889891743659973
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 5.2,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.6302431225776672,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9991492033004761,
+            "25": 0.6302431225776672,
+            "27": 0.7714725136756897,
+            "29": 0.7274438738822937,
+            "31": 0.8219311833381653
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9770427942276001,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9995200634002686,
+            "26": 0.9984605312347412,
+            "28": 0.9947987794876099,
+            "30": 0.9770427942276001,
+            "32": 0.9887246489524841
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 5.4,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.6191477179527283,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9994140863418579,
+            "25": 0.6191477179527283,
+            "27": 0.7586110830307007,
+            "29": 0.728161096572876,
+            "31": 0.8228048086166382
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9850356578826904,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9996583461761475,
+            "26": 0.9987753033638,
+            "28": 0.9964068531990051,
+            "30": 0.9850356578826904,
+            "32": 0.9913409352302551
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 5.6,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.4899658262729645,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9989222288131714,
+            "25": 0.4899658262729645,
+            "27": 0.7563620209693909,
+            "29": 0.7365617752075195,
+            "31": 0.8245253562927246
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9917476177215576,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9996426105499268,
+            "26": 0.9978359341621399,
+            "28": 0.9975243210792542,
+            "30": 0.9917476177215576,
+            "32": 0.9941630959510803
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 5.8,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.46375980973243713,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9987584352493286,
+            "25": 0.46375980973243713,
+            "27": 0.7222862839698792,
+            "29": 0.7308299541473389,
+            "31": 0.8423305153846741
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9591078758239746,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9993168115615845,
+            "26": 0.9892549514770508,
+            "28": 0.9907197952270508,
+            "30": 0.9591078758239746,
+            "32": 0.9856953024864197
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 6.0,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.49966180324554443,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9962794184684753,
+            "25": 0.49966180324554443,
+            "27": 0.6795852780342102,
+            "29": 0.6959471106529236,
+            "31": 0.8353037238121033
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9424304962158203,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9982755184173584,
+            "26": 0.9818858504295349,
+            "28": 0.9839290380477905,
+            "30": 0.9424304962158203,
+            "32": 0.9781721830368042
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 6.2,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.5577465295791626,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9976053237915039,
+            "25": 0.5577465295791626,
+            "27": 0.7589308023452759,
+            "29": 0.7880984544754028,
+            "31": 0.8931776881217957
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.967241644859314,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9990026354789734,
+            "26": 0.9899544715881348,
+            "28": 0.9906232953071594,
+            "30": 0.967241644859314,
+            "32": 0.9876819252967834
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 6.4,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.578782320022583,
+          "low_visibility_indices": [
+            25,
+            27
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9961174726486206,
+            "25": 0.578782320022583,
+            "27": 0.7464600801467896,
+            "29": 0.80516517162323,
+            "31": 0.8961080312728882
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9689738154411316,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9988676309585571,
+            "26": 0.9880509376525879,
+            "28": 0.9905720353126526,
+            "30": 0.9689738154411316,
+            "32": 0.9879734516143799
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 6.6,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.5820774435997009,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9964864253997803,
+            "25": 0.5820774435997009,
+            "27": 0.7456133365631104,
+            "29": 0.7970703840255737,
+            "31": 0.8933075666427612
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9607937932014465,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9992430210113525,
+            "26": 0.9889923334121704,
+            "28": 0.9894353747367859,
+            "30": 0.9607937932014465,
+            "32": 0.9863594174385071
+          }
+        }
+      }
+    },
+    {
+      "source_seconds": 6.8,
+      "chains": {
+        "fixed_model_left": {
+          "minimum_visibility": 0.5764829516410828,
+          "low_visibility_indices": [
+            25,
+            27,
+            29
+          ],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "23": 0.9962695837020874,
+            "25": 0.5764829516410828,
+            "27": 0.7413867115974426,
+            "29": 0.7907239198684692,
+            "31": 0.8909176588058472
+          }
+        },
+        "diagnostic_model_right": {
+          "minimum_visibility": 0.9629075527191162,
+          "low_visibility_indices": [],
+          "out_of_margin_indices": [],
+          "point_visibility": {
+            "24": 0.9990471005439758,
+            "26": 0.9882466197013855,
+            "28": 0.9892483353614807,
+            "30": 0.9629075527191162,
+            "32": 0.986003577709198
+          }
+        }
+      }
+    }
+  ],
+  "overlay": {
+    "private_path": "benchmarks/private/squat-reference-expansion-v1/geometry/PUREGYM-cached-limb-overlay.png",
+    "sha256": "392160401cc44a8b61d8f88dded678a5136893c88c1422c9e4bec551b2055e45",
+    "scope": "Two cached-image overlays, no inference."
+  },
+  "protected_sha256": {
+    "benchmarks/private/squat-reference-expansion-v1/tests/early2/poses.jsonl": "1f1f94708fa98571a17b3abc52b0864f540a7c4eb61c473cef96cfeb425262f5",
+    "benchmarks/training-runs/2026-11-05/squat-reference-expansion-v1/EARLY_RESULTS.json": "f1067a0142036bd35dbc96d76a711ba71dd84e1c4d153972dccf4670245a991d",
+    "mirrorcoach/hip_back_guidance.py": "8b33a61a7843a3e82371da83b126d9042961ed62d188c2b358d0366d3464bd04",
+    "mirrorcoach/hip_practice.py": "2ad85abcc1c733324bbe1c9c201c5aa19f7f66b479cc181840b9eee9e47d857f"
+  },
+  "next_bounded_task_proposal": "Cached-only limb-selection audit: choose a visible leg from a frozen source-only setup/overlay, lock that chain through the same sequence, verify identity/visibility and preservation on existing Healthfx/Washington. Do not choose by desired cue; only after a separately frozen changed-task contract evaluate any revised hip policy. No new image calls or training required for that audit.",
+  "frozen_measure_checks": [
+    {
+      "source_seconds": 3.6,
+      "frozen_measure_result": {
+        "observable": false,
+        "reason": "Hip, knee or foot is not sufficiently visible/in frame"
+      }
+    },
+    {
+      "source_seconds": 4,
+      "frozen_measure_result": {
+        "observable": false,
+        "reason": "Hip, knee or foot is not sufficiently visible/in frame"
+      }
+    },
+    {
+      "source_seconds": 4.2,
+      "frozen_measure_result": {
+        "observable": false,
+        "reason": "Hip, knee or foot is not sufficiently visible/in frame"
+      }
+    },
+    {
+      "source_seconds": 4.4,
+      "frozen_measure_result": {
+        "observable": false,
+        "reason": "Hip, knee or foot is not sufficiently visible/in frame"
+      }
+    },
+    {
+      "source_seconds": 4.6,
+      "frozen_measure_result": {
+        "observable": false,
+        "reason": "Hip, knee or foot is not sufficiently visible/in frame"
+      }
+    }
+  ],
+  "diagnostic_integrity_checks_passed": true,
+  "detailed_private_artifact": {
+    "path": "/Users/josemosciaro/meta_pt/benchmarks/private/squat-reference-expansion-v1/geometry/PUREGYM_DIAGNOSIS_FULL.json",
+    "sha256": "93935ca442590e881887b377fb34904b66601b4c237fccc66157739a103ea5e3",
+    "bytes": 96968
+  }
+}

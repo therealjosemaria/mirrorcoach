@@ -1,0 +1,550 @@
+{
+  "schema": 1,
+  "prepared_at_utc": "2026-11-04T15:43:45.015155+00:00",
+  "scope": "Preselected squat posture: stance, foot direction, hip-back movement, torso inclination. No tempo/count/spinal curvature.",
+  "source_count": 12,
+  "new_model_calls": 0,
+  "training_updates": 0,
+  "sources": [
+    {
+      "source_id": "t_QsjDtqHN4",
+      "display_name": "Healthfx Physiotherapy \u2014 Body Squat, a physiotherapy perspective",
+      "video_url": "https://www.youtube.com/watch?v=t_QsjDtqHN4",
+      "family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/t_QsjDtqHN4/raw-asr.json",
+      "raw_asr_sha256": "b548579fe0c6a01b5a67942f8c74dc0daed7831209b4487e1a9d5ece54865fc7",
+      "language": "en",
+      "source_quotes": [
+        {
+          "component": "stance",
+          "segment_id": 12,
+          "segment_start_seconds": 50.72,
+          "segment_end_seconds": 54.52,
+          "raw_quote": "shoulder with the part",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "hips",
+          "segment_id": 13,
+          "segment_start_seconds": 54.52,
+          "segment_end_seconds": 60.2,
+          "raw_quote": "with my bum as I come down",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "torso",
+          "segment_id": 13,
+          "segment_start_seconds": 54.52,
+          "segment_end_seconds": 60.2,
+          "raw_quote": "keeping my chest up",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        }
+      ],
+      "provenance_limit": "Existing registered source attribution and hash-checked ASR; spoken words not independently heard, individual presenter qualifications not independently verified."
+    },
+    {
+      "source_id": "MdUaeVJGyR0",
+      "display_name": "Washington Park Chiropractic \u2014 How to Perform a Squat / Part 3: The Air Squat",
+      "video_url": "https://www.youtube.com/watch?v=MdUaeVJGyR0",
+      "family": "UCPDohXN6jIefij0p3hA_4vw",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/MdUaeVJGyR0/raw-asr.json",
+      "raw_asr_sha256": "6e2a6805f1f76ed09134f4d39b4fa7bf13576b765d30f4adbe51c22bd90ef920",
+      "language": "en",
+      "source_quotes": [
+        {
+          "component": "stance",
+          "segment_id": 3,
+          "segment_start_seconds": 18.2,
+          "segment_end_seconds": 21.08,
+          "raw_quote": "Feet underneath your shoulders",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "torso",
+          "segment_id": 3,
+          "segment_start_seconds": 18.2,
+          "segment_end_seconds": 21.08,
+          "raw_quote": "chest is going to stay up",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "hips",
+          "segment_id": 4,
+          "segment_start_seconds": 21.08,
+          "segment_end_seconds": 24.56,
+          "raw_quote": "push our hips down and back",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        }
+      ],
+      "provenance_limit": "Existing registered source attribution and hash-checked ASR; spoken words not independently heard, individual presenter qualifications not independently verified."
+    },
+    {
+      "source_id": "zhGVm7IBPuY",
+      "display_name": "UCLA \u2014 BHIP How to: Air Squat",
+      "video_url": "https://www.youtube.com/watch?v=zhGVm7IBPuY",
+      "family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/zhGVm7IBPuY/raw-asr.json",
+      "raw_asr_sha256": "60cad400e3114d573b3e1d1a70d92d4f271e65157f00b2b5881a45f56b41a715",
+      "language": "en",
+      "source_quotes": [
+        {
+          "component": "stance",
+          "segment_id": 0,
+          "segment_start_seconds": 0,
+          "segment_end_seconds": 19.88,
+          "raw_quote": "place your feet shoulder with a part",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "torso",
+          "segment_id": 0,
+          "segment_start_seconds": 0,
+          "segment_end_seconds": 19.88,
+          "raw_quote": "chest lifted",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "hips",
+          "segment_id": 1,
+          "segment_start_seconds": 19.88,
+          "segment_end_seconds": 29.82,
+          "raw_quote": "pressing your hips backward and down",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        }
+      ],
+      "provenance_limit": "Existing registered source attribution and hash-checked ASR; spoken words not independently heard, individual presenter qualifications not independently verified."
+    },
+    {
+      "source_id": "P-yaD24bUE8",
+      "display_name": "Runna \u2014 Bodyweight Squat Tutorial - Proper Form and Technique",
+      "video_url": "https://www.youtube.com/watch?v=P-yaD24bUE8",
+      "family": "UCIvSfdLy4M2v3EUHcw0_xaw",
+      "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/P-yaD24bUE8/raw-asr.json",
+      "raw_asr_sha256": "69a846058138c1c110e27430a4b4ba07286186d2abc78b9f2f7ad21e2ab8fe2e",
+      "language": "en",
+      "source_quotes": [
+        {
+          "component": "feet",
+          "segment_id": 3,
+          "segment_start_seconds": 12.16,
+          "segment_end_seconds": 16.8,
+          "raw_quote": "toes angled away from us ever so slightly",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "feet",
+          "segment_id": 4,
+          "segment_start_seconds": 16.8,
+          "segment_end_seconds": 21.6,
+          "raw_quote": "nice and flat",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        }
+      ],
+      "provenance_limit": "Existing registered source attribution and hash-checked ASR; spoken words not independently heard, individual presenter qualifications not independently verified."
+    },
+    {
+      "source_id": "TJ3Vdv0Acaw",
+      "display_name": "Form First \u2014 Proper Air Squat Form Foot Placement and Depth FormFirst",
+      "video_url": "https://www.youtube.com/watch?v=TJ3Vdv0Acaw",
+      "family": "UCAsEmv7e4bcKbyVYcrDJxWA",
+      "source_sha256": "f99a084d28755b7b70ee633139b399db0a47b39705c45d07edfe8275a7343934",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/TJ3Vdv0Acaw/raw-asr.json",
+      "raw_asr_sha256": "635f1c75f967f85aa6eabe7f0d12ccc12762e25d5e64d571e49442e6146da98b",
+      "language": "en",
+      "source_quotes": [
+        {
+          "component": "stance",
+          "segment_id": 4,
+          "segment_start_seconds": 22.24,
+          "segment_end_seconds": 26.36,
+          "raw_quote": "feet just about shoulder width",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "feet",
+          "segment_id": 5,
+          "segment_start_seconds": 26.36,
+          "segment_end_seconds": 31.92,
+          "raw_quote": "toes slightly turned out",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "hips",
+          "segment_id": 5,
+          "segment_start_seconds": 26.36,
+          "segment_end_seconds": 31.92,
+          "raw_quote": "send his butt back",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        }
+      ],
+      "provenance_limit": "Existing registered source attribution and hash-checked ASR; spoken words not independently heard, individual presenter qualifications not independently verified."
+    },
+    {
+      "source_id": "AjS8ibRzTiU",
+      "display_name": "Get Strong with Emily \u2014 How to do a Bodyweight Squat",
+      "video_url": "https://www.youtube.com/watch?v=AjS8ibRzTiU",
+      "family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/AjS8ibRzTiU/raw-asr.json",
+      "raw_asr_sha256": "fb71f1771a6a64f39af9fa76737272ebb393e06c7ea0a428bed9035bd5fde79d",
+      "language": "en",
+      "source_quotes": [
+        {
+          "component": "stance",
+          "segment_id": 0,
+          "segment_start_seconds": 0,
+          "segment_end_seconds": 3.96,
+          "raw_quote": "hip width apart or a little bit wider",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "feet",
+          "segment_id": 1,
+          "segment_start_seconds": 4.0,
+          "segment_end_seconds": 8.68,
+          "raw_quote": "toes pointing forward or slightly out",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "hips",
+          "segment_id": 3,
+          "segment_start_seconds": 14.44,
+          "segment_end_seconds": 19.26,
+          "raw_quote": "drive our hips backward first",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "torso",
+          "segment_id": 23,
+          "segment_start_seconds": 123.98,
+          "segment_end_seconds": 131.58,
+          "raw_quote": "torso is maintaining that upright position",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        }
+      ],
+      "provenance_limit": "Existing registered source attribution and hash-checked ASR; spoken words not independently heard, individual presenter qualifications not independently verified."
+    },
+    {
+      "source_id": "JjI2zj6eSxI",
+      "display_name": "CrossFit \u2014 CrossFit - Coaching the Air Squat with Adrian Bozman",
+      "video_url": "https://www.youtube.com/watch?v=JjI2zj6eSxI",
+      "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "source_sha256": "4151d9d2cd27b104f29105b6415b561af7799c401a4b5bbb0a6c3bdbb273f7e7",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/JjI2zj6eSxI/raw-asr.json",
+      "raw_asr_sha256": "da869181b456d54a71c4b493644b01dea49be256d74fcf3763e62f3ecb328daa",
+      "language": "en",
+      "source_quotes": [
+        {
+          "component": "stance",
+          "segment_id": 6,
+          "segment_start_seconds": 18.12,
+          "segment_end_seconds": 19.12,
+          "raw_quote": "His foot position.",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "stance",
+          "segment_id": 9,
+          "segment_start_seconds": 26.28,
+          "segment_end_seconds": 27.28,
+          "raw_quote": "Yeah, it's fine, right?",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "evaluation_method",
+          "segment_id": 24,
+          "segment_start_seconds": 58.24,
+          "segment_end_seconds": 64.56,
+          "raw_quote": "identify what's right first",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        }
+      ],
+      "provenance_limit": "Existing registered source attribution and hash-checked ASR; spoken words not independently heard, individual presenter qualifications not independently verified."
+    },
+    {
+      "source_id": "BMZiC83SpF8",
+      "display_name": "Dr. Carl Baird \u2014 How To Perform The Air Squat (For Beginners) | Strength Training For Beginners",
+      "video_url": "https://www.youtube.com/watch?v=BMZiC83SpF8",
+      "family": "UCQfuVTFgdPvZzINuSsiDEAA",
+      "source_sha256": "381a0e3c273ec80ef33b80962abcfab0418295451255ec438597a2cc34a95744",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/BMZiC83SpF8/raw-asr.json",
+      "raw_asr_sha256": "1daaabe6b67a91d5fe4a7469c69c41afe4ac6ea5a9402ddedb855e8ed563d282",
+      "language": "en",
+      "source_quotes": [
+        {
+          "component": "stance",
+          "segment_id": 23,
+          "segment_start_seconds": 76.3,
+          "segment_end_seconds": 81.3,
+          "raw_quote": "kind of unique for you",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "hips",
+          "segment_id": 45,
+          "segment_start_seconds": 153.5,
+          "segment_end_seconds": 158.8,
+          "raw_quote": "first movement is at the hips",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "hips",
+          "segment_id": 49,
+          "segment_start_seconds": 169.4,
+          "segment_end_seconds": 175.8,
+          "raw_quote": "reaching the hips back first and then down",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        }
+      ],
+      "provenance_limit": "Existing registered source attribution and hash-checked ASR; spoken words not independently heard, individual presenter qualifications not independently verified."
+    },
+    {
+      "source_id": "d6JniqUD92Y",
+      "display_name": "Fitness4Life Physical Therapy \u2014 How To Do Body Weight Squats, Part 1",
+      "video_url": "https://www.youtube.com/watch?v=d6JniqUD92Y",
+      "family": "UCa46M147OvDWTr6ZkCB2PYw",
+      "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/d6JniqUD92Y/raw-asr.json",
+      "raw_asr_sha256": "b75cb8dad16fb5c01c607c72418c9e02fddaf3024888dd454de2f21a54e635a1",
+      "language": "en",
+      "source_quotes": [
+        {
+          "component": "stance",
+          "segment_id": 8,
+          "segment_start_seconds": 38.0,
+          "segment_end_seconds": 42.0,
+          "raw_quote": "feet around shoulder width apart",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "feet",
+          "segment_id": 9,
+          "segment_start_seconds": 42.0,
+          "segment_end_seconds": 48.0,
+          "raw_quote": "feet pointed straight to no more than about a five degree turnout",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "torso",
+          "segment_id": 10,
+          "segment_start_seconds": 48.0,
+          "segment_end_seconds": 54.0,
+          "raw_quote": "keep your chest tall",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "hips",
+          "segment_id": 12,
+          "segment_start_seconds": 58.0,
+          "segment_end_seconds": 62.0,
+          "raw_quote": "drive your butt back",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        }
+      ],
+      "provenance_limit": "Existing registered source attribution and hash-checked ASR; spoken words not independently heard, individual presenter qualifications not independently verified."
+    },
+    {
+      "source_id": "IHApHfNA2Ag",
+      "display_name": "Hinge Health \u2014 How to Do a Deep Squat According to Physical Therapists",
+      "video_url": "https://www.youtube.com/watch?v=IHApHfNA2Ag",
+      "family": "UCZ0l8OzzQvaG2eOMqiOiZjw",
+      "source_sha256": "99a089848bb9561936ee055acceab177db31c7531ded49c20ff97277698ec2c5",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/IHApHfNA2Ag/raw-asr.json",
+      "raw_asr_sha256": "17aa709622928f6d195b870b4a33f5f14627013b4196108b7178c2d07d21cc7a",
+      "language": "en",
+      "source_quotes": [
+        {
+          "component": "variation_only",
+          "segment_id": 1,
+          "segment_start_seconds": 6.28,
+          "segment_end_seconds": 10.64,
+          "raw_quote": "feet wide apart",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "variation_only",
+          "segment_id": 3,
+          "segment_start_seconds": 12.84,
+          "segment_end_seconds": 19.28,
+          "raw_quote": "deep squat",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "variation_only",
+          "segment_id": 5,
+          "segment_start_seconds": 22.36,
+          "segment_end_seconds": 28.64,
+          "raw_quote": "Press your elbows against your inner thighs",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        }
+      ],
+      "provenance_limit": "Existing registered source attribution and hash-checked ASR; spoken words not independently heard, individual presenter qualifications not independently verified."
+    },
+    {
+      "source_id": "Lk7l09-m1LU",
+      "display_name": "Canberra Physio & Pilates Postnatal \u2014 How to do: A body weight squat | Glute and leg exercise tutorial!",
+      "video_url": "https://www.youtube.com/watch?v=Lk7l09-m1LU",
+      "family": "UCx0iVVV9Oj20rI_rrjyc5Dw",
+      "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/Lk7l09-m1LU/raw-asr.json",
+      "raw_asr_sha256": "ec82b4e5a3d72d452d8a1e5188817fe5787053e9cc85d46c447be2b5fdf3c722",
+      "language": "en",
+      "source_quotes": [
+        {
+          "component": "stance",
+          "segment_id": 1,
+          "segment_start_seconds": 6.04,
+          "segment_end_seconds": 11.64,
+          "raw_quote": "at or just more than hit with the part",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "hips",
+          "segment_id": 3,
+          "segment_start_seconds": 16.24,
+          "segment_end_seconds": 22.68,
+          "raw_quote": "sit back like you would sit into a chair",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "torso",
+          "segment_id": 5,
+          "segment_start_seconds": 30.04,
+          "segment_end_seconds": 37.24,
+          "raw_quote": "chest should be up and open",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        }
+      ],
+      "provenance_limit": "Existing registered source attribution and hash-checked ASR; spoken words not independently heard, individual presenter qualifications not independently verified."
+    },
+    {
+      "source_id": "cB0cOX7gePg",
+      "display_name": "Nerd Fitness \u2014 How to Do a Proper Bodyweight Squat | Nerd Fitness",
+      "video_url": "https://www.youtube.com/watch?v=cB0cOX7gePg",
+      "family": "UCGku32OWE9nnRKrJiA4UlKA",
+      "source_sha256": "4f7fa1f79fe7446c5808db0c6e189f5963d3b975b236bb167be16e066d606764",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/cB0cOX7gePg/raw-asr.json",
+      "raw_asr_sha256": "7be7ad040e22d33252f8d50c4d3dd4808d730cd835896d8781a4318042a370b6",
+      "language": "en",
+      "source_quotes": [
+        {
+          "component": "stance",
+          "segment_id": 10,
+          "segment_start_seconds": 41.68,
+          "segment_end_seconds": 44.72,
+          "raw_quote": "round shoulder width apart",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "feet",
+          "segment_id": 12,
+          "segment_start_seconds": 48.4,
+          "segment_end_seconds": 52.92,
+          "raw_quote": "15 to 30 degrees or so",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "torso",
+          "segment_id": 20,
+          "segment_start_seconds": 77.04,
+          "segment_end_seconds": 81.92,
+          "raw_quote": "keeping a good chest up position",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        },
+        {
+          "component": "hips",
+          "segment_id": 31,
+          "segment_start_seconds": 125.32,
+          "segment_end_seconds": 129.48,
+          "raw_quote": "hips start just before the knees",
+          "timing_status": "Cached machine segment boundaries, not independently verified word or movement times."
+        }
+      ],
+      "provenance_limit": "Existing registered source attribution and hash-checked ASR; spoken words not independently heard, individual presenter qualifications not independently verified."
+    }
+  ],
+  "prospective_practices": [
+    {
+      "component": "stance",
+      "practice": "Establish a comfortable selected stance during setup, then retain confirmed placement through the set until clear repositioning.",
+      "sources": [
+        "t_QsjDtqHN4",
+        "MdUaeVJGyR0",
+        "zhGVm7IBPuY",
+        "TJ3Vdv0Acaw",
+        "AjS8ibRzTiU",
+        "BMZiC83SpF8",
+        "d6JniqUD92Y",
+        "Lk7l09-m1LU",
+        "cB0cOX7gePg"
+      ],
+      "affirmation": "Good. Keep your feet at that width.",
+      "adjustment": "Move your feet a little farther apart.",
+      "measurable_condition": "Unchanged selected same-person reference task only; visible setup supports narrower-versus-matching relationship. No cross-person universal ankle/shoulder ratio.",
+      "not_inferred": "Comfort, anatomy, physical pressure or injury risk are not measured by landmarks."
+    },
+    {
+      "component": "feet",
+      "practice": "Use the explicitly selected foot-direction pattern. Several sources permit forward-facing or slightly outward feet; do not call every forward foot a defect.",
+      "sources": [
+        "P-yaD24bUE8",
+        "TJ3Vdv0Acaw",
+        "AjS8ibRzTiU",
+        "d6JniqUD92Y",
+        "cB0cOX7gePg"
+      ],
+      "affirmation": "Good. Keep your toes slightly turned outward.",
+      "adjustment": "Turn your toes slightly outward.",
+      "measurable_condition": "Keep unchanged foot rule only for an explicitly selected slight-out practice with visible intended shoes and usable body orientation. Forward-or-out references require their own task semantics, not post-test retuning.",
+      "not_inferred": "Projected heel-to-toe features do not calibrate floor-plane yaw, foot pressure, balance or flat-ground contact."
+    },
+    {
+      "component": "hips",
+      "practice": "As you begin lowering, send your hips back and down, retaining the selected squat variation.",
+      "sources": [
+        "t_QsjDtqHN4",
+        "MdUaeVJGyR0",
+        "zhGVm7IBPuY",
+        "TJ3Vdv0Acaw",
+        "AjS8ibRzTiU",
+        "BMZiC83SpF8",
+        "d6JniqUD92Y",
+        "Lk7l09-m1LU",
+        "cB0cOX7gePg"
+      ],
+      "affirmation": "Good. Your hips are moving back as you lower.",
+      "adjustment": "As you lower, move your hips back.",
+      "measurable_condition": "Unchanged hip practice needs an eligible lowering sequence, known facing/view and visible hip/knee/ankle measurements. Sparse standing endpoints alone do not establish direction.",
+      "not_inferred": "No requirement that knees never pass toes; no generic correction from standing, ascent or held-low frames."
+    },
+    {
+      "component": "torso",
+      "practice": "Maintain the demonstrated chest-lifted torso posture at comparable depth, view and variation; forward inclination is compatible with a suitable squat.",
+      "sources": [
+        "t_QsjDtqHN4",
+        "MdUaeVJGyR0",
+        "zhGVm7IBPuY",
+        "AjS8ibRzTiU",
+        "d6JniqUD92Y",
+        "Lk7l09-m1LU",
+        "cB0cOX7gePg"
+      ],
+      "affirmation": "Good. Keep your chest lifted.",
+      "adjustment": "Lift your chest a little.",
+      "measurable_condition": "Existing Healthfx band remains Healthfx selected near-side low-context only. Broader angle groups need separately frozen comparable source geometry before any test.",
+      "not_inferred": "Upright does not mean vertical. No spinal rounding, bracing or unsupported universal torso angle."
+    }
+  ],
+  "important_findings": [
+    "Hinge Health is a distinct deep-squat mobility stretch with elbows against inner thighs; all six samples excluded from standard-squat reference aggregation, retained as a scope finding.",
+    "Toe prescriptions vary: Emily allows forward or slightly out; Fitness4Life says straight to about five degrees; Nerd Fitness gives fifteen to thirty degrees. These are source-specific practices, not one pooled numeric target.",
+    "Dr. Carl Baird explicitly describes individual stance preference. Source frequency cannot establish a universally correct or safe stance.",
+    "CrossFit chest-up correction later in the source is tied to trunk flexion; that correction is outside the selected torso-inclination task.",
+    "Multi-person Runna/Form First/CrossFit/Nerd Fitness and three-panel Canberra need explicit intended-person/panel selection; person or view changes invalidate fixed image measurement continuity."
+  ],
+  "freeze_boundary": "These are source-evidence and applicability records, not new runtime rules, new predictions or a completed twelve-source coaching benchmark. Root must freeze any new reference geometry task before inference/test exposure."
+}

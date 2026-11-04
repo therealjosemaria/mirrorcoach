@@ -1,0 +1,759 @@
+{
+  "schema": 1,
+  "at_utc": "2026-11-04T15:44:17.328624+00:00",
+  "preparation_only": true,
+  "image_inference_authorized": false,
+  "new_model_calls": 0,
+  "training_updates": 0,
+  "maximum_candidate_inputs": 66,
+  "actual_candidate_inputs": 45,
+  "maximum_transfer_bytes": 20971520,
+  "review_plan_sha256": "c0b35fc8b6e598b5edca1e5508b241a9cfec53a9d58fb8e48581304486d320e4",
+  "visual_admission_sha256": "2e3a53c78e790c74440aebca883afed14b663f9e915b7ae070e06c666d9214d5",
+  "sources": [
+    {
+      "source_id": "t_QsjDtqHN4",
+      "source_family_id": "UC3_26FatDlv_e6CyFYn9QHg",
+      "publisher": "Healthfx Physiotherapy",
+      "title": "Body Squat, a physiotherapy perspective",
+      "sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/t_QsjDtqHN4-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 109.691066,
+      "known_related_labels": [
+        "UC3_26FatDlv_e6CyFYn9QHg",
+        "Healthfx Physiotherapy"
+      ],
+      "known_related_component_id": "component:t_QsjDtqHN4",
+      "batch_role": "reference_development",
+      "display_name": "Healthfx Physiotherapy \u2014 Body Squat, a physiotherapy perspective",
+      "selection_basis": "Existing registry title and availability; not pose outcome",
+      "content_admission": "pending segment/view review",
+      "local_video_transferred": false,
+      "new_pose_calls": 0,
+      "review_ranges_seconds": [
+        [
+          49,
+          72.8
+        ]
+      ],
+      "sample_times_seconds": [
+        49,
+        50,
+        54.4,
+        55.2,
+        65.666667,
+        69.4
+      ],
+      "times": [
+        49,
+        50,
+        54.4,
+        55.2,
+        65.666667,
+        69.4
+      ],
+      "frozen_review_times": [
+        49,
+        50,
+        54.4,
+        55.2,
+        65.666667,
+        69.4
+      ]
+    },
+    {
+      "source_id": "MdUaeVJGyR0",
+      "source_family_id": "UCPDohXN6jIefij0p3hA_4vw",
+      "publisher": "Washington Park Chiropractic",
+      "title": "How to Perform a Squat / Part 3: The Air Squat",
+      "sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/MdUaeVJGyR0-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 49.412063,
+      "known_related_labels": [
+        "UCPDohXN6jIefij0p3hA_4vw",
+        "Washington Park Chiropractic"
+      ],
+      "known_related_component_id": "component:MdUaeVJGyR0",
+      "batch_role": "reference_development",
+      "display_name": "Washington Park Chiropractic \u2014 How to Perform a Squat / Part 3: The Air Squat",
+      "selection_basis": "Existing registry title and availability; not pose outcome",
+      "content_admission": "pending segment/view review",
+      "local_video_transferred": false,
+      "new_pose_calls": 0,
+      "review_ranges_seconds": [
+        [
+          18.2,
+          44.88
+        ]
+      ],
+      "sample_times_seconds": [
+        18.2,
+        22,
+        29,
+        31,
+        38,
+        40
+      ],
+      "times": [
+        18.2,
+        22,
+        29,
+        31,
+        38,
+        40
+      ],
+      "frozen_review_times": [
+        18.2,
+        22,
+        29,
+        31,
+        38,
+        40
+      ]
+    },
+    {
+      "source_id": "zhGVm7IBPuY",
+      "source_family_id": "UCPpw6jRIL1B9nU0k7-GujOQ",
+      "publisher": "UCLA",
+      "title": "BHIP How to: Air Squat",
+      "sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/zhGVm7IBPuY-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 47.577687,
+      "known_related_labels": [
+        "UCPpw6jRIL1B9nU0k7-GujOQ",
+        "UCLA"
+      ],
+      "known_related_component_id": "component:zhGVm7IBPuY",
+      "batch_role": "reference_development",
+      "display_name": "UCLA \u2014 BHIP How to: Air Squat",
+      "selection_basis": "Existing registry title and availability; not pose outcome",
+      "content_admission": "pending segment/view review",
+      "local_video_transferred": false,
+      "new_pose_calls": 0,
+      "review_ranges_seconds": [
+        [
+          0,
+          30
+        ]
+      ],
+      "sample_times_seconds": [
+        0,
+        5,
+        10,
+        17,
+        23,
+        29
+      ],
+      "times": [
+        10,
+        17,
+        23,
+        29
+      ],
+      "frozen_review_times": [
+        0,
+        5,
+        10,
+        17,
+        23,
+        29
+      ]
+    },
+    {
+      "source_id": "P-yaD24bUE8",
+      "source_family_id": "UCIvSfdLy4M2v3EUHcw0_xaw",
+      "publisher": "Runna",
+      "title": "Bodyweight Squat Tutorial - Proper Form and Technique",
+      "sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/P-yaD24bUE8-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 46.811429,
+      "known_related_labels": [
+        "UCIvSfdLy4M2v3EUHcw0_xaw",
+        "Runna"
+      ],
+      "known_related_component_id": "component:P-yaD24bUE8",
+      "batch_role": "reference_development",
+      "display_name": "Runna \u2014 Bodyweight Squat Tutorial - Proper Form and Technique",
+      "selection_basis": "Existing registry title and availability; not pose outcome",
+      "content_admission": "pending segment/view review",
+      "local_video_transferred": false,
+      "new_pose_calls": 0,
+      "review_ranges_seconds": [
+        [
+          7.76,
+          36.08
+        ]
+      ],
+      "sample_times_seconds": [
+        8,
+        12,
+        16.76,
+        21,
+        28,
+        34
+      ],
+      "times": [
+        16.76
+      ],
+      "frozen_review_times": [
+        8,
+        12,
+        16.76,
+        21,
+        28,
+        34
+      ]
+    },
+    {
+      "source_id": "TJ3Vdv0Acaw",
+      "source_family_id": "UCAsEmv7e4bcKbyVYcrDJxWA",
+      "publisher": "Form First",
+      "title": "Proper Air Squat Form Foot Placement and Depth FormFirst",
+      "sha256": "f99a084d28755b7b70ee633139b399db0a47b39705c45d07edfe8275a7343934",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/TJ3Vdv0Acaw-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 105.581134,
+      "known_related_labels": [
+        "UCAsEmv7e4bcKbyVYcrDJxWA",
+        "Form First"
+      ],
+      "known_related_component_id": "component:TJ3Vdv0Acaw",
+      "batch_role": "reference_development",
+      "display_name": "Form First \u2014 Proper Air Squat Form Foot Placement and Depth FormFirst",
+      "selection_basis": "Existing registry title and availability; not pose outcome",
+      "content_admission": "pending segment/view review",
+      "local_video_transferred": false,
+      "new_pose_calls": 0,
+      "review_ranges_seconds": [
+        [
+          22.24,
+          43.04
+        ]
+      ],
+      "sample_times_seconds": [
+        22.24,
+        26.36,
+        30.708667,
+        32,
+        35.166667,
+        42
+      ],
+      "times": [
+        26.36,
+        30.708667,
+        32,
+        35.166667
+      ],
+      "frozen_review_times": [
+        22.24,
+        26.36,
+        30.708667,
+        32,
+        35.166667,
+        42
+      ]
+    },
+    {
+      "source_id": "AjS8ibRzTiU",
+      "source_family_id": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "publisher": "Get Strong with Emily",
+      "title": "How to do a Bodyweight Squat",
+      "sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/AjS8ibRzTiU-480p.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 168.669751,
+      "known_related_labels": [
+        "UCH9eCeOdGCEzdcLT4_PgRMA",
+        "Get Strong with Emily"
+      ],
+      "known_related_component_id": "component:AjS8ibRzTiU",
+      "batch_role": "reference_development",
+      "display_name": "Get Strong with Emily \u2014 How to do a Bodyweight Squat",
+      "selection_basis": "Existing registry title and availability; not pose outcome",
+      "content_admission": "pending segment/view review",
+      "local_video_transferred": false,
+      "new_pose_calls": 0,
+      "review_ranges_seconds": [
+        [
+          0,
+          8.68
+        ],
+        [
+          14.44,
+          25.14
+        ],
+        [
+          123.98,
+          131.58
+        ]
+      ],
+      "sample_times_seconds": [
+        0.5,
+        5,
+        16,
+        24,
+        125.52,
+        128.36
+      ],
+      "times": [
+        0.5,
+        16,
+        24,
+        125.52,
+        128.36
+      ],
+      "frozen_review_times": [
+        0.5,
+        5,
+        16,
+        24,
+        125.52,
+        128.36
+      ]
+    },
+    {
+      "source_id": "JjI2zj6eSxI",
+      "source_family_id": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "publisher": "CrossFit",
+      "title": "CrossFit - Coaching the Air Squat with Adrian Bozman",
+      "sha256": "4151d9d2cd27b104f29105b6415b561af7799c401a4b5bbb0a6c3bdbb273f7e7",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/JjI2zj6eSxI-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 139.923447,
+      "known_related_labels": [
+        "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+        "CrossFit"
+      ],
+      "known_related_component_id": "component:C_VtOYc6j5c",
+      "batch_role": "reference_development",
+      "display_name": "CrossFit \u2014 CrossFit - Coaching the Air Squat with Adrian Bozman",
+      "selection_basis": "Existing registry title and availability; not pose outcome",
+      "content_admission": "pending segment/view review",
+      "local_video_transferred": false,
+      "new_pose_calls": 0,
+      "review_ranges_seconds": [
+        [
+          12.56,
+          28.28
+        ],
+        [
+          38.04,
+          50.28
+        ]
+      ],
+      "sample_times_seconds": [
+        18.5,
+        25.5,
+        42.5,
+        44.5,
+        46.5,
+        49.5
+      ],
+      "times": [
+        42.5,
+        44.5,
+        46.5,
+        49.5
+      ],
+      "frozen_review_times": [
+        18.5,
+        25.5,
+        42.5,
+        44.5,
+        46.5,
+        49.5
+      ]
+    },
+    {
+      "source_id": "BMZiC83SpF8",
+      "source_family_id": "UCQfuVTFgdPvZzINuSsiDEAA",
+      "publisher": "Dr. Carl Baird",
+      "title": "How To Perform The Air Squat (For Beginners) | Strength Training For Beginners",
+      "sha256": "381a0e3c273ec80ef33b80962abcfab0418295451255ec438597a2cc34a95744",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/BMZiC83SpF8-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 262.757007,
+      "known_related_labels": [
+        "UCQfuVTFgdPvZzINuSsiDEAA",
+        "Dr. Carl Baird"
+      ],
+      "known_related_component_id": "component:BMZiC83SpF8",
+      "batch_role": "reference_development",
+      "display_name": "Dr. Carl Baird \u2014 How To Perform The Air Squat (For Beginners) | Strength Training For Beginners",
+      "selection_basis": "Existing registry title and availability; not pose outcome",
+      "content_admission": "pending segment/view review",
+      "local_video_transferred": false,
+      "new_pose_calls": 0,
+      "review_ranges_seconds": [
+        [
+          98,
+          119
+        ],
+        [
+          147,
+          156
+        ]
+      ],
+      "sample_times_seconds": [
+        99,
+        103,
+        115,
+        148,
+        152,
+        155
+      ],
+      "times": [
+        99,
+        103,
+        148,
+        152
+      ],
+      "frozen_review_times": [
+        99,
+        103,
+        115,
+        148,
+        152,
+        155
+      ]
+    },
+    {
+      "source_id": "d6JniqUD92Y",
+      "source_family_id": "UCa46M147OvDWTr6ZkCB2PYw",
+      "publisher": "Fitness4Life Physical Therapy",
+      "title": "How To Do Body Weight Squats, Part 1",
+      "sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/d6JniqUD92Y-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 128.12771,
+      "known_related_labels": [
+        "UCa46M147OvDWTr6ZkCB2PYw",
+        "Fitness4Life Physical Therapy",
+        "FYZICAL THERAPY AND BALANCE CENTER"
+      ],
+      "known_related_component_id": "component:d6JniqUD92Y",
+      "batch_role": "reference_development",
+      "display_name": "Fitness4Life Physical Therapy \u2014 How To Do Body Weight Squats, Part 1",
+      "selection_basis": "Existing registry title and availability; not pose outcome",
+      "content_admission": "pending segment/view review",
+      "local_video_transferred": false,
+      "new_pose_calls": 0,
+      "review_ranges_seconds": [
+        [
+          38,
+          68
+        ]
+      ],
+      "sample_times_seconds": [
+        38,
+        42,
+        48,
+        54,
+        60,
+        66
+      ],
+      "times": [
+        48,
+        54,
+        60,
+        66
+      ],
+      "frozen_review_times": [
+        38,
+        42,
+        48,
+        54,
+        60,
+        66
+      ]
+    },
+    {
+      "source_id": "Lk7l09-m1LU",
+      "source_family_id": "UCx0iVVV9Oj20rI_rrjyc5Dw",
+      "publisher": "Canberra Physio & Pilates Postnatal",
+      "title": "How to do: A body weight squat | Glute and leg exercise tutorial!",
+      "sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/Lk7l09-m1LU-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 61.2078,
+      "known_related_labels": [
+        "UCx0iVVV9Oj20rI_rrjyc5Dw",
+        "Canberra Physio & Pilates Postnatal",
+        "Lisa Louise Fitness",
+        "Lisa Louise Physio"
+      ],
+      "known_related_component_id": "component:Lk7l09-m1LU",
+      "batch_role": "reference_development",
+      "display_name": "Canberra Physio & Pilates Postnatal \u2014 How to do: A body weight squat | Glute and leg exercise tutorial!",
+      "selection_basis": "Existing registry title and availability; not pose outcome",
+      "content_admission": "pending segment/view review",
+      "local_video_transferred": false,
+      "new_pose_calls": 0,
+      "review_ranges_seconds": [
+        [
+          6.04,
+          36.04
+        ]
+      ],
+      "sample_times_seconds": [
+        7,
+        12,
+        18,
+        23,
+        30,
+        35
+      ],
+      "times": [
+        7,
+        12,
+        18,
+        23,
+        30,
+        35
+      ],
+      "frozen_review_times": [
+        7,
+        12,
+        18,
+        23,
+        30,
+        35
+      ]
+    },
+    {
+      "source_id": "cB0cOX7gePg",
+      "source_family_id": "UCGku32OWE9nnRKrJiA4UlKA",
+      "publisher": "Nerd Fitness",
+      "title": "How to Do a Proper Bodyweight Squat | Nerd Fitness",
+      "sha256": "4f7fa1f79fe7446c5808db0c6e189f5963d3b975b236bb167be16e066d606764",
+      "video_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/acquisition-100/cB0cOX7gePg-registered.mp4",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "split_reason": "Trainpoolincludespendingnotyettrainedrecordings;samepublishersnevercrosssplit",
+      "eligibility_scope": "source-levelonly;notwhole-videoauto-trainingorclinicalacceptance",
+      "source_duration": 360.693667,
+      "known_related_labels": [
+        "UCGku32OWE9nnRKrJiA4UlKA",
+        "Nerd Fitness"
+      ],
+      "known_related_component_id": "component:cB0cOX7gePg",
+      "batch_role": "reference_development",
+      "display_name": "Nerd Fitness \u2014 How to Do a Proper Bodyweight Squat | Nerd Fitness",
+      "selection_basis": "Existing registry title and availability; not pose outcome",
+      "content_admission": "pending segment/view review",
+      "local_video_transferred": false,
+      "new_pose_calls": 0,
+      "review_ranges_seconds": [
+        [
+          35,
+          50
+        ],
+        [
+          77,
+          84
+        ],
+        [
+          113,
+          121
+        ]
+      ],
+      "sample_times_seconds": [
+        36,
+        42,
+        48,
+        78,
+        82,
+        115
+      ],
+      "times": [
+        115
+      ],
+      "frozen_review_times": [
+        36,
+        42,
+        48,
+        78,
+        82,
+        115
+      ]
+    }
+  ],
+  "selection": "Reference-only admitted setup/execution candidates; titles/Hinge/cut upper-only frames excluded before pose output. Native files do not imply inference admission; intended-person crops/view/depth freeze still required."
+}

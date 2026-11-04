@@ -1,0 +1,28 @@
+{
+  "at_utc": "2026-11-04T15:47:14.452710+00:00",
+  "status": "PREPARATION_VERIFIED_IMAGE_BATCH_NOT_RUN",
+  "reference_recordings_reviewed_by_reference_worker": 12,
+  "native_packet_recordings": 11,
+  "native_candidate_frames": 45,
+  "exact_existing_native_cache_matches": 4,
+  "image_inference_calls": 0,
+  "training_updates": 0,
+  "archive_bytes": 13803520,
+  "new_stance_or_torso_numeric_band": false,
+  "reason": "Reviewed view/depth/variation groups do not justify a useful pooled target; root stopped before reference inference.",
+  "tests": {
+    "preparation_guards_passed": 5,
+    "constructor_zero_image_passed": true,
+    "packet_pixels_verified": 45
+  },
+  "scope_sha256": {
+    "test_prepare_native.py": "81b94b035201d31f351a5ec22763fda653a96cef038f27051dad43fdbaa010ea",
+    "preflight_runtime.py": "a3d8b07d15961d8caf3e968921e54ec611dcf155684865b31305ac6431b7ee94",
+    "NATIVE_PACKET_VERIFICATION.json": "ff334866e66ace047dbc6575094bfbb36864b6c57d3e8ddaaf4e4580e62b9895",
+    "NATIVE_PREPARATION_PLAN.json": "dbef4ed48685b1c33a995a1354ef8ce490270cd0acaa836d4f6749bd3bad63a1",
+    "RESULTS.md": "6d7c388b916d66c55f4a19bd2cc67dca8fd1537173ff8487e5d2fb766ba01709",
+    "RUNTIME_PREFLIGHT.json": "211dc177edd5113360d910cb73c5db479e72d126b818d0811bd82fe129c7b14d",
+    "EXTRACTION_PLAN.md": "73540c630f4642d5b490a750c11aa6836acd0e6ca1cc2846f3ae379de67e46e9",
+    "prepare_native.py": "fcff856e61e32e86886f57e966621c4343c294aaf585b17ea3756f5378ac09e4"
+  }
+}

@@ -1,0 +1,594 @@
+{
+  "schema": 1,
+  "reference_only": true,
+  "new_pose_calls": 0,
+  "sources": [
+    {
+      "source_id": "t_QsjDtqHN4",
+      "display_name": "Healthfx Physiotherapy \u2014 Body Squat, a physiotherapy perspective",
+      "official_role": "training_pool",
+      "prior_exposure": "Existing development material, not untouched validation.",
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "intended_person": "Single woman in black top and grey trousers.",
+      "variation": "unloaded prisoner squat",
+      "frames": [
+        {
+          "source_seconds": 49,
+          "view": "front",
+          "position": "standing_setup"
+        },
+        {
+          "source_seconds": 50,
+          "view": "front",
+          "position": "standing_setup"
+        },
+        {
+          "source_seconds": 54.4,
+          "view": "front",
+          "position": "lowered"
+        },
+        {
+          "source_seconds": 55.2,
+          "view": "front",
+          "position": "low"
+        },
+        {
+          "source_seconds": 65.666667,
+          "view": "near_side",
+          "position": "lowered"
+        },
+        {
+          "source_seconds": 69.4,
+          "view": "near_side",
+          "position": "lowered_position_direction_not_established_by_still"
+        }
+      ],
+      "measurable_candidate_groups": [
+        "front_stance_setup",
+        "front_toe_out",
+        "near_side_lowering_hip",
+        "near_side_low_torso"
+      ],
+      "limits": "Reuse exact cached inputs where identity matches. At49/50s the setup is narrower;55.2s is the selected stance target.65.6667s is an existing selected low reference;69.4s is not declared a comparable bottom pose. Hands-behind-neck variation retained.",
+      "sparse_visual_review": true,
+      "qualification": "Publisher/source attribution only; individual credentials not independently verified.",
+      "speech_evidence": "Cached ASR hash verified; words not independently heard."
+    },
+    {
+      "source_id": "MdUaeVJGyR0",
+      "display_name": "Washington Park Chiropractic \u2014 How to Perform a Squat / Part 3: The Air Squat",
+      "official_role": "training_pool",
+      "prior_exposure": "Existing development material, not untouched validation.",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "intended_person": "Single woman in dark grey top and red leggings.",
+      "variation": "standard air squat",
+      "frames": [
+        {
+          "source_seconds": 18.2,
+          "view": "front",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 22,
+          "view": "front",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 29,
+          "view": "front",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 31,
+          "view": "front",
+          "position": "low"
+        },
+        {
+          "source_seconds": 38,
+          "view": "near_side",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 40,
+          "view": "near_side",
+          "position": "standing"
+        }
+      ],
+      "measurable_candidate_groups": [
+        "front_stance_setup",
+        "front_low_reference"
+      ],
+      "limits": "The sampled side frames38/40s show standing, not low-angle calibration. Existing37.245125\u219239.665125s cached lowering evidence may be reused only with exact provenance; no additional image hunt.",
+      "sparse_visual_review": true,
+      "qualification": "Publisher/source attribution only; individual credentials not independently verified.",
+      "speech_evidence": "Cached ASR hash verified; words not independently heard."
+    },
+    {
+      "source_id": "zhGVm7IBPuY",
+      "display_name": "UCLA \u2014 BHIP How to: Air Squat",
+      "official_role": "training_pool",
+      "prior_exposure": "Existing development material, not untouched validation.",
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "intended_person": "Single man in light grey UCLA shirt and black shorts.",
+      "variation": "standard air squat",
+      "frames": [
+        {
+          "source_seconds": 0,
+          "view": "title",
+          "position": "not_person"
+        },
+        {
+          "source_seconds": 5,
+          "view": "title",
+          "position": "not_person"
+        },
+        {
+          "source_seconds": 10,
+          "view": "front_oblique",
+          "position": "standing_setup"
+        },
+        {
+          "source_seconds": 17,
+          "view": "front_oblique",
+          "position": "standing_setup"
+        },
+        {
+          "source_seconds": 23,
+          "view": "front_oblique",
+          "position": "standing_setup"
+        },
+        {
+          "source_seconds": 29,
+          "view": "front_oblique",
+          "position": "low"
+        }
+      ],
+      "measurable_candidate_groups": [
+        "front_oblique_stance_setup",
+        "front_oblique_positive_low"
+      ],
+      "limits": "Exclude title frames0/5s.10s is narrower than later17/23s setup, not universally bad form.29s is a positive low pose. Oblique perspective prevents a universal stance-width interpretation.",
+      "sparse_visual_review": true,
+      "qualification": "Publisher/source attribution only; individual credentials not independently verified.",
+      "speech_evidence": "Cached ASR hash verified; words not independently heard."
+    },
+    {
+      "source_id": "P-yaD24bUE8",
+      "display_name": "Runna \u2014 Bodyweight Squat Tutorial - Proper Form and Technique",
+      "official_role": "training_pool",
+      "prior_exposure": "Existing development material, not untouched validation.",
+      "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "intended_person": "Foreground woman in black; exclude male coach and mirror reflections.",
+      "variation": "standard bodyweight squat",
+      "frames": [
+        {
+          "source_seconds": 8,
+          "view": "front_oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 12,
+          "view": "front_oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 16.76,
+          "view": "front_oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 21,
+          "view": "front_oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 28,
+          "view": "front_oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 34,
+          "view": "near_side_close",
+          "position": "low"
+        }
+      ],
+      "measurable_candidate_groups": [
+        "front_oblique_stance_setup",
+        "front_oblique_toe_out"
+      ],
+      "limits": "An explicit woman-only crop is required; reuse the old16.76s crop only if native input identity matches. The close side view at34s cuts off part of the feet, so it cannot support ankle-based hip or full-body stance assessment. Reset across the camera cut/view change.",
+      "sparse_visual_review": true,
+      "qualification": "Publisher/source attribution only; individual credentials not independently verified.",
+      "speech_evidence": "Cached ASR hash verified; words not independently heard."
+    },
+    {
+      "source_id": "TJ3Vdv0Acaw",
+      "display_name": "Form First \u2014 Proper Air Squat Form Foot Placement and Depth FormFirst",
+      "official_role": "training_pool",
+      "prior_exposure": "Existing development material, not untouched validation.",
+      "source_sha256": "f99a084d28755b7b70ee633139b399db0a47b39705c45d07edfe8275a7343934",
+      "intended_person": "Bald demonstrator in black shirt and shorts; exclude coach in blue.",
+      "variation": "standard air squat",
+      "frames": [
+        {
+          "source_seconds": 22.24,
+          "view": "upper_body_close",
+          "position": "intro"
+        },
+        {
+          "source_seconds": 26.36,
+          "view": "front_oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 30.708667,
+          "view": "front_oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 32,
+          "view": "front_oblique",
+          "position": "low"
+        },
+        {
+          "source_seconds": 35.166667,
+          "view": "front_oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 42,
+          "view": "front_oblique_close",
+          "position": "low"
+        }
+      ],
+      "measurable_candidate_groups": [
+        "front_oblique_stance_setup",
+        "front_oblique_toe_out",
+        "front_oblique_positive_low"
+      ],
+      "limits": "Exclude upper-body introduction22.24s. An actor crop is required.42s has a closer camera view; do not mix pixel setup references across the cut. Forward inclination is not spinal rounding.",
+      "sparse_visual_review": true,
+      "qualification": "Publisher/source attribution only; individual credentials not independently verified.",
+      "speech_evidence": "Cached ASR hash verified; words not independently heard."
+    },
+    {
+      "source_id": "AjS8ibRzTiU",
+      "display_name": "Get Strong with Emily \u2014 How to do a Bodyweight Squat",
+      "official_role": "training_pool",
+      "prior_exposure": "Existing development material, not untouched validation.",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "intended_person": "Single woman in green top and patterned leggings.",
+      "variation": "standard squat setup plus bottomhold",
+      "frames": [
+        {
+          "source_seconds": 0.5,
+          "view": "front_oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 5,
+          "view": "front_oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 16,
+          "view": "front_oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 24,
+          "view": "front_oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 125.52,
+          "view": "rear_side_oblique",
+          "position": "low_hold"
+        },
+        {
+          "source_seconds": 128.36,
+          "view": "rear_side_oblique",
+          "position": "low_hold"
+        }
+      ],
+      "measurable_candidate_groups": [
+        "front_oblique_stance_setup",
+        "rear_side_oblique_positive_hold"
+      ],
+      "limits": "Forward or slightly outward toes are explicitly acceptable; forward direction alone does not support correction.125.52/128.36s hold is oblique, not near-side calibration. Shoes are small in native frames. No spine-shape claim.",
+      "sparse_visual_review": true,
+      "qualification": "Publisher/source attribution only; individual credentials not independently verified.",
+      "speech_evidence": "Cached ASR hash verified; words not independently heard."
+    },
+    {
+      "source_id": "JjI2zj6eSxI",
+      "display_name": "CrossFit \u2014 CrossFit - Coaching the Air Squat with Adrian Bozman",
+      "official_role": "training_pool",
+      "prior_exposure": "Existing development material, not untouched validation.",
+      "source_sha256": "4151d9d2cd27b104f29105b6415b561af7799c401a4b5bbb0a6c3bdbb273f7e7",
+      "intended_person": "Distant Peter in navy jacket and black shorts; exclude red-clad foreground coach and crowd.",
+      "variation": "standard air squat in coachingseminar",
+      "frames": [
+        {
+          "source_seconds": 18.5,
+          "view": "crowd_obscured",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 25.5,
+          "view": "legs_only",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 42.5,
+          "view": "oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 44.5,
+          "view": "oblique",
+          "position": "low"
+        },
+        {
+          "source_seconds": 46.5,
+          "view": "oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 49.5,
+          "view": "oblique",
+          "position": "partial_lowered"
+        }
+      ],
+      "measurable_candidate_groups": [
+        "oblique_positive_demonstration"
+      ],
+      "limits": "Exclude18.5s obstruction and25.5s missing shoulders from stance-ratio assessment.42.5/44.5/46.5/49.5s show a distant intended person requiring explicit crop. No numeric normative rule. The later109\u2013125s chest cue is tied to trunk flexion and excluded from this task.",
+      "sparse_visual_review": true,
+      "qualification": "Publisher/source attribution only; individual credentials not independently verified.",
+      "speech_evidence": "Cached ASR hash verified; words not independently heard."
+    },
+    {
+      "source_id": "BMZiC83SpF8",
+      "display_name": "Dr. Carl Baird \u2014 How To Perform The Air Squat (For Beginners) | Strength Training For Beginners",
+      "official_role": "training_pool",
+      "prior_exposure": "Existing development material, not untouched validation.",
+      "source_sha256": "381a0e3c273ec80ef33b80962abcfab0418295451255ec438597a2cc34a95744",
+      "intended_person": "Single man in blue T-shirt and black trousers.",
+      "variation": "personalized stance demonstration and hip-initiation",
+      "frames": [
+        {
+          "source_seconds": 99,
+          "view": "near_side",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 103,
+          "view": "near_side",
+          "position": "low"
+        },
+        {
+          "source_seconds": 115,
+          "view": "near_side",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 148,
+          "view": "near_side",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 152,
+          "view": "near_side",
+          "position": "lowered"
+        },
+        {
+          "source_seconds": 155,
+          "view": "front_oblique",
+          "position": "standing"
+        }
+      ],
+      "measurable_candidate_groups": [
+        "near_side_positive_low_torso",
+        "near_side_hip_initiation"
+      ],
+      "limits": "Feet are cut at the bottom in most side frames. No stance, foot pressure or ankle-based hip claim without actual visibility.103s belongs to personalized stance discussion, not a default ideal;152s is a positive hip-initiation sample.155s changes to front view.",
+      "sparse_visual_review": true,
+      "qualification": "Publisher/source attribution only; individual credentials not independently verified.",
+      "speech_evidence": "Cached ASR hash verified; words not independently heard."
+    },
+    {
+      "source_id": "d6JniqUD92Y",
+      "display_name": "Fitness4Life Physical Therapy \u2014 How To Do Body Weight Squats, Part 1",
+      "official_role": "training_pool",
+      "prior_exposure": "Existing development material, not untouched validation.",
+      "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "intended_person": "Single man in black polo and trousers.",
+      "variation": "bodyweight squat,armscrossed",
+      "frames": [
+        {
+          "source_seconds": 38,
+          "view": "front",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 42,
+          "view": "front",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 48,
+          "view": "front",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 54,
+          "view": "front",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 60,
+          "view": "front",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 66,
+          "view": "front",
+          "position": "low"
+        }
+      ],
+      "measurable_candidate_groups": [
+        "front_stance_setup",
+        "front_positive_low"
+      ],
+      "limits": "Shoes are small or partly cut before66s; check native visibility. Source allows straight to about5degrees turnout; do not pool with Nerd Fitness15\u201330degree guidance.",
+      "sparse_visual_review": true,
+      "qualification": "Publisher/source attribution only; individual credentials not independently verified.",
+      "speech_evidence": "Cached ASR hash verified; words not independently heard."
+    },
+    {
+      "source_id": "IHApHfNA2Ag",
+      "display_name": "Hinge Health \u2014 How to Do a Deep Squat According to Physical Therapists",
+      "official_role": "training_pool",
+      "prior_exposure": "Existing development material, not untouched validation.",
+      "source_sha256": "99a089848bb9561936ee055acceab177db31c7531ded49c20ff97277698ec2c5",
+      "intended_person": "Single woman in grey-green top.",
+      "variation": "deep_squat_mobility_stretch_elbows_inner_thighs",
+      "frames": [
+        {
+          "source_seconds": 8,
+          "view": "side_oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 13,
+          "view": "side_oblique",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 18,
+          "view": "side_oblique",
+          "position": "deep_low"
+        },
+        {
+          "source_seconds": 22,
+          "view": "side_oblique",
+          "position": "deep_low_hold"
+        },
+        {
+          "source_seconds": 28,
+          "view": "side_oblique",
+          "position": "deep_low_hold"
+        },
+        {
+          "source_seconds": 33,
+          "view": "side_oblique",
+          "position": "deep_low_hold"
+        }
+      ],
+      "measurable_candidate_groups": [],
+      "limits": "Distinct deep-squat mobility/stretch variation; exclude from standard-squat pattern aggregation. Retain this scope finding rather than replace the source after outcomes.",
+      "sparse_visual_review": true,
+      "qualification": "Publisher/source attribution only; individual credentials not independently verified.",
+      "speech_evidence": "Cached ASR hash verified; words not independently heard."
+    },
+    {
+      "source_id": "Lk7l09-m1LU",
+      "display_name": "Canberra Physio & Pilates Postnatal \u2014 How to do: A body weight squat | Glute and leg exercise tutorial!",
+      "official_role": "training_pool",
+      "prior_exposure": "Existing development material, not untouched validation.",
+      "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "intended_person": "Woman in turquoise top and black leggings, shown in three panels.",
+      "variation": "bodyweight squat,postnatalinstructionpublishercontext",
+      "frames": [
+        {
+          "source_seconds": 7,
+          "view": "side_oblique_single",
+          "position": "lowered"
+        },
+        {
+          "source_seconds": 12,
+          "view": "three_panel",
+          "position": "mixed"
+        },
+        {
+          "source_seconds": 18,
+          "view": "three_panel",
+          "position": "mixed"
+        },
+        {
+          "source_seconds": 23,
+          "view": "three_panel",
+          "position": "mixed"
+        },
+        {
+          "source_seconds": 30,
+          "view": "three_panel",
+          "position": "mixed"
+        },
+        {
+          "source_seconds": 35,
+          "view": "three_panel",
+          "position": "mixed"
+        }
+      ],
+      "measurable_candidate_groups": [
+        "single_panel_positive_demonstration"
+      ],
+      "limits": "7s is a small single-panel person.12/18/23/30/35s require explicit panel cropping: left near-side, middle front and right oblique. These are the same person, not three independent people. Keep view and depth separate.",
+      "sparse_visual_review": true,
+      "qualification": "Publisher/source attribution only; individual credentials not independently verified.",
+      "speech_evidence": "Cached ASR hash verified; words not independently heard."
+    },
+    {
+      "source_id": "cB0cOX7gePg",
+      "display_name": "Nerd Fitness \u2014 How to Do a Proper Bodyweight Squat | Nerd Fitness",
+      "official_role": "training_pool",
+      "prior_exposure": "Existing development material, not untouched validation.",
+      "source_sha256": "4f7fa1f79fe7446c5808db0c6e189f5963d3b975b236bb167be16e066d606764",
+      "intended_person": "Woman in red/pink top and black leggings; exclude two male coaches.",
+      "variation": "standard bodyweight squat with selectabletoeout",
+      "frames": [
+        {
+          "source_seconds": 36,
+          "view": "upper_body",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 42,
+          "view": "feet_close",
+          "position": "standing_setup"
+        },
+        {
+          "source_seconds": 48,
+          "view": "upper_body",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 78,
+          "view": "upper_body",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 82,
+          "view": "upper_body",
+          "position": "standing"
+        },
+        {
+          "source_seconds": 115,
+          "view": "side_oblique",
+          "position": "low"
+        }
+      ],
+      "measurable_candidate_groups": [
+        "toe_instruction_close",
+        "side_oblique_positive_low"
+      ],
+      "limits": "36/48/78/82s cut off feet and are ineligible for stance.42s cuts off shoulders; captioned shoulder width does not establish an ankle/shoulder ratio.115s is a whole-body low pose needing woman-only crop, with an oblique rather than pure sagittal view. Narrated15\u201330degrees does not calibrate screen yaw.",
+      "sparse_visual_review": true,
+      "qualification": "Publisher/source attribution only; individual credentials not independently verified.",
+      "speech_evidence": "Cached ASR hash verified; words not independently heard."
+    }
+  ],
+  "cross_source_rule": "No universalstance,toe or torsoangle. Keep selectedpractice,view,depth and variation explicit. Movementclaimsneedtemporalexecutionevidence."
+}
