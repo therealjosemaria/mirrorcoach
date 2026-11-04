@@ -4,7 +4,12 @@ Current priority: posture during squat movement; see POSTURE_MILESTONE.md and
 NEXT_INCREMENT.md. Speed-source work is deferred. The 4 November reset defined
 a task only. The subsequently authorized hip-back-guidance-v1 passes4/4frozen
 first-source cases with four new pose calls/two cached poses and no training.
-The parent remains OPEN pending different-recording evidence;no automatic next run.
+The subsequent unchanged Washington transfer failed W1 after2pose calls:hip-down
+1.65pixels missed the3-pixel phase guard despite hip-back/knee-bend signals. W3
+passed,W2unrun;original4Healthfx cases identical. Parent remains OPEN. No automatic
+retuning,training or next run. User subsequently clarified set-context teaching
+opportunities below;version those criteria before new routing/evaluation. Read
+hip-back-transfer-v1/RESULTS.md.
 
 Historical training context: Jose resumed bounded development after the archive on3November.
 The authorized field-balanced pilot completed and was rejected. This document
@@ -48,6 +53,21 @@ remaining posture gap and opportunity cost. Seek an explicit reprioritization;
 authorization of a child experiment does not change the parent goal. Judge the
 method by useful coaching evidence per total effort across cycles, not how many
 small tests pass. Do not claim exponential or every-cycle improvement without data.
+
+### Exercise context and cue timing
+
+For source-grounded affirmative teaching, the user permits instruction before,
+during or between sets of the same known ongoing exercise, including while the
+person stands. Near preparation/execution is preferred, not a hard phase gate.
+Do not assume three sets. Freeze known exercise/bout context separately from raw
+pose/phase; a lone standing image does not establish or exclude that context.
+
+Keep observed movement/defect claims tied to evidence. Timing tolerance does not
+justify unsupported corrections or squat guidance during another/ended exercise.
+The phase-specific POSTURE_MILESTONE.md criteria are frozen parent-v1 history
+for the completed attempts;the latest context policy governs its prospective
+replacement. Version changed criteria before execution and preserve old scores;
+do not declare an old failure a new-context pass without testing the new task.
 
 ### Coaching milestone first; diagnostics stay subordinate
 

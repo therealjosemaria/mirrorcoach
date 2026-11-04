@@ -9,8 +9,12 @@ are retained for compatibility.
 **Current direction (4 November 2026):** an offline-tested personal trainer for
 bodyweight squats, with posture during movement first. A first-source hip-back teaching task
 passes four frozen cases: grounded descent instruction, quiet ascent/upright and
-clipped-view abstention. Different-recording evidence is still pending. Tempo
-work is deferred. No training or deployment is underway.
+clipped-view abstention. The unchanged Washington transfer failed to emit the
+descent cue under its strict phase rule;the parent milestone remains open.
+The user subsequently clarified that affirmative teaching may occur throughout
+a known ongoing squat exercise,including between sets. That revised cue task has
+not been implemented/tested. Tempo work is deferred. No training or deployment
+is underway.
 
 Start with [current agent guidance](AGENTS.md), the [posture milestone](docs/POSTURE_MILESTONE.md),
 [next bounded task](docs/NEXT_INCREMENT.md), [development protocol](docs/TRAINING_PROTOCOL.md)

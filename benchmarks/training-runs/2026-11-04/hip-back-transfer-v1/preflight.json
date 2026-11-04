@@ -1,0 +1,77 @@
+{
+  "initialized_and_closed": true,
+  "process_calls": 0,
+  "protected_healthfx_cases": [
+    {
+      "case": "H1",
+      "identical": true,
+      "prediction": {
+        "phase": "descent",
+        "relationship": "hips_back_with_knee_bending",
+        "action": "affirmative_teaching",
+        "cue": "As you lower, move your hips back.",
+        "instruction_purpose": "guided_reference_practice",
+        "correction_needed": null,
+        "evidence": {
+          "hip_vertical_delta_pixels": 20.54461097717285,
+          "knee_bend_change_degrees": 59.15922383575307,
+          "hip_back_relative_ankle_delta_pixels": 9.78240966796875
+        }
+      }
+    },
+    {
+      "case": "H2",
+      "identical": true,
+      "prediction": {
+        "phase": "ascent",
+        "relationship": "hips_returning_forward",
+        "action": "none",
+        "cue": null,
+        "instruction_purpose": null,
+        "correction_needed": null,
+        "evidence": {
+          "hip_vertical_delta_pixels": -25.15561294555664,
+          "knee_bend_change_degrees": -84.99387858650455,
+          "hip_back_relative_ankle_delta_pixels": -21.262401580810547
+        }
+      }
+    },
+    {
+      "case": "H3",
+      "identical": true,
+      "prediction": {
+        "phase": "motion_not_established",
+        "relationship": "upright_visible",
+        "action": "none",
+        "cue": null,
+        "instruction_purpose": null,
+        "correction_needed": null
+      }
+    },
+    {
+      "case": "H4",
+      "identical": true,
+      "prediction": {
+        "phase": "unobservable",
+        "relationship": "cannot_assess",
+        "action": "cannot_assess",
+        "cue": null,
+        "instruction_purpose": null,
+        "correction_needed": null,
+        "reason": "Hip, knee or foot is not sufficiently visible/in frame"
+      }
+    }
+  ],
+  "assets": {
+    "modules/pose_landmark/pose_landmark_full.tflite": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+    "modules/pose_detection/pose_detection.tflite": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c"
+  },
+  "mediapipe_version": "0.10.21",
+  "configuration": {
+    "static_image_mode": true,
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "enable_segmentation": false,
+    "min_detection_confidence": 0.5
+  }
+}

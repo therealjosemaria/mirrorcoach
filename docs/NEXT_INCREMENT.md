@@ -1,27 +1,28 @@
-# First-source hip-back teaching passes; parent remains open
+# Next: exercise-context teaching, with raw posture evidence kept separate
 
-Posture first; speed remains deferred. See [POSTURE_MILESTONE.md](POSTURE_MILESTONE.md).
-The working stance component is preserved.
+Posture first;speed remains deferred. [POSTURE_MILESTONE.md](POSTURE_MILESTONE.md)
+is OPEN. Preserve the working stance component and Healthfx4/4result.
 
-**Completed:** [hip-back-guidance-v1](../benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/RESULTS.md),
-using **Healthfx — Body Squat, a physiotherapy perspective — side-view prisoner
-squat, 64.60–68.40s**. All four frozen cases pass. Image-grounded descent emits
-“As you lower, move your hips back.” Ascent and upright still emit no movement
-cue; clipped feet cannot establish the relationship. Four new pose calls, two
-exact cached results, zero retries/training/retuning/new acquisition. Overlays
-reviewed. 431 engineering tests plus four subtests pass; two optional skips.
+The [unchanged Washington test](../benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/RESULTS.md)
+ended W3pass,W1fail,W2unrun after2of4pose calls. Its strict phase gate required
+3pixels of hip-down movement;the estimate was1.65pixels despite14.57pixels hip
+back and31.08degrees knee bend. Those outputs/scores/rules remain historical.
 
-This is affirmative guided practice in one exposed source, not proof of a needed
-correction, general form accuracy, mirror robustness or useful live latency.
+**Latest user direction:** affirmative source-grounded advice is useful before,
+during or between sets of the same known ongoing exercise,including standing.
+Near preparation/execution is preferred,not a hard timing pass/fail requirement.
+Do not assume three sets. A lone standing image does not establish active context;
+a planned/selected exercise or previously established context can supply it.
 
-**Next proposed question:** does the same frozen relationship and action behavior
-transfer to the existing **Washington Park Chiropractic — How to Perform a Squat /
-Part 3: The Air Squat — side view, 37.245–44.461s**? It is an exposed source review
-candidate, not fresh validation. Before execution, admit exact ordered source
-frames/cases, retain the same rules and declare one bounded run. No training,
-model swap, new acquisition or automatic experiment is authorized by this note.
-A supported different-recording result is still required to close the parent.
+**Next proposed bounded task:** version cue applicability around known ongoing
+squat-exercise context using existing saved evidence. Separate raw movement/phase
+observations from eligibility to offer the general instruction “As you lower,
+move your hips back.” Include standing within the known squat context as an
+allowed teaching opportunity,with another/ended exercise as inapplicable context.
+Do not claim an observed defect without evidence or force a correction when the
+reference is already followed. No extra body-part targets,manual timestamps,
+training,model swap,new sources or phase-threshold sweep is needed to define this.
 
-The [original semantic task](../benchmarks/training-runs/2026-11-04/posture-priority-reset-v1/TASK.md)
-and source review remain frozen. Earlier superseded next-action notes are in
-[history](history/NEXT_INCREMENT_BEFORE_POSTURE_RESET_2026-11-04.md).
+This is a prospective task change,not a retroactive Washington pass. Freeze its
+criteria before routing changes/tests. No further model calls,training or new
+experiment ran after the clarification. See the [recorded user direction](../benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/USER_DIRECTION.json).

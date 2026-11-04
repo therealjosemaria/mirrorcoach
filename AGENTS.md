@@ -1,22 +1,29 @@
 # Mirror PT: current agent instructions
 
-Latest authorized posture task: hip-back-guidance-v1 passes4/4frozen Healthfx
-cases. Read benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/RESULTS.md,
-PLAN.json,SUMMARY.json and POSE_EVIDENCE.json. Four new pose calls,two exact cached
-poses;zero retries,training,new acquisition or threshold changes. Foreground
-model-left hip/knee/foot overlays reviewed. Descent supports the affirmative
-instruction “As you lower, move your hips back”;ascent/upright are silent and
-clipped feet cannot be assessed. This is guided reference practice,not evidence
-that a demonstrator needs correction.431tests+four subtests pass,two optional
-skips,existing warning. Stance code/results and frozen source/task stay unchanged.
+Latest authorized posture transfer: hip-back-transfer-v1 FAILED and stopped
+at2of4allowed new pose calls. Read its RESULTS.md,PLAN.json,SUMMARY.json and
+POSE_EVIDENCE.json under benchmarks/training-runs/2026-11-04/. Washington upright
+W3passes;descent W1misses the required teaching cue;ascent W2UNRUN. Estimated hip
+back14.57pixels and knee bend31.08degrees pass those conditions,but hip down1.65
+pixels misses the unchanged3-pixel phase gate. Actual output is unresolved/no cue.
+Do not call this a transfer pass,form fault or general model failure. No threshold,
+chain,source/model/configuration change or training. Four original Healthfx
+predictions are exactly preserved.431tests+four subtests pass,two skips,existing
+warning. A wrapper view-tag mismatch was fixed in zero-image preflight;initial
+attempt/code/lock retained. Zero image-inference retries and no additional calls.
 
-Posture remains first;speed work is deferred. docs/POSTURE_MILESTONE.md remains
-OPEN:one different existing recording still needs the same movement-coaching
-check before this parent can close. Next proposed step is bounded Washington
-side-view transfer,not automatically authorized. No training,model swap,new
-acquisition or rejected-weight restart follows. Keep source exposure/variant/view
-limits explicit. Parent status and actual coaching gain must be reported separately
-from engineering passes and total effort at each cycle closure.
+Posture remains first;speed is deferred. docs/POSTURE_MILESTONE.md remains OPEN.
+The prior Healthfx4/4first-source result and stance component remain preserved.
+Latest user clarification supersedes the strict cue-timing proposal:positive
+source-grounded teaching can be said before/during or between sets of the known
+ongoing squat exercise,including standing. Near execution is preferred,not a hard
+phase pass/fail gate. Do not hardcode three sets. Observed movement/defect claims
+still need evidence;exercise context is not inferred from a lone standing image.
+Original scores and phase-specific parent-v1 criteria remain frozen for historical
+interpretation,not retroactively rescued or current authority to reject standing
+in a known active exercise. Version the context-based parent/task before new
+implementation or evaluation. No automatic training,
+threshold retuning,inference,new acquisition or exercise expansion follows.
 
 This file and `docs/TRAINING_HANDOFF.md` supersede historical next-action notes.
 Read the handoff, `docs/TRAINING_PROTOCOL.md`, and the latest committed cycle

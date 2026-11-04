@@ -1,0 +1,75 @@
+{
+  "status": "transfer_failed_early_stop",
+  "parent_status": "OPEN",
+  "new_cases_planned": 3,
+  "new_cases_evaluated": 2,
+  "new_cases_passed": 1,
+  "new_cases_failed": 1,
+  "new_cases_unrun": 1,
+  "cases": [
+    {
+      "case": "W1",
+      "prediction": {
+        "phase": "unresolved",
+        "relationship": "unresolved",
+        "action": "none",
+        "cue": null,
+        "instruction_purpose": null,
+        "correction_needed": null,
+        "evidence": {
+          "hip_vertical_delta_pixels": 1.6496872901916504,
+          "knee_bend_change_degrees": 31.08021337222206,
+          "hip_back_relative_ankle_delta_pixels": 14.568824768066406
+        }
+      },
+      "passed": false
+    },
+    {
+      "case": "W2",
+      "status": "unrun_after_W1_failure",
+      "passed": null
+    },
+    {
+      "case": "W3",
+      "prediction": {
+        "phase": "motion_not_established",
+        "relationship": "upright_visible",
+        "action": "none",
+        "cue": null,
+        "instruction_purpose": null,
+        "correction_needed": null
+      },
+      "passed": true
+    }
+  ],
+  "protected_healthfx_cases_identical": 4,
+  "new_pose_calls": 2,
+  "maximum_pose_calls": 4,
+  "model_inference_retries": 0,
+  "training_updates": 0,
+  "new_acquisition": 0,
+  "paid_compute": 0,
+  "rules_and_core_implementation_changed": false,
+  "wrapper_preflight_repair": "Initial descriptive view-tag/API-enum mismatch fixed before any image call; initial wrapper/lock/attempt and error preserved.",
+  "observed_blocker": {
+    "hip_down_pixels": 1.6496872901916504,
+    "minimum_hip_down_pixels": 3.0,
+    "hip_back_relative_ankle_pixels": 14.568824768066406,
+    "knee_bend_change_degrees": 31.08021337222206,
+    "actual_action": "none",
+    "actual_phase": "unresolved"
+  },
+  "engineering_tests": {
+    "passed": 431,
+    "subtests_passed": 4,
+    "optional_skips": 2,
+    "warnings": 1,
+    "warning": "pre-existing unknown asyncio_default_fixture_loop_scope config",
+    "recheck_after_wrapper_fix": true
+  },
+  "started_at_utc": "2026-11-04T01:44:33+00:00",
+  "evaluation_review_recorded_at_utc": "2026-11-04T01:52:47.266177+00:00",
+  "elapsed_seconds_through_evaluation_review": 494.266278,
+  "limits": "Sparse endpoint comparison in one exposed side-view source. No independent continuous phase/3D motion ground truth; not a form fault, quality or safety label.",
+  "subsequent_user_direction": "Affirmative teaching allowed before/during/between sets of known ongoing squat exercise,including standing;near-execution timing preferred,not a hard gate. Three sets not assumed. Original task result unchanged;prospective context-task version required."
+}

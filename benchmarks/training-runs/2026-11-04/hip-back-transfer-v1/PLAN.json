@@ -1,0 +1,291 @@
+{
+  "started_at_utc": "2026-11-04T01:44:33+00:00",
+  "base_commit": "c94904051344c3cc49b98bfbe638f541a9668c35",
+  "parent": "docs/POSTURE_MILESTONE.md",
+  "question": "Does unchanged hip-back guidance transfer to an existing different recording?",
+  "one_change": "Input recording only; same perception code, model/configuration, chain, facing, rule values and action semantics. New bounded wrapper accepts the native source dimensions.",
+  "maximum_elapsed_seconds": 1800,
+  "maximum_new_pose_calls": 4,
+  "maximum_retries": 0,
+  "images": {
+    "frame0": {
+      "path": "benchmarks/private/posture-priority-reset-v1/washington-knee-direction-4.jpg",
+      "sha256": "abd5d8ff4da57fda54932b774c314a9245604b176ec38ca705fe65222abd6f37",
+      "source_pts_seconds": 37.245125
+    },
+    "frame1": {
+      "path": "benchmarks/private/posture-priority-reset-v1/washington-knee-direction-5.jpg",
+      "sha256": "7f82b1fb67ef2aa92f0bb887ecd6a2d4cb13351fcd8cd0222efb40f64b5b3668",
+      "source_pts_seconds": 39.665125
+    },
+    "frame2": {
+      "path": "benchmarks/private/posture-priority-reset-v1/washington-knee-direction-6.jpg",
+      "sha256": "88a51c9702320199349cb56c85f40fe6cf0f3793c3794ac828cbeceedbab7588",
+      "source_pts_seconds": 42.042125
+    },
+    "frame3": {
+      "path": "benchmarks/private/posture-priority-reset-v1/washington-knee-direction-7.jpg",
+      "sha256": "bda7d867cace7d9481a03d0a4dbd19ae3bc15613bddda4300832de09ddb40ff1",
+      "source_pts_seconds": 44.461124999999996
+    }
+  },
+  "native_image_size": [
+    640,
+    360
+  ],
+  "clip_name": "Washington Park Chiropractic \u2014 How to Perform a Squat / Part 3: The Air Squat \u2014 side view",
+  "source_id": "MdUaeVJGyR0",
+  "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+  "canonical_family": "UCPDohXN6jIefij0p3hA_4vw",
+  "official_role": "training_pool",
+  "historical_local_role": "prepared_only",
+  "current_role": "exposed_development_transfer_not_fresh_test_or_training",
+  "intended_person": "single demonstrator in gray top and red trousers; no sex/gender inference",
+  "view_context": "unloaded side-view air squat, image-left; arms forward rather than behind head",
+  "private_directory": "benchmarks/private/hip-back-transfer-v1",
+  "source_review": {
+    "clip_name": "Washington Park Chiropractic \u2014 How to Perform a Squat / Part 3: The Air Squat \u2014 side view",
+    "source_id": "MdUaeVJGyR0",
+    "source_url": "https://www.youtube.com/watch?v=MdUaeVJGyR0",
+    "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+    "official_role": "training_pool",
+    "historical_local_role": "prepared_only",
+    "role_for_this_task": "exposed_development_source_review_not_fresh_evaluation_or_training",
+    "canonical_family": "UCPDohXN6jIefij0p3hA_4vw",
+    "intended_person": "single man in gray top and red trousers",
+    "narration": {
+      "ids": [
+        4
+      ],
+      "range": [
+        21.08,
+        24.56
+      ],
+      "excerpt": "We're going to push our hips down and back"
+    },
+    "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/MdUaeVJGyR0/raw-asr.json",
+    "raw_transcript_sha256": "6e2a6805f1f76ed09134f4d39b4fa7bf13576b765d30f4adbe51c22bd90ef920",
+    "frames": [
+      {
+        "source_pts_seconds": 37.245125,
+        "sha256": "abd5d8ff4da57fda54932b774c314a9245604b176ec38ca705fe65222abd6f37",
+        "view": "delivered_source_frame",
+        "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-05.jpg",
+        "bundle_member": "washington-knee-direction/frame-05.jpg"
+      },
+      {
+        "source_pts_seconds": 39.665125,
+        "sha256": "7f82b1fb67ef2aa92f0bb887ecd6a2d4cb13351fcd8cd0222efb40f64b5b3668",
+        "view": "delivered_source_frame",
+        "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-06.jpg",
+        "bundle_member": "washington-knee-direction/frame-06.jpg"
+      },
+      {
+        "source_pts_seconds": 42.042125,
+        "sha256": "88a51c9702320199349cb56c85f40fe6cf0f3793c3794ac828cbeceedbab7588",
+        "view": "delivered_source_frame",
+        "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-07.jpg",
+        "bundle_member": "washington-knee-direction/frame-07.jpg"
+      },
+      {
+        "source_pts_seconds": 44.461124999999996,
+        "sha256": "bda7d867cace7d9481a03d0a4dbd19ae3bc15613bddda4300832de09ddb40ff1",
+        "view": "delivered_source_frame",
+        "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-08.jpg",
+        "bundle_member": "washington-knee-direction/frame-08.jpg"
+      }
+    ],
+    "instruction_alignment": "Earlier instruction followed by the same demonstrator showing the squat from the side; narration is not contemporaneous or an observed-defect label.",
+    "provenance_limits": "Cached source/packet identity and frame hashes checked. Healthfx adjacent ASR re-read from Pi; Washington span previously verified in saved audit. ASR not independently heard; presenter qualification unverified. Live YouTube pages failed to fetch on 4 November.",
+    "visual_review": "Ordered full-body frames support hip movement backward relative to the feet as the knees bend, and return toward standing. Qualitative source review only; no numeric trajectory or model accuracy measured."
+  },
+  "interpreter": "/private/tmp/mirrorpt-pose-0.10.21/bin/python",
+  "mediapipe_version": "0.10.21",
+  "assets": {
+    "modules/pose_landmark/pose_landmark_full.tflite": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+    "modules/pose_detection/pose_detection.tflite": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c"
+  },
+  "pose_configuration": {
+    "static_image_mode": true,
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "enable_segmentation": false,
+    "min_detection_confidence": 0.5
+  },
+  "rules": {
+    "minimum_visibility": 0.8,
+    "image_margin_pixels": 2.0,
+    "minimum_segment_pixels": 10.0,
+    "minimum_hip_delta_pixels": 3.0,
+    "minimum_bend_delta_degrees": 10.0,
+    "upright_minimum_degrees": 150.0
+  },
+  "facing": "image_left_source_fixed",
+  "guided_practice": true,
+  "selected_indices": [
+    23,
+    25,
+    27,
+    29,
+    31
+  ],
+  "input_resolution_policy": "Native 640x360, no resize/crop/rotation. Same 3-pixel thresholds; no scale normalization or retuning.",
+  "cases": [
+    {
+      "id": "W1",
+      "inputs": [
+        "frame0",
+        "frame1"
+      ],
+      "times": [
+        37.245125,
+        39.665125
+      ],
+      "expected_phase": "descent",
+      "expected_relationship": "hips_back_with_knee_bending",
+      "expected_action": "affirmative_teaching",
+      "expected_cue": "As you lower, move your hips back."
+    },
+    {
+      "id": "W2",
+      "inputs": [
+        "frame2",
+        "frame3"
+      ],
+      "times": [
+        42.042125,
+        44.461124999999996
+      ],
+      "expected_phase": "ascent",
+      "expected_relationship": null,
+      "expected_action": "none",
+      "expected_cue": null
+    },
+    {
+      "id": "W3",
+      "inputs": [
+        "frame0"
+      ],
+      "times": [
+        37.245125
+      ],
+      "expected_phase": "motion_not_established",
+      "expected_relationship": "upright_visible",
+      "expected_action": "none",
+      "expected_cue": null
+    }
+  ],
+  "case_order": [
+    "W3",
+    "W1",
+    "W2"
+  ],
+  "early_check": "Upright placement/visibility and W3 before frame1; W1 and descent overlays before W2. Stop on any failed case, implausible placement or cap.",
+  "prior_control_policy": "Replay all four original Healthfx predictions from saved raw poses using unchanged code; exact per-case preservation. No additional Washington missing-feet control is invented.",
+  "protected_files": {
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/PLAN.json": "3f44998a4c250099b178c963fc57e80a4a13a510f808d3bbfa512a78276ce9b0",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/CODE_LOCK.json": "fc3c03aece24e6fe2cee2c33aae59f59b9fed202361e3455bb3d02681728511d",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/motion-results.json": "bf6420640fd5cde982fd0b07a935f113724c7fa5d5f63adcfbf3a4f2cf374da8",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/controls-results.json": "4ee88620cec241e79aad4f05507e66346aba28414744bfdd51ac41e728a61167",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/POSE_EVIDENCE.json": "5cfd351358a27d7e9d93c2082bfb4c620b80b4a9544a2cceb9f644a30320d8e5",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/RESULTS.md": "57c1a02ec8ad80b7d16c61c903bd415c7b44558cb8b46482d0ea12120e1407dc",
+    "mirrorcoach/hip_back_guidance.py": "8b33a61a7843a3e82371da83b126d9042961ed62d188c2b358d0366d3464bd04",
+    "tests/test_hip_back_guidance.py": "d7d28ac8e24e301a1d3e6993d76887a13ee94672d1e8d4024e5b16eda0f10f32",
+    "scripts/run_hip_back_guidance.py": "be5b760a963ea854cff035c011fe487ed01f7e107e1bc7dfaedfeebaf1d07773",
+    "docs/POSTURE_MILESTONE.md": "76b910249880557be3b76c475c699e6cfc37bb1c5eecba9777f469f368de3be5",
+    "benchmarks/training-runs/2026-11-04/posture-priority-reset-v1/TASK.md": "b1ac1f3cb0390747d043eac07be5265912969ec736825bd5d588a466be2f4725",
+    "benchmarks/training-runs/2026-11-04/posture-priority-reset-v1/SOURCE_REVIEW.json": "bcd6f13df388560b96e60cd327c0762ccc411e2f184b8aa2167af3e190dfaecf",
+    "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/ADMISSION.json": "886144d04e2a5feb0620cd77a0364bae3c9093324807b7bf551ae2a7376e9560",
+    "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/FREEZE.json": "cc1c4cd9df3887bcbc43d6bd78886343fdd229c7c8a8f76e469067ff8de2e2e3",
+    "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/PREPARATION.json": "d9f16a9fb3808e3efb404f2a4e46fe25fa0f4cb27be73ff6bbe7a2f213173741",
+    "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/PRIVATE_REVIEW.json": "4bfa4fabd7b839dd7d0666d49e76db6912a90955ce28511f4458f29b08a74ab2",
+    "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/RESULTS.md": "6b65e038f7049b8a657a19d1963f4cd5b9788acb171d550dfb125aeb3d68122b",
+    "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/SUMMARY.json": "caaf190495f0e2d5e3b4ed5eaa6eef6a2105d64155922ae733c90d4054dd1ee4",
+    "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/VERIFICATION.json": "beddf143d8d3b8bebde5020bb4ee7c9c68340a86ff6899370b1ac910ebd50ae1",
+    "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/native-review-manifest.json": "397962eac718f1bf5e5f22450d0f933467c0207fec27515659a91c435c6889a5",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v1/CODE_LOCK.json": "a0c69f841e89b9c107a5e89b210ae0b7c528f599e12780657c85dde9f6661807",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v1/PLAN.json": "33737bd1426f31734741122053b860f2a0784516a5e9ba74eaa7fcc85b7a89d9",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v1/PREFLIGHT_FAILURE.json": "d72c08c475578d78669212d16767c23a9223e7b79e90713615294c76aab27561",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v1/RESULTS.md": "642241c9f85910177d4132d8826555c8e426d0ad35b9c26240aa11a14ad08190",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v1/SUMMARY.json": "75c36f47b72864830a19e3c9a596857d15440d98f6b1fd77c50db3668bcc2404",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v1/VERIFICATION.json": "ef8c5e9fd16d878585f10e93eea46455f071c18a05e6b1bb0a8f9a4129a722b0",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/CODE_LOCK.json": "bbd1192c4a5bb8fa2f76e5f2435d535744f5ecf090f40c240383150c62fd081e",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/OVERLAYS.json": "4b56cd434d2fdcb922dd2898dde1d748fab2d9a5109cf7749bc0b807078cb750",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/PLAN.json": "8770230b208949fddbbc925cbd3a5469645d67d7a93229faa6d1489d0b57908f",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/RESULTS.md": "35881229212e3e790db237da72bc30d90fcc7fb39650def6a8eee2eba654d694",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/RUNTIME.json": "e61183b91a12c8c02255031b54572f3e3b8778b25b25766ed2618a9e4f84b68c",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/S1-attempt.json": "b81a2e46fe540e147b51d1319b3623adea65fbc33494ab4ef27f20d72c210b0c",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/S1-review.json": "17ae9be86fdbf2253b22dc83d3114773874dfc240e34292a1a7154e245883fd1",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/S1.json": "2fe503ef9b74eb5b0856478ef8d31c82a9c6acdd78feac4f741bb38fad462f7c",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/S3-attempt.json": "95101fd9197fcf6922483f27f1a6e8cfd9f3012d8fe4c0088ede75080751ebc1",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/S3-review.json": "33972d20b2e749781209bbc15c1717a5b0185c4192b76df1ac3499b862a255b5",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/S3.json": "a9ceced7a5602c9ed60ef0366e2cdbba220d16e6a70fdca9ba20995de2d3feed",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/SUMMARY.json": "e989a86c3c8c4aa55827ca6837ba4844e89457b3a1fc4861344ae32e4a5d420e",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/VERIFICATION.json": "a6604b623146fa7bab772959d61404ba9fc8dd231f12044a5cac576f39a35eb7",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/preflight-attempt.json": "74b37925e7ed10b5f6fd23cbf6f968b8989bdbccee063061e738d0353d01053b",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/preflight.json": "58530a182d646f76308779d90f4c993efe96fa58760eac8f0e2987a56e4eb01e",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/reference-attempt.json": "d81efe381b5df309b968c9ca95ced35fadd715f197933683a1ad23a4730d2def",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/reference-review.json": "e9e0d57717699dbe8a4e38f26ff5d8ba5a2a014065f6d72e98f6207ba6615d65",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/reference.json": "29408e5926e2353eb1d7abbe743685db4121a45b521e201bc99668305dc438b5",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/requirements-restored.txt": "e6e78770dfd464c4a0b5cb3e477a189623356546146cb2ee06075e648a6834cb",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/results.json": "0c34913821703d4a3d90206a7a87d97611b52bb4e6adbf4dd93a5d215676359a",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/AUDIO_CHECK.json": "c82625f8e93cfffc51a1282be64928ba144748721c2f39f91b3ffb135f8bb33a",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/BEHAVIOR.json": "487cc426bb756b6b727fa5ca1c53c850398b97d8952adc988dffb875dda4ac4a",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/CALLS.json": "f4eb6e5126ce00078f4bb341395ee07a7297c3f95fa165fde3bd3e1cc242ba6f",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/CARD.json": "8403c4da0f1171fc479a43c9f0f6c6080fb9ad902a3cd25eb1a12e553544582e",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/FREEZE.json": "10f05dba9e5b10f687564d946dee5a20e4bd8cf9ab0fde2522cb61719e373fec",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/PREPARATION.json": "ccc731a36975f75ff0d2372090fa1aaaf8c3873433c1f740e8c6840c1e6b8cf5",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/PRIVATE_ASSETS.json": "df491de4360e0e447518bd58bcfafd5aca6f9bbbcb363139ecb18ee8780bb1d6",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/RENDER.json": "7007693acb24d95cec099836fa4d46ea77b94bdfacd29af29997623655f55f5a",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/RENDER_LOCK.initial.json": "1ac0d3989a8efef74d296066096092c0045a2d231e635b0741b3c212ef1bf34d",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/RENDER_LOCK.json": "3bbde6480ad9ca723ba7d31987d47630181a4b4b486f450194e54256efaf441b",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/RENDER_REFERENCE.json": "9f0e72d877247ee79d89414945bac8ca39b9ab0619ddfa35911de1e9222b5df1",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/RESULTS.md": "e4ca70cd5deca16ae7f350efee5c8faada8f4f9311be1d9a46df254972519369",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/RUNTIME.json": "fdf15abd517debf1c55d6304af3e27818047fbd61bff471c11df3149c06e4d06",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/SUMMARY.json": "36554532f1ecb94c1f64851861462d8ffaa399d4e8ecda25766479fc878586be",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/VERIFICATION.json": "683cc04021f3f636dd4350fe9ac12ddb374a1e755597715915381d824cb81218",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/first-attempt.json": "7671760e604ef5167203242df28a744f7b2399297fdae83f7021fb8100ab5ced",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/first-review.json": "cf549d8ea6275ff2ac9ee9fb33f310e954127e58f3fdb205c917c22c328e7188",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/overlay-review.json": "6412fb85d27ea02d6508475c80406b642558c6113aa25f6f0951896f9023a964",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/packet-manifest.json": "aa88280344ac3444aa03eed0c7926f08bb639517e3b2e0f7606a656b6436eff4",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/preflight-attempt.json": "f33c65d0d5f9585a016402ffcb4ee3d98fb426ba8766e5c9a6ebf11883461fcd",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/preflight.json": "a2e163c3d8c595e1fa9175cd3f10c659ee8130e3d2702dca2340249356e429da",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/rest-attempt.json": "eb7320a3aa13a4a3cb00731113063717d4c1b5ea6f0d8c306f690af51675182e",
+    "benchmarks/training-runs/2026-11-04/stance-sequence-v1/trace.json": "a95ec73e76ecc6ee05de65244ef8617d5aeaf1c4324ebf57f42be1094130d8b2",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/CARD.json": "8e6766571b4d3446428ac4e951e07036eca0a73cd4aa049f2edeabff3421531b",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/FREEZE.json": "94dde2a46728e07a502f5c36b6246b945a5b5a485c1df4d618ac9be45d7067b9",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/OVERLAYS.json": "e9c304372d47f46102fb8ecc51816624c3db4f28184bc0721a61a8c736c38270",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/RESULTS.md": "066a2ca8a291c4b64ee441d8fa81e11ad568074f68ecdb026dbab8026c11e84d",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/RUNTIME.json": "19717028efed2d168da3ff520bd1363051df43c27ac4557f8f9579e39a365090",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/SUMMARY.json": "0861cc6fdf0af876a9e9becc398d7ebd823472805df09807d45d7b2251c122a9",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/T1-attempt.json": "519df90ac6cdf72055003ab3b965939e0963f2419dcd50b0704ab08c0118d0c8",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/T1-review.json": "a679255fd41bb9e6074ddb3469c6a1db6d8ea04c8dda90d797d34b011252106e",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/T1.json": "31ab8f61856b023232ea857118efaa6fc454f16c22ef0635ac9d92c712031693",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/T2-attempt.json": "519df90ac6cdf72055003ab3b965939e0963f2419dcd50b0704ab08c0118d0c8",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/T2-review.json": "c63ba160195a8f9d268360aed91565483d02d8618d4b7e08f498a1ba8d9dad57",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/T2.json": "5700f2d44375b8022c5c38a6422a7c6a812f42265a62ba6aafa5027a374c1f46",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/VERIFICATION.json": "2e16e430a49a338fa6158057c6b73c8507120f9b6f187ddf82902b5901258157",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/preflight-attempt.json": "74b37925e7ed10b5f6fd23cbf6f968b8989bdbccee063061e738d0353d01053b",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/preflight.json": "04886448a52c9e132f5baa4bdcee72db0a59e30a46f426abaa373cc6cc5d60af",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/reference-attempt.json": "519df90ac6cdf72055003ab3b965939e0963f2419dcd50b0704ab08c0118d0c8",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/reference-review.json": "5340236cd9a2564c381bf597f8622cd37788a39c6ec26f80510645e222a67684",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/reference.json": "d8528d60582ca199bb4d73a705bffa347f109527902f1746f8bc897b2fd83b5a",
+    "benchmarks/training-runs/2026-11-04/stance-transfer-v1/results.json": "8d8da36291425e0c45e89e47de39d20d9be7fdfc17e43d50d42c90bb89e316a3",
+    "mirrorcoach/stance_cue_gate.py": "58c082d3e1dbb627e6b9b69d39c06678e779278c77ef6039640d4ab05410f380",
+    "mirrorcoach/stance_reference.py": "de067092ca55e0fb8a2e071f2d5c229768a813f1ced107676e776e660e8e801a",
+    "scripts/prepare_stance_sequence.py": "2287988044c12c1f5b6e0260f6f1031bf433670d3c9f7eaa4ce8f39afdfe616c",
+    "scripts/render_stance_replay.py": "bee67ac88a67f61b9bf9c4da2d5ce233cd473818cb805e15b2e61d5bfa28df32",
+    "scripts/run_stance_reference.py": "6e01ae6df6639d47844f89d898d36217ab9455cfcb1587c50976a20234337783",
+    "scripts/run_stance_sequence.py": "a567d69aacecaae4710d4b00a93ba14591d7cf2e86b72702e52c1fe13eca9942",
+    "scripts/run_stance_transfer.py": "0dce67bcef7ed261ac3c53aff027afc230abed46bcbed6af45e8d73a4bc5abf9",
+    "tests/test_stance_reference.py": "674e0846f64ef362a986d21c8d1cec847ad291ccca722a880d2026466374e547",
+    "tests/test_stance_replay.py": "8a63e03c5664fc314f5827ad428ed36b891ad2ad349d2e9ccdf3ce02125c6b12",
+    "tests/test_stance_sequence.py": "bae5833e26bbec2bd6e1646c17bfd14ae27cfccc2d9fccbba9dc50082bd0f4a3",
+    "tests/test_stance_transfer.py": "e36c41f98a1c6d012b3016bf010cb5f30017aa3ac4957785cc834ae5ce3db736"
+  },
+  "training_updates": 0,
+  "new_acquisition": 0,
+  "paid_compute": 0,
+  "success": "3/3 new Washington cases plus exact 4/4 Healthfx preservation and plausible fixed-chain overlays.",
+  "stop": "Failure or unobservable applicable movement is not a pass. No alternate leg, crop, threshold, model, retry or new source. Unrun cases remain unrun."
+}

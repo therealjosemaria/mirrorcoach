@@ -2,12 +2,34 @@
 
 **Archive date:** 3 November 2026 (UTC).
 **Repository:** `therealjosemaria/mirrorcoach`, private, branch `main`.
-**Current task:** first-source hip-back movement teaching passes4/4frozen cases.
-See [POSTURE_MILESTONE.md](POSTURE_MILESTONE.md) (OPEN) and [NEXT_INCREMENT.md](NEXT_INCREMENT.md).
-A different-recording check is proposed,not run. Speed work is deferred. Step152
-remains the narrow incumbent; rejected training branches remain rejected.
+**Current task:** Washington transfer failed after2pose calls;W3upright passed,
+W1descent missed the cue,and W2ascent was not run. See [NEXT_INCREMENT.md](NEXT_INCREMENT.md).
+[POSTURE_MILESTONE.md](POSTURE_MILESTONE.md) remains OPEN. Speed work is deferred;
+step152 and rejected training lineage remain unchanged.
 
-## Latest result: first-source movement teaching passes
+## Latest result: unchanged Washington transfer failed
+
+Read `../benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/RESULTS.md`.
+Same rules/core model/selected chain;native640x360. Hip-back14.57pixels and knee
+bend31.08degrees were estimated,but downward hip movement1.65pixels missed the
+unchanged3-pixel phase guard. W1actual phase unresolved/action none;stop after
+2of4calls,no ascent run,retry,retuning or training. Upright W3passed;all4original
+Healthfx predictions exactly preserved from cached raw poses.431engineering tests
+plus4subtests pass,two skips,existing warning. Initial view-label wrapper preflight
+failed before image processing;mapping fixed and preserved with original evidence.
+No broader posture gain or parent closure. Review saved phase/landmark evidence
+before proposing a distinct bounded change;no new experiment automatically runs.
+
+## Latest user clarification: teaching within the ongoing exercise
+
+Positive teaching can be offered before/during or between sets of a known active
+squat exercise,including standing. Near execution is preferred,not a hard phase
+criterion;three sets is an example,not a requirement. Existing raw observations
+and strict-task scores are preserved. Version new exercise-context cue criteria
+before changing routing or scoring. No new inference/training occurred after
+this clarification;do not tune the hip-down threshold simply to rescue W1.
+
+## Prior result: first-source movement teaching passes
 
 Read `../benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/RESULTS.md`.
 Healthfx side-view prisoner squat passes all4frozen cases: grounded hip-back/knee

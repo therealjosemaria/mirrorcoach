@@ -1,0 +1,13 @@
+{
+  "initial_preflight": "failed before Pose constructor or process call",
+  "error": "ValueError: Explicit supported side view required",
+  "cause": "Wrapper passed descriptive metadata image_left_source_fixed to existing describe API expecting image_left. Prior Healthfx execution used its default image_left.",
+  "change": "Map the fixed-view metadata tag to the existing image_left enum in both saved-case replay and new prediction calls.",
+  "initial_wrapper_sha256": "500e25858fff637e91a6a577295880d1019cf003f0354654c0623755a56e0237",
+  "current_wrapper_sha256": "d252b269d67c602d743e98ddcb5382e64b292a81b06a49445391307e4ea9b64e",
+  "plan_and_threshold_changes": false,
+  "image_calls_before_repair": 0,
+  "model_inference_retries": 0,
+  "one_zero_image_wrapper_followup": true,
+  "preservation": "Initial wrapper, code lock and preflight attempt retained. No source, model, chain, threshold or cue change."
+}
