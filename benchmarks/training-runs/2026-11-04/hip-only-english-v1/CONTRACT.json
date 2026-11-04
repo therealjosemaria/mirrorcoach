@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-11-04T04:46:28+00:00",
+  "maximum_elapsed_seconds": 1800,
+  "question": "How does the visible front-to-back position of the same person's hips relative to their feet differ in the second image? Answer briefly in English. If this cannot be determined, say so. Compare only what is visible; image order is not necessarily recording time. Do not give exercise-form, safety or injury judgments.",
+  "orders": [
+    [
+      "healthfx0",
+      "healthfx1"
+    ],
+    [
+      "healthfx1",
+      "healthfx0"
+    ]
+  ],
+  "maximum_responses": 2,
+  "max_tokens_per_response": 80,
+  "temperature": 0,
+  "training_updates": 0,
+  "anchors": {
+    "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/base/qwen3-vl-2b-4bit/model.safetensors": "4750d95a2162829e127a94e83ac350d498d02070aab216c4687da48804a06ffb",
+    "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152/adapters.safetensors": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+    "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152/optimizer_state.safetensors": "1affe19a413637349e02e96ac2394430357c1fa2ab00ed92a2fa3bbac056a56a"
+  },
+  "images": {
+    "healthfx0": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/healthfx-0.jpg",
+      "sha256": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f",
+      "source_id": "t_QsjDtqHN4",
+      "source_pts_seconds": 64.6,
+      "original_packet_path": "back-healthfx-side-cycle/full_body-01.jpg",
+      "bundle_member": null
+    },
+    "healthfx1": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/healthfx-1.jpg",
+      "sha256": "beef5b787eb5fd04b055c020a8247a59fca16e60e2b5a58f4a7c7df6e26086fd",
+      "source_id": "t_QsjDtqHN4",
+      "source_pts_seconds": 65.666667,
+      "original_packet_path": "back-healthfx-side-cycle/full_body-02.jpg",
+      "bundle_member": null
+    }
+  },
+  "expected": [
+    "second hips farther back relative to feet",
+    "second hips farther forward relative to feet"
+  ],
+  "scoring": "Both correct directions required. Down-only or uncertainty is not a directional pass. Score unsupported extras separately. No fault, safety or clinical inference.",
+  "role": "Same exposed Healthfx diagnostic pair, not fresh validation.",
+  "base_commit": "bd0964aec7a601bda0708e814e70cb9ab68c8547",
+  "stop": "Technical/integrity/memory failure: stop, no retry. Ordinary wrong first answer: still run reversed order. No training or automatic next experiment."
+}

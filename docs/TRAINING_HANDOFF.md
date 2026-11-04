@@ -2,9 +2,21 @@
 
 **Archive date:** 3 November 2026 (UTC).
 **Repository:** `therealjosemaria/mirrorcoach`, private, branch `main`.
-**Current task:** four-recording hip-pattern training readiness completed;
-settings proposed,not approved/trained. Read [NEXT_INCREMENT.md](NEXT_INCREMENT.md).
-Baseline3/10robust comparisons,8/20conditions. Posture first,speed deferred.
+**Current task:** hip-only English check completed:0/2direction passes on the same
+Healthfx pair,both orders;no training/retry. Read [NEXT_INCREMENT.md](NEXT_INCREMENT.md).
+Earlier baseline3/10robust comparisons,8/20conditions preserved. Posture first.
+
+## Latest result: hip-only English comparison fails both orders
+
+Read `../benchmarks/training-runs/2026-11-04/hip-only-english-v1/RESULTS.md`.
+Exactly2generated responses,unchanged152,English only. First answer confuses
+height with front/back and places hips below feet;reversed answer gives the wrong
+direction and repeats to80-token limit.0/2visible directional matches. Model and
+checkpoint hashes unchanged;no optimizer,training,new images or retries.465tests
+plus4subtests pass,two optional skips,existing warning. One exposed pair is not
+general validation;no better coaching demonstrated. Joint hip/knee preflight is
+still unrun. No automatic next experiment or12/36update training. Consider the
+already-working landmark observations before further VLM adaptation;proposal only.
 
 ## Latest result: hip-pattern task/data frozen; baseline and settings ready for review
 

@@ -1,0 +1,20 @@
+{
+  "directional_passes": 0,
+  "required": 2,
+  "english_responses": 2,
+  "answers": [
+    {
+      "response": 1,
+      "passed": false,
+      "expected": "Second hips farther back relative to feet",
+      "assessment": "Does not answer front/back. Says hips are level with feet then below feet;both contradicted by visible images. Squat-height change is visible,but hips remain above feet."
+    },
+    {
+      "response": 2,
+      "passed": false,
+      "expected": "Second hips farther forward relative to feet",
+      "assessment": "Says farther back,the opposite of the visible comparison. More upright in second image is visible,but repetition reaches80-token cap and ends incomplete."
+    }
+  ],
+  "limits": "One exposed pair. Not a coaching gain, general model verdict, joint hip/knee preflight or training authorization."
+}

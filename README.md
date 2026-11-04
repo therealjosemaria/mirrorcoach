@@ -6,12 +6,12 @@
 Mirror PT is the product name; existing `mirrorcoach` package and CLI identifiers
 are retained for compatibility.
 
-**Current direction (4 November 2026):** a narrow hip-back/knee-bend observation
-training-readiness task. Four existing recordings and ten frozen comparisons gave
-3/10robust constrained-choice baseline passes. A12-update pilot is proposed for
-review;no training ran. Plain-English controls must check whether training is
-needed. The controlled context/speech replay remains demonstrated;general posture
-accuracy and an integrated gym personal trainer remain unvalidated. Tempo deferred.
+**Current direction (4 November 2026):** posture first. The latest hip-only English
+check gave0/2correct directional descriptions on one existing Healthfx image pair
+in both orders. No training or retry;weights unchanged. Earlier four-recording
+readiness baseline remains3/10robust passes. Proposed training stays on hold.
+The controlled context/speech replay remains demonstrated;general posture accuracy
+and an integrated gym personal trainer remain unvalidated. Tempo deferred.
 
 Start with [current agent guidance](AGENTS.md), the [posture milestone result](docs/POSTURE_MILESTONE_V2_RESULT.md),
 [next bounded task](docs/NEXT_INCREMENT.md), [development protocol](docs/TRAINING_PROTOCOL.md)
@@ -21,7 +21,7 @@ and [current handoff](docs/TRAINING_HANDOFF.md).
 one nonrepeating cue in an exposed offline replay; also one narrow hip-back
 movement teaching event on Healthfx footage with three controls. General posture
 assessment and a reliable integrated personal trainer remain unvalidated. The
-latest engineering suite has 462 passing tests plus four subtests (two optional
+latest engineering suite has 465 passing tests plus four subtests (two optional
 skips);that count is not coaching accuracy.
 
 **Earlier hardware/prototype evidence:** Gen 1 glasses video and simultaneous app

@@ -1,31 +1,20 @@
-# Review the proposed hip-pattern pilot before any training
+# Hip-only English check complete; stop before another experiment
 
-The [readiness cycle](../benchmarks/training-runs/2026-11-04/hip-pattern-readiness-v1/RESULTS.md)
-is complete. Four existing recordings,ten frozen endpoint comparisons,two answer
-mappings:3/10robust passes,8/20individual conditions. No training;20forward scores,
-exact152weights unchanged. Only similar controls pass robustly. All unconstrained
-top tokens were The,so forced-label failure is not general visual inability.
-Input-only H+/H-patch/order verification passed.462tests+4subtests,two skips.
+The [hip-only result](../benchmarks/training-runs/2026-11-04/hip-only-english-v1/RESULTS.md)
+is **0/2direction passes**. Exactly two English responses,unchanged step152,same
+Healthfx64.600/65.667s images,both orders. First confuses height and front/back;
+reverse gives wrong direction and repeats to80-token cap. No training,retry,new
+images or checkpoint. Model/files unchanged.465tests+4subtests pass,two optional
+skips,existing warning. One exposed pair is not general validation or a coaching gain.
 
-**Current gate:** user review of [proposed settings](../benchmarks/training-runs/2026-11-04/hip-pattern-readiness-v1/PROPOSED_SETTINGS.md)
-and [two semantic controls](../benchmarks/training-runs/2026-11-04/hip-pattern-readiness-v1/PROPOSED_SEMANTIC_PREFLIGHT.json).
-No new model call,optimizer,training,source acquisition or old proposal restart
-is authorized by this document. The user asked to see settings before training.
+Keep existing positive landmark/stance/context evidence. Proposed next decision:
+can already-working landmark observations support a specific source-grounded
+hip-back instruction with lower risk/effort than VLM adaptation? This is a proposal,
+not authority for another test,policy change or training.
 
-Proposed future sequence,only if approved:
-
-1. Run the two frozen native-English comparisons from unchanged152. If both
-   already describe the relationship correctly,skip training this label interface.
-2. Otherwise implement/test the isolated classifier runner and actual input/loss/
-   source/isolation preflight. No source/target/mask mismatch or baseline regression.
-3. If approved preflight passes,at most12updates/one pass:12fit prompt rows from
-   Washington/Hawkes/FormFirst;Healthfx8diagnostic rows excluded. Checks4/8/12;
-   preserve H=,W=,M= and original activity/standing identities. Stop on regression,
-   nonfinite/resource guard,or0/2fit-direction gains at8;no extension/cherry-pick.
-
-This tests one observation classifier,not English corrections or whole-squat
-quality. All sources are already exposed;official roles and historical scores
-remain intact. No official validation or sealed-final source is used. Positive
-movement/return/similar and view-uncertainty labels are not bad-form labels.
-The earlier36-update isolation proposal stays on hold;rejected weights stay rejected.
-Context/delivery parent-v2 is complete;wider posture coaching remains open.
+The [readiness baseline](../benchmarks/training-runs/2026-11-04/hip-pattern-readiness-v1/RESULTS.md)
+and [proposed12-update settings](../benchmarks/training-runs/2026-11-04/hip-pattern-readiness-v1/PROPOSED_SETTINGS.md)
+remain unchanged. The older joint hip/knee semantic preflight is UNRUN;do not mark
+it passed/failed using this narrower question. No automatic optimizer,training,
+threshold retuning,acquisition,scope expansion or revival of36-update/rejected branches.
+Posture first;speed deferred.

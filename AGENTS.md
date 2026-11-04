@@ -1,5 +1,18 @@
 # Mirror PT: current agent instructions
 
+Latest authorized hip-only English check completed exactly two responses from
+unchanged152 on existing Healthfx64.600/65.667s frames,both orders.0/2direction
+passes:forward order confuses vertical placement and says hips below feet;reverse
+order says farther back instead of forward and repeats to80-token cap. Both English.
+Read benchmarks/training-runs/2026-11-04/hip-only-english-v1/RESULTS.md and raw
+response JSON. No retries/training/optimizer/new images. Weights/files unchanged.
+465tests+4subtests pass,two optional skips,existing warning. This exposed-pair
+observation is not a coaching gain or general visual failure. The older joint
+hip/knee semantic preflight remains UNRUN;this narrower check does not replace it.
+Stop here;no automatic training or new experiment. Existing12/36update proposals
+remain on hold. Consider the already-working geometry path before further VLM
+adaptation;any next task needs its own bounded authorization.
+
 Latest authorized training-readiness cycle:hip-pattern-readiness-v1 completed
 four existing recordings,ten frozen hip-back/knee-bend endpoint comparisons and
 20unchanged-step152forward scores. Read its RESULTS.md,CONTRACT.json,SUMMARY.json,

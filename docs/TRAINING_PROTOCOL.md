@@ -1,5 +1,13 @@
 # Training and development protocol
 
+Latest bounded check:hip-only-english-v1 generated exactly2English descriptions
+from unchanged152 on one exposed Healthfx pair,both orders.0/2direction matches;
+no training/retries. Raw answers and visible-evidence scoring are retained. This
+does not run or satisfy the older joint hip/knee preflight. Do not infer training
+approval from failure;existing proposed settings stay on hold. Before more VLM
+work,assess whether preserved landmark evidence can deliver the useful observation
+with lower expected effort. No new inference is authorized by this protocol note.
+
 Current priority: one useful posture observation task. Latest readiness work
 hip-pattern-readiness-v1 froze four recordings/ten comparisons,two option mappings.
 Baseline3/10robust,8/20conditions;no training. Proposed12-update independent
