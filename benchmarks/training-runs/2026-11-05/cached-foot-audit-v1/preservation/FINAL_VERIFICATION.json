@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "at_utc": "2026-11-04T16:46:54.454800+00:00",
+  "stage": "after-audit",
+  "preflight_semantic_results_exact": true,
+  "protected_prior_files": 47,
+  "input_lock_entries_verified": 9,
+  "input_lock_checks": {
+    "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/CONTRACT.json": true,
+    "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/projected_fan.py": true,
+    "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/run_audit.py": true,
+    "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/pixels/EXPECTED_PIXEL_ALIGNMENT.json": true,
+    "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/pixels/PIXEL_MANIFEST.json": true,
+    "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/preservation/preflight-VERIFICATION.json": true,
+    "benchmarks/private/squat-six-transfer-v1/inference/xqvCmoLULNY-poses.jsonl": true,
+    "benchmarks/private/squat-reference-expansion-v1/tests/early2/poses.jsonl": true,
+    "benchmarks/training-runs/2026-11-05/squat-reference-expansion-v1/EARLY_RESULTS.json": true
+  },
+  "contract_and_candidate_code_match_frozen_input_lock": true,
+  "input_lock_sha256": "428a366818cc2df403e558443bf9f829e440970f654f69b67053742f5b6c47ad",
+  "preflight_sha256": "cbc8cf3cdf5c607d8505c549bfcd4c08305b51b1b1553415def766084878de2f",
+  "after_audit_sha256": "75b1f5be41bbb7e7b7dc5702a44918e77d06f60151f6618bc1cb94e9c4307d75",
+  "old_call_ledger_counts": [
+    71,
+    22
+  ],
+  "new_model_calls": 0,
+  "training_updates": 0,
+  "unopened_five_test_contents_read_by_this_worker": false,
+  "coaching_policy_replaced": false,
+  "historical_xhit_failed_score_preserved": true,
+  "interpretation": "Preservation PASS is separate from rootreported39/39limiteddiagnosticpass. It does not validate3Dfootyaw,improvedcoaching,realcorrectionaccuracy or authorizeproductionreplacement/remainingfive tests."
+}

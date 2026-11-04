@@ -1,5 +1,18 @@
 # Mirror PT — portable training and pipeline handoff
 
+## Latest: cached foot audit finds stable projected geometry, not validated yaw
+
+Read `../benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/RESULTS.md` and
+its frozen contract,39frame descriptor results and geometry/preservation audits.
+OldXHIT left sign is sensitive to the estimated foot vector. Six matched image
+samples show plausible axes; one projected descriptor passes39/39corner checks.
+Parallel3Dfeet can also produce positiveimagefan, so no foot coaching replacement
+is enabled. OriginalXHIT8AF/14unsupported corrections and all previous successes
+remain exact. Zero newposecalls/training;576combinedtests+4subtests pass,two skips,
+existingwarning.626priorfiles/index/nine locks preserved;5sources remain untested.
+Next task needs observable view/orientation evidence and accepted practice semantics;
+no automatic newinference, policy promotion or training is authorized here.
+
 ## Latest: remaining-six continuation stopped at XHIT foot feature failure
 
 Read `../benchmarks/training-runs/2026-11-05/squat-six-transfer-v1/RESULTS.md` and

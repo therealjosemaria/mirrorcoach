@@ -1,5 +1,19 @@
 # Mirror PT: current agent instructions
 
+Latest cached-foot-audit-v1 completed with zero new inference or training.
+Six matched pixel/landmark samples have plausible shoe-axis alignment. Eight
+frozen vector combinations reproduce the XHIT sign flip: changing the estimated
+left-foot vector alone is sufficient; body-axis changes alone are not in this
+pair. One projected endpoint-spread descriptor is corner-stable on39/39exposed
+positive frames(22XHIT/17FITTR). This is a limited descriptive pass, NOT foot-yaw
+or coaching validation: a parallel-feet perspective control also gives positive
+fan. No coaching rule was replaced. Read2026-11-05/cached-foot-audit-v1/RESULTS.md,
+CONTRACT.json,CANDIDATE_RESULTS.json,geometry/RESULTS.json and final audits.
+626priorfiles/index/nine locks and all old outputs/71+22call ledgers preserved.
+576combined tests+4subtests pass,two skips,existing warning. XHIT8/22+14wrong
+corrections remain frozen; five later sources remain untested. No automatic
+promotion, additional source evaluation, new inference or training follows.
+
 Latest squat-six-transfer-v1 stopped on XHIT, first of the six authorized sources.
 Frozen visible outward-foot expectation:8/22supported affirmations,14/22unsupported
 "Turn your toes slightly outward." corrections. First proposed cue is wrong;

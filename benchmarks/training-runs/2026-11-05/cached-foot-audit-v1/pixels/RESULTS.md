@@ -1,0 +1,7 @@
+# Matched cached-pixel alignment audit
+
+Six requested samples prepared and independently reviewed before new geometric-candidate output: XHIT packet frames0/6/50 at18.018/19.185833/27.986292s and FITTR frames25/30/40 at49/50/52s. Existing packet-video and ledger hashes match previous records. Decoder uses the same sequential OpenCV read/BGR-to-RGB conversion as original inference. Six lossless PNGs round-trip exactly to their decoded RGB bytes; each is bound to its original frame/PTS and private33image/world landmarks.
+
+Qualitative endpoint alignment is plausible on the intended visible shoes in all six samples. Approximate heel-to-toe axes follow the visible footprint without an obvious wrong person or off-shoe point. FITTR low-frame40has a foreshortened model-right shoe axis. Visible image fanning is not actual ground-plane yaw, anatomical heel localization, flat-foot pressure or correctness/safety ground truth. Exact endpoint accuracy was not manually calibrated.
+
+EXPECTED_PIXEL_ALIGNMENT.json freezes those limited judgments before new candidate numbers; this is exposed diagnostic evidence, not a fresh held-out test. Private full-input and enlarged-shoe plain/overlay sheets preserve the same six source images; display-only crop insets are never model inputs. All raw coordinates and images remain private. No model call, new source, network, ASR, training or other-five test-content opening occurred.

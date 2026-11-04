@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "completed_at_utc": "2026-11-04T16:42:14.707755+00:00",
+  "plan_sha256": "b32be6aeb5076c1d885dc809d06b0310ecc8a7c1fd5fc29efcd63de634951f5c",
+  "old_endpoint_reproduction": [
+    {
+      "frame": 0,
+      "old_left_component": -0.0593804084764744,
+      "old_right_component": 0.5281288829709551,
+      "hybrid_endpoint_matches": true
+    },
+    {
+      "frame": 6,
+      "old_left_component": 0.05049672181739311,
+      "old_right_component": 0.48576907409784864,
+      "hybrid_endpoint_matches": true
+    }
+  ],
+  "factorial": [
+    {
+      "foot_frame": 0,
+      "up_frame": 0,
+      "lateral_frame": 0,
+      "model_left_component": -0.0593804084764744,
+      "old_left_sign": "nonpositive"
+    },
+    {
+      "foot_frame": 0,
+      "up_frame": 0,
+      "lateral_frame": 6,
+      "model_left_component": -0.044414601243413364,
+      "old_left_sign": "nonpositive"
+    },
+    {
+      "foot_frame": 0,
+      "up_frame": 6,
+      "lateral_frame": 0,
+      "model_left_component": -0.058355948443664235,
+      "old_left_sign": "nonpositive"
+    },
+    {
+      "foot_frame": 0,
+      "up_frame": 6,
+      "lateral_frame": 6,
+      "model_left_component": -0.043327909898094936,
+      "old_left_sign": "nonpositive"
+    },
+    {
+      "foot_frame": 6,
+      "up_frame": 0,
+      "lateral_frame": 0,
+      "model_left_component": 0.03466502752322429,
+      "old_left_sign": "positive"
+    },
+    {
+      "foot_frame": 6,
+      "up_frame": 0,
+      "lateral_frame": 6,
+      "model_left_component": 0.04963771101450246,
+      "old_left_sign": "positive"
+    },
+    {
+      "foot_frame": 6,
+      "up_frame": 6,
+      "lateral_frame": 0,
+      "model_left_component": 0.03546312706954989,
+      "old_left_sign": "positive"
+    },
+    {
+      "foot_frame": 6,
+      "up_frame": 6,
+      "lateral_frame": 6,
+      "model_left_component": 0.05049672181739311,
+      "old_left_sign": "positive"
+    }
+  ],
+  "factorial_unique_combinations": 8,
+  "baseline_component": -0.0593804084764744,
+  "single_factor_contrasts": {
+    "foot_only": 0.03466502752322429,
+    "up_only": -0.058355948443664235,
+    "lateral_only": -0.044414601243413364
+  },
+  "interpretation_scope": "Algebraic feature dependence only. No hybrid is a physically realizable pose claim or a coaching input. No individual detector error or true foot rotation is identified.",
+  "parallel_perspective_counterexample": {
+    "parallel_equal_3d_directions": true,
+    "heel_span_pixels": 166.66666666666666,
+    "toe_span_pixels": 181.8181818181818,
+    "gap_pixels": 15.151515151515156,
+    "normalized_projected_gap": 0.09090909090909094
+  },
+  "counterexample_result": "PASS_NONIDENTIFIABILITY_CONTROL: same parallel3Dfootdirection produces positive projectedendpointfan. This disproves using rawgap>0 alone as proof of outwardcorrectness.",
+  "helper_tests": {
+    "passed": 6,
+    "warning": "Existing pytest configuration warning."
+  },
+  "raw_recovery_path": "benchmarks/private/cached-foot-audit-v1/geometry/RAW_FACTOR_RECOVERY.json",
+  "raw_recovery_sha256": "e4f675c8e953faaa50b83a68c969c8d150989870ed60ef611dee4f9b8a655ff5",
+  "new_pose_calls": 0,
+  "training_updates": 0,
+  "new_sources": 0,
+  "foot_coaching_rule_changed": false,
+  "old_results_changed": false,
+  "five_unrun_sources_opened": false
+}

@@ -1,5 +1,15 @@
 # Training and development protocol
 
+Latest cached-foot lesson: reproduce a failed feature and isolate its arithmetic
+dependence before training or collecting more examples. Freeze one candidate and
+its counterexample before testing. A39/39stable projected descriptor is useful
+measurement evidence, not validated foot yaw or professional corrective advice.
+Positive-only examples cannot establish discrimination. Keep perspective controls,
+visible landmark alignment and accepted practice separate from a desired sentence.
+Report finite corner sensitivity as such, not calibrated error or a certified
+continuous bound. Preserve original failed scores even when a different diagnostic
+passes. Source images/point arrays remain private; publish compact scalar evidence.
+
 Latest transfer lesson: source-reviewed toe-out can disagree with a confident
 3Dfoot/body-axis sign. XHIT gives14unsupported corrections/22usable samples;
 stop expansion even when preserved controls and engineering tests pass. Freeze

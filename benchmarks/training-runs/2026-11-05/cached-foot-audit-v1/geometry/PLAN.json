@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "frozen_at_utc": "2026-11-04T16:41:45.432863+00:00",
+  "question": "Algebraic dependence of old model-left outward sign between fixed XHIT frame0 and6.",
+  "frames": {
+    "baseline": 0,
+    "contrast": 6
+  },
+  "factors": [
+    "raw_model_left_foot_vector_31_minus_29",
+    "raw_up_vector_shoulder_midpoint_minus_ankle_midpoint",
+    "raw_lateral_mean_shoulder_and_hip_left_minus_right"
+  ],
+  "combinations": 8,
+  "recompute": "Normalize chosen rawup,then reproject and normalize chosen rawfoot/rawlateral under chosenup; use unchanged dot formula.",
+  "reproduction_absolute_tolerance": 1e-12,
+  "reproduction": "Original left/right score receipts and all-baseline/all-contrast left endpoints must reproduce old cached outputs before interpreting hybrids.",
+  "pinhole_control": "One predeclared synthetic camera with focal1000, equal heel depth3, toe depth2.75, heel/toe x=-.25/+.25,y=1. Both3Dfootvectorsidentical; projectedgapshouldbepositive. Arbitraryunits,no sourcecalibration.",
+  "raw_vectors_and_coordinates_private": true,
+  "new_model_calls": 0,
+  "training_updates": 0,
+  "new_sources": 0,
+  "input_sha256": {
+    "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/CONTRACT.json": "0edb1950a687ab53520bf4ce1b308029fe54c080fc8a9ac806cf5185258686ce",
+    "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/geometry/feature_decomposition.py": "9dedcafdf463f957f95f0c137c804876007964b36a27491590ee3dea3dbd7532",
+    "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/geometry/DECOMPOSITION_PLAN.md": "6485ab71354295bf877ab39822f4c0f063a4ace6b838eca95fb4bd06adf73055",
+    "benchmarks/private/squat-six-transfer-v1/inference/xqvCmoLULNY-poses.jsonl": "44604dcbd78b531e801dff0088d4ebde3eb74b96e206af4595d4c3a82e7ecc5d",
+    "benchmarks/training-runs/2026-11-05/squat-six-transfer-v1/SCORE-xqvCmoLULNY.json": "def266cf5a27dd22124ecc9373d68ff22bf1eec4bd75792fc089aecee34c173c",
+    "mirrorcoach/foot_practice.py": "7be8d089b473ba626f39fe8921ab846987b5a9c64b2989e63f1d18cf9bf5ec77"
+  },
+  "no_other_descriptor": "Root owns the39frame projectedfan diagnostic; this worker computes no alternative descriptor or changed coaching rule."
+}

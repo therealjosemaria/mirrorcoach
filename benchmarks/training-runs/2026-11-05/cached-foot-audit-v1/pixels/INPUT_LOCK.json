@@ -1,0 +1,36 @@
+{
+  "frozen_before_decode_at_utc": "2026-11-04T16:41:00.901037+00:00",
+  "root_contract_sha256": "0edb1950a687ab53520bf4ce1b308029fe54c080fc8a9ac806cf5185258686ce",
+  "cases": [
+    {
+      "source_id": "xqvCmoLULNY",
+      "name": "XHIT Daily — Exercise Tutorial - Squat",
+      "indices": [
+        0,
+        6,
+        50
+      ],
+      "video": "benchmarks/private/squat-six-transfer-v1/preparation/xqvCmoLULNY/xqvCmoLULNY-5hz.mp4",
+      "video_sha256": "e2aac330fc7e87f044dde015ed8da44d0e8c646f72f6632c648c4f9f63f7c212",
+      "ledger": "benchmarks/private/squat-six-transfer-v1/inference/xqvCmoLULNY-poses.jsonl",
+      "ledger_sha256": "44604dcbd78b531e801dff0088d4ebde3eb74b96e206af4595d4c3a82e7ecc5d"
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "name": "FITTR — Bodyweight Squats / Proper Form & Technique",
+      "indices": [
+        25,
+        30,
+        40
+      ],
+      "video": "benchmarks/private/squat-reference-expansion-v1/tests/early2/Ul2idJKmpAc-5hz.mp4",
+      "video_sha256": "c52dd3343ff133371f0e205c3ab4e432413c74267054bafa95c1aef64137466b",
+      "ledger": "benchmarks/private/squat-reference-expansion-v1/tests/early2/poses.jsonl",
+      "ledger_sha256": "1f1f94708fa98571a17b3abc52b0864f540a7c4eb61c473cef96cfeb425262f5"
+    }
+  ],
+  "sample_count": 6,
+  "decoder": "Existing cv2 sequentialVideoCapture.read then BGR2RGB, same as original inferencer; no detector imported",
+  "new_model_calls": 0,
+  "network": false
+}

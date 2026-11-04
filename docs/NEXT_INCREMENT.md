@@ -1,4 +1,20 @@
-# Current: six-source continuation stopped at XHIT foot-direction failure
+# Current: cached foot investigation completed; projected signal is not foot yaw
+
+[Audit results](../benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/RESULTS.md):
+39/39cachedXHIT/FITTRframes have a stable projected heel/toe endpoint-spread sign.
+Six sampled axes align plausibly with shoes. The oldXHIT sign flip is reproduced;
+an estimated foot-vector change alone flips it in the frozen8combination check.
+A parallel-feet perspective control also produces positivefan, so no coaching
+replacement follows. OldXHITfailure/allworkingcontrols remain exact. Zero new
+posecalls/training;576combinedtests+4subtests pass,two skips,existingwarning.
+
+Next proposed task: establish the camera/view condition and independent orientation
+evidence needed for trainer-supported foot direction, including acceptable forward
+or slightly outward variants, before a corrective policy. Keep the diagnostic as
+an inspection tool. Do not retune the old sign, automatically promote image fan,
+resume the5stopped sources or train from these exposed positives alone.
+
+## Previous: six-source continuation stopped at XHIT foot-direction failure
 
 [Actual result](../benchmarks/training-runs/2026-11-05/squat-six-transfer-v1/RESULTS.md):
 XHIT expected outward-foot affirmation;8/22supported,14/22unsupported corrections,

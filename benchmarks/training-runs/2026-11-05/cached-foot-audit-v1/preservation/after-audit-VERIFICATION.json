@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-11-04T16:46:28.288380+00:00",
+  "prior_controls_passed": true,
+  "healthfx_all_four_components_and_five_speech_events_exact": true,
+  "puregym_locked_supported": 4,
+  "puregym_original_usable": 0,
+  "fittr_supported": 17,
+  "stance_continuity_flags": 8,
+  "stance_continuity_events": 2,
+  "xhit_historical_gate_passed": false,
+  "xhit_supported": 8,
+  "xhit_unsupported_corrections": 14,
+  "protected_file_count": 47,
+  "ledgers": {
+    "benchmarks/private/squat-reference-expansion-v1/tests/early2/poses.jsonl": {
+      "record_types": {
+        "call_reserved": 71,
+        "pose": 71
+      },
+      "pose_source_counts": {
+        "l83R5PblSMA": 20,
+        "Ul2idJKmpAc": 51
+      }
+    },
+    "benchmarks/private/squat-six-transfer-v1/inference/xqvCmoLULNY-poses.jsonl": {
+      "record_types": {
+        "call_reserved": 22,
+        "pose": 22
+      },
+      "pose_source_counts": {
+        "xqvCmoLULNY": 22
+      }
+    }
+  },
+  "staging_index_unchanged": true,
+  "new_model_calls": 0,
+  "training_updates": 0,
+  "unopened_five_test_contents_read": false,
+  "production_coaching_replacement": false,
+  "scope": "Exact cached retention only; does not rescue the failed XHIT score or validate a new descriptor."
+}

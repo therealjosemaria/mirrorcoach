@@ -1,0 +1,51 @@
+{
+  "task": "cached-foot-audit-v1",
+  "frozen_at_utc": "2026-11-04T16:40:15.337093+00:00",
+  "authorization": "Investigate cached XHIT/FITTR foot direction, multiple workers, freeze before test, preserve what works.",
+  "question": "Do the cached shoe landmarks and their projected geometry support a stable observable foot pattern, and which estimated3Dfactors explain the old sign change?",
+  "sources": [
+    "XHIT Daily — Exercise Tutorial - Squat (xqvCmoLULNY)",
+    "FITTR — Bodyweight Squats / Proper Form & Technique (Ul2idJKmpAc)"
+  ],
+  "visual_sample_frames": {
+    "XHIT": [
+      0,
+      6,
+      50
+    ],
+    "FITTR": [
+      25,
+      30,
+      40
+    ]
+  },
+  "visual_checks": "Use exact cachedmodelinputpacket pixels and matched ledgerframe/PTS,lossless6PNGs. Freeze qualitative endpoint-on-shoe/plausibleaxis versus unclear/misaligned before newcandidate numbers. No invented trueyaw,flatfloor,pressure or anatomy labels.",
+  "old_feature_diagnosis": "Reproduce old left/right sign exactly. For XHITframe0baseline/frame6contrast, one predeclared2x2x2factorial of rawleftfootvector/upvector/rawlateralvector independently replaced by targetframevalues; recompute originalplanar/unit/dot math. Diagnostic dependence,not causalworldtruth or retuning.",
+  "single_candidate": {
+    "name": "projected_endpoint_fan",
+    "formula": "(Euclidean distance between image toe31/32 endpoints minus distance between heel29/30 endpoints) divided by heelspan; use deliveredpixel width/height.",
+    "guards": "Finite inframe imagefootpoints29/30/31/32,visibility>=0.6,heelspan>=10pixels,eachheel-to-toeaxis>=3pixels. No new view classification.",
+    "sensitivity": "Nominal plus256corners independently offseteachof8pixelcoordinates by+/-1deliveredpixel. Report cornersensitivity,not calibratedposeerror or a certifiedcontinuousuncertaintybound.",
+    "relation": "If allnominal/corner gaps>0:corner_stable_projected_fan; if all<0:corner_stable_projected_convergence; else:corner_sensitive. These are internaldiagnosticlabels,not new spokenoutcomes.",
+    "test_inputs": "Exactlythe22previouslyadmittedXHITframes and17previouslyeligibleFITTRfeetframes. No extra cameras/recordings/poses. Sixvisualsamplesareinterpretability anchors,not newholdoutdata.",
+    "limited_pass": "Nominalandcornerpositiveprojectedfan on all39source-positiveexposedframes, with endpointalignmentplausible in6frozenvisualsamples. Otherwise recordfailure/ambiguitywithoutretuning oranothercandidate.",
+    "hard_limit": "Parallelfoot perspectivecounterexample must be recorded. Even a39/39descriptorpass cannot establish3Doutwardyaw,normalform,safety,realcorrectionaccuracy or authorize replacingfoot_practice."
+  },
+  "protected": "All old modules/results/criteria/weights,Healthfxall4/speech,PureGymlocked4/4,FITTR17/17,stancecontinuity,XHIT8/22+14unsupported,parent71/22callledgers,andunrelatedstaging.",
+  "caps": {
+    "sources": 2,
+    "visual_frames": 6,
+    "cached_candidate_frames": 39,
+    "alternative_descriptors": 1,
+    "factorial_combinations": 8,
+    "new_pose_calls": 0,
+    "training_updates": 0,
+    "new_sources": 0,
+    "new_acquisition": 0,
+    "new_dependencies": 0,
+    "paid_compute": 0,
+    "wall_minutes": 45
+  },
+  "stop": "Stop anyscoredworkonmismatchedpixels/ledger,protectedregression,budgetviolation orpostfreezecriteriachange. Do not trysecondcandidate,retune,coachingreplacement orother5sourcecontent. Diagnosticfailuremaystillcompletehonestinvestigation.",
+  "outcome": "Reportreproducedmechanism,observedalignment,limiteddescriptorresults,counterexampleandwhatcan/cannotbe concluded. Existingcoachingpolicy isunchanged;no newaudio/liveintegration/tempo/spinalrounding."
+}
