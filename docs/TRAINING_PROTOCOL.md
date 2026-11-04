@@ -1,5 +1,22 @@
 # Training and development protocol
 
+Current user scope:squat posture only,one complete component at a time,with two
+coaching outcomes:specific affirmation or evidence-backed adjustment. Stance width
+was explicitly chosen before back posture because existing evidence worked.
+No tempo,glasses,count or exercise-recognition expansion. In this scoped pilot,
+use assessable examples;do not add a third coaching response or force unsupported
+evidence into affirmation. Preserve historical controls/scores unchanged.
+
+Latest stance-affirmation-v1:baseline2/4 to4/4 UCLA windows,transfer2/2 Royal Navy
+cases,one new pose detection,no training/retuning. Same-person-reference setup
+coaching only. Specific affirmation fills a policy gap while existing perception
+is unchanged. A working rule does not require weight training to count as useful
+progress. Future training needs a measured missing capability;supervision should
+retain pose evidence,selected reference and action meaning,with recording/family
+splits rather than nearby frames. The small exposed panel is not a training corpus
+or fresh validation. Propose settings before any new training;old proposals stay
+on hold. Read NEXT_INCREMENT.md for the completed component and current stop.
+
 Latest bounded check:hip-only-english-v1 generated exactly2English descriptions
 from unchanged152 on one exposed Healthfx pair,both orders.0/2direction matches;
 no training/retries. Raw answers and visible-evidence scoring are retained. This

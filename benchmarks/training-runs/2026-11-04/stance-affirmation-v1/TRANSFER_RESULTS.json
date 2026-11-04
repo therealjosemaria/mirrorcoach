@@ -1,0 +1,99 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "id": "N1",
+      "source_pts_seconds": 13.2,
+      "prediction": {
+        "relationship": "narrower",
+        "observation": "The visible feet are closer together relative to the shoulders than in the selected reference.",
+        "action": "widen",
+        "cue": "Move your feet a little farther apart to match this stance.",
+        "relative_ratio": 0.6618108088560269
+      },
+      "feedback": {
+        "outcome": "adjustment",
+        "message": "Move your feet a little farther apart."
+      },
+      "passed": true
+    },
+    {
+      "id": "N2",
+      "source_pts_seconds": 15.24,
+      "prediction": {
+        "relationship": "matches",
+        "observation": "The measured stance matches the selected reference within the declared tolerance.",
+        "action": "none",
+        "cue": null,
+        "relative_ratio": 0.9760113660015509
+      },
+      "feedback": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your feet at that width."
+      },
+      "passed": true
+    }
+  ],
+  "new_pose_calls": 1,
+  "cached_poses": 2,
+  "seconds": 0.2207598751410842,
+  "current_measurement": {
+    "observable": true,
+    "shoulder_span_pixels": 73.60773086547852,
+    "ankle_span_pixels": 80.118408203125,
+    "ratio": 1.0884509991150935,
+    "minimum_visibility": 0.9429879784584045
+  },
+  "selected_points": {
+    "11": [
+      0.5789859890937805,
+      0.1364113986492157,
+      -0.282889187335968,
+      0.9999970197677612
+    ],
+    "12": [
+      0.46397390961647034,
+      0.12715628743171692,
+      -0.230136901140213,
+      0.9999924898147583
+    ],
+    "27": [
+      0.576999843120575,
+      0.8200979232788086,
+      0.14892926812171936,
+      0.9983327984809875
+    ],
+    "28": [
+      0.45181483030319214,
+      0.8101813197135925,
+      0.17773482203483582,
+      0.9978851675987244
+    ],
+    "29": [
+      0.5736011266708374,
+      0.8378597497940063,
+      0.15523885190486908,
+      0.9429879784584045
+    ],
+    "30": [
+      0.4554658532142639,
+      0.835392951965332,
+      0.18441346287727356,
+      0.9476383328437805
+    ],
+    "31": [
+      0.5815237164497375,
+      0.8885313868522644,
+      -0.015514267608523369,
+      0.996296226978302
+    ],
+    "32": [
+      0.43574589490890503,
+      0.8834999203681946,
+      0.02611984871327877,
+      0.9956355690956116
+    ]
+  },
+  "raw_pose_sha256": "a55938fda3e3de4ac66b9379c03826679c9502d442222ef1ce04f524aa05ffa3",
+  "overlay_sha256": "4ac73424d7b673b3b4b7a1f6705d63f950057ac039295d27ba1b79554b9abf84"
+}

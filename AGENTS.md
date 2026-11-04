@@ -1,5 +1,27 @@
 # Mirror PT: current agent instructions
 
+Current user scope is ONLY useful squat-posture coaching: specific affirmation
+when the assessed component matches its supported target,or an evidence-backed
+adjustment. English only. No tempo,glasses,count or exercise-recognition work.
+The user explicitly selected stance width to finish one component before others.
+
+Latest stance-affirmation-v1 completed:baseline2/4 to4/4 UCLA windows,plus2/2
+Royal Navy cases. Two outputs:"Move your feet a little farther apart." and
+"Good. Keep your feet at that width." One new pose detection of3allowed,zero
+training/generative calls/new videos/retuning. Existing pose/comparison/gate files
+unchanged;new two-message policy isolated. Read RESULTS.md,CONTRACT.json,
+CACHED_RESULTS.json,TRANSFER_RESULTS.json and VERIFICATION.json under
+benchmarks/training-runs/2026-11-04/stance-affirmation-v1/.475tests+4subtests pass,
+two optional skips,existing warning. Review artifacts ignored,not in Git.
+This passes selected same-person-reference stance SETUP examples on2exposed
+recordings,not universal stance or whole-squat correctness. No third coaching
+response in this scoped pilot;unsupported inputs stop execution rather than
+being praised. No training follows automatically. Missing affirmation was a
+response-policy gap,not a demonstrated neural deficit. Future training must
+target a measured gap with source-separated data and proposed settings first.
+Preserve this completed component;old12/36update and joint hip/knee plans remain
+on hold. No automatic next experiment or body-part expansion.
+
 Latest authorized hip-only English check completed exactly two responses from
 unchanged152 on existing Healthfx64.600/65.667s frames,both orders.0/2direction
 passes:forward order confuses vertical placement and says hips below feet;reverse

@@ -1,0 +1,73 @@
+{
+  "window_results": [
+    {
+      "id": "U1",
+      "expected": "narrower",
+      "raw_relationships": [
+        "narrower",
+        "narrower",
+        "narrower",
+        "narrower",
+        "narrower",
+        "narrower"
+      ],
+      "events": [
+        {
+          "index": 2,
+          "message": "Move your feet a little farther apart to match this stance."
+        }
+      ],
+      "coaching_passed": true
+    },
+    {
+      "id": "U2",
+      "expected": "narrower",
+      "raw_relationships": [
+        "narrower",
+        "narrower",
+        "narrower",
+        "narrower",
+        "narrower",
+        "narrower"
+      ],
+      "events": [
+        {
+          "index": 11,
+          "message": "Move your feet a little farther apart to match this stance."
+        }
+      ],
+      "coaching_passed": true
+    },
+    {
+      "id": "U3",
+      "expected": "matches",
+      "raw_relationships": [
+        "matches",
+        "matches",
+        "matches",
+        "matches",
+        "matches",
+        "matches"
+      ],
+      "events": [],
+      "coaching_passed": false
+    },
+    {
+      "id": "U4",
+      "expected": "matches",
+      "raw_relationships": [
+        "matches",
+        "matches",
+        "matches",
+        "matches",
+        "matches",
+        "matches"
+      ],
+      "events": [],
+      "coaching_passed": false
+    }
+  ],
+  "passed": 2,
+  "required": 4,
+  "new_pose_calls": 0
+}

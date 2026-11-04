@@ -2,9 +2,26 @@
 
 **Archive date:** 3 November 2026 (UTC).
 **Repository:** `therealjosemaria/mirrorcoach`, private, branch `main`.
-**Current task:** hip-only English check completed:0/2direction passes on the same
-Healthfx pair,both orders;no training/retry. Read [NEXT_INCREMENT.md](NEXT_INCREMENT.md).
-Earlier baseline3/10robust comparisons,8/20conditions preserved. Posture first.
+**Current task:** stance-width affirmation/adjustment milestone completed on the
+selected examples. Read [NEXT_INCREMENT.md](NEXT_INCREMENT.md). Sole active
+product scope:specific squat-posture affirmation or evidence-backed adjustment.
+No tempo,glasses,count or exercise-recognition work.
+
+## Latest result: stance-width affirmation and adjustment both work
+
+Read `../benchmarks/training-runs/2026-11-04/stance-affirmation-v1/RESULTS.md`.
+Baseline2/4 to4/4 UCLA windows;Royal Navy2/2cases including a new nonidentical
+matched15.24sframe. Actual outputs:"Move your feet a little farther apart." and
+"Good. Keep your feet at that width." One new pose call of3allowed;27cached
+pose records reused including references. No training,generative calls,downloads,
+new model,rules change or default deployment.475tests+4subtests pass,two optional
+skips,existing warning. Review HTML/silent video/cards remain ignored.
+Same-person selected targets only;two exposed recordings are not broad validation.
+This passes the bounded stance-setup component,not all squat-posture coaching.
+Missing affirmation was a response-policy gap;no neural failure is shown to train
+away. Preserve this component. Later training needs a specific measured gap,
+source-separated supervision and settings review. Old12/36update/joint hip-knee
+plans remain on hold. No next experiment automatically runs.
 
 ## Latest result: hip-only English comparison fails both orders
 

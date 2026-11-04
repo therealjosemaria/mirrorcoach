@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-11-04T05:58:06+00:00",
+  "maximum_elapsed_seconds": 2700,
+  "question": "Can reference-relative stance-width coaching correctly affirm a match or suggest widening,using existing reliable pose measurements?",
+  "messages": {
+    "matches": "Good. Keep your feet at that width.",
+    "narrower": "Move your feet a little farther apart."
+  },
+  "rules": {
+    "minimum_visibility": 0.6,
+    "minimum_shoulder_span_pixels": 20,
+    "minimum_ankle_span_pixels": 10,
+    "relative_match_tolerance": 0.1
+  },
+  "configuration": {
+    "static_image_mode": true,
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "enable_segmentation": false,
+    "min_detection_confidence": 0.5
+  },
+  "mediapipe": "0.10.21",
+  "model_assets": {
+    "modules/pose_landmark/pose_landmark_full.tflite": {
+      "sha256": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+      "bytes": 6440512
+    },
+    "modules/pose_detection/pose_detection.tflite": {
+      "sha256": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c",
+      "bytes": 2959046
+    }
+  },
+  "ucla_reference": {
+    "sha256": "7cd7e6f2729a5e6d186ef19717f2df7e98a91b7f56d0895d90c0dd5e47b2e1a8",
+    "pixel_sha256": "1b7b2bbe1525026753f59bf986bb2e08a6a1810acce90ff631afebcb478f8549",
+    "source_pts_seconds": 17.217,
+    "view": "delivered_source_frame",
+    "width": 854,
+    "height": 470,
+    "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/ucla-stance/frames/frame-06.jpg",
+    "bundle_member": "ucla-stance/frame-06.jpg",
+    "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-transfer-v1/reference.jpg"
+  },
+  "reference_measurement_path": "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-04/stance-transfer-v1/reference.json",
+  "trace_path": "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-04/stance-sequence-v1/trace.json",
+  "raw_pose_path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/raw-poses.json",
+  "windows": [
+    {
+      "id": "U1",
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "expected": "narrower",
+      "source_times": [
+        11.5115,
+        11.6116,
+        11.7117,
+        11.8118,
+        11.9119,
+        12.012
+      ],
+      "frames": [
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/001.png",
+          "sha256": "8b2658e0c8ca08621f3c2c51606491ee683773f5d8c44ff7944ed57b6f45b431"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/002.png",
+          "sha256": "5c24a8cd9d4faaa521bbc8d5f4be103d4c82862e6fef4b1fc88525ce4ec64747"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/003.png",
+          "sha256": "d74c97869a444161f25077e20f7233870c2940d4df6efb36293a338ac555b456"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/004.png",
+          "sha256": "2953b8b7d3f2f32d444e2e22c67b847ce4135f2bc2f12a2cd2b99ea8434bb93e"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/005.png",
+          "sha256": "38952790deb571b0f205337964afb9d005f7d3b9b132cc45ee1cab94f2ec3fd8"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/006.png",
+          "sha256": "8687e0f089c8becfea9ca4946828f55e764db2b0663069803ab35e44fd2bfe38"
+        }
+      ]
+    },
+    {
+      "id": "U2",
+      "indices": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "expected": "narrower",
+      "source_times": [
+        12.4124,
+        12.5125,
+        12.6126,
+        12.7127,
+        12.8128,
+        12.9129
+      ],
+      "frames": [
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/010.png",
+          "sha256": "203cb9e677d42d50d00fa2c191b48ffca95a658b14aa7da4260acb8255b9adae"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/011.png",
+          "sha256": "e8d6bb27337623b469cc76fdcb9aeeeff2fcf5d09972dc54fca83b98e68644fb"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/012.png",
+          "sha256": "97fde0be0e10d294c08dea9edd353fa93c549c2869f7541097332ab80c1543c8"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/013.png",
+          "sha256": "0f0b35f0350ca883873e10c4f76deb251f868302d1f42dd8e40a88d689179ad3"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/014.png",
+          "sha256": "7708fdbfeab36222942cff369b7d06bf439333be4d7e6841e871914800a4dc84"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/015.png",
+          "sha256": "5eecec510a28355a65a7b3c953e250f30e70f7d99898f1df9a90d7caad845fac"
+        }
+      ]
+    },
+    {
+      "id": "U3",
+      "indices": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "expected": "matches",
+      "source_times": [
+        17.5175,
+        17.6176,
+        17.7177,
+        17.8178,
+        17.9179,
+        18.018
+      ],
+      "frames": [
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/061.png",
+          "sha256": "2544e5ad356539d01ff71cef28bc96fa82a2094676ff36a2f7fa01a60fd2432c"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/062.png",
+          "sha256": "294d36f1d6a947f6f4c159ddf687108a65d21f4060f7a82b0f0507a45a3204b4"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/063.png",
+          "sha256": "34f2b87311fbf4aab5cf84ae85d8494a886d231b840217bd1860c66603b0e35c"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/064.png",
+          "sha256": "ee694da8cba3bcd1aa6afeb16c14f1ae374ecf69e5775ae5f97e11675d64e29b"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/065.png",
+          "sha256": "7aef34b622c228b72bb37c5964811e00b3f822c135f8b58b08aeddde629570a2"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/066.png",
+          "sha256": "b91c9102825d89671146441dbdff82cae587fa07de664b0250fb8f4a13cc8f8b"
+        }
+      ]
+    },
+    {
+      "id": "U4",
+      "indices": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "expected": "matches",
+      "source_times": [
+        18.7187,
+        18.8188,
+        18.9189,
+        19.019,
+        19.1191,
+        19.2192
+      ],
+      "frames": [
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/073.png",
+          "sha256": "428443d695216fd16aeaa42233e530ba66fe2676814fc0531840bbf22b255958"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/074.png",
+          "sha256": "b5d126fa93ff90c36c7fd302cb1ee146443b5c12187eee09714710a1551d8146"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/075.png",
+          "sha256": "3c0479a769db7cd233a63ea6a8959fd409ed37fd4b71d73b48869b59618ce5cd"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/076.png",
+          "sha256": "cb33ac2864532226e02c7f9b8f61e794474ce9b10e4feb5cd2489599f7c45257"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/077.png",
+          "sha256": "16fd12ca5a1bf896a532c4d1908d4a608ae750be10fe62c1d1eadf5af2ec6aba"
+        },
+        {
+          "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-sequence-v1/packet/078.png",
+          "sha256": "518bee7d62abaed870986cc82b42f4bf104cda43394a97f4a216062de1ea0663"
+        }
+      ]
+    }
+  ],
+  "transfer": {
+    "name": "Royal Navy \u2014 2. Air Squat \u2014 green shirt/camouflage trousers",
+    "source_id": "9jzO-mRvLok",
+    "official_role": "training_pool",
+    "exposure": "Previously exposed source with earlier successful stance cases;15.24s comparison is new to this evaluation,not a fresh source holdout.",
+    "images": {
+      "narrower": {
+        "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-source-review-v1/navy-frame-01.jpg",
+        "sha256": "2da9f03032537412473cdb58bc669ed0dcb23e74373c01c1477e409dedca9ad7",
+        "source_pts_seconds": 13.2
+      },
+      "reference": {
+        "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-source-review-v1/navy-frame-04.jpg",
+        "sha256": "dadad7e7be0ff67701c4574695aa5a3f9034465d679a6033d78691a51e103ee2",
+        "source_pts_seconds": 14.76
+      },
+      "matched": {
+        "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-affirmation-v1/navy-matched.jpg",
+        "sha256": "4190edbcfe96a105781056eb2ba13863f90ae05a9e33d66d0199f6728b61167f",
+        "source_pts_seconds": 15.24
+      }
+    },
+    "expected": {
+      "narrower": "narrower",
+      "matched": "matches"
+    },
+    "limit": "Setup relative to selected same-person target,not universal good/bad squat or whole-squat assessment.15.24s has tighter framing;shoulders and feet visible."
+  },
+  "ucla_source": {
+    "name": "UCLA \u2014 BHIP How to: Air Squat \u2014 white UCLA shirt",
+    "source_id": "zhGVm7IBPuY",
+    "official_role": "training_pool",
+    "exposure": "Existing exposed development source,not fresh validation."
+  },
+  "policy": {
+    "consecutive_observations": 3,
+    "maximum_gap_seconds": 0.15,
+    "maximum_events_per_session": 2,
+    "event_limit": "One per outcome,reset only by explicit new session"
+  },
+  "caps": {
+    "new_pose_detections": 3,
+    "generative_calls": 0,
+    "training_updates": 0,
+    "new_videos": 0
+  },
+  "success": "4/4 window outcomes;no repeated or contradictory messages in a window;both transfer outputs correct;legacy measurement/policy protected. No unsupported whole-body claims.",
+  "stop": "Technical/integrity/resource error or scored transfer failure:stop,no retry/retune/extra source. No training follows automatically.",
+  "base_commit": "44eddfaced5dbd9b084dafb85274855c1f3b70ff"
+}
