@@ -1,0 +1,19 @@
+{
+  "checks": [
+    {
+      "case": "H+",
+      "actual_patch_to_source_order_matches": true,
+      "max_normalization_error": 0.0,
+      "prompt_and_ids_match_recorded_baseline": true
+    },
+    {
+      "case": "H-",
+      "actual_patch_to_source_order_matches": true,
+      "max_normalization_error": 0.0,
+      "prompt_and_ids_match_recorded_baseline": true
+    }
+  ],
+  "model_weights_loaded": false,
+  "additional_model_forward_calls": 0,
+  "processor_loading_note": "Initial direct AutoProcessor path required absent PyTorch;used existing installed MLX Qwen3VL NumPy patch already used by baseline,no dependency change."
+}

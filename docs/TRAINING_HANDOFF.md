@@ -2,12 +2,25 @@
 
 **Archive date:** 3 November 2026 (UTC).
 **Repository:** `therealjosemaria/mirrorcoach`, private, branch `main`.
-**Current task:** complete offline context-to-coaching replay PASSED.
-[Parent-v2 completion](POSTURE_MILESTONE_V2_RESULT.md) records the bounded selected-
-exercise teaching result;the wider personal-trainer objective remains open.
-See [NEXT_INCREMENT.md](NEXT_INCREMENT.md). Posture first,speed deferred.
+**Current task:** four-recording hip-pattern training readiness completed;
+settings proposed,not approved/trained. Read [NEXT_INCREMENT.md](NEXT_INCREMENT.md).
+Baseline3/10robust comparisons,8/20conditions. Posture first,speed deferred.
 
-## Latest result: one delivered instruction in a complete context replay
+## Latest result: hip-pattern task/data frozen; baseline and settings ready for review
+
+Read `../benchmarks/training-runs/2026-11-04/hip-pattern-readiness-v1/RESULTS.md` and
+PROPOSED_SETTINGS.md/JSON. Four existing training-pool sources;ten endpoint
+comparisons,two option mappings,20forward scores from unchanged152. Only3similar
+controls robust;8/20conditions. All raw top tokens The:forced-label weakness is
+not proof of missing visual ability. Input-only patch/order check passed exactly.
+Model files/parameters unchanged;zero training.462tests+4subtests pass,two skips.
+Proposed12-update isolated classifier pilot needs user settings review,two native
+English controls and actual loss/input/isolation preflight. If native comparison
+already works,skip training. No new model call or old36-update restart authorized.
+Healthfx stays exposed development,excluded from proposed optimizer;other3sources
+are candidate-fit only,with official roles and historical exposures preserved.
+
+## Previous result: one delivered instruction in a complete context replay
 
 Read `../benchmarks/training-runs/2026-11-04/context-coaching-replay-v1/RESULTS.md`.
 18causal scripted events,one local spoken instruction in a12-second cached-frame

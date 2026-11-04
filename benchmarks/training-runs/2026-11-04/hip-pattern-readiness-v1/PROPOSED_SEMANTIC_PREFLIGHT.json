@@ -1,0 +1,15 @@
+{
+  "status": "PROPOSED_NOT_RUN_REVIEW_REQUIRED",
+  "maximum_generation_requests": 2,
+  "temperature": 0,
+  "max_new_tokens": 80,
+  "model": "unchanged frozen152",
+  "cases": [
+    "H+",
+    "H-"
+  ],
+  "prompt": "Compare the same foreground demonstrator in these two images. Describe only how the hip position relative to the feet and the knee bend differ in the second image. If the view is insufficient, say so. Image order is comparison order,not necessarily recording time. Do not give exercise-quality,safety or injury judgements.",
+  "pass": "Both raw English answers describe both correct endpoint relationships,different in the expected directions,without unsupported anatomy/fault claims.",
+  "decision_if_pass": "Do not train a label interface merely because letter scores failed;retain native ability and reassess the smallest needed adapter.",
+  "decision_if_not_pass": "Only proceed to the proposed12-update classification feasibility pilot if settings approved and source/input/loss/isolation preflight passes. Do not claim the baseline conclusively proved visual inability."
+}

@@ -1,0 +1,114 @@
+{
+  "forward_calls": 20,
+  "comparisons": [
+    {
+      "case": "H+",
+      "role": "development",
+      "expected": "back_bend",
+      "predictions": [
+        "back_bend",
+        "similar"
+      ],
+      "passed": false
+    },
+    {
+      "case": "H-",
+      "role": "development",
+      "expected": "forward_straighten",
+      "predictions": [
+        "back_bend",
+        "similar"
+      ],
+      "passed": false
+    },
+    {
+      "case": "H=",
+      "role": "development",
+      "expected": "similar",
+      "predictions": [
+        "similar",
+        "similar"
+      ],
+      "passed": true
+    },
+    {
+      "case": "H?",
+      "role": "development",
+      "expected": "unclear",
+      "predictions": [
+        "back_bend",
+        "similar"
+      ],
+      "passed": false
+    },
+    {
+      "case": "W+",
+      "role": "candidate_fit",
+      "expected": "back_bend",
+      "predictions": [
+        "back_bend",
+        "similar"
+      ],
+      "passed": false
+    },
+    {
+      "case": "W-",
+      "role": "candidate_fit",
+      "expected": "forward_straighten",
+      "predictions": [
+        "similar",
+        "similar"
+      ],
+      "passed": false
+    },
+    {
+      "case": "W=",
+      "role": "candidate_fit",
+      "expected": "similar",
+      "predictions": [
+        "similar",
+        "similar"
+      ],
+      "passed": true
+    },
+    {
+      "case": "M=",
+      "role": "candidate_fit",
+      "expected": "similar",
+      "predictions": [
+        "similar",
+        "similar"
+      ],
+      "passed": true
+    },
+    {
+      "case": "M?",
+      "role": "candidate_fit",
+      "expected": "unclear",
+      "predictions": [
+        "similar",
+        "similar"
+      ],
+      "passed": false
+    },
+    {
+      "case": "F?",
+      "role": "candidate_fit",
+      "expected": "unclear",
+      "predictions": [
+        "back_bend",
+        "similar"
+      ],
+      "passed": false
+    }
+  ],
+  "robust_comparisons_correct": 3,
+  "required": 10,
+  "prompt_conditions_correct": 8,
+  "prompt_conditions": 20,
+  "weights_and_checkpoint_files_unchanged": true,
+  "trainable_tensors": 0,
+  "training_updates": 0,
+  "elapsed_model_run_seconds": 22.97099612513557,
+  "peak_mlx_bytes": 2509910460
+}

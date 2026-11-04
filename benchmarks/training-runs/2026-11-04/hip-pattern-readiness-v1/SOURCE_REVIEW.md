@@ -1,0 +1,7 @@
+# Four-source admission
+
+Healthfx and Washington side views visibly support the selected hip-back/knee-bend endpoint relationship. Reverse image order is a comparison control,not an actual reverse-time repetition. Healthfx identical image and clipped torso views supply similar/unclear controls. Mathew Hawkes58.08/59.16s are two similar low side-view poses;51.64/58.08s changes camera view and cannot establish the longitudinal comparison. Form First30.709/32.000s is frontal:greater knee bend is visible,but this narrow side-view hip-to-foot relationship is not admitted. No form defect or correction-needed label is assigned.
+
+Training-readiness roles are prospective. All four sources remain official training_pool. Healthfx keeps its exposed local development role and is excluded from any proposed optimizer. Washington has historical fit exposure in other source windows and recent diagnostic exposure;it is not a fresh held-out source. Mathew Hawkes/FormFirst are candidate-fit only,not fresh validation. Prior task roles/scores remain archived,including Washington W1failure/W2unrun. No official validation/final source is inspected or trained.
+
+Teaching theme is supported by previously checked raw ASR:Healthfx50.72–60.20s reaching back while lowering;Washington21.08–24.56s hips down/back;Hawkes55.46–59.18s hips down/backwards;FormFirst26.36–31.92s send butt back while lowering. ASR is not independently heard and presenter qualifications are not independently verified. Those instructions do not prove an observed defect. No new ASR/teacher call occurred.

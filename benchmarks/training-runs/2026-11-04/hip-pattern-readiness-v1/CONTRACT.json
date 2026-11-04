@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "status": "frozen_before_baseline_no_training",
+  "started_at_utc": "2026-11-04T03:59:48+00:00",
+  "maximum_elapsed_seconds": 3600,
+  "base_commit": "c354d7d10e32b7c157ab023c80d64df75c18080a",
+  "question": "Does unchanged step152 distinguish one visible hip-back/knee-bend relationship and its natural/reversed/similar/unclear endpoint contrasts?",
+  "scope": "Static ordered-image comparison,not instantaneous phase,correctness/fault/safety or cue-timing classification.",
+  "hypothesis": "Constrained next-token option scores separate the visual comparison from the prior echoed-answer formatting failure. Two option mappings reveal label-position bias;this is not free-form coaching evaluation.",
+  "source_count": 4,
+  "images": {
+    "healthfx0": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/healthfx-0.jpg",
+      "sha256": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f",
+      "source_id": "t_QsjDtqHN4",
+      "source_pts_seconds": 64.6,
+      "original_packet_path": "back-healthfx-side-cycle/full_body-01.jpg",
+      "bundle_member": null
+    },
+    "healthfx1": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/healthfx-1.jpg",
+      "sha256": "beef5b787eb5fd04b055c020a8247a59fca16e60e2b5a58f4a7c7df6e26086fd",
+      "source_id": "t_QsjDtqHN4",
+      "source_pts_seconds": 65.666667,
+      "original_packet_path": "back-healthfx-side-cycle/full_body-02.jpg",
+      "bundle_member": null
+    },
+    "healthfx4": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/healthfx-4.jpg",
+      "sha256": "1eab9f4432187adff7926b0acaff036f892c2072de90c2e28397cec90c832498",
+      "source_id": "t_QsjDtqHN4",
+      "source_pts_seconds": 64.6,
+      "original_packet_path": "back-healthfx-side-cycle/torso-01.jpg",
+      "bundle_member": null
+    },
+    "healthfx5": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/healthfx-5.jpg",
+      "sha256": "4328a5b7990ca59550640b553453cd29926144700707b32305f8303c6ecdc881",
+      "source_id": "t_QsjDtqHN4",
+      "source_pts_seconds": 65.666667,
+      "original_packet_path": "back-healthfx-side-cycle/torso-02.jpg",
+      "bundle_member": null
+    },
+    "washington4": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/washington-4.jpg",
+      "sha256": "abd5d8ff4da57fda54932b774c314a9245604b176ec38ca705fe65222abd6f37",
+      "source_id": "MdUaeVJGyR0",
+      "source_pts_seconds": 37.245125,
+      "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-05.jpg",
+      "bundle_member": "washington-knee-direction/frame-05.jpg"
+    },
+    "washington5": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/washington-5.jpg",
+      "sha256": "7f82b1fb67ef2aa92f0bb887ecd6a2d4cb13351fcd8cd0222efb40f64b5b3668",
+      "source_id": "MdUaeVJGyR0",
+      "source_pts_seconds": 39.665125,
+      "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-06.jpg",
+      "bundle_member": "washington-knee-direction/frame-06.jpg"
+    },
+    "hawkes0": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/hawkes-0.jpg",
+      "sha256": "008f5d5e8a68ff7cb46bad305613638efa13aca61cf53bccacd802659dc3e908",
+      "source_id": "oN0mB5oLXHY",
+      "source_pts_seconds": 51.64,
+      "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/hawkes-knees-back/frames/frame-01.jpg",
+      "bundle_member": "hawkes-knees-back/frame-01.jpg"
+    },
+    "hawkes6": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/hawkes-6.jpg",
+      "sha256": "91902836442e6d832f254fe6c8c4a302418b7dc8fe2b475dd14f9df57e55ce90",
+      "source_id": "oN0mB5oLXHY",
+      "source_pts_seconds": 58.08,
+      "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/hawkes-knees-back/frames/frame-07.jpg",
+      "bundle_member": "hawkes-knees-back/frame-07.jpg"
+    },
+    "hawkes7": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/hawkes-7.jpg",
+      "sha256": "b02a6350a062867590aa34f920f0c21cddfcdc0f41af14c9b9cf98d85592a5ca",
+      "source_id": "oN0mB5oLXHY",
+      "source_pts_seconds": 59.16,
+      "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/hawkes-knees-back/frames/frame-08.jpg",
+      "bundle_member": "hawkes-knees-back/frame-08.jpg"
+    },
+    "formfirst0": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/formfirst-0.jpg",
+      "sha256": "dfab58885aab5ae03ba12dcb6657300b41f658f5ac1eb25abe5e66790e67e21e",
+      "source_id": "TJ3Vdv0Acaw",
+      "source_pts_seconds": 30.708667000000002,
+      "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-formfirst-cycle/frames/frame-01.jpg",
+      "bundle_member": "foot-formfirst-cycle/frame-01.jpg"
+    },
+    "formfirst2": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/formfirst-2.jpg",
+      "sha256": "582be85e911adee2a152b795efd6bade2229e54662cc622bdbf62c1a2be7fc39",
+      "source_id": "TJ3Vdv0Acaw",
+      "source_pts_seconds": 31.999667,
+      "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/foot-only-expansion-v2/foot-formfirst-cycle/frames/frame-03.jpg",
+      "bundle_member": "foot-formfirst-cycle/frame-03.jpg"
+    }
+  },
+  "sources": [
+    {
+      "name": "healthfx",
+      "unit": "back-healthfx-side-cycle",
+      "source_id": "t_QsjDtqHN4",
+      "family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "official_role": "training_pool",
+      "historical_unit_role": "development_validation",
+      "proposed_role": "exposed_pilot_development_no_optimizer",
+      "model_exposure_at_split": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "prior_review_exposure": "Already reviewed in source audit;Healthfx/Washington also used in recent diagnostics;not fresh validation.",
+      "narration_segments": [
+        {
+          "id": 13,
+          "start": 54.52,
+          "end": 60.2
+        }
+      ],
+      "transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/t_QsjDtqHN4/raw-asr.json",
+      "transcript_sha256": "b548579fe0c6a01b5a67942f8c74dc0daed7831209b4487e1a9d5ece54865fc7",
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "source_origin": {
+        "id": "torso",
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/back-dual-view-pilot-v1-delivery/packet.json",
+        "sha256": "52f921e03b8b38a90efd04c1de39e089d83738d6dc5237fd179fca411108b619",
+        "unit_ids": [
+          "back-only-wodstar-chest-maintenance",
+          "back-only-marine-chest-feet",
+          "back-only-emily-bottom-hold-trunk",
+          "back-only-washington-stance-chest",
+          "back-healthfx-front-cycle",
+          "back-healthfx-side-cycle",
+          "back-athletic-side-cycle",
+          "back-scott-front-cycles",
+          "emily-standing-outro",
+          "healthfx-standing-intro",
+          "washington-no-actor-intro",
+          "scott-incomplete-pelvis-outro"
+        ],
+        "input_status": "executed_control_full_plus_duplicate_full",
+        "frame_root": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames"
+      }
+    },
+    {
+      "name": "washington",
+      "unit": "washington-knee-direction",
+      "source_id": "MdUaeVJGyR0",
+      "family": "UCPDohXN6jIefij0p3hA_4vw",
+      "official_role": "training_pool",
+      "historical_unit_role": "prepared_only",
+      "proposed_role": "candidate_fit_pending_settings_review",
+      "model_exposure_at_split": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "prior_review_exposure": "Already reviewed in source audit;Healthfx/Washington also used in recent diagnostics;not fresh validation.",
+      "narration_segments": [
+        {
+          "id": 4,
+          "start": 21.08,
+          "end": 24.56
+        }
+      ],
+      "transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/MdUaeVJGyR0/raw-asr.json",
+      "transcript_sha256": "6e2a6805f1f76ed09134f4d39b4fa7bf13576b765d30f4adbe51c22bd90ef920",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "source_origin": {
+        "id": "broader",
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/checked-b-v2-delivery/packet.json",
+        "sha256": "27424825c82b6c3c1af2ff214bc2ad0ab0f34764056dceca12d76bcb56e91f1c",
+        "unit_ids": [
+          "navy-stance",
+          "runna-toe-direction",
+          "runna-heels-grounded",
+          "ucla-stance",
+          "ucla-chest-maintenance",
+          "welift-stance",
+          "welift-knee-direction",
+          "canberra-chest-maintenance",
+          "canberra-knee-direction",
+          "washington-stance-chest",
+          "washington-knee-direction",
+          "hawkes-stance",
+          "hawkes-knees-back",
+          "seric-stance-translated"
+        ],
+        "input_status": "prepared_source_frames_not_executed_student_inputs",
+        "frame_bundle": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/checked-b-v2-delivery/checked-training-frame-bundle.tar",
+        "frame_bundle_sha256": "795720664df42605c73aa09f181839be075767dd185e888dd82b8cf99dc42622"
+      }
+    },
+    {
+      "name": "hawkes",
+      "unit": "hawkes-knees-back",
+      "source_id": "oN0mB5oLXHY",
+      "family": "UCmVPDTBuR2S35eg6gOgDKxw",
+      "official_role": "training_pool",
+      "historical_unit_role": "prepared_only",
+      "proposed_role": "candidate_fit_pending_settings_review",
+      "model_exposure_at_split": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "prior_review_exposure": "Already reviewed in source audit;Healthfx/Washington also used in recent diagnostics;not fresh validation.",
+      "narration_segments": [
+        {
+          "id": 9,
+          "start": 51.6,
+          "end": 55.46
+        },
+        {
+          "id": 10,
+          "start": 55.46,
+          "end": 59.18
+        }
+      ],
+      "transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/oN0mB5oLXHY/raw-asr.json",
+      "transcript_sha256": "7fbed3034127404e58d8ed3a9dae13f189ee0ac39658435dda70f11bc7774acf",
+      "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "source_origin": {
+        "id": "broader",
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/checked-b-v2-delivery/packet.json",
+        "sha256": "27424825c82b6c3c1af2ff214bc2ad0ab0f34764056dceca12d76bcb56e91f1c",
+        "unit_ids": [
+          "navy-stance",
+          "runna-toe-direction",
+          "runna-heels-grounded",
+          "ucla-stance",
+          "ucla-chest-maintenance",
+          "welift-stance",
+          "welift-knee-direction",
+          "canberra-chest-maintenance",
+          "canberra-knee-direction",
+          "washington-stance-chest",
+          "washington-knee-direction",
+          "hawkes-stance",
+          "hawkes-knees-back",
+          "seric-stance-translated"
+        ],
+        "input_status": "prepared_source_frames_not_executed_student_inputs",
+        "frame_bundle": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/checked-b-v2-delivery/checked-training-frame-bundle.tar",
+        "frame_bundle_sha256": "795720664df42605c73aa09f181839be075767dd185e888dd82b8cf99dc42622"
+      }
+    },
+    {
+      "name": "formfirst",
+      "unit": "foot-formfirst-cycle",
+      "source_id": "TJ3Vdv0Acaw",
+      "family": "UCAsEmv7e4bcKbyVYcrDJxWA",
+      "official_role": "training_pool",
+      "historical_unit_role": "prepared_only",
+      "proposed_role": "candidate_fit_pending_settings_review",
+      "model_exposure_at_split": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "prior_review_exposure": "Already reviewed in source audit;Healthfx/Washington also used in recent diagnostics;not fresh validation.",
+      "narration_segments": [
+        {
+          "id": 4,
+          "start": 22.24,
+          "end": 26.36
+        },
+        {
+          "id": 5,
+          "start": 26.36,
+          "end": 31.92
+        }
+      ],
+      "transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/TJ3Vdv0Acaw/raw-asr.json",
+      "transcript_sha256": "635f1c75f967f85aa6eabe7f0d12ccc12762e25d5e64d571e49442e6146da98b",
+      "source_sha256": "f99a084d28755b7b70ee633139b399db0a47b39705c45d07edfe8275a7343934",
+      "source_origin": {
+        "id": "feet",
+        "path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/foot-only-v2-delivery/packet.json",
+        "sha256": "fe35d00476e1e0d9d6af89b12d1838deb15a7907e556f3cdd48f09a3ca531d40",
+        "unit_ids": [
+          "foot-fittr-held",
+          "foot-formfirst-cycle",
+          "foot-athletic-front-held",
+          "foot-scott-front-cycles"
+        ],
+        "input_status": "prepared_source_frames_not_executed_student_inputs",
+        "frame_bundle": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/foot-only-v2-delivery/checked-foot-v2-additions-frame-bundle.tar",
+        "frame_bundle_sha256": "3771fe3b18db04297eb9f9b28e669a74df6d54e81f0b833faaba024f03f2bbbc"
+      }
+    }
+  ],
+  "classes": {
+    "back_bend": "In image 2 the hips are farther back relative to the feet and the knees are more bent.",
+    "forward_straighten": "In image 2 the hips are farther forward relative to the feet and the knees are straighter.",
+    "similar": "Both images show similar hip-to-foot placement and knee bend.",
+    "unclear": "The views do not support comparing both hip-to-foot placement and knee bend."
+  },
+  "option_orders": [
+    [
+      "back_bend",
+      "forward_straighten",
+      "similar",
+      "unclear"
+    ],
+    [
+      "unclear",
+      "similar",
+      "forward_straighten",
+      "back_bend"
+    ]
+  ],
+  "prompt_prefix": "Compare the same central foreground demonstrator in image 1 and image 2. Ignore any partial person at the edge. Image order is comparison order, not necessarily recording time. Compare visible hip position relative to the feet together with knee bending. Side-view comparisons must show the relevant body parts; a frontal view or camera-view change is outside this narrow hip-to-foot comparison scope. Do not judge form quality, safety, exercise timing or whether a correction is needed. Select exactly one statement by its letter.",
+  "cases": [
+    {
+      "id": "H+",
+      "images": [
+        "healthfx0",
+        "healthfx1"
+      ],
+      "expected": "back_bend",
+      "role": "development"
+    },
+    {
+      "id": "H-",
+      "images": [
+        "healthfx1",
+        "healthfx0"
+      ],
+      "expected": "forward_straighten",
+      "role": "development"
+    },
+    {
+      "id": "H=",
+      "images": [
+        "healthfx0",
+        "healthfx0"
+      ],
+      "expected": "similar",
+      "role": "development"
+    },
+    {
+      "id": "H?",
+      "images": [
+        "healthfx4",
+        "healthfx5"
+      ],
+      "expected": "unclear",
+      "role": "development"
+    },
+    {
+      "id": "W+",
+      "images": [
+        "washington4",
+        "washington5"
+      ],
+      "expected": "back_bend",
+      "role": "candidate_fit"
+    },
+    {
+      "id": "W-",
+      "images": [
+        "washington5",
+        "washington4"
+      ],
+      "expected": "forward_straighten",
+      "role": "candidate_fit"
+    },
+    {
+      "id": "W=",
+      "images": [
+        "washington4",
+        "washington4"
+      ],
+      "expected": "similar",
+      "role": "candidate_fit"
+    },
+    {
+      "id": "M=",
+      "images": [
+        "hawkes6",
+        "hawkes7"
+      ],
+      "expected": "similar",
+      "role": "candidate_fit"
+    },
+    {
+      "id": "M?",
+      "images": [
+        "hawkes0",
+        "hawkes6"
+      ],
+      "expected": "unclear",
+      "role": "candidate_fit"
+    },
+    {
+      "id": "F?",
+      "images": [
+        "formfirst0",
+        "formfirst2"
+      ],
+      "expected": "unclear",
+      "role": "candidate_fit"
+    }
+  ],
+  "label_letters": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "maximum_forward_calls": 20,
+  "maximum_generated_tokens": 0,
+  "max_training_updates": 0,
+  "image_canvas": [
+    384,
+    192
+  ],
+  "input_transform": "Existing input-builder style full-image letterbox to384x192;no crop/pose inference/source preprocessing. Original source/frame hashes retained.",
+  "mlx_memory_limit": 6442450944,
+  "mlx_cache_limit": 268435456,
+  "minimum_memory_free_percent": 20,
+  "seed": 42,
+  "anchors": {
+    "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/base/qwen3-vl-2b-4bit/model.safetensors": "4750d95a2162829e127a94e83ac350d498d02070aab216c4687da48804a06ffb",
+    "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152/adapters.safetensors": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+    "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152/optimizer_state.safetensors": "1affe19a413637349e02e96ac2394430357c1fa2ab00ed92a2fa3bbac056a56a"
+  },
+  "checkpoint": "unchanged exact152;never rejected199 or other branch",
+  "model_interpreter": "/private/tmp/mirrorpt-vision-venv/bin/python",
+  "early_check": "First H+/H- under both option mappings:verify finite scores/input identity and record discrimination. Ordinary baseline errors are measured,not retried;continue only the frozen20-call panel.",
+  "success_for_baseline": "A comparison passes only if both option mappings select its expected semantic class. Report all10 and per-source/per-class;not a population accuracy claim.",
+  "stop": "Nonfinite score,changed inputs/weights/code,incorrect grids,memory guard,20forward cap or60minute cap. No optimizer,teacher/new sources/dependencies/costs.",
+  "future_training_data": "6candidate-fit comparisons x2option mappings=12rows across3families;4Healthfx exposed-development comparisons x2=8diagnostic rows excluded from optimizer. Official roles/historical scores unchanged;future fit assignments require settings review.",
+  "source_split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "limits": "Reversed and identical image pairs are controlled static comparisons,not actual reversed exercise or new videos. Mathew held pose is similar within visible precision;FormFirst front/view-change/clipped conditions are uncertainty,not bad form. Publisher family separation does not prove population/person independence.",
+  "private_directory": "benchmarks/private/hip-pattern-readiness-v1"
+}

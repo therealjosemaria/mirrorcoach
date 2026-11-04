@@ -1,0 +1,193 @@
+{
+  "status": "PROPOSED_ONLY_AWAIT_USER_REVIEW_NO_TRAINING_AUTHORIZED",
+  "task_version": "hip-pattern-readiness-v1",
+  "baseline_summary_sha256": "7f5b39d25f5f7b0459a9f244f50d38ddd141f01f84117da5b9f91aaf44cb32d0",
+  "task_freeze_sha256": "dc51b3470c3a6e9dc542b1a4e87cd65c09dfd2e92c993631390933718807aca6",
+  "parent_step": 152,
+  "checkpoint_anchors": {
+    "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/base/qwen3-vl-2b-4bit/model.safetensors": "4750d95a2162829e127a94e83ac350d498d02070aab216c4687da48804a06ffb",
+    "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152/adapters.safetensors": "c3014dbf09423fd548ad939d15bccb85305dd762a609e0c38a60c67d361a05cd",
+    "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/activity_training_2026-11-02/recovery-run-02/activity-sourcegrounded-step152/optimizer_state.safetensors": "1affe19a413637349e02e96ac2394430357c1fa2ab00ed92a2fa3bbac056a56a"
+  },
+  "base": "mlx-community/Qwen3-VL-2B-Instruct-4bit",
+  "base_revision": "9c4f5209e57b31f4b9dfba735de3fb983739c9cc",
+  "architecture": "Independent temporary posture-classification adapter initialized from exact152. Original152activity route/files and frozen base/vision unchanged;no production composition.",
+  "candidate_identity": "hip-pattern-classifier-v1,parent152,branch-local updates0..12;not a reused rejected step164/199/etc checkpoint",
+  "previous_actual_training": {
+    "maximum_updates": 94,
+    "actual_updates": 47,
+    "microbatch": 1,
+    "accumulation": 1,
+    "learning_rate": 2e-05,
+    "bias_correction": false,
+    "gradient_clip": null,
+    "objective": "shared activity/cue value loss",
+    "retention_failure": "same old correct activity cases6/6to5/6;terminal posture improvement unmeasured"
+  },
+  "data": {
+    "recordings_total": 4,
+    "candidate_fit_recordings": 3,
+    "candidate_fit_comparisons": 6,
+    "candidate_fit_prompt_rows": 12,
+    "diagnostic_recordings": 1,
+    "diagnostic_comparisons": 4,
+    "diagnostic_prompt_rows": 8,
+    "diagnostic_source": "Healthfx,t_QsjDtqHN4;exposed pilot holdout,not fresh validation",
+    "candidate_fit_sources": [
+      "MdUaeVJGyR0",
+      "oN0mB5oLXHY",
+      "TJ3Vdv0Acaw"
+    ],
+    "official_source_roles_unchanged": true,
+    "historical_exposures_preserved": true,
+    "source_family_overlap_fit_diagnostic": 0,
+    "official_validation_or_final_used": 0,
+    "new_acquisition": 0,
+    "bad_form_labels": 0,
+    "order_path": "benchmarks/training-runs/2026-11-04/hip-pattern-readiness-v1/PROPOSED_TRAIN_ORDER.json",
+    "order_sha256": "e9868806c655ee03e2f8b977719451af6a7ccbf70d206fd06c2669364d2cde1e"
+  },
+  "batch": {
+    "microbatch": 1,
+    "accumulation": 1,
+    "effective_batch": 1
+  },
+  "updates": {
+    "maximum": 12,
+    "maximum_passes": 1,
+    "exposures_per_prompt_row": 1,
+    "seed": 42,
+    "sampling": "fixed shuffled order,without replacement,no extension"
+  },
+  "optimizer": {
+    "name": "Adam",
+    "fresh_moments": true,
+    "initial_step": 0,
+    "learning_rate": 1e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "bias_correction": true,
+    "weight_decay": 0,
+    "warmup_updates": 0,
+    "scheduler": null,
+    "gradient_clip_global_l2": 1.0,
+    "rationale": "LR/clip are conservative initial heuristics,not validated optima. Fresh corrected Adam is explicit for a new objective;no saved moments resumed."
+  },
+  "lora": {
+    "rank": 8,
+    "alpha_equivalent": 16,
+    "actual_scale": 2.0,
+    "dropout": 0.0,
+    "modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "language_layers": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "adapted_modules": 8,
+    "trainable_tensors": 16,
+    "activity_adapter_trainable_tensors": 0,
+    "base_quantization_bits": 4,
+    "base_and_vision_frozen": true
+  },
+  "input": {
+    "images": 2,
+    "canvas": [
+      384,
+      192
+    ],
+    "image_grids": [
+      [
+        1,
+        12,
+        24
+      ],
+      [
+        1,
+        12,
+        24
+      ]
+    ],
+    "merged_visual_tokens_total": 144,
+    "crop": false,
+    "same_baseline_processor_receipts_required": true
+  },
+  "loss": {
+    "type": "four-option conditional classification cross_entropy",
+    "positions": "only four A/B/C/D logits at the final prompt position;target according to semantic class and current option mapping",
+    "direct_prompt_placeholder_or_other_token_loss": 0,
+    "class_weights": null,
+    "full_vocabulary_language_loss": false,
+    "freeform_cue_generation_trained": false,
+    "rationale": "Match the constrained comparison metric;do not spend this pilot learning JSON or suppressing the unconstrained The token. This is one joint observation task,not posture advice generation."
+  },
+  "preflight": {
+    "semantic_control_path": "benchmarks/training-runs/2026-11-04/hip-pattern-readiness-v1/PROPOSED_SEMANTIC_PREFLIGHT.json",
+    "semantic_control_sha256": "d8c66eef5d6c4dbc9a68f707baf949006f5f6d23febd16e4eb61bf86f4a932f2",
+    "input_loss_forward_maximum": 1,
+    "requirements": [
+      "Exact base152/inputs/order/source roles/code hashes",
+      "Verify actual label token IDs,target mapping and one-position four-way loss;no expected target enters model prompt",
+      "Exactly16posture tensors trainable,base/vision/activity frozen;separate candidate storage",
+      "Baseline cached20class-score results reused only if input/processor/hash identities match",
+      "Original8activity/standing protected cases evaluated via exact immutable152route before optimization"
+    ]
+  },
+  "evaluation": {
+    "baseline_from_saved": true,
+    "posture_checks_after_updates": [
+      4,
+      8,
+      12
+    ],
+    "scored_posture_forwards_per_check": 20,
+    "maximum_scored_or_loss_forwards": 61,
+    "old_activity_generation_requests": 16,
+    "native_semantic_generation_requests": 2,
+    "maximum_generation_requests": 18,
+    "old_generation_temperature": 0,
+    "old_generation_max_tokens": 110,
+    "protected_comparison_ids": [
+      "H=",
+      "W=",
+      "M="
+    ],
+    "diagnostic_direction_ids": [
+      "H+",
+      "H-"
+    ],
+    "stop_on_any_protected_comparison_regression": true,
+    "stop_on_any_original_activity_or_standing_regression": true,
+    "stop_at_update8_if_zero_of_two_fit_direction_pairs_robust": true,
+    "positive_learning_signal": "Both previously missed Healthfx directional comparisons correct under both mappings;all named baseline-correct comparisons and original capabilities preserved. Partial learning is not promotion.",
+    "promotion": "Terminal6/6fit comparisons and4/4Healthfx diagnostics correct under both mappings,all protected behaviors preserved. Even this is exposed single-holdout feasibility,not validated gym coaching.",
+    "selection": "terminal-only/no cherry-pick;early stop on regression/nonfinite/resource guard. No post-stop extra scores/updates."
+  },
+  "resources": {
+    "compute": "existing Mac only,sequential jobs",
+    "maximum_training_run_seconds": 1800,
+    "mlx_limit_bytes": 6442450944,
+    "cache_limit_bytes": 268435456,
+    "minimum_memory_free_percent": 20,
+    "paid_compute": 0,
+    "teacher_requests": 0,
+    "new_dependencies": 0,
+    "new_source_requests": 0,
+    "note": "MLX memory limit is not total process RSS;baseline peak2.51GB does not guarantee training memory."
+  },
+  "retention": "Keep exact152source and existing historical inventory. One new temporary candidate only if later approved;no deletion or validated rollback claim.",
+  "limits": [
+    "Baseline constrained scores do not prove missing visual perception;all unconstrained top tokens were The. Semantic preflight may make training unnecessary.",
+    "Current labels are source-grounded qualitative endpoint comparisons,not clinical ground truth or required-correction annotations.",
+    "3fitfamilies/1exposeddiagnostic family do not establish population/person or mirror generalization.",
+    "This small classification pilot does not train useful English corrections,tempo/counts or automatic exercise context.",
+    "This is a feasibility comparison with multiple declared objective/optimizer changes,not a causal ablation. Production Pi/phone suitability remains unbenchmarked."
+  ]
+}

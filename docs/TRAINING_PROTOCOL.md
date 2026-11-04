@@ -1,13 +1,13 @@
 # Training and development protocol
 
-Current priority: useful posture guidance. The bounded selected-exercise offline
-teaching parent-v2 PASSED;current status is
-[POSTURE_MILESTONE_V2_RESULT.md](POSTURE_MILESTONE_V2_RESULT.md). The contract stays
-frozen. context-coaching-replay-v1 delivered one instruction in18causal scripted
-events,with no repeat/after-end advice. Zero pose/student/teacher inference or
-training;one local OS speech render. Wider posture accuracy and autonomous/live
-coaching remain unvalidated. Context/delivery scope is complete;do not continue
-it automatically. Read NEXT_INCREMENT.md;speed remains deferred.
+Current priority: one useful posture observation task. Latest readiness work
+hip-pattern-readiness-v1 froze four recordings/ten comparisons,two option mappings.
+Baseline3/10robust,8/20conditions;no training. Proposed12-update independent
+posture-classifier settings await review and semantic/input/loss/isolation preflight.
+Forced-label failure alone does not prove visual inability;two native-English
+controls may make training unnecessary. Do not start optimization or revive old
+proposals automatically. Read NEXT_INCREMENT.md and the proposed settings first.
+Context/delivery parent-v2 completion remains separate;speed remains deferred.
 
 Historical training context: Jose resumed bounded development after the archive on3November.
 The authorized field-balanced pilot completed and was rejected. This document

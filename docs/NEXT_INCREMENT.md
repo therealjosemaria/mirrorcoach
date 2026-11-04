@@ -1,30 +1,31 @@
-# Context/delivery milestone passed; return the next decision to posture evidence
+# Review the proposed hip-pattern pilot before any training
 
-[Parent-v2 bounded offline teaching completion](POSTURE_MILESTONE_V2_RESULT.md)
-is recorded. Its [contract](POSTURE_MILESTONE_V2.md) remains frozen. The wider
-personal-trainer objective remains open;posture first,speed deferred.
+The [readiness cycle](../benchmarks/training-runs/2026-11-04/hip-pattern-readiness-v1/RESULTS.md)
+is complete. Four existing recordings,ten frozen endpoint comparisons,two answer
+mappings:3/10robust passes,8/20individual conditions. No training;20forward scores,
+exact152weights unchanged. Only similar controls pass robustly. All unconstrained
+top tokens were The,so forced-label failure is not general visual inability.
+Input-only H+/H-patch/order verification passed.462tests+4subtests,two skips.
 
-**Completed:** [context-coaching-replay-v1](../benchmarks/training-runs/2026-11-04/context-coaching-replay-v1/RESULTS.md).
-One12-second Healthfx cached-frame replay,18causal scripted events,one local spoken
-“As you lower, move your hips back.” No phase-timing gate,no repeated message,
-raw squat eligibility false before selection and after exercise end/change.
-Zero new pose/student/teacher calls,training or acquisition;one local OS speech
-render.458tests+four subtests pass,two optional skips,existing warning. Prior
-policy/pose/stance/source scores unchanged;old Washington failure/unrun preserved.
+**Current gate:** user review of [proposed settings](../benchmarks/training-runs/2026-11-04/hip-pattern-readiness-v1/PROPOSED_SETTINGS.md)
+and [two semantic controls](../benchmarks/training-runs/2026-11-04/hip-pattern-readiness-v1/PROPOSED_SEMANTIC_PREFLIGHT.json).
+No new model call,optimizer,training,source acquisition or old proposal restart
+is authorized by this document. The user asked to see settings before training.
 
-The replay uses explicit selection/set/end inputs and held cached frames. It is
-not automatic exercise/set recognition,continuous video tracking,live latency,
-adaptive form correction or evidence that advice changed a person. The delivery
-scope is complete;do not start another cue-clock/silence/context guard by default.
+Proposed future sequence,only if approved:
 
-**Next proposed focus:** one useful posture decision grounded in existing trainer
-footage. Establish a visible reference-relative movement difference and a specific
-source-supported instruction,retaining acceptable variants and uncertainty.
-Distinguish a general reminder from an observation-supported adjustment. Admit
-one opportunity and contrast before a larger panel or model run. Reuse the prior
-source library/results and avoid repeating failed prerequisite chains.
+1. Run the two frozen native-English comparisons from unchanged152. If both
+   already describe the relationship correctly,skip training this label interface.
+2. Otherwise implement/test the isolated classifier runner and actual input/loss/
+   source/isolation preflight. No source/target/mask mismatch or baseline regression.
+3. If approved preflight passes,at most12updates/one pass:12fit prompt rows from
+   Washington/Hawkes/FormFirst;Healthfx8diagnostic rows excluded. Checks4/8/12;
+   preserve H=,W=,M= and original activity/standing identities. Stop on regression,
+   nonfinite/resource guard,or0/2fit-direction gains at8;no extension/cherry-pick.
 
-No next experiment,training,model inference,source acquisition,voice refinement,
-new exercise or live hardware integration is authorized by this proposal. Freeze
-one explicit question,caps and success/stop criteria before execution. No manual
-user timestamps or exhaustive bad-form catalogue is a prerequisite.
+This tests one observation classifier,not English corrections or whole-squat
+quality. All sources are already exposed;official roles and historical scores
+remain intact. No official validation or sealed-final source is used. Positive
+movement/return/similar and view-uncertainty labels are not bad-form labels.
+The earlier36-update isolation proposal stays on hold;rejected weights stay rejected.
+Context/delivery parent-v2 is complete;wider posture coaching remains open.
