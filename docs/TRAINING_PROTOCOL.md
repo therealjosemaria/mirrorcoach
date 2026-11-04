@@ -1,5 +1,16 @@
 # Training and development protocol
 
+Latest continuity lesson:freeze independent visible-foot evidence before candidate
+state replay. Seven disputed planted-foot flags split into3reacquisition checks
+and4retention checks;the eighth62.8 point is a real pivot needing reset. Explicit
+state memory is not automatic movement perception. V2already suppressed extra
+spoken widening;do not claim improved audible precision from a state-policy pass.
+Preserve raw measurements/history separately from retained state and new cues.
+For the authorized20-source expansion,keep12reference and8development families
+separate;freeze rules before test content/model scoring and stop after a systematic
+failure in the first2. More references do not justify universal angles,unqualified
+pooling of variants or exposure of official validation/final sources.
+
 ## Evidence Continuity Principle
 
 **Retain the last clearly observed state until clear evidence shows a change.**

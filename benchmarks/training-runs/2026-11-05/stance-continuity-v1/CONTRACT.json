@@ -1,0 +1,14 @@
+{
+  "task": "stance-continuity-v1",
+  "parent": "four-component squat posture coaching; no tempo, counts, glasses or spinal rounding",
+  "change": "Isolated evidence-gated stance memory; supplied reviewed change/context evidence, not automatic foot-motion detection",
+  "source": "Healthfx — Body Squat, a physiotherapy perspective (t_QsjDtqHN4), existing exposed training_pool",
+  "input": "Existing source pixels, MEASUREMENTS.json and independent source review; no new pose calls",
+  "early_checks": ["Unestablished/missing evidence yields no affirmation", "Confirmed stance survives noisy/missing ordinary observations", "Clearly observed repositioning invalidates the prior current assessment"],
+  "real_pass": ["Preserve source-supported widening instruction from initial narrow setup", "Preserve the three-sample confirmation at 54.4s and its affirmation", "No new widening event for planted-foot raw flags at 53.4,53.6,53.8,58.4,58.6,58.8,59.2", "Invalidate carried stance at independently reviewed pivot onset62.8; do not hide it as jitter"],
+  "controls": ["Actual confirmed narrowing after a match permits a new correction", "Occlusion alone cannot create an affirmation/correction", "Person/view/cut context reset requires new establishment", "Invalid inputs have no state mutation", "Do not freeze moving hip/knee/torso positions"],
+  "protected": "All previous component code/results, raw ratio flags, historical match rates, local staging index and unrelated work",
+  "caps": {"new_pose_calls": 0, "training_updates": 0, "new_sources": 0, "paid_compute": 0, "root_implementation_minutes": 45},
+  "stop": "Any failed required behavioral check stops step2 evaluation; no threshold retuning or retries to rescue a failed scored replay",
+  "limits": "Tests validate state handling with supplied clear-evidence events. Automatic foot reposition detection and independent posture generalization are not established. Raw per-frame match rates are not rescored."
+}

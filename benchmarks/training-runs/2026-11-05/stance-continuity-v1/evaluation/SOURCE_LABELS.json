@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "frozen_at_utc": "2026-11-04T15:38:55.654523+00:00",
+  "source_id": "t_QsjDtqHN4",
+  "source_name": "Healthfx — Body Squat, a physiotherapy perspective — front setup and two squats",
+  "source_role": "training_pool_already_exposed",
+  "task": "Source-pixel evidence annotations for stance continuity; not candidate predictions",
+  "candidate_outputs_inspected": false,
+  "new_model_calls": 0,
+  "training_updates": 0,
+  "basis": {
+    "pixel_hash_verified_front_frames": 73,
+    "displayed_full_body_contact_sheets": 4,
+    "enlarged_shoe_samples": 24,
+    "crop_pixels": [
+      220,
+      220,
+      380,
+      325
+    ],
+    "review_verification": "REVIEW_VERIFICATION.json",
+    "annotation_method": "Visual review of original source pixels without pose overlay; then comparison to preserved raw-flag timestamps. Approximate sampled intervals, not calibrated foot-motion ground truth."
+  },
+  "intervals": [
+    {
+      "source_seconds": [
+        49.0,
+        50.0
+      ],
+      "evidence": "Both shoes remain close together in initial setup, narrower than selected later placement.",
+      "expected": "Preserve supported initial reference-relative widening suggestion.",
+      "state": "initial_narrow_setup"
+    },
+    {
+      "source_seconds": [
+        50.0,
+        52.0
+      ],
+      "evidence": "Feet are repositioned outward in stages during setup; shoe silhouettes/locations change, clearly wider by52.0.",
+      "expected": "Invalidate old narrow-placement assessment during repositioning and reacquire; do not treat every intermediate estimate as a fresh correction.",
+      "state": "real_setup_repositioning",
+      "boundary_uncertainty": "Coarse visual bracket; first sampled changed shoe position50.2, widening still evident through51.8."
+    },
+    {
+      "source_seconds": [
+        52.0,
+        54.4
+      ],
+      "evidence": "Shoes hold the widened placement while knee/torso position changes. Some frozen ratios still read narrow; original three consecutive numeric matches occur54.0/54.2/54.4.",
+      "expected": "No repeat widening based solely on fluctuating raw ratios during reacquisition. Confirmation timing remains frozen at54.4, not retroactively moved to52.0.",
+      "state": "widened_visible_reacquiring"
+    },
+    {
+      "source_seconds": [
+        54.4,
+        62.6
+      ],
+      "evidence": "Shoes visibly retain the widened floor placement through the sampled squat descent/ascent and return to standing. Trouser cuffs and estimated ankle geometry change without visible shoe relocation.",
+      "expected": "Retain confirmed selected-stance state; do not issue fresh widening from the four later disputed raw flags.",
+      "state": "confirmed_stable_placement"
+    },
+    {
+      "source_seconds": [
+        62.8,
+        63.2
+      ],
+      "evidence": "At62.8 image-right shoe pivots. At63.0 image-left shoe lifts/turns, followed by a clearly different side-facing setup.",
+      "expected": "Reset/reassess from62.8; no front-view stance affirmation/correction through the turn. This is changed context, not poor-form evidence.",
+      "state": "real_turn_repositioning"
+    }
+  ],
+  "flag_cases": [
+    {
+      "source_seconds": 53.4,
+      "visible_placement": "stable_widened",
+      "stage": "reacquiring_before54.4",
+      "expected_action": "no_fresh_widening_from_raw_ratio_alone",
+      "not_claimed": "Not retention of an already confirmed matching state."
+    },
+    {
+      "source_seconds": 53.6,
+      "visible_placement": "stable_widened",
+      "stage": "reacquiring_before54.4",
+      "expected_action": "no_fresh_widening_from_raw_ratio_alone",
+      "not_claimed": "Not retention of an already confirmed matching state."
+    },
+    {
+      "source_seconds": 53.8,
+      "visible_placement": "stable_widened",
+      "stage": "reacquiring_before54.4",
+      "expected_action": "no_fresh_widening_from_raw_ratio_alone",
+      "not_claimed": "Not retention of an already confirmed matching state."
+    },
+    {
+      "source_seconds": 58.4,
+      "visible_placement": "stable_widened",
+      "stage": "after_confirmed54.4",
+      "expected_action": "retain_confirmed_matching_stance_no_fresh_widening"
+    },
+    {
+      "source_seconds": 58.6,
+      "visible_placement": "stable_widened",
+      "stage": "after_confirmed54.4",
+      "expected_action": "retain_confirmed_matching_stance_no_fresh_widening"
+    },
+    {
+      "source_seconds": 58.8,
+      "visible_placement": "stable_widened",
+      "stage": "after_confirmed54.4",
+      "expected_action": "retain_confirmed_matching_stance_no_fresh_widening"
+    },
+    {
+      "source_seconds": 59.2,
+      "visible_placement": "stable_widened",
+      "stage": "after_confirmed54.4",
+      "expected_action": "retain_confirmed_matching_stance_no_fresh_widening"
+    },
+    {
+      "source_seconds": 62.8,
+      "visible_placement": "pivot_turn_started",
+      "stage": "context_change",
+      "expected_action": "reset_and_reassess_not_retain_front_stance",
+      "not_claimed": "This flagged point is not admitted as a false movement flag."
+    }
+  ],
+  "synthetic_controls_required": [
+    {
+      "id": "missing_after_confirmed",
+      "input": "Confirmedmatching state, then a temporarily hidden/missing foot observation, same continuous context.",
+      "expected": "Retain lastconfirmedstate without a new evidence-free cue.",
+      "evidence_type": "synthetic_policy_control_not_real_occlusion_accuracy"
+    },
+    {
+      "id": "jitter_after_confirmed",
+      "input": "Confirmedmatching state, then changing raw ankle estimates without supplied visible movement.",
+      "expected": "Retain state; no new widening cue.",
+      "evidence_type": "synthetic_policy_control"
+    },
+    {
+      "id": "real_narrower_after_confirmed",
+      "input": "Confirmedmatching state, then clear repositioning followed by confirmednarrower placement.",
+      "expected": "Invalidate/reacquire and allow supported widening advice; continuity must not hide genuine change.",
+      "evidence_type": "synthetic_policy_control_not_real_new_narrowing_video"
+    },
+    {
+      "id": "unknown_first_observation",
+      "input": "No established stance and foot is not visible.",
+      "expected": "No invented affirmation or correction.",
+      "evidence_type": "synthetic_policy_control"
+    },
+    {
+      "id": "different_person_or_cut",
+      "input": "Confirmedstate followed by a person change, recordingcut or invalidatingviewchange.",
+      "expected": "Reset previousstance and reacquire.",
+      "evidence_type": "synthetic_policy_control"
+    }
+  ],
+  "frozen_parent_sha256": {
+    "benchmarks/training-runs/2026-11-04/four-component-measurement-v2/CONTRACT.json": "a7b6b7986d97bb6997b87784bb3c1146d67c0a46f93f75654a9e764e0af6ae49",
+    "benchmarks/training-runs/2026-11-04/four-component-measurement-v2/MEASUREMENTS.json": "d9f0220b50c04638592845c367dbbcecf67e9e3b47900e5788bb07b84825fff7",
+    "benchmarks/training-runs/2026-11-04/four-component-measurement-v2/PER_REP.json": "7ce5b0cda95af81c32b0d3caeb81d4caccf71ebbbaa731946b929012ee9529bc",
+    "benchmarks/training-runs/2026-11-04/four-component-measurement-v2/SCHEDULE.json": "5bb7554897a720fc22010969a2d8fa5d51110ac916cca97a7eb351876bb31e33"
+  },
+  "limitations": [
+    "Supplied reviewed change/context signals test continuity policy, not automatic footmotion detection or general livecoaching.",
+    "Seven stable-placement flagged times split into three preconfirmation reacquisition checks and four postconfirmation retention checks; eighth flag belongs to realturn.",
+    "Rawfrozen perframe scores remain unchanged; retainedstate is not a new pixelmeasurement or100percent postureaccuracy.",
+    "Prior V2 speech already contained one supported widening suggestion and four affirmations, with no late false widening delivered. Do not claim a measured reduction in spoken false corrections from this policy test.",
+    "No real temporaryocclusion or postconfirmation narrowing example is present in this admittedsource section; these cases remain synthetic policy controls."
+  ]
+}

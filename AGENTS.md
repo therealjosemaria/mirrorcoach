@@ -1,5 +1,18 @@
 # Mirror PT: current agent instructions
 
+Latest stance-continuity-v1 PASSED supplied-evidence state replay: supported49s
+widening and54.4s affirmation preserved;3preconfirmation flags make no freshcue,
+4postconfirmation flags retain matching placement;realshoe pivot62.8 resets.
+Read 2026-11-05/stance-continuity-v1/RESULTS.md,CONTRACT.json,REPLAY.json and
+evaluation/SOURCE_LABELS.json.15unit+2replay tests,545fullsuite+4subtests pass,
+two skips,existingwarning.537protectedfiles/index unchanged,zero newposecalls
+or training. Change/confirmation signals are supplied,not automatically detected.
+PriorV2speech alreadyavoided latewidening;no measured speech-error reduction.
+Historicalrawflags/rates unchanged. User authorized20existingtraining-poolsource
+expansion:12reference/8family-separateddevelopment sources. Freeze criteria first;
+first2tests are an earlygate,systematicfailure stopsremaining6. No training,
+officialvalidation/finalexposure,newacquisition or automatic scope expansion.
+
 ## Evidence Continuity Principle
 
 Retain the last clearly observed state until clear evidence shows a change,
@@ -10,8 +23,9 @@ through the set unless actual repositioning is observed. Do not mistake changing
 estimated ankle coordinates for moving feet. Never assume correctness for a state
 that was not established, or carry a fixed-state assumption into moving joints.
 See docs/EVIDENCE_CONTINUITY_PRINCIPLE.md for limits and reassessment rules.
-This is a prospective coaching rule, not an implemented or validated runtime fix;
-historical measurements, criteria and results remain unchanged.
+The bounded state policy is implemented and tested with supplied evidence events;
+automatic change detection remains unvalidated. Historical measurements, criteria
+and results remain unchanged.
 
 Latest four-component-measurement-v2 COMPLETE:math/currentreferenceoverlay+audio,
 112dense5Hzsamples from one existingHealthfxrecording,6exactcachedanchors,

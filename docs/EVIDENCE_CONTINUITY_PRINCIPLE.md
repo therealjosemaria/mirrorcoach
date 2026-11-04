@@ -43,8 +43,11 @@ or infer an unseen movement from stance continuity.
 
 ## Implementation boundary
 
-This change documents policy only. No runtime state tracking, thresholds, model,
-training, inference or media acquisition changed. Historical per-frame flags and
-scores remain intact. A future bounded implementation must demonstrate both
-resistance to false changes from missing/noisy observations and a response to
-clearly observed genuine repositioning; retaining state must not hide such changes.
+The bounded `stance-continuity-v1` state policy now implements this rule using
+supplied clear-evidence events. Its real Healthfx replay preserves setup advice,
+retains confirmed stance and resets at the observed turn; synthetic controls cover
+missing observations and subsequent confirmed narrowing. Automatic detection of
+foot repositioning, view/person changes and clear assessment evidence is not
+implemented or validated by that test. No thresholds, model weights, source media
+or historical per-frame flags/scores changed. See the
+[actual results](../benchmarks/training-runs/2026-11-05/stance-continuity-v1/RESULTS.md).
