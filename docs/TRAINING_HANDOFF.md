@@ -7,6 +7,16 @@ latest repaired-task run stopped at47updates and was rejected. Incumbent remains
 
 ## Latest continuation on 4 November
 
+**Real-video speed task stopped at data admission;zero pose calls.**
+Read `../benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/RESULTS.md`.
+One UCLA source reviewed;held/frozen initial demo and view edits excluded. Three
+later complete frontal reps reviewed with native timestamps. The candidate quicker
+descent does not meet a clear faster-than-reference label under unchanged20%band
+and retained visual uncertainty. Required faster case0/1;no estimator,training,
+retuning,ASR/model inference or new acquisition. Working stance results preserved.
+Next source admission is a proposal,not automatic expansion. No model-accuracy
+conclusion or new test-count claim follows this gap.
+
 **UCLA chronological setup replay passes one timely,nonrepeating spoken cue.**
 Read `../benchmarks/training-runs/2026-11-04/stance-sequence-v1/RESULTS.md`.
 80native10Hzsamples,80pose calls;16/16clearly narrow and25/25settled raw states

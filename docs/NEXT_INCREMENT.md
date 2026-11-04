@@ -1,3 +1,22 @@
+# Current gap: real-video speed contrast is not admitted
+
+Read `../benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/RESULTS.md`
+and ADMISSION.json. User authorized one recording,three complete comparable-view
+repetitions,reference/faster/matched cases,60minutes/120pose calls,no training.
+UCLA native-timestamp review supports reference-compatible timing but no clearly
+faster case under the existing20%engineering band plus retained uncertainty.
+Stopped before pose inference/estimator implementation;all120calls unspent.
+
+Working stance component and one-cue replay remain unchanged. This is not a model
+failure or a demonstrated speed-coaching gain. Next proposed step is source
+evidence admission for a genuinely distinct pace contrast using an existing
+eligible recording. No automatic second source search,synthetic speed-warp rescue,
+threshold tuning,training or inference. Do not manufacture a positive case from
+a coarse impression or assume model training resolves missing evaluation labels.
+No new engineering-test claim;prior422tests+four subtests is historical.
+
+## Earlier working result and proposals (preserved)
+
 # Current result: one timely setup cue in chronological UCLA replay
 
 Read `../benchmarks/training-runs/2026-11-04/stance-sequence-v1/RESULTS.md`.

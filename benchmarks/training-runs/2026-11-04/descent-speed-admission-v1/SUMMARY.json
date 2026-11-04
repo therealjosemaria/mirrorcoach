@@ -1,0 +1,33 @@
+{
+  "status": "stopped_at_evidence_admission",
+  "reference_candidate": 1,
+  "matched_candidate": 1,
+  "clearly_faster_cases_admitted": 0,
+  "required_clearly_faster_cases": 1,
+  "pose_calls": 0,
+  "pose_call_budget_unspent": 120,
+  "training_updates": 0,
+  "new_acquisition": 0,
+  "tempo_estimator_implemented": false,
+  "model_accuracy_measured": false,
+  "stance_component_changed": false,
+  "reference_band_seconds": [
+    0.42709279999999983,
+    0.9609599999999943
+  ],
+  "review_duration_intervals_seconds": {
+    "reference": [
+      0.5338659999999997,
+      0.8007999999999953
+    ],
+    "matched_candidate": [
+      0.5005000000000024,
+      0.767433000000004
+    ],
+    "faster_candidate": [
+      0.433766999999996,
+      0.6673329999999993
+    ]
+  },
+  "next": "Select evidence that actually supports a clear pace contrast before implementing estimator;no automatic expansion or training."
+}

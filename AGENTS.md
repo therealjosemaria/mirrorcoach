@@ -1,20 +1,18 @@
 # Mirror PT: current agent instructions
 
-Latest authorized UCLA chronological setup replay passed one timely spoken cue,
-no repeats,and correct settled raw states. Read
-benchmarks/training-runs/2026-11-04/stance-sequence-v1/RESULTS.md and SUMMARY.json.
-80native sampled frames,80pose calls;16/16clearly narrow and25/25settled matched;
-39transition frames unscored. Cue event replay0.2002s,one localTTSutterance,
-no active audio in settled interval. Preselected target shown beside review video.
-Original stance method/model/thresholds unchanged;only causal gate/replay delivery
-added. Five new engineering tests;422tests+four subtests pass,two skips,existing
-warning. No training,retuning,extra source or inference retries. Prior results
-preserved. Sampled offline setup replay only,not live audible latency,exercise
-tempo,full squat quality or demonstrated user response to coaching. No dynamic
-occlusion occurred. No next experiment automatically authorized. Keep raw state
-quality separate from cue suppression;show the target for reference-based cues.
-Runtime:/private/tmp/mirrorpt-pose-0.10.21/bin/python;verify package/assets before
-future budgets. Source native854x470;earlier854x480report wording was incorrect.
+Latest authorized real-video descent-speed task stopped at evidence admission.
+Read benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/RESULTS.md and
+ADMISSION.json. Reviewed one existing UCLA recording,three comparable frontal
+repetitions. Native-timestamp review did not establish a clearly faster query
+under the unchanged conservative20%reference band and retained uncertainty.
+Required faster case0/1;zero pose/teacher/model calls,no estimator implementation,
+training,retuning,new acquisition or package change. This is a data/evaluation gap,
+not model failure or positive speed-coaching progress. Do not label the candidate
+faster to fill the task,shrink uncertainty or silently expand to new sources.
+Working stance and causal one-cue replay stay preserved in stance-sequence-v1.
+422tests+four subtests remains the historical engineering result,no new suite run.
+Next proposal only:admit an existing eligible source with a clear comparable-view
+pace contrast before implementation. No automatic expansion or next experiment.
 
 This file and `docs/TRAINING_HANDOFF.md` supersede historical next-action notes.
 Read the handoff, `docs/TRAINING_PROTOCOL.md`, and the latest committed cycle

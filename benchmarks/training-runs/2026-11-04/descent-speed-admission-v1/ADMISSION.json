@@ -1,0 +1,87 @@
+{
+  "video": "UCLA \u2014 BHIP How to: Air Squat \u2014 white UCLA shirt \u2014 candidate squat sequence31.25\u201336.8s",
+  "source_id": "zhGVm7IBPuY",
+  "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+  "official_role": "training_pool",
+  "reviewer": "Codex qualitative native-timestamp visual review,not independent clinical ground truth",
+  "review_geometry": "427px-wide derived review frames,person crops/enlargement for inspection;not model inputs or precise anatomical measurements.",
+  "timing_basis": "Actual source PTS from ffprobe,not4Hznominal preview labels. Conservative visible start/bottom brackets from native-timestamp frames;manual uncertainty retained.",
+  "relative_tolerance": 0.2,
+  "tolerance_origin": "Existing conservative_reference_band engineering deadband;not calibrated correctness or trainer-endorsed numeric tolerance.",
+  "cases": [
+    {
+      "id": "reference",
+      "range": [
+        31.25,
+        33.55
+      ],
+      "start_interval": [
+        31.8318,
+        31.965267
+      ],
+      "bottom_interval": [
+        32.499133,
+        32.6326
+      ],
+      "completion_review": "Standing again visible around33.3\u201333.5s.",
+      "descent_duration_interval": [
+        0.5338659999999997,
+        0.8007999999999953
+      ]
+    },
+    {
+      "id": "matched_candidate",
+      "range": [
+        33.55,
+        35.37
+      ],
+      "start_interval": [
+        33.8338,
+        33.967267
+      ],
+      "bottom_interval": [
+        34.467767,
+        34.601233
+      ],
+      "completion_review": "Standing again visible around35.2\u201335.35s.",
+      "descent_duration_interval": [
+        0.5005000000000024,
+        0.767433000000004
+      ],
+      "clearly_faster_than_reference": false,
+      "contained_in_reference_band": true
+    },
+    {
+      "id": "faster_candidate",
+      "range": [
+        35.37,
+        36.8
+      ],
+      "start_interval": [
+        35.568867,
+        35.702333
+      ],
+      "bottom_interval": [
+        36.1361,
+        36.2362
+      ],
+      "completion_review": "Standing again visible around36.7\u201336.8s.",
+      "descent_duration_interval": [
+        0.433766999999996,
+        0.6673329999999993
+      ],
+      "clearly_faster_than_reference": false,
+      "contained_in_reference_band": true
+    }
+  ],
+  "reference_band_seconds": [
+    0.42709279999999983,
+    0.9609599999999943
+  ],
+  "required_faster_case_admitted": false,
+  "admission": "not_ready_for_reference_faster_matched_test",
+  "model_or_pose_calls": 0,
+  "training_updates": 0,
+  "source_review_limit": "One existing UCLA recording;no second source searched after failed admission.",
+  "frozen_at_utc": "2026-11-04T00:35:32.181661+00:00"
+}
