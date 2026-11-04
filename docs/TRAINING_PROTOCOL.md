@@ -1,6 +1,10 @@
 # Training and development protocol
 
-Current scope: Jose resumed bounded development after the archive on3November.
+Current priority: posture during squat movement; see POSTURE_MILESTONE.md and
+NEXT_INCREMENT.md. Speed-source work is deferred. The 4 November reset defined
+a task only; no new inference, implementation or training was executed.
+
+Historical training context: Jose resumed bounded development after the archive on3November.
 The authorized field-balanced pilot completed and was rejected. This document
 does not authorize automatic extra epochs or new acquisition. See `TRAINING_HANDOFF.md` for the actual state, assets and results.
 The subsequent no-training pipeline audit is recorded in
@@ -20,6 +24,28 @@ frozen routing alone establishes useful posture or new-view recognition accuracy
 The original protocol is preserved in `history/` for historical interpretation.
 
 ## Smallest useful increment: risk and effort control
+
+### Priority and parent milestone gate
+
+The active parent is [POSTURE_MILESTONE.md](POSTURE_MILESTONE.md). Posture during
+movement remains ahead of tempo/count work until this bounded parent passes or
+Jose explicitly changes priority after seeing the tradeoff. Preserve completed
+stance setup. A latest-next-action note is not evidence that a pivot is justified.
+
+Use one compact cycle record, not another framework. At start name the parent,
+its highest-priority unmet posture behavior, why this child can improve it, reused
+evidence, one planned change, protected capabilities and caps. At closure report
+child result AND parent status, direct useful coaching gain with actual outputs,
+regressions, total effort/model calls/compute and keep/change/stop. If elapsed
+work was not tracked, state that rather than invent a duration or efficiency gain.
+A component pass cannot close the parent. Engineering counts, source receipts,
+quiet output and a new proposal are not demonstrated coaching improvements.
+
+Before switching to speed, another body part or another mechanism, explain the
+remaining posture gap and opportunity cost. Seek an explicit reprioritization;
+authorization of a child experiment does not change the parent goal. Judge the
+method by useful coaching evidence per total effort across cycles, not how many
+small tests pass. Do not claim exponential or every-cycle improvement without data.
 
 ### Coaching milestone first; diagnostics stay subordinate
 

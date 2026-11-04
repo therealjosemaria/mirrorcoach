@@ -6,25 +6,27 @@
 Mirror PT is the product name; existing `mirrorcoach` package and CLI identifiers
 are retained for compatibility.
 
-**Continuing on the Mac? Start with [the Mac handoff](docs/MAC_HANDOFF.md).**
+**Current direction (4 November 2026):** an offline-tested personal trainer for
+bodyweight squats, with posture during movement first. The next proposed task is
+source-grounded hip-back guidance during descent; it has not run. Tempo work is
+deferred. No training or deployment is underway.
 
-**Current work:** offline evaluation of existing frozen checkpoints on public
-exercise videos. The Mac is a development machine; Raspberry Pi 5 is the intended
-future API host. No training or Pi deployment is underway. See the
-[offline validation record](research/VALIDATION.md#offline-model-and-video-evaluation--30-october-2026).
+Start with [current agent guidance](AGENTS.md), the [posture milestone](docs/POSTURE_MILESTONE.md),
+[next bounded task](docs/NEXT_INCREMENT.md), [development protocol](docs/TRAINING_PROTOCOL.md)
+and [current handoff](docs/TRAINING_HANDOFF.md).
 
-Phase 0 research and a runnable curl-coaching prototype for Ray-Ban Meta glasses
-and iPhone. The prototype takes selected-person pose landmarks, counts a set,
-produces concise cues and saves a local summary. It reuses an MIT-licensed exercise
-counter rather than rebuilding that state machine.
+**Demonstrated so far:** a narrow reference-relative stance setup component and
+one nonrepeating cue in an exposed offline replay. This does not establish posture
+assessment during a squat or a reliable integrated personal trainer. The latest
+historical engineering suite has 422 tests plus four subtests (two optional skips);
+that count is not coaching accuracy and was not rerun for this documentation reset.
 
-**Status (30 October 2026):** live Gen 1 glasses video and simultaneous app speech
-are confirmed on the iPhone. The bridge source now compiles inside a separate
-local CameraAccess sample and sends Vision landmarks to the Mac service. Python
-has 23 passing tests. A five-curl hardware demonstration is still in progress;
-mirror counting accuracy, mirror-body identity, exercise recognition, voice
-commands and sub-second audible coaching remain unvalidated. See the handoff
-for exact hardware evidence and the current pose-tracking investigation.
+**Earlier hardware/prototype evidence:** Gen 1 glasses video and simultaneous app
+speech worked on iPhone. Live form coaching remains deferred and unvalidated.
+The older curl prototype, CLI and iOS bridge remain available below; synthetic
+replays do not establish mirror accuracy. Use [the Mac handoff](docs/MAC_HANDOFF.md)
+for historical setup, not current experiment priority. Mac is for development;
+Pi remains the intended future API host, not an active deployment in this cycle.
 
 ## Run the ten-rep replay
 

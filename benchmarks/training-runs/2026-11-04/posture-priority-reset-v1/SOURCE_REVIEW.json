@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-04",
+  "relationship": "hip-back movement coordinated with knee bending during descent",
+  "reviewer": "Codex qualitative frame and cached source-text review",
+  "prior_tasks_unchanged": true,
+  "sources": [
+    {
+      "clip_name": "Healthfx \u2014 Body Squat, a physiotherapy perspective \u2014 side-view prisoner squat",
+      "source_id": "t_QsjDtqHN4",
+      "source_url": "https://www.youtube.com/watch?v=t_QsjDtqHN4",
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "official_role": "training_pool",
+      "historical_local_role": "development_validation",
+      "role_for_this_task": "exposed_development_source_review_not_fresh_evaluation_or_training",
+      "canonical_family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "intended_person": "single woman in black top and gray trousers",
+      "narration": {
+        "ids": [
+          12,
+          13,
+          14
+        ],
+        "range": [
+          50.72,
+          66.06
+        ],
+        "excerpt": "and I'm reaching back with my bum as I come down"
+      },
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/t_QsjDtqHN4/raw-asr.json",
+      "raw_transcript_sha256": "b548579fe0c6a01b5a67942f8c74dc0daed7831209b4487e1a9d5ece54865fc7",
+      "frames": [
+        {
+          "source_pts_seconds": 64.6,
+          "sha256": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f",
+          "view": "full_body",
+          "original_packet_path": "back-healthfx-side-cycle/full_body-01.jpg",
+          "bundle_member": null
+        },
+        {
+          "source_pts_seconds": 65.666667,
+          "sha256": "beef5b787eb5fd04b055c020a8247a59fca16e60e2b5a58f4a7c7df6e26086fd",
+          "view": "full_body",
+          "original_packet_path": "back-healthfx-side-cycle/full_body-02.jpg",
+          "bundle_member": null
+        },
+        {
+          "source_pts_seconds": 67.3,
+          "sha256": "0873ef581a18c0c796f04041553e7d0045c9c4a9e8d876ae5365df6fb619f39a",
+          "view": "full_body",
+          "original_packet_path": "back-healthfx-side-cycle/full_body-03.jpg",
+          "bundle_member": null
+        },
+        {
+          "source_pts_seconds": 68.366667,
+          "sha256": "4622dae894a60e5bea101aac2a178349a45ffe14315a0d81534ad3bd8a113dea",
+          "view": "full_body",
+          "original_packet_path": "back-healthfx-side-cycle/full_body-04.jpg",
+          "bundle_member": null
+        },
+        {
+          "source_pts_seconds": 64.6,
+          "sha256": "1eab9f4432187adff7926b0acaff036f892c2072de90c2e28397cec90c832498",
+          "view": "torso",
+          "original_packet_path": "back-healthfx-side-cycle/torso-01.jpg",
+          "bundle_member": null
+        },
+        {
+          "source_pts_seconds": 65.666667,
+          "sha256": "4328a5b7990ca59550640b553453cd29926144700707b32305f8303c6ecdc881",
+          "view": "torso",
+          "original_packet_path": "back-healthfx-side-cycle/torso-02.jpg",
+          "bundle_member": null
+        }
+      ],
+      "instruction_alignment": "Earlier instruction followed by the same demonstrator showing the squat from the side; narration is not contemporaneous or an observed-defect label.",
+      "provenance_limits": "Cached source/packet identity and frame hashes checked. Healthfx adjacent ASR re-read from Pi; Washington span previously verified in saved audit. ASR not independently heard; presenter qualification unverified. Live YouTube pages failed to fetch on 4 November.",
+      "visual_review": "Ordered full-body frames support hip movement backward relative to the feet as the knees bend, and return toward standing. Qualitative source review only; no numeric trajectory or model accuracy measured.",
+      "visibility_control_review": "Torso indexes 4 and 5 retain the hip/knee region but clip the feet/ankles; the target hip-to-foot relationship is not sufficiently observable."
+    },
+    {
+      "clip_name": "Washington Park Chiropractic \u2014 How to Perform a Squat / Part 3: The Air Squat \u2014 side view",
+      "source_id": "MdUaeVJGyR0",
+      "source_url": "https://www.youtube.com/watch?v=MdUaeVJGyR0",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "official_role": "training_pool",
+      "historical_local_role": "prepared_only",
+      "role_for_this_task": "exposed_development_source_review_not_fresh_evaluation_or_training",
+      "canonical_family": "UCPDohXN6jIefij0p3hA_4vw",
+      "intended_person": "single man in gray top and red trousers",
+      "narration": {
+        "ids": [
+          4
+        ],
+        "range": [
+          21.08,
+          24.56
+        ],
+        "excerpt": "We're going to push our hips down and back"
+      },
+      "raw_transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/MdUaeVJGyR0/raw-asr.json",
+      "raw_transcript_sha256": "6e2a6805f1f76ed09134f4d39b4fa7bf13576b765d30f4adbe51c22bd90ef920",
+      "frames": [
+        {
+          "source_pts_seconds": 37.245125,
+          "sha256": "abd5d8ff4da57fda54932b774c314a9245604b176ec38ca705fe65222abd6f37",
+          "view": "delivered_source_frame",
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-05.jpg",
+          "bundle_member": "washington-knee-direction/frame-05.jpg"
+        },
+        {
+          "source_pts_seconds": 39.665125,
+          "sha256": "7f82b1fb67ef2aa92f0bb887ecd6a2d4cb13351fcd8cd0222efb40f64b5b3668",
+          "view": "delivered_source_frame",
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-06.jpg",
+          "bundle_member": "washington-knee-direction/frame-06.jpg"
+        },
+        {
+          "source_pts_seconds": 42.042125,
+          "sha256": "88a51c9702320199349cb56c85f40fe6cf0f3793c3794ac828cbeceedbab7588",
+          "view": "delivered_source_frame",
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-07.jpg",
+          "bundle_member": "washington-knee-direction/frame-07.jpg"
+        },
+        {
+          "source_pts_seconds": 44.461124999999996,
+          "sha256": "bda7d867cace7d9481a03d0a4dbd19ae3bc15613bddda4300832de09ddb40ff1",
+          "view": "delivered_source_frame",
+          "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/washington-knee-direction/frames/frame-08.jpg",
+          "bundle_member": "washington-knee-direction/frame-08.jpg"
+        }
+      ],
+      "instruction_alignment": "Earlier instruction followed by the same demonstrator showing the squat from the side; narration is not contemporaneous or an observed-defect label.",
+      "provenance_limits": "Cached source/packet identity and frame hashes checked. Healthfx adjacent ASR re-read from Pi; Washington span previously verified in saved audit. ASR not independently heard; presenter qualification unverified. Live YouTube pages failed to fetch on 4 November.",
+      "visual_review": "Ordered full-body frames support hip movement backward relative to the feet as the knees bend, and return toward standing. Qualitative source review only; no numeric trajectory or model accuracy measured."
+    }
+  ]
+}

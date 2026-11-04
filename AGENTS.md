@@ -1,18 +1,20 @@
 # Mirror PT: current agent instructions
 
-Latest authorized real-video descent-speed task stopped at evidence admission.
-Read benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/RESULTS.md and
-ADMISSION.json. Reviewed one existing UCLA recording,three comparable frontal
-repetitions. Native-timestamp review did not establish a clearly faster query
-under the unchanged conservative20%reference band and retained uncertainty.
-Required faster case0/1;zero pose/teacher/model calls,no estimator implementation,
-training,retuning,new acquisition or package change. This is a data/evaluation gap,
-not model failure or positive speed-coaching progress. Do not label the candidate
-faster to fill the task,shrink uncertainty or silently expand to new sources.
-Working stance and causal one-cue replay stay preserved in stance-sequence-v1.
-422tests+four subtests remains the historical engineering result,no new suite run.
-Next proposal only:admit an existing eligible source with a clear comparable-view
-pace contrast before implementation. No automatic expansion or next experiment.
+Current priority (4 November): posture during the squat, not another speed task.
+Read docs/POSTURE_MILESTONE.md and docs/NEXT_INCREMENT.md first. Working stance
+setup/reference comparison and causal one-cue replay are preserved unchanged;
+they do not close the movement-posture milestone. Speed-source admission is on
+hold. The latest posture-priority-reset-v1 is source review and task definition,
+not an inference, implementation or training run. Source-supported candidate:
+hips moving back as knees bend during descent in an unloaded side-view squat.
+No observed defect, universal technique or injury/safety claim is established.
+Before any execution use the frozen TASK.md and obtain the relevant run authority;
+this reset authorizes no model calls, training, new acquisition or checkpoint work.
+At cycle start justify the highest-priority unmet posture gap; at closure report
+parent status, direct coaching gain, regressions and total effort. A child pass
+cannot close the parent milestone or authorize a pivot to tempo. Historical
+speed/stance and rejected training scores remain unchanged. Earlier next-action
+notes below are historical and cannot override these current directions.
 
 This file and `docs/TRAINING_HANDOFF.md` supersede historical next-action notes.
 Read the handoff, `docs/TRAINING_PROTOCOL.md`, and the latest committed cycle

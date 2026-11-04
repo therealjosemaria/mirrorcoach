@@ -2,10 +2,26 @@
 
 **Archive date:** 3 November 2026 (UTC).
 **Repository:** `therealjosemaria/mirrorcoach`, private, branch `main`.
-**Current task:** bounded development resumed by Jose after the archive;
-latest repaired-task run stopped at47updates and was rejected. Incumbent remains step152.
+**Current task:** posture-first recalibration completed; source-supported movement
+teaching task proposed, not executed. See [POSTURE_MILESTONE.md](POSTURE_MILESTONE.md)
+and [NEXT_INCREMENT.md](NEXT_INCREMENT.md). Speed work is deferred. Step152 remains
+the narrow incumbent; rejected training branches remain rejected.
 
-## Latest continuation on 4 November
+## Current direction: posture during the movement
+
+Read `../benchmarks/training-runs/2026-11-04/posture-priority-reset-v1/RESULTS.md`.
+Jose approved the five-point recalibration: posture first, preserve working stance,
+define a parent movement-coaching milestone, select a visible source-grounded
+relationship before implementation, and require priority/gain/effort reviews.
+Healthfx side-view prisoner squat supports hips moving back while knees bend;
+Washington side view corroborates the theme, with distinct arm setup. These are
+exposed positive teaching references, not correction-needed labels or fresh tests.
+No inference, training or application code change in this reset. Parent milestone
+is OPEN; existing stance setup is a retained component, not an integrated coach.
+The speed-source proposal below and old experimental next actions are on hold.
+Do not execute a new run merely because a proposal is recorded in these files.
+
+## Historical continuation on 4 November
 
 **Real-video speed task stopped at data admission;zero pose calls.**
 Read `../benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/RESULTS.md`.

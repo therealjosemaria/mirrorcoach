@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "status": "semantic_task_frozen_before_implementation_or_inference",
+  "base_commit": "42aa97fefe7c86ebda8b5de570d6d9775dba8405",
+  "sha256": {
+    "benchmarks/training-runs/2026-11-04/posture-priority-reset-v1/TASK.md": "b1ac1f3cb0390747d043eac07be5265912969ec736825bd5d588a466be2f4725",
+    "benchmarks/training-runs/2026-11-04/posture-priority-reset-v1/SOURCE_REVIEW.json": "bcd6f13df388560b96e60cd327c0762ccc411e2f184b8aa2167af3e190dfaecf",
+    "docs/POSTURE_MILESTONE.md": "76b910249880557be3b76c475c699e6cfc37bb1c5eecba9777f469f368de3be5"
+  },
+  "protected_unchanged_files": [
+    {
+      "path": "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/ADMISSION.json",
+      "sha256": "886144d04e2a5feb0620cd77a0364bae3c9093324807b7bf551ae2a7376e9560"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/FREEZE.json",
+      "sha256": "cc1c4cd9df3887bcbc43d6bd78886343fdd229c7c8a8f76e469067ff8de2e2e3"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/PREPARATION.json",
+      "sha256": "d9f16a9fb3808e3efb404f2a4e46fe25fa0f4cb27be73ff6bbe7a2f213173741"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/PRIVATE_REVIEW.json",
+      "sha256": "4bfa4fabd7b839dd7d0666d49e76db6912a90955ce28511f4458f29b08a74ab2"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/RESULTS.md",
+      "sha256": "6b65e038f7049b8a657a19d1963f4cd5b9788acb171d550dfb125aeb3d68122b"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/SUMMARY.json",
+      "sha256": "caaf190495f0e2d5e3b4ed5eaa6eef6a2105d64155922ae733c90d4054dd1ee4"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/VERIFICATION.json",
+      "sha256": "beddf143d8d3b8bebde5020bb4ee7c9c68340a86ff6899370b1ac910ebd50ae1"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/descent-speed-admission-v1/native-review-manifest.json",
+      "sha256": "397962eac718f1bf5e5f22450d0f933467c0207fec27515659a91c435c6889a5"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v1/CODE_LOCK.json",
+      "sha256": "a0c69f841e89b9c107a5e89b210ae0b7c528f599e12780657c85dde9f6661807"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v1/PLAN.json",
+      "sha256": "33737bd1426f31734741122053b860f2a0784516a5e9ba74eaa7fcc85b7a89d9"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v1/PREFLIGHT_FAILURE.json",
+      "sha256": "d72c08c475578d78669212d16767c23a9223e7b79e90713615294c76aab27561"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v1/RESULTS.md",
+      "sha256": "642241c9f85910177d4132d8826555c8e426d0ad35b9c26240aa11a14ad08190"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v1/SUMMARY.json",
+      "sha256": "75c36f47b72864830a19e3c9a596857d15440d98f6b1fd77c50db3668bcc2404"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v1/VERIFICATION.json",
+      "sha256": "ef8c5e9fd16d878585f10e93eea46455f071c18a05e6b1bb0a8f9a4129a722b0"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/CODE_LOCK.json",
+      "sha256": "bbd1192c4a5bb8fa2f76e5f2435d535744f5ecf090f40c240383150c62fd081e"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/OVERLAYS.json",
+      "sha256": "4b56cd434d2fdcb922dd2898dde1d748fab2d9a5109cf7749bc0b807078cb750"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/PLAN.json",
+      "sha256": "8770230b208949fddbbc925cbd3a5469645d67d7a93229faa6d1489d0b57908f"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/RESULTS.md",
+      "sha256": "35881229212e3e790db237da72bc30d90fcc7fb39650def6a8eee2eba654d694"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/RUNTIME.json",
+      "sha256": "e61183b91a12c8c02255031b54572f3e3b8778b25b25766ed2618a9e4f84b68c"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/S1-attempt.json",
+      "sha256": "b81a2e46fe540e147b51d1319b3623adea65fbc33494ab4ef27f20d72c210b0c"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/S1-review.json",
+      "sha256": "17ae9be86fdbf2253b22dc83d3114773874dfc240e34292a1a7154e245883fd1"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/S1.json",
+      "sha256": "2fe503ef9b74eb5b0856478ef8d31c82a9c6acdd78feac4f741bb38fad462f7c"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/S3-attempt.json",
+      "sha256": "95101fd9197fcf6922483f27f1a6e8cfd9f3012d8fe4c0088ede75080751ebc1"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/S3-review.json",
+      "sha256": "33972d20b2e749781209bbc15c1717a5b0185c4192b76df1ac3499b862a255b5"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/S3.json",
+      "sha256": "a9ceced7a5602c9ed60ef0366e2cdbba220d16e6a70fdca9ba20995de2d3feed"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/SUMMARY.json",
+      "sha256": "e989a86c3c8c4aa55827ca6837ba4844e89457b3a1fc4861344ae32e4a5d420e"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/VERIFICATION.json",
+      "sha256": "a6604b623146fa7bab772959d61404ba9fc8dd231f12044a5cac576f39a35eb7"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/preflight-attempt.json",
+      "sha256": "74b37925e7ed10b5f6fd23cbf6f968b8989bdbccee063061e738d0353d01053b"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/preflight.json",
+      "sha256": "58530a182d646f76308779d90f4c993efe96fa58760eac8f0e2987a56e4eb01e"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/reference-attempt.json",
+      "sha256": "d81efe381b5df309b968c9ca95ced35fadd715f197933683a1ad23a4730d2def"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/reference-review.json",
+      "sha256": "e9e0d57717699dbe8a4e38f26ff5d8ba5a2a014065f6d72e98f6207ba6615d65"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/reference.json",
+      "sha256": "29408e5926e2353eb1d7abbe743685db4121a45b521e201bc99668305dc438b5"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/requirements-restored.txt",
+      "sha256": "e6e78770dfd464c4a0b5cb3e477a189623356546146cb2ee06075e648a6834cb"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/results.json",
+      "sha256": "0c34913821703d4a3d90206a7a87d97611b52bb4e6adbf4dd93a5d215676359a"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/AUDIO_CHECK.json",
+      "sha256": "c82625f8e93cfffc51a1282be64928ba144748721c2f39f91b3ffb135f8bb33a"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/BEHAVIOR.json",
+      "sha256": "487cc426bb756b6b727fa5ca1c53c850398b97d8952adc988dffb875dda4ac4a"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/CALLS.json",
+      "sha256": "f4eb6e5126ce00078f4bb341395ee07a7297c3f95fa165fde3bd3e1cc242ba6f"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/CARD.json",
+      "sha256": "8403c4da0f1171fc479a43c9f0f6c6080fb9ad902a3cd25eb1a12e553544582e"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/FREEZE.json",
+      "sha256": "10f05dba9e5b10f687564d946dee5a20e4bd8cf9ab0fde2522cb61719e373fec"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/PREPARATION.json",
+      "sha256": "ccc731a36975f75ff0d2372090fa1aaaf8c3873433c1f740e8c6840c1e6b8cf5"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/PRIVATE_ASSETS.json",
+      "sha256": "df491de4360e0e447518bd58bcfafd5aca6f9bbbcb363139ecb18ee8780bb1d6"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/RENDER.json",
+      "sha256": "7007693acb24d95cec099836fa4d46ea77b94bdfacd29af29997623655f55f5a"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/RENDER_LOCK.initial.json",
+      "sha256": "1ac0d3989a8efef74d296066096092c0045a2d231e635b0741b3c212ef1bf34d"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/RENDER_LOCK.json",
+      "sha256": "3bbde6480ad9ca723ba7d31987d47630181a4b4b486f450194e54256efaf441b"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/RENDER_REFERENCE.json",
+      "sha256": "9f0e72d877247ee79d89414945bac8ca39b9ab0619ddfa35911de1e9222b5df1"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/RESULTS.md",
+      "sha256": "e4ca70cd5deca16ae7f350efee5c8faada8f4f9311be1d9a46df254972519369"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/RUNTIME.json",
+      "sha256": "fdf15abd517debf1c55d6304af3e27818047fbd61bff471c11df3149c06e4d06"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/SUMMARY.json",
+      "sha256": "36554532f1ecb94c1f64851861462d8ffaa399d4e8ecda25766479fc878586be"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/VERIFICATION.json",
+      "sha256": "683cc04021f3f636dd4350fe9ac12ddb374a1e755597715915381d824cb81218"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/first-attempt.json",
+      "sha256": "7671760e604ef5167203242df28a744f7b2399297fdae83f7021fb8100ab5ced"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/first-review.json",
+      "sha256": "cf549d8ea6275ff2ac9ee9fb33f310e954127e58f3fdb205c917c22c328e7188"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/overlay-review.json",
+      "sha256": "6412fb85d27ea02d6508475c80406b642558c6113aa25f6f0951896f9023a964"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/packet-manifest.json",
+      "sha256": "aa88280344ac3444aa03eed0c7926f08bb639517e3b2e0f7606a656b6436eff4"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/preflight-attempt.json",
+      "sha256": "f33c65d0d5f9585a016402ffcb4ee3d98fb426ba8766e5c9a6ebf11883461fcd"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/preflight.json",
+      "sha256": "a2e163c3d8c595e1fa9175cd3f10c659ee8130e3d2702dca2340249356e429da"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/rest-attempt.json",
+      "sha256": "eb7320a3aa13a4a3cb00731113063717d4c1b5ea6f0d8c306f690af51675182e"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-sequence-v1/trace.json",
+      "sha256": "a95ec73e76ecc6ee05de65244ef8617d5aeaf1c4324ebf57f42be1094130d8b2"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/CARD.json",
+      "sha256": "8e6766571b4d3446428ac4e951e07036eca0a73cd4aa049f2edeabff3421531b"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/FREEZE.json",
+      "sha256": "94dde2a46728e07a502f5c36b6246b945a5b5a485c1df4d618ac9be45d7067b9"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/OVERLAYS.json",
+      "sha256": "e9c304372d47f46102fb8ecc51816624c3db4f28184bc0721a61a8c736c38270"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/RESULTS.md",
+      "sha256": "066a2ca8a291c4b64ee441d8fa81e11ad568074f68ecdb026dbab8026c11e84d"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/RUNTIME.json",
+      "sha256": "19717028efed2d168da3ff520bd1363051df43c27ac4557f8f9579e39a365090"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/SUMMARY.json",
+      "sha256": "0861cc6fdf0af876a9e9becc398d7ebd823472805df09807d45d7b2251c122a9"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/T1-attempt.json",
+      "sha256": "519df90ac6cdf72055003ab3b965939e0963f2419dcd50b0704ab08c0118d0c8"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/T1-review.json",
+      "sha256": "a679255fd41bb9e6074ddb3469c6a1db6d8ea04c8dda90d797d34b011252106e"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/T1.json",
+      "sha256": "31ab8f61856b023232ea857118efaa6fc454f16c22ef0635ac9d92c712031693"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/T2-attempt.json",
+      "sha256": "519df90ac6cdf72055003ab3b965939e0963f2419dcd50b0704ab08c0118d0c8"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/T2-review.json",
+      "sha256": "c63ba160195a8f9d268360aed91565483d02d8618d4b7e08f498a1ba8d9dad57"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/T2.json",
+      "sha256": "5700f2d44375b8022c5c38a6422a7c6a812f42265a62ba6aafa5027a374c1f46"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/VERIFICATION.json",
+      "sha256": "2e16e430a49a338fa6158057c6b73c8507120f9b6f187ddf82902b5901258157"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/preflight-attempt.json",
+      "sha256": "74b37925e7ed10b5f6fd23cbf6f968b8989bdbccee063061e738d0353d01053b"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/preflight.json",
+      "sha256": "04886448a52c9e132f5baa4bdcee72db0a59e30a46f426abaa373cc6cc5d60af"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/reference-attempt.json",
+      "sha256": "519df90ac6cdf72055003ab3b965939e0963f2419dcd50b0704ab08c0118d0c8"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/reference-review.json",
+      "sha256": "5340236cd9a2564c381bf597f8622cd37788a39c6ec26f80510645e222a67684"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/reference.json",
+      "sha256": "d8528d60582ca199bb4d73a705bffa347f109527902f1746f8bc897b2fd83b5a"
+    },
+    {
+      "path": "benchmarks/training-runs/2026-11-04/stance-transfer-v1/results.json",
+      "sha256": "8d8da36291425e0c45e89e47de39d20d9be7fdfc17e43d50d42c90bb89e316a3"
+    },
+    {
+      "path": "mirrorcoach/stance_cue_gate.py",
+      "sha256": "58c082d3e1dbb627e6b9b69d39c06678e779278c77ef6039640d4ab05410f380"
+    },
+    {
+      "path": "mirrorcoach/stance_reference.py",
+      "sha256": "de067092ca55e0fb8a2e071f2d5c229768a813f1ced107676e776e660e8e801a"
+    },
+    {
+      "path": "scripts/prepare_stance_sequence.py",
+      "sha256": "2287988044c12c1f5b6e0260f6f1031bf433670d3c9f7eaa4ce8f39afdfe616c"
+    },
+    {
+      "path": "scripts/render_stance_replay.py",
+      "sha256": "bee67ac88a67f61b9bf9c4da2d5ce233cd473818cb805e15b2e61d5bfa28df32"
+    },
+    {
+      "path": "scripts/run_stance_reference.py",
+      "sha256": "6e01ae6df6639d47844f89d898d36217ab9455cfcb1587c50976a20234337783"
+    },
+    {
+      "path": "scripts/run_stance_sequence.py",
+      "sha256": "a567d69aacecaae4710d4b00a93ba14591d7cf2e86b72702e52c1fe13eca9942"
+    },
+    {
+      "path": "scripts/run_stance_transfer.py",
+      "sha256": "0dce67bcef7ed261ac3c53aff027afc230abed46bcbed6af45e8d73a4bc5abf9"
+    },
+    {
+      "path": "tests/test_stance_reference.py",
+      "sha256": "674e0846f64ef362a986d21c8d1cec847ad291ccca722a880d2026466374e547"
+    },
+    {
+      "path": "tests/test_stance_replay.py",
+      "sha256": "8a63e03c5664fc314f5827ad428ed36b891ad2ad349d2e9ccdf3ce02125c6b12"
+    },
+    {
+      "path": "tests/test_stance_sequence.py",
+      "sha256": "bae5833e26bbec2bd6e1646c17bfd14ae27cfccc2d9fccbba9dc50082bd0f4a3"
+    },
+    {
+      "path": "tests/test_stance_transfer.py",
+      "sha256": "e36c41f98a1c6d012b3016bf010cb5f30017aa3ac4957785cc834ae5ce3db736"
+    }
+  ]
+}
