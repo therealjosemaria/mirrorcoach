@@ -1,5 +1,16 @@
 # Mirror PT — portable training and pipeline handoff
 
+## Latest: cached visible-leg lock restores PureGym hip feedback
+
+Read `../benchmarks/training-runs/2026-11-05/visible-leg-lock-v1/RESULTS.md`,
+CONTRACT.json,REPLAY.json and preservation/evaluation audits. Authorizedright-leg
+fallback at3.6s setup passes4/4unchangedPureGymendpoints;leglocked17postsetup
+samples,3earlierframespreselection. Healthfxdefaultleftmeasurements and allprior
+component/old5speechoutputs exactlypreserved.557main tests+4subtests pass,two
+skips,existingwarning;zero newposecalls/training. Old0/4/FITTR17/17 stayfrozen.
+Oneproposedhipaffirmation,no newaudio. No automatic continuation to the6unopened
+sources,training,scopeexpansion or liveintegration follows this cachedtask.
+
 ## Latest: continuity passes; twenty-source expansion stops at early hip gap
 
 Read `../benchmarks/training-runs/2026-11-05/stance-continuity-v1/RESULTS.md`

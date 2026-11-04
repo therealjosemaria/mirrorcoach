@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "audited_at_utc": "2026-11-04T16:05:24.672124+00:00",
+  "passed": true,
+  "replay_sha256": "60b4e91503268527a2c4d27553230ea9ce40691f98302e94a468bbefc55027cc",
+  "expectations_sha256": "bd6d0af1f0a1d4fcde3187336a60dd6af7f63bd620471e68015537b0631541c5",
+  "leg_identity_review_sha256": "3162014b73cd69156000b530f2d5b081616175e32af5d64ca4dce84960b04af0",
+  "actual_responses": [
+    {
+      "source_seconds": 4.0,
+      "outcome": "affirmation",
+      "message": "Good. Your hips are moving back as you lower.",
+      "hip_back_change_pixels": 34.79970932006836,
+      "knee_bend_change_degrees": 55.00220356038837
+    },
+    {
+      "source_seconds": 4.2,
+      "outcome": "affirmation",
+      "message": "Good. Your hips are moving back as you lower.",
+      "hip_back_change_pixels": 43.412742614746094,
+      "knee_bend_change_degrees": 74.54765357220646
+    },
+    {
+      "source_seconds": 4.4,
+      "outcome": "affirmation",
+      "message": "Good. Your hips are moving back as you lower.",
+      "hip_back_change_pixels": 51.857051849365234,
+      "knee_bend_change_degrees": 90.06837062601812
+    },
+    {
+      "source_seconds": 4.6,
+      "outcome": "affirmation",
+      "message": "Good. Your hips are moving back as you lower.",
+      "hip_back_change_pixels": 55.2899169921875,
+      "knee_bend_change_degrees": 92.6186867742297
+    }
+  ],
+  "matched_frozen_cases": 4,
+  "frozen_case_count": 4,
+  "one_proposed_message": "Good. Your hips are moving back as you lower.",
+  "actual_spoken_messages": 0,
+  "not_four_repetitions": true,
+  "selection_code_audit": {
+    "setup_only": true,
+    "observability_not_desired_cue": true,
+    "historical_left_preferred_if_observable": true,
+    "right_only_if_setup_left_unobservable_and_right_observable": true,
+    "later_measure_does_not_reselect": true,
+    "unchanged_measurement_reused": true,
+    "expected_answers_read_only_after_predictions": true,
+    "context_changes_require_caller_new_instance": true,
+    "automatic_context_detection_claimed": false
+  },
+  "sequence_audit": {
+    "preselection_three_unassessed": true,
+    "post_setup_seventeen_same_indices": true,
+    "no_cues_outside_four_admitted_lowering_endpoints": true,
+    "sampled_same_projected_leg_consistent_with_prior_identity_review": true
+  },
+  "preservation": {
+    "input_lock_hashes_verified": 10,
+    "original_puregym_zero_of_four_preserved": true,
+    "old_score_not_rescored": true,
+    "healthfx_preservation_receipt": "../preservation/VERIFICATION.json",
+    "full_suite_result": "Root owns current full-suite run; not asserted by this audit."
+  },
+  "new_pose_calls": 0,
+  "training_updates": 0,
+  "new_sources": 0,
+  "limits": "Four endpoint checks on one already exposed cached sequence yield one proposed source-supported hip affirmation. No new audible delivery, new-source transfer, real correction accuracy, anatomical calibration, live tracking or four-component general coaching validation."
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "reviewed_at_utc": "2026-11-04T16:02:54.828016+00:00",
+  "expectations_sha256": "bd6d0af1f0a1d4fcde3187336a60dd6af7f63bd620471e68015537b0631541c5",
+  "contract_sha256": "e409cf0432d1ffa253ef39c44fd181e17b4854b5efff43ec46533d53009549c4",
+  "input_ledger_sha256": "1f1f94708fa98571a17b3abc52b0864f540a7c4eb61c473cef96cfeb425262f5",
+  "source_detail_sha256": "484d90b1ce51aab4aab8f1ffd6361820bb798a6fa51524024ff4f7fb755d7193",
+  "two_frame_original_overlay_sha256": "392160401cc44a8b61d8f88dded678a5136893c88c1422c9e4bec551b2055e45",
+  "derived_cached_contact_overlay_sha256": "970bc64395aaf6918ddb4ce1fd8b0e4a5a2e06ece9f3142aa683ff6b24c65e78",
+  "inspection": "Original cached3.6/4.4s two-chain overlay plus all20existing5Hz source contact samples with the same cached model-right points; no new model outputs or video decoding.",
+  "chain": [
+    24,
+    26,
+    28,
+    30,
+    32
+  ],
+  "post_setup_observations": 17,
+  "post_setup_source_window": [
+    3.6,
+    6.8
+  ],
+  "preselection_observations": 3,
+  "preselection_status": "3.0/3.2/3.4s inspected only for source context, not retrospectively selected or scored.",
+  "visual_identity_result": "PASS_PLAUSIBLE_SAME_PROJECTED_FOREGROUND_CHAIN",
+  "visual_basis": "The model-right hip, knee and ankle/heel/toe points plausibly follow the visible near leg through standing, increasing bend, low position and return. No obvious side switch or jump to the opposite limb is visible in the17locked samples.",
+  "minimum_cached_locked_visibility": 0.9424304962158203,
+  "visibility_limit": "Estimated visibility is a model confidence feature, not measured localization accuracy or proof of anatomical identity. Both projected limbs overlap in near-side view; model-right is a landmark naming convention.",
+  "display_transform": "Existing sheet4columns by5rows, tile320x180 atx=col*320,y=40+row*205. Cached normalized points mapped to320x179 with0.5px vertical centering approximation. This derived diagnostic does not replace original model pixels.",
+  "assertion_checks": [
+    "Exactly20PureGym result records, frame indices0\u201319; no reservation rows counted as results.",
+    "Exactly17locked samples at/after3.6s, chain indices identical.",
+    "Overlay coordinates stay within original contact tiles.",
+    "Input ledger hash unchanged after visualization."
+  ],
+  "candidate_coaching_outputs_seen": false,
+  "new_pose_calls": 0,
+  "new_video_decodes": 0,
+  "new_sources": 0,
+  "training_updates": 0,
+  "historical_result": "Original PureGym0/4 remains unchanged; this review does not rescore it.",
+  "scope_limit": "Visual sampled identity plausibility on one exposed recording only. Not anatomical calibration, continuous tracking, automatic leg selection or new-source coaching transfer."
+}

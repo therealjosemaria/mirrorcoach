@@ -1,0 +1,61 @@
+{
+  "task": "visible-leg-lock-v1",
+  "authorized": "User approved PureGym setup-visible leg selection and locking, cached-only, preserve Healthfx, multiple workers.",
+  "change": "Isolated default-preserving locked-leg wrapper around unchanged hip measurement; no original module edits.",
+  "selection": {
+    "source_id": "l83R5PblSMA",
+    "source_name": "PureGym — Leg exercise - How to bodyweight squat",
+    "setup_source_seconds": 3.6,
+    "left_chain": [
+      23,
+      25,
+      27,
+      29,
+      31
+    ],
+    "right_chain": [
+      24,
+      26,
+      28,
+      30,
+      32
+    ],
+    "rule": "At setup use historical left if unchanged measure says observable; else use right if observable; else stop. No desired cue, future samples or endpoint scores enter selection.",
+    "through_movement": "One immutable selected chain from3.6 through6.8s. Earlier3.0/.2/.4 remain preselection, not retrospectively assessed. Never switch on later occlusion; changed context needs a new instance."
+  },
+  "measurement_rules_source": "benchmarks/training-runs/2026-11-04/four-component-measurement-v2/CONTRACT.json:hip_measure_rules",
+  "unchanged_rules": {
+    "minimum_visibility": 0.8,
+    "image_margin_pixels": 2,
+    "minimum_segment_pixels": 10,
+    "minimum_bend": 10
+  },
+  "hip_anchor_source_seconds": 3.6,
+  "endpoint_source_seconds": [
+    4.0,
+    4.2,
+    4.4,
+    4.6
+  ],
+  "facing": "image_right",
+  "expected": "Four usable source-supported affirmations: Good. Your hips are moving back as you lower.",
+  "pass_criteria": [
+    "Select once from setup only and retain identical chain for17subsequent cached samples including setup.",
+    "4/4frozen endpoint results are usable and match independently frozen expectations.",
+    "No feedback outside admitted endpoint check; one unique proposed affirmation for the known squat, no strict speech timing.",
+    "Healthfx default-left measurement/policy results bit-identical; prior other-component code/results unchanged.",
+    "Later synthetic occlusion does not trigger a switch or invented cue; no future peek, input mutation or default regression."
+  ],
+  "protected": "All previous code/results/criteria, especially original PureGym0/4, FITTR17/17, Healthfx stance/feet/hip/torso, prior71image-call ledger and unrelated staging.",
+  "caps": {
+    "new_pose_calls": 0,
+    "training_updates": 0,
+    "new_sources": 0,
+    "new_downloads": 0,
+    "paid_compute": 0,
+    "wall_minutes": 40,
+    "real_recordings_replayed": 2
+  },
+  "stop": "Any wrong leg identity, supported-cue mismatch, protected regression or cap violation stops scored work. No threshold retuning, retry, new testsource or automatic next6test expansion.",
+  "limits": "A cached supplied-context leg-selection/measurement test, not continuous person tracking, automatic exercise/view recognition, new real correction validation or a four-component live coach."
+}

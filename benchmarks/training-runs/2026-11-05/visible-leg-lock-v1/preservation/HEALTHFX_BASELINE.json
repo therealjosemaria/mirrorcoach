@@ -1,0 +1,269 @@
+{
+  "captured_at_utc": "2026-11-04T16:01:47.968874+00:00",
+  "hip_input_paths": [
+    "benchmarks/private/hip-back-guidance-v1/full0.json",
+    "benchmarks/private/hip-back-guidance-v1/full1.json"
+  ],
+  "hip_model_chain": [
+    23,
+    25,
+    27,
+    29,
+    31
+  ],
+  "hip_measure_rules": {
+    "minimum_visibility": 0.8,
+    "image_margin_pixels": 2.0,
+    "minimum_segment_pixels": 10.0,
+    "minimum_hip_delta_pixels": 3.0,
+    "minimum_bend_delta_degrees": 10.0,
+    "upright_minimum_degrees": 150.0
+  },
+  "hip_facing": "image_left",
+  "hip_source_seconds": [
+    64.6,
+    65.666667
+  ],
+  "hip_measurements": [
+    {
+      "observable": true,
+      "hip_y_pixels": 83.85870552062988,
+      "hip_relative_ankle_x_pixels": 10.441383361816406,
+      "knee_internal_degrees": 160.6217686487357,
+      "minimum_visibility": 0.9607888460159302
+    },
+    {
+      "observable": true,
+      "hip_y_pixels": 104.40331649780273,
+      "hip_relative_ankle_x_pixels": 20.223793029785156,
+      "knee_internal_degrees": 101.46254481298263,
+      "minimum_visibility": 0.9375994205474854
+    }
+  ],
+  "hip_feedback": {
+    "outcome": "affirmation",
+    "message": "Good. Your hips are moving back as you lower.",
+    "evidence": {
+      "knee_bend_change_degrees": 59.15922383575307,
+      "hip_back_change_pixels": 9.78240966796875
+    },
+    "assessed_practice": "hip-back movement during admitted squat lowering"
+  },
+  "historical_hip_back_describe": {
+    "phase": "descent",
+    "relationship": "hips_back_with_knee_bending",
+    "action": "affirmative_teaching",
+    "cue": "As you lower, move your hips back.",
+    "instruction_purpose": "guided_reference_practice",
+    "correction_needed": null,
+    "evidence": {
+      "hip_vertical_delta_pixels": 20.54461097717285,
+      "knee_bend_change_degrees": 59.15922383575307,
+      "hip_back_relative_ankle_delta_pixels": 9.78240966796875
+    }
+  },
+  "stance_reference_source_seconds": 55.2,
+  "stance_reference_measurement": {
+    "observable": true,
+    "shoulder_span_pixels": 49.497108459472656,
+    "ankle_span_pixels": 70.62713623046875,
+    "ratio": 1.4268941849057097,
+    "minimum_visibility": 0.8297293186187744
+  },
+  "stance_checks": [
+    {
+      "source_seconds": 49.0,
+      "measurement": {
+        "observable": true,
+        "shoulder_span_pixels": 49.97627258300781,
+        "ankle_span_pixels": 42.62796401977539,
+        "ratio": 0.852964053070839,
+        "minimum_visibility": 0.8718202114105225
+      },
+      "comparison": {
+        "relationship": "narrower",
+        "observation": "The visible feet are closer together relative to the shoulders than in the selected reference.",
+        "action": "widen",
+        "cue": "Move your feet a little farther apart to match this stance.",
+        "relative_ratio": 0.5977766691418702
+      },
+      "feedback": {
+        "outcome": "adjustment",
+        "message": "Move your feet a little farther apart."
+      }
+    },
+    {
+      "source_seconds": 50.0,
+      "measurement": {
+        "observable": true,
+        "shoulder_span_pixels": 48.221168518066406,
+        "ankle_span_pixels": 40.218162536621094,
+        "ratio": 0.8340354199743847,
+        "minimum_visibility": 0.7913496494293213
+      },
+      "comparison": {
+        "relationship": "narrower",
+        "observation": "The visible feet are closer together relative to the shoulders than in the selected reference.",
+        "action": "widen",
+        "cue": "Move your feet a little farther apart to match this stance.",
+        "relative_ratio": 0.58451105120279
+      },
+      "feedback": {
+        "outcome": "adjustment",
+        "message": "Move your feet a little farther apart."
+      }
+    },
+    {
+      "source_seconds": 54.4,
+      "measurement": {
+        "observable": true,
+        "shoulder_span_pixels": 49.144859313964844,
+        "ankle_span_pixels": 68.35113525390625,
+        "ratio": 1.3908094601968637,
+        "minimum_visibility": 0.8685798645019531
+      },
+      "comparison": {
+        "relationship": "matches",
+        "observation": "The measured stance matches the selected reference within the declared tolerance.",
+        "action": "none",
+        "cue": null,
+        "relative_ratio": 0.974711001635184
+      },
+      "feedback": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your feet at that width."
+      }
+    },
+    {
+      "source_seconds": 55.2,
+      "measurement": {
+        "observable": true,
+        "shoulder_span_pixels": 49.497108459472656,
+        "ankle_span_pixels": 70.62713623046875,
+        "ratio": 1.4268941849057097,
+        "minimum_visibility": 0.8297293186187744
+      },
+      "comparison": {
+        "relationship": "matches",
+        "observation": "The measured stance matches the selected reference within the declared tolerance.",
+        "action": "none",
+        "cue": null,
+        "relative_ratio": 1.0
+      },
+      "feedback": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your feet at that width."
+      }
+    }
+  ],
+  "foot_source_seconds": 55.2,
+  "foot_feedback": {
+    "outcome": "affirmation",
+    "message": "Good. Keep your toes slightly turned outward.",
+    "evidence": {
+      "model_left_outward_component": 0.1240333415286935,
+      "model_right_outward_component": 0.3766789189278408,
+      "estimated_up": [
+        -0.001302535950709184,
+        -0.99995070128486,
+        -0.009843698492638166
+      ],
+      "estimated_body_left": [
+        0.9987629552896704,
+        -0.001790171873550444,
+        0.04969259930519854
+      ],
+      "model_left_foot_axis": [
+        0.17320383729209912,
+        0.009469335306623212,
+        -0.9848404756284861
+      ],
+      "model_right_foot_axis": [
+        -0.3301664601902142,
+        0.009721730824155951,
+        -0.9438726590569548
+      ]
+    },
+    "assessed_practice": "outward foot direction in estimated body-relative plane"
+  },
+  "torso_source_seconds": 67.3,
+  "torso_angle_degrees": 30.04530099149876,
+  "torso_criterion": {
+    "id": "healthfx_low_nearside_v1",
+    "exercise": "bodyweight_squat",
+    "view_context": "healthfx_fixed_nearside_image_left",
+    "position_context": "selected_low_squat",
+    "target_degrees": 27.024640429944,
+    "minimum_degrees": 23.55277958610673,
+    "maximum_degrees": 30.63816690985974,
+    "pixel_perturbation_per_midpoint_axis": 1.0,
+    "margin_kind": "Experimental pixel-sensitivity tolerance,not calibrated model error or professional universal posture range.",
+    "basis": "Each midpoint independently perturbed +/-1 delivered inputpixel in x/y;inverse scale restored before all16cornerangles. Selected before policy execution;known current measurement already exposed,not blindvalidation.",
+    "affirmation": "Good. Keep your chest lifted.",
+    "excess_forward_adjustment": "Lift your chest a little.",
+    "less_forward": "Outside this one-direction task;internal stop,no additional coaching outcome."
+  },
+  "torso_feedback": {
+    "outcome": "affirmation",
+    "message": "Good. Keep your chest lifted.",
+    "relationship": "matches_selected_pattern",
+    "adjustment_direction": null,
+    "evidence": {
+      "current_degrees": 30.04530099149876,
+      "target_degrees": 27.024640429944,
+      "minimum_degrees": 23.55277958610673,
+      "maximum_degrees": 30.63816690985974,
+      "criterion_id": "healthfx_low_nearside_v1"
+    },
+    "scope": "Selected-pattern consistency; not general squat correctness"
+  },
+  "historical_spoken_events": [
+    {
+      "id": "real-stance-correction",
+      "component": "stance",
+      "outcome": "adjustment",
+      "message": "Move your feet a little farther apart.",
+      "evidence_time": 49.0,
+      "duration_seconds": 1.909025,
+      "valid_until": 52.0
+    },
+    {
+      "id": "stance-affirmation",
+      "component": "stance",
+      "outcome": "affirmation",
+      "message": "Good. Keep your feet at that width.",
+      "evidence_time": 54.4,
+      "duration_seconds": 1.842721,
+      "valid_until": 63.3
+    },
+    {
+      "id": "feet-affirmation",
+      "component": "feet",
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "evidence_time": 55.2,
+      "duration_seconds": 2.37678,
+      "valid_until": 63.3
+    },
+    {
+      "id": "hips-affirmation",
+      "component": "hips",
+      "outcome": "affirmation",
+      "message": "Good. Your hips are moving back as you lower.",
+      "evidence_time": 65.666667,
+      "duration_seconds": 2.19102,
+      "valid_until": 72.8
+    },
+    {
+      "id": "torso-affirmation",
+      "component": "torso",
+      "outcome": "affirmation",
+      "message": "Good. Keep your chest lifted.",
+      "evidence_time": 67.3,
+      "duration_seconds": 1.691791,
+      "valid_until": 72.8
+    }
+  ],
+  "new_pose_calls": 0,
+  "training_updates": 0
+}

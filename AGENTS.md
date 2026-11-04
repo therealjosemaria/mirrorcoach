@@ -1,5 +1,18 @@
 # Mirror PT: current agent instructions
 
+Latest visible-leg-lock-v1 PASSED the user-authorized cachedPureGym task:setup3.6
+keepsoldleftifusable,otherwiseusable right;right24/26/28/30/32selectedonce and
+lockedthrough17postsetup samples.3earliersamples remainpreselection.4/4frozen
+endpoints give"Good. Your hips are moving back as you lower.";one proposedcue,
+no newaudio. Healthfx retainsleftandexactoriginalmeasurements/all4components/
+fiveoldspeech events.557main tests+4subtests pass(12new),two skips,existingwarning.
+578priorfiles/index+10inputhashes unchanged,zero newposecalls/training/downloads.
+Read 2026-11-05/visible-leg-lock-v1/RESULTS.md,CONTRACT.json,REPLAY.json andworker
+preservation/evaluation audits. OldPureGym0/4/FITTR17/17 stayfrozen;newcachedpass
+doesnotrescoreoldfailedcycle or validate anothernewsource. Contextprovided;
+no productiondefaultchange. Remaining6developmentcontentsstillunopened/unrun.
+No automatic nextcalls/training/expansion;freezeanynextboundedtask separately.
+
 Latest squat-reference-expansion-v1:12reference sources reviewed/72sparseframes,
 8development tests selected from training_pool;onlyearly2opened/tested. GateFAIL:
 FITTRfeet17/17eligible AFmatchesvisibleoutwardboots;PureGymhips0/4usable despite

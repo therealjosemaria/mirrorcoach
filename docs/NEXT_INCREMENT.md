@@ -1,4 +1,18 @@
-# Current: twenty-source expansion stopped at failed early coaching gate
+# Current: setup-selected locked leg passes cached PureGym hip task
+
+[Latest result](../benchmarks/training-runs/2026-11-05/visible-leg-lock-v1/RESULTS.md):
+PureGymrightchain selectedonce from3.6s setup,lockedthrough17postsetup samples;
+4/4frozen loweringchecks yield the source-supported hip-back affirmation. Three
+earlier samples remainunassessed. Healthfx selectsleft,exactoldmeasurements and
+all4componentoutputs/fiveoldspoken events preserved.557main tests+4subtests pass,
+two skips,existingwarning;zero newposecalls/training. Old0/4result stillfrozen.
+
+This completes the authorized cached-only task. The broader20source cycle is not
+retroactively a pass. Any continuation of its6unopened tests needs a separately
+bounded task and unchanged/prospectively frozen criteria;do not automatically
+expand,train or claim a new-source/correction/live-coaching milestone here.
+
+## Previous: twenty-source expansion stopped at failed early coaching gate
 
 [Actual results](../benchmarks/training-runs/2026-11-05/squat-reference-expansion-v1/RESULTS.md):
 12reference sources reviewed;8development tests selected,only2opened. FITTR

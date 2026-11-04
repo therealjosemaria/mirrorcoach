@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "status": "FROZEN_BEFORE_NEW_CANDIDATE_OUTPUTS",
+  "frozen_at_utc": "2026-11-04T16:00:35.728462+00:00",
+  "source_id": "l83R5PblSMA",
+  "display_name": "PureGym \u2014 Leg exercise - How to bodyweight squat \u2014 source3.0\u20136.8s",
+  "source_evidence_sha256": "5ff3ac3e676c8a3a4c68adfe26dc61064f7d532554e8d4c74f71e139c0838090",
+  "cue_library_sha256": "9899f629e81ad32e31be175ff6055e4916fef1c83e2e5a51883ac67eb0551402",
+  "known_facing": "image_right",
+  "cases": [
+    {
+      "anchor_source_seconds": 3.6,
+      "endpoint_source_seconds": 4.0,
+      "expected_outcome": "affirmation",
+      "expected_message": "Good. Your hips are moving back as you lower."
+    },
+    {
+      "anchor_source_seconds": 3.6,
+      "endpoint_source_seconds": 4.2,
+      "expected_outcome": "affirmation",
+      "expected_message": "Good. Your hips are moving back as you lower."
+    },
+    {
+      "anchor_source_seconds": 3.6,
+      "endpoint_source_seconds": 4.4,
+      "expected_outcome": "affirmation",
+      "expected_message": "Good. Your hips are moving back as you lower."
+    },
+    {
+      "anchor_source_seconds": 3.6,
+      "endpoint_source_seconds": 4.6,
+      "expected_outcome": "affirmation",
+      "expected_message": "Good. Your hips are moving back as you lower."
+    }
+  ],
+  "visible_basis": "Previously reviewed continuous near-side sequence shows increasing knee bend with hips moving back toward image-left as the woman faces right. Existing pixel review established the same four endpoints before the earlier candidate run.",
+  "leg_question": "Inspect whether the model-right hip/knee/ankle/heel/toe chain plausibly stays on the same foreground leg through the twenty cached observations. Do not infer anatomical calibration from the model-side name.",
+  "protected": "Original early test0/4 and all old controls remain unchanged historical outcomes. No threshold, hip-cue or source-window retuning.",
+  "minimum_behavior": "All four frozen endpoints should support the unchanged hip-back affirmation if the newly selected visible chain satisfies unchanged measurement gates; unsupported corrections, wrong-leg tracking or stale/cross-context claims are failures.",
+  "limits": "This is one existing exposed source, not a new-source transfer or correction-accuracy benchmark. A supplied locked leg is not automatic leg selection or anatomical truth.",
+  "new_model_calls": 0,
+  "new_decodes": 0,
+  "new_sources": 0,
+  "training_updates": 0,
+  "candidate_outputs_seen": false
+}

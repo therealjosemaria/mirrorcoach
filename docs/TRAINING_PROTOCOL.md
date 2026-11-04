@@ -1,5 +1,14 @@
 # Training and development protocol
 
+Latest visible-leg-lock lesson: fix a measured integration assumption before
+training or weakening evidence gates. At setup retain the historical leg if usable,
+otherwise choose the other usable leg once; lock identity through the movement.
+Do not select using future endpoints or the desired answer, switch on later
+occlusion, or retrospectively assess earlier frames. Preserve exact defaults and
+old failed scores. One cached PureGym4/4pass repairs its specific coverage gap;
+17consistent sampled chains and12newunit/replay tests do not establish general
+tracking or real correction accuracy. Separate one proposed cue from four checks.
+
 Latest20source lesson:grow reference knowledge and independent transfer evidence,
 not just frame volume.12sources expose acceptabletoe/stancevariants and incompatible
 views;do not poolthem into universalbands. FITTR17eligiblefootaffirmationspass,
