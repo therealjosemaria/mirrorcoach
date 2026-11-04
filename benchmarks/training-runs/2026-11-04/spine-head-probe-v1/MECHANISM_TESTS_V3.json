@@ -1,0 +1,33 @@
+{
+  "version": 3,
+  "status": "seven_mechanism_tests_passed_no_neural_forward",
+  "tests": 7,
+  "image_forwards_by_worker": 0,
+  "large_checkpoint_loads_by_worker": 0,
+  "weights_only": true,
+  "mmap": true,
+  "exact_unsafe_global_allowlist_count": 10,
+  "change": "Scoped(metadata_dict,collections.defaultdict)alias normalizesunusedconfigurationmetadata toexactplain dictwithoutcallingdefault_factory. Tensorstateunchanged. Actualfullcheckpointcompatibilitywasroot-tested,notworker-tested.",
+  "checks": [
+    "TinyOmegaConf+actualdefaultdict(int)fixtureloadswithsamebackbone/headtensorvalues.",
+    "Loadeddefaultdictmetadata isexactdictwithsameitems.",
+    "Unknowncustompickleclassrejectedbeforesafeload.",
+    "Scopedglobalsmembershiprestored.",
+    "Directforbiddenfactorytestconfirmsthealiasnevercallsfactory."
+  ],
+  "preserved": [
+    "head_only.initial.py",
+    "MECHANISM_TESTS.initial.json",
+    "head_only.v2.py",
+    "test_head_only.v2.py",
+    "MECHANISM_TESTS_V2.json",
+    "mechanism-tests-v3.initial.xml"
+  ],
+  "intermediate_test_failure": "InitialV3testblockwasinsertedintowrongfunctionandreferencedtmp_pathoutofscope;testplacementfixed,noloaderchange.",
+  "files": {
+    "head_only.py": "23d234c4c6419057d38f086c7ef3341834ab697bc27eaa3956a914e50844a63e",
+    "test_head_only.py": "b840351568cbe5a03fb4c62e04cd6b383328c00e45d3c31fb9df818f07da797f",
+    "SOURCE_LOCK.json": "0daaa83cfc4a5bf5fb6fe2ba1ae7594105ca0763c2290335c42046b333daf424",
+    "mechanism-tests-v3.xml": "7b81826a11cbc3b702d488f0ba84dce78303b950ef19db197d9f70c939540e79"
+  }
+}

@@ -11,9 +11,12 @@ foot direction,hip positioning and back posture. Stance's narrow offline milesto
 is preserved. New hip criterion affirms2real following windows;real adjustments
 remain unmeasured. Foot3D-features affirm FormFirst and a separately authorized
 woman-onlyRunna crop;originalwrong-person stop/third unrun stay preserved.
-Spine estimator is feasibility only. No training. Feet/
+HMR2's spine head now runs on two existing images;it returns local rig rotations,
+not validated back curvature,spine-point coordinates or coaching. No training. Feet/
 hips use sourced practices and current movement;no runtime trainer image required.
 See [current component results](benchmarks/training-runs/2026-11-04/squat-components-v1/RESULTS.md).
+See [actual spine probe](benchmarks/training-runs/2026-11-04/spine-head-probe-v1/RESULTS.md)
+for output meaning,asset terms and remaining validation.
 
 Start with [current agent guidance](AGENTS.md), the [posture milestone result](docs/POSTURE_MILESTONE_V2_RESULT.md),
 [next bounded task](docs/NEXT_INCREMENT.md), [development protocol](docs/TRAINING_PROTOCOL.md)

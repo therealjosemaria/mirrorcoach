@@ -1,0 +1,25 @@
+{
+  "model_download": {
+    "checkpoint_bytes": 2709521501,
+    "sha256": "c9ea09c834161468638c9de7a782c614e300c622709bf52967274c543ec72fcf",
+    "published_author_mirror_sha256_match": true,
+    "zip_crc_verified": true,
+    "canonical_archive": "https://www.cs.utexas.edu/~pavlakos/4dhumans/hmr2_data.tar.gz",
+    "canonical_member": "logs/train/multiruns/hmr2/0/checkpoints/epoch=35-step=1000000.ckpt",
+    "mirror": "https://huggingface.co/spaces/brjathu/HMR2.0/resolve/84ab028353ca7ab4c38a834657d4d7bd3fc81d65/logs/train/multiruns/hmr2/0/checkpoints/epoch%3D35-step%3D1000000.ckpt",
+    "mirror_revision": "84ab028353ca7ab4c38a834657d4d7bd3fc81d65",
+    "preserved_canonical_prefix_bytes": 381980672,
+    "preserved_canonical_completed_ranges": 12,
+    "remaining_ranges_from_mirror": 23,
+    "mirror_seconds": 105.20525566674769,
+    "neutral_smpl_body_asset_downloaded": false
+  },
+  "zero_image_format_findings": [
+    "Originalweights-only loader rejectedsavedOmegaConfclasses",
+    "Scopedknownclasses exposedTorch2.11SETITEM restrictionondefaultdict metadata",
+    "Pure unusedconfigmetadata dictionarynormalization fixescompatibilitywithoutunrestrictedunpickle"
+  ],
+  "image_forwards_before_freeze": 0,
+  "installs_isolated": true,
+  "neutral_body_model_acquired": false
+}

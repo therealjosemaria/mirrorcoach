@@ -1,0 +1,33 @@
+{
+  "id": "HF0",
+  "input": {
+    "box_xyxy": [
+      145.0,
+      5.0,
+      209.0,
+      166.0
+    ],
+    "box_center": [
+      177.0,
+      85.5
+    ],
+    "box_size": 161.0,
+    "original_size_wh": [
+      384,
+      192
+    ],
+    "input_shape": [
+      1,
+      3,
+      256,
+      256
+    ],
+    "tensor_sha256": "7ec6acb61078b45ad69ddde8dab956aeee543af826bb93bc658efffc265793fd",
+    "crop_recipe": "Pinned ViTDetDataset;no augmentation;RGB normalized;256square then backbone center192columns"
+  },
+  "resources": {
+    "elapsed_seconds": 78.230207,
+    "peak_rss_bytes": 2439512064,
+    "system_free_percent": 34
+  }
+}

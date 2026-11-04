@@ -1,0 +1,24 @@
+{
+  "status": "six_mechanism_tests_passed_no_neural_forward",
+  "version": 2,
+  "tests": 6,
+  "image_forwards": 0,
+  "large_checkpoint_loads_by_worker": 0,
+  "weights_only": true,
+  "mmap": true,
+  "scoped_safe_globals": true,
+  "allowlist": "Exact10explicit reviewedclasses only;unknownpickle globals fail beforeload",
+  "config_authority": "ExternalsafeYAML;checkpointOmegaConfignored",
+  "initial_helper_preserved": "head_only.initial.py",
+  "initial_receipt_preserved": "MECHANISM_TESTS.initial.json",
+  "intermediate_test_failure": "FirstV2testincorrectlyexpected stableorderingofsafe_globalslist;setmembershipistherestorationcriterion. Fixedtestonly;originalfailureXMLretained.",
+  "failed_test_report": "mechanism-tests-v2.initial.xml",
+  "files": {
+    "head_only.py": "39d3241b31d798decfcd9165743891ace0ed2ba5fb218209fc428f6d2a1990fe",
+    "test_head_only.py": "17fa4e2cb78b5cc6967cf77bd8e8d3cc1e34bc9f91b7e7c0f07bc16d46b39ca6",
+    "SOURCE_LOCK.json": "0daaa83cfc4a5bf5fb6fe2ba1ae7594105ca0763c2290335c42046b333daf424",
+    "head_only.initial.py": "023fabf9dc4ca6643ce8f234cb25146bfbb04321f8b40d58d4b9c456ba5a5c3d",
+    "MECHANISM_TESTS.initial.json": "d5ed94336ded5423138bb11d18491eb11deb7c92e862c4333e789769f332b9fd",
+    "mechanism-tests-v2.xml": "87380c62b16a392c5f738bd0a4d6c63b11b0996749323a76faba208820d850fb"
+  }
+}

@@ -1,5 +1,16 @@
 # Training and development protocol
 
+Latest spine-head-probe-v1 lesson: inspect the smallest executable pretrained
+path before installing full detection/rendering/body-model stacks. Head-only
+image-conditioned local rig rotations ran on two images without a body asset.
+Record exact output semantics: a finite rotation is not a located vertebra,
+visible-curvature validation or useful coaching. Freeze a changed intermediate
+question separately; never call its smoke pass a pass of the original point test.
+Keep zero-image setup repairs and download/setup effort separate from the later
+inference envelope; retain all image attempts. No unrestricted checkpoint unpickle.
+Separate code,weights and body-asset terms; credit alone does not settle rights.
+Preserve earlier component results and stop at the frozen two-forward cap.
+
 Latest user-authorized crop lesson:foot-runna-crop-v1 retains the intended woman
 and gets specific foot affirmation with unchangedmodel/rule,one detection. Freeze
 the exactsource,croprectangle,pixel/filehashes and transformed actorcoordinates

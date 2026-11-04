@@ -8,7 +8,24 @@ coaching outcomes only:affirmation or sourced-practice adjustment. Current-perso
 assessment for feet/hips requires no trainer target image or paired-demo prerequisite.
 Read [NEXT_INCREMENT.md](NEXT_INCREMENT.md). No tempo,glasses,count or recognition.
 
-## Latest: one frozen Runna woman crop passes foot affirmation
+## Latest: pretrained spine head runs; back coaching remains unmeasured
+
+Read `../benchmarks/training-runs/2026-11-04/spine-head-probe-v1/RESULTS.md`.
+HMR2.0b pinned source/checkpoint installed in isolated ignored storage. Exactly
+two exposed Healthfx image forwards produce proper image-conditioned local
+spine1/2/3 rotation matrices; no training, body model or joint-point coordinates.
+CPU8.97/6.37s,peakRSS2.82GB. Weights and63protectedfiles unchanged. Seven isolated
+helper tests plus494repositorytests+4subtests pass,two skips,existing warning.
+Setup repairs/downloads and authorSHA are recorded. This is a head-only smoke pass,
+not the original proposed point-localization/curvature test or back-coaching pass.
+Rig rotation magnitudes cannot be treated as measured spinal curvature. Both
+images are positive demonstrations,not straight/rounded contrast labels.
+Neutral SMPL body asset/terms not acquired/accepted; body buffers excluded. Full
+coordinate path needs separate authorized asset access and subsequent visual
+validation. No automatic further call/training/download/terms acceptance. Prior
+stance/hip/foot records below stay frozen; their older spine setup status is history.
+
+## Previous: one frozen Runna woman crop passes foot affirmation
 
 Read `../benchmarks/training-runs/2026-11-04/foot-runna-crop-v1/RESULTS.md`.
 User explicitly authorized crop and1detection. Frozen rectangle280,25,450,480

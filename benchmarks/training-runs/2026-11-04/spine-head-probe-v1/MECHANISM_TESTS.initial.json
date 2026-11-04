@@ -1,0 +1,30 @@
+{
+  "status": "mechanism_tests_passed_no_neural_forward",
+  "tests": 5,
+  "failures": 0,
+  "errors": 0,
+  "warning": "Existing unknown asyncio_default_fixture_loop_scope pytest configuration warning",
+  "image_forwards": 0,
+  "model_downloads_by_this_worker": 0,
+  "full_checkpoint_load_by_this_worker": false,
+  "files": {
+    "head_only.py": "023fabf9dc4ca6643ce8f234cb25146bfbb04321f8b40d58d4b9c456ba5a5c3d",
+    "test_head_only.py": "cb86b5a3280b6be76e046c3e86dda696e55e401811b0252d81aace2096c86dff",
+    "SOURCE_LOCK.json": "0daaa83cfc4a5bf5fb6fe2ba1ae7594105ca0763c2290335c42046b333daf424"
+  },
+  "checks": [
+    "Eval-only DropPath returns identical object;training path blocked.",
+    "Known synthetic30degree rotation and spine indices recovered.",
+    "Initialization NPZ exactly reflects checkpoint-shaped buffers;missing buffers fail.",
+    "Pinned source namespaces compile without smplx/hmr2.models imports;synthetic color preprocessing checked.",
+    "TinyViT meta constructor uses one CPUlinspace schedule;strict assign loads all state exactly;zero neural forward."
+  ],
+  "support_adaptations": [
+    "Import-only timm drop_path replaced with eval-exact identity;training use fails.",
+    "timm to_2tuple equivalent for declared config values.",
+    "Torch nn.init.trunc_normal_ onlyinitializes constructor tensors later fully overwritten by strict checkpoint load.",
+    "Constructor-only torchproxy forces tiny dprlinspace toCPU during meta construction,thenrestores actualtorch.",
+    "CfgNode annotation supplied by local attribute-access Config;actual YAML read withsafe_load.",
+    "Optional skimage Gaussian branch raisesifneeded ratherthan approximating;admittedsmallcropmustavoidthatbranch."
+  ]
+}

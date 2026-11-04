@@ -1,5 +1,24 @@
 # Mirror PT: current agent instructions
 
+Latest authorized spine-head-probe-v1 completed two pretrained HMR2 image forwards.
+Read its RESULTS.md, CONTRACT.json, SUMMARY.json and VERIFICATION.json under
+benchmarks/training-runs/2026-11-04/. Head-only rotation smoke PASSED; no body model,
+joint coordinates, visible-curvature judgement or coaching validation. Healthfx
+higher/lowered positives return finite proper local spine1/2/3 matrices. Their
+angle magnitudes are rig-relative, not measured spinal curvature or cue thresholds.
+Two forwards only, no retries/training; weights and 63 protected files unchanged.
+CPU forwards 8.97/6.37s, peak RSS about2.82GB. Seven helper tests and494fullsuite
+tests+4subtests pass,two skips,existing warning. Setup/download/loader repairs
+are recorded separately from the frozen inference budget; no hidden image calls.
+Pinned source MIT notices retained; official checkpoint author SHA verified.
+No separately licensed neutral SMPL asset downloaded/terms accepted/body buffers
+used. Full joint-coordinate path needs authorized separate asset access, then
+visible-shape evaluation; attribution alone is not permission. Do not manufacture
+points, map these two positive rig estimates to straight/rounded or claim back
+coaching works. Stance preserved,hip/foot affirmation evidence stillpartial.
+No automatic extra calls/training/body-asset download follows this completed probe.
+
+Previous cycle (frozen history; spine installation status below is superseded):
 Latest separately authorized foot-runna-crop-v1 PASSED after exactly1detection:
 "Good. Keep your toes slightly turned outward." FrozenRunna16.76s crop
 [280,25,450,480]=>170x455losslessPNG,retainswoman's fullbody/bothshoes,excludes

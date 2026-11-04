@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-11-04T09:02:25.464620+00:00",
+  "setup_started_at_utc": "2026-11-04T08:30:04+00:00",
+  "maximum_seconds": 1800,
+  "question": "Can the pretrained image backbone/head supply actual local intermediate-spine rotation estimates without the separatelylicensed body-model computation?",
+  "mode": "HEAD_ONLY_SMOKE_TEST_NOT_SPINE_POINT_LOCALIZATION_OR_CURVATURE_CLASSIFICATION",
+  "code_revision": "efe18deff163b29dff87ddbd575fa29b716a356c",
+  "checkpoint": {
+    "path": "/Users/josemosciaro/meta_pt/benchmarks/private/spine-head-probe-v1/hmr2.ckpt",
+    "bytes": 2709521501,
+    "sha256": "c9ea09c834161468638c9de7a782c614e300c622709bf52967274c543ec72fcf",
+    "source_receipt": "/Users/josemosciaro/meta_pt/benchmarks/private/spine-head-probe-v1/DOWNLOAD.json"
+  },
+  "config_path": "/Users/josemosciaro/meta_pt/benchmarks/private/spine-head-probe-v1/model_config.yaml",
+  "source_lock": "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-04/spine-head-probe-v1/SOURCE_LOCK.json",
+  "mean_params_path": "/Users/josemosciaro/meta_pt/benchmarks/private/spine-head-probe-v1/checkpoint-mean-params.npz",
+  "cases": [
+    {
+      "id": "HF0",
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/hip-pattern-readiness-v1/healthfx-0.jpg",
+      "sha256": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f",
+      "source_id": "t_QsjDtqHN4",
+      "source_seconds": 64.6,
+      "image_size": [
+        384,
+        192
+      ],
+      "person_box_xyxy": [
+        145,
+        5,
+        209,
+        166
+      ],
+      "expected": "Finite proper image-inferred spine1/2/3 local rotations and separate global orientation;no expected curvature label."
+    },
+    {
+      "id": "HF1",
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/hip-pattern-readiness-v1/healthfx-1.jpg",
+      "sha256": "beef5b787eb5fd04b055c020a8247a59fca16e60e2b5a58f4a7c7df6e26086fd",
+      "source_id": "t_QsjDtqHN4",
+      "source_seconds": 65.666667,
+      "image_size": [
+        384,
+        192
+      ],
+      "person_box_xyxy": [
+        145,
+        5,
+        209,
+        166
+      ],
+      "expected": "Finite proper image-inferred spine1/2/3 local rotations and separate global orientation;no expected curvature label."
+    }
+  ],
+  "maximum_image_forwards": 2,
+  "precision": "float32",
+  "device": "cpu",
+  "batch_size": 1,
+  "cpu_threads": 4,
+  "maximum_rss_bytes": 8589934592,
+  "minimum_free_percent": 20,
+  "optimizer_updates": 0,
+  "extra_detector_calls": 0,
+  "parameter_updates": 0,
+  "inputs": "Two already-exposed positive Healthfxcurrentimages fromsame source;no targetimage runtimeinput or admitted straight/roundedcontrast.",
+  "expected_checks": [
+    "Strict complete503-tensor backbone/head load;zero trainable/meta tensors",
+    "Finite proper local3x3rotations for global SMPLindices3/6/9(bodyindices2/5/8)",
+    "Separate global/root orientation;no invented jointpositions",
+    "Exact model/source/input/code identity and weights unchanged"
+  ],
+  "not_claimed": [
+    "No upper/mid/lowerback3Dpointcoordinates",
+    "No visible-curvature accuracy or straight/rounded diagnosis",
+    "No professional coaching suggestion enabled",
+    "No independent held-out generalization"
+  ],
+  "stop": "Stop on preflight/integrity/resource/nonfinite failure or time cap;no image retry/additionalmodel/image/training. Zero-image setup repairs before thisfreeze are separately recorded.",
+  "licence": "Official MITsource/licence retained;authorspubliccheckpoint mirror hash verified. No separatelylicensed neutralSMPL file downloaded,SMPLinstantiation/skinning/bodybuffers used,or terms accepted. This head-only probe is not a grant for separatebodyassets.",
+  "setup_changes": [
+    "Isolated venv reuses systemTorch2.11.0/NumPy2.3.4",
+    "einops0.8.1,PyYAML6.0.3,opencv-python-headless4.11.0.86,OmegaConf2.3.0,antlr4-python3-runtime4.9.3",
+    "Scoped explicit knownconfigclass allowlist and puremetadata defaultdict\u2192dict normalizer;weights_only staysTrue;unknown classes rejected"
+  ],
+  "baseline": "Previous spine candidate unexecuted;no actual back measurement existed. This new task is a head-only smoke test,not a rescue/pass of the old curvature-discrimination proposal."
+}

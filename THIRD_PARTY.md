@@ -2,6 +2,36 @@
 
 Audit date: 29 October 2026. Root project code has no distribution licence selected yet.
 
+## HMR2 spine-head research probe — 4 November 2026
+
+Goel et al., *Humans in 4D: Reconstructing and Tracking Humans with Transformers*,
+ICCV 2023. [4D-Humans](https://github.com/shubham-goel/4D-Humans), revision
+`efe18deff163b29dff87ddbd575fa29b716a356c`: MIT code; copyright and full licence
+retained with eight pinned source files in ignored local storage. An original
+experimental helper loads the upstream backbone/head definitions. Source URLs
+and hashes are in spine-head-probe-v1/SOURCE_LOCK.json. No upstream code, model
+weights, body assets or source images are redistributed in Git.
+
+The authors' HMR2.0b public checkpoint was downloaded from the canonical release
+and identical pinned coauthor [demo mirror](https://huggingface.co/spaces/brjathu/HMR2.0/tree/84ab028353ca7ab4c38a834657d4d7bd3fc81d65).
+Published author LFS SHA256 verified:
+`c9ea09c834161468638c9de7a782c614e300c622709bf52967274c543ec72fcf`.
+Only learned backbone/head tensors are used for two local research forwards.
+Ten bundled `smpl.*` buffers are excluded from computation. No separately
+licensed neutral SMPL body asset was downloaded, no body model instantiated and
+no account/terms accepted for the user. Code's MIT licence is not a grant for
+separate body-model assets or a claim of commercial clearance for all weights.
+The [SMPL model licence](https://smpl.is.tue.mpg.de/modellicense.html) and
+[official access flow](https://smpl.is.tue.mpg.de/) apply to that separate asset;
+attribution does not replace permission. Full coordinate inference remains
+pending authorized access and technical/visible-shape validation.
+
+Isolated temporary research dependencies retain their installed notices:
+Torch2.11.0(BSD-style),NumPy2.3.4(BSD),einops0.8.1(MIT),PyYAML6.0.3(MIT),
+opencv-python-headless4.11.0.86(package MIT;OpenCVApache-2.0 and bundled notices),
+OmegaConf2.3.0(BSD-3-Clause),antlr4-python3-runtime4.9.3(BSD-3-Clause).
+These are not new core dependencies. See the probe RESULTS.md for exact scope.
+
 | Component | Inspected revision | Licence / terms | Incorporated here |
 | --- | --- | --- | --- |
 | [Exercise Form Correction](https://github.com/shahmir2004/exercise-form-correction) | `b1e56f009f4db193514216914ddb4b69c49c684a` | MIT; copyright 2026 Muhammad Shahmir Ahmed; see retained licence | `backend/pipeline/rep_counter.py` adapted as `mirrorcoach/vendor/rep_counter.py` |

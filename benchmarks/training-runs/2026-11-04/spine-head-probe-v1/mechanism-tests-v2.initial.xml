@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="6" time="1.881" timestamp="2026-11-04T19:59:03.448114+11:00" hostname="MacBook-Pro-75.local"><testcase classname="benchmarks.training-runs.2026-11-04.spine-head-probe-v1.test_head_only" name="test_eval_drop_path_is_exact_and_training_prohibited" time="0.003" /><testcase classname="benchmarks.training-runs.2026-11-04.spine-head-probe-v1.test_head_only" name="test_rotation_angles_and_spine_indices" time="0.025" /><testcase classname="benchmarks.training-runs.2026-11-04.spine-head-probe-v1.test_head_only" name="test_exact_mean_buffer_recovery_and_no_zero_fallback" time="0.005" /><testcase classname="benchmarks.training-runs.2026-11-04.spine-head-probe-v1.test_head_only" name="test_pinned_source_isolation_and_synthetic_preprocess_only" time="0.036" /><testcase classname="benchmarks.training-runs.2026-11-04.spine-head-probe-v1.test_head_only" name="test_meta_constructor_and_strict_assign_without_neural_forward" time="0.031" /><testcase classname="benchmarks.training-runs.2026-11-04.spine-head-probe-v1.test_head_only" name="test_scoped_omegaconf_load_and_reject_unknown_global" time="0.035"><failure message="AssertionError: assert [&lt;class 'torc...ceMesh'&gt;, ...] == [&lt;class 'torc...ceMesh'&gt;, ...]&#10;  &#10;  At index 1 diff: &lt;class 'torch._dynamo.decorators._DimRange'&gt; != &lt;class 'torch.distributed.tensor.DTensor'&gt;&#10;  Use -v to get more diff">tmp_path = PosixPath('/private/var/folders/gv/xz1x4jp13x1bt6gyp4_bry8h0000gn/T/pytest-of-josemosciaro/pytest-143/test_scoped_omegaconf_load_and0')
+
+    def test_scoped_omegaconf_load_and_reject_unknown_global(tmp_path):
+        from omegaconf import OmegaConf
+        original=list(torch.serialization.get_safe_globals())
+        path=tmp_path/'known.ckpt'
+        torch.save(dict(state_dict={'backbone.weight':torch.ones(1),'smpl_head.weight':torch.zeros(1)},
+                        cfg=OmegaConf.create({'name':'tiny','values':[1,2]})),path)
+        parts=h.checkpoint_parts(path)
+        assert torch.equal(parts['backbone']['weight'],torch.ones(1))
+        assert torch.equal(parts['smpl_head']['weight'],torch.zeros(1))
+&gt;       assert torch.serialization.get_safe_globals()==original
+E       AssertionError: assert [&lt;class 'torc...ceMesh'&gt;, ...] == [&lt;class 'torc...ceMesh'&gt;, ...]
+E         
+E         At index 1 diff: &lt;class 'torch._dynamo.decorators._DimRange'&gt; != &lt;class 'torch.distributed.tensor.DTensor'&gt;
+E         Use -v to get more diff
+
+benchmarks/training-runs/2026-11-04/spine-head-probe-v1/test_head_only.py:80: AssertionError</failure></testcase></testsuite></testsuites>

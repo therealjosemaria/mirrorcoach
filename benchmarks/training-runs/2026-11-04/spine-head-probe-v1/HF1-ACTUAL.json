@@ -1,0 +1,125 @@
+{
+  "id": "HF1",
+  "source_seconds": 65.666667,
+  "input": {
+    "box_xyxy": [
+      145.0,
+      5.0,
+      209.0,
+      166.0
+    ],
+    "box_center": [
+      177.0,
+      85.5
+    ],
+    "box_size": 161.0,
+    "original_size_wh": [
+      384,
+      192
+    ],
+    "input_shape": [
+      1,
+      3,
+      256,
+      256
+    ],
+    "tensor_sha256": "5a8338f7001c3dd242aaf29a145a1e45d6cf4b6f86aca8b25bcbf3339520266f",
+    "crop_recipe": "Pinned ViTDetDataset;no augmentation;RGB normalized;256square then backbone center192columns"
+  },
+  "result": {
+    "global_orientation_matrix": [
+      [
+        0.027606794610619545,
+        -0.12158848345279694,
+        -0.9921966195106506
+      ],
+      [
+        0.23448708653450012,
+        -0.9640920162200928,
+        0.12466876953840256
+      ],
+      [
+        -0.971727192401886,
+        -0.2360989898443222,
+        0.00189543969463557
+      ]
+    ],
+    "global_angle_from_identity_degrees": 165.30612875521777,
+    "local_spine_rotations": {
+      "spine1": {
+        "body_pose_index": 2,
+        "smpl_global_joint_index": 3,
+        "local_rotation_matrix": [
+          [
+            0.9939016103744507,
+            -0.09808992594480515,
+            0.05037812143564224
+          ],
+          [
+            0.1070689857006073,
+            0.7491573691368103,
+            -0.6536814570426941
+          ],
+          [
+            0.02637842856347561,
+            0.6550890207290649,
+            0.75509113073349
+          ]
+        ],
+        "local_angle_from_identity_degrees": 41.48968028547252
+      },
+      "spine2": {
+        "body_pose_index": 5,
+        "smpl_global_joint_index": 6,
+        "local_rotation_matrix": [
+          [
+            0.9988539814949036,
+            -0.025561295449733734,
+            0.04046308994293213
+          ],
+          [
+            0.015483408235013485,
+            0.9725534915924072,
+            0.23216375708580017
+          ],
+          [
+            -0.04528692737221718,
+            -0.23127120733261108,
+            0.9718347191810608
+          ]
+        ],
+        "local_angle_from_identity_degrees": 13.682576697329237
+      },
+      "spine3": {
+        "body_pose_index": 8,
+        "smpl_global_joint_index": 9,
+        "local_rotation_matrix": [
+          [
+            0.9986872673034668,
+            -0.008235610090196133,
+            0.050556544214487076
+          ],
+          [
+            0.010073079727590084,
+            0.999293863773346,
+            -0.03619835525751114
+          ],
+          [
+            -0.0502227284014225,
+            0.0366600938141346,
+            0.9980649948120117
+          ]
+        ],
+        "local_angle_from_identity_degrees": 3.603343170486364
+      }
+    },
+    "meaning": "Image-inferred local SMPL rig rotations only;no3Djoint coordinates,vertebral curvature or coaching correctness"
+  },
+  "seconds": 6.369917000178248,
+  "resources_after": {
+    "elapsed_seconds": 93.659919,
+    "peak_rss_bytes": 2815049728,
+    "system_free_percent": 31
+  },
+  "passed_rotation_smoke": true
+}
