@@ -1,5 +1,26 @@
 # Mirror PT — portable training and pipeline handoff
 
+## Current priority: foot direction deferred by user
+
+Do not continue foot calibration or foot-direction investigation. Completed
+foot-view-conditions-v1 is retained as an audit,not a product promotion. Move to
+a separately frozen hip-back-only continuation on the five remaining existing
+recordings,using the verified setup-selected leg lock. No training. Preserve all
+prior results and stop coaching/retention regressions;do not treat foot deferral
+as a pass of its failed XHIT task.
+
+## Latest: metric view conditions tested, real cached geometry remains unverified
+
+Read `../benchmarks/training-runs/2026-11-05/foot-view-conditions-v1/RESULTS.md`,
+SCOPE.md and frozen criteria/audits.6known synthetic pairedscenes recover12angles,
+12guard cases reject.0/39cachedXHIT/FITTRrows document all needed independent
+metric-plane/endpoint/body/error inputs. This is not bad form or a universal
+calibration requirement for qualitative coaching. All old outputs/failedscores,
+39frame descriptor and71/22call ledgers preserved;656priorfiles/index unchanged.
+583combinedtests+4subtests pass,two skips,existingwarning;zero newinference/training.
+No productionrule/capture/remaining-five work is enabled. Nexttask must explicitly
+select calibratedgeometry or narrower validatedqualitative view/task semantics.
+
 ## Latest: cached foot audit finds stable projected geometry, not validated yaw
 
 Read `../benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/RESULTS.md` and

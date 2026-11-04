@@ -1,4 +1,30 @@
-# Current: cached foot investigation completed; projected signal is not foot yaw
+# Current: foot deferred; continue hip-back posture on remaining recordings
+
+User explicitly deferred foot direction. No more foot calibration or direction
+work now. Preserve completed audits without promoting or rescuing their results.
+Next active task: freeze a hip-back-only continuation for the five remaining
+existing recordings,using setup-selected locked legs,source-only eligibility
+and protected regression checks. No training. Stance/torso/earlier successes stay
+protected; unsuitable views are coverage gaps,not bad form. No scope expansion.
+
+## Previous: geometric view conditions tested; choose the next claim explicitly
+
+[Latest results](../benchmarks/training-runs/2026-11-05/foot-view-conditions-v1/RESULTS.md):
+Six known synthetic camera/foot scenes recover12angles;12missing/mismatched
+conditions reject. Real XHIT/FITTRmetadata lacks complete independent metric-plane,
+endpoint-height,body-frame and error evidence:0/39complete metric inputs. This
+is not bad form or proof qualitative coaching is impossible. All old results
+preserved;583combinedtests+4subtests pass,two skips,existingwarning. Zero new
+inference/training or coaching promotion;5sources remain untested.
+
+Next task must choose either one independently calibrated reference packet for
+the metric route, or a narrow qualitative foot-setup/view task with trainer-supported
+accepted variations and independent cue evaluation. Do not impose calibration on
+the whole app or confuse a projected pattern with individual physical yaw. No new
+capture,acquisition,inference,training or remaining-five evaluation follows
+automatically from this audit.
+
+## Previous: cached foot investigation completed; projected signal is not foot yaw
 
 [Audit results](../benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/RESULTS.md):
 39/39cachedXHIT/FITTRframes have a stable projected heel/toe endpoint-spread sign.

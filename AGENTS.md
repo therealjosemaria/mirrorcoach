@@ -1,5 +1,29 @@
 # Mirror PT: current agent instructions
 
+Latest user steering: DEFER foot direction and move on. Do not continue foot
+calibration,view-condition research or foot-rule changes. Preserve completed
+foot evidence and old scores. Resume the remaining five existing recordings as
+a separately frozen HIP-BACK posture task using the tested setup-selected leg
+lock; no training. Foot failures are not retroactively rescued. Protect stance,
+torso,Healthfx,PureGym,FITTR and all prior outputs. Assess only eligible side-view
+lowering; record unsuitable views as coverage gaps,not form faults. Stop genuine
+coaching/retention regressions. No tempo,counts,spinal-rounding or live work.
+
+Latest foot-view-conditions-v1 completed with zero new inference/training.
+One specified metric foot-direction route needs validated plane geometry,
+ground-axis endpoints(or height correction),independent body frame,matched
+camera/transforms and error bounds.0/39cachedXHIT/FITTRrows document all inputs;
+this is a measurement gap,not bad form. Six synthetic paired scenes recover12
+angles within1e-8degrees;12missing/mismatch guards reject. Conditional arithmetic
+is not real-camera reliability. Read2026-11-05/foot-view-conditions-v1/RESULTS.md,
+CONTRACT.json,SCOPE.md,CACHED_VIEW_RESULTS.json and geometry/preservation audits.
+583combinedtests+4subtests pass,two skips,existingwarning;656priorfiles/index,
+sevenroot/fivegeometrylocks and alloldoutputs/71+22ledgers preserved. No coaching
+promotion. These metric requirements are NOT universal prerequisites for
+qualitative PT advice. Nexttask must explicitly choose calibrated geometry or
+an independently evaluated qualitative view/task;no automatic capture,training,
+newinference or reopening the5stopped sources.
+
 Latest cached-foot-audit-v1 completed with zero new inference or training.
 Six matched pixel/landmark samples have plausible shoe-axis alignment. Eight
 frozen vector combinations reproduce the XHIT sign flip: changing the estimated

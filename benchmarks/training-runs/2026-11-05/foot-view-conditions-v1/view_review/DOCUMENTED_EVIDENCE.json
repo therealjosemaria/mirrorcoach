@@ -1,0 +1,146 @@
+{
+  "frozen_at_utc": "2026-11-04T17:02:16.218301+00:00",
+  "status": "FROZEN_BEFORE_ROOT_ADMISSION_GATE_COUNTS",
+  "root_contract_sha256": "74e3cf7dfe55d6bc0dc3923de8a89e009d1734630b82c208991258b76cc0df79",
+  "scope": "Onlyexisting6matchedPNGs,39previouslyadmittedcachedrows,existingpacket/inference/preparationmetadata. No newdecode orsource/network/model/ASR/training.",
+  "condition_assessments": [
+    {
+      "group": "person_and_axis_identity",
+      "status": "partial",
+      "documented": "Original source-specific actor/context reviews identify the intended woman and unloaded squat. Six exact matched cachedimages/overlays show both separate shoes and plausible corresponding29/30heel,31/32toeaxes.",
+      "missing": "No independent anatomical endpoint correspondence/error validation across all39poses; model labels/visibility are estimates.",
+      "evidence_paths": [
+        "benchmarks/training-runs/2026-11-05/squat-six-transfer-v1/evaluation/EXPECTED-xqvCmoLULNY.json",
+        "benchmarks/training-runs/2026-11-05/squat-reference-expansion-v1/references/EARLY_TEST_REVIEW.json",
+        "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/pixels/PIXEL_MANIFEST.json",
+        "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/pixels/EXPECTED_PIXEL_ALIGNMENT.json"
+      ],
+      "scope": "Six visualinterpretability anchors,not39independentlyvalidatedendpoints."
+    },
+    {
+      "group": "matched_camera_geometry",
+      "status": "partial",
+      "documented": "Exactpacket/framePTS/hash,decoded640x358raster,5Hz cadence,containerSAR76433:76800,DAR427:240. Savedpreparation declaresfullframe/max640longside; existinginference reads OpenCVBGR2RGB withoutanadditionalflip.",
+      "missing": "OriginalcameraK/distortion/extrinsics,FOV/lensmapping,originalcapture/editor mirroring provenance and fullyvalidatedsource-to-raster calibrationchain. No rotation tag inthese re-encodedpacketcontainersdoesnotproveoriginalsourceorientation.",
+      "evidence_paths": [
+        "benchmarks/training-runs/2026-11-05/squat-six-transfer-v1/preparation/xqvCmoLULNY-PACKET.json",
+        "benchmarks/training-runs/2026-11-05/squat-reference-expansion-v1/selection/EARLY_TEST_PACKET.json",
+        "benchmarks/training-runs/2026-11-05/squat-six-transfer-v1/preparation/PREP_PLAN.json",
+        "benchmarks/training-runs/2026-11-05/squat-reference-expansion-v1/selection/TEST_PACKET_PREP_PLAN.json",
+        "benchmarks/training-runs/2026-11-05/squat-six-transfer-v1/infer_source.py",
+        "benchmarks/training-runs/2026-11-05/squat-reference-expansion-v1/infer_packet.py",
+        "view_review/CONTAINER_METADATA.json"
+      ]
+    },
+    {
+      "group": "validated_metric_plane",
+      "status": "missing",
+      "documented": "Only image appearance offloor/mats andestimatedlandmarks.",
+      "missing": "No independently validatedEuclidean ground-plane rectification(up tosimilarity),known metricpoints/matdimension ormatchedcamera-plane data inavailableevidence. Arbitraryquad/birdseye warp notprovided orassumed.",
+      "evidence_paths": [
+        "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/pixels/PIXEL_MANIFEST.json",
+        "view_review/CONTAINER_METADATA.json"
+      ],
+      "not_inferred": "A floor-looking background/rectangular mat does not supply known metric dimensions."
+    },
+    {
+      "group": "endpoints_on_plane",
+      "status": "missing",
+      "documented": "Estimatedheel29/30andfootindex31/32pointsareapproximatelyonvisible shoes in6samples.",
+      "missing": "No independentlyverified physicalgroundcontactendpointorvalidated3Dheightmodel. Points on visible shoeshapes do not provecontactwithmodeledplane.",
+      "evidence_paths": [
+        "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/pixels/EXPECTED_PIXEL_ALIGNMENT.json",
+        "benchmarks/private/cached-foot-audit-v1/pixels/MATCHED_PACKET.json"
+      ]
+    },
+    {
+      "group": "independent_body_frame",
+      "status": "missing",
+      "documented": "Qualitativefront-oblique labels andsamemodelshoulder/hip/body landmarks exist.",
+      "missing": "No independently knownmetric-plane bodyforward/body-leftorientation. Modelworld/bodyaxis orfront-looking view is not independent calibratedgroundtruth. Do not derive bodyforward fromthefootaxesbeingjudged.",
+      "evidence_paths": [
+        "benchmarks/training-runs/2026-11-05/squat-six-transfer-v1/evaluation/EXPECTED-xqvCmoLULNY.json",
+        "benchmarks/training-runs/2026-11-05/squat-reference-expansion-v1/references/EARLY_TEST_REVIEW.json",
+        "mirrorcoach/foot_practice.py"
+      ]
+    },
+    {
+      "group": "validated_error_bound",
+      "status": "missing",
+      "documented": "Modelvisibilityscores andprior+/-1deliveredpixel corner sensitivity; exactcachedRGBidentityverified.",
+      "missing": "No validatedfiniteendpointerror/calibration/bodyframeerrorboundadequatefortruefootdirection. Visibility andcornerheuristics are notempirical/calibratedaccuracybounds.",
+      "evidence_paths": [
+        "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/pixels/EXPECTED_PIXEL_ALIGNMENT.json",
+        "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/CONTRACT.json"
+      ]
+    },
+    {
+      "group": "continuity_context",
+      "status": "partial",
+      "documented": "Source-onlyreview supplies source/person/bodyweight-squat/shot-window context;XHIThas2separatefootwindows,FITTRfront-obliquewindowexcludesearliertransitionandendingtitle. Sixauditanchors arevisuallyconsistent withtheirwindow descriptions.",
+      "missing": "No calibratedcamera/contextID continuousacrosscuts;6visualsamples alone do notindependentlycertify all39continuousshot poses orcameraimmobility. Existing39rowcontextis suppliedreviewevidence,notautomaticcalibrationtracking.",
+      "evidence_paths": [
+        "benchmarks/training-runs/2026-11-05/squat-six-transfer-v1/evaluation/EXPECTED-xqvCmoLULNY.json",
+        "benchmarks/training-runs/2026-11-05/squat-reference-expansion-v1/references/EARLY_TEST_REVIEW.json",
+        "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/pixels/PIXEL_MANIFEST.json"
+      ]
+    }
+  ],
+  "source_specific_evidence": [
+    {
+      "source_id": "xqvCmoLULNY",
+      "display_name": "XHIT Daily - Exercise Tutorial: Squat",
+      "visual_samples": [
+        0,
+        6,
+        50
+      ],
+      "reviewed_foot_windows_source_seconds": [
+        [
+          18,
+          19.6
+        ],
+        [
+          26.8,
+          29.2
+        ]
+      ],
+      "view_description": "Front-oblique/full-body appearances in two separately supplied shot windows. Side/close-up shot between them is excluded; no geometry is carried across that change.",
+      "view_evidence_path": "benchmarks/training-runs/2026-11-05/squat-six-transfer-v1/evaluation/EXPECTED-xqvCmoLULNY.json",
+      "soft_conditions": {
+        "two_feet_separate_in_six_anchor_review": "Two separate shoes visible in this source's three audit samples.",
+        "axes_resolution": "White shoe contours and both approximate heel-to-toe axes are visually distinguishable in native640x358sample PNGs. No metric angularresolution orendpointerror was validated.",
+        "facing": "Qualitative frontal/oblique facing from pixels only; not independently calibrated bodyforward."
+      },
+      "scene_geometry": "Black floor mat and scene lines are visible, but audited metadata provides no known metric dimensions/corner coordinates or validated plane mapping. Do not guess mat dimensions."
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "display_name": "FITTR - Bodyweight Squats / Proper Form & Technique",
+      "visual_samples": [
+        25,
+        30,
+        40
+      ],
+      "reviewed_foot_windows_source_seconds": [
+        [
+          48.8,
+          52.4
+        ]
+      ],
+      "view_description": "Supplied front-oblique demonstration after earlier obliquity/view transition; title transition after52.8s excluded.",
+      "view_evidence_path": "benchmarks/training-runs/2026-11-05/squat-reference-expansion-v1/references/EARLY_TEST_REVIEW.json",
+      "soft_conditions": {
+        "two_feet_separate_in_six_anchor_review": "Two separate boots visible in this source's three audit samples.",
+        "axes_resolution": "Both approximate shoeaxes are visible; low frame40has foreshortened model-right axis. Native640x358visibility does not establish trueyaw resolution.",
+        "facing": "Qualitative front-oblique facing only, not independently calibrated bodyforward."
+      },
+      "scene_geometry": "Floor/mat appearance is visible but no known metric mat dimensions, camera/plane calibration or independently marked ground-contact axes are supplied."
+    }
+  ],
+  "evidence_boundary": "Missing meansnotdocumented/validatedintheavailableauditedartifacts,notproofnocalibrationexistselsewhere. Visualfront-oblique/modelworldpoints neverpromoted tohardcalibration.",
+  "container_metadata_path": "view_review/CONTAINER_METADATA.json",
+  "rows_path": "view_review/CACHED_ROWS.json",
+  "root_gate_not_run_by_view_reviewer": true,
+  "other_five_sources_closed": true
+}

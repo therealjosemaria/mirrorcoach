@@ -1,5 +1,21 @@
 # Training and development protocol
 
+Latest user priority change: foot direction is deferred. Archive the completed
+condition audit and stop that investigation; do not let calibration requirements
+delay the other posture components. Freeze the remaining-five continuation as
+hip-back only, preserving all old scores and tested setup-leg locking. Do not
+count deferring a failed component as making it pass.
+
+Latest view-condition lesson: state the intended claim before choosing evidence
+requirements. Calibrated metric foot direction and qualitative source-grounded
+coaching are different routes. Do not silently demand physical calibration for
+every visual cue or call positive image-pattern matches physical yaw. Known
+synthetic recovery tests establish conditional arithmetic, not real-person
+accuracy; documentation flags are not independent calibration verification.
+Missing camera/body/endpoint evidence is a measurement gap, not poor form. Keep
+preservation success separate from coaching improvement and avoid adding gates
+that do not advance the explicitly chosen product claim.
+
 Latest cached-foot lesson: reproduce a failed feature and isolate its arithmetic
 dependence before training or collecting more examples. Freeze one candidate and
 its counterexample before testing. A39/39stable projected descriptor is useful

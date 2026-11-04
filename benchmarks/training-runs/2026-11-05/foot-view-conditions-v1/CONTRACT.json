@@ -1,0 +1,66 @@
+{
+  "task": "foot-view-conditions-v1",
+  "frozen_at_utc": "2026-11-04T17:00:38.138035+00:00",
+  "authorization": "Define/test camera-view conditions for reliable foot-direction feedback using cachedXHIT/FITTR,workers,freeze,preserve,no training.",
+  "scope": "Condition and geometry audit only; no productionfootpolicy/newcue/poseinference. Existing6matchedPNGs+39cachedposeobservations,oldpackets/metadata only.",
+  "required_conditions": [
+    "Known selectedperson/bodyweight-squat,correctfootidentity,visiblematchedheel/toe axes.",
+    "Same continuouscamera/view/context ID,withdeclaredsize,crop,resize,pixelaspect,flip andlens treatment. Cuts/viewchanges invalidate prior geometry.",
+    "Independentlyvalidated Euclidean ground-plane rectification(up tosimilarity) frommatched camera/plane data;arbitraryprojectivebirdseye mapping is insufficient.",
+    "Axis endpoints independentlyestablishedonmodeledgroundplane;otherwisea separatelyvalidated3Dheightmodel is required. ExistingMPheel/footindexmustnotbeassumedgroundcontacts. Firsthelper supportsplaneonly.",
+    "Independentbodyforward/body-leftframe inmetricplane;notcomputedfromthefootaxesbeingjudged orassumedfromfrontview.",
+    "Validatedpoint/calibration/bodyframeuncertainty evidencewithfinitebound adequateforthedirectionclaim;visibilityscores/onepixelcornerheuristicarenotsuchvalidation.",
+    "Evidence/provenanceforaboveinputs,notjusttrustingmetadataflags. No trueyaw/correct-formstatementifmissing."
+  ],
+  "cached_evidence_test": "Audit6cachedmatchingframes and39previouslyadmittedframes/packetmetadata. Eachrequiredconditiongets documented/partial/missing andspecificsource. Runonestrictadmissiongate; do not inventK,H,matdimensions,calibratedbodyaxis,groundcontactorerrorbounds. Missingcalibrationcannotbeoverriddenbypositiveimagefan.",
+  "geometry_test": {
+    "cases": 6,
+    "views": [
+      "frontal",
+      "oblique30degrees"
+    ],
+    "paired_foot_yaw_degrees": [
+      0,
+      15,
+      -15
+    ],
+    "controls": "Knownsyntheticmetricplane,groundcontactaxisendpoints,independentorthonormalbodyframe,matchedcameraandtransformchain. Reuseparallelperspectiveambiguity; rectificationmustrecoverparallelzero,no falseoutward.",
+    "tolerance_degrees": 1e-08,
+    "nominal_controls_uncertainty": "Exactknownsyntheticgeometry;zero physicalinputerror,numericaltolerance only. Explicitnonzeroboundtests mayuse0.002metricpoint error and1degreebodyframeerror,knownsyntheticbounds notrealcalibration.",
+    "recovery": "atan2(projectedmetricaxis dotbodyleft,axis dotbodyforward);oppositesignforrightoutward. No coachingthreshold or normativecorrectnessrange.",
+    "guards": [
+      "missing/unvalidatedmetriccalibration",
+      "unknownendpointplane/height",
+      "unknownbodyframe",
+      "unknownfootidentity",
+      "camera/contextmismatch",
+      "unknownlens/transformmapping",
+      "missingvalidatederrorbound",
+      "degenerateaxis"
+    ],
+    "guard_limit": 12
+  },
+  "pass_criteria": [
+    "Sixsyntheticpairedcasesrecoverknownnominalangleswithin1e-8degreesandno falseoutwardclassificationforparallel.",
+    "Requiredmissing/mismatchedinputsrejectedbeforegeometryclaims.",
+    "Cachedreadinessonlypassesifallneededindependentevidenceactuallydocumented; missinginputsareview/calibrationgaps,notbadform.",
+    "Alloldworkingresultsandfailedscores,39framedescriptor andparallelcounterexample remainexact."
+  ],
+  "interpretation": "Passingknowngeometrycontrols establishes arithmetic/conditionalrecoverability only,notreliablecoachingonrealvideos orvalidatedrealerror. Metadataflags arecallerassertions,notautomaticproof. Ifcachedclipslackconditions,reportunreadywithoutmislabelingtheperson.",
+  "protected": "Alloldcode/criteria/results;Healthfxall4/speech,PureGymlocked4/4/original0/4,FITTR17/17,stancecontinuity,XHIT8/22+14unsupported,prior39/39limiteddescriptor,71/22callledgers,indexandunrelatedwork.",
+  "caps": {
+    "real_sources": 2,
+    "visual_cached_frames": 6,
+    "cached_admission_rows": 39,
+    "synthetic_paired_cases": 6,
+    "synthetic_guard_cases_max": 12,
+    "new_pose_calls": 0,
+    "training_updates": 0,
+    "new_sources": 0,
+    "new_acquisition": 0,
+    "new_dependencies": 0,
+    "paid_compute": 0,
+    "wall_minutes": 45
+  },
+  "stop": "Stopscoredworkifprotection/identity/hash/budgetfails. No posttestthresholdretuning,newsourceframe/newmodelcall,remaining5sourceinspectionorfootpolicyreplacement. This taskdoesnotautomaticallyauthorizecapture/hardware/calibrationchanges."
+}

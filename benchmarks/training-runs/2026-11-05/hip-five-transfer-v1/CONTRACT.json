@@ -1,0 +1,66 @@
+{
+  "task": "hip-five-transfer-v1",
+  "frozen_at_utc": "2026-11-04T17:17:25.036538+00:00",
+  "authorization": "User deferred footdirection and asked to moveon after authorizedremaining-recording plan. Continuehip-back posture only,no training.",
+  "sources": [
+    {
+      "source_id": "B1-PSPaVhFs",
+      "display_name": "We Lift You — How to: Bodyweight Squats (Air squats)",
+      "official_role": "training_pool"
+    },
+    {
+      "source_id": "iiKn5FiVUjI",
+      "display_name": "OPEX Fitness — Air Squat - OPEX Exercise Library",
+      "official_role": "training_pool"
+    },
+    {
+      "source_id": "3gqTBy0KlxM",
+      "display_name": "Wodstar — How to Do an Air Squat by Wodstar",
+      "official_role": "training_pool"
+    },
+    {
+      "source_id": "BADXwVRkyO8",
+      "display_name": "KJ - Support Team — How to do Air Squats (Feat Coach Addie)",
+      "official_role": "training_pool"
+    },
+    {
+      "source_id": "B5qiRNa2BBM",
+      "display_name": "Nick Korderas — c1 ex3 Air Squats",
+      "official_role": "training_pool"
+    }
+  ],
+  "behavior": "hip_back_posture_transfer",
+  "scope": "Unloaded bodyweight squat,projectedhipbackduringknownnear-sidelowering. No feet-direction,camera-calibration,torso,stance,tempo,count,spine orliveintegration expansion.",
+  "policy": "Unchanged hip_practice.assess and locked_hip_leg.LockedHipLeg. At independentlyreviewedsetup retain historicalleftifusable,elseusable right,elseuncovered. Lockonechainthroughcontinuousbout. Known facing supplied;no future/outcome-based selection or laterconfidence switching.",
+  "unchanged_rules": {
+    "minimum_visibility": 0.8,
+    "image_margin_pixels": 2,
+    "minimum_segment_pixels": 10,
+    "minimum_bend": 10
+  },
+  "messages": {
+    "affirmation": "Good. Your hips are moving back as you lower.",
+    "adjustment": "As you lower, move your hips back."
+  },
+  "admission": "Beforemodel review firstclear continuous near-side whole-person unweighted squat section<=15sec,freeze actor,cuts/facing,standing setup andloweringendpoints/sourcePTS/indexes,visibleexpectedinstruction. No cross-cut anchors orpost-outputcrop/window/rulechanges.",
+  "ineligible": "Ifsourcepixelscannotprovideeligiblehipview/standinganchor,writeineligiblecoveragegapBEFOREmodel,0calls,no coachingpass,noreplacement. This isnotmodelregression;fixednextsourcemayopenafterpreservationPASS.",
+  "scoring": "Each admitted loweringwindow is one coaching opportunity. Atleastonesupportedusefulcue perwindow,zerounsupportedeligiblepredictions. Reportframecoverageexplicitly;missingallfeedback ineligible-opportunity isfailure. Oneproposedhipcue perknownexercise,nottimestampstrict oronecueperframe.",
+  "sequence": "Fixedorder. Nextsource opens onlyafterpredecessorPASSorindependentlydocumentedpreinferenceineligiblecoveragegap,pluspreservationPASS. Anyunsupportedcue,failedeligibleopportunity,wrongactor/legidentity,protectedregression orcapviolation stopsremaining. No retries/retuning/training.",
+  "protected": "Alloldworkingcontrols,footresultsincludingfailuresasunchangedhistory;Healthfxall4/fiveoldspoken,PureGymlocked4/4/original0/4,FITTR17/17,stance,old71/22ledgers,source roles,index/unrelatedwork.",
+  "caps": {
+    "sources": 5,
+    "max_packet_frames": 75,
+    "hz": 5,
+    "max_seconds_per_source": 15,
+    "total_new_pose_calls": 375,
+    "inference_retries": 0,
+    "training_updates": 0,
+    "new_acquisition": 0,
+    "new_dependencies": 0,
+    "paid_compute": 0,
+    "private_transfer_bytes": 15000000,
+    "wall_minutes": 90
+  },
+  "efficiency": "ReuseexactcachedMPframes/resultsifprovencompatible;otherwiseonlyfrozenhipsetup/endpoints+declaredsequencechecks consume posecalls,notunscoredintro/cuts.",
+  "limits": "Source/person/view/phasecontext supplied;projectedmovementnotcalibratedjointbiomechanics. Positive-onlysourcesdonotvalidaterealcorrectionaccuracy. Footdeferraldoesnotrescuefailedfootcases;no broadercoachpassfroma component. Scopeupdatesprospective,oldcriteria/resultsunchanged."
+}

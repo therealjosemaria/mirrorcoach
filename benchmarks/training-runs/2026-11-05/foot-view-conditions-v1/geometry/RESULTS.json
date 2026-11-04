@@ -1,0 +1,338 @@
+{
+  "schema": 1,
+  "completed_at_utc": "2026-11-04T17:04:24.423535+00:00",
+  "status": "PASS_CONDITIONAL_GEOMETRY_AND_REJECTION_TESTS_ONLY",
+  "execution_lock_sha256": "e95e31d9e39356e024dcbfb52368b3a67f3d90fc0a3ef5aa0ae9ba8efdf57b6f",
+  "unique_synthetic_paired_cases": 6,
+  "reported_nominal_foot_angles": 12,
+  "nominal_tolerance_degrees": 1e-08,
+  "scenes": [
+    {
+      "camera_degrees": 0,
+      "expected_outward_yaw_degrees": 0,
+      "results": [
+        {
+          "side": "left",
+          "status": "measured",
+          "signed_yaw_degrees": -6.361109362927039e-14,
+          "outward_yaw_degrees": -6.361109362927039e-14,
+          "outward_interval_degrees": [
+            -6.361109362927039e-14,
+            -6.361109362927039e-14
+          ],
+          "direction_bound_degrees": 0.0,
+          "relation": "parallel_or_uncertain",
+          "conditions": "Supplied independently validated geometry/bounds, not automatically verified.",
+          "meaning": "Conditional geometric direction only, not recommended posture or coaching."
+        },
+        {
+          "side": "right",
+          "status": "measured",
+          "signed_yaw_degrees": 1.3994440598439488e-13,
+          "outward_yaw_degrees": -1.3994440598439488e-13,
+          "outward_interval_degrees": [
+            -1.3994440598439488e-13,
+            -1.3994440598439488e-13
+          ],
+          "direction_bound_degrees": 0.0,
+          "relation": "parallel_or_uncertain",
+          "conditions": "Supplied independently validated geometry/bounds, not automatically verified.",
+          "meaning": "Conditional geometric direction only, not recommended posture or coaching."
+        }
+      ]
+    },
+    {
+      "camera_degrees": 0,
+      "expected_outward_yaw_degrees": 15,
+      "results": [
+        {
+          "side": "left",
+          "status": "measured",
+          "signed_yaw_degrees": 15.000000000000043,
+          "outward_yaw_degrees": 15.000000000000043,
+          "outward_interval_degrees": [
+            15.000000000000043,
+            15.000000000000043
+          ],
+          "direction_bound_degrees": 0.0,
+          "relation": "outward",
+          "conditions": "Supplied independently validated geometry/bounds, not automatically verified.",
+          "meaning": "Conditional geometric direction only, not recommended posture or coaching."
+        },
+        {
+          "side": "right",
+          "status": "measured",
+          "signed_yaw_degrees": -14.999999999999977,
+          "outward_yaw_degrees": 14.999999999999977,
+          "outward_interval_degrees": [
+            14.999999999999977,
+            14.999999999999977
+          ],
+          "direction_bound_degrees": 0.0,
+          "relation": "outward",
+          "conditions": "Supplied independently validated geometry/bounds, not automatically verified.",
+          "meaning": "Conditional geometric direction only, not recommended posture or coaching."
+        }
+      ]
+    },
+    {
+      "camera_degrees": 0,
+      "expected_outward_yaw_degrees": -15,
+      "results": [
+        {
+          "side": "left",
+          "status": "measured",
+          "signed_yaw_degrees": -15.000000000000009,
+          "outward_yaw_degrees": -15.000000000000009,
+          "outward_interval_degrees": [
+            -15.000000000000009,
+            -15.000000000000009
+          ],
+          "direction_bound_degrees": 0.0,
+          "relation": "inward",
+          "conditions": "Supplied independently validated geometry/bounds, not automatically verified.",
+          "meaning": "Conditional geometric direction only, not recommended posture or coaching."
+        },
+        {
+          "side": "right",
+          "status": "measured",
+          "signed_yaw_degrees": 15.000000000000012,
+          "outward_yaw_degrees": -15.000000000000012,
+          "outward_interval_degrees": [
+            -15.000000000000012,
+            -15.000000000000012
+          ],
+          "direction_bound_degrees": 0.0,
+          "relation": "inward",
+          "conditions": "Supplied independently validated geometry/bounds, not automatically verified.",
+          "meaning": "Conditional geometric direction only, not recommended posture or coaching."
+        }
+      ]
+    },
+    {
+      "camera_degrees": 30,
+      "expected_outward_yaw_degrees": 0,
+      "results": [
+        {
+          "side": "left",
+          "status": "measured",
+          "signed_yaw_degrees": -1.2086107789561333e-13,
+          "outward_yaw_degrees": -1.2086107789561333e-13,
+          "outward_interval_degrees": [
+            -1.2086107789561333e-13,
+            -1.2086107789561333e-13
+          ],
+          "direction_bound_degrees": 0.0,
+          "relation": "parallel_or_uncertain",
+          "conditions": "Supplied independently validated geometry/bounds, not automatically verified.",
+          "meaning": "Conditional geometric direction only, not recommended posture or coaching."
+        },
+        {
+          "side": "right",
+          "status": "measured",
+          "signed_yaw_degrees": 8.269442171805148e-14,
+          "outward_yaw_degrees": -8.269442171805148e-14,
+          "outward_interval_degrees": [
+            -8.269442171805148e-14,
+            -8.269442171805148e-14
+          ],
+          "direction_bound_degrees": 0.0,
+          "relation": "parallel_or_uncertain",
+          "conditions": "Supplied independently validated geometry/bounds, not automatically verified.",
+          "meaning": "Conditional geometric direction only, not recommended posture or coaching."
+        }
+      ]
+    },
+    {
+      "camera_degrees": 30,
+      "expected_outward_yaw_degrees": 15,
+      "results": [
+        {
+          "side": "left",
+          "status": "measured",
+          "signed_yaw_degrees": 14.99999999999998,
+          "outward_yaw_degrees": 14.99999999999998,
+          "outward_interval_degrees": [
+            14.99999999999998,
+            14.99999999999998
+          ],
+          "direction_bound_degrees": 0.0,
+          "relation": "outward",
+          "conditions": "Supplied independently validated geometry/bounds, not automatically verified.",
+          "meaning": "Conditional geometric direction only, not recommended posture or coaching."
+        },
+        {
+          "side": "right",
+          "status": "measured",
+          "signed_yaw_degrees": -14.999999999999982,
+          "outward_yaw_degrees": 14.999999999999982,
+          "outward_interval_degrees": [
+            14.999999999999982,
+            14.999999999999982
+          ],
+          "direction_bound_degrees": 0.0,
+          "relation": "outward",
+          "conditions": "Supplied independently validated geometry/bounds, not automatically verified.",
+          "meaning": "Conditional geometric direction only, not recommended posture or coaching."
+        }
+      ]
+    },
+    {
+      "camera_degrees": 30,
+      "expected_outward_yaw_degrees": -15,
+      "results": [
+        {
+          "side": "left",
+          "status": "measured",
+          "signed_yaw_degrees": -15.000000000000002,
+          "outward_yaw_degrees": -15.000000000000002,
+          "outward_interval_degrees": [
+            -15.000000000000002,
+            -15.000000000000002
+          ],
+          "direction_bound_degrees": 0.0,
+          "relation": "inward",
+          "conditions": "Supplied independently validated geometry/bounds, not automatically verified.",
+          "meaning": "Conditional geometric direction only, not recommended posture or coaching."
+        },
+        {
+          "side": "right",
+          "status": "measured",
+          "signed_yaw_degrees": 15.000000000000155,
+          "outward_yaw_degrees": -15.000000000000155,
+          "outward_interval_degrees": [
+            -15.000000000000155,
+            -15.000000000000155
+          ],
+          "direction_bound_degrees": 0.0,
+          "relation": "inward",
+          "conditions": "Supplied independently validated geometry/bounds, not automatically verified.",
+          "meaning": "Conditional geometric direction only, not recommended posture or coaching."
+        }
+      ]
+    }
+  ],
+  "guard_cases": [
+    {
+      "case": "missing_matrix",
+      "status": "rejected",
+      "reason": "Invalid metric plane homography"
+    },
+    {
+      "case": "unvalidated_calibration",
+      "status": "rejected",
+      "reason": "Missing independently validated metric_rectification"
+    },
+    {
+      "case": "unknown_plane",
+      "status": "rejected",
+      "reason": "Missing independently validated endpoints_on_plane"
+    },
+    {
+      "case": "unknown_body",
+      "status": "rejected",
+      "reason": "Missing independently validated body_frame"
+    },
+    {
+      "case": "unknown_identity",
+      "status": "rejected",
+      "reason": "Missing independently validated foot_identity"
+    },
+    {
+      "case": "context_mismatch",
+      "status": "rejected",
+      "reason": "Camera or delivered-image mapping mismatch"
+    },
+    {
+      "case": "unknown_lens",
+      "status": "rejected",
+      "reason": "Missing independently validated lens_transform"
+    },
+    {
+      "case": "unknown_uncertainty",
+      "status": "rejected",
+      "reason": "Missing independently validated uncertainty"
+    },
+    {
+      "case": "degenerate_axis",
+      "status": "rejected",
+      "reason": "Degenerate axis or uncertainty too large to bound direction"
+    },
+    {
+      "case": "mapping_mismatch",
+      "status": "rejected",
+      "reason": "Camera or delivered-image mapping mismatch"
+    },
+    {
+      "case": "nonfinite_matrix",
+      "status": "rejected",
+      "reason": "Invalid metric plane homography"
+    },
+    {
+      "case": "excessive_uncertainty",
+      "status": "rejected",
+      "reason": "Degenerate axis or uncertainty too large to bound direction"
+    }
+  ],
+  "guard_count": 12,
+  "nonzero_bound_test": {
+    "reuses_scene": "frontal camera,paired outward15degrees",
+    "assumed_validated_metric_endpoint_error_m": 0.002,
+    "assumed_validated_body_frame_error_degrees": 1.0,
+    "formula": "asin(2e/observed_axis_length)+body_frame_error; only valid for2e<observed_axis_length and independently justified plane-error premise.",
+    "measurements": [
+      {
+        "side": "left",
+        "status": "measured",
+        "signed_yaw_degrees": 15.000000000000043,
+        "outward_yaw_degrees": 15.000000000000043,
+        "outward_interval_degrees": [
+          13.083228409365297,
+          16.916771590634788
+        ],
+        "direction_bound_degrees": 1.9167715906347444,
+        "relation": "outward",
+        "conditions": "Supplied independently validated geometry/bounds, not automatically verified.",
+        "meaning": "Conditional geometric direction only, not recommended posture or coaching."
+      },
+      {
+        "side": "right",
+        "status": "measured",
+        "signed_yaw_degrees": -14.999999999999977,
+        "outward_yaw_degrees": 14.999999999999977,
+        "outward_interval_degrees": [
+          13.083228409365232,
+          16.91677159063472
+        ],
+        "direction_bound_degrees": 1.916771590634745,
+        "relation": "outward",
+        "conditions": "Supplied independently validated geometry/bounds, not automatically verified.",
+        "meaning": "Conditional geometric direction only, not recommended posture or coaching."
+      }
+    ]
+  },
+  "existing_parallel_perspective_counterexample": {
+    "source_file": "benchmarks/training-runs/2026-11-05/cached-foot-audit-v1/geometry/RESULTS.json",
+    "source_sha256": "a58151d76abaf87ce0c02879aef0c4d35c300d272e07baa1415efa54bbed95cf",
+    "scalars": {
+      "parallel_equal_3d_directions": true,
+      "heel_span_pixels": 166.66666666666666,
+      "toe_span_pixels": 181.8181818181818,
+      "gap_pixels": 15.151515151515156,
+      "normalized_projected_gap": 0.09090909090909094
+    },
+    "meaning": "Positive image endpointfan does not imply outwardyaw; conditional metricrectification recoversknownzero inparallelcontrols."
+  },
+  "engineering_tests": {
+    "passed": 19,
+    "warning": "Existing pytest configuration warning."
+  },
+  "interpretation": "This demonstrates arithmetic and rejection under exact synthetic geometry and asserted validated-input metadata. It does not independently validate metadata/provenance, a real camera, endpoint floor contact/height, a real body-forward axis or actual error bounds.",
+  "real_cached_foot_yaw_evaluated": false,
+  "real_calibration_estimated": false,
+  "foot_coaching_policy_changed": false,
+  "new_model_calls": 0,
+  "training_updates": 0,
+  "new_sources": 0,
+  "other_five_recordings_opened": false
+}

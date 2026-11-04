@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "at_utc": "2026-11-04T17:06:13.472901+00:00",
+  "stage": "after-audit",
+  "preflight_semantic_results_exact": true,
+  "protected_prior_files": 58,
+  "frozen_input_checks": {
+    "INPUT_LOCK.json": {
+      "entries_verified": 7,
+      "checks": {
+        "benchmarks/training-runs/2026-11-05/foot-view-conditions-v1/CONTRACT.json": true,
+        "benchmarks/training-runs/2026-11-05/foot-view-conditions-v1/SCOPE.md": true,
+        "benchmarks/training-runs/2026-11-05/foot-view-conditions-v1/check_cached_view.py": true,
+        "benchmarks/training-runs/2026-11-05/foot-view-conditions-v1/view_review/DOCUMENTED_EVIDENCE.json": true,
+        "benchmarks/training-runs/2026-11-05/foot-view-conditions-v1/view_review/CACHED_ROWS.json": true,
+        "benchmarks/training-runs/2026-11-05/foot-view-conditions-v1/view_review/CONTAINER_METADATA.json": true,
+        "benchmarks/training-runs/2026-11-05/foot-view-conditions-v1/preservation/preflight-VERIFICATION.json": true
+      },
+      "lock_sha256": "69dc7f2fd1591933bfb709b189aee7fd252d291b61ba37ad9f0d791de54adf45"
+    },
+    "geometry/EXECUTION_LOCK.json": {
+      "entries_verified": 5,
+      "checks": {
+        "benchmarks/training-runs/2026-11-05/foot-view-conditions-v1/CONTRACT.json": true,
+        "benchmarks/training-runs/2026-11-05/foot-view-conditions-v1/geometry/rectified_yaw.py": true,
+        "benchmarks/training-runs/2026-11-05/foot-view-conditions-v1/geometry/synthetic_controls.py": true,
+        "benchmarks/training-runs/2026-11-05/foot-view-conditions-v1/geometry/test_rectified_yaw.py": true,
+        "benchmarks/training-runs/2026-11-05/foot-view-conditions-v1/geometry/THEORY_AND_API.md": true
+      },
+      "lock_sha256": "e95e31d9e39356e024dcbfb52368b3a67f3d90fc0a3ef5aa0ae9ba8efdf57b6f"
+    }
+  },
+  "contract_scope_and_geometry_code_unchanged": true,
+  "preflight_sha256": "067f358b1f17302520aab6194405b944d220afbf249ab9a6997f09a00fb78e62",
+  "after_audit_sha256": "65561135471dae5b10cb7e34b379009fce3bda8a899a9621f269a0be449f694b",
+  "old_call_ledger_counts": [
+    71,
+    22
+  ],
+  "prior39_descriptor_and_parallel_counterexample_preserved": true,
+  "historical_xhit_failed_score_preserved": true,
+  "new_model_calls": 0,
+  "training_updates": 0,
+  "unopened_five_test_contents_read_by_this_worker": false,
+  "coaching_policy_replaced": false,
+  "interpretation": "PreservationPASS is separate from syntheticgeometry arithmetic and cachedrealclip readiness. No real3Dyaw,correctform,coachingaccuracy or productionpromotion claimed."
+}

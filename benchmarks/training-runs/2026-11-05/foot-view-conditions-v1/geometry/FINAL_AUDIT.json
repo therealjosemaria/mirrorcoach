@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "audited_at_utc": "2026-11-04T17:07:51.357247+00:00",
+  "status": "PASS_HONEST_SCOPE_AND_FROZEN_CONDITIONAL_TEST_AUDIT",
+  "cached_result_sha256": "8947fddf4cd98d45971ece323119e90bcac92d98708b277ba12dc1a20771e665",
+  "scope_sha256": "62c7c54e137656404fb3de2a0d5f19e65e66b840b6bd05246a108a89a8752416",
+  "geometry_result_sha256": "c8b3ac0b7ea91e3b84bfd9cd0cce75c91cd9eab1d4096a7f02e2b5a9fb69fa72",
+  "cached_metric_evidence": {
+    "reviewed_rows": 39,
+    "documented_complete_rows": 0,
+    "xhit_rows": 22,
+    "fittr_rows": 17,
+    "meaning": "No complete independently documented input set for this metric route was found in the reviewed cached assets. This is not a form judgement or proof that every possible qualitative coaching method is impossible."
+  },
+  "conditions_match_contract": true,
+  "front_view_not_assumed_calibrated": true,
+  "unknown_landmark_height_not_assumed_ground_contact": true,
+  "independent_body_axis_and_error_bound_required": true,
+  "metadata_assertions_not_authenticated_calibration": true,
+  "synthetic_result": {
+    "known_paired_scenes": 6,
+    "angles": 12,
+    "recovery_within_1e_minus_8": true,
+    "missing_mismatched_guards_rejected": 12,
+    "meaning": "Conditional geometric arithmetic only. No real camera/foot height/body-axis/error validation or actual coaching quality was established."
+  },
+  "scope_clarification": "Sufficient-input requirements for this specified geometric route are not a universal requirement for all useful PT feedback. A separately validated qualitative view-conditioned method remains possible but untested here.",
+  "protected": {
+    "root_input_hashes_verified": 7,
+    "old_files_hashes_verified": 656,
+    "own_execution_hashes_verified": 5,
+    "old_rules_unchanged": true,
+    "no_new_coaching_policy": true
+  },
+  "new_pose_calls": 0,
+  "training_updates": 0,
+  "new_sources": 0,
+  "new_numeric_experiments_in_audit": 0,
+  "remaining_five_source_contents_opened": false,
+  "root_full_suite": "In progress under root; this audit does not assert its result."
+}

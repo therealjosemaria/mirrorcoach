@@ -1,0 +1,40 @@
+{
+  "condition_statuses": {
+    "person_and_axis_identity": "partial",
+    "matched_camera_geometry": "partial",
+    "validated_metric_plane": "missing",
+    "endpoints_on_plane": "missing",
+    "independent_body_frame": "missing",
+    "validated_error_bound": "missing",
+    "continuity_context": "partial"
+  },
+  "blockers": [
+    "person_and_axis_identity",
+    "matched_camera_geometry",
+    "validated_metric_plane",
+    "endpoints_on_plane",
+    "independent_body_frame",
+    "validated_error_bound",
+    "continuity_context"
+  ],
+  "sources": [
+    {
+      "source_id": "xqvCmoLULNY",
+      "cached_rows": 22,
+      "documented_metric_input_rows": 0
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "cached_rows": 17,
+      "documented_metric_input_rows": 0
+    }
+  ],
+  "cached_rows": 39,
+  "documented_metric_input_rows": 0,
+  "source_form_assessed": false,
+  "new_spoken_response": null,
+  "coaching_promoted": false,
+  "scope": "Documented evidence completeness for one metric route. Documentation is not automatic calibration verification. This gate neither proves nor rules out separately validated qualitative coaching.",
+  "new_pose_calls": 0,
+  "training_updates": 0
+}
