@@ -8,7 +8,29 @@ coaching outcomes only:affirmation or sourced-practice adjustment. Current-perso
 assessment for feet/hips requires no trainer target image or paired-demo prerequisite.
 Read [NEXT_INCREMENT.md](NEXT_INCREMENT.md). No tempo,glasses,count or recognition.
 
-## Latest: pretrained spine head runs; back coaching remains unmeasured
+## Current: clarified torso-inclination preparation completed by three workers
+
+The user's target is overall hip-to-shoulder inclination toward a professionally
+demonstrated squat pattern,not spinal rounding. See torso-inclination-v1/RESULTS.md:
+source evidence,cached measurement and evaluation prepared separately. Six existing
+Healthfx/Washington static2D observations measured with unchanged prior formula;
+four isolated tests and494fullsuite+4subtests pass,two skips,existing warning.
+No new model/image calls,training,downloads,HMR2GPU or SMPL work. Emily qualitative
+upright instruction uses obliqueview,not sagittalanglecalibration;Athletic shows
+forwardlean can coexist with narrated flatback. Source speech/qualifications not
+freshlyverified. No new coachingoutput/accuracy claim. Next prerequisite is one
+selected near-side Healthfx pattern at defineddepth/context with explicit target/
+tolerance/uncertainty before scoring a separate current example. Read evaluation
+proposal;do not treat its unready inputs as frozen executable coaching criteria.
+Preserve variation,view,depth and image-coordinate conventions;do not pool all
+positive poses into one angle rule. Sourced instruction and a selected-pattern
+match must not be overstated as universal good/bad posture or spinal assessment.
+Previous component results remain unchanged. Read completed cycle result before
+any next execution;no newcalls/training follows automatically. Source/geometry
+preparation alone is not better advice. Source shortlist should be aligned before
+parallel workers screen metadata;counts distinguish mediareview from screening.
+
+## Previous: pretrained spine head runs; back coaching remains unmeasured
 
 Read `../benchmarks/training-runs/2026-11-04/spine-head-probe-v1/RESULTS.md`.
 HMR2.0b pinned source/checkpoint installed in isolated ignored storage. Exactly

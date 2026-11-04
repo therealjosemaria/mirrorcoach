@@ -1,0 +1,553 @@
+{
+  "observations": [
+    {
+      "id": "Hfull0",
+      "source_id": "t_QsjDtqHN4",
+      "source_name": "Healthfx \u2014 Body Squat, a physiotherapy perspective \u2014 side-view prisoner squat",
+      "source_pts_seconds": 64.6,
+      "clock": "native source PTS seconds;separate source clocks never compared",
+      "raw_path": "benchmarks/private/hip-back-guidance-v1/full0.json",
+      "raw_sha256": "638e8fcc136e12f25d6e1a163c3281be3ef17f025c320270b606e4c539f1466d",
+      "image_path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-0.jpg",
+      "image_sha256": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f",
+      "image_size": [
+        384,
+        192
+      ],
+      "transform": {
+        "crop_xywh_native": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "scale_xy": [
+          0.5328125,
+          0.5333333333333333
+        ],
+        "pad_left_top": [
+          21,
+          0
+        ],
+        "native_size_wh": [
+          640,
+          360
+        ]
+      },
+      "facing": "image_left",
+      "coordinate_space": "normalized_image_static2d",
+      "pose_configuration": {
+        "static_image_mode": true,
+        "model_complexity": 1,
+        "smooth_landmarks": false,
+        "enable_segmentation": false,
+        "min_detection_confidence": 0.5
+      },
+      "person_identity": "Existing source-fixed single foreground demonstrator,not fresh tracking validation",
+      "official_role": "training_pool",
+      "exposure": "Existing exposed development/diagnostic source",
+      "source_transform_provenance": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/back-dual-view-pilot-v1-delivery/packet.json",
+      "delivered_signed_degrees_from_image_vertical": -8.135507008141003,
+      "native_signed_degrees_from_image_vertical": -8.143352990819123,
+      "native_forward_positive_degrees": 8.143352990819123,
+      "native_absolute_inclination_degrees": 8.143352990819123,
+      "minimum_required_visibility": 0.9929170608520508,
+      "existing_measurement_visibility_gate": 0.6,
+      "native_shoulder_midpoint_xy_pixels": [
+        287.82370111459863,
+        68.06890189647675
+      ],
+      "native_hip_midpoint_xy_pixels": [
+        300.4636595605755,
+        156.40268683433533
+      ],
+      "selected_points_normalized_image": {
+        "11": [
+          0.4613046646118164,
+          0.1846490353345871,
+          -0.1803296059370041,
+          0.9995319843292236
+        ],
+        "12": [
+          0.4467998445034027,
+          0.19351153075695038,
+          0.1190071776509285,
+          0.9929170608520508
+        ],
+        "23": [
+          0.4769228398799896,
+          0.43676409125328064,
+          -0.10438374429941177,
+          0.9998705387115479
+        ],
+        "24": [
+          0.46625837683677673,
+          0.43213972449302673,
+          0.10447869449853897,
+          0.9989860653877258
+        ]
+      },
+      "source_coordinate_space": "normalized_image_static2d",
+      "used_world_coordinates": false,
+      "gravity_or_camera_roll_correction": false
+    },
+    {
+      "id": "Hfull1",
+      "source_id": "t_QsjDtqHN4",
+      "source_name": "Healthfx \u2014 Body Squat, a physiotherapy perspective \u2014 side-view prisoner squat",
+      "source_pts_seconds": 65.666667,
+      "clock": "native source PTS seconds;separate source clocks never compared",
+      "raw_path": "benchmarks/private/hip-back-guidance-v1/full1.json",
+      "raw_sha256": "834ea42172f5e31447e21d20c6b86f2a2507a14344d2b4b53c34d7614d003e08",
+      "image_path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-1.jpg",
+      "image_sha256": "beef5b787eb5fd04b055c020a8247a59fca16e60e2b5a58f4a7c7df6e26086fd",
+      "image_size": [
+        384,
+        192
+      ],
+      "transform": {
+        "crop_xywh_native": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "scale_xy": [
+          0.5328125,
+          0.5333333333333333
+        ],
+        "pad_left_top": [
+          21,
+          0
+        ],
+        "native_size_wh": [
+          640,
+          360
+        ]
+      },
+      "facing": "image_left",
+      "coordinate_space": "normalized_image_static2d",
+      "pose_configuration": {
+        "static_image_mode": true,
+        "model_complexity": 1,
+        "smooth_landmarks": false,
+        "enable_segmentation": false,
+        "min_detection_confidence": 0.5
+      },
+      "person_identity": "Existing source-fixed single foreground demonstrator,not fresh tracking validation",
+      "official_role": "training_pool",
+      "exposure": "Existing exposed development/diagnostic source",
+      "source_transform_provenance": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/back-dual-view-pilot-v1-delivery/packet.json",
+      "delivered_signed_degrees_from_image_vertical": -27.00198830121478,
+      "native_signed_degrees_from_image_vertical": -27.02464042994399,
+      "native_forward_positive_degrees": 27.02464042994399,
+      "native_absolute_inclination_degrees": 27.02464042994399,
+      "minimum_required_visibility": 0.9849668145179749,
+      "existing_measurement_visibility_gate": 0.6,
+      "native_shoulder_midpoint_xy_pixels": [
+        278.40692514548203,
+        120.86862623691559
+      ],
+      "native_hip_midpoint_xy_pixels": [
+        315.4678586361345,
+        193.5275387763977
+      ],
+      "selected_points_normalized_image": {
+        "11": [
+          0.4422048330307007,
+          0.33910831809043884,
+          -0.18132640421390533,
+          0.9992660880088806
+        ],
+        "12": [
+          0.4397675096988678,
+          0.33238404989242554,
+          0.11442908644676208,
+          0.9849668145179749
+        ],
+        "23": [
+          0.4978541433811188,
+          0.5437672734260559,
+          -0.10477956384420395,
+          0.9994142055511475
+        ],
+        "24": [
+          0.48696470260620117,
+          0.5313857197761536,
+          0.10488120466470718,
+          0.998422384262085
+        ]
+      },
+      "source_coordinate_space": "normalized_image_static2d",
+      "used_world_coordinates": false,
+      "gravity_or_camera_roll_correction": false
+    },
+    {
+      "id": "Hfull2",
+      "source_id": "t_QsjDtqHN4",
+      "source_name": "Healthfx \u2014 Body Squat, a physiotherapy perspective \u2014 side-view prisoner squat",
+      "source_pts_seconds": 67.3,
+      "clock": "native source PTS seconds;separate source clocks never compared",
+      "raw_path": "benchmarks/private/hip-back-guidance-v1/full2.json",
+      "raw_sha256": "4263c7f30c15059a4b6fb720a9cc66440ca34937cadc46a6a352fa901fdddaba",
+      "image_path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-2.jpg",
+      "image_sha256": "0873ef581a18c0c796f04041553e7d0045c9c4a9e8d876ae5365df6fb619f39a",
+      "image_size": [
+        384,
+        192
+      ],
+      "transform": {
+        "crop_xywh_native": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "scale_xy": [
+          0.5328125,
+          0.5333333333333333
+        ],
+        "pad_left_top": [
+          21,
+          0
+        ],
+        "native_size_wh": [
+          640,
+          360
+        ]
+      },
+      "facing": "image_left",
+      "coordinate_space": "normalized_image_static2d",
+      "pose_configuration": {
+        "static_image_mode": true,
+        "model_complexity": 1,
+        "smooth_landmarks": false,
+        "enable_segmentation": false,
+        "min_detection_confidence": 0.5
+      },
+      "person_identity": "Existing source-fixed single foreground demonstrator,not fresh tracking validation",
+      "official_role": "training_pool",
+      "exposure": "Existing exposed development/diagnostic source",
+      "source_transform_provenance": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/back-dual-view-pilot-v1-delivery/packet.json",
+      "delivered_signed_degrees_from_image_vertical": -30.02104464483743,
+      "native_signed_degrees_from_image_vertical": -30.04530099149876,
+      "native_forward_positive_degrees": 30.04530099149876,
+      "native_absolute_inclination_degrees": 30.04530099149876,
+      "minimum_required_visibility": 0.9805706143379211,
+      "existing_measurement_visibility_gate": 0.6,
+      "native_shoulder_midpoint_xy_pixels": [
+        283.46449150018327,
+        135.41347861289978
+      ],
+      "native_hip_midpoint_xy_pixels": [
+        321.5762570736345,
+        201.30462527275085
+      ],
+      "selected_points_normalized_image": {
+        "11": [
+          0.4485960304737091,
+          0.37680211663246155,
+          -0.17154152691364288,
+          0.9995031356811523
+        ],
+        "12": [
+          0.4474113881587982,
+          0.37549498677253723,
+          0.09442337602376938,
+          0.9805706143379211
+        ],
+        "23": [
+          0.506710410118103,
+          0.5649170279502869,
+          -0.0967763364315033,
+          0.9997071623802185
+        ],
+        "24": [
+          0.49505963921546936,
+          0.5534420013427734,
+          0.09683553129434586,
+          0.9989374279975891
+        ]
+      },
+      "source_coordinate_space": "normalized_image_static2d",
+      "used_world_coordinates": false,
+      "gravity_or_camera_roll_correction": false
+    },
+    {
+      "id": "Hfull3",
+      "source_id": "t_QsjDtqHN4",
+      "source_name": "Healthfx \u2014 Body Squat, a physiotherapy perspective \u2014 side-view prisoner squat",
+      "source_pts_seconds": 68.366667,
+      "clock": "native source PTS seconds;separate source clocks never compared",
+      "raw_path": "benchmarks/private/hip-back-guidance-v1/full3.json",
+      "raw_sha256": "a4f56fa7d9db8b9e30d3004731c60a23a97d689bfb91b2219118570f3700eccb",
+      "image_path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-3.jpg",
+      "image_sha256": "4622dae894a60e5bea101aac2a178349a45ffe14315a0d81534ad3bd8a113dea",
+      "image_size": [
+        384,
+        192
+      ],
+      "transform": {
+        "crop_xywh_native": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "scale_xy": [
+          0.5328125,
+          0.5333333333333333
+        ],
+        "pad_left_top": [
+          21,
+          0
+        ],
+        "native_size_wh": [
+          640,
+          360
+        ]
+      },
+      "facing": "image_left",
+      "coordinate_space": "normalized_image_static2d",
+      "pose_configuration": {
+        "static_image_mode": true,
+        "model_complexity": 1,
+        "smooth_landmarks": false,
+        "enable_segmentation": false,
+        "min_detection_confidence": 0.5
+      },
+      "person_identity": "Existing source-fixed single foreground demonstrator,not fresh tracking validation",
+      "official_role": "training_pool",
+      "exposure": "Existing exposed development/diagnostic source",
+      "source_transform_provenance": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/back-dual-view-pilot-v1-delivery/packet.json",
+      "delivered_signed_degrees_from_image_vertical": 2.2334987395748187,
+      "native_signed_degrees_from_image_vertical": 2.235679808437565,
+      "native_forward_positive_degrees": -2.235679808437565,
+      "native_absolute_inclination_degrees": 2.235679808437565,
+      "minimum_required_visibility": 0.9911366701126099,
+      "existing_measurement_visibility_gate": 0.6,
+      "native_shoulder_midpoint_xy_pixels": [
+        290.9305444980297,
+        67.9629573225975
+      ],
+      "native_hip_midpoint_xy_pixels": [
+        287.52034743859963,
+        155.31478822231293
+      ],
+      "selected_points_normalized_image": {
+        "11": [
+          0.4610306918621063,
+          0.18729178607463837,
+          -0.1903555989265442,
+          0.9993683695793152
+        ],
+        "12": [
+          0.4556955099105835,
+          0.19028019905090332,
+          0.09806082397699356,
+          0.9911366701126099
+        ],
+        "23": [
+          0.4537588655948639,
+          0.4338982105255127,
+          -0.10107579082250595,
+          0.9998542070388794
+        ],
+        "24": [
+          0.45350381731987,
+          0.42896172404289246,
+          0.10108882188796997,
+          0.9989352822303772
+        ]
+      },
+      "source_coordinate_space": "normalized_image_static2d",
+      "used_world_coordinates": false,
+      "gravity_or_camera_roll_correction": false
+    },
+    {
+      "id": "Wframe0",
+      "source_id": "MdUaeVJGyR0",
+      "source_name": "Washington Park Chiropractic \u2014 How to Perform a Squat / Part 3: The Air Squat \u2014 side view",
+      "source_pts_seconds": 37.245125,
+      "clock": "native source PTS seconds;separate source clocks never compared",
+      "raw_path": "benchmarks/private/hip-back-transfer-v1/frame0.json",
+      "raw_sha256": "ccd039b7c419f77753c9a20e76eb50e01e33f10232e3d4ad27a5dfa7552bcf9b",
+      "image_path": "benchmarks/private/posture-priority-reset-v1/washington-knee-direction-4.jpg",
+      "image_sha256": "abd5d8ff4da57fda54932b774c314a9245604b176ec38ca705fe65222abd6f37",
+      "image_size": [
+        640,
+        360
+      ],
+      "transform": {
+        "crop_xywh_native": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "scale_xy": [
+          1,
+          1
+        ],
+        "pad_left_top": [
+          0,
+          0
+        ],
+        "native_size_wh": [
+          640,
+          360
+        ]
+      },
+      "facing": "image_left",
+      "coordinate_space": "normalized_image_static2d",
+      "pose_configuration": {
+        "static_image_mode": true,
+        "model_complexity": 1,
+        "smooth_landmarks": false,
+        "enable_segmentation": false,
+        "min_detection_confidence": 0.5
+      },
+      "person_identity": "Existing source-fixed single foreground demonstrator,not fresh tracking validation",
+      "official_role": "training_pool",
+      "exposure": "Existing exposed development/diagnostic source",
+      "source_transform_provenance": "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/PLAN.json",
+      "delivered_signed_degrees_from_image_vertical": -2.67468217805491,
+      "native_signed_degrees_from_image_vertical": -2.67468217805491,
+      "native_forward_positive_degrees": 2.67468217805491,
+      "native_absolute_inclination_degrees": 2.67468217805491,
+      "minimum_required_visibility": 0.9984972476959229,
+      "existing_measurement_visibility_gate": 0.6,
+      "native_shoulder_midpoint_xy_pixels": [
+        306.6922187805176,
+        125.01450598239899
+      ],
+      "native_hip_midpoint_xy_pixels": [
+        309.7310256958008,
+        190.06310105323792
+      ],
+      "selected_points_normalized_image": {
+        "11": [
+          0.4731321334838867,
+          0.3501264452934265,
+          -0.22713503241539001,
+          0.9999938011169434
+        ],
+        "12": [
+          0.4852810502052307,
+          0.3443985879421234,
+          0.04020976647734642,
+          0.9997184872627258
+        ],
+        "23": [
+          0.4806968569755554,
+          0.5316158533096313,
+          -0.07994874566793442,
+          0.9995784163475037
+        ],
+        "24": [
+          0.487212598323822,
+          0.5242902636528015,
+          0.07982689142227173,
+          0.9984972476959229
+        ]
+      },
+      "source_coordinate_space": "normalized_image_static2d",
+      "used_world_coordinates": false,
+      "gravity_or_camera_roll_correction": false
+    },
+    {
+      "id": "Wframe1",
+      "source_id": "MdUaeVJGyR0",
+      "source_name": "Washington Park Chiropractic \u2014 How to Perform a Squat / Part 3: The Air Squat \u2014 side view",
+      "source_pts_seconds": 39.665125,
+      "clock": "native source PTS seconds;separate source clocks never compared",
+      "raw_path": "benchmarks/private/hip-back-transfer-v1/frame1.json",
+      "raw_sha256": "80dd7a6da075aa0e9372ca75d7f179b24467b14efba48538b5cb49ea3772dde1",
+      "image_path": "benchmarks/private/posture-priority-reset-v1/washington-knee-direction-5.jpg",
+      "image_sha256": "7f82b1fb67ef2aa92f0bb887ecd6a2d4cb13351fcd8cd0222efb40f64b5b3668",
+      "image_size": [
+        640,
+        360
+      ],
+      "transform": {
+        "crop_xywh_native": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "scale_xy": [
+          1,
+          1
+        ],
+        "pad_left_top": [
+          0,
+          0
+        ],
+        "native_size_wh": [
+          640,
+          360
+        ]
+      },
+      "facing": "image_left",
+      "coordinate_space": "normalized_image_static2d",
+      "pose_configuration": {
+        "static_image_mode": true,
+        "model_complexity": 1,
+        "smooth_landmarks": false,
+        "enable_segmentation": false,
+        "min_detection_confidence": 0.5
+      },
+      "person_identity": "Existing source-fixed single foreground demonstrator,not fresh tracking validation",
+      "official_role": "training_pool",
+      "exposure": "Existing exposed development/diagnostic source",
+      "source_transform_provenance": "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/PLAN.json",
+      "delivered_signed_degrees_from_image_vertical": -19.153433061889384,
+      "native_signed_degrees_from_image_vertical": -19.153433061889384,
+      "native_forward_positive_degrees": 19.153433061889384,
+      "native_absolute_inclination_degrees": 19.153433061889384,
+      "minimum_required_visibility": 0.9853672981262207,
+      "existing_measurement_visibility_gate": 0.6,
+      "native_shoulder_midpoint_xy_pixels": [
+        297.3004913330078,
+        129.15607810020447
+      ],
+      "native_hip_midpoint_xy_pixels": [
+        319.2805290222168,
+        192.4397099018097
+      ],
+      "selected_points_normalized_image": {
+        "11": [
+          0.462214857339859,
+          0.3587016761302948,
+          -0.18985511362552643,
+          0.9994221925735474
+        ],
+        "12": [
+          0.4668491780757904,
+          0.35883209109306335,
+          0.10512715578079224,
+          0.9853672981262207
+        ],
+        "23": [
+          0.5024867057800293,
+          0.5361983180046082,
+          -0.09887132048606873,
+          0.9994511008262634
+        ],
+        "24": [
+          0.4952649474143982,
+          0.5329111814498901,
+          0.09887270629405975,
+          0.9958643913269043
+        ]
+      },
+      "source_coordinate_space": "normalized_image_static2d",
+      "used_world_coordinates": false,
+      "gravity_or_camera_roll_correction": false
+    }
+  ],
+  "new_model_calls": 0,
+  "training_updates": 0,
+  "coaching_decisions": 0
+}

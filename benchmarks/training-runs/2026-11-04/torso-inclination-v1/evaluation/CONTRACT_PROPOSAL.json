@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "status": "NOT_READY_TO_SCORE_single_Healthfx_pattern_calibration_required",
+  "created_at_utc": "2026-11-04T09:33:00.908805+00:00",
+  "scope": "Torso inclination from hip-midpoint to shoulder-midpoint only. No spinal curvature,SMPL/body assets,GPU,training,new source or exercise expansion.",
+  "shared_recording_limit": 4,
+  "recordings": [
+    {
+      "name": "Healthfx — Body Squat, a physiotherapy perspective — side-view prisoner squat",
+      "source_id": "t_QsjDtqHN4",
+      "official_role": "training_pool",
+      "exposure": "Exposed development_validation and later diagnostics;not fresh validation.",
+      "range_seconds": [
+        64.6,
+        68.366667
+      ],
+      "variation": "Unloaded prisoner squat,hands behind head,source-fixed side view.",
+      "label_status": "Positive demonstration at higher/lowered/near-bottom/standing stages;no correction-needed label."
+    },
+    {
+      "name": "Washington Park Chiropractic — How to Perform a Squat / Part3:The Air Squat",
+      "source_id": "MdUaeVJGyR0",
+      "official_role": "training_pool",
+      "exposure": "Prepared source,historical fit elsewhere,recent exposed transfer diagnostics;not fresh validation.",
+      "range_seconds": [
+        37.245125,
+        39.665125
+      ],
+      "variation": "Unloaded air squat,arms forward,source-fixed side view.",
+      "label_status": "Positive source endpoints;not depth/arm-position equivalent to Healthfx;no adjustment label."
+    },
+    {
+      "name": "Emily — green-top bottom-hold squat",
+      "source_id": "AjS8ibRzTiU",
+      "official_role": "training_pool",
+      "exposure": "Historical fit/rejected training and source review;not fresh validation.",
+      "range_seconds": [
+        124.4,
+        128.36
+      ],
+      "variation": "Unloaded low squat hold,green top,facing image-right,side-oblique/three-quarter rear-side view.",
+      "label_status": "Qualitative positive inclination-maintenance demonstration. Not sagittal numeric calibration;no correction-needed label."
+    },
+    {
+      "name": "Athletic — gray top/maroon trousers — side squat cycle",
+      "source_id": "WTaypN04omQ",
+      "official_role": "training_pool",
+      "exposure": "Exposed development_validation and pose diagnostics;not fresh validation.",
+      "range_seconds": [
+        23.1,
+        25.5
+      ],
+      "variation": "Unloaded side-view squat;substantial forward trunk inclination in source demonstration.",
+      "label_status": "Limit/negative-assumption control:flat/straight-back narration does not mean vertical torso. No inclination error label."
+    }
+  ],
+  "question": "For the selected near-side Healthfx low-squat pattern at a comparable depth and fixed view,can cached hip-to-shoulder inclination support source-grounded affirmation or a direction toward that selected pattern?",
+  "measurement_reference": "scripts/audit_squat_motion.py signed hip-to-shoulder line angle relative to image vertical. Restore native geometry before measurement. This is projected image inclination,not spinal curvature or body-relative sagittal angle in an arbitrary view.",
+  "two_messages": {
+    "affirmation": "Good. Keep your chest lifted.",
+    "adjustment": "Lift your chest a little."
+  },
+  "message_semantics": "Proposed concise Healthfx chest-up practice paraphrases. Adjustment means reducing forward inclination toward a selected supported pattern only when independent evidence justifies that direction;not curvature diagnosis,universal correctness or a request to make every torso vertical.",
+  "source_support": {
+    "primary": {
+      "source": "Healthfx — Body Squat, a physiotherapy perspective — side-view prisoner squat",
+      "source_id": "t_QsjDtqHN4",
+      "ASR_range_seconds": [
+        54.52,
+        60.2
+      ],
+      "excerpt": "keeping my chest up",
+      "source_unit": "back-healthfx-side-cycle",
+      "interpretation": "Maintain a chest-lifted demonstrated pattern through this unloaded prisoner squat,allowing its visible natural forward lean. No professional exact-degree target is claimed."
+    },
+    "limits": "Cached ASR/source attribution,not independently heard audio or verified presenter qualifications. Professional practice semantics do not prove every person needs correction.",
+    "qualitative_only": {
+      "source": "Emily — green-top low squat hold",
+      "ASR_range_seconds": [
+        123.98,
+        131.58
+      ],
+      "excerpt": "your torso is maintaining that upright position",
+      "interpretation": "Qualitative maintenance/source-language support only. Side-oblique three-quarter rear-side view is NOT a sagittal calibration or cross-view numerical target. Exact current source page/audio/presenter qualifications were not independently reverified."
+    }
+  },
+  "comparison_contract": {
+    "runtime": "Current image or short current sequence and stored criterion. No second trainer target image or same-person pair required at runtime.",
+    "variation": "Only the explicitly selected unloaded squat variant and arm/support conditions;do not pool prisoner and arms-forward patterns as one exact angle.",
+    "depth": "Expected label comes from source sequence/visual depth review independent of candidate inclination,with standing,higher descent,low squat/hold and ascent separated. Do not demand standing inclination at the bottom.",
+    "view": "A fixed projected-view criterion is narrower than sagittal inclination. Compare only supported view/calibration;camera changes and foreshortening cannot be corrected by a universal angle bound.",
+    "reference_learning": "A stored professionally demonstrated pattern may be prepared offline. One positive angle or two positives do not establish a universal acceptable band. Root must freeze any specific-pattern range and observation uncertainty before current-case scoring.",
+    "speech": "Known preselected squat context supplied. Evidence assessment may be depth-conditioned;delivery may occur anywhere within the known ongoing exercise,including between sets. No hard instantaneous speaking-phase gate."
+  },
+  "independent_expected_labels": [
+    {
+      "id": "HF_LOW_POSITIVE",
+      "source": "Healthfx",
+      "source_seconds": [
+        65.666667,
+        67.3
+      ],
+      "expected": "Source-supported affirmation for the admitted demonstrated low-squat practice.",
+      "basis": "Both are existing source-reviewed positive demonstration positions. Expected qualitative positive status is independent of the tested angle values. They are exposed diagnostic examples,not independent holdouts.",
+      "status": "Numeric comparison and exact depth admission remain unresolved;not scored."
+    },
+    {
+      "id": "REAL_ADJUSTMENT",
+      "source": null,
+      "source_seconds": null,
+      "expected": "Specific direction adjustment toward the selected Healthfx-style practice",
+      "basis": null,
+      "status": "No independently justified real adjustment-direction case established. Different valid depths or other-source lean cannot supply it automatically."
+    },
+    {
+      "id": "NATURAL_FORWARD_LEAN_GUARD",
+      "source": "Healthfx/Athletic/Emily source records",
+      "expected": "Do not label nonvertical torso as an error by default.",
+      "basis": "Existing positive source demonstrations and instruction context.",
+      "status": "Meaning/limit guard only;not added real correction cases."
+    },
+    {
+      "id": "SYNTHETIC_DIRECTION_CONTROL",
+      "source": "Explicit synthetic geometry only",
+      "expected": "Known signed inclination/message direction",
+      "basis": "Declared deterministic coordinate changes,not source execution.",
+      "status": "Mechanism-only;not real correction accuracy."
+    }
+  ],
+  "smallest_meaningful_test": {
+    "single_next_task": "Using existing Healthfx near-side caches only,prepare one selected low-squat inclination criterion with an explicitly justified measurement-uncertainty band. Freeze it before current-case coaching scoring.",
+    "calibration_step": "Review native-coordinate hip/shoulder placement and selected depth/context. Record the selected pattern value and uncertainty justified by visible point-location/geometry limits,not by widening a range until the current test passes. No universal degrees,Gaussian fit or posture-defect label.",
+    "after_freeze": "Run one exposed positive current low-position diagnostic and separately labelled synthetic signed-direction checks. Claim partial baseline only unless a real independently justified adjustment case is also admitted.",
+    "no_extra_search": "No more source search,new model acquisition,SMPL,GPU or training to complete this preparation."
+  },
+  "readiness": {
+    "cached_measurement_probe_ready": true,
+    "cached_inputs": "Healthfx4andWashington2 raw33poses are verified. Primary selected-pattern preparation uses the Healthfx low-position cache only.",
+    "emily_role": "Qualitative maintenance/source-language support only,not numeric calibration. No Emily call proposed.",
+    "coaching_threshold_frozen": false,
+    "real_adjustment_accuracy": "UNMEASURED",
+    "full_two_outcome_coaching_test_ready": false,
+    "root_gate": "Freeze one Healthfx source/depth/view definition and explicit target/uncertainty before any scored coaching test. If geometric uncertainty cannot support a useful direction,stop without inventing a band."
+  },
+  "success": {
+    "measurement": "Native-coordinate restoration documented;intended person and required hip/shoulder points plausible;finite signed projected inclination;no derived correctness from measurement alone.",
+    "partial_baseline": "Expected source-supported affirmation with no invented adjustment or curvature/whole-squat claim;report real and synthetic counts separately.",
+    "full_coaching": "Both independently labelled real outcomes correct with appropriate specific direction and zero unsupported additions;all protected results unchanged.",
+    "not_success": "Finite angles,passing unit tests,synthetic direction accuracy or two positive estimates alone are not complete coaching validation."
+  },
+  "stop": [
+    "Missing/ambiguous intended-person,view/depth or label evidence stops that scored case;do not force a third user-facing response or praise by default.",
+    "Any integrity/resource/behavioral regression stops;no retry,angle-band retuning,extra recording or model swap.",
+    "Do not reinterpret old hip/foot failures or HMR2rig rotations as torso-inclination ground truth."
+  ],
+  "caps": {
+    "current_design": {
+      "minutes": 15,
+      "new_pose_calls": 0,
+      "new_image_model_calls": 0,
+      "training_updates": 0,
+      "new_recordings": 0
+    },
+    "proposed_future": {
+      "minutes": 20,
+      "maximum_recordings": 1,
+      "recording": "Healthfx",
+      "maximum_new_pose_calls": 0,
+      "maximum_retries": 0,
+      "maximum_generative_calls": 0,
+      "training_updates": 0,
+      "new_videos": 0,
+      "new_dependencies": 0
+    },
+    "future_limit": "Single cache-only Healthfx criterion-calibration step. No scored coaching until numeric target/uncertainty are frozen;no extra source/image/model call or automatic escalation."
+  },
+  "protected_files_sha256": {
+    "benchmarks/training-runs/2026-11-04/stance-affirmation-v1/RESULTS.md": "25e92bf17eb8e3ae2a8c61dec18164ec0f093826a3e5c841875e58c2d174f7f9",
+    "benchmarks/training-runs/2026-11-04/hip-practice-baseline-v1/RESULTS.md": "c6c791560843e93fcbc93451ae4c3971cc09cb663b28d7d32e52d34db4ed707f",
+    "benchmarks/training-runs/2026-11-04/foot-practice-baseline-v1/RESULTS.md": "98b2c8bdd811287a994a74f649b627cc75e15d935c8c842bc487d16e717dffb6",
+    "benchmarks/training-runs/2026-11-04/foot-runna-crop-v1/RESULTS.md": "d1f7bb8144fa1331df36dc2e6da27a6a4913344fbd3328d11ef92b9473f183e1",
+    "benchmarks/training-runs/2026-11-04/spine-head-probe-v1/RESULTS.md": "6a47f86dcae3eb580accd148c1c17699307bc6d60a0380b16a29b9c1ae14717b",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/POSE_EVIDENCE.json": "5cfd351358a27d7e9d93c2082bfb4c620b80b4a9544a2cceb9f644a30320d8e5",
+    "benchmarks/private/hip-back-guidance-v1/full0.json": "638e8fcc136e12f25d6e1a163c3281be3ef17f025c320270b606e4c539f1466d",
+    "benchmarks/private/hip-back-guidance-v1/full1.json": "834ea42172f5e31447e21d20c6b86f2a2507a14344d2b4b53c34d7614d003e08",
+    "benchmarks/private/hip-back-guidance-v1/full2.json": "4263c7f30c15059a4b6fb720a9cc66440ca34937cadc46a6a352fa901fdddaba",
+    "benchmarks/private/hip-back-guidance-v1/full3.json": "a4f56fa7d9db8b9e30d3004731c60a23a97d689bfb91b2219118570f3700eccb",
+    "benchmarks/private/hip-back-guidance-v1/torso0.json": "daa3780757283fbc387e0dc6456ae706abe4dd473a92b8b3175d9fd1778ac992",
+    "benchmarks/private/hip-back-guidance-v1/torso1.json": "47dfaa3679e8e29ba83f543dc6b99634c2ebe8cb792ee92a0548553dc04f34bf",
+    "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/POSE_EVIDENCE.json": "ad2c8595aae949a08a6bc258e0840acc3caa0577585104057d14ca2708ebc211",
+    "benchmarks/private/hip-back-transfer-v1/frame0.json": "ccd039b7c419f77753c9a20e76eb50e01e33f10232e3d4ad27a5dfa7552bcf9b",
+    "benchmarks/private/hip-back-transfer-v1/frame1.json": "80dd7a6da075aa0e9372ca75d7f179b24467b14efba48538b5cb49ea3772dde1",
+    "mirrorcoach/stance_reference.py": "de067092ca55e0fb8a2e071f2d5c229768a813f1ced107676e776e660e8e801a",
+    "mirrorcoach/stance_feedback.py": "661762d308c37d58dbfd7db865e904e73103b6a4128c426826439c2c8c93480a",
+    "mirrorcoach/hip_back_guidance.py": "8b33a61a7843a3e82371da83b126d9042961ed62d188c2b358d0366d3464bd04",
+    "scripts/audit_squat_motion.py": "d0773ec35a1a219c4fcbb301154bfc48bf282c5d35948b4f42e082d5c73e516a",
+    "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/back-dual-view-pilot-v1-delivery/packet.json": "52f921e03b8b38a90efd04c1de39e089d83738d6dc5237fd179fca411108b619",
+    "benchmarks/training-runs/2026-11-04/torso-inclination-v1/source/SOURCE_EVIDENCE.json": "c6515bde196c36f63c1bdcdb1b3a06f1f50059a7034bdf23b161c8c8ce345e97"
+  },
+  "prepared_frame_files": [
+    {
+      "unit": "back-only-emily-bottom-hold-trunk",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-only-emily-bottom-hold-trunk/full_body-01.jpg",
+      "sha256": "4a84b9b79166ffac9ee2e5f64913af932e0ffeb3b06bf8e382d33253b7062f0d",
+      "source_pts_seconds": 124.4
+    },
+    {
+      "unit": "back-only-emily-bottom-hold-trunk",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-only-emily-bottom-hold-trunk/full_body-02.jpg",
+      "sha256": "49cc06fcd41dde336b0027fb86e6f7706bb14e91990151e549e8bc999a290044",
+      "source_pts_seconds": 125.52
+    },
+    {
+      "unit": "back-only-emily-bottom-hold-trunk",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-only-emily-bottom-hold-trunk/full_body-03.jpg",
+      "sha256": "c4ee4ef5815e15e044fb0dfe242683b2f67eb2cf85bba49b52a8eaa27fd3f108",
+      "source_pts_seconds": 127.24
+    },
+    {
+      "unit": "back-only-emily-bottom-hold-trunk",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-only-emily-bottom-hold-trunk/full_body-04.jpg",
+      "sha256": "adcaddd3d31994996e70ce378d73bd1d2f23cc1e22d76b1452bdf39be3e55712",
+      "source_pts_seconds": 128.36
+    },
+    {
+      "unit": "back-athletic-side-cycle",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-athletic-side-cycle/full_body-01.jpg",
+      "sha256": "a7e300ea1f963e3eb5f1dd81222495fde68ef1037b9b8c650674d61ff58978f6",
+      "source_pts_seconds": 23.1
+    },
+    {
+      "unit": "back-athletic-side-cycle",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-athletic-side-cycle/full_body-02.jpg",
+      "sha256": "d46832e9b8171aa97ba55c6e3a74bb89a6089c3478f62ec878b4972ab693eaac",
+      "source_pts_seconds": 23.766667
+    },
+    {
+      "unit": "back-athletic-side-cycle",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-athletic-side-cycle/full_body-03.jpg",
+      "sha256": "3aaa0d9fc4e7e67fb34cd4ef2bcc36b9d2f79b54c296e6343e3ea84cfc7b4cd5",
+      "source_pts_seconds": 24.8
+    },
+    {
+      "unit": "back-athletic-side-cycle",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-athletic-side-cycle/full_body-04.jpg",
+      "sha256": "0f1e549ec3517e2d558a50d2770c557359a429af4aff920eb34162f68ab12134",
+      "source_pts_seconds": 25.466667
+    },
+    {
+      "unit": "back-healthfx-side-cycle",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-healthfx-side-cycle/full_body-01.jpg",
+      "sha256": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f",
+      "source_pts_seconds": 64.6
+    },
+    {
+      "unit": "back-healthfx-side-cycle",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-healthfx-side-cycle/full_body-02.jpg",
+      "sha256": "beef5b787eb5fd04b055c020a8247a59fca16e60e2b5a58f4a7c7df6e26086fd",
+      "source_pts_seconds": 65.666667
+    },
+    {
+      "unit": "back-healthfx-side-cycle",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-healthfx-side-cycle/full_body-03.jpg",
+      "sha256": "0873ef581a18c0c796f04041553e7d0045c9c4a9e8d876ae5365df6fb619f39a",
+      "source_pts_seconds": 67.3
+    },
+    {
+      "unit": "back-healthfx-side-cycle",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-healthfx-side-cycle/full_body-04.jpg",
+      "sha256": "4622dae894a60e5bea101aac2a178349a45ffe14315a0d81534ad3bd8a113dea",
+      "source_pts_seconds": 68.366667
+    },
+    {
+      "unit": "washington-knee-direction",
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/posture-priority-reset-v1/washington-knee-direction-4.jpg",
+      "sha256": "abd5d8ff4da57fda54932b774c314a9245604b176ec38ca705fe65222abd6f37",
+      "source_pts_seconds": 37.245125
+    },
+    {
+      "unit": "washington-knee-direction",
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/posture-priority-reset-v1/washington-knee-direction-5.jpg",
+      "sha256": "7f82b1fb67ef2aa92f0bb887ecd6a2d4cb13351fcd8cd0222efb40f64b5b3668",
+      "source_pts_seconds": 39.665125
+    }
+  ],
+  "verification": {
+    "all_local_paths_and_hashes_checked": true,
+    "prepared_frame_count": 14,
+    "protected_path_count": 21,
+    "existing_caches_only": true,
+    "no_expected_labels_from_candidate_output": true
+  },
+  "selected_next_target": {
+    "source": "Healthfx",
+    "stored_pattern_frame_seconds": 65.666667,
+    "candidate_current_frame_seconds": 67.3,
+    "view": "Already-reviewed fixed near-side image-left view;restore native geometry. Do not transfer its numeric range to oblique Emily or another viewpoint.",
+    "variation": "Unloaded prisoner squat,hands behind head,same source-fixed view.",
+    "depth": "Selected low/near-bottom stratum. Root must confirm comparable visible depth before scoring;descent versus ascent is not a delivery-timing restriction.",
+    "runtime": "Only current image/sequence plus stored criterion;no second trainer image or same-person pair prerequisite at runtime.",
+    "numeric_angle_target": null,
+    "numeric_uncertainty_band": null,
+    "readiness": "NOT_READY_TO_SCORE:target and justified uncertainty values must be explicitly frozen before output scoring. Two positive cached angles are not an acceptable universal band."
+  }
+}

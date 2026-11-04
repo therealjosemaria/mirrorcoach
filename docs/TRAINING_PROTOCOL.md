@@ -1,5 +1,16 @@
 # Training and development protocol
 
+Latest scope clarification: torso inclination (hip-to-shoulder line) is distinct
+from spinal curvature. Use the simplest existing measurement that answers the
+selected coaching question;do not require heavy spine-model/GPU/body-asset work
+when existing shoulder/hip evidence suffices. Parallel workers may separate source
+meaning,geometry and independent evaluation,but must share one shortlist and
+caps rather than expand into separate experiments. Preserve pixel/view/depth
+context;several positive angles do not establish a universal normative range.
+Prepare a selected professionally supported pattern where possible,with exact
+task semantics. Do not require a wrong-form catalogue,but do not label every
+out-of-range valid variation a defect. Keep real and synthetic evidence separate.
+
 Latest spine-head-probe-v1 lesson: inspect the smallest executable pretrained
 path before installing full detection/rendering/body-model stacks. Head-only
 image-conditioned local rig rotations ran on two images without a body asset.

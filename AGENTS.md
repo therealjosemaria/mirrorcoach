@@ -1,5 +1,26 @@
 # Mirror PT: current agent instructions
 
+Latest user clarification selects TORSO INCLINATION: hip-midpoint to shoulder-
+midpoint lean toward a professionally demonstrated pattern,not spinal rounding.
+Three workers completed source/cached-geometry/evaluation preparation under
+torso-inclination-v1/:6cached observations,4isolated tests;494fullsuite+4subtests
+pass,two optional skips,existing warning. Zero new inference/training/downloads.
+No coaching test/output or normative angleband established. Emily 'upright' cue
+is side-oblique,not sideviewcalibration;Athletic forwardlean is compatible with
+its narrated flatback. Source speech/qualifications not independentlyreverified.
+Next prerequisite is one selected near-side Healthfx pattern at defineddepth/view,
+with explicitmatchtolerance/uncertainty before scoring a separatecurrentexample.
+Read root RESULTS.md and evaluation proposal;no automatic newcalls/training.
+No HMR2 GPU/SMPL asset work is needed for this scoped task.
+Use existing scripts/audit_squat_motion.py features() where suitable;account for
+pixel aspect ratio,crop/resize,camera roll/view and comparable squat depth/variation.
+Do not turn 'upright' into vertical or a universal angle,or differing good examples
+into defects. A selected-pattern match is narrower than universal good/bad form.
+Two English coaching outcomes remain affirmation or sourced directional adjustment;
+internal unsupported evidence must not be silently praised. Preserve all earlier
+stance/hip/foot/spine results. This clarification supersedes the full-spine asset
+next-action discussion below for the present inclination task.
+
 Latest authorized spine-head-probe-v1 completed two pretrained HMR2 image forwards.
 Read its RESULTS.md, CONTRACT.json, SUMMARY.json and VERIFICATION.json under
 benchmarks/training-runs/2026-11-04/. Head-only rotation smoke PASSED; no body model,

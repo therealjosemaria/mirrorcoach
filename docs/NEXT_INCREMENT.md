@@ -1,21 +1,23 @@
-# Current squat components: spine head executes; back coaching still open
+# Current task: one selected squat torso-inclination pattern
 
 Preselected bodyweight squat only: stance width, foot direction, hip positioning
 and back posture. Two English outcomes: specific affirmation or sourced-practice
 adjustment. No tempo, glasses, counts or exercise recognition. Feet/hips assess
 current practice without a runtime trainer target image.
 
-[Latest actual spine result](../benchmarks/training-runs/2026-11-04/spine-head-probe-v1/RESULTS.md):
-the pretrained HMR2.0b backbone/head now executes locally on the two existing
-Healthfx higher/lowered images. Exactly two forwards, no retries or training.
-All three predicted local spine rotations are finite/proper; weights unchanged.
-CPU forwards 8.97/6.37s, peak RSS 2.82GB. Seven helper tests and 494 repository
-tests plus four subtests pass; two optional skips and the existing warning.
+Latest user clarification chooses hip-to-shoulder torso inclination toward a
+professionally demonstrated pattern,not spinal rounding. Three workers completed
+[source/measurement/evaluation preparation](../benchmarks/training-runs/2026-11-04/torso-inclination-v1/RESULTS.md).
+Six cached Healthfx/Washington observations measured using the existing formula;
+four isolated tests and494repositorytests+4subtests pass,two optional skips and
+existing warning. Zero new inference/training/downloads. Images/weights stay private.
+An isolated adapter audits source transforms and pixelaspect;the core is unchanged.
 
-This closes a runtime feasibility question. It does **not** establish visible
-back curvature, intermediate-point localization, straight/rounded accuracy or
-professional back coaching. Rig rotation magnitudes are not physical lumbar
-angles; both inputs are positive demonstrations, not shape contrast labels.
+Emily's cached upright-torso cue supports qualitative maintenance,but her oblique
+view cannot define a side-view sagittal-angle range. Athletic demonstrates that
+forward torso lean and narrated straight/flat back can coexist. Source speech and
+presenter qualifications were not independently reverified in this preparation.
+No new back-coaching output or angle-band accuracy was established.
 
 Current status:
 
@@ -24,16 +26,21 @@ Current status:
   Real not-following accuracy remains unmeasured.
 - **Feet:** Form First and woman-only Runna crop affirmed. Original wrong-person
   stop and Navy unrun remain frozen. Real adjustment accuracy remains unmeasured.
-- **Back:** successful head-only measurement mechanism; useful coaching unmeasured.
-  No body model, anatomical spine coordinates or curvature validation.
+- **Back:** projected torso-inclination measurement now tested on existing caches;
+  selected-pattern coaching remains untested. Earlier spine-head smoke preserved;
+  no spinal-curvature or anatomical-point accuracy established.
 
-Remaining back measurement decision: full rig-joint coordinates require the
-separately licensed neutral SMPL asset through its official access flow. No terms
-were accepted or that asset downloaded. Credit alone does not grant access/use.
-After authorized access, a bounded visible-shape test would still be needed;
-body-model points are inferred internal joints, not observed vertebrae. A separate
-rotation-specific evaluation is an alternative but has not been defined or run.
-Do not invent spine points by interpolation or threshold these two positive
-estimates into back advice. No automatic additional calls, training, body-asset
-download or old rejected-branch restart follows. Preserve completed/partial
-components while resolving this one measurement gap.
+Next prerequisite:freeze one already-reviewed near-side Healthfx pattern at a
+specified squat depth/context,including a match tolerance and its uncertainty or
+heuristic status,before scoring a separate current observation. Existing measured
+examples remain calibration/development evidence,not fresh validation. A trainer
+need not state degrees for visible approved execution to define a selected target.
+Do not pool standing/bottom/views into one universal angle,or turn another valid
+variation into an alleged defect. Future claims must stay selected-pattern-relative.
+Reference preparation is offline;no second trainer image is needed at runtime.
+
+The evaluation proposal remains unready until its remaining inputs/criterion are
+fixed. This preparation authorizes no new image call,training,retuning or model/
+body-asset download. HMR2GPU/SMPL work is unnecessary for the current inclination
+task;its earlier result remains separate. Preserve the other components and old
+rejected branches. No manual user timestamping or wrong-form catalogue required.

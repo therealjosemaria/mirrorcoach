@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-04T09:32:26.953227+00:00",
+  "scope": "Torso inclination = hip-to-shoulder line ONLY;not spinal curvature,neutralspine or tempo.",
+  "shared_admitted_media_cache_shortlist": [
+    "EmilyAjS8ibRzTiU",
+    "AthleticWTaypN04omQ",
+    "Healthfxt_QsjDtqHN4",
+    "WashingtonMdUaeVJGyR0"
+  ],
+  "worker_media_sections_inspected": 2,
+  "media_source_limit": 4,
+  "source_packet_path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/back-dual-view-pilot-v1-delivery/packet.json",
+  "source_packet_sha256": "52f921e03b8b38a90efd04c1de39e089d83738d6dc5237fd179fca411108b619",
+  "sources": [
+    {
+      "unit_id": "back-only-emily-bottom-hold-trunk",
+      "source_id": "AjS8ibRzTiU",
+      "source_video_url": "https://www.youtube.com/watch?v=AjS8ibRzTiU",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "official_role": "training_pool",
+      "historical_pilot_role": "fit",
+      "prior_exposure": {
+        "appeared_in_checked_preparation_packet": true,
+        "teacher_selection_exposed": true,
+        "student_weight_or_evaluation_exposure": "unknown_pending_step152_ancestry_audit",
+        "unseen_claim": false
+      },
+      "visual_section_source_seconds": [
+        124.4,
+        128.4
+      ],
+      "intended_person": "single woman in green top",
+      "variation_context": "bottom_hold",
+      "view": "Side-oblique/three-quarter rear-side,facing image-right;not verified pure sagittal or calibrated floor/vertical geometry.",
+      "short_source_quotes": [
+        {
+          "text": "your torso is maintaining that upright position",
+          "copied_asr_segment_start": 123.98,
+          "copied_asr_segment_end": 131.58,
+          "asr_word_span": [
+            125.56,
+            128.84
+          ]
+        }
+      ],
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts/AjS8ibRzTiU/raw-asr.json",
+      "raw_asr_sha256": "40783ed638a70ab022bcf16baf320fd7be365029782550b1fa3d26bd75d42ced",
+      "asr_status": "Quoted from source-bound packet metadata,not independently heard or live Pi-rehashed in this task. Preserve longer raw text at its recorded path/hash.",
+      "professional_source_status": "Corpus attribution only;individual presenter qualifications and official video page were not independently verified in this task. Exact-IDwebsearch returned no result;no new source was substituted.",
+      "frames": [
+        {
+          "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-only-emily-bottom-hold-trunk/full_body-01.jpg",
+          "sha256": "4a84b9b79166ffac9ee2e5f64913af932e0ffeb3b06bf8e382d33253b7062f0d",
+          "source_pts_seconds": 124.4,
+          "image_size": [
+            384,
+            192
+          ],
+          "visually_inspected_in_this_task": true,
+          "source_native_frame_sha256": "e199937155580ff82ff401ad65cf8d536ed6e2957f80ce3a4da2e53909794dfb",
+          "existing_transform": {
+            "crop_xywh_native": [
+              0,
+              0,
+              640,
+              360
+            ],
+            "output_wh": [
+              384,
+              192
+            ],
+            "resized_wh": [
+              341,
+              192
+            ],
+            "pad_left_top": [
+              21,
+              0
+            ],
+            "scale_xy": [
+              0.5328125,
+              0.5333333333333333
+            ],
+            "aspect_preserving_rounding_max_pixels": 1,
+            "resampler": "Pillow_LANCZOS",
+            "letterbox_rgb": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-only-emily-bottom-hold-trunk/full_body-02.jpg",
+          "sha256": "49cc06fcd41dde336b0027fb86e6f7706bb14e91990151e549e8bc999a290044",
+          "source_pts_seconds": 125.52,
+          "image_size": [
+            384,
+            192
+          ],
+          "visually_inspected_in_this_task": false,
+          "source_native_frame_sha256": "41e61da4945bd6143fdd2374cdddc48245415994f810bf57b13ecc319da90552",
+          "existing_transform": {
+            "crop_xywh_native": [
+              0,
+              0,
+              640,
+              360
+            ],
+            "output_wh": [
+              384,
+              192
+            ],
+            "resized_wh": [
+              341,
+              192
+            ],
+            "pad_left_top": [
+              21,
+              0
+            ],
+            "scale_xy": [
+              0.5328125,
+              0.5333333333333333
+            ],
+            "aspect_preserving_rounding_max_pixels": 1,
+            "resampler": "Pillow_LANCZOS",
+            "letterbox_rgb": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-only-emily-bottom-hold-trunk/full_body-03.jpg",
+          "sha256": "c4ee4ef5815e15e044fb0dfe242683b2f67eb2cf85bba49b52a8eaa27fd3f108",
+          "source_pts_seconds": 127.24,
+          "image_size": [
+            384,
+            192
+          ],
+          "visually_inspected_in_this_task": false,
+          "source_native_frame_sha256": "e0b2958217d457634a8f945b305fdb87c5921234d220e929a46e1a06b44c533d",
+          "existing_transform": {
+            "crop_xywh_native": [
+              0,
+              0,
+              640,
+              360
+            ],
+            "output_wh": [
+              384,
+              192
+            ],
+            "resized_wh": [
+              341,
+              192
+            ],
+            "pad_left_top": [
+              21,
+              0
+            ],
+            "scale_xy": [
+              0.5328125,
+              0.5333333333333333
+            ],
+            "aspect_preserving_rounding_max_pixels": 1,
+            "resampler": "Pillow_LANCZOS",
+            "letterbox_rgb": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-only-emily-bottom-hold-trunk/full_body-04.jpg",
+          "sha256": "adcaddd3d31994996e70ce378d73bd1d2f23cc1e22d76b1452bdf39be3e55712",
+          "source_pts_seconds": 128.36,
+          "image_size": [
+            384,
+            192
+          ],
+          "visually_inspected_in_this_task": true,
+          "source_native_frame_sha256": "b787a623823234c914bf90b6534083e267971dad902b44e56560b4853e257257",
+          "existing_transform": {
+            "crop_xywh_native": [
+              0,
+              0,
+              640,
+              360
+            ],
+            "output_wh": [
+              384,
+              192
+            ],
+            "resized_wh": [
+              341,
+              192
+            ],
+            "pad_left_top": [
+              21,
+              0
+            ],
+            "scale_xy": [
+              0.5328125,
+              0.5333333333333333
+            ],
+            "aspect_preserving_rounding_max_pixels": 1,
+            "resampler": "Pillow_LANCZOS",
+            "letterbox_rgb": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "unit_id": "back-athletic-side-cycle",
+      "source_id": "WTaypN04omQ",
+      "source_video_url": "https://www.youtube.com/watch?v=WTaypN04omQ",
+      "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+      "official_role": "training_pool",
+      "historical_pilot_role": "development_validation",
+      "prior_exposure": {
+        "appeared_in_checked_preparation_packet": true,
+        "teacher_selection_exposed": true,
+        "student_weight_or_evaluation_exposure": "unknown_pending_step152_ancestry_audit",
+        "unseen_claim": false
+      },
+      "visual_section_source_seconds": [
+        23.1,
+        25.5
+      ],
+      "intended_person": "single man in gray top and maroon trousers",
+      "variation_context": "squat_cycle",
+      "view": "Near-side portrait source,facing image-left;existing384x192letterbox has narrow person scale. Not camera-calibrated sagittal ground truth.",
+      "short_source_quotes": [
+        {
+          "text": "nice flat back",
+          "copied_asr_segment_start": 22.92,
+          "copied_asr_segment_end": 25.0
+        },
+        {
+          "text": "nice straight back",
+          "copied_asr_segment_start": 25.0,
+          "copied_asr_segment_end": 28.119
+        }
+      ],
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/WTaypN04omQ/raw-asr.json",
+      "raw_asr_sha256": "9230d467bf9c4c6d0faf45691f96d7d5b18d8dc2c1486153b3f636b6781fdc97",
+      "asr_status": "Quoted from source-bound packet metadata,not independently heard or live Pi-rehashed in this task. Preserve longer raw text at its recorded path/hash.",
+      "professional_source_status": "Corpus attribution only;individual presenter qualifications and official video page were not independently verified in this task. Exact-IDwebsearch returned no result;no new source was substituted.",
+      "frames": [
+        {
+          "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-athletic-side-cycle/full_body-01.jpg",
+          "sha256": "a7e300ea1f963e3eb5f1dd81222495fde68ef1037b9b8c650674d61ff58978f6",
+          "source_pts_seconds": 23.1,
+          "image_size": [
+            384,
+            192
+          ],
+          "visually_inspected_in_this_task": true,
+          "source_native_frame_sha256": "2c7f20858d52c0b83d60463dbb4f09a76f2b6917b1720fc0b15462ceb7769591",
+          "existing_transform": {
+            "crop_xywh_native": [
+              0,
+              0,
+              480,
+              854
+            ],
+            "output_wh": [
+              384,
+              192
+            ],
+            "resized_wh": [
+              108,
+              192
+            ],
+            "pad_left_top": [
+              138,
+              0
+            ],
+            "scale_xy": [
+              0.225,
+              0.22482435597189696
+            ],
+            "aspect_preserving_rounding_max_pixels": 1,
+            "resampler": "Pillow_LANCZOS",
+            "letterbox_rgb": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-athletic-side-cycle/full_body-02.jpg",
+          "sha256": "d46832e9b8171aa97ba55c6e3a74bb89a6089c3478f62ec878b4972ab693eaac",
+          "source_pts_seconds": 23.766667,
+          "image_size": [
+            384,
+            192
+          ],
+          "visually_inspected_in_this_task": false,
+          "source_native_frame_sha256": "5a57fce267c00e6c70174add9127ed437bf9af81eb438a0ffa60c38dd07dd17b",
+          "existing_transform": {
+            "crop_xywh_native": [
+              0,
+              0,
+              480,
+              854
+            ],
+            "output_wh": [
+              384,
+              192
+            ],
+            "resized_wh": [
+              108,
+              192
+            ],
+            "pad_left_top": [
+              138,
+              0
+            ],
+            "scale_xy": [
+              0.225,
+              0.22482435597189696
+            ],
+            "aspect_preserving_rounding_max_pixels": 1,
+            "resampler": "Pillow_LANCZOS",
+            "letterbox_rgb": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-athletic-side-cycle/full_body-03.jpg",
+          "sha256": "3aaa0d9fc4e7e67fb34cd4ef2bcc36b9d2f79b54c296e6343e3ea84cfc7b4cd5",
+          "source_pts_seconds": 24.8,
+          "image_size": [
+            384,
+            192
+          ],
+          "visually_inspected_in_this_task": true,
+          "source_native_frame_sha256": "f0a3b9eece764873f8bcdc465cb4ef48fe030d881af8cbaea8a0a267f2d7dcbe",
+          "existing_transform": {
+            "crop_xywh_native": [
+              0,
+              0,
+              480,
+              854
+            ],
+            "output_wh": [
+              384,
+              192
+            ],
+            "resized_wh": [
+              108,
+              192
+            ],
+            "pad_left_top": [
+              138,
+              0
+            ],
+            "scale_xy": [
+              0.225,
+              0.22482435597189696
+            ],
+            "aspect_preserving_rounding_max_pixels": 1,
+            "resampler": "Pillow_LANCZOS",
+            "letterbox_rgb": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/paired_torso_pilot_2026-11-03/frames/back-athletic-side-cycle/full_body-04.jpg",
+          "sha256": "0f1e549ec3517e2d558a50d2770c557359a429af4aff920eb34162f68ab12134",
+          "source_pts_seconds": 25.466667,
+          "image_size": [
+            384,
+            192
+          ],
+          "visually_inspected_in_this_task": false,
+          "source_native_frame_sha256": "a89931cf9667f28c706368893d404c163a7436e1c1073bfcce4bcfec04e8e6b1",
+          "existing_transform": {
+            "crop_xywh_native": [
+              0,
+              0,
+              480,
+              854
+            ],
+            "output_wh": [
+              384,
+              192
+            ],
+            "resized_wh": [
+              108,
+              192
+            ],
+            "pad_left_top": [
+              138,
+              0
+            ],
+            "scale_xy": [
+              0.225,
+              0.22482435597189696
+            ],
+            "aspect_preserving_rounding_max_pixels": 1,
+            "resampler": "Pillow_LANCZOS",
+            "letterbox_rgb": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "transcript_only_screening": [
+    {
+      "source_id": "3gqTBy0KlxM",
+      "unit_id": "back-only-wodstar-chest-maintenance",
+      "status": "Metadata screened only;no media or pose inspected. Chest-lift wording tied to lumbar curve does not define a standalone torso-angle threshold."
+    },
+    {
+      "source_id": "jQr-Zo4m0os",
+      "unit_id": "back-scott-front-cycles",
+      "status": "Metadata screened only;no media or pose inspected. Chest/spine wording does not define a torso-angle threshold."
+    }
+  ],
+  "selected_practice": {
+    "status": "QUALITATIVE_POSITIVE_MAINTENANCE_SUPPORTED;NUMERIC_INCLINATION_CORRECTION_NOT_ESTABLISHED",
+    "source": "EmilyAjS8ibRzTiU",
+    "meaning": "In this selected bottom-squat hold,maintain the demonstrated chest-lifted/upright torso posture. The shown hip-to-shoulder line is visibly forward-inclined,not vertical. This does not prescribe a universal acceptable lean angle.",
+    "proposed_affirmation": "Good. Keep your chest lifted in this squat hold.",
+    "proposed_adjustment": "Lift your chest a little while you hold the squat.",
+    "message_status": "Proposed concise paraphrases,not quotations or actual model output. Affirmation follows positive source practice;adjustment applicability is untested and cannot be diagnosed as spinal posture from the line alone.",
+    "applicability_limit": "A current loss of the selected held-torso practice must be established by an independently frozen task at comparable depth/context/view. Neither a single forward-leaning line nor these2positiveframes establishes a defect,angleband or corrective threshold."
+  },
+  "athletic_limit": "Positive squat examples have forward-inclined torso while source discusses flat/straightback. Do not translate those words into vertical torso or a universal hip-to-shoulder angle.",
+  "measurement_readiness": {
+    "existing_images": "All8preparedframe hashes verified;4frames visually inspected across2sections.",
+    "emily_exact_pose_cache": "No exact full33pose cache located by bounded exact-image-hash search in benchmarks/private;only repaired-task processor-mask-receipts matched. This is a bounded search result,not proof of global absence.",
+    "exact_missing_input": "Checked image/world landmark records for Emily124.4/128.36s from an explicitly chosen runtime,plus a view-appropriate task if evaluating inclination. No inference authorized by this source record.",
+    "allowed_measurement_claim": "Emily could support fixed-view projected-line description or positive source-context maintenance,not sagittal-angle calibration or full correction validation.",
+    "no_supported_numeric_rule": true
+  },
+  "executed": {
+    "model_calls": 0,
+    "training_updates": 0,
+    "downloads": 0,
+    "source_preprocessing": 0,
+    "other_component_edits": 0
+  }
+}

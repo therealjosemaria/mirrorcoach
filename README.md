@@ -6,6 +6,13 @@
 Mirror PT is the product name; existing `mirrorcoach` package and CLI identifiers
 are retained for compatibility.
 
+**Latest clarified task:** torso inclination from hip to shoulder,using existing
+pose geometry toward a selected demonstrated squat pattern. Three workers prepared
+source evidence,measured six cached poses and proposed evaluation;no new inference
+or training. No back-coaching accuracy or universal acceptable angle established.
+See [inclination preparation](benchmarks/training-runs/2026-11-04/torso-inclination-v1/RESULTS.md)
+and [next task](docs/NEXT_INCREMENT.md). Spinal rounding is a separate question.
+
 **Current direction (4 November 2026):** preselected squat posture:stance width,
 foot direction,hip positioning and back posture. Stance's narrow offline milestone
 is preserved. New hip criterion affirms2real following windows;real adjustments
