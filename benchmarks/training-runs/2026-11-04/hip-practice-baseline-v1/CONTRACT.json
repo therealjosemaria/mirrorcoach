@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-11-04T07:35:17.624477+00:00",
+  "maximum_seconds": 1500,
+  "question": "Does a criterion-based current squat-movement window yield specific hip-back affirmation,without a runtime trainer image or extra hip-down gate?",
+  "source_plan": "benchmarks/training-runs/2026-11-04/hip-position-plan-v2/PLAN.json",
+  "messages": {
+    "affirmation": "Good. Your hips are moving back as you lower.",
+    "adjustment": "As you lower, move your hips back."
+  },
+  "criterion": {
+    "exercise_context": "Known selected unloaded bodyweight squat;admitted side-view lowering observations",
+    "minimum_knee_bend_change_degrees": 10,
+    "hip_back_direction_boundary_pixels": 0,
+    "meaning": "Knee bending plus positive projected hip-relative-ankle backward change follows the selected practice;zero/forward hip change selects sourced suggestion.10degree bending support reused from old observation rule;zero is a directional sign boundary,not an optimized anatomical target or calibrated noise tolerance.",
+    "no_vertical_hip_gate": true,
+    "no_runtime_trainer_image": true,
+    "delivery_timing": "Assessment evidence and delivery timing separate;no strict within-phase speech requirement."
+  },
+  "measure_rules": {
+    "minimum_visibility": 0.8,
+    "image_margin_pixels": 2.0,
+    "minimum_segment_pixels": 10.0,
+    "minimum_hip_delta_pixels": 3.0,
+    "minimum_bend_delta_degrees": 10.0,
+    "upright_minimum_degrees": 150.0
+  },
+  "facing": "image_left",
+  "cases": [
+    {
+      "id": "HF_FOLLOW",
+      "paths": [
+        "benchmarks/private/hip-back-guidance-v1/full0.json",
+        "benchmarks/private/hip-back-guidance-v1/full1.json"
+      ],
+      "expected": "affirmation",
+      "source_id": "t_QsjDtqHN4",
+      "name": "Healthfx \u2014 Body Squat, a physiotherapy perspective \u2014 side view",
+      "source_seconds": [
+        64.6,
+        65.666667
+      ]
+    },
+    {
+      "id": "WA_FOLLOW",
+      "paths": [
+        "benchmarks/private/hip-back-transfer-v1/frame0.json",
+        "benchmarks/private/hip-back-transfer-v1/frame1.json"
+      ],
+      "expected": "affirmation",
+      "source_id": "MdUaeVJGyR0",
+      "name": "Washington Park Chiropractic \u2014 Air Squat \u2014 side view",
+      "source_seconds": [
+        37.245125,
+        39.665125
+      ]
+    }
+  ],
+  "synthetic_controls": [
+    {
+      "id": "SYN_ZERO_BACK",
+      "hip_change_pixels": 0,
+      "expected": "adjustment"
+    },
+    {
+      "id": "SYN_FORWARD",
+      "hip_change_pixels": -10,
+      "expected": "adjustment"
+    }
+  ],
+  "caps": {
+    "new_pose_calls": 0,
+    "generative_calls": 0,
+    "training_updates": 0,
+    "new_downloads": 0
+  },
+  "limits": "Actual feedback for real not-following movement remains UNMEASURED. Two exposed positive endpoint windows,not independent phase truth or general coaching validation. No camera movement,universal hip-distance target,back/spine or full-squat grade.",
+  "stop": "Mismatch,nonfinite,source/code integrity error or time cap:stop;no retry/retuning/training."
+}

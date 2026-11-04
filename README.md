@@ -6,12 +6,13 @@
 Mirror PT is the product name; existing `mirrorcoach` package and CLI identifiers
 are retained for compatibility.
 
-**Current direction (4 November 2026):** squat posture only,one component at a time.
-The stance-width milestone now supplies specific affirmation or a widening
-suggestion:baseline2/4 to4/4 UCLA windows,plus2/2 Royal Navy cases. One new pose
-detection,no training or retuning. This is selected reference-relative stance
-setup coaching,not whole-squat correctness or general posture validation.
-Training requires a measured missing capability and a settings review.
+**Current direction (4 November 2026):** preselected squat posture:stance width,
+foot direction,hip positioning and back posture. Stance's narrow offline milestone
+is preserved. New hip criterion affirms2real following windows;real adjustments
+remain unmeasured. Foot3D-features affirm1image,then stop on wrong-person selection
+in a second;third unrun. Spine estimator is feasibility only. No training. Feet/
+hips use sourced practices and current movement;no runtime trainer image required.
+See [current component results](benchmarks/training-runs/2026-11-04/squat-components-v1/RESULTS.md).
 
 Start with [current agent guidance](AGENTS.md), the [posture milestone result](docs/POSTURE_MILESTONE_V2_RESULT.md),
 [next bounded task](docs/NEXT_INCREMENT.md), [development protocol](docs/TRAINING_PROTOCOL.md)
@@ -21,7 +22,7 @@ and [current handoff](docs/TRAINING_HANDOFF.md).
 one nonrepeating cue in an exposed offline replay; also one narrow hip-back
 movement teaching event on Healthfx footage with three controls. General posture
 assessment and a reliable integrated personal trainer remain unvalidated. The
-latest engineering suite has 475 passing tests plus four subtests (two optional
+latest engineering suite has 494 passing tests plus four subtests (two optional
 skips);that count is not coaching accuracy.
 
 **Earlier hardware/prototype evidence:** Gen 1 glasses video and simultaneous app

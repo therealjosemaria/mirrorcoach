@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-04T07:23:21.889924+00:00",
+  "source_units_inspected": 3,
+  "source_unit_cap": 3,
+  "sources": [
+    {
+      "unit_id": "navy-stance",
+      "packet_path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/checked-b-v2-delivery/packet.json",
+      "packet_sha256": "27424825c82b6c3c1af2ff214bc2ad0ab0f34764056dceca12d76bcb56e91f1c",
+      "source_id": "9jzO-mRvLok",
+      "source_sha256": "a54a5313f1f8034ff1eb88e27092584b8298978360ab108ae1ae57f8c9085443",
+      "family": "UC0c1gOh_U3TaONypVyMWvdg",
+      "publisher": "Royal Navy",
+      "official_role": "training_pool",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/9jzO-mRvLok/raw-asr.json",
+      "raw_asr_sha256": "7f1f860673ce2164c78fa63cec0f4c1a765888059fcfaa1b32e6bbbd29c59884",
+      "native_instruction_windows": [
+        {
+          "id": 3,
+          "start": 13.18,
+          "end": 14.559,
+          "text": "shoulder-width apart with the toe"
+        },
+        {
+          "id": 5,
+          "start": 14.559,
+          "end": 16.81,
+          "text": "slightly turned out keep the eyes"
+        }
+      ],
+      "exposure": "Existing exposed training-pool preparation/development material;not fresh validation.",
+      "provenance_limit": "Cached source-bound ASR,not independently heard in this audit. Presenter qualification unverified. Original source video/ASR live Pi hash not reverified here."
+    },
+    {
+      "unit_id": "runna-toe-direction",
+      "packet_path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/checked-b-v2-delivery/packet.json",
+      "packet_sha256": "27424825c82b6c3c1af2ff214bc2ad0ab0f34764056dceca12d76bcb56e91f1c",
+      "source_id": "P-yaD24bUE8",
+      "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "family": "UCIvSfdLy4M2v3EUHcw0_xaw",
+      "publisher": "Runna",
+      "official_role": "training_pool",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/P-yaD24bUE8/raw-asr.json",
+      "raw_asr_sha256": "69a846058138c1c110e27430a4b4ba07286186d2abc78b9f2f7ad21e2ab8fe2e",
+      "native_instruction_windows": [
+        {
+          "id": 3,
+          "start": 12.16,
+          "end": 16.8,
+          "text": " part and our toes angled away from us ever so slightly. Steph's going to keep her feet really"
+        }
+      ],
+      "exposure": "Existing exposed training-pool preparation/development material;not fresh validation.",
+      "provenance_limit": "Cached source-bound ASR,not independently heard in this audit. Presenter qualification unverified. Original source video/ASR live Pi hash not reverified here."
+    },
+    {
+      "unit_id": "foot-formfirst-cycle",
+      "packet_path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/foot-only-v2-delivery/packet.json",
+      "packet_sha256": "fe35d00476e1e0d9d6af89b12d1838deb15a7907e556f3cdd48f09a3ca531d40",
+      "source_id": "TJ3Vdv0Acaw",
+      "source_sha256": "f99a084d28755b7b70ee633139b399db0a47b39705c45d07edfe8275a7343934",
+      "family": "UCAsEmv7e4bcKbyVYcrDJxWA",
+      "publisher": "Form First",
+      "official_role": "training_pool",
+      "raw_asr_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/TJ3Vdv0Acaw/raw-asr.json",
+      "raw_asr_sha256": "635f1c75f967f85aa6eabe7f0d12ccc12762e25d5e64d571e49442e6146da98b",
+      "native_instruction_windows": [
+        {
+          "id": 4,
+          "start": 22.24,
+          "end": 26.36,
+          "text": " So Reese here is going to demonstrate by setting up with his feet just about shoulder width."
+        },
+        {
+          "id": 5,
+          "start": 26.36,
+          "end": 31.92,
+          "text": " He's going to have his toes slightly turned out, and the first thing he's going to do is send his butt back as he drives down to the bottom."
+        }
+      ],
+      "exposure": "Existing exposed training-pool preparation/development material;not fresh validation.",
+      "provenance_limit": "Cached source-bound ASR,not independently heard in this audit. Presenter qualification unverified. Original source video/ASR live Pi hash not reverified here."
+    }
+  ],
+  "frames": [
+    {
+      "source_unit": "navy-stance",
+      "frame_index": 0,
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-source-review-v1/navy-frame-01.jpg",
+      "sha256": "2da9f03032537412473cdb58bc669ed0dcb23e74373c01c1477e409dedca9ad7",
+      "source_pts_seconds": 13.2,
+      "visual_review": "Both shoes visible;13.2to14.76s clearly changes width. Does not isolate toe rotation from stance change.",
+      "admitted_role": "instructional_support_only_not_direction_contrast"
+    },
+    {
+      "source_unit": "navy-stance",
+      "frame_index": 3,
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-source-review-v1/navy-frame-04.jpg",
+      "sha256": "dadad7e7be0ff67701c4574695aa5a3f9034465d679a6033d78691a51e103ee2",
+      "source_pts_seconds": 14.76,
+      "visual_review": "Both shoes visible;13.2to14.76s clearly changes width. Does not isolate toe rotation from stance change.",
+      "admitted_role": "instructional_support_only_not_direction_contrast"
+    },
+    {
+      "source_unit": "runna-toe-direction",
+      "frame_index": 0,
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/foot_position_training_2026-11-03/frames/foot-only-runna-toe-direction/0.jpg",
+      "sha256": "251b4e97946a29f5eb66d67c23eeab14dea6e9c6fdd62f04803e0181a150bc77",
+      "source_pts_seconds": 12.16,
+      "visual_review": "Intended foreground woman has outward-appearing shoe directions across inspected samples;no clear independent toe-turn adjustment. Background coach/mirror create person-selection concern.",
+      "admitted_role": "positive_reference_support_no_adjustment_contrast"
+    },
+    {
+      "source_unit": "runna-toe-direction",
+      "frame_index": 1,
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/foot_position_training_2026-11-03/frames/foot-only-runna-toe-direction/1.jpg",
+      "sha256": "e3746e3974fc4c83364cd4259aec47d74b7205c671a8fe45ebef3157eb4e593d",
+      "source_pts_seconds": 12.8,
+      "visual_review": "Intended foreground woman has outward-appearing shoe directions across inspected samples;no clear independent toe-turn adjustment. Background coach/mirror create person-selection concern.",
+      "admitted_role": "positive_reference_support_no_adjustment_contrast"
+    },
+    {
+      "source_unit": "runna-toe-direction",
+      "frame_index": 3,
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/foot_position_training_2026-11-03/frames/foot-only-runna-toe-direction/3.jpg",
+      "sha256": "5154a8e1786c547974872cf857daf486f977a2a5001e944d8a559db30f37756d",
+      "source_pts_seconds": 14.12,
+      "visual_review": "Intended foreground woman has outward-appearing shoe directions across inspected samples;no clear independent toe-turn adjustment. Background coach/mirror create person-selection concern.",
+      "admitted_role": "positive_reference_support_no_adjustment_contrast"
+    },
+    {
+      "source_unit": "runna-toe-direction",
+      "frame_index": 5,
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/foot_position_training_2026-11-03/frames/foot-only-runna-toe-direction/5.jpg",
+      "sha256": "a16c97c2da38f79041557da82b566f712fda2727dd7332354cb8fa9058ee7bb9",
+      "source_pts_seconds": 15.44,
+      "visual_review": "Intended foreground woman has outward-appearing shoe directions across inspected samples;no clear independent toe-turn adjustment. Background coach/mirror create person-selection concern.",
+      "admitted_role": "positive_reference_support_no_adjustment_contrast"
+    },
+    {
+      "source_unit": "runna-toe-direction",
+      "frame_index": 7,
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/foot_position_training_2026-11-03/frames/foot-only-runna-toe-direction/7.jpg",
+      "sha256": "ec9a3bf096736bf592c613408f057d91c365f4da688cce6c33e4d2eee28f60c3",
+      "source_pts_seconds": 16.759999999999998,
+      "visual_review": "Intended foreground woman has outward-appearing shoe directions across inspected samples;no clear independent toe-turn adjustment. Background coach/mirror create person-selection concern.",
+      "admitted_role": "positive_reference_support_no_adjustment_contrast"
+    },
+    {
+      "source_unit": "foot-formfirst-cycle",
+      "frame_index": 0,
+      "bundle_path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/foot-only-v2-delivery/checked-foot-v2-additions-frame-bundle.tar",
+      "bundle_member": "foot-formfirst-cycle/frame-01.jpg",
+      "sha256": "dfab58885aab5ae03ba12dcb6657300b41f658f5ac1eb25abe5e66790e67e21e",
+      "source_pts_seconds": 30.708667000000002,
+      "native_size": [
+        332,
+        360
+      ],
+      "visual_review": "Foreground black-shirt demonstrator;both shoes visible with similar outward direction. Native prepared crop;no recrop/resize performed. Frontal/oblique projected shoe-axis reference,not a floor-plane angle.",
+      "admitted_role": "selected_reference"
+    },
+    {
+      "source_unit": "foot-formfirst-cycle",
+      "frame_index": 7,
+      "bundle_path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/foot-only-v2-delivery/checked-foot-v2-additions-frame-bundle.tar",
+      "bundle_member": "foot-formfirst-cycle/frame-08.jpg",
+      "sha256": "44652f17225d5f84de873c878cc02b2dad496f7a6c938a55d8dcaf91028d7e60",
+      "source_pts_seconds": 35.166667000000004,
+      "native_size": [
+        332,
+        360
+      ],
+      "visual_review": "Foreground black-shirt demonstrator;both shoes visible with similar outward direction. Native prepared crop;no recrop/resize performed. Frontal/oblique projected shoe-axis reference,not a floor-plane angle.",
+      "admitted_role": "nonidentical_matching_current"
+    }
+  ],
+  "existing_geometry": [
+    {
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-04/stance-reference-run-v2/S1.json",
+      "sha256": "2fe503ef9b74eb5b0856478ef8d31c82a9c6acdd78feac4f741bb38fad462f7c",
+      "heel_to_toe_lengths_pixels": [
+        18.854673183280834,
+        16.96160677876052
+      ]
+    },
+    {
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-04/stance-reference-run-v2/reference.json",
+      "sha256": "29408e5926e2353eb1d7abbe743685db4121a45b521e201bc99668305dc438b5",
+      "heel_to_toe_lengths_pixels": [
+        14.617806854288599,
+        12.102534036103085
+      ]
+    }
+  ],
+  "geometry_limit": "Native Navy heel-to-toe segments12.1to18.9pixels. Keypoints29/31and30/32 can be reused as a projected proxy;visibility is not floor-plane accuracy. Direction and width must be scored separately.",
+  "search_result": "No clean different-direction example independent of width/view changes among these three units.",
+  "new_pose_calls": 0,
+  "new_vlm_teacher_calls": 0,
+  "new_videos": 0,
+  "source_preprocessing": 0
+}

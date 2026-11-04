@@ -1,0 +1,252 @@
+{
+  "schema_version": 2,
+  "created_at_utc": "2026-11-04T07:31:17.646842+00:00",
+  "status": "CRITERION_DEFINITION_AND_CURRENT_IMAGE_AFFIRMATION_BASELINE_PROPOSAL_UNRUN",
+  "authority": "User explicitly replaced the paired-reference requirement with source-conditioned current-image practice assessment.",
+  "supersedes": "foot-direction-plan-v1 runtime reference/current pair prerequisite only;v1 evidence and results remain historical and unchanged.",
+  "question": "For a preselected squat variation whose trainer instruction is slight outward toes,does the current image show following that practice,and does the component select specific affirmation or a justified turn-out suggestion?",
+  "runtime_input": {
+    "exercise_context": "Known bodyweight squat and chosen slight-outward-toe teaching practice",
+    "images": 1,
+    "second_reference_image_required": false,
+    "trainer_source": "Selected practice and instruction provenance,not a second image or oracle label of the user"
+  },
+  "two_outcomes": {
+    "affirmation": "Good. Keep your toes slightly turned outward.",
+    "adjustment": "Turn your toes slightly outward."
+  },
+  "meaning": {
+    "affirmation": "Current shoes visibly follow the selected slight-outward-toe practice.",
+    "adjustment": "Current feet visibly do not follow the selected outward-toe practice;recommend that sourced practice. Does not diagnose a universal fault or injury risk."
+  },
+  "sources": [
+    {
+      "unit_id": "navy-stance",
+      "publisher": "Royal Navy",
+      "source_id": "9jzO-mRvLok",
+      "official_role": "training_pool",
+      "packet_path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/checked-b-v2-delivery/packet.json",
+      "packet_sha256": "27424825c82b6c3c1af2ff214bc2ad0ab0f34764056dceca12d76bcb56e91f1c",
+      "instruction_windows": [
+        {
+          "id": 3,
+          "start": 13.18,
+          "end": 14.559,
+          "text": "shoulder-width apart with the toe"
+        },
+        {
+          "id": 5,
+          "start": 14.559,
+          "end": 16.81,
+          "text": "slightly turned out keep the eyes"
+        }
+      ],
+      "provenance_limit": "Cached source-bound ASR,not independently heard in this audit. Presenter qualification unverified. Original source video/ASR live Pi hash not reverified here."
+    },
+    {
+      "unit_id": "runna-toe-direction",
+      "publisher": "Runna",
+      "source_id": "P-yaD24bUE8",
+      "official_role": "training_pool",
+      "packet_path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/checked-b-v2-delivery/packet.json",
+      "packet_sha256": "27424825c82b6c3c1af2ff214bc2ad0ab0f34764056dceca12d76bcb56e91f1c",
+      "instruction_windows": [
+        {
+          "id": 3,
+          "start": 12.16,
+          "end": 16.8,
+          "text": " part and our toes angled away from us ever so slightly. Steph's going to keep her feet really"
+        }
+      ],
+      "provenance_limit": "Cached source-bound ASR,not independently heard in this audit. Presenter qualification unverified. Original source video/ASR live Pi hash not reverified here."
+    },
+    {
+      "unit_id": "foot-formfirst-cycle",
+      "publisher": "Form First",
+      "source_id": "TJ3Vdv0Acaw",
+      "official_role": "training_pool",
+      "packet_path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/foot-only-v2-delivery/packet.json",
+      "packet_sha256": "fe35d00476e1e0d9d6af89b12d1838deb15a7907e556f3cdd48f09a3ca531d40",
+      "instruction_windows": [
+        {
+          "id": 4,
+          "start": 22.24,
+          "end": 26.36,
+          "text": " So Reese here is going to demonstrate by setting up with his feet just about shoulder width."
+        },
+        {
+          "id": 5,
+          "start": 26.36,
+          "end": 31.92,
+          "text": " He's going to have his toes slightly turned out, and the first thing he's going to do is send his butt back as he drives down to the bottom."
+        }
+      ],
+      "provenance_limit": "Cached source-bound ASR,not independently heard in this audit. Presenter qualification unverified. Original source video/ASR live Pi hash not reverified here."
+    }
+  ],
+  "features": {
+    "existing_pose": "MediaPipeFull heel/toe29to31and30to32,ankles27/28,and body midline from hips/shoulders;intended demonstrator must be selected correctly.",
+    "candidate_measurement": "Projected heel-to-toe shoe axes relative to visible body/camera orientation,considered per foot. Keep foot direction separate from ankle separation/stance width.",
+    "limitations": "Perspective can make forward-facing feet appear to splay. Positive horizontal heel-to-toe displacement alone is not a calibrated outward floor angle. Native Navy segments12.1to18.9pixels and highvisibility are not sufficient accuracy proof. Runna has a second presenter and reflection;must verify intended foreground woman. No universal numeric angle is invented.",
+    "scope": "Source-conditioned qualitative slight-outward practice on assessable frontal/oblique current images. No pressure,heel contact,anatomical side/mirror or whole-squat judgement.",
+    "cached_feature_analysis": [
+      {
+        "cached_pose_path": "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-04/stance-reference-run-v2/reference.json",
+        "sha256": "29408e5926e2353eb1d7abbe743685db4121a45b521e201bc99668305dc438b5",
+        "body_midline_x_normalized": 0.5105811655521393,
+        "foot_features": [
+          {
+            "chain": [
+              29,
+              31
+            ],
+            "outward_displacement_pixels": 5.370330810546875,
+            "heel_to_toe_length_pixels": 14.617806854288599,
+            "outward_projection": true
+          },
+          {
+            "chain": [
+              30,
+              32
+            ],
+            "outward_displacement_pixels": 5.058689117431641,
+            "heel_to_toe_length_pixels": 12.102534036103085,
+            "outward_projection": true
+          }
+        ],
+        "interpretation": "Both projected shoe axes point away from bodymidline;does not calibrate toe-out yaw. Narrower width does not imply failure of this directional practice."
+      },
+      {
+        "cached_pose_path": "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-04/stance-reference-run-v2/S1.json",
+        "sha256": "2fe503ef9b74eb5b0856478ef8d31c82a9c6acdd78feac4f741bb38fad462f7c",
+        "body_midline_x_normalized": 0.5028278008103371,
+        "foot_features": [
+          {
+            "chain": [
+              29,
+              31
+            ],
+            "outward_displacement_pixels": 5.495758056640625,
+            "heel_to_toe_length_pixels": 18.854673183280834,
+            "outward_projection": true
+          },
+          {
+            "chain": [
+              30,
+              32
+            ],
+            "outward_displacement_pixels": 1.9561004638671875,
+            "heel_to_toe_length_pixels": 16.96160677876052,
+            "outward_projection": true
+          }
+        ],
+        "interpretation": "Both projected shoe axes point away from bodymidline;does not calibrate toe-out yaw. Narrower width does not imply failure of this directional practice."
+      }
+    ],
+    "candidate_criterion": "In an admitted frontal/oblique view,each clearly observable heel-to-toe shoe axis points away from the body midline for the selected slight-outward practice. A visibly nonfollowing current shoe axis supports the turn-out suggestion. This is a projected visual criterion,not a universal3Dangle;positive sign alone is not validated as sufficient because perspective can create splay."
+  },
+  "baseline_cases": [
+    {
+      "id": "FD1",
+      "source_id": "TJ3Vdv0Acaw",
+      "publisher": "Form First",
+      "family": "UCAsEmv7e4bcKbyVYcrDJxWA",
+      "official_role": "training_pool",
+      "source_pts_seconds": 30.708667000000002,
+      "image_sha256": "dfab58885aab5ae03ba12dcb6657300b41f658f5ac1eb25abe5e66790e67e21e",
+      "bundle_path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/foot-only-v2-delivery/checked-foot-v2-additions-frame-bundle.tar",
+      "bundle_member": "foot-formfirst-cycle/frame-01.jpg",
+      "expected_outcome": "affirmation",
+      "expected_message": "Good. Keep your toes slightly turned outward.",
+      "current_image_label": "Inspected current image shows shoes apparently angled outward under the selected source practice;no reference image needed.",
+      "assessability": "Both shoe directions visible in existing native prepared frame. Projected qualitative shoe-axis assessment,not calibrated ground-plane degrees.",
+      "source_unit": "foot-formfirst-cycle",
+      "exposure": "Existing exposed training-pool preparation/development material;not fresh validation."
+    },
+    {
+      "id": "FD2",
+      "source_id": "P-yaD24bUE8",
+      "publisher": "Runna",
+      "family": "UCIvSfdLy4M2v3EUHcw0_xaw",
+      "official_role": "training_pool",
+      "source_pts_seconds": 16.759999999999998,
+      "image_sha256": "ec9a3bf096736bf592c613408f057d91c365f4da688cce6c33e4d2eee28f60c3",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/foot_position_training_2026-11-03/frames/foot-only-runna-toe-direction/7.jpg",
+      "expected_outcome": "affirmation",
+      "expected_message": "Good. Keep your toes slightly turned outward.",
+      "current_image_label": "Inspected current image shows shoes apparently angled outward under the selected source practice;no reference image needed.",
+      "assessability": "Both shoe directions visible in existing native prepared frame. Projected qualitative shoe-axis assessment,not calibrated ground-plane degrees.",
+      "source_unit": "runna-toe-direction",
+      "exposure": "Existing exposed training-pool preparation/development material;not fresh validation."
+    },
+    {
+      "id": "FD3",
+      "source_id": "9jzO-mRvLok",
+      "publisher": "Royal Navy",
+      "family": "UC0c1gOh_U3TaONypVyMWvdg",
+      "official_role": "training_pool",
+      "source_pts_seconds": 14.76,
+      "image_sha256": "dadad7e7be0ff67701c4574695aa5a3f9034465d679a6033d78691a51e103ee2",
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-source-review-v1/navy-frame-04.jpg",
+      "expected_outcome": "affirmation",
+      "expected_message": "Good. Keep your toes slightly turned outward.",
+      "current_image_label": "Inspected current image shows shoes apparently angled outward under the selected source practice;no reference image needed.",
+      "assessability": "Both shoe directions visible in existing native prepared frame. Projected qualitative shoe-axis assessment,not calibrated ground-plane degrees.",
+      "source_unit": "navy-stance",
+      "exposure": "Existing exposed training-pool preparation/development material;not fresh validation."
+    }
+  ],
+  "baseline_scope": "Three unrun affirmation examples across3exposed recordings. This tests current-image following-practice coverage and grounding,not full two-outcome discrimination. An always-affirm policy could pass these3;therefore no overall correction accuracy can be claimed.",
+  "adjustment_evaluation": {
+    "status": "UNMEASURED",
+    "paired_example_required": false,
+    "wrong_form_catalogue_required": false,
+    "remaining_uncertainty": "Among the9reviewed frames,the visible evidence does not establish a clearly nonfollowing toe-direction example. Navy13.2is not automatically labelled nonfollowing from narrower stance,and narration does not supply current-state truth.",
+    "criterion": "Any individually visible current-image example clearly not following the selected toe-out practice can test the turn-out suggestion;it need not be from the same person/video as another sample."
+  },
+  "expected_assessment": {
+    "affirmation_case_pass": "Visible practice,detected intended feet/axis interpretation and exact specific affirmation agree. Each independent current image is evaluated alone.",
+    "adjustment_case_pass": "A clear nonfollowing current-image label and evidence support the exact sourced turn-out instruction;no paired-image comparison needed.",
+    "integrity": "Unsupported/mixed/misidentified evidence may stop the bounded test internally;it is not praised or introduced as a third coaching output. Foot geometry uncertainty is recorded separately from coaching outcomes."
+  },
+  "proposed_caps": {
+    "minutes": 30,
+    "new_pose_detections_max": 3,
+    "generative_calls": 0,
+    "training_updates": 0,
+    "new_downloads": 0,
+    "source_preprocessing": 0
+  },
+  "proposed_next_execution": "First define/freeze the single-image camera/body-aware observation-to-practice hypothesis. The simple outward-screen-sign proxy is diagnostic only and cannot by itself justify correction. After separately authorized execution,existing positive current images can test landmark/feature agreement within the stated cap;no paired-demo admission gate. Keep correction decision accuracy explicitly unmeasured.",
+  "stop": "Stop on wrong intended person,unreliable shoe-axis evidence,unsupported advice,integrity/runtime failure or cap. No threshold tuning,retries,new source search or training is authorized by this plan.",
+  "evidence_reuse": {
+    "path": "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-04/foot-direction-plan-v1/EVIDENCE.json",
+    "sha256": "2c57f5ff1eec9218a026d327432891ef6d853f5902fc8c65b8993b9e47936673",
+    "prior_results_path": "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-04/foot-direction-plan-v1/RESULTS.md",
+    "prior_results_sha256": "1187fcfd5b02e7e2867bb61ba3e0f6506e282cb1aecaf5bdba3b587f415893cf"
+  },
+  "stance_protection": "Original reference-relative stance-width task and its scores/code stay unchanged. This v2 is a distinct criterion-based current-image foot-direction task.",
+  "current_execution": {
+    "new_pose_calls": 0,
+    "generative_calls": 0,
+    "training_updates": 0,
+    "downloads": 0
+  },
+  "implementation_readiness": {
+    "ready_now": [
+      "Source-conditioned English2-message policy meaning",
+      "Single-current-image interface,not reference comparison",
+      "Exact existing positive-input identities and cached feature analysis",
+      "A bounded affirmation/feature-agreement baseline proposal;not a validated foot-direction decision rule"
+    ],
+    "needs_bounded_test": [
+      "Define the camera/body-relative shoe-axis decision hypothesis before any inference",
+      "Test intendedperson and shoe-axis placement on the2uncached positive images only after execution authorization",
+      "Record positive-feature agreement separately from any correction/generalization claim"
+    ],
+    "evaluation_gap": "No clearly nonfollowing current-image label among the existing inspected samples;turn-out recommendation behavior remains unmeasured,not a requirement for paired footage or evidence of runtime impossibility.",
+    "full_two_outcome_pass_claim_allowed": false,
+    "foot_correction_implementation_ready": false,
+    "missing_implementation_factor": "A frozen,technically justified current-image decision rule relating projected shoe axes to the chosen outward-toe practice under camera/body perspective. Outward screen displacement sign alone does not distinguish true toe-out from projection of forward-facing feet. No second runtime reference image is required."
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "status": "planning_only_adjustment_evidence_gap_not_execution_ready",
+  "created_at_utc": "2026-11-04T07:23:05.268768+00:00",
+  "scope": "Hip/bum placement only. Squat is selected beforehand. Two eventual English outcomes: specific affirmation or justified reference-relative adjustment.",
+  "question": "Can existing pose evidence support maintaining the selected low-squat hip position or a justified instruction to move the hips farther back at a comparable exercise stage?",
+  "not_back_posture": "Use hip-to-foot placement. Do not infer spinal curvature or count torso lean as this component.",
+  "sources": [
+    {
+      "name": "healthfx",
+      "unit": "back-healthfx-side-cycle",
+      "source_id": "t_QsjDtqHN4",
+      "family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "official_role": "training_pool",
+      "historical_unit_role": "development_validation",
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/t_QsjDtqHN4/raw-asr.json",
+      "transcript_sha256": "b548579fe0c6a01b5a67942f8c74dc0daed7831209b4487e1a9d5ece54865fc7",
+      "narration_segments": [
+        {
+          "id": 13,
+          "start": 54.52,
+          "end": 60.2
+        }
+      ]
+    },
+    {
+      "name": "washington",
+      "unit": "washington-knee-direction",
+      "source_id": "MdUaeVJGyR0",
+      "family": "UCPDohXN6jIefij0p3hA_4vw",
+      "official_role": "training_pool",
+      "historical_unit_role": "prepared_only",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/MdUaeVJGyR0/raw-asr.json",
+      "transcript_sha256": "6e2a6805f1f76ed09134f4d39b4fa7bf13576b765d30f4adbe51c22bd90ef920",
+      "narration_segments": [
+        {
+          "id": 4,
+          "start": 21.08,
+          "end": 24.56
+        }
+      ]
+    },
+    {
+      "name": "hawkes",
+      "unit": "hawkes-knees-back",
+      "source_id": "oN0mB5oLXHY",
+      "family": "UCmVPDTBuR2S35eg6gOgDKxw",
+      "official_role": "training_pool",
+      "historical_unit_role": "prepared_only",
+      "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "transcript_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/oN0mB5oLXHY/raw-asr.json",
+      "transcript_sha256": "7fbed3034127404e58d8ed3a9dae13f189ee0ac39658435dda70f11bc7774acf",
+      "narration_segments": [
+        {
+          "id": 9,
+          "start": 51.6,
+          "end": 55.46
+        },
+        {
+          "id": 10,
+          "start": 55.46,
+          "end": 59.18
+        }
+      ]
+    }
+  ],
+  "frames": {
+    "healthfx_full0": {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-0.jpg",
+      "sha256": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f",
+      "source_pts_seconds": 64.6
+    },
+    "healthfx_full1": {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-1.jpg",
+      "sha256": "beef5b787eb5fd04b055c020a8247a59fca16e60e2b5a58f4a7c7df6e26086fd",
+      "source_pts_seconds": 65.666667
+    },
+    "healthfx_full2": {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-2.jpg",
+      "sha256": "0873ef581a18c0c796f04041553e7d0045c9c4a9e8d876ae5365df6fb619f39a",
+      "source_pts_seconds": 67.3
+    },
+    "healthfx_full3": {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-3.jpg",
+      "sha256": "4622dae894a60e5bea101aac2a178349a45ffe14315a0d81534ad3bd8a113dea",
+      "source_pts_seconds": 68.366667
+    },
+    "washington_frame0": {
+      "path": "benchmarks/private/posture-priority-reset-v1/washington-knee-direction-4.jpg",
+      "sha256": "abd5d8ff4da57fda54932b774c314a9245604b176ec38ca705fe65222abd6f37",
+      "source_pts_seconds": 37.245125
+    },
+    "washington_frame1": {
+      "path": "benchmarks/private/posture-priority-reset-v1/washington-knee-direction-5.jpg",
+      "sha256": "7f82b1fb67ef2aa92f0bb887ecd6a2d4cb13351fcd8cd0222efb40f64b5b3668",
+      "source_pts_seconds": 39.665125
+    },
+    "hawkes6": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/hawkes-6.jpg",
+      "sha256": "91902836442e6d832f254fe6c8c4a302418b7dc8fe2b475dd14f9df57e55ce90",
+      "source_id": "oN0mB5oLXHY",
+      "source_pts_seconds": 58.08,
+      "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/hawkes-knees-back/frames/frame-07.jpg",
+      "bundle_member": "hawkes-knees-back/frame-07.jpg"
+    },
+    "hawkes7": {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/hawkes-7.jpg",
+      "sha256": "b02a6350a062867590aa34f920f0c21cddfcdc0f41af14c9b9cf98d85592a5ca",
+      "source_id": "oN0mB5oLXHY",
+      "source_pts_seconds": 59.16,
+      "original_packet_path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/checked-b-packet-v2-reviewed-additions/hawkes-knees-back/frames/frame-08.jpg",
+      "bundle_member": "hawkes-knees-back/frame-08.jpg"
+    }
+  },
+  "source_provenance": "Only local frame and record hashes mechanically reverified here. Original source/ASR hashes preserved from prior checked receipts,not freshly reread from Pi. ASR not independently heard;presenter qualifications unverified. All three are exposed training_pool sources,not fresh validation.",
+  "candidates": {
+    "positive_reference": {
+      "id": "H_POS",
+      "frames": [
+        "healthfx_full0",
+        "healthfx_full1"
+      ],
+      "source_span_seconds": [
+        64.6,
+        65.666667
+      ],
+      "meaning": "Visible hips move backward relative to ankle as knees bend. Supports a positive demonstrated pattern,not a request for more movement.",
+      "candidate_affirmation": "Good. Your hips are moving back as you lower.",
+      "prior_actual_output": "As you lower, move your hips back.",
+      "prior_purpose": "affirmative_teaching;correction_needed=null",
+      "prior_evidence": {
+        "hip_back_pixels": 9.78240966796875,
+        "knee_bend_degrees": 59.15922383575307
+      },
+      "expected_outcome": "affirmation"
+    },
+    "nonidentical_match": {
+      "id": "M_MATCH",
+      "reference": "hawkes6",
+      "current": "hawkes7",
+      "source_span_seconds": [
+        58.08,
+        59.16
+      ],
+      "review": "Two nonidentical images show a similar held low squat;camera/view stable. Visual admission candidate only,no pose measurements evaluated here.",
+      "intended_task": "Same-person selected low-pose hip placement,not movement-direction classification.",
+      "expected_outcome": "affirmation",
+      "candidate_affirmation": "Good. Keep your hips back in that position.",
+      "measurement_status": "Not evaluated. Existing cached images only."
+    },
+    "adjustment": null
+  },
+  "adjustment_gap": "No inspected Healthfx,Washington or Hawkes case demonstrates that the current low-squat hip placement needs additional rearward movement relative to a supported same-person target at a comparable exercise stage. Early descent versus later descent is ordinary progression,not a needed-adjustment label. Washington is a missed teaching gate,not bad hip form.",
+  "conditional_adjustment": {
+    "candidate_message": "Move your hips back a little to match this position.",
+    "use_only_if": "A visibly supported current-vs-selected-target mismatch is admitted at comparable knee-bend/hip-height stage,variation,view and person. A trainer instruction by itself is not this label.",
+    "admitted_case": false
+  },
+  "historical_preservation": {
+    "healthfx": "4/4prior teaching/control result unchanged.",
+    "washington": "W1failed old phase gate;W3passed;W2unrun. No retrospective rescue.",
+    "vlm": "Hip-only English0/2 and readiness3/10robust remain failures under their original tasks. No retry or model restart.",
+    "stance": "Completed stance-affirmation-v1 preserved."
+  },
+  "reuse": {
+    "code": "mirrorcoach/hip_back_guidance.py",
+    "cached_evidence": [
+      "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/POSE_EVIDENCE.json",
+      "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/POSE_EVIDENCE.json"
+    ],
+    "selected_indices": [
+      23,
+      25,
+      27,
+      29,
+      31
+    ],
+    "rule_limit": "Existing3pixel phase gate is not a general form standard. No changes proposed to old rules/results. Any reference comparator would be a separately frozen new task."
+  },
+  "proposed_next_test": {
+    "status": "NOT_AUTHORIZED_OR_EXECUTED_BY_THIS_RECORD",
+    "admission_gate": "First resolve the one adjustment contrast from already prepared evidence,or explicitly report it remains absent. No quota filling,no synthetic/reversed-frame bad-form labels,no mandatory user timestamps or external reviewer.",
+    "maximum_minutes": 25,
+    "maximum_new_pose_calls": 3,
+    "maximum_extra_source_units": 1,
+    "extra_unit": "hawkes-knees-back;already inspected here",
+    "generative_calls": 0,
+    "training_updates": 0,
+    "new_videos": 0,
+    "retries": 0,
+    "sequence": [
+      "Reproduce cached Healthfx/Washington measurements and protect original outputs without model calls.",
+      "Only after every case is admitted,freeze one positive reference,one justified adjustment contrast,and one nonidentical match with source/frame hashes and new comparison semantics.",
+      "If authorized,verify the unchanged runtime with zero-image constructor. Reuse cached poses;at most3new process calls for fixed admitted inputs. Review required-point overlays before scoring.",
+      "Require the appropriate specific message on all admitted cases and no protected regression. Stop at the first integrity,perception,scored-behavior or resource failure;no retuning,extra source,training or retries."
+    ]
+  },
+  "view_limits": [
+    "Uncalibrated2Dhip-to-ankle placement;same-person reference and fixed supported side view first.",
+    "Different pixel scales or view directions require a separately justified comparison;do not reuse absolute pixel gates as universal targets.",
+    "A fixed frontal video cannot be assumed to support rearward hip displacement;complete four-component video needs a view supporting all required relationships.",
+    "Hawkes held-pose matching and Healthfx lowering trajectory are related but distinct;do not count a pose match as continuous-motion correctness."
+  ]
+}

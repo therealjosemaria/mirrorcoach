@@ -1,0 +1,72 @@
+{
+  "real_following_passes": 2,
+  "real_following_cases": 2,
+  "real_not_following_accuracy": "UNMEASURED",
+  "synthetic_branch_passes": 2,
+  "synthetic_branch_cases": 2,
+  "rows": [
+    {
+      "id": "HF_FOLLOW",
+      "kind": "real_cached_current_window",
+      "prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Your hips are moving back as you lower.",
+        "evidence": {
+          "knee_bend_change_degrees": 59.15922383575307,
+          "hip_back_change_pixels": 9.78240966796875
+        },
+        "assessed_practice": "hip-back movement during admitted squat lowering"
+      },
+      "passed": true
+    },
+    {
+      "id": "WA_FOLLOW",
+      "kind": "real_cached_current_window",
+      "prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Your hips are moving back as you lower.",
+        "evidence": {
+          "knee_bend_change_degrees": 31.08021337222206,
+          "hip_back_change_pixels": 14.568824768066406
+        },
+        "assessed_practice": "hip-back movement during admitted squat lowering"
+      },
+      "passed": true
+    }
+  ],
+  "synthetic": [
+    {
+      "id": "SYN_ZERO_BACK",
+      "kind": "synthetic_policy_control_not_real_footage",
+      "prediction": {
+        "outcome": "adjustment",
+        "message": "As you lower, move your hips back.",
+        "evidence": {
+          "knee_bend_change_degrees": 60,
+          "hip_back_change_pixels": 0
+        },
+        "assessed_practice": "hip-back movement during admitted squat lowering"
+      },
+      "passed": true
+    },
+    {
+      "id": "SYN_FORWARD",
+      "kind": "synthetic_policy_control_not_real_footage",
+      "prediction": {
+        "outcome": "adjustment",
+        "message": "As you lower, move your hips back.",
+        "evidence": {
+          "knee_bend_change_degrees": 60,
+          "hip_back_change_pixels": -10
+        },
+        "assessed_practice": "hip-back movement during admitted squat lowering"
+      },
+      "passed": true
+    }
+  ],
+  "passed_partial_baseline": true,
+  "new_pose_calls": 0,
+  "generative_calls": 0,
+  "training_updates": 0,
+  "existing_measurements_unchanged": true
+}

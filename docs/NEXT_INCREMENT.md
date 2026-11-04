@@ -1,29 +1,30 @@
-# Stance-width milestone complete: preserve and review before training
+# Current squat components: preserve stance; hip/foot partial results
 
-Current user objective:one squat-posture component at a time,with exactly two
-coaching outcomes:specific affirmation or an evidence-backed adjustment. Stance
-width was explicitly chosen to finish and learn from the existing working component.
-Tempo,glasses,count and exercise recognition are outside this task.
+User objective:preselected squat,4components (stance width,foot direction,hip
+positioning,back posture),English affirmation or sourced-practice adjustment.
+No tempo/glasses/count/exercise recognition. Feet/hips assess CURRENT person
+against a trainer-sourced practice;no runtime trainer image or paired-demo gate.
 
-[Stance-affirmation-v1 results](../benchmarks/training-runs/2026-11-04/stance-affirmation-v1/RESULTS.md):
-**baseline2/4 to4/4 UCLA windows;2/2 Royal Navy cases.** Exact messages:
+[Consolidated results](../benchmarks/training-runs/2026-11-04/squat-components-v1/RESULTS.md):
 
-- "Move your feet a little farther apart."
-- "Good. Keep your feet at that width."
+- **Stance:** prior selected offline component preserved,still the1completed part.
+- **Hip:**2/2real following windows now affirm;2synthetic controls select reminder.
+  Real not-following accuracy unmeasured,no new image/model calls.
+- **Feet:** Form First1affirmation pass;Runna wrong-person stop BEFORE foot advice;
+  Royal Navy unrun.2of3allowed detections,no retries or retuning.
+- **Back:** HMR2.0b intermediate-spine estimator feasibility only;no install/run.
 
-Selected same-person-reference stance SETUP coaching only. One new pose detection,
-27cached pose records reused,unchanged model/rules,no training/generative calls/
-new videos.475tests+4subtests pass,two optional skips,existing warning. Review
-artifacts are in ignored benchmarks/private/stance-affirmation-v1/. Both sources
-are exposed;these six cases are not six independent people or fresh validation.
+494tests+4subtests pass,two optional skips,existing warning. No training/downloads.
+Partial behavior is not a full component or general professional-coaching pass.
 
-**Keep:** existing grounded measurement/target comparison,now connected to both
-specific coaching outcomes. **Learn:** missing affirmation was a response-policy
-gap;training the visual model was unnecessary for this useful increment.
+**Next bounded decision:** fix intended-person admission for the foot probe using
+one fixed person input or clearly single-person case,then evaluate unchanged
+foot criterion. No automatic crop/rerun/remaining call follows the stopped test.
+For hips,real not-following current movement is the remaining evaluation gap;
+any source can supply it,no paired image/person or bad-form catalogue required.
+Spine separately needs suitable evidence and asset/terms/runtime feasibility.
 
-No automatic next experiment or training. Before training,identify one measured
-remaining capability gap,keep the completed stance behavior protected,and show
-settings. Use source/family-separated data and grounded pose+reference+action
-supervision rather than asking a free-form VLM to invent geometry. This exposed
-regression panel must not be repurposed as fresh validation. Old12/36-update and
-joint hip/knee proposals remain on hold. Choose the next bounded step with Jose.
+Preserve completed stance and historical hip/foot/model results. No automatic
+training or revival of old12/36update/rejected weights. Settings must be shown
+before any future justified training. Complete-video coordination follows only
+after four component tests;it needs its own evaluation.

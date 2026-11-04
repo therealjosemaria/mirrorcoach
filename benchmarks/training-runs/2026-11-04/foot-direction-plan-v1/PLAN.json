@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "status": "GAP_NOT_READY_FOR_FULL_TWO_OUTCOME_BASELINE",
+  "question": "Can a reference-relative projected foot-direction component distinguish a selected slight-outward target from a clearly less-outward current direction and give a justified stance-direction message?",
+  "scope": "Preselected bodyweight squat;foot/toe direction only;English;two coaching outcomes;not width,heel contact,pressure,spinal posture or universal angle.",
+  "selected_reference": {
+    "source_unit": "foot-formfirst-cycle",
+    "frame_index": 0,
+    "bundle_path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/foot-only-v2-delivery/checked-foot-v2-additions-frame-bundle.tar",
+    "bundle_member": "foot-formfirst-cycle/frame-01.jpg",
+    "sha256": "dfab58885aab5ae03ba12dcb6657300b41f658f5ac1eb25abe5e66790e67e21e",
+    "source_pts_seconds": 30.708667000000002,
+    "native_size": [
+      332,
+      360
+    ],
+    "visual_review": "Foreground black-shirt demonstrator;both shoes visible with similar outward direction. Native prepared crop;no recrop/resize performed. Frontal/oblique projected shoe-axis reference,not a floor-plane angle.",
+    "admitted_role": "selected_reference"
+  },
+  "matching_current": {
+    "source_unit": "foot-formfirst-cycle",
+    "frame_index": 7,
+    "bundle_path": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/foot-only-v2-delivery/checked-foot-v2-additions-frame-bundle.tar",
+    "bundle_member": "foot-formfirst-cycle/frame-08.jpg",
+    "sha256": "44652f17225d5f84de873c878cc02b2dad496f7a6c938a55d8dcaf91028d7e60",
+    "source_pts_seconds": 35.166667000000004,
+    "native_size": [
+      332,
+      360
+    ],
+    "visual_review": "Foreground black-shirt demonstrator;both shoes visible with similar outward direction. Native prepared crop;no recrop/resize performed. Frontal/oblique projected shoe-axis reference,not a floor-plane angle.",
+    "admitted_role": "nonidentical_matching_current"
+  },
+  "different_direction_current": null,
+  "messages": {
+    "affirmation": "Good. Keep your toes slightly turned outward.",
+    "adjustment": "Turn your toes slightly outward to match the demonstration."
+  },
+  "cue_meaning": "Maintain or move toward the explicitly selected demonstration toe direction,not correct a universal fault. Direction-change claim requires an independently visible difference;ASR alone never supplies that label.",
+  "expected_outcomes": [
+    {
+      "case": "F-match",
+      "expected": "affirmation",
+      "evidence": "Form First30.708667sreference versus35.166667smatching current;distinct hashes;similar shoe direction."
+    },
+    {
+      "case": "F-adjust",
+      "expected": "adjustment_only_if_clear_less_outward_direction_is_admitted",
+      "current_frame": null,
+      "status": "UNFILLED_NOT_SCORED"
+    }
+  ],
+  "proposed_method": "Reuse existing MediaPipe heel-to-toe29to31and30to32chains with intended-person overlay review. Compare projected directions only within comparable view/stance;no anatomical/mirrored-side claim or calibrated3Dangle. Numeric measurement thresholds are not frozen because no executable adjustment test is admitted.",
+  "future_caps": {
+    "minutes": 30,
+    "new_pose_detections_max": 3,
+    "generative_calls": 0,
+    "training_updates": 0,
+    "additional_source_units_in_this_plan": 0
+  },
+  "future_processing_order": [
+    "Verify existing runtime/model assets and constructor withzeroimages",
+    "Only if the missing contrast is separately admitted and task/measurementrules frozen,process reference,review shoe landmarks,then current adjustment and matching images within3calls",
+    "Score both actual relation/action/message combinations;preserve existing stance-width results"
+  ],
+  "success": "Both admitted coaching cases must match visible evidence and selected reference;no width substitution,universal-angle/anatomical/pressure claims. No pass can be declared while F-adjust is missing.",
+  "stop": "Stop source search now at3units. No model testing,threshold fitting,manufactured different-direction label or training. A future test needs concrete missing contrast and unchanged stance protections;no automatic acquisition follows.",
+  "current_execution": {
+    "new_pose_calls": 0,
+    "generative_calls": 0,
+    "training_updates": 0
+  }
+}

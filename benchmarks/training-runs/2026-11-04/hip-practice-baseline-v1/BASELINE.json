@@ -1,0 +1,41 @@
+{
+  "cases": [
+    {
+      "id": "HF_FOLLOW",
+      "prediction": {
+        "phase": "descent",
+        "relationship": "hips_back_with_knee_bending",
+        "action": "affirmative_teaching",
+        "cue": "As you lower, move your hips back.",
+        "instruction_purpose": "guided_reference_practice",
+        "correction_needed": null,
+        "evidence": {
+          "hip_vertical_delta_pixels": 20.54461097717285,
+          "knee_bend_change_degrees": 59.15922383575307,
+          "hip_back_relative_ankle_delta_pixels": 9.78240966796875
+        }
+      },
+      "specific_affirmation_pass": false
+    },
+    {
+      "id": "WA_FOLLOW",
+      "prediction": {
+        "phase": "unresolved",
+        "relationship": "unresolved",
+        "action": "none",
+        "cue": null,
+        "instruction_purpose": null,
+        "correction_needed": null,
+        "evidence": {
+          "hip_vertical_delta_pixels": 1.6496872901916504,
+          "knee_bend_change_degrees": 31.08021337222206,
+          "hip_back_relative_ankle_delta_pixels": 14.568824768066406
+        }
+      },
+      "specific_affirmation_pass": false
+    }
+  ],
+  "affirmation_passes": 0,
+  "required": 2,
+  "new_pose_calls": 0
+}

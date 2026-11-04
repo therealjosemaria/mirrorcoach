@@ -1,0 +1,36 @@
+{
+  "status": "PROPOSED_ONLY_NOT_READY_NOT_AUTHORIZED_TO_EXECUTE",
+  "question": "On two independently admitted side-view images,does unchanged HMR2.0 infer distinct intermediate spine articulation in the visible back-bending direction rather than merely changing global torso inclination?",
+  "maximum_image_calls": 2,
+  "maximum_elapsed_seconds": 1800,
+  "batch_size": 1,
+  "precision": "float32",
+  "device": "cpu",
+  "optimizer_updates": 0,
+  "training": 0,
+  "model_sweeps": 0,
+  "extra_detector_calls": 0,
+  "rendering": "simple2D projected spine overlay;no OpenGL mesh renderer",
+  "input_pair": null,
+  "pair_status": "UNADMITTED:do not substitute the two existing positive hip-cycle images as a spinal-rounding contrast.",
+  "preconditions": [
+    "User-authorized dependency/model setup and model-licence review;no acceptance on user behalf.",
+    "Pin checkpoint+SMPL asset exact bytes/hashes,code revision and dependencies.",
+    "Admit2eligible training-pool side-view frames with visible back-shape difference independent of model output;comparable person/view/pose and clothing contour;freeze frame hashes,body boxes,expected direction and scoring before inference.",
+    "Zero-image load/output-extraction preflight must expose base SMPL spine joints before OpenPose remap.",
+    "Verify physical RAM/free memory;no simultaneous MLX/GPU workload."
+  ],
+  "metrics": [
+    "Finite pelvis/spine1/spine2/spine3/neck3D positions and local spine rotation matrices.",
+    "Projected chain overlay against visible person/back contour.",
+    "Three adjacent-chain internal angles and spine local-rotation differences after separating global orientation/scale;report as model-rig articulation,not vertebral curvature."
+  ],
+  "success": "Both images processed within cap,intermediate joints extracted from actual predicted body pose rather than invented interpolation,and qualitative articulation response agrees with predeclared independently visible back-shape difference. This is perception feasibility only,not a clinical/whole-squat coaching pass.",
+  "stop": [
+    "Any failed licence/input/identity/runtime precondition:zero image calls.",
+    "Any technical/resource/nonfinite failure:no retry,extra image,model switch or training.",
+    "RSS8GiB heuristic ceiling or system free memory<20%;actual device capacity must be verified first.",
+    "30minute initial probe ceiling including model load;no automatic setup/debug extension."
+  ],
+  "promotion": "A passing2-image feasibility probe cannot enable spoken corrections. It only justifies a separately bounded different-example perception/coaching task. No automatic training or parent milestone closure."
+}

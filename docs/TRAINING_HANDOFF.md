@@ -2,10 +2,30 @@
 
 **Archive date:** 3 November 2026 (UTC).
 **Repository:** `therealjosemaria/mirrorcoach`, private, branch `main`.
-**Current task:** stance-width affirmation/adjustment milestone completed on the
-selected examples. Read [NEXT_INCREMENT.md](NEXT_INCREMENT.md). Sole active
-product scope:specific squat-posture affirmation or evidence-backed adjustment.
-No tempo,glasses,count or exercise-recognition work.
+**Current task:** four-component preselected squat coach:preserved stance width,
+foot direction,hip positioning,and separate back/spine investigation. Two English
+coaching outcomes only:affirmation or sourced-practice adjustment. Current-person
+assessment for feet/hips requires no trainer target image or paired-demo prerequisite.
+Read [NEXT_INCREMENT.md](NEXT_INCREMENT.md). No tempo,glasses,count or recognition.
+
+## Latest: hip affirmation implemented; foot baseline stops on wrong person
+
+Read `../benchmarks/training-runs/2026-11-04/squat-components-v1/RESULTS.md`.
+Three workers prepared foot/hip/spine plans. User corrected unnecessary paired-
+reference gating;v2plans preserve v1history and assess current sourced practice.
+Hip baseline2/2real following windows now affirm specifically;two synthetic
+controls select practice reminder. Real not-following accuracy remains unmeasured.
+Zero new hip model calls. Foot uses existing MediaPipeworld landmarks in estimated
+body-relative plane:FD1affirmation pass,FD2wrong-person STOP,no foot prediction,
+FD3unrun;2of3allowed detections. No retries/retuning/training/downloads.
+494tests+4subtests pass,two optional skips,existing warning. Prior stance/hip
+results and raw coordinates unchanged. World-foot direction is not calibrated
+floor/toe yaw;hip-direction sign is not a calibrated tracker-noise threshold.
+Spine HMR2.0b candidate is pinned,not installed/run;SMPL asset/terms,dependencies
+and back-shape evidence remain unresolved. Overall1completed stance component,
+two partial components,back feasibility only. Next foot issue is intended-person
+selection;next hip evidence is real not-following current movement,no paired source
+needed. No automatic further calls,crop/retry,model acquisition or training.
 
 ## Latest result: stance-width affirmation and adjustment both work
 

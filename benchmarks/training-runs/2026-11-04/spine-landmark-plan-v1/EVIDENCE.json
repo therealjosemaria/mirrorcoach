@@ -1,0 +1,144 @@
+{
+  "status": "feasibility_only_no_model_assets_or_calls",
+  "checked_at_utc": "2026-11-04T07:26:12.580185+00:00",
+  "candidate": {
+    "name": "HMR2.0b / 4D-Humans",
+    "repository": "shubham-goel/4D-Humans",
+    "code_revision": "efe18deff163b29dff87ddbd575fa29b716a356c",
+    "default_checkpoint": "logs/train/multiruns/hmr2/0/checkpoints/epoch=35-step=1000000.ckpt",
+    "checkpoint_sha256": null,
+    "checkpoint_size_bytes": null,
+    "checkpoint_status": "Not downloaded;exact weight identity/hash must be frozen before any future image call.",
+    "download_entry": "https://www.cs.utexas.edu/~pavlakos/4dhumans/hmr2_data.tar.gz",
+    "body_model": "Separately licensed neutral SMPL basicModel_neutral_lbs_10_207_0_v1.0.0.pkl / SMPL_NEUTRAL.pkl"
+  },
+  "spine": {
+    "chain_global_indices": [
+      0,
+      3,
+      6,
+      9,
+      12
+    ],
+    "names": [
+      "pelvis",
+      "spine1",
+      "spine2",
+      "spine3",
+      "neck"
+    ],
+    "spine_body_pose_rotation_indices": [
+      2,
+      5,
+      8
+    ],
+    "meaning": "Coarse internal SMPL body-rig joints and image-inferred local rotations,not directly detected skin markers or named vertebral levels.",
+    "not_interpolation": "Image head predicts joint rotations and shape;body model regresses rest joints from shape and applies kinematics. Intermediate joints are not created by linearly interpolating shoulder/hip landmarks.",
+    "extraction_requirement": "Retain base smplx.SMPLLayer joint output before HMR2 wrapper OpenPose remapping,using frozen predicted body pose/shape. Inspect exact SMPL asset joint ordering before use.",
+    "limit": "Plausible inferred spine pose can be prior-driven;noncollinear joints or changing segment angles do not validate true spinal curvature,clinical alignment or corrective coaching."
+  },
+  "local": {
+    "architecture": "arm64",
+    "system_torch": "2.11.0",
+    "system_numpy": "2.3.4",
+    "missing_system_packages": [
+      "hmr2",
+      "smplx",
+      "pytorch-lightning",
+      "timm",
+      "yacs",
+      "detectron2",
+      "pyrender"
+    ],
+    "repo_and_mlx_envs_hmr2_smplx_torch": "absent",
+    "hmr2_cache_exists": false,
+    "shallow_smpl_asset_search": "No neutral model in explicit cache/private known locations;not exhaustive personal-document search.",
+    "disk_available_gib": 21,
+    "physical_memory": "Project context says16GiB;current sysctl read sandbox-blocked,not freshly verified.",
+    "cpu": "Official demo selects CPU when CUDA absent;actual local loading/speed unverified.",
+    "mps": "Not verified or proposed for first probe.",
+    "memory": "Approx0.63B-parameter ViT backbone by architecture arithmetic implies about2.5GB fp32 backbone weights before head,checkpoint duplication,activations and dependencies. Full load/RSS unmeasured;4\u20138GiB working-process estimate is heuristic and transient load may exceed it."
+  },
+  "license": {
+    "repository": "MIT",
+    "smpl": "Separate provider model licence/registration and intended-use review required;no model asset or agreement established locally.",
+    "checkpoint": "Do not infer that repository MIT alone settles all checkpoint/training-data/body-model terms. Review distribution terms before download/use.",
+    "accepted_terms": false,
+    "created_account": false
+  },
+  "source_evidence": [
+    {
+      "url": "https://github.com/shubham-goel/4D-Humans/blob/efe18deff163b29dff87ddbd575fa29b716a356c/README.md",
+      "supports": "HMR2.0b default checkpoint,asset registration,reference Python3.10 environment;actual checkpoint not downloaded."
+    },
+    {
+      "url": "https://github.com/shubham-goel/4D-Humans/blob/efe18deff163b29dff87ddbd575fa29b716a356c/hmr2/models/hmr2.py",
+      "supports": "Image-conditioned backbone/head predicts body pose and shape;SMPL forward produces joints/mesh;constructor supports init_renderer=False."
+    },
+    {
+      "url": "https://github.com/shubham-goel/4D-Humans/blob/efe18deff163b29dff87ddbd575fa29b716a356c/hmr2/models/heads/smpl_head.py",
+      "supports": "Image features drive transformer readout of joint rotation parameters;body_pose excludes global root."
+    },
+    {
+      "url": "https://github.com/shubham-goel/4D-Humans/blob/efe18deff163b29dff87ddbd575fa29b716a356c/hmr2/models/smpl_wrapper.py",
+      "supports": "Default forward remaps base joints to OpenPose and extra joints;spine1/2/3 not retained in primary OpenPose map."
+    },
+    {
+      "url": "https://github.com/shubham-goel/4D-Humans/blob/efe18deff163b29dff87ddbd575fa29b716a356c/demo.py",
+      "supports": "Official CPU fallback exists;Detectron2 default detection can be avoided in a future fixed-admitted-box image runner."
+    },
+    {
+      "url": "https://github.com/shubham-goel/4D-Humans/blob/efe18deff163b29dff87ddbd575fa29b716a356c/hmr2/models/backbones/vit.py",
+      "supports": "ViT dimensions1280,32blocks,16heads,input256x192;memory estimate only."
+    },
+    {
+      "url": "https://github.com/shubham-goel/4D-Humans/blob/efe18deff163b29dff87ddbd575fa29b716a356c/setup.py",
+      "supports": "smplx==0.1.28,PyTorch/Lightning/timm/yacs/pyrender etc required."
+    },
+    {
+      "url": "https://github.com/shubham-goel/4D-Humans/blob/efe18deff163b29dff87ddbd575fa29b716a356c/LICENSE.md",
+      "supports": "MIT licence covers repository software;does not grant separate SMPL-model rights."
+    },
+    {
+      "url": "https://github.com/vchoutas/smplx/blob/main/smplx/joint_names.py",
+      "supports": "SMPL joint names:pelvis0,spine1=3,spine2=6,spine3=9,neck12;main was read,not separately revision-pinned."
+    },
+    {
+      "url": "https://github.com/vchoutas/smplx/blob/main/smplx/lbs.py",
+      "supports": "Shape-conditioned template joint regression and kinematic transforms;not shoulder\u2013hip linear point interpolation."
+    },
+    {
+      "url": "https://smpl.is.tue.mpg.de/",
+      "supports": "Provider registration/licence agreement required for model/tool downloads;commercial licensing has separate contact. No terms accepted."
+    }
+  ],
+  "existing_positive_assets": [
+    {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/hawkes-6.jpg",
+      "source_id": "oN0mB5oLXHY",
+      "source_pts_seconds": 58.08,
+      "role": "positive held-squat example only;not admitted as a curvature contrast",
+      "sha256": "91902836442e6d832f254fe6c8c4a302418b7dc8fe2b475dd14f9df57e55ce90"
+    },
+    {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/healthfx-0.jpg",
+      "source_id": "t_QsjDtqHN4",
+      "source_pts_seconds": 64.6,
+      "role": "positive squat-cycle endpoint only;not admitted as a curvature contrast",
+      "sha256": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f"
+    },
+    {
+      "path": "benchmarks/private/hip-pattern-readiness-v1/healthfx-1.jpg",
+      "source_id": "t_QsjDtqHN4",
+      "source_pts_seconds": 65.666667,
+      "role": "positive squat-cycle endpoint only;hip/torso change does not establish spinal rounding",
+      "sha256": "beef5b787eb5fd04b055c020a8247a59fca16e60e2b5a58f4a7c7df6e26086fd"
+    }
+  ],
+  "pair_gap": "No admitted same-person same-view comparable-pose pair with independently visible back-shape difference. Existing dual-view packet declares0observed-defect-correction examples. Hawkes side view57.8\u201359.18 is positive maintenance;Athletic dense packet22.8\u201325.8 does not establish the later narrated too-low example.",
+  "existing_packet": "benchmarks/training-runs/2026-11-03/paired-torso-v1/packet-compact.json",
+  "no_downloads": true,
+  "no_installs": true,
+  "no_inference": true,
+  "no_training": true
+}

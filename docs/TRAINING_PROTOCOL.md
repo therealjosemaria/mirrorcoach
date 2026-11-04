@@ -1,5 +1,24 @@
 # Training and development protocol
 
+Latest user clarification:feet/hips use professional-source practices as explicit
+criteria applied to CURRENT image/movement. A second trainer target image or a
+same-person paired demonstration is not required. Do not make a bad-form catalogue,
+separate reviewer or manual timestamps a prerequisite. Reference-relative stance
+remains its own preserved task;criterion-based tasks need their own frozen meaning.
+Still distinguish sourced instruction from observed following/not-following evidence.
+Positive-only real baselines may proceed as partial evidence;synthetic adjustment
+controls do not establish real correction accuracy. Never declare full2-outcome
+validation from always-affirmable examples. User-facing outcomes stay affirmation
+and sourced adjustment;internal invalid evidence is not silently praised.
+
+Latest parallel-worker cycle and bounded baselines are in squat-components-v1/.
+Hip2/2real affirmations plus2synthetic controls;foot1positive then wrong-person
+stop at2of3detections. Back/spine feasibility only. No training. Learn from the
+avoidable multi-person admission:select assessable single-person cases for an
+initial geometry probe unless intended-person selection is itself the task.
+Do not change crops/actors/rules after a scored stop. Preserve raw failures and
+unrun cases. New3Dfeatures must be distinguished from calibrated physical angles.
+
 Current user scope:squat posture only,one complete component at a time,with two
 coaching outcomes:specific affirmation or evidence-backed adjustment. Stance width
 was explicitly chosen before back posture because existing evidence worked.

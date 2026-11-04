@@ -1,0 +1,99 @@
+{
+  "started_at_utc": "2026-11-04T07:42:45.654977+00:00",
+  "maximum_seconds": 1800,
+  "question": "Do existing predicted3D heel/toe vectors in a current-person body-relative plane agree with three visibly outward-foot source examples?",
+  "task": "Selected slight-outward-toe bodyweight-squat setup practice;single current image,no target image.",
+  "messages": {
+    "affirmation": "Good. Keep your toes slightly turned outward.",
+    "adjustment": "Turn your toes slightly outward."
+  },
+  "cases": [
+    {
+      "id": "FD1",
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/foot-practice-baseline-v1/FD1.jpg",
+      "sha256": "dfab58885aab5ae03ba12dcb6657300b41f658f5ac1eb25abe5e66790e67e21e",
+      "image_size": [
+        332,
+        360
+      ],
+      "source_id": "TJ3Vdv0Acaw",
+      "source_seconds": 30.708667000000002,
+      "expected": "affirmation",
+      "expected_message": "Good. Keep your toes slightly turned outward.",
+      "intended_person_hip_box": [
+        0.35,
+        0.35,
+        0.85,
+        0.85
+      ]
+    },
+    {
+      "id": "FD2",
+      "path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/foot_position_training_2026-11-03/frames/foot-only-runna-toe-direction/7.jpg",
+      "sha256": "ec9a3bf096736bf592c613408f057d91c365f4da688cce6c33e4d2eee28f60c3",
+      "image_size": [
+        854,
+        480
+      ],
+      "source_id": "P-yaD24bUE8",
+      "source_seconds": 16.759999999999998,
+      "expected": "affirmation",
+      "expected_message": "Good. Keep your toes slightly turned outward.",
+      "intended_person_hip_box": [
+        0.25,
+        0.25,
+        0.53,
+        0.85
+      ]
+    },
+    {
+      "id": "FD3",
+      "path": "/Users/josemosciaro/meta_pt/benchmarks/private/stance-source-review-v1/navy-frame-04.jpg",
+      "sha256": "dadad7e7be0ff67701c4574695aa5a3f9034465d679a6033d78691a51e103ee2",
+      "image_size": [
+        640,
+        360
+      ],
+      "source_id": "9jzO-mRvLok",
+      "source_seconds": 14.76,
+      "expected": "affirmation",
+      "expected_message": "Good. Keep your toes slightly turned outward.",
+      "intended_person_hip_box": [
+        0.35,
+        0.25,
+        0.65,
+        0.85
+      ]
+    }
+  ],
+  "basis": "u=normalize(shoulder_midpoint-ankle_midpoint);lateral=normalize(mean(left-minus-right shoulder and hip vectors) projected perpendicular to u);foot axes=normalized heel-to-toe projected perpendicular to u;left outward=dot(left_axis,lateral),right outward=-dot(right_axis,lateral).Both positive=>affirmation;otherwise=>practice suggestion.",
+  "limits": "This is a model-estimated body plane,not gravity/floor calibration or precise toe yaw/slightness magnitude. Three positive sources cannot establish correction accuracy. Model accuracy under camera changes is unverified. No whole-squat judgement.",
+  "minimum_visibility": 0.6,
+  "degenerate_vector_epsilon": 1e-08,
+  "configuration": {
+    "static_image_mode": true,
+    "model_complexity": 1,
+    "smooth_landmarks": false,
+    "enable_segmentation": false,
+    "min_detection_confidence": 0.5
+  },
+  "mediapipe": "0.10.21",
+  "model_assets": {
+    "modules/pose_landmark/pose_landmark_full.tflite": {
+      "sha256": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+      "bytes": 6440512
+    },
+    "modules/pose_detection/pose_detection.tflite": {
+      "sha256": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c",
+      "bytes": 2959046
+    }
+  },
+  "caps": {
+    "new_pose_calls": 3,
+    "training_updates": 0,
+    "generative_calls": 0,
+    "new_videos": 0
+  },
+  "early_stop": "Inspect intended-person2Doverlay and estimated3Dgeometry after each case before continuing;first wrong/unreliable outcome stops with no retries/model/crop/rule changes.",
+  "source_plan": "benchmarks/training-runs/2026-11-04/foot-direction-plan-v2/PLAN.json"
+}

@@ -1,9 +1,37 @@
 # Mirror PT: current agent instructions
 
-Current user scope is ONLY useful squat-posture coaching: specific affirmation
-when the assessed component matches its supported target,or an evidence-backed
-adjustment. English only. No tempo,glasses,count or exercise-recognition work.
-The user explicitly selected stance width to finish one component before others.
+Current user scope:preselected bodyweight squat,with4components:stance width,
+foot direction,hip positioning,and back posture. English only;two coaching
+outcomes:specific affirmation or sourced-practice adjustment. No tempo,glasses,
+count or exercise-recognition work. User explicitly authorized3workers for feet,
+hips and separate spine-landmark investigation,then conditional baseline execution.
+For feet/hips,a trainer instruction defines a practice assessed on the CURRENT
+person/image/movement. No runtime trainer target image,same-person paired-demo
+prerequisite,wrong-form catalogue or mandatory manual timestamps/reviewer.
+The earlier reference-relative stance task stays unchanged;do not silently alter it.
+
+Latest hip-practice-baseline-v1:2/2real following windows (Healthfx/Washington)
+give "Good. Your hips are moving back as you lower." Two synthetic controls
+select "As you lower, move your hips back." Real not-following accuracy UNMEASURED.
+Zero new model calls/training. New isolated policy uses knee-bending evidence and
+hip-back direction,not the old hip-down/cue-phase gate. Old Washington W1FAIL and
+W2UNRUN remain frozen. This is partial hip coaching,not a completed second component.
+
+Latest foot-practice-baseline-v1:body-relative world-landmark hypothesis,FD1Form
+First outward-foot affirmation passes;FD2Runna stops because detector selects
+male trainer instead of intended woman. No foot prediction emitted onFD2;FD3Navy
+UNRUN. Exactly2of3allowed new detections,no retries/training/retuning. Inspect
+FD2overlay/person-selection error before next work. No automatic crop/rerun or
+spending the remaining call. This is partial feasibility,not correction validation.
+494tests+4subtests pass,two optional skips,existing warning;new code isolated.
+
+Spine plan:spine-landmark-plan-v1 pins HMR2.0b/4D-Humans candidate only;no assets,
+deps or inference. Separate SMPL terms/assets and suitable image evidence remain
+unresolved. Inferred spine1/2/3joints are not validated vertebral curvature.
+Read squat-components-v1/RESULTS.md and the two actual baseline results under
+benchmarks/training-runs/2026-11-04/. Overall stance remains the1completed narrow
+offline component;hips/feet partial,back feasibility only. No automatic training,
+new source/model acquisition or restart of old12/36update/rejected branches.
 
 Latest stance-affirmation-v1 completed:baseline2/4 to4/4 UCLA windows,plus2/2
 Royal Navy cases. Two outputs:"Move your feet a little farther apart." and

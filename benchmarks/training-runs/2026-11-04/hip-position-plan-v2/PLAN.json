@@ -1,0 +1,207 @@
+{
+  "schema_version": 2,
+  "status": "criterion_defined_cache_only_implementation_ready_real_adjustment_evaluation_unmeasured",
+  "created_at_utc": "2026-11-04T07:32:17.676486+00:00",
+  "supersedes": "hip-position-plan-v1 paired-target admission requirement only;v1 and all historical results remain preserved.",
+  "question": "Given a known bodyweight-squat exercise and a current lowering observation,does the person move the hips back relative to the feet,following the supported practice?",
+  "criterion": {
+    "practice": "Move the hips back as you lower into this unloaded squat.",
+    "source_support": [
+      {
+        "name": "Healthfx — Body Squat, a physiotherapy perspective — side-view prisoner squat",
+        "source_id": "t_QsjDtqHN4",
+        "ASR_segment": 13,
+        "ASR_range_seconds": [
+          54.52,
+          60.2
+        ],
+        "quote": "and I'm reaching back with my bum as I come down"
+      },
+      {
+        "name": "Washington Park Chiropractic — How to Perform a Squat / Part3:The Air Squat",
+        "source_id": "MdUaeVJGyR0",
+        "ASR_segment": 4,
+        "ASR_range_seconds": [
+          21.08,
+          24.56
+        ],
+        "quote": "We're going to push our hips down and back"
+      }
+    ],
+    "provenance": "Existing checked source/ASR receipts;ASR not independently heard,presenter qualifications unverified. Official training_pool and exposed roles retained.",
+    "not_required": [
+      "No runtime trainer target image",
+      "No paired good/bad image examples",
+      "No same-person target comparison",
+      "No catalogue of faults or manual user timestamps"
+    ],
+    "meaning": "Selected source-supported practice,not universal anatomical hip offset,clinical fault,safety claim or full-squat correctness."
+  },
+  "messages": {
+    "following": "Good. Your hips are moving back as you lower.",
+    "not_following": "As you lower, move your hips back."
+  },
+  "runtime_input": "Current short temporal observations of one intended person,with known squat context and explicit supported view/facing. Two frames can estimate a change;they are current observations,not a reference-versus-person pair.",
+  "assessment": {
+    "following": "During an admitted actual lowering movement,visible hip position moves backward relative to the foot beyond the frozen measurement resolution.",
+    "not_following": "During an admitted actual lowering movement,usable current evidence shows no backward hip movement or movement forward instead. Do not substitute missing/noisy evidence for this claim.",
+    "exclude_from_motion_scoring": "Still/preparation,ascent and held-bottom observations alone do not establish following/not-following of a lowering-motion criterion. They are not negative posture labels or a third coaching response.",
+    "delivery": "Store the grounded observation separately from delivery. With supplied known ongoing squat context,the selected message may be given before/during/between sets. No hard instantaneous descent-phase speaking gate."
+  },
+  "comparison_to_existing": {
+    "reuse": "Existing cached foreground hip/knee/ankle/heel/toe landmarks,hip-minus-ankle coordinate and explicit image-left facing.",
+    "separate_from_old_gate": "The new criterion does not require the unrelated old3pixel hip-down condition to emit teaching. Preserve old describe() results unchanged;implement any new criterion policy separately.",
+    "numeric_status": "No new thresholds selected or tuned here. Reuse measured signed relative movement as source evidence;freeze any measurement-resolution and lowering-admission values before future execution. A3pixel observation margin is not an anatomical target."
+  },
+  "frames": {
+    "healthfx_full0": {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-0.jpg",
+      "sha256": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f",
+      "source_pts_seconds": 64.6
+    },
+    "healthfx_full1": {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-1.jpg",
+      "sha256": "beef5b787eb5fd04b055c020a8247a59fca16e60e2b5a58f4a7c7df6e26086fd",
+      "source_pts_seconds": 65.666667
+    },
+    "healthfx_full2": {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-2.jpg",
+      "sha256": "0873ef581a18c0c796f04041553e7d0045c9c4a9e8d876ae5365df6fb619f39a",
+      "source_pts_seconds": 67.3
+    },
+    "healthfx_full3": {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-3.jpg",
+      "sha256": "4622dae894a60e5bea101aac2a178349a45ffe14315a0d81534ad3bd8a113dea",
+      "source_pts_seconds": 68.366667
+    },
+    "washington_frame0": {
+      "path": "benchmarks/private/posture-priority-reset-v1/washington-knee-direction-4.jpg",
+      "sha256": "abd5d8ff4da57fda54932b774c314a9245604b176ec38ca705fe65222abd6f37",
+      "source_pts_seconds": 37.245125
+    },
+    "washington_frame1": {
+      "path": "benchmarks/private/posture-priority-reset-v1/washington-knee-direction-5.jpg",
+      "sha256": "7f82b1fb67ef2aa92f0bb887ecd6a2d4cb13351fcd8cd0222efb40f64b5b3668",
+      "source_pts_seconds": 39.665125
+    }
+  },
+  "baseline_cases": [
+    {
+      "id": "HF_FOLLOW",
+      "current_frames": [
+        "healthfx_full0",
+        "healthfx_full1"
+      ],
+      "source_seconds": [
+        64.6,
+        65.666667
+      ],
+      "expected_outcome": "following",
+      "expected_message": "Good. Your hips are moving back as you lower.",
+      "saved_evidence": {
+        "hip_back_pixels": 9.78240966796875,
+        "knee_bend_degrees": 59.15922383575307,
+        "hip_down_pixels": 20.54461097717285
+      },
+      "status": "Source-admitted lowering window;cached raw poses available."
+    },
+    {
+      "id": "WA_FOLLOW",
+      "current_frames": [
+        "washington_frame0",
+        "washington_frame1"
+      ],
+      "source_seconds": [
+        37.245125,
+        39.665125
+      ],
+      "expected_outcome": "following",
+      "expected_message": "Good. Your hips are moving back as you lower.",
+      "saved_evidence": {
+        "hip_back_pixels": 14.568824768066406,
+        "knee_bend_degrees": 31.08021337222206,
+        "hip_down_pixels": 1.6496872901916504
+      },
+      "status": "Source-admitted endpoint lowering comparison;cached raw poses available. Sparse endpoints do not prove uninterrupted descent. Old strict-phase W1FAIL stays unchanged."
+    },
+    {
+      "id": "NO_BACK_CONTROL",
+      "status": "Proposed synthetic measurement-control only,not real footage,not run.",
+      "input": "An explicitly admitted lowering observation with zero hip-back change,using a clearly synthetic decision fixture.",
+      "expected_outcome": "not_following",
+      "expected_message": "As you lower, move your hips back.",
+      "claim_limit": "Tests policy branch only. Cannot count as a real coaching-quality success or substitute for later actual current footage."
+    }
+  ],
+  "real_not_following_window": {
+    "status": "Not established in inspected existing Healthfx/Washington/Hawkes windows.",
+    "not_a_pair_gap": "The criterion does not need any target image. The remaining limitation is actual observation coverage of the not-following branch,not missing pairs.",
+    "no_relabelling": "Healthfx ascent/upright,Washington upright and Hawkes bottom hold cannot be relabelled as absent hip-back during lowering."
+  },
+  "readiness": {
+    "can_implement_cache_only_baseline_now": true,
+    "can_use_cached_HF_WA_raw_poses": true,
+    "can_claim_two_outcome_real_footage_validation_now": false,
+    "can_train_now": false,
+    "next": "Implement the isolated criterion-to-two-message policy and test the2cached following windows plus explicitly synthetic branch control. Freeze exact runner/code/numeric observation settings before execution. Report real2case behavior separately from synthetic mechanism behavior. No mandatory paired-target data hunt."
+  },
+  "future_proposed_caps": {
+    "maximum_minutes": 25,
+    "maximum_new_pose_calls": 3,
+    "recommended_first_baseline_new_pose_calls": 0,
+    "maximum_generative_calls": 0,
+    "maximum_training_updates": 0,
+    "maximum_new_videos": 0,
+    "maximum_retries": 0,
+    "stop": "First integrity,resource,unsupported-source or behavioral failure;no threshold retuning or automatic expansion. Constructor-only preflight before any separately authorized new detection."
+  },
+  "protected_paths_sha256": {
+    "benchmarks/private/hip-back-guidance-v1/full0.json": "638e8fcc136e12f25d6e1a163c3281be3ef17f025c320270b606e4c539f1466d",
+    "benchmarks/private/hip-back-guidance-v1/full1.json": "834ea42172f5e31447e21d20c6b86f2a2507a14344d2b4b53c34d7614d003e08",
+    "benchmarks/private/hip-back-guidance-v1/full2.json": "4263c7f30c15059a4b6fb720a9cc66440ca34937cadc46a6a352fa901fdddaba",
+    "benchmarks/private/hip-back-guidance-v1/full3.json": "a4f56fa7d9db8b9e30d3004731c60a23a97d689bfb91b2219118570f3700eccb",
+    "benchmarks/private/hip-back-guidance-v1/torso0.json": "daa3780757283fbc387e0dc6456ae706abe4dd473a92b8b3175d9fd1778ac992",
+    "benchmarks/private/hip-back-guidance-v1/torso1.json": "47dfaa3679e8e29ba83f543dc6b99634c2ebe8cb792ee92a0548553dc04f34bf",
+    "benchmarks/private/hip-back-transfer-v1/frame0.json": "ccd039b7c419f77753c9a20e76eb50e01e33f10232e3d4ad27a5dfa7552bcf9b",
+    "benchmarks/private/hip-back-transfer-v1/frame1.json": "80dd7a6da075aa0e9372ca75d7f179b24467b14efba48538b5cb49ea3772dde1",
+    "benchmarks/private/hip-pattern-readiness-v1/hawkes-6.jpg": "91902836442e6d832f254fe6c8c4a302418b7dc8fe2b475dd14f9df57e55ce90",
+    "benchmarks/private/hip-pattern-readiness-v1/hawkes-7.jpg": "b02a6350a062867590aa34f920f0c21cddfcdc0f41af14c9b9cf98d85592a5ca",
+    "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-0.jpg": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f",
+    "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-1.jpg": "beef5b787eb5fd04b055c020a8247a59fca16e60e2b5a58f4a7c7df6e26086fd",
+    "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-2.jpg": "0873ef581a18c0c796f04041553e7d0045c9c4a9e8d876ae5365df6fb619f39a",
+    "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-3.jpg": "4622dae894a60e5bea101aac2a178349a45ffe14315a0d81534ad3bd8a113dea",
+    "benchmarks/private/posture-priority-reset-v1/washington-knee-direction-4.jpg": "abd5d8ff4da57fda54932b774c314a9245604b176ec38ca705fe65222abd6f37",
+    "benchmarks/private/posture-priority-reset-v1/washington-knee-direction-5.jpg": "7f82b1fb67ef2aa92f0bb887ecd6a2d4cb13351fcd8cd0222efb40f64b5b3668",
+    "benchmarks/training-runs/2026-11-03/posture-decision-panel-v1/panel.json": "3ae41aaac11915f1c0ccc33ad601e49b295daa3783d48e715a26010b636b3dec",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/PLAN.json": "3f44998a4c250099b178c963fc57e80a4a13a510f808d3bbfa512a78276ce9b0",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/POSE_EVIDENCE.json": "5cfd351358a27d7e9d93c2082bfb4c620b80b4a9544a2cceb9f644a30320d8e5",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/RESULTS.md": "57c1a02ec8ad80b7d16c61c903bd415c7b44558cb8b46482d0ea12120e1407dc",
+    "benchmarks/training-runs/2026-11-04/hip-back-guidance-v1/SUMMARY.json": "e8d1db0416f4807a31d7d8417b07ceeaaf0e574f9ad72a82ee11a5527d346ef3",
+    "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/PLAN.json": "d38c70f6e48b75c5abc36f1f9f67dfb69140440be5f8ce80bd18cf3515350765",
+    "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/POSE_EVIDENCE.json": "ad2c8595aae949a08a6bc258e0840acc3caa0577585104057d14ca2708ebc211",
+    "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/RESULTS.md": "2f218888e708f63db0222fe349f77bbf12331e7a265a972e61820af720c162da",
+    "benchmarks/training-runs/2026-11-04/hip-back-transfer-v1/SUMMARY.json": "6ad67aa073255b1a970fffadd186c4399369310508501279ef0b7cc3b2af3023",
+    "benchmarks/training-runs/2026-11-04/hip-pattern-readiness-v1/CONTRACT.json": "f00cf59caeaae0ef350d31af8fb8e4df712a32f78cb49ceaac95415843cbc4f1",
+    "benchmarks/training-runs/2026-11-04/posture-priority-reset-v1/SOURCE_REVIEW.json": "bcd6f13df388560b96e60cd327c0762ccc411e2f184b8aa2167af3e190dfaecf",
+    "benchmarks/training-runs/2026-11-04/stance-affirmation-v1/CONTRACT.json": "e33624feae07f34d840046e388913e0eeb3fe886d6225729ad8b7b1200ee7ed4",
+    "benchmarks/training-runs/2026-11-04/stance-affirmation-v1/RESULTS.md": "25e92bf17eb8e3ae2a8c61dec18164ec0f093826a3e5c841875e58c2d174f7f9",
+    "mirrorcoach/hip_back_guidance.py": "8b33a61a7843a3e82371da83b126d9042961ed62d188c2b358d0366d3464bd04",
+    "mirrorcoach/stance_feedback.py": "661762d308c37d58dbfd7db865e904e73103b6a4128c426826439c2c8c93480a",
+    "mirrorcoach/stance_reference.py": "de067092ca55e0fb8a2e071f2d5c229768a813f1ced107676e776e660e8e801a",
+    "benchmarks/training-runs/2026-11-04/hip-position-plan-v1/PLAN.json": "4c8bb7a21f249c51e4b47a810f1a20b38621e957d7c7e6ca8b1c695cf7ad60ea",
+    "benchmarks/training-runs/2026-11-04/hip-position-plan-v1/EVIDENCE.md": "5c4bf546717396e9f245c574c7db00fef7bdee41b4f2d65e404fdcda5668d6ef",
+    "benchmarks/training-runs/2026-11-04/hip-position-plan-v1/EVIDENCE_FREEZE.json": "a42a2c4871fa64d57a965a723fe9120ccb95c47ba194d3a8f105ebf6f376b9c0",
+    "benchmarks/training-runs/2026-11-04/hip-position-plan-v1/VERIFICATION.json": "8704db5d992862a4a18b40bf5af222a8da769f11fbf152d38337dd9f902ede44",
+    "mirrorcoach/exercise_context_teaching.py": "98e091d5e70a32c02ec5759cae51a2aaae7f9efafeda95ea9b84101bb8e0075d",
+    "tests/test_hip_back_guidance.py": "d7d28ac8e24e301a1d3e6993d76887a13ee94672d1e8d4024e5b16eda0f10f32"
+  },
+  "verification": {
+    "checked_local_paths": 38,
+    "current_frames_hash_verified": 6,
+    "v1_preserved": true,
+    "shared_files_changed": false,
+    "new_pose_calls": 0,
+    "generative_calls": 0,
+    "training_updates": 0
+  }
+}
