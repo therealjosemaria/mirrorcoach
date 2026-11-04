@@ -6,6 +6,13 @@
 Mirror PT is the product name; existing `mirrorcoach` package and CLI identifiers
 are retained for compatibility.
 
+**Latest joint replay:** one continuous23.8sHealthfx front/side demonstration has
+four appropriate selected affirmations with sequentialEnglishspeech and captions.
+Two newfrontdetections,threecachedsideposes,no training. These are fourchecked
+moments,not per-rep acceptance or continuouscoaching validation. A newly requested
+child adds measurement/referenceoverlays,per-rep coverage and a real setupcorrection.
+See [joint replay results](benchmarks/training-runs/2026-11-04/four-component-set-replay-v1/RESULTS.md).
+
 **Latest tested increment:** selected squat torso-inclination feedback gives
 "Good. Keep your chest lifted." on one existing real positive frame;two synthetic
 extra-forward anglecontrols give"Lift your chest a little." No new inference or
@@ -34,7 +41,7 @@ and [current handoff](docs/TRAINING_HANDOFF.md).
 one nonrepeating cue in an exposed offline replay; also one narrow hip-back
 movement teaching event on Healthfx footage with three controls. General posture
 assessment and a reliable integrated personal trainer remain unvalidated. The
-latest engineering suite has 504 passing tests plus four subtests (two optional
+latest engineering suite has 528 passing tests plus four subtests (two optional
 skips);that count is not coaching accuracy.
 
 **Earlier hardware/prototype evidence:** Gen 1 glasses video and simultaneous app

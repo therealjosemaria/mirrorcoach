@@ -1,5 +1,27 @@
 # Mirror PT: current agent instructions
 
+Latest four-component-set-replay-v1 completed on one continuous Healthfxsource
+49–72.8s:4selectedchecks agree with visible positive execution;4Englishspoken
+affirmations fit sequentially with1.6–4.647squietgaps,zerooverlap/discards.
+Exactly2newfrontdetections plus3cachedsideposes,unchanged4policies.528tests+
+4subtests pass,twooptional skips,existing warning. Read its RESULTS.md,raw
+decisions,SCHEDULE.json,MEDIA_VERIFICATION.json and VERIFICATION.json. Source
+front/sideview windows explicitly supplied;not everyframe/rep assessed. No actual
+correction was triggered;correctionqueue behavior has24syntheticunit tests.
+No per-rep acceptance rate or fittedbellcurve exists in that completed replay.
+
+Latest user now authorizes a separately bounded child:mathematical lines,current
+measurements/storedreferences/tolerances and per-rep reference-match coverage;
+find/test one real corrective opportunity from the existing100collection(one
+component is enough). First admitted candidate is the sameHealthfx49–50s narrower
+setup toward its selected55.2s stance,with unchanged10%reference criterion.
+Independent source/rep-window review is in four-component-measurement-v2/;no new
+inference yet there. Use existing source/processor/assets;freeze newcall/data caps
+and expectedlabels before testing. Preserve v1sparse outputs;do not retroactively
+claim allreps accepted. A tolerance band is not a learnedGaussian or proof of
+correctness;differentviews/depths require expliciteligibility. Spinalrounding,
+training,new sourceacquisition or modelchanges are not part of this request.
+
 Latest user-authorized torso-inclination-feedback-v1 PASSED its partial baseline:
 one real Healthfx67.300s positive =>"Good. Keep your chest lifted.";two explicitly
 synthetic anglecontrols =>"Lift your chest a little." No new model calls/training.

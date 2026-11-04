@@ -1,0 +1,39 @@
+{
+  "component": "stance",
+  "source_id": "t_QsjDtqHN4",
+  "evidence_time": 56.1,
+  "prediction": {
+    "outcome": "affirmation",
+    "message": "Good. Keep your feet at that width."
+  },
+  "error": null,
+  "expected": {
+    "outcome": "affirmation",
+    "message": "Good. Keep your feet at that width.",
+    "basis": "Both front frames show retainedfootplacement and comparable shoulders;selected same-person reference,not universalwidth."
+  },
+  "passed": true,
+  "measurements": [
+    {
+      "observable": true,
+      "shoulder_span_pixels": 49.497108459472656,
+      "ankle_span_pixels": 70.62713623046875,
+      "ratio": 1.4268941849057097,
+      "minimum_visibility": 0.8297293186187744
+    },
+    {
+      "observable": true,
+      "shoulder_span_pixels": 49.61214065551758,
+      "ankle_span_pixels": 72.09291458129883,
+      "ratio": 1.4531304964620806,
+      "minimum_visibility": 0.6965464353561401
+    }
+  ],
+  "comparison": {
+    "relationship": "matches",
+    "observation": "The measured stance matches the selected reference within the declared tolerance.",
+    "action": "none",
+    "cue": null,
+    "relative_ratio": 1.0183870057316862
+  }
+}

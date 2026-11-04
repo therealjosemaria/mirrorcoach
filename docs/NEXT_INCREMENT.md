@@ -1,4 +1,29 @@
-# Current result: fourth prototype component gives selected-pattern feedback
+# Current: joint replay complete; measurement and real-correction child requested
+
+[Joint replay](../benchmarks/training-runs/2026-11-04/four-component-set-replay-v1/RESULTS.md):
+one continuous23.8sHealthfxfront/side demonstration,4appropriate selected
+affirmations,4sequentialEnglishutterances,1.6–4.647squietgaps,zerooverlap/discards.
+2newfrontdetections+3cachedsideposes;unchanged4policies.528tests+4subtests pass,
+two skips,existingwarning. Media+MP3local/ignored. No actualcorrection or per-rep
+acceptance was measured;do not infer full-set compliance from four checkpoints.
+
+Latest user request:show mathematical measurementlines,currentvalues,stored
+references/tolerances,and per-rep reference-match rates/coverage;find/test one
+real correctiveopportunity from existing100sources,onecomponent sufficient.
+Independent childreview in four-component-measurement-v2 admits the same Healthfx
+49–50s narrowerfrontsetup toward selected55.2s stance. Existing10%rule stays.
+By52–53s sourcevisiblywidens;exactthresholdcrossing remains unmeasured. Four full
+repwindows(twofront/twoside) are visually bracketed independently of classifiers.
+
+Freeze childprocessing/data/call budgets and definitions before inference. Reuse
+Pipreparedsource/canonical transforms and preserve all v1outputs. Prefer this
+existing real opportunity over a broad search or invented syntheticcorrection.
+There is no fittedGaussian correctnessdistribution;report actual criterion-match
+counts,eligiblecoverage and exclusions,not clinical technique accuracy. No
+training,newmodel,newexternalfootage or spinalroundingwork. New child will have
+its own result;older component status below is preserved history.
+
+## Previous component status
 
 Preselected bodyweight squat only: stance width, foot direction, hip positioning
 and back posture. Two English outcomes: specific affirmation or sourced-practice

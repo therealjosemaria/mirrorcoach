@@ -8,7 +8,27 @@ coaching outcomes only:affirmation or sourced-practice adjustment. Current-perso
 assessment for feet/hips requires no trainer target image or paired-demo prerequisite.
 Read [NEXT_INCREMENT.md](NEXT_INCREMENT.md). No tempo,glasses,count or recognition.
 
-## Current: torso-inclination partial feedback baseline passes
+## Current: joint spoken replay completes; stronger measurement child authorized
+
+four-component-set-replay-v1/RESULTS.md records one real continuous Healthfx49–
+72.8sfront/side demonstration,4selectedpositivechecks and4sequentialEnglishcues.
+Quietgaps1.6/4.647/1.6seconds,zerooverlap/discards.2newfrontdetections,3cachedside
+poses;unchanged4policies.528tests+4subtests pass,two skips,existingwarning.24queue
+tests covercorrectionpriority/suppression/expiry synthetically;no real correction
+inthatreplay. Localvideo+MP3valid,outofGit. Wrongenv/empty sandboxspeech repairs
+retained;no modelretry/thresholdchange.90protectedfiles/stagingindex unchanged.
+Important:fourcheckedmoments are not continuous or per-rep acceptance evidence.
+
+User now requests mathematical overlays/currentreferencevalues and per-rep rates,
+plus one real correctiveopportunity from the existing100sourcecollection. Newchild
+four-component-measurement-v2 has independentreview of4repwindows and a promising
+real Healthfx49–50s narrowerstance setup toward selected55.2s reference. It is
+setupguidance,not a badrepetitiondiagnosis. Freeze newprocessingcaps/criteria before
+any childmodelrun;preserve v1historicalscores. No Gaussian correctnessdistribution
+is fitted. Use explicitreference-match and eligiblecoverage denominators. No
+training,newexternalvideo,newmodel or spinalroundingwork is requested.
+
+## Previous: torso-inclination partial feedback baseline passes
 
 Read torso-inclination-feedback-v1/RESULTS.md under4Novembertraining-runs. User
 approved testing inclination and excluded spinalrounding. New isolated policy

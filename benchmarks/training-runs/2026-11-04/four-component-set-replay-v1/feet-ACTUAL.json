@@ -1,0 +1,42 @@
+{
+  "component": "feet",
+  "source_id": "t_QsjDtqHN4",
+  "evidence_time": 55.2,
+  "prediction": {
+    "outcome": "affirmation",
+    "message": "Good. Keep your toes slightly turned outward.",
+    "evidence": {
+      "model_left_outward_component": 0.1240333415286935,
+      "model_right_outward_component": 0.3766789189278408,
+      "estimated_up": [
+        -0.001302535950709184,
+        -0.99995070128486,
+        -0.009843698492638166
+      ],
+      "estimated_body_left": [
+        0.9987629552896704,
+        -0.001790171873550444,
+        0.04969259930519854
+      ],
+      "model_left_foot_axis": [
+        0.17320383729209912,
+        0.009469335306623212,
+        -0.9848404756284861
+      ],
+      "model_right_foot_axis": [
+        -0.3301664601902142,
+        0.009721730824155951,
+        -0.9438726590569548
+      ]
+    },
+    "assessed_practice": "outward foot direction in estimated body-relative plane"
+  },
+  "error": null,
+  "expected": {
+    "outcome": "affirmation",
+    "message": "Good. Keep your toes slightly turned outward.",
+    "basis": "Reviewed front images show modest toe-out;heel/toe region visible,not calibrated yaw."
+  },
+  "passed": true,
+  "minimum_image_visibility": 0.8297293186187744
+}

@@ -1,0 +1,136 @@
+{
+  "rows": [
+    {
+      "component": "feet",
+      "source_id": "t_QsjDtqHN4",
+      "evidence_time": 55.2,
+      "prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your toes slightly turned outward.",
+        "evidence": {
+          "model_left_outward_component": 0.1240333415286935,
+          "model_right_outward_component": 0.3766789189278408,
+          "estimated_up": [
+            -0.001302535950709184,
+            -0.99995070128486,
+            -0.009843698492638166
+          ],
+          "estimated_body_left": [
+            0.9987629552896704,
+            -0.001790171873550444,
+            0.04969259930519854
+          ],
+          "model_left_foot_axis": [
+            0.17320383729209912,
+            0.009469335306623212,
+            -0.9848404756284861
+          ],
+          "model_right_foot_axis": [
+            -0.3301664601902142,
+            0.009721730824155951,
+            -0.9438726590569548
+          ]
+        },
+        "assessed_practice": "outward foot direction in estimated body-relative plane"
+      },
+      "error": null,
+      "expected": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your toes slightly turned outward.",
+        "basis": "Reviewed front images show modest toe-out;heel/toe region visible,not calibrated yaw."
+      },
+      "passed": true,
+      "minimum_image_visibility": 0.8297293186187744
+    },
+    {
+      "component": "stance",
+      "source_id": "t_QsjDtqHN4",
+      "evidence_time": 56.1,
+      "prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your feet at that width."
+      },
+      "error": null,
+      "expected": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your feet at that width.",
+        "basis": "Both front frames show retainedfootplacement and comparable shoulders;selected same-person reference,not universalwidth."
+      },
+      "passed": true,
+      "measurements": [
+        {
+          "observable": true,
+          "shoulder_span_pixels": 49.497108459472656,
+          "ankle_span_pixels": 70.62713623046875,
+          "ratio": 1.4268941849057097,
+          "minimum_visibility": 0.8297293186187744
+        },
+        {
+          "observable": true,
+          "shoulder_span_pixels": 49.61214065551758,
+          "ankle_span_pixels": 72.09291458129883,
+          "ratio": 1.4531304964620806,
+          "minimum_visibility": 0.6965464353561401
+        }
+      ],
+      "comparison": {
+        "relationship": "matches",
+        "observation": "The measured stance matches the selected reference within the declared tolerance.",
+        "action": "none",
+        "cue": null,
+        "relative_ratio": 1.0183870057316862
+      }
+    },
+    {
+      "component": "hips",
+      "source_id": "t_QsjDtqHN4",
+      "evidence_time": 65.666667,
+      "prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Your hips are moving back as you lower.",
+        "evidence": {
+          "knee_bend_change_degrees": 59.15922383575307,
+          "hip_back_change_pixels": 9.78240966796875
+        },
+        "assessed_practice": "hip-back movement during admitted squat lowering"
+      },
+      "error": null,
+      "expected": {
+        "outcome": "affirmation",
+        "message": "Good. Your hips are moving back as you lower.",
+        "basis": "Previously reviewed same-source lowering64.6\u219265.666667s with positive hipback evidence."
+      },
+      "passed": true
+    },
+    {
+      "component": "torso",
+      "source_id": "t_QsjDtqHN4",
+      "evidence_time": 67.3,
+      "prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "relationship": "matches_selected_pattern",
+        "adjustment_direction": null,
+        "evidence": {
+          "current_degrees": 30.04530099149876,
+          "target_degrees": 27.024640429944,
+          "minimum_degrees": 23.55277958610673,
+          "maximum_degrees": 30.63816690985974,
+          "criterion_id": "healthfx_low_nearside_v1"
+        },
+        "scope": "Selected-pattern consistency; not general squat correctness"
+      },
+      "error": null,
+      "expected": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "basis": "Previously reviewed67.3s chestlifted lowposition with unchanged selected criterion."
+      },
+      "passed": true
+    }
+  ],
+  "real_component_cases": 4,
+  "passes": 4,
+  "additional_model_calls": 0,
+  "training_updates": 0
+}

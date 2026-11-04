@@ -1,0 +1,161 @@
+{
+  "started_at_utc": "2026-11-04T10:41:43.651226+00:00",
+  "freeze_at_utc": "2026-11-04T10:48:52.110922+00:00",
+  "maximum_seconds": 2400,
+  "question": "Can unchanged fourcomponentpolicies provide visible-evidence-supported feedback on one complete front/side unloaded squat demonstration,with non-overlapping English speech?",
+  "source": {
+    "id": "t_QsjDtqHN4",
+    "name": "Healthfx \u2014 Body Squat,a physiotherapy perspective \u2014 complete front and side unloaded demonstrations",
+    "role": "training_pool",
+    "already_exposed": true,
+    "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+    "prepared_clip": "benchmarks/private/four-component-set-replay-v1/healthfx-full-demonstrations-35-85.mp4",
+    "prepared_clip_source_seconds": [
+      35,
+      85
+    ],
+    "presentation_source_seconds": [
+      49.0,
+      72.8
+    ],
+    "playback_speed": 1.0,
+    "complete_demo_bouts": "Standing/setup,front demonstration series,turn,side demonstration series,standing;not three workoutsets and no automatic repetitioncount.",
+    "source_turn_window": [
+      63.3,
+      64.6
+    ],
+    "loaded_variation_excluded_after": 72.8
+  },
+  "model": {
+    "constructor_passed": true,
+    "image_calls": 0,
+    "mediapipe": "0.10.21",
+    "assets": {
+      "modules/pose_landmark/pose_landmark_full.tflite": "e9a5c5cb17f736fafd4c2ec1da3b3d331d6edbe8a0d32395855aeb2cdfd64b9f",
+      "modules/pose_detection/pose_detection.tflite": "9ba9dd3d42efaaba86b4ff0122b06f29c4122e756b329d89dca1e297fd8f866c"
+    },
+    "configuration": {
+      "static_image_mode": true,
+      "model_complexity": 1,
+      "smooth_landmarks": false,
+      "enable_segmentation": false,
+      "min_detection_confidence": 0.5
+    },
+    "runtime": "/private/tmp/mirrorpt-pose-0.10.21/bin/python",
+    "initial_setup_finding": "mirrorpt-vision-venv lacked mediapipe;stopped at import,zero constructors/images;knownsuccessfulruntime reused,no install."
+  },
+  "front_images": [
+    {
+      "id": "F1",
+      "path": "benchmarks/private/four-component-set-replay-v1/front-native-1.png",
+      "sha256": "8e458b7ee024c6dd5c0aeeb88df28313e02fbff5eb20aea83098f87b8536803e",
+      "image_size": [
+        640,
+        360
+      ],
+      "source_pts_seconds": 55.2,
+      "source_frame_index": 1656,
+      "role": "selected_stance_reference_and_current_foot_observation"
+    },
+    {
+      "id": "F2",
+      "path": "benchmarks/private/four-component-set-replay-v1/front-native-2.png",
+      "sha256": "4ec97c0fa8b5e5c3cea6d3acf4eb041727f340b0e708febc7afd739ce72b862a",
+      "image_size": [
+        640,
+        360
+      ],
+      "source_pts_seconds": 56.1,
+      "source_frame_index": 1683,
+      "role": "current_stance_observation"
+    }
+  ],
+  "actor_hip_box": [
+    0.32,
+    0.2,
+    0.68,
+    0.85
+  ],
+  "stance_rules": {
+    "minimum_visibility": 0.6,
+    "minimum_shoulder_span_pixels": 20,
+    "minimum_ankle_span_pixels": 10,
+    "relative_match_tolerance": 0.1
+  },
+  "stance_relative_tolerance": 0.1,
+  "torso_criterion": {
+    "id": "healthfx_low_nearside_v1",
+    "exercise": "bodyweight_squat",
+    "view_context": "healthfx_fixed_nearside_image_left",
+    "position_context": "selected_low_squat",
+    "target_degrees": 27.024640429944,
+    "minimum_degrees": 23.55277958610673,
+    "maximum_degrees": 30.63816690985974,
+    "pixel_perturbation_per_midpoint_axis": 1.0,
+    "margin_kind": "Experimental pixel-sensitivity tolerance,not calibrated model error or professional universal posture range.",
+    "basis": "Each midpoint independently perturbed +/-1 delivered inputpixel in x/y;inverse scale restored before all16cornerangles. Selected before policy execution;known current measurement already exposed,not blindvalidation.",
+    "affirmation": "Good. Keep your chest lifted.",
+    "excess_forward_adjustment": "Lift your chest a little.",
+    "less_forward": "Outside this one-direction task;internal stop,no additional coaching outcome."
+  },
+  "side_cache_paths": [
+    "benchmarks/private/hip-back-guidance-v1/full0.json",
+    "benchmarks/private/hip-back-guidance-v1/full1.json",
+    "benchmarks/private/hip-back-guidance-v1/full2.json"
+  ],
+  "expected": {
+    "feet": {
+      "outcome": "affirmation",
+      "message": "Good. Keep your toes slightly turned outward.",
+      "basis": "Reviewed front images show modest toe-out;heel/toe region visible,not calibrated yaw."
+    },
+    "stance": {
+      "outcome": "affirmation",
+      "message": "Good. Keep your feet at that width.",
+      "basis": "Both front frames show retainedfootplacement and comparable shoulders;selected same-person reference,not universalwidth."
+    },
+    "hips": {
+      "outcome": "affirmation",
+      "message": "Good. Your hips are moving back as you lower.",
+      "basis": "Previously reviewed same-source lowering64.6\u219265.666667s with positive hipback evidence."
+    },
+    "torso": {
+      "outcome": "affirmation",
+      "message": "Good. Keep your chest lifted.",
+      "basis": "Previously reviewed67.3s chestlifted lowposition with unchanged selected criterion."
+    }
+  },
+  "evidence_source_seconds": {
+    "feet": 55.2,
+    "stance": 56.1,
+    "hips": 65.666667,
+    "torso": 67.3
+  },
+  "valid_until_source_seconds": {
+    "feet": 63.3,
+    "stance": 63.3,
+    "hips": 72.8,
+    "torso": 72.8
+  },
+  "queue": {
+    "pause_seconds": 1.6,
+    "max_age_seconds": 12.0,
+    "voice": "Samantha",
+    "language": "English",
+    "words_per_minute": 185,
+    "rules": "Oneutteranceatatime;readycorrectionsbeforequeuedpraise,nointerruption;latestpendingpercomponent,exactdedupe;finishbeforecontext/boutend;preserve rawpredictions. No inventedseverity/repclock."
+  },
+  "caps": {
+    "new_pose_process_calls": 2,
+    "zero_image_preflight_calls": 0,
+    "training_updates": 0,
+    "new_source_recordings": 0,
+    "additional_detector_retries": 0,
+    "new_dependencies": 0,
+    "paid_compute": 0,
+    "actual_components": 4
+  },
+  "stop": "Technical/hash/wrongperson failure stops remainingnewcalls. Predeclared componentmismatches are retained and scored,not retuned;cachedindependentchecks may complete. No replacementclip/model/retry/syntheticcorrection presented as real.",
+  "scoring": "Separate actualraw decisions,sourcevisualmatch,view/contextadmission and audioscheduling. No claim of continuousfullsetassessment from sparse checkpoints. Newsourcefoot/stance transfer,previously exposed hips/torso positives;not untouchedholdout.",
+  "parent_status": "Joint offline test only,not reliable gym/livecoach or realcorrectionvalidation."
+}

@@ -1,0 +1,58 @@
+{
+  "video": {
+    "path": "/Users/josemosciaro/meta_pt/benchmarks/private/four-component-set-replay-v1/healthfx-four-component-coaching.mp4",
+    "sha256": "4b80ab3b516bd83bd7ef7cd7db5e6dbb0b2728d89669f1ebafbefc20521054d7",
+    "bytes": 581294,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 512,
+          "height": 384
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "23.800000"
+      }
+    }
+  },
+  "audio": {
+    "path": "/Users/josemosciaro/meta_pt/benchmarks/private/four-component-set-replay-v1/healthfx-four-component-coaching.mp3",
+    "sha256": "03751009fd25766dd67cbef09da05594487fe88eac54afe802fdfefd8656b513",
+    "bytes": 159003,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "23.808000"
+      }
+    }
+  },
+  "source_seconds": [
+    49.0,
+    72.8
+  ],
+  "scheduled": 4,
+  "discarded": [],
+  "no_overlap": true,
+  "pause_seconds": 1.6,
+  "original_narration_removed": true,
+  "new_pose_calls": 0,
+  "volume_lines": [
+    "[Parsed_volumedetect_0 @ 0xb6b094900] mean_volume: -19.1 dB",
+    "[Parsed_volumedetect_0 @ 0xb6b094900] max_volume: -1.2 dB"
+  ]
+}

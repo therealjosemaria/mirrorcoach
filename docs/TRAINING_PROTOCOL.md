@@ -1,5 +1,18 @@
 # Training and development protocol
 
+Latest jointreplay lesson:four appropriate sampled cues plus non-overlapping
+speech do not establish every rep stayed within a reference range. Preserve raw
+decisions separately from queued/spoken messages;quiet/expiry must not hide bad
+predictions. Correctionpriority,pauses and duplicate suppression need causal
+tests;4actualaffirmations and24syntheticqueue tests are different denominators.
+For the newly requested measurementvideo,show current geometry,storedreference,
+tolerance and validitycontext. Define reference-match rate and coverage per rep;
+do not call a heuristicband a fittedbellcurve or an accuracy/safety score. View-
+specific components need view-specific denominators. A sourceapproved narrower
+setup can support reference-relative widening guidance without inventing badform.
+Keep media/audio/weights outofGit and avoid claims of measuredlive latency from
+an offline source-clock replay.
+
 Latest torso-inclination-feedback-v1 lesson: a source-grounded two-message policy
 can be tested on existing geometry without further training. One real positive
 affirmation and two synthetic angle-direction controls pass;do not combine them
