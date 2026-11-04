@@ -1,30 +1,30 @@
-# Context-teaching policy passes; next proposal is a complete offline event
+# Context/delivery milestone passed; return the next decision to posture evidence
 
-Posture first;speed remains deferred. [Parent v2](POSTURE_MILESTONE_V2.md) remains
-OPEN. The phase-specific [parent v1](POSTURE_MILESTONE.md) and old scores are history.
+[Parent-v2 bounded offline teaching completion](POSTURE_MILESTONE_V2_RESULT.md)
+is recorded. Its [contract](POSTURE_MILESTONE_V2.md) remains frozen. The wider
+personal-trainer objective remains open;posture first,speed deferred.
 
-**Completed:** [exercise-context-teaching-v1](../benchmarks/training-runs/2026-11-04/exercise-context-teaching-v1/RESULTS.md),
-9/9frozen cases:6allowed opportunities,3inapplicable contexts. Known ongoing squat
-context permits “As you lower, move your hips back” while preparing,in a set or
-between sets. Standing/ascent/unresolved phase do not block general teaching.
-Unknown/other/ended exercise contexts receive no squat instruction. Unobservable
-pose remains cannot-assess;no observed fault is claimed. Six legacy predictions
-and stance preserved.453tests+four subtests pass,two optional skips,existing
-warning. No new model calls,training,acquisition or paid compute.
+**Completed:** [context-coaching-replay-v1](../benchmarks/training-runs/2026-11-04/context-coaching-replay-v1/RESULTS.md).
+One12-second Healthfx cached-frame replay,18causal scripted events,one local spoken
+“As you lower, move your hips back.” No phase-timing gate,no repeated message,
+raw squat eligibility false before selection and after exercise end/change.
+Zero new pose/student/teacher calls,training or acquisition;one local OS speech
+render.458tests+four subtests pass,two optional skips,existing warning. Prior
+policy/pose/stance/source scores unchanged;old Washington failure/unrun preserved.
 
-The contexts are explicit fixtures representing a selected exercise/session state,
-not inferred activity,automatic set tracking or labels of actual video sets. The
-adapter produces eligible candidates,not spoken events. The old Washington W1
-failure/W3pass/W2unrun remain unchanged;this is a new task,not a rescued old score.
+The replay uses explicit selection/set/end inputs and held cached frames. It is
+not automatic exercise/set recognition,continuous video tracking,live latency,
+adaptive form correction or evidence that advice changed a person. The delivery
+scope is complete;do not start another cue-clock/silence/context guard by default.
 
-**Next proposed bounded task:** use existing footage/cached observations for one
-causal exercise-context-to-coaching replay. Establish the selected squat context,
-carry it through standing/execution/between-set windows,and stop squat advice when
-the exercise ends or changes. Demonstrate one specific delivered instruction,
-separately from raw pose/phase quality;do not require precise phase timing or
-speak the same cue every frame. Reuse existing components before new code/models.
+**Next proposed focus:** one useful posture decision grounded in existing trainer
+footage. Establish a visible reference-relative movement difference and a specific
+source-supported instruction,retaining acceptable variants and uncertainty.
+Distinguish a general reminder from an observation-supported adjustment. Admit
+one opportunity and contrast before a larger panel or model run. Reuse the prior
+source library/results and avoid repeating failed prerequisite chains.
 
-Freeze exact events,criteria and caps before execution. No new model inference,
-training,source acquisition,voice refinement,live hardware or automatic next run
-is authorized by this proposal. This closes the eligibility child,not parent-v2
-or the wider personal-trainer objective.
+No next experiment,training,model inference,source acquisition,voice refinement,
+new exercise or live hardware integration is authorized by this proposal. Freeze
+one explicit question,caps and success/stop criteria before execution. No manual
+user timestamps or exhaustive bad-form catalogue is a prerequisite.

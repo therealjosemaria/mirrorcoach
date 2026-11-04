@@ -1,0 +1,77 @@
+{
+  "started_at_utc": "2026-11-04T03:29:05+00:00",
+  "base_commit": "0a718107549bc146cd59b2ea54e13f0f25c52a83",
+  "question": "Deliver one specific teaching cue in a known ongoing squat exercise,carry context causally through standing/sets,and stop eligibility after ending/changing exercise.",
+  "one_change": "Stateful context and per-exercise one-delivery wrapper around unchanged eligibility adapter.",
+  "maximum_elapsed_seconds": 1800,
+  "new_pose_student_teacher_calls": 0,
+  "training_updates": 0,
+  "new_acquisition": 0,
+  "local_system_speech_renders_maximum": 1,
+  "speech_mechanism": "Existing macOS say Samantha 180wpm,local output only;separate delivery operation,no pose/VLM/LLM call.",
+  "renderer": "Pillow and existing ffmpeg;cached frames held between timestamps,not continuous source video.",
+  "duration_seconds": 12.0,
+  "fps": 10,
+  "video_size": [
+    960,
+    600
+  ],
+  "maximum_video_bytes": 4000000,
+  "clip_name": "Healthfx \u2014 Body Squat, a physiotherapy perspective \u2014 CACHED-EVIDENCE CONTEXT REPLAY,12 seconds",
+  "context_provenance": "Explicit selection/set/end events in a scripted offline trace,not automatic recognition or claims about source actual sets.",
+  "source_id": "t_QsjDtqHN4",
+  "source_start_seconds": 64.6,
+  "source_frames": [
+    {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-0.jpg",
+      "sha256": "66e96b06515e8f7179dea1bd13041c1b1c3be911d91ae29ecb0d1396d762e94f",
+      "source_pts_seconds": 64.6,
+      "replay_time": 0.0
+    },
+    {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-1.jpg",
+      "sha256": "beef5b787eb5fd04b055c020a8247a59fca16e60e2b5a58f4a7c7df6e26086fd",
+      "source_pts_seconds": 65.666667,
+      "replay_time": 1.0666670000000096
+    },
+    {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-2.jpg",
+      "sha256": "0873ef581a18c0c796f04041553e7d0045c9c4a9e8d876ae5365df6fb619f39a",
+      "source_pts_seconds": 67.3,
+      "replay_time": 2.700000000000003
+    },
+    {
+      "path": "benchmarks/private/posture-priority-reset-v1/back-healthfx-side-cycle-3.jpg",
+      "sha256": "4622dae894a60e5bea101aac2a178349a45ffe14315a0d81534ad3bd8a113dea",
+      "source_pts_seconds": 68.366667,
+      "replay_time": 3.7666670000000124
+    }
+  ],
+  "squat_active_window": [
+    0.5,
+    7.0
+  ],
+  "success": [
+    "Exactly one delivered event with the unchanged source-supported cue inside the known squat window",
+    "Raw candidate eligible during known preparing/in-set/between-set windows regardless of phase;no repeats despite repeated eligible events",
+    "Raw eligibility false before selection,after end and for leg_extension even if displayed frame remains squat",
+    "Observations retained unchanged;no observed defect claim",
+    "One local speech render from the emitted event;nonempty audio muxed once,entire utterance within known squat window",
+    "Original9policy cases and6legacy pose predictions/scores preserved"
+  ],
+  "stop": "Stop on failed first behavioral checks,regression,cap or new inference requirement;no tuning/repeated render/source expansion.",
+  "private_directory": "benchmarks/private/context-coaching-replay-v1",
+  "prior_policy_contract": "benchmarks/training-runs/2026-11-04/exercise-context-teaching-v1/CONTRACT.json",
+  "protected_files": {
+    "benchmarks/training-runs/2026-11-04/exercise-context-teaching-v1/CONTRACT.json": "e493863960384806c4ce36ead1cb918e2bdaa75f5eb509486b30e7c77f1f4b3f",
+    "benchmarks/training-runs/2026-11-04/exercise-context-teaching-v1/OBSERVATIONS.json": "06abf5a707fa2e8701ab7ca76b762baed14b6bd830fda8b928eba3a1fbd55765",
+    "benchmarks/training-runs/2026-11-04/exercise-context-teaching-v1/results.json": "0d3b2dcb1dc38456452fc48e941b32bf5225cd270cd2dbc70365e0ac4959417f",
+    "benchmarks/training-runs/2026-11-04/exercise-context-teaching-v1/TASK_FREEZE.json": "32829e33076b82a6b5e9851879f0e07afa1757f74fc01527a3f6889c32f675a5",
+    "benchmarks/training-runs/2026-11-04/exercise-context-teaching-v1/CODE_LOCK.json": "7dacf890dd638cff9351fc1e6d4a9a4c1a3bf9962f89e7b23ed4c13cec95cca5",
+    "benchmarks/training-runs/2026-11-04/exercise-context-teaching-v1/RESULTS.md": "92acfdb6d6f412c711328ec0985051cafc59de84da002b89f412cd859dc8ff15",
+    "mirrorcoach/exercise_context_teaching.py": "98e091d5e70a32c02ec5759cae51a2aaae7f9efafeda95ea9b84101bb8e0075d",
+    "mirrorcoach/hip_back_guidance.py": "8b33a61a7843a3e82371da83b126d9042961ed62d188c2b358d0366d3464bd04",
+    "docs/POSTURE_MILESTONE.md": "76b910249880557be3b76c475c699e6cfc37bb1c5eecba9777f469f368de3be5"
+  },
+  "protected_parent_snapshot": "benchmarks/training-runs/2026-11-04/context-coaching-replay-v1/PARENT_V2_BEFORE_CLOSURE.md"
+}

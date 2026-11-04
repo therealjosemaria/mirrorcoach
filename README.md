@@ -6,15 +6,14 @@
 Mirror PT is the product name; existing `mirrorcoach` package and CLI identifiers
 are retained for compatibility.
 
-**Current direction (4 November 2026):** an offline-tested personal trainer for
-bodyweight squats,with posture first. The new exercise-context teaching adapter
-passes9frozen policy cases:it can offer the source-grounded hip-back instruction
-before/during/between known squat sets without exact phase gating. Raw pose
-uncertainty is preserved. Context was supplied for this test;automatic set
-recognition and a reliable integrated coach remain unvalidated. Tempo is deferred;
-no training or deployment is underway.
+**Current direction (4 November 2026):** useful offline squat-posture teaching.
+A complete cached-evidence context replay delivered the hip-back instruction once
+within a known squat exercise and stayed quiet after end/change. The bounded
+selected-exercise teaching milestone passed. Context events were scripted;general
+posture accuracy,automatic set recognition and a reliable integrated gym personal
+trainer remain unvalidated. Tempo is deferred;no training/deployment is underway.
 
-Start with [current agent guidance](AGENTS.md), the [posture milestone](docs/POSTURE_MILESTONE_V2.md),
+Start with [current agent guidance](AGENTS.md), the [posture milestone result](docs/POSTURE_MILESTONE_V2_RESULT.md),
 [next bounded task](docs/NEXT_INCREMENT.md), [development protocol](docs/TRAINING_PROTOCOL.md)
 and [current handoff](docs/TRAINING_HANDOFF.md).
 
@@ -22,7 +21,7 @@ and [current handoff](docs/TRAINING_HANDOFF.md).
 one nonrepeating cue in an exposed offline replay; also one narrow hip-back
 movement teaching event on Healthfx footage with three controls. General posture
 assessment and a reliable integrated personal trainer remain unvalidated. The
-latest engineering suite has 453 passing tests plus four subtests (two optional
+latest engineering suite has 458 passing tests plus four subtests (two optional
 skips);that count is not coaching accuracy.
 
 **Earlier hardware/prototype evidence:** Gen 1 glasses video and simultaneous app

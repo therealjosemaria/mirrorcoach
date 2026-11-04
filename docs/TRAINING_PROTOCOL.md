@@ -1,12 +1,13 @@
 # Training and development protocol
 
-Current priority: posture teaching within the known ongoing exercise. Active
-parent:[POSTURE_MILESTONE_V2.md](POSTURE_MILESTONE_V2.md),OPEN. Latest child
-exercise-context-teaching-v1 passes9/9supplied-context eligibility cases with
-zero new model calls/training and6/6exact legacy predictions. This is policy
-routing evidence,not automatic set recognition or improved pose accuracy. The
-old Washington strict-phase failure and parent-v1 remain frozen history. No next
-run is automatically authorized;read NEXT_INCREMENT.md. Speed remains deferred.
+Current priority: useful posture guidance. The bounded selected-exercise offline
+teaching parent-v2 PASSED;current status is
+[POSTURE_MILESTONE_V2_RESULT.md](POSTURE_MILESTONE_V2_RESULT.md). The contract stays
+frozen. context-coaching-replay-v1 delivered one instruction in18causal scripted
+events,with no repeat/after-end advice. Zero pose/student/teacher inference or
+training;one local OS speech render. Wider posture accuracy and autonomous/live
+coaching remain unvalidated. Context/delivery scope is complete;do not continue
+it automatically. Read NEXT_INCREMENT.md;speed remains deferred.
 
 Historical training context: Jose resumed bounded development after the archive on3November.
 The authorized field-balanced pilot completed and was rejected. This document
@@ -31,7 +32,8 @@ The original protocol is preserved in `history/` for historical interpretation.
 
 ### Priority and parent milestone gate
 
-The active parent is [POSTURE_MILESTONE_V2.md](POSTURE_MILESTONE_V2.md). Posture during
+The frozen parent contract is [POSTURE_MILESTONE_V2.md](POSTURE_MILESTONE_V2.md);
+its bounded completion is [recorded separately](POSTURE_MILESTONE_V2_RESULT.md). Posture during
 movement remains ahead of tempo/count work until this bounded parent passes or
 Jose explicitly changes priority after seeing the tradeoff. Preserve completed
 stance setup. A latest-next-action note is not evidence that a pivot is justified.

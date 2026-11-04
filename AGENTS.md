@@ -1,26 +1,27 @@
 # Mirror PT: current agent instructions
 
-Latest authorized increment: exercise-context-teaching-v1 passes9/9frozen
-eligibility cases using six cached observations from two exposed sources. Read
-its RESULTS.md,CONTRACT.json,results.json and SUMMARY.json under
-benchmarks/training-runs/2026-11-04/. Six allowed teaching opportunities and three
-inapplicable contexts pass. Washington unresolved phase can retain its uncertainty
-while known ongoing squat context permits “As you lower, move your hips back.”
-Standing before/between sets and ascent are allowed;unknown/other/ended exercise
-contexts get no squat cue. Clipped-view uncertainty stays cannot-assess;no observed
-defect is claimed. New adapter returns teaching candidates,not live speech events.
-Zero new model calls/training/acquisition;all6legacy predictions exact and stance
-preserved.453tests+four subtests pass,two optional skips,existing warning.
+Latest authorized increment: context-coaching-replay-v1 PASSES one complete
+12-second offline replay. Read its RESULTS.md,CONTRACT.json,trace.json,
+deliveries.json,BEHAVIOR.json,RENDER.json and SUMMARY.json under
+benchmarks/training-runs/2026-11-04/. Explicit exercise selection establishes squat
+context;18causal events produce exactly one delivered hip-back instruction,with
+repeat suppression through standing/sets and raw eligibility off after end/change.
+No exact phase gate. One local macOS speech render;zero pose/student/teacher
+inference,training,new acquisition or paid compute. Four cached Healthfx images
+are held for presentation;context events are scripted,not automatic recognition
+or source set labels. Media is ignored/private.458tests+four subtests pass,two
+optional skips,existing warning. Previous9policy cases,6pose predictions and
+stance/source/scores remain unchanged;old Washington failure/unrun case preserved.
 
-Active parent is docs/POSTURE_MILESTONE_V2.md,OPEN. The original phase-specific
-POSTURE_MILESTONE.md and Washington W1failure/W3pass/W2unrun remain frozen history;
-no old score is rescued. Known context in the new cases is explicitly supplied,
-not inferred from the videos or proof of actual set counts. Do not hardcode three
-sets. Next proposed step is one bounded causal exercise-context-to-coaching replay
-with existing footage/evidence,not automatically authorized. No training,new
-inference,source acquisition,model/threshold change or exercise expansion follows.
-Posture remains first;speed is deferred. Separate eligibility,raw perception,
-actual cue delivery and general coaching quality in every report.
+Bounded parent-v2 is PASS for selected-exercise offline teaching. Current status
+receipt:docs/POSTURE_MILESTONE_V2_RESULT.md. The definition at
+POSTURE_MILESTONE_V2.md stays frozen,including its historical OPEN header. Do not
+confuse this limited completion with the wider gym-personal-trainer objective,
+automatic set recognition,adaptive posture correction or live glasses validation.
+Posture remains first;speed is deferred. The context/delivery scope is complete;
+next work should address one source-supported observable posture decision,not
+another timing/silence loop. No next experiment,training,model call,acquisition,
+threshold change or exercise expansion automatically follows. Read NEXT_INCREMENT.
 
 This file and `docs/TRAINING_HANDOFF.md` supersede historical next-action notes.
 Read the handoff, `docs/TRAINING_PROTOCOL.md`, and the latest committed cycle

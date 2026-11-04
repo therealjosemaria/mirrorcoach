@@ -2,12 +2,25 @@
 
 **Archive date:** 3 November 2026 (UTC).
 **Repository:** `therealjosemaria/mirrorcoach`, private, branch `main`.
-**Current task:** exercise-context-teaching-v1 passes9/9frozen eligibility cases
-with zero new model calls/training. [Parent v2](POSTURE_MILESTONE_V2.md) remains
-OPEN;see [NEXT_INCREMENT.md](NEXT_INCREMENT.md). Posture first,speed deferred.
-Step152/rejected training lineage and historical phase-specific scores unchanged.
+**Current task:** complete offline context-to-coaching replay PASSED.
+[Parent-v2 completion](POSTURE_MILESTONE_V2_RESULT.md) records the bounded selected-
+exercise teaching result;the wider personal-trainer objective remains open.
+See [NEXT_INCREMENT.md](NEXT_INCREMENT.md). Posture first,speed deferred.
 
-## Latest result: known exercise-context teaching policy passes
+## Latest result: one delivered instruction in a complete context replay
+
+Read `../benchmarks/training-runs/2026-11-04/context-coaching-replay-v1/RESULTS.md`.
+18causal scripted events,one local spoken instruction in a12-second cached-frame
+Healthfx review video. Context survives standing/set windows;no repeated message;
+raw eligibility false before selection and after end/change. Zero new pose/student/
+teacher calls/training/acquisition;one existing local OS speech render. Media stays
+ignored.458tests+4subtests pass,two optional skips,existing warning. Previous
+policy/pose/stance/source/results preserved. Parent-v2 bounded offline teaching
+criteria met;frozen definition unchanged,current completion in separate receipt.
+No automatic recognition,adaptive form correction or live effectiveness claim.
+No next experiment automatically runs;context/delivery scope is complete.
+
+## Previous result: known exercise-context teaching policy passes
 
 Read `../benchmarks/training-runs/2026-11-04/exercise-context-teaching-v1/RESULTS.md`.
 One isolated eligibility adapter allows the source-grounded hip-back instruction
