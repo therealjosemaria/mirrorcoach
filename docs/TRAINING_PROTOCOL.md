@@ -1,5 +1,37 @@
 # Training and development protocol
 
+## Approximate Reference Coaching Principle
+
+User clarification,6November2026. Aim for useful approximation to familiar,
+accepted professional exercise patterns. Perfection is not the product target.
+Multiple familiar patterns and natural variation are acceptable; an exact angle,
+ideal pose or precise movement phase is not required for useful coaching.
+
+Within a known squat exercise and a comparable view, assess the visible component:
+
+- **Familiar approximate match:** affirm that component with a clear, specific cue.
+- **Outside the familiar pattern:** recommend a sourced practice that guides the
+  component toward a compatible accepted reference.
+
+Both responses must follow the visible evidence and the professional instructions
+we have sourced. A recommendation is guidance toward a reference, not a claim
+that the person has a diagnosed defect. Affirming one component does not certify
+all of the person's posture. Small differences and normal variation should not
+produce unnecessary corrections.
+
+Judge progress primarily by whether the affirmation or recommendation is useful,
+specific and supported. Exact position recognition is supporting information;
+it must not become a mandatory gate for advice during an already known exercise.
+Deliver naturally within the ongoing exercise or its sets; proximity to execution
+is preferred, not a strict phase-timing requirement.
+
+Apply this principle prospectively when defining the next task and evaluation.
+Preserve historical scores under their original criteria. The latest22/24
+known-bottom result is promising scoped evidence, while its recorded misses and
+the recognition results remain available for improvement. Do not describe the
+entire approach as unsuccessful solely because an auxiliary position gate failed.
+
+
 Latest user realignment,6November2026: accepted-pattern conformity IS the static posture coaching objective. Affirm within compatible learned regions; otherwise guide toward nearest compatible accepted region using sourced cue directions. Evaluate pattern matching,deviation measurement and instruction direction; no separate universal-correctness gate or exhaustive bad-form catalogue. Score position and posture separately; candidate rejection/silence counts as a miss on source-admitted opportunities. Read docs/REFERENCE_GUIDED_POSTURE_PLAN.md and2026-11-06/reference-guided-posture-realignment-v2/PROPOSED_SETTINGS.json. Scope,budgets,split and existing coach preserved. Planning only; no execution.
 
 

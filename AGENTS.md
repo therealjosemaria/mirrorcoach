@@ -1,5 +1,8 @@
 # Mirror PT: current agent instructions
 
+Current governing clarification,6November2026: follow the **Approximate Reference Coaching Principle** in docs/TRAINING_PROTOCOL.md. We seek familiar approximate accepted posture patterns,not perfection. In a known squat exercise and comparable view,affirm the visible component when it approximately matches;otherwise recommend a sourced practice toward a compatible accepted reference. Keep cues specific and supported;normal variation does not automatically establish a defect. Exact position/phase recognition is supporting information,not a mandatory coaching gate within a known exercise. Evaluate useful advice prospectively;preserve old scores and the positive22/24known-bottom evidence without claiming the earlier frozen run passed. This documentation change starts no experiment.
+
+
 Latest executed reference-posture-run-v1 STOPPED at frozen Stage B:37fit rows/8families,23calibration rows/4families; one reference fit/calibration,111new pose calls,no retries/neural training. Known-bottom affirmation22/24passes overall but one family4/6fails; endpoint recognition23/38fails; one neutral new cue and only1/1real guidance opportunity fail frozen gates. No Stage C,video delivery or promotion. Original13protected hashes unchanged. Read benchmarks/training-runs/2026-11-06/reference-posture-run-v1/RESULTS.md,STOP.json,FIT_RESULT.json and evaluation/CANDIDATE_SCORE.json. This supersedes older UNEXECUTED planning notes. Candidate6950ba79 remains rejected/private; old coach preserved. No automatic refit,retuning,new sources or training. Evaluation panel now exposed; sealedfinal untouched. Proposed next: read-only six-case endpoint-neighbourhood diagnosis,not an authorized run.
 
 
