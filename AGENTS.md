@@ -1,5 +1,18 @@
 # Mirror PT: current agent instructions
 
+Latest hip-five-transfer-v1 stopped on We Lift You:3/4supported hip affirmations,
+one unsupported raw correction at21.6s; four remaining sources unrun. Nine new
+pose calls,zero retries/training. Source-only review does not support the late
+correction; the initial setup was already hinged and a whole-pattern label does
+not prove hip displacement must remain behind that anchor at every depth. Read
+2026-11-05/hip-five-transfer-v1/RESULTS.md,CONTRACT.json,SCORE-B1-PSPaVhFs.json,
+STOP.json and evaluation audit. Old controls/686files/index preserved;567tests+
+4subtests pass,two skips,existing warning. Process error: frozen90min wall cap
+was already exceeded when the9-call pass started after an interrupted turn;
+ledger created27,389s after freeze. Do not call it within budget or silently
+reset a frozen window. No further inference followed. Foot direction remains
+deferred. Next candidate: cached hip-anchor/depth semantics; no automatic run.
+
 Latest user steering: DEFER foot direction and move on. Do not continue foot
 calibration,view-condition research or foot-rule changes. Preserve completed
 foot evidence and old scores. Resume the remaining five existing recordings as

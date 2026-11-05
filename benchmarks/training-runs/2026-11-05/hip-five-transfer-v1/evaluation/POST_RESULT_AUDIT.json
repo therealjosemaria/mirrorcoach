@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "audited_at_utc": "2026-11-05T00:56:59.260350+00:00",
+  "status": "FAILED_RESULT_PRESERVED_LATE_CORRECTION_UNSUPPORTED_AND_WALL_CAP_BREACH",
+  "source_id": "B1-PSPaVhFs",
+  "expected_sha256": "d29c7adb7e2f3183291afeeab12a1e7c36c3fc6b96a9327d14bd8bac278a0b4a",
+  "score_sha256": "c9f679c150b1afd4d356373b6a4e3c02a9f9f7a006fe7ed09df759bcd3f9d241",
+  "cached_ledger_sha256": "32322dab6ff5f93954c145a4a5eb9060ab2d36768ee0107c50ab35d582140e58",
+  "counts": {
+    "new_pose_calls_in_original_run": 9,
+    "usable_lowering_predictions": 4,
+    "supported_affirmations_under_frozen_labels": 3,
+    "unsupported_corrections_under_frozen_labels": 1,
+    "new_pose_calls_in_audit": 0
+  },
+  "failed_prediction": {
+    "context": 0,
+    "frame": 18,
+    "source_seconds": 21.6,
+    "eligible": true,
+    "outcome": "adjustment",
+    "message": "As you lower, move your hips back.",
+    "selected_side": "left",
+    "evidence": {
+      "knee_bend_change_degrees": 75.34113513140876,
+      "hip_back_change_pixels": -7.103919982910156
+    }
+  },
+  "first_proposed_cue": "Good. Your hips are moving back as you lower.",
+  "actual_speech_delivered": false,
+  "leg_review": {
+    "selected_chain": "model-left23/25/27/29/31",
+    "reviewed_original_cached_frames": [
+      0,
+      6,
+      18
+    ],
+    "finding": "One intended man, same selected chain plausibly lies in the projected leg region at these samples; no obvious actor or side switch. Overlap, clothing and projected joint location remain uncertain; confidence scores are not anatomical calibration.",
+    "private_overlay_sha256": "3b2f40345a9868aa131414f2182c01bba1d309b07affcd91573655e10849f1ee",
+    "no_alternative_leg_rescore": true
+  },
+  "visible_source_finding": "The18.0s anchor already shows a preparatory hinge, with knees mostly extended. The person visibly initiates backward hip movement, then continues sinking into the squat. At21.6s no clear visible evidence establishes a need to move the hips farther back.",
+  "metric_interpretation": "The selected hip-relative-ankle offset is20.58697px at18.0s,33.25512px at19.2s and13.48305px at21.6s. Therefore the unchanged positive-versus-nonpositive change rule returns the late adjustment at\u22127.10392px. That arithmetic does not establish a form fault, a universal need for monotonically increasing offset, or a general pose-model failure.",
+  "expectation_qualification": "The frozen four-affirmation expectation was a qualitative judgement of the whole recommended hip-back lowering pattern. It was not independently calibrated truth that the hip joint must remain farther behind the ankle than the preparatory18.0s anchor at every later depth. This task/meaning limitation is recorded without changing labels, endpoint selection, score or policy.",
+  "coaching_judgement": "The late imperative is unsupported/misleading as a needed correction on the reviewed source. The early proposed affirmation is supported, but duplicate suppression cannot hide the failed late raw prediction. No new threshold or coaching rule is chosen.",
+  "budget": {
+    "frozen_wall_limit_seconds": 5400,
+    "reported_freeze_to_ledger_creation_seconds": 27389,
+    "reported_excess_seconds": 21989,
+    "violation": true,
+    "source_of_elapsed_value": "Root supplied the recorded freeze-to-ledger creation interval.",
+    "meaning": "Interruption does not reset the frozen wall cap. The9calls ran after that cap; do not report this cycle as within budget or as an authorized automatic extension.",
+    "further_scored_work": "Stopped; remaining four source contents stay closed."
+  },
+  "preservation": "Original expectation and3/1failed score remain byte-identical; no rescore, model call, threshold/rule change, training, new media decode or source acquisition in this audit.",
+  "next_question_only": "Does the source-backed teaching target hip-back initiation rather than monotonic extra backward offset from an already hinged anchor throughout lowering? This question is not a new criterion or an authorized experiment.",
+  "remaining_four_opened_by_reviewer": false,
+  "foot_direction_evaluated": false,
+  "training_updates": 0,
+  "new_sources": 0,
+  "new_pose_calls": 0
+}

@@ -1,5 +1,13 @@
 # Training and development protocol
 
+Latest hip-transfer lesson: an early hip-back movement can be followed by a
+different projected hip-to-ankle relationship at the bottom. Do not turn a single
+initial reference into an unsupported late corrective cue. Preserve the frozen
+failure and distinguish whole-pattern source review from phase-specific geometry.
+For interrupted/resumed work, check the frozen wall deadline before inference;
+version an execution window if needed and record elapsed interruption separately.
+Do not silently reset a budget or treat time elapsed as user approval.
+
 Latest user priority change: foot direction is deferred. Archive the completed
 condition audit and stop that investigation; do not let calibration requirements
 delay the other posture components. Freeze the remaining-five continuation as

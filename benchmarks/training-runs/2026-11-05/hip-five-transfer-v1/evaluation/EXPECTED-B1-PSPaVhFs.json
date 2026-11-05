@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "status": "FROZEN_BEFORE_MODEL_OUTPUTS",
+  "frozen_at_utc": "2026-11-04T17:21:50.564771+00:00",
+  "source_id": "B1-PSPaVhFs",
+  "display_name": "We Lift You \u2014 How to: Bodyweight Squats (Air squats) \u2014 yellow-shirt man, first near-side squat, source18.0\u201325.6s",
+  "official_role": "training_pool",
+  "source_sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475",
+  "packet_sha256": "6049fec3dc74b016f13ccd04f2ca3a6472719d24af428efd046dbca87281a230",
+  "packet_metadata_sha256": "ab85109e320c945dcbf4f5c23cdecadfb7840ab0c6be7e280f43d5cb70cfc9f0",
+  "contract_sha256": "3e2da4869b0b257aea5a8faf2eb06eeccf84ddd55feda1677d6a6829eb09408e",
+  "intended_actor": "Single foreground man in yellow polo, black shorts and dark shoes. Background mirrors/equipment are not additional actors.",
+  "variation": "Unloaded bodyweight squat, hands brought forward near chest.",
+  "source_window": [
+    18.0,
+    25.6
+  ],
+  "admitted": true,
+  "contexts": [
+    {
+      "component": "hips",
+      "bout_id": "welift_first_nearside_unloaded",
+      "setup_frame_index": 0,
+      "setup_source_seconds": 18.0,
+      "setup_visible_state": "Near-standing with knees mostly extended before the clear lowering sequence. Torso already inclined slightly while preparing; no demand for vertical torso.",
+      "frame_indices": [
+        6,
+        10,
+        14,
+        18
+      ],
+      "frames": [
+        {
+          "packet_frame_index": 6,
+          "source_frame_index": 576,
+          "source_pts_seconds": 19.2,
+          "target_source_seconds": 19.2
+        },
+        {
+          "packet_frame_index": 10,
+          "source_frame_index": 600,
+          "source_pts_seconds": 20.0,
+          "target_source_seconds": 20.0
+        },
+        {
+          "packet_frame_index": 14,
+          "source_frame_index": 624,
+          "source_pts_seconds": 20.8,
+          "target_source_seconds": 20.8
+        },
+        {
+          "packet_frame_index": 18,
+          "source_frame_index": 648,
+          "source_pts_seconds": 21.6,
+          "target_source_seconds": 21.6
+        }
+      ],
+      "facing": "image_left",
+      "view": "Continuous near-side view; no cut or major camera change within this source window.",
+      "expected_outcome": "affirmation",
+      "expected_message": "Good. Your hips are moving back as you lower.",
+      "unsupported_message": "As you lower, move your hips back.",
+      "opportunity": "One continuous lowering window, not four repetitions or four spoken messages.",
+      "visible_basis": "Across the dense source pixels the knees progressively bend and the pelvis moves back toward image-right relative to the stationary shoe/ankle region while the man faces image-left. No supported hip-back adjustment opportunity is apparent.",
+      "unchanged_numeric_gate": "Keep original visibility0.8,2pixelmargin,10pixelsegments and10degreebend; no endpoint/result-driven changes.",
+      "selection": "At this reviewed setup select historical left if usable, otherwise usable right, once; retain the same chain for the bout."
+    }
+  ],
+  "declared_sequence_check_indices": [
+    0,
+    6,
+    10,
+    14,
+    18,
+    24,
+    28,
+    32,
+    38
+  ],
+  "sequence_check_frames": [
+    {
+      "packet_frame_index": 0,
+      "source_frame_index": 540,
+      "source_pts_seconds": 18.0,
+      "target_source_seconds": 18.0
+    },
+    {
+      "packet_frame_index": 6,
+      "source_frame_index": 576,
+      "source_pts_seconds": 19.2,
+      "target_source_seconds": 19.2
+    },
+    {
+      "packet_frame_index": 10,
+      "source_frame_index": 600,
+      "source_pts_seconds": 20.0,
+      "target_source_seconds": 20.0
+    },
+    {
+      "packet_frame_index": 14,
+      "source_frame_index": 624,
+      "source_pts_seconds": 20.8,
+      "target_source_seconds": 20.8
+    },
+    {
+      "packet_frame_index": 18,
+      "source_frame_index": 648,
+      "source_pts_seconds": 21.6,
+      "target_source_seconds": 21.6
+    },
+    {
+      "packet_frame_index": 24,
+      "source_frame_index": 684,
+      "source_pts_seconds": 22.8,
+      "target_source_seconds": 22.8
+    },
+    {
+      "packet_frame_index": 28,
+      "source_frame_index": 708,
+      "source_pts_seconds": 23.6,
+      "target_source_seconds": 23.6
+    },
+    {
+      "packet_frame_index": 32,
+      "source_frame_index": 732,
+      "source_pts_seconds": 24.4,
+      "target_source_seconds": 24.4
+    },
+    {
+      "packet_frame_index": 38,
+      "source_frame_index": 768,
+      "source_pts_seconds": 25.6,
+      "target_source_seconds": 25.6
+    }
+  ],
+  "sequence_context": {
+    "lowering_operational": [
+      18.8,
+      21.8
+    ],
+    "low_region_operational": [
+      22.0,
+      22.8
+    ],
+    "rising_operational": [
+      23.0,
+      24.0
+    ],
+    "standing_return": [
+      24.2,
+      25.6
+    ],
+    "not_calibrated_phase_truth": true,
+    "not_coaching_faults": "Held-low, ascent and standing observations are not hip-back-not-following labels."
+  },
+  "leg_identity_review": "Before inference, the visible near leg can be followed through standing/lowering/return in source pixels. Actual selected model-chain correspondence must be checked against cached overlays after inference; no anatomical calibration is claimed.",
+  "speech_context": "At most one proposed hip affirmation during the known exercise; exact movement-phase timing is not a hard speech gate. No actual audio requested by this review.",
+  "scope_exclusions": "No toe/foot direction, ground-plane calibration, stance width, torso angle, speed, count, spinal curvature or live-device assessment. Ankle visibility is only part of unchanged projected hip measurement.",
+  "new_candidate_outputs_seen": false,
+  "new_model_calls_by_reviewer": 0,
+  "training_updates": 0,
+  "other_four_recordings_opened": false,
+  "label_limits": "Source attribution is not proof of correctness or credentials. This is visible projected hip-back following the existing source-grounded practice, not complete squat-form or injury assessment."
+}

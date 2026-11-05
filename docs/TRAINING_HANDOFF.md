@@ -1,5 +1,17 @@
 # Mirror PT — portable training and pipeline handoff
 
+## Latest: We Lift You hip continuation stopped; wall limit missed
+
+Read `../benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/RESULTS.md`,
+CONTRACT.json,SCORE-B1-PSPaVhFs.json,STOP.json and independent source audit.
+Three of four checks affirm; one bottom-position raw correction is unsupported.
+Nine pose calls,no training; four later sources unrun. Old controls,686files and
+index preserved;567engineering tests+4subtests pass,two skips,existing warning.
+The prior frozen90minute window had expired before inference after interruption:
+ledger creation occurred27,389s after freeze. No silent budget reset or further
+inference. Foot remains deferred; next proposed work is a bounded cached review
+of the hip anchor and depth semantics,not automatic training or other-source work.
+
 ## Current priority: foot direction deferred by user
 
 Do not continue foot calibration or foot-direction investigation. Completed

@@ -1,0 +1,199 @@
+{
+  "passed": false,
+  "contexts": [
+    {
+      "context": 0,
+      "samples": 4,
+      "usable": 4,
+      "supported": 3,
+      "unsupported": 1,
+      "unavailable": 0,
+      "passed": false
+    }
+  ],
+  "source_id": "B1-PSPaVhFs",
+  "status": "fail",
+  "predictions": [
+    {
+      "context": 0,
+      "frame": 6,
+      "source_seconds": 19.2,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Your hips are moving back as you lower.",
+      "selected_side": "left",
+      "evidence": {
+        "knee_bend_change_degrees": 28.885402630093637,
+        "hip_back_change_pixels": 12.66815185546875
+      }
+    },
+    {
+      "context": 0,
+      "frame": 10,
+      "source_seconds": 20.0,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Your hips are moving back as you lower.",
+      "selected_side": "left",
+      "evidence": {
+        "knee_bend_change_degrees": 47.106125170001846,
+        "hip_back_change_pixels": 9.976272583007812
+      }
+    },
+    {
+      "context": 0,
+      "frame": 14,
+      "source_seconds": 20.8,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Your hips are moving back as you lower.",
+      "selected_side": "left",
+      "evidence": {
+        "knee_bend_change_degrees": 68.44487394646622,
+        "hip_back_change_pixels": 2.9471969604492188
+      }
+    },
+    {
+      "context": 0,
+      "frame": 18,
+      "source_seconds": 21.6,
+      "eligible": true,
+      "outcome": "adjustment",
+      "message": "As you lower, move your hips back.",
+      "selected_side": "left",
+      "evidence": {
+        "knee_bend_change_degrees": 75.34113513140876,
+        "hip_back_change_pixels": -7.103919982910156
+      }
+    }
+  ],
+  "locked_sequence": [
+    {
+      "bout_id": "welift_first_nearside_unloaded",
+      "frame": 0,
+      "selected_side": "left",
+      "measurement": {
+        "observable": true,
+        "hip_y_pixels": 158.8645040988922,
+        "hip_relative_ankle_x_pixels": 20.58696746826172,
+        "knee_internal_degrees": 166.56756768793508,
+        "minimum_visibility": 0.9740794897079468
+      }
+    },
+    {
+      "bout_id": "welift_first_nearside_unloaded",
+      "frame": 6,
+      "selected_side": "left",
+      "measurement": {
+        "observable": true,
+        "hip_y_pixels": 175.38662195205688,
+        "hip_relative_ankle_x_pixels": 33.25511932373047,
+        "knee_internal_degrees": 137.68216505784144,
+        "minimum_visibility": 0.9678428173065186
+      }
+    },
+    {
+      "bout_id": "welift_first_nearside_unloaded",
+      "frame": 10,
+      "selected_side": "left",
+      "measurement": {
+        "observable": true,
+        "hip_y_pixels": 189.29284572601318,
+        "hip_relative_ankle_x_pixels": 30.56324005126953,
+        "knee_internal_degrees": 119.46144251793324,
+        "minimum_visibility": 0.9896668195724487
+      }
+    },
+    {
+      "bout_id": "welift_first_nearside_unloaded",
+      "frame": 14,
+      "selected_side": "left",
+      "measurement": {
+        "observable": true,
+        "hip_y_pixels": 211.24290704727173,
+        "hip_relative_ankle_x_pixels": 23.534164428710938,
+        "knee_internal_degrees": 98.12269374146886,
+        "minimum_visibility": 0.9847484230995178
+      }
+    },
+    {
+      "bout_id": "welift_first_nearside_unloaded",
+      "frame": 18,
+      "selected_side": "left",
+      "measurement": {
+        "observable": true,
+        "hip_y_pixels": 228.0177640914917,
+        "hip_relative_ankle_x_pixels": 13.483047485351562,
+        "knee_internal_degrees": 91.22643255652632,
+        "minimum_visibility": 0.9833312630653381
+      }
+    },
+    {
+      "bout_id": "welift_first_nearside_unloaded",
+      "frame": 24,
+      "selected_side": "left",
+      "measurement": {
+        "observable": true,
+        "hip_y_pixels": 235.8081865310669,
+        "hip_relative_ankle_x_pixels": 20.04291534423828,
+        "knee_internal_degrees": 73.87594604845637,
+        "minimum_visibility": 0.9850686192512512
+      }
+    },
+    {
+      "bout_id": "welift_first_nearside_unloaded",
+      "frame": 28,
+      "selected_side": "left",
+      "measurement": {
+        "observable": true,
+        "hip_y_pixels": 193.41793298721313,
+        "hip_relative_ankle_x_pixels": 25.32489776611328,
+        "knee_internal_degrees": 112.9437668497191,
+        "minimum_visibility": 0.995672345161438
+      }
+    },
+    {
+      "bout_id": "welift_first_nearside_unloaded",
+      "frame": 32,
+      "selected_side": "left",
+      "measurement": {
+        "observable": true,
+        "hip_y_pixels": 162.9030418395996,
+        "hip_relative_ankle_x_pixels": 4.663276672363281,
+        "knee_internal_degrees": 176.0071864206375,
+        "minimum_visibility": 0.979588508605957
+      }
+    },
+    {
+      "bout_id": "welift_first_nearside_unloaded",
+      "frame": 38,
+      "selected_side": "left",
+      "measurement": {
+        "observable": true,
+        "hip_y_pixels": 160.48913955688477,
+        "hip_relative_ankle_x_pixels": -0.0754547119140625,
+        "knee_internal_degrees": 179.04288004531946,
+        "minimum_visibility": 0.9691781401634216
+      }
+    }
+  ],
+  "proposed_cues": [
+    {
+      "context": 0,
+      "frame": 6,
+      "source_seconds": 19.2,
+      "eligible": true,
+      "outcome": "affirmation",
+      "message": "Good. Your hips are moving back as you lower.",
+      "selected_side": "left",
+      "evidence": {
+        "knee_bend_change_degrees": 28.885402630093637,
+        "hip_back_change_pixels": 12.66815185546875
+      }
+    }
+  ],
+  "actual_speech_delivered": false,
+  "foot_direction_evaluated": false,
+  "new_scoring_pose_calls": 0,
+  "training_updates": 0
+}

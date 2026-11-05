@@ -1,4 +1,17 @@
-# Current: foot deferred; continue hip-back posture on remaining recordings
+# Current: hip continuation stopped at unsupported We Lift You cue
+
+[Latest result](../benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/RESULTS.md):
+We Lift You gives3supported affirmations and one unsupported bottom-position
+correction across four checks. Nine pose calls, no training; later4sources unrun.
+Healthfx/PureGym/stance and old results preserved. The frozen90minute wall cap
+had already expired before inference after interruption; ledger started27,389s
+after freeze. Record this as a process failure,not within-budget work.
+
+Foot direction remains deferred. Next proposed bounded question: inspect the
+existing hip-to-ankle anchor against source movement/depth before another rule,
+cue or inference. No automatic retuning,training or expanded-source run.
+
+## Previous: foot deferred; continue hip-back posture on remaining recordings
 
 User explicitly deferred foot direction. No more foot calibration or direction
 work now. Preserve completed audits without promoting or rescuing their results.
