@@ -33,6 +33,46 @@ realignment does not invent opposite instructions,extend the component scope or
 authorize execution. Historical proposal records remain unchanged; updated
 settings are in2026-11-06/reference-guided-posture-realignment-v2.
 
+## End to end cycle completion contract
+
+User clarification,6November2026: preparation,fitting,evaluation and final replay
+are one complete development cycle. A frame packet,a fitted reference bank or
+passing tests alone do not satisfy the requested result. Internal A/B/C checks
+are not routine stopping points requiring new permission for already authorized
+work. Exact data and run hashes are frozen when available before fitting.
+
+The requested cycle result is a complete existing squat recording processed with
+the newly fitted reference model,showing its actual posture affirmations and
+reference-directed instructions,with the preserved stance/hip components where
+applicable. The learner must supply the new torso decisions; the renderer must
+not substitute hand-authored cues or silently fall back to the incumbent while
+claiming the candidate worked.
+
+Completion requires all of the following:
+
+1. Versioned source/frame packet,fit/calibration allocation and fitted model
+   artifact in private storage,with hashes and recovery instructions in Git.
+2. Frozen evaluation predictions and source-admitted denominators,including
+   misses,rejections,accepted variants and reference-directed guidance cases.
+3. One complete video from beginning to end at normal speed,with current
+   measurements,matched reference/range,deviation and actual coaching displayed.
+   State exactly which sections/components were assessed; do not imply full-video
+   assessment from a few selected frames. Include a complete visible squat set.
+4. American male English speech embedded in that video,naturally spaced,with no
+   overlapping utterances. No separate audio file uploaded. Preserve source-clock
+   alignment and show why each cue was selected.
+5. Full decode check,correct video/audio streams,measured nonempty speech windows,
+   readable overlay review,duration verification and appropriate regression tests.
+6. Final compact WebM plus source credits,result report and decision record
+   published to the existing private GitHub repository; verify the remote commit
+   and provide a direct watch/download link.
+
+Preserve the working coach and historical results throughout. If data,quality,
+retention or execution caps prevent a valid result,report the precise failed
+stage and evidence. A diagnostic replay may show a failure but must be labelled
+as such; it does not complete the working-coach milestone. No silent threshold
+relaxation,budget extension,new exercise or neural fallback is authorized.
+
 ## Objective and first deliverable
 
 Build reference-guided coaching for a selected squat position. From a clear
@@ -301,8 +341,8 @@ active effort/90 minutes wall time. A+B+C ceiling is650 new calls, not an
 unlimited new streaming run. No change to the other two components to make the
 new component pass. Publish only the final compact embedded-audio video.
 
-These are separately declared increments. Completion of this plan runs none of
-them. Check/version a fresh execution window before resuming an interrupted
+These are bounded internal stages of the requested end-to-end cycle. The
+completion contract governs delivery; preparing the plan itself runs none of them. Check/version a fresh execution window before resuming an interrupted
 increment; no silent wall-budget reset. Do not start duplicate jobs.
 
 ## Evaluation and proposed acceptance criteria

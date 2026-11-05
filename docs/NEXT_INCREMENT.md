@@ -1,5 +1,8 @@
 # Next increment and cycle record
 
+Latest user clarification: this development cycle must run end-to-end through preparation,reference fitting,evaluation and complete video delivery. A packet or fitted model alone is not completion. Read the End to end cycle completion contract in docs/REFERENCE_GUIDED_POSTURE_PLAN.md. Deliver actual fitted-model decisions,visible reference measurements and American male audio embedded in one complete playable WebM,verify media/regressions,upload to private GitHub and verify commit. No separate audio upload. A/B/C are internal checkpoints,not extra routine permission gates. Existing caps,split,scope and regression stops remain; failure is reported honestly,not substituted with an incumbent replay. No execution is claimed by this documentation update.
+
+
 Latest user realignment,6November2026: accepted-pattern conformity IS the static posture coaching objective. Affirm within compatible learned regions; otherwise guide toward nearest compatible accepted region using sourced cue directions. Evaluate pattern matching,deviation measurement and instruction direction; no separate universal-correctness gate or exhaustive bad-form catalogue. Score position and posture separately; candidate rejection/silence counts as a miss on source-admitted opportunities. Read docs/REFERENCE_GUIDED_POSTURE_PLAN.md and2026-11-06/reference-guided-posture-realignment-v2/PROPOSED_SETTINGS.json. Scope,budgets,split and existing coach preserved. Planning only; no execution.
 
 
