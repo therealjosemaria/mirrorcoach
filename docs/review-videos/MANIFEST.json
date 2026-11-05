@@ -1,0 +1,83 @@
+{
+  "purpose": "User-authorized compact final review video archive in existing private repository. No raw source, private workouts, model weights or intermediate exports.",
+  "video_encoding": "WebM VP9 CRF38 same dimensions/frame rate; Opus32kbps48kHzmono.",
+  "source_credits": {
+    "Healthfx": {
+      "title": "Body Squat, a physiotherapy perspective",
+      "url": "https://www.youtube.com/watch?v=t_QsjDtqHN4"
+    },
+    "UCLA": {
+      "title": "BHIP How to: Air Squat",
+      "url": "https://www.youtube.com/watch?v=zhGVm7IBPuY"
+    }
+  },
+  "rights": "Existing source rights status retained. Attribution is not a licence grant. Private project review derivatives only; no cleared redistribution rights asserted.",
+  "videos": [
+    {
+      "file": "healthfx-current-three-components-american-male.webm",
+      "bytes": 2641041,
+      "sha256": "697ea54b5313875d0e38a18e6354ca180564a90efa5ebef612ccc3ebe6554ee6",
+      "duration": 109.618,
+      "width": 1120,
+      "height": 640,
+      "source_export": "benchmarks/private/three-component-full-replay-v1/healthfx-full-three-component-american-male-48k.mp4",
+      "source_export_sha256": "077ba5d26643b3d68b6a327d61fb9555cc4a9175ba428f82031640683030a40d",
+      "mean_audio_db": -25.1,
+      "decoded_to_eof": true,
+      "voice": "Reed (English (US))"
+    },
+    {
+      "file": "healthfx-historical-math-four-components.webm",
+      "bytes": 781750,
+      "sha256": "a99d34f9c1486470fc2eb2bb85c9bb70e53d09a6cecc8cd643d11465ee1d2715",
+      "duration": 23.816,
+      "width": 1120,
+      "height": 640,
+      "source_export": "benchmarks/private/four-component-measurement-v2/healthfx-math-reference-coaching.mp4",
+      "source_export_sha256": "e1f730a04af61dd1998f841d091dfa2e81da48af187ab57939ad59de832e2b1e",
+      "mean_audio_db": -18.7,
+      "decoded_to_eof": true,
+      "voice": "Historical original voice retained"
+    },
+    {
+      "file": "healthfx-historical-four-components.webm",
+      "bytes": 347692,
+      "sha256": "5fb8324882516931748d12e713344692c0e132c0a37ef3165f4735a2b580b376",
+      "duration": 23.816,
+      "width": 512,
+      "height": 384,
+      "source_export": "benchmarks/private/four-component-set-replay-v1/healthfx-four-component-coaching.mp4",
+      "source_export_sha256": "4b80ab3b516bd83bd7ef7cd7db5e6dbb0b2728d89669f1ebafbefc20521054d7",
+      "mean_audio_db": -19.2,
+      "decoded_to_eof": true,
+      "voice": "Historical original voice retained"
+    },
+    {
+      "file": "ucla-historical-stance-reference.webm",
+      "bytes": 200779,
+      "sha256": "3ec52339719efa2bf6e87b4dd89840556bb29ef3eb1c711d387ede385b772b3f",
+      "duration": 8.042,
+      "width": 1708,
+      "height": 470,
+      "source_export": "benchmarks/private/stance-sequence-v1/ucla-setup-one-cue-with-reference.mp4",
+      "source_export_sha256": "b5e6430ae06a8e672f1e5eaae5c2783cbf700f6fd640c2a4eff11d0d361d8a11",
+      "mean_audio_db": -20.1,
+      "decoded_to_eof": true,
+      "voice": "Historical original voice retained"
+    },
+    {
+      "file": "healthfx-historical-context-one-cue.webm",
+      "bytes": 103680,
+      "sha256": "f31b0e4577507099b362920de1fe9dabe0df0f5270d07bb90a2549861ed83d69",
+      "duration": 12.035,
+      "width": 960,
+      "height": 600,
+      "source_export": "benchmarks/private/context-coaching-replay-v1/healthfx-context-one-cue.mp4",
+      "source_export_sha256": "ae387fc3f9e81ee09b9c87ee8eedfd65ee3c20b888f5499395351e93687efb7e",
+      "mean_audio_db": -24.0,
+      "decoded_to_eof": true,
+      "voice": "Historical original voice retained"
+    }
+  ],
+  "total_video_bytes": 4074942
+}

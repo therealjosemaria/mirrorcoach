@@ -1,5 +1,8 @@
 # Mirror PT: current agent instructions
 
+Latest user authorization: compact final coaching review videos now belong in the existing PRIVATE GitHub repository. docs/review-videos/ contains5distinct WebM VP9/Opus final review derivatives (4.07MB total), source credits, hashes and an immediate American-male voice sample. This narrowly supersedes the earlier blanket video exclusion for final review derivatives only. Raw originals, intermediate/duplicate exports, private workout footage,weights and credentials remain excluded. Future completed review milestones should include one compact final video plus report; preserve historical versions/cues and mark the current three-component result. No public redistribution rights are asserted.
+
+
 Latest user priority supersedes isolated hip-transfer gate: COMPLETE three-component replay now delivered (three-component-full-replay-v1). Entire original Healthfx109.69s displayed,109.6s15fps output; stance,torso,hip-start with American male Reed voice,4spaced cues. Cached geometry only49-72.8s; other sections explicitly unassessed. Raw bands/rates preserved,not population bell curve.575tests+4subtests pass,two skips;zero detections/training. Read2026-11-05/three-component-full-replay-v1/RESULTS.md and VERIFICATION.json. Do not reimpose isolated transfer as mandatory next gate. Foot remains deferred; no full-video autonomous/live capability claimed.
 
 
