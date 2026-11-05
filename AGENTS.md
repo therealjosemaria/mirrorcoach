@@ -1,5 +1,8 @@
 # Mirror PT: current agent instructions
 
+Latest user priority supersedes isolated hip-transfer gate: COMPLETE three-component replay now delivered (three-component-full-replay-v1). Entire original Healthfx109.69s displayed,109.6s15fps output; stance,torso,hip-start with American male Reed voice,4spaced cues. Cached geometry only49-72.8s; other sections explicitly unassessed. Raw bands/rates preserved,not population bell curve.575tests+4subtests pass,two skips;zero detections/training. Read2026-11-05/three-component-full-replay-v1/RESULTS.md and VERIFICATION.json. Do not reimpose isolated transfer as mandatory next gate. Foot remains deferred; no full-video autonomous/live capability claimed.
+
+
 Latest user-authorized hip-start-repair-v1 passed one exposed cached initiation opportunity: at19.2s, "Good. You started the squat by moving your hips back." Separate experimental start-only policy; old full-descent hip policy and historical3/4failure unchanged. No current whole-form claim or production promotion. Zero detections/training;572tests+4subtests pass,two skips. Read2026-11-05/hip-start-repair-v1/RESULTS.md and CONTRACT.json. Next prospective check: same start task on one eligible cached recording. If it fails, user fallback is defer hips and retain stance/torso. Foot remains deferred; no new source run follows automatically.
 
 

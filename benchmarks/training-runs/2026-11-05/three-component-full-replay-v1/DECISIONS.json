@@ -1,0 +1,315 @@
+{
+  "scheduled": [
+    {
+      "id": "stance-adjust",
+      "component": "stance",
+      "outcome": "adjustment",
+      "message": "Move your feet a little farther apart.",
+      "evidence_time": 49.0,
+      "valid_until": 53.4,
+      "duration_seconds": 2.558277,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/stance-adjust.aiff",
+      "audio_sha256": "bbaaa77e6ea71d6688cd0561af8e14bebec688ee06b255513fd6d0e3a413d11f",
+      "start": 49.0,
+      "end": 51.558277
+    },
+    {
+      "id": "stance-affirm",
+      "component": "stance",
+      "outcome": "affirmation",
+      "message": "Good. Keep your feet at that width.",
+      "evidence_time": 54.4,
+      "valid_until": 63.3,
+      "duration_seconds": 2.765488,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/stance-affirm.aiff",
+      "audio_sha256": "1f74568c5e9f96e8ab05ecba176c50f36203d61e8b524b2a8ff997865a5a996d",
+      "start": 54.4,
+      "end": 57.165487999999996
+    },
+    {
+      "id": "hip-start-short",
+      "component": "hips",
+      "outcome": "affirmation",
+      "message": "Good. You moved your hips back.",
+      "evidence_message": "Good. You started the squat by moving your hips back.",
+      "evidence_time": 64.6,
+      "valid_until": 72.8,
+      "duration_seconds": 2.733469,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/hip-start-short.aiff",
+      "audio_sha256": "7f1f7319debd1797315c828cc9499b847e8e693f0785d9a5494402837c7c089b",
+      "start": 64.6,
+      "end": 67.333469
+    },
+    {
+      "id": "torso-affirm",
+      "component": "torso",
+      "outcome": "affirmation",
+      "message": "Good. Keep your chest lifted.",
+      "evidence_time": 66.6,
+      "valid_until": 72.8,
+      "duration_seconds": 2.669478,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/torso-affirm.aiff",
+      "audio_sha256": "d1408c72b4c3f0f7aec962ece5a8e21aaa5b00ccdee30bf82375439c0d0b5ce4",
+      "start": 69.333469,
+      "end": 72.00294699999999
+    }
+  ],
+  "discarded": [],
+  "raw_events": [
+    {
+      "id": "stance-adjust",
+      "component": "stance",
+      "outcome": "adjustment",
+      "message": "Move your feet a little farther apart.",
+      "evidence_time": 49.0,
+      "valid_until": 53.4,
+      "duration_seconds": 2.558277,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/stance-adjust.aiff",
+      "audio_sha256": "bbaaa77e6ea71d6688cd0561af8e14bebec688ee06b255513fd6d0e3a413d11f"
+    },
+    {
+      "id": "stance-affirm",
+      "component": "stance",
+      "outcome": "affirmation",
+      "message": "Good. Keep your feet at that width.",
+      "evidence_time": 54.4,
+      "valid_until": 63.3,
+      "duration_seconds": 2.765488,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/stance-affirm.aiff",
+      "audio_sha256": "1f74568c5e9f96e8ab05ecba176c50f36203d61e8b524b2a8ff997865a5a996d"
+    },
+    {
+      "id": "hip-start-short",
+      "component": "hips",
+      "outcome": "affirmation",
+      "message": "Good. You moved your hips back.",
+      "evidence_message": "Good. You started the squat by moving your hips back.",
+      "evidence_time": 64.6,
+      "valid_until": 72.8,
+      "duration_seconds": 2.733469,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/hip-start-short.aiff",
+      "audio_sha256": "7f1f7319debd1797315c828cc9499b847e8e693f0785d9a5494402837c7c089b"
+    },
+    {
+      "id": "torso-affirm",
+      "component": "torso",
+      "outcome": "affirmation",
+      "message": "Good. Keep your chest lifted.",
+      "evidence_time": 66.6,
+      "valid_until": 72.8,
+      "duration_seconds": 2.669478,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/torso-affirm.aiff",
+      "audio_sha256": "d1408c72b4c3f0f7aec962ece5a8e21aaa5b00ccdee30bf82375439c0d0b5ce4"
+    }
+  ],
+  "hip_start_observations": [
+    {
+      "rep_id": "S1",
+      "source_seconds": 64.6,
+      "selected_side": "left",
+      "outcome": "affirmation",
+      "message": "Good. You started the squat by moving your hips back.",
+      "evidence": {
+        "knee_bend_change_degrees": 11.778281283829159,
+        "hip_back_change_pixels": 6.0680694580078125
+      },
+      "assessed_practice": "hip-back initiation at first admitted bending sample"
+    },
+    {
+      "rep_id": "S2",
+      "source_seconds": 68.8,
+      "selected_side": "left",
+      "outcome": "affirmation",
+      "message": "Good. You started the squat by moving your hips back.",
+      "evidence": {
+        "knee_bend_change_degrees": 21.671839707468393,
+        "hip_back_change_pixels": 10.64370346069336
+      },
+      "assessed_practice": "hip-back initiation at first admitted bending sample"
+    }
+  ],
+  "raw_per_rep": [
+    {
+      "rep_id": "F1",
+      "view": "front",
+      "source_window": [
+        53.4,
+        58.8
+      ],
+      "dense_samples": 28,
+      "components": {
+        "stance": {
+          "applicable": true,
+          "phase_expected_samples": 28,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 28,
+          "eligible_samples": 28,
+          "accepted": 22,
+          "rejected": 6,
+          "unavailable": 0,
+          "match_rate": 0.7857142857142857,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": false,
+          "all_matched": false,
+          "numeric": {
+            "ratio": {
+              "minimum": 1.1947378056046423,
+              "maximum": 1.462378532152678
+            },
+            "relative_ratio": {
+              "minimum": 0.8372995126359642,
+              "maximum": 1.0248682401416565
+            }
+          }
+        },
+        "torso": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        }
+      }
+    },
+    {
+      "rep_id": "F2",
+      "view": "front",
+      "source_window": [
+        59.2,
+        63.0
+      ],
+      "dense_samples": 20,
+      "components": {
+        "stance": {
+          "applicable": true,
+          "phase_expected_samples": 20,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 20,
+          "eligible_samples": 20,
+          "accepted": 18,
+          "rejected": 2,
+          "unavailable": 0,
+          "match_rate": 0.9,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": false,
+          "all_matched": false,
+          "numeric": {
+            "ratio": {
+              "minimum": 1.2186422017533238,
+              "maximum": 1.5089480455189712
+            },
+            "relative_ratio": {
+              "minimum": 0.8540522588462666,
+              "maximum": 1.0575052176126736
+            }
+          }
+        },
+        "torso": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        }
+      }
+    },
+    {
+      "rep_id": "S1",
+      "view": "near_side_image_left",
+      "source_window": [
+        64.2,
+        68.4
+      ],
+      "dense_samples": 21,
+      "components": {
+        "stance": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        },
+        "torso": {
+          "applicable": true,
+          "phase_expected_samples": 4,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 4,
+          "eligible_samples": 4,
+          "accepted": 1,
+          "rejected": 3,
+          "unavailable": 0,
+          "match_rate": 0.25,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": false,
+          "all_matched": false,
+          "numeric": {
+            "angle_degrees": {
+              "minimum": 30.21900851276745,
+              "maximum": 31.745017833524308
+            }
+          }
+        }
+      }
+    },
+    {
+      "rep_id": "S2",
+      "view": "near_side_image_left",
+      "source_window": [
+        68.4,
+        72.0
+      ],
+      "dense_samples": 19,
+      "components": {
+        "stance": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        },
+        "torso": {
+          "applicable": true,
+          "phase_expected_samples": 3,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 3,
+          "eligible_samples": 3,
+          "accepted": 3,
+          "rejected": 0,
+          "unavailable": 0,
+          "match_rate": 1.0,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": true,
+          "all_matched": true,
+          "numeric": {
+            "angle_degrees": {
+              "minimum": 28.361322220429727,
+              "maximum": 29.762514666575356
+            }
+          }
+        }
+      }
+    }
+  ],
+  "bands": {
+    "stance_ratio": 1.4268941849057097,
+    "stance_relative_tolerance": 0.1,
+    "torso": {
+      "id": "healthfx_low_nearside_v1",
+      "exercise": "bodyweight_squat",
+      "view_context": "healthfx_fixed_nearside_image_left",
+      "position_context": "selected_low_squat",
+      "target_degrees": 27.024640429944,
+      "minimum_degrees": 23.55277958610673,
+      "maximum_degrees": 30.63816690985974,
+      "pixel_perturbation_per_midpoint_axis": 1.0,
+      "margin_kind": "Experimental pixel-sensitivity tolerance,not calibrated model error or professional universal posture range.",
+      "basis": "Each midpoint independently perturbed +/-1 delivered inputpixel in x/y;inverse scale restored before all16cornerangles. Selected before policy execution;known current measurement already exposed,not blindvalidation.",
+      "affirmation": "Good. Keep your chest lifted.",
+      "excess_forward_adjustment": "Lift your chest a little.",
+      "less_forward": "Outside this one-direction task;internal stop,no additional coaching outcome."
+    }
+  },
+  "rate_meaning": "Raw criterion matches, not coaching accuracy or population bell curve. Hip start is one observation per side rep, not a per-frame band.",
+  "coverage": {
+    "measurements_source_seconds": [
+      49.0,
+      72.8
+    ],
+    "source_video_seconds": 109.691066
+  },
+  "voice": "Reed (English (US))",
+  "new_pose_calls": 0,
+  "training_updates": 0
+}

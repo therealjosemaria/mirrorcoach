@@ -1,5 +1,10 @@
 # Mirror PT — portable training and pipeline handoff
 
+## Latest: complete original replay with three components and American male voice
+
+Read `../benchmarks/training-runs/2026-11-05/three-component-full-replay-v1/RESULTS.md`. Entire Healthfx original0-end displayed at normal speed,109.6s output, Reed (English (US)),4nonoverlapping cues with2s minimum pause. Cached geometry49-72.8s only; intro/loaded parts visible but unassessed. Stance raw78.6%/90%,torso low-core25%/100%,hip starts2/2; different denominators,not global accuracy.575tests+4subtests pass,two skips;zero detections/training. User approved combined replay instead of another isolated hip gate. Preserve that direction and deferred foot status.
+
+
 ## Latest: hip-start semantics repair passed one cached opportunity
 
 Read `../benchmarks/training-runs/2026-11-05/hip-start-repair-v1/RESULTS.md`. An experimental policy affirms an observed hip-back start once, without requiring continued backward offset at every depth. Original3/4failure and old policy remain unchanged. Zero new detections/training;572tests+4subtests pass,two skips. Exposed replay is not transfer validation. Before promotion, test this exact task on one eligible cached recording; if it fails defer hips per user fallback. Stance/torso protected,foot deferred.

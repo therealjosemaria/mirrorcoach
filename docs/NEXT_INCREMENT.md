@@ -1,5 +1,10 @@
 # Current: hip continuation stopped at unsupported We Lift You cue
 
+## Latest delivered: combined full-source replay
+
+[Complete replay result](../benchmarks/training-runs/2026-11-05/three-component-full-replay-v1/RESULTS.md): stance,torso inclination and hip-start on the entire109.69s Healthfx source, American male voice,4naturally spaced cues, mathematical lines and unmodified raw bands/rates. Cached assessment only49-72.8s; other parts remain visible/unassessed. Zero detections/training;575tests+4subtests pass. User explicitly chose combined progress over an isolated hip-transfer prerequisite. Assess the actual combined coaching before choosing another narrowly useful improvement; foot remains deferred.
+
+
 ## Current: transfer the narrow hip-start repair before promotion
 
 [Repair result](../benchmarks/training-runs/2026-11-05/hip-start-repair-v1/RESULTS.md): one exposed start opportunity passed with a specific past-tense affirmation, zero new detections/training; old3/4failure unchanged. Next proposed task is the exact start-only policy on one existing eligible cached recording, with old capabilities protected. If it fails, defer hips and proceed with stance/torso as requested. Foot direction remains deferred. No automatic source run or training.
