@@ -1,5 +1,10 @@
 # Mirror PT — portable training and pipeline handoff
 
+## Latest: hip-start semantics repair passed one cached opportunity
+
+Read `../benchmarks/training-runs/2026-11-05/hip-start-repair-v1/RESULTS.md`. An experimental policy affirms an observed hip-back start once, without requiring continued backward offset at every depth. Original3/4failure and old policy remain unchanged. Zero new detections/training;572tests+4subtests pass,two skips. Exposed replay is not transfer validation. Before promotion, test this exact task on one eligible cached recording; if it fails defer hips per user fallback. Stance/torso protected,foot deferred.
+
+
 ## Latest: We Lift You hip continuation stopped; wall limit missed
 
 Read `../benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/RESULTS.md`,

@@ -1,5 +1,8 @@
 # Mirror PT: current agent instructions
 
+Latest user-authorized hip-start-repair-v1 passed one exposed cached initiation opportunity: at19.2s, "Good. You started the squat by moving your hips back." Separate experimental start-only policy; old full-descent hip policy and historical3/4failure unchanged. No current whole-form claim or production promotion. Zero detections/training;572tests+4subtests pass,two skips. Read2026-11-05/hip-start-repair-v1/RESULTS.md and CONTRACT.json. Next prospective check: same start task on one eligible cached recording. If it fails, user fallback is defer hips and retain stance/torso. Foot remains deferred; no new source run follows automatically.
+
+
 Latest hip-five-transfer-v1 stopped on We Lift You:3/4supported hip affirmations,
 one unsupported raw correction at21.6s; four remaining sources unrun. Nine new
 pose calls,zero retries/training. Source-only review does not support the late

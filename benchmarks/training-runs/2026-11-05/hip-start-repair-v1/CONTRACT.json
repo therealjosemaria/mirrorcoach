@@ -1,0 +1,49 @@
+{
+  "started_at_utc": "2026-11-05T01:35:09.454372+00:00",
+  "question": "Can one evidence-scoped hip-back initiation cue avoid an unsupported repeated demand for more backward movement at depth?",
+  "change": "Separate experimental initiation policy: first admitted >=10degree knee-bend observation determines start feedback; emit once per caller-declared same-person/view/squat bout. Later measurements cannot change that historical claim. Not a whole-descent or whole-posture assessment.",
+  "hypothesis": "Old current-motion binary rule confuses nonpositive setup-relative offset at depth with absence of an earlier hip-back start.",
+  "frozen_caps": {
+    "wall_minutes": 30,
+    "new_pose_calls": 0,
+    "training_updates": 0,
+    "new_sources": 0,
+    "paid_compute": 0,
+    "repairs": 1
+  },
+  "success": [
+    "First eligible We Lift You start yields supported past-tense hip-back affirmation; later depth cannot produce an unsupported current-motion cue.",
+    "Synthetic zero/forward-start inputs still yield sourced instruction; mirror, no-lookahead, visibility and new-bout checks pass.",
+    "Old historical scores and controls unchanged."
+  ],
+  "stop": "Any failed check ends repair. Do not retry, silently relabel old task4/4 or continue other recordings. User fallback: defer hip work, retain stance and torso.",
+  "limits": "Exposed We Lift You diagnostic, not fresh validation. Existing zero-pixel sign boundary has no calibrated noise tolerance; real correction accuracy unmeasured. No current whole-posture certification.",
+  "protected": {
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/BEFORE.json": "323420a4b984b60f5536aaa1b92ecef693ae9a13168d35383ee23a066e17019a",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/score_hip.py": "7f28d23c4d4524a35c9b956168689a8b3c20a38e22fda3b3f88cdd0fbbda0a29",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/PLAN-B1-PSPaVhFs.json": "82af2be45b0381a3b4c74ed2a030cc4112eeb99e25896c205a16189243df0830",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/SCORE-B1-PSPaVhFs.json": "c9f679c150b1afd4d356373b6a4e3c02a9f9f7a006fe7ed09df759bcd3f9d241",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/test_hip_transfer.py": "ab3f8543a6d519fc2d055d2187a593a9b50749dcc8d471f1070001d793675150",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/RESULTS.md": "71b887c1f8951dfea44ff6c55958336c87d34e80e2c389f9ef415893777a2763",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/VERIFICATION.json": "ba481a45e8e1fc1b78156efff49f09bea6061ee3cff9a08892a99cad57ec58d2",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/infer_hip.py": "12a670557d29bcbf0bc54b1199c3af22bd3b2d63b7287f68c80039a06090a12d",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/STOP.json": "868725c6a682755c883526f6e296d655d170b5fde7a5ca3173d36c4bbb4f7a02",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/INFERENCE-B1-PSPaVhFs.json": "21f5a06c6695d12fd5cea7071576b3061f80b1229dbbd9c28788ff8241661677",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/CONTRACT.json": "3e2da4869b0b257aea5a8faf2eb06eeccf84ddd55feda1677d6a6829eb09408e",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/preservation/preflight-VERIFICATION.json": "87f202cc151e5beb8ad3efef6e26391e6674dcd6810199dbc793d314454b237b",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/preservation/test_check_preservation.py": "4150c956f3205f570b0fef5e74828316d175bb15c44c2b5ce108bdb89f92dc98",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/preservation/after-welift-VERIFICATION.json": "04b1b022b351bf415c82b0e07e135ceb98994e87ac87965b21d4feb9627f956f",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/preservation/BASELINE.json": "63945fd9077d3d98816d70c85570e4822e5682b4fdd39cde51d8f3cfd9a57067",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/preservation/RESULTS.md": "5a68772b44810e1488652a90a5c6a92afcf436a391d3b6e629784fc66bc93546",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/preservation/check_preservation.py": "fe918cb8fde352167061a50b5d914dadd100ab3649e10b77265ab7669ddeeab4",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/evaluation/POST_RESULT_AUDIT.md": "f90c8707e07b4d0ab0d2923a2ea4897ed983faec701d4289a429182da4fdeaa0",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/evaluation/POST_RESULT_AUDIT.json": "bfac7ea3a89c06b6e2ada1a74777d8ceb1a4922e1b96e732a032bedbd7680aa5",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/evaluation/EXPECTED-B1-PSPaVhFs.json": "d29c7adb7e2f3183291afeeab12a1e7c36c3fc6b96a9327d14bd8bac278a0b4a",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/preparation/B1-PSPaVhFs-CONTACT.json": "cf8e0bd616fd8995e1f4c69a3ad3d26de5ee83d14c3238dad568e1a3efeca61c",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/preparation/B1-PSPaVhFs-VERIFICATION.json": "9688203ca8e069957c479368fd48e11a2c8b448fe3f501ed839e4a208d747ca9",
+    "benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/preparation/B1-PSPaVhFs-PACKET.json": "ab85109e320c945dcbf4f5c23cdecadfb7840ab0c6be7e280f43d5cb70cfc9f0",
+    "mirrorcoach/hip_practice.py": "2ad85abcc1c733324bbe1c9c201c5aa19f7f66b479cc181840b9eee9e47d857f",
+    "mirrorcoach/locked_hip_leg.py": "c71a2a33f9c0dbc915803312fab23abb8ca61c4b639a3ac978f1dbed04002053",
+    ".git/index": "f39224e0c4d7500296c96865f620d6bb15d1cf4caaa5b5115b42431a52324aa6"
+  }
+}

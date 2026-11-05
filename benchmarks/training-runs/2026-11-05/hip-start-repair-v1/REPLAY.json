@@ -1,0 +1,75 @@
+{
+  "task": "hip-start-repair-v1",
+  "passed": true,
+  "trace": [
+    {
+      "source_seconds": 19.2,
+      "output": {
+        "outcome": "affirmation",
+        "message": "Good. You started the squat by moving your hips back.",
+        "evidence": {
+          "knee_bend_change_degrees": 28.885402630093637,
+          "hip_back_change_pixels": 12.66815185546875
+        },
+        "assessed_practice": "hip-back initiation at first admitted bending sample"
+      },
+      "retained_start_observation": {
+        "outcome": "affirmation",
+        "message": "Good. You started the squat by moving your hips back.",
+        "evidence": {
+          "knee_bend_change_degrees": 28.885402630093637,
+          "hip_back_change_pixels": 12.66815185546875
+        },
+        "assessed_practice": "hip-back initiation at first admitted bending sample"
+      }
+    },
+    {
+      "source_seconds": 20.0,
+      "output": null,
+      "retained_start_observation": {
+        "outcome": "affirmation",
+        "message": "Good. You started the squat by moving your hips back.",
+        "evidence": {
+          "knee_bend_change_degrees": 28.885402630093637,
+          "hip_back_change_pixels": 12.66815185546875
+        },
+        "assessed_practice": "hip-back initiation at first admitted bending sample"
+      }
+    },
+    {
+      "source_seconds": 20.8,
+      "output": null,
+      "retained_start_observation": {
+        "outcome": "affirmation",
+        "message": "Good. You started the squat by moving your hips back.",
+        "evidence": {
+          "knee_bend_change_degrees": 28.885402630093637,
+          "hip_back_change_pixels": 12.66815185546875
+        },
+        "assessed_practice": "hip-back initiation at first admitted bending sample"
+      }
+    },
+    {
+      "source_seconds": 21.6,
+      "output": null,
+      "retained_start_observation": {
+        "outcome": "affirmation",
+        "message": "Good. You started the squat by moving your hips back.",
+        "evidence": {
+          "knee_bend_change_degrees": 28.885402630093637,
+          "hip_back_change_pixels": 12.66815185546875
+        },
+        "assessed_practice": "hip-back initiation at first admitted bending sample"
+      }
+    }
+  ],
+  "new_pose_calls": 0,
+  "training_updates": 0,
+  "new_sources": 0,
+  "selected_side": "left",
+  "old_failure_unchanged": true,
+  "old_file_hashes_preserved": 686,
+  "protected_run_files_preserved": 26,
+  "elapsed_seconds_at_replay": 61.873102,
+  "limits": "One exposed initiation opportunity, not old-task4/4, not fresh transfer or validated correction accuracy."
+}

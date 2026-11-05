@@ -1,5 +1,10 @@
 # Current: hip continuation stopped at unsupported We Lift You cue
 
+## Current: transfer the narrow hip-start repair before promotion
+
+[Repair result](../benchmarks/training-runs/2026-11-05/hip-start-repair-v1/RESULTS.md): one exposed start opportunity passed with a specific past-tense affirmation, zero new detections/training; old3/4failure unchanged. Next proposed task is the exact start-only policy on one existing eligible cached recording, with old capabilities protected. If it fails, defer hips and proceed with stance/torso as requested. Foot direction remains deferred. No automatic source run or training.
+
+
 [Latest result](../benchmarks/training-runs/2026-11-05/hip-five-transfer-v1/RESULTS.md):
 We Lift You gives3supported affirmations and one unsupported bottom-position
 correction across four checks. Nine pose calls, no training; later4sources unrun.

@@ -1,5 +1,10 @@
 # Training and development protocol
 
+## Scope coaching claims to the behavior actually measured
+
+Hip-back initiation and continuous hip position at every depth are different tasks. A positive observed start can justify a past-tense start affirmation; it cannot certify later or complete posture. An offset returning toward an already-hinged anchor does not establish absence of earlier movement. Version the task prospectively, preserve old failures, test absence/forward-start controls, and require a new context after person/view/bout change. Do not present cue suppression alone as better perception. Exposed repair replays require a separate transfer before promotion.
+
+
 Latest hip-transfer lesson: an early hip-back movement can be followed by a
 different projected hip-to-ankle relationship at the bottom. Do not turn a single
 initial reference into an unsupported late corrective cue. Preserve the frozen
