@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-11-05T16:41:17.265592+00:00",
+  "file": "benchmarks/training-runs/2026-11-06/reference-posture-run-v1/evaluation/score_candidate.py",
+  "old_sha256": "f1aa41a4824f64e582bc25d2c9a521e817b0254c1e60162cdf0dfbcb974e741f",
+  "new_sha256": "33c735d543bd1fa6a02c65923afa46c488dcbd1775065b5269fa5ed50e6d2f8f",
+  "reason": "Before first candidate scoring, retain out-of-model-domain bottom as miss rather than abort. Position still scored independently. No model,source label,threshold or denominator change.",
+  "first_candidate_scoring_started": false
+}

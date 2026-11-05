@@ -1,5 +1,8 @@
 # Next increment and cycle record
 
+Latest executed reference-posture-run-v1 STOPPED at frozen Stage B:37fit rows/8families,23calibration rows/4families; one reference fit/calibration,111new pose calls,no retries/neural training. Known-bottom affirmation22/24passes overall but one family4/6fails; endpoint recognition23/38fails; one neutral new cue and only1/1real guidance opportunity fail frozen gates. No Stage C,video delivery or promotion. Original13protected hashes unchanged. Read benchmarks/training-runs/2026-11-06/reference-posture-run-v1/RESULTS.md,STOP.json,FIT_RESULT.json and evaluation/CANDIDATE_SCORE.json. This supersedes older UNEXECUTED planning notes. Candidate6950ba79 remains rejected/private; old coach preserved. No automatic refit,retuning,new sources or training. Evaluation panel now exposed; sealedfinal untouched. Proposed next: read-only six-case endpoint-neighbourhood diagnosis,not an authorized run.
+
+
 Latest user clarification: this development cycle must run end-to-end through preparation,reference fitting,evaluation and complete video delivery. A packet or fitted model alone is not completion. Read the End to end cycle completion contract in docs/REFERENCE_GUIDED_POSTURE_PLAN.md. Deliver actual fitted-model decisions,visible reference measurements and American male audio embedded in one complete playable WebM,verify media/regressions,upload to private GitHub and verify commit. No separate audio upload. A/B/C are internal checkpoints,not extra routine permission gates. Existing caps,split,scope and regression stops remain; failure is reported honestly,not substituted with an incumbent replay. No execution is claimed by this documentation update.
 
 

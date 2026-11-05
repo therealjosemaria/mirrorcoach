@@ -1,0 +1,78 @@
+{
+  "status": "SOURCE_ONLY_ADMISSION_AND_LABELS_FROZEN_BEFORE_CARL_MODEL_OUTPUTS",
+  "source_id": "ckvHymGK3s0",
+  "source_role": "training_pool",
+  "fit_role": "calibration",
+  "reviewers": [
+    "reference_data source-pixel review",
+    "reference_model independent source-pixel review",
+    "root agreement"
+  ],
+  "independent_admission": "37.327 second bottom is strongly comparable near-side, facing image_right, required joints through toes visible.",
+  "frozen_input_labels": [
+    {
+      "id": "ckvHymGK3s0-cal-00",
+      "position": "standing",
+      "source_seconds": 34,
+      "image_sha256": "7bc1a52d7e5e832f9ff0d292cfea5107123bb24465645884ce2b32d9157f76c0"
+    },
+    {
+      "id": "ckvHymGK3s0-cal-02",
+      "position": "neutral",
+      "source_seconds": 36,
+      "image_sha256": "650db62172f895ad997a84bc9c45aa3b3413ce512457b841c22e355bfb194aac"
+    },
+    {
+      "id": "ckvHymGK3s0-cal-03",
+      "position": "bottom",
+      "source_seconds": 37.327,
+      "image_sha256": "b818ad479578534d2dd0cd513a49d37e8136a3b422a50a72d549d0e25a7647cb"
+    },
+    {
+      "id": "ckvHymGK3s0-cal-04",
+      "position": "bottom",
+      "source_seconds": 38,
+      "image_sha256": "f7cf3ba9e1a0ede99ce8d9d2d14725c9b2549c33d6339a2c0f26648f967afd83"
+    },
+    {
+      "id": "ckvHymGK3s0-cal-05",
+      "position": "neutral",
+      "source_seconds": 39,
+      "image_sha256": "ac459dc1b9f4c08719bf21a473bec4f1b5328a3ae7902e7a4b8c88d325301ab5"
+    },
+    {
+      "id": "ckvHymGK3s0-cal-06",
+      "position": "standing",
+      "source_seconds": 40,
+      "image_sha256": "d8389f9341dc00d763649ccbd13f956f146a9ca0c96010b5ee52271a8c447c17"
+    },
+    {
+      "id": "ckvHymGK3s0-cal-07",
+      "position": "standing",
+      "source_seconds": 41,
+      "image_sha256": "aad2dc933a03b609235ff347de703f6121f9fbe509cdf658e4f1014b45adc585"
+    }
+  ],
+  "class_counts": {
+    "standing": 3,
+    "bottom": 2,
+    "neutral": 2
+  },
+  "clipping_limit": "Some head/hair-top clipping in standing; required shoulders, hips, legs and feet remain visible. No clipped-foot image admitted.",
+  "positive_reference_context": {
+    "publisher": "Dr. Carl Baird",
+    "source_title": "The Air Squat | Beginner Bodyweight Squat Variation",
+    "basis": "Existing official split/source metadata identifies an instructional unloaded squat demonstration. Source pixels show the demonstrator performing the exercise; no unsupported fault label introduced.",
+    "narration_quote": null,
+    "narration_status": "No transcript quote asserted; no new ASR or professional credential verification in this preparation."
+  },
+  "crossfit_unused": "rMvwVtlqjTE19/26/33 independently compatible but not needed; no rows, pose calls or fit use.",
+  "remaining_three_contacts_unopened": [
+    "UXJrBgI2RxA",
+    "jGQ8_IMPQOY",
+    "3R2OsX6JMAs"
+  ],
+  "stop_source_screen": true,
+  "new_pose_calls": 0,
+  "independent_finer_contact_review": "Reference-model worker independently passed all seven exact labels: standing34/40/41, bottom37.327/38, neutral36/39. Same near-side image-right view; required measured shoulders/hips/legs/shoes visible. Bottom is local demonstrated low hold, not universal depth. Seven frames count one family/demonstration."
+}

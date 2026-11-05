@@ -1,0 +1,19 @@
+{
+  "inputs": {
+    "features": "benchmarks/training-runs/2026-11-06/reference-posture-run-v1/recovered13-FEATURES.json",
+    "model": "mirrorcoach/reference_posture.py",
+    "extractor": "benchmarks/training-runs/2026-11-06/reference-posture-run-v1/features.py",
+    "runner": "benchmarks/training-runs/2026-11-06/reference-posture-run-v1/fit_candidate.py"
+  },
+  "sha256": {
+    "features": "07ce50a5945bd4d1e2693a209386186c8841ef8fa2efa9d209406eeeb63d9ec8",
+    "model": "02cf48e57d3fc5f9e036af96074f149505b116676de825c515fcde1b7b8bc619",
+    "extractor": "8afadd8af068819b3fc63024fcde95122cd3ff2996514151c63932f795d900e6",
+    "runner": "d92eb057693790af3e35e78b9ffa37b802a6c73617d80623e41a8b2b4b4ce602"
+  },
+  "fit_families": 8,
+  "calibration_families": 4,
+  "usable_rows": 60,
+  "new_pose_calls_before_fit": 65,
+  "no_neural_training": true
+}

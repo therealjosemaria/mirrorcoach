@@ -1,0 +1,170 @@
+{
+  "status": "STOP_BEFORE_REFERENCE_FIT_USABLE_FAMILY_MINIMUM_NOT_MET",
+  "feature_results_sha256": "48efb03670a6093b6dae52f377b442b2c79d68b46dedbc9a69298d1c68449a69",
+  "frozen_packet_sha256": "9155b57e1b8505a52c0b84d01a2d1f4a9ae3278a21581051b7118ba3a2db46e0",
+  "total_frames": 62,
+  "usable_frames": 57,
+  "usable_fit_families_with_bottom": 7,
+  "required_fit_families_with_bottom": 8,
+  "usable_calibration_families_with_bottom": 4,
+  "required_calibration_families_with_bottom": 4,
+  "reason": "Hawkes oN0mB5oLXHY has zero usable rows out of three selected bottoms. Remaining failures are one standing Todd and one standing Paul frame, which do not remove their usable bottom families.",
+  "detector_failure_wording": "Required point not visible within2px margin. This is the extractor rejection reason; it does not independently prove visible form failure or establish which anatomy is missing.",
+  "source_mapping": [
+    {
+      "source_id": "9Jg8CGu0VHE",
+      "family": "UCen0PcgSmq0VRUpnFmKDFNw",
+      "fit_role": "calibration",
+      "total_frames": 5,
+      "usable_frames": 5,
+      "source_bottom_frames": 2,
+      "usable_bottom_frames": 2,
+      "failures": []
+    },
+    {
+      "source_id": "B1-PSPaVhFs",
+      "family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+      "fit_role": "calibration",
+      "total_frames": 5,
+      "usable_frames": 5,
+      "source_bottom_frames": 2,
+      "usable_bottom_frames": 2,
+      "failures": []
+    },
+    {
+      "source_id": "HFnSsLIB7a4",
+      "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+      "fit_role": "fit",
+      "total_frames": 2,
+      "usable_frames": 2,
+      "source_bottom_frames": 2,
+      "usable_bottom_frames": 2,
+      "failures": []
+    },
+    {
+      "source_id": "MdUaeVJGyR0",
+      "family": "UCPDohXN6jIefij0p3hA_4vw",
+      "fit_role": "fit",
+      "total_frames": 6,
+      "usable_frames": 6,
+      "source_bottom_frames": 2,
+      "usable_bottom_frames": 2,
+      "failures": []
+    },
+    {
+      "source_id": "TzeD7vRnThs",
+      "family": "UCIwQwvTTa4vMmRB3Aa26B1Q",
+      "fit_role": "fit",
+      "total_frames": 6,
+      "usable_frames": 5,
+      "source_bottom_frames": 3,
+      "usable_bottom_frames": 3,
+      "failures": [
+        {
+          "id": "TzeD7vRnThs-targeted-00",
+          "position": "standing",
+          "source_seconds": 19.663,
+          "reason": "No usable static leg/torso: Required point not visible within2px margin; Required point not visible within2px margin"
+        }
+      ]
+    },
+    {
+      "source_id": "WTaypN04omQ",
+      "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+      "fit_role": "fit",
+      "total_frames": 7,
+      "usable_frames": 7,
+      "source_bottom_frames": 2,
+      "usable_bottom_frames": 2,
+      "failures": []
+    },
+    {
+      "source_id": "_cejdPlc4qw",
+      "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+      "fit_role": "fit",
+      "total_frames": 6,
+      "usable_frames": 5,
+      "source_bottom_frames": 2,
+      "usable_bottom_frames": 2,
+      "failures": [
+        {
+          "id": "_cejdPlc4qw-targeted-00",
+          "position": "standing",
+          "source_seconds": 3.546,
+          "reason": "No usable static leg/torso: Required point not visible within2px margin; Required point not visible within2px margin"
+        }
+      ]
+    },
+    {
+      "source_id": "ckvHymGK3s0",
+      "family": "UCQfuVTFgdPvZzINuSsiDEAA",
+      "fit_role": "calibration",
+      "total_frames": 7,
+      "usable_frames": 7,
+      "source_bottom_frames": 2,
+      "usable_bottom_frames": 2,
+      "failures": []
+    },
+    {
+      "source_id": "iIIqHDGH0B8",
+      "family": "UCpXCrn_wGaA1XC0o91bmaHA",
+      "fit_role": "calibration",
+      "total_frames": 6,
+      "usable_frames": 6,
+      "source_bottom_frames": 1,
+      "usable_bottom_frames": 1,
+      "failures": []
+    },
+    {
+      "source_id": "l83R5PblSMA",
+      "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+      "fit_role": "fit",
+      "total_frames": 5,
+      "usable_frames": 5,
+      "source_bottom_frames": 2,
+      "usable_bottom_frames": 2,
+      "failures": []
+    },
+    {
+      "source_id": "oN0mB5oLXHY",
+      "family": "UCmVPDTBuR2S35eg6gOgDKxw",
+      "fit_role": "fit",
+      "total_frames": 3,
+      "usable_frames": 0,
+      "source_bottom_frames": 3,
+      "usable_bottom_frames": 0,
+      "failures": [
+        {
+          "id": "oN0mB5oLXHY-targeted-00",
+          "position": "bottom",
+          "source_seconds": 64,
+          "reason": "No usable static leg/torso: Required point not visible within2px margin; Required point not visible within2px margin"
+        },
+        {
+          "id": "oN0mB5oLXHY-targeted-04",
+          "position": "bottom",
+          "source_seconds": 71.882,
+          "reason": "No usable static leg/torso: Required point not visible within2px margin; Required point not visible within2px margin"
+        },
+        {
+          "id": "oN0mB5oLXHY-targeted-05",
+          "position": "bottom",
+          "source_seconds": 74,
+          "reason": "No usable static leg/torso: Required point not visible within2px margin; Required point not visible within2px margin"
+        }
+      ]
+    },
+    {
+      "source_id": "t_QsjDtqHN4",
+      "family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "fit_role": "fit",
+      "total_frames": 4,
+      "usable_frames": 4,
+      "source_bottom_frames": 2,
+      "usable_bottom_frames": 2,
+      "failures": []
+    }
+  ],
+  "new_calls_by_auditor": 0,
+  "changes_to_inputs_or_criteria": 0
+}

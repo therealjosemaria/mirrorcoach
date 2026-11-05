@@ -1,0 +1,220 @@
+{
+  "status": "SOURCE_COVERAGE_GATE_NOT_MET",
+  "media_review_sources": 20,
+  "minimum_fit_families": 8,
+  "minimum_calibration_families": 4,
+  "minimum_total_disjoint_families": 12,
+  "admitted_early_input_families": 2,
+  "additional_pending_side_candidates": 4,
+  "candidate_upper_bound_families_within_frozen_screen": 6,
+  "all_candidates_qualified": false,
+  "source_admission_not_pose_output": true,
+  "new_pose_calls_by_preparation_worker": 0,
+  "new_acquisition": 0,
+  "final_test_media_review": 0,
+  "input_decode_note": "One H.264 mmco reference warning occurred during the eight-source contact job. The process completed and contact pixels were reviewed. Aggregated stderr does not identify the affected file; clean source decoding is not claimed.",
+  "boundary": "This first profile requires a comparable near-side projected torso relationship. Excluded views are not universally unusable; no metric 3D calibration requirement was introduced.",
+  "handling": "Root was notified before fitting. No additional source media beyond the frozen twenty, threshold relaxation or view relabelling. Even all four pending candidates cannot reach twelve families.",
+  "sources": [
+    {
+      "source_id": "t_QsjDtqHN4",
+      "family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "publisher": "Healthfx Physiotherapy",
+      "source_role": "training_pool",
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "status": "admitted_early_input",
+      "source_pixel_review": "Clear full-body near-side source frames: 65.2 neutral; 66.8 and 70.8 bottom; 68.2 standing. The 72.0 turn is excluded.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "MdUaeVJGyR0",
+      "family": "UCPDohXN6jIefij0p3hA_4vw",
+      "publisher": "Washington Park Chiropractic",
+      "source_role": "training_pool",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "status": "pending_bottom_frame",
+      "source_pixel_review": "Potential side candidate. Previously cached 39.665 and 42.042 frames are intermediate, not full bottom. Exact bottom review remains pending.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "zhGVm7IBPuY",
+      "family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+      "publisher": "UCLA",
+      "source_role": "training_pool",
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Prepared demonstration is frontal/oblique,not comparable near-side torso profile.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "P-yaD24bUE8",
+      "family": "UCIvSfdLy4M2v3EUHcw0_xaw",
+      "publisher": "Runna",
+      "source_role": "training_pool",
+      "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "status": "pending_side_frame_crop",
+      "source_pixel_review": "Potential side candidate around 34 seconds. Intended woman must be isolated from trainer while preserving her full body; exact labels pending.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "TJ3Vdv0Acaw",
+      "family": "UCAsEmv7e4bcKbyVYcrDJxWA",
+      "publisher": "Form First",
+      "source_role": "training_pool",
+      "source_sha256": "f99a084d28755b7b70ee633139b399db0a47b39705c45d07edfe8275a7343934",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Two-person oblique/front coaching scene; no declared comparable sideprofile inreviewedsheet.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "AjS8ibRzTiU",
+      "family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "publisher": "Get Strong with Emily",
+      "source_role": "training_pool",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Bottomhold125.52/128.36isrear-sideoblique,previoussourceaudit explicitly notsagittalcalibration;notsame firstprofile.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "JjI2zj6eSxI",
+      "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "publisher": "CrossFit",
+      "source_role": "training_pool",
+      "source_sha256": "4151d9d2cd27b104f29105b6415b561af7799c401a4b5bbb0a6c3bdbb273f7e7",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Multiplepeople,oblique trainee and foregroundcoach inreviewedscene.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "BMZiC83SpF8",
+      "family": "UCQfuVTFgdPvZzINuSsiDEAA",
+      "publisher": "Dr. Carl Baird",
+      "source_role": "training_pool",
+      "source_sha256": "381a0e3c273ec80ef33b80962abcfab0418295451255ec438597a2cc34a95744",
+      "status": "excluded_cropped_feet",
+      "source_pixel_review": "Native side frames clip the feet; excluded rather than relaxing full-person admission.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "d6JniqUD92Y",
+      "family": "UCa46M147OvDWTr6ZkCB2PYw",
+      "publisher": "Fitness4Life Physical Therapy",
+      "source_role": "training_pool",
+      "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Reviewed standing/bottomdemonstration frontal.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "IHApHfNA2Ag",
+      "family": "UCZ0l8OzzQvaG2eOMqiOiZjw",
+      "publisher": "Hinge Health",
+      "source_role": "training_pool",
+      "source_sha256": "99a089848bb9561936ee055acceab177db31c7531ded49c20ff97277698ec2c5",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Reviewed deep-squatview isthree-quarter/frontoblique;not declaredcomparable near-sideprofile.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "Lk7l09-m1LU",
+      "family": "UCx0iVVV9Oj20rI_rrjyc5Dw",
+      "publisher": "Canberra Physio & Pilates Postnatal",
+      "source_role": "training_pool",
+      "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "status": "pending_side_panel_crop",
+      "source_pixel_review": "Potential side panel in a multi-panel source. Exact native panel and full-person endpoint admission pending.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "cB0cOX7gePg",
+      "family": "UCGku32OWE9nnRKrJiA4UlKA",
+      "publisher": "Nerd Fitness",
+      "source_role": "training_pool",
+      "source_sha256": "4f7fa1f79fe7446c5808db0c6e189f5963d3b975b236bb167be16e066d606764",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Multiplepeople/front-obliquetrainee inreviewedsource;no comparable sideframeadmitted.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "l83R5PblSMA",
+      "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+      "publisher": "PureGym",
+      "source_role": "training_pool",
+      "source_sha256": "7633b74e992de6f1e02efd990238f97d2012bb073e3886d30eaf6984ea308fcd",
+      "status": "admitted_early_input",
+      "source_pixel_review": "Clear full-body near-side section; standing, bottom and neutral source frames frozen in EARLY2_PACKET.json.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "B1-PSPaVhFs",
+      "family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+      "publisher": "We Lift You",
+      "source_role": "training_pool",
+      "source_sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475",
+      "status": "pending_bottom_frame",
+      "source_pixel_review": "Potential full-body side section around 18\u201325.6 seconds; exact standing/bottom source-frame labels pending.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "iiKn5FiVUjI",
+      "family": "UCCgDGih2kSp0A6W_0cVYuaQ",
+      "publisher": "OPEX Fitness",
+      "source_role": "training_pool",
+      "source_sha256": "e7cd5b9f5c1e47877ce215d683e150096e29e34b02a764d311eed46e9b70f15c",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Demonstrator isoblique/frontside ratherthan comparable sideplane;bodyandfeetremainvisible.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "3gqTBy0KlxM",
+      "family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+      "publisher": "Wodstar",
+      "source_role": "training_pool",
+      "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Deep squatgoodreferencecandidate infrontobliqueview;not firstnear-sideprofile.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "BADXwVRkyO8",
+      "family": "UCCyANo4b8WOJJeI1AFcVgWw",
+      "publisher": "KJ - Support Team",
+      "source_role": "training_pool",
+      "source_sha256": "39b7bcad62b0ec1e8dd29782eed13ae977bcc11cb47fee6f396aa22635ccb4ab",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Twopeople frontdemonstration; not comparable near-sideview.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "B5qiRNa2BBM",
+      "family": "UCcf215MCeKPhNEzVlIjjp-w",
+      "publisher": "Nick Korderas",
+      "source_role": "training_pool",
+      "source_sha256": "5e17f606d7519d3c9c2f971d05a1a006685f3e09d962be14dbc7ae89ab839b1a",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Frontoblique portraitdemonstration;no firstnear-sideprofileadmission.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "8uoaYwS6iFM",
+      "family": "IUHealth_TavioHenson",
+      "publisher": "IUHealth_TavioHenson",
+      "source_role": "training_pool",
+      "source_sha256": "e15c09f8411343326ac22e3533907520d650013ccb708f67da9ff7458ff9d16a",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Fullbodyviewsarefrontal;sidecloseupsdonotretainrequiredfullbody/feet.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "RClKKQqsvXA",
+      "family": "UCndvbnArPZw7jHRmE9qBcFg",
+      "publisher": "Buff Dudes Workouts",
+      "source_role": "training_pool",
+      "source_sha256": "309e03b622ed9b87f69311f548168313367838f08c28e5e5e0989fbbb358a519",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Camera tilted;front/oblique squatbody,standingheadcut inreviewedframes. No sourcecalibrationinvented.",
+      "exclusion_is_form_fault": false
+    }
+  ]
+}

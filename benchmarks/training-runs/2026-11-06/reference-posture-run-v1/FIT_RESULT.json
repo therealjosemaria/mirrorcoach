@@ -1,0 +1,391 @@
+{
+  "timestamp": "2026-11-05T16:38:35.367584+00:00",
+  "features_sha256": "07ce50a5945bd4d1e2693a209386186c8841ef8fa2efa9d209406eeeb63d9ec8",
+  "code_sha256": {
+    "/Users/josemosciaro/meta_pt/mirrorcoach/reference_posture.py": "02cf48e57d3fc5f9e036af96074f149505b116676de825c515fcde1b7b8bc619",
+    "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-06/reference-posture-run-v1/features.py": "8afadd8af068819b3fc63024fcde95122cd3ff2996514151c63932f795d900e6",
+    "/Users/josemosciaro/meta_pt/benchmarks/training-runs/2026-11-06/reference-posture-run-v1/fit_candidate.py": "d92eb057693790af3e35e78b9ffa37b802a6c73617d80623e41a8b2b4b4ce602"
+  },
+  "execution_lock_sha256": "ad0ef70b53ca39cd245f26518c3f7d1f76faf788dc370802244162901af220d5",
+  "protected_manifest_sha256": "2e2e49232aec042c28c7e9297f6e8672efe39776f44f19f5985b893dc5a621bb",
+  "configuration_sha256": "0ae1060f403403076c55762d0489d8546f7e651105982d78835e6989c8c4a441",
+  "model_path": "/Users/josemosciaro/meta_pt/benchmarks/private/reference-posture-run-v1/candidate/model.json",
+  "model_sha256": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+  "fit_rows": 37,
+  "calibration_rows": 23,
+  "fit_families": 8,
+  "calibration_families": 4,
+  "position_counts": {
+    "fit": {
+      "standing": {
+        "rows": 13,
+        "families": 6
+      },
+      "bottom": {
+        "rows": 18,
+        "families": 8
+      },
+      "neutral": {
+        "rows": 6,
+        "families": 5
+      }
+    },
+    "calibration": {
+      "standing": {
+        "rows": 13,
+        "families": 4
+      },
+      "bottom": {
+        "rows": 7,
+        "families": 4
+      },
+      "neutral": {
+        "rows": 3,
+        "families": 2
+      }
+    }
+  },
+  "source_admitted_rows": 65,
+  "unusable_rows": [
+    {
+      "id": "TzeD7vRnThs-targeted-00",
+      "reason": "No usable static leg/torso: Required point not visible within2px margin; Required point not visible within2px margin"
+    },
+    {
+      "id": "_cejdPlc4qw-targeted-00",
+      "reason": "No usable static leg/torso: Required point not visible within2px margin; Required point not visible within2px margin"
+    },
+    {
+      "id": "oN0mB5oLXHY-targeted-00",
+      "reason": "No usable static leg/torso: Required point not visible within2px margin; Required point not visible within2px margin"
+    },
+    {
+      "id": "oN0mB5oLXHY-targeted-04",
+      "reason": "No usable static leg/torso: Required point not visible within2px margin; Required point not visible within2px margin"
+    },
+    {
+      "id": "oN0mB5oLXHY-targeted-05",
+      "reason": "No usable static leg/torso: Required point not visible within2px margin; Required point not visible within2px margin"
+    }
+  ],
+  "scaling": [
+    {
+      "centre": 85.64892634666826,
+      "spread": 105.03024670372116,
+      "active": true
+    },
+    {
+      "centre": -0.1766866984696333,
+      "spread": 0.4225484844169865,
+      "active": true
+    },
+    {
+      "centre": 0.17285116463450007,
+      "spread": 0.22153068300733653,
+      "active": true
+    },
+    {
+      "centre": 1.0023085122064488,
+      "spread": 0.09689249588076776,
+      "active": true
+    }
+  ],
+  "calibration": {
+    "class_distance_limits": {
+      "unloaded-bodyweight-nearside-bottom-v1": {
+        "standing": 0.3200061024753963,
+        "bottom": 1.320062430269403,
+        "neutral": 0.6080610440150571
+      }
+    },
+    "slack_degrees": {
+      "unloaded-bodyweight-nearside-bottom-v1": 7.037909385160775
+    },
+    "records": [
+      {
+        "id": "9Jg8CGu0VHE-targeted-00",
+        "source_id": "9Jg8CGu0VHE",
+        "family": "UCen0PcgSmq0VRUpnFmKDFNw",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "standing",
+        "distance": 0.168791598478836
+      },
+      {
+        "id": "9Jg8CGu0VHE-targeted-02",
+        "source_id": "9Jg8CGu0VHE",
+        "family": "UCen0PcgSmq0VRUpnFmKDFNw",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "standing",
+        "distance": 0.1959220321773427
+      },
+      {
+        "id": "9Jg8CGu0VHE-targeted-03",
+        "source_id": "9Jg8CGu0VHE",
+        "family": "UCen0PcgSmq0VRUpnFmKDFNw",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "standing",
+        "distance": 0.19344023221635742
+      },
+      {
+        "id": "9Jg8CGu0VHE-targeted-01",
+        "source_id": "9Jg8CGu0VHE",
+        "family": "UCen0PcgSmq0VRUpnFmKDFNw",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "bottom",
+        "distance": 0.23905214381180598,
+        "residual_degrees": 0.0,
+        "reference_intervals": [
+          [
+            25.631783470591774,
+            32.31554013951461
+          ],
+          [
+            40.957046665428535,
+            48.375916531034036
+          ],
+          [
+            49.854235892675256,
+            55.909783195071434
+          ]
+        ]
+      },
+      {
+        "id": "9Jg8CGu0VHE-targeted-04",
+        "source_id": "9Jg8CGu0VHE",
+        "family": "UCen0PcgSmq0VRUpnFmKDFNw",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "bottom",
+        "distance": 0.29481779811998604,
+        "residual_degrees": 0.0,
+        "reference_intervals": [
+          [
+            12.838686682544154,
+            19.47763156134256
+          ],
+          [
+            35.46116949019954,
+            44.99830259184259
+          ],
+          [
+            49.755719704089294,
+            57.14288346446876
+          ]
+        ]
+      },
+      {
+        "id": "B1-PSPaVhFs-targeted-00",
+        "source_id": "B1-PSPaVhFs",
+        "family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "standing",
+        "distance": 0.3290387985292683
+      },
+      {
+        "id": "B1-PSPaVhFs-targeted-07",
+        "source_id": "B1-PSPaVhFs",
+        "family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "standing",
+        "distance": 0.1483848774518286
+      },
+      {
+        "id": "B1-PSPaVhFs-targeted-01",
+        "source_id": "B1-PSPaVhFs",
+        "family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "neutral",
+        "distance": 0.6080610440150571
+      },
+      {
+        "id": "B1-PSPaVhFs-targeted-04",
+        "source_id": "B1-PSPaVhFs",
+        "family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "bottom",
+        "distance": 0.9195420351983762,
+        "residual_degrees": 7.182511644643412,
+        "reference_intervals": [
+          [
+            12.61237428435248,
+            20.0856989743308
+          ],
+          [
+            35.70031302320834,
+            42.70208912281187
+          ],
+          [
+            49.35222004861399,
+            57.54638311994407
+          ]
+        ]
+      },
+      {
+        "id": "B1-PSPaVhFs-targeted-05",
+        "source_id": "B1-PSPaVhFs",
+        "family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "bottom",
+        "distance": 1.341142451062615,
+        "residual_degrees": 4.290466454990664,
+        "reference_intervals": [
+          [
+            12.617981094006794,
+            20.080092164676486
+          ],
+          [
+            35.70591983286265,
+            42.69648231315756
+          ],
+          [
+            49.3578268582683,
+            57.54077631028976
+          ]
+        ]
+      },
+      {
+        "id": "ckvHymGK3s0-cal-00",
+        "source_id": "ckvHymGK3s0",
+        "family": "UCQfuVTFgdPvZzINuSsiDEAA",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "standing",
+        "distance": 0.20364065809506834
+      },
+      {
+        "id": "ckvHymGK3s0-cal-06",
+        "source_id": "ckvHymGK3s0",
+        "family": "UCQfuVTFgdPvZzINuSsiDEAA",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "standing",
+        "distance": 0.14598387793463044
+      },
+      {
+        "id": "ckvHymGK3s0-cal-07",
+        "source_id": "ckvHymGK3s0",
+        "family": "UCQfuVTFgdPvZzINuSsiDEAA",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "standing",
+        "distance": 0.1861905541082843
+      },
+      {
+        "id": "ckvHymGK3s0-cal-02",
+        "source_id": "ckvHymGK3s0",
+        "family": "UCQfuVTFgdPvZzINuSsiDEAA",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "neutral",
+        "distance": 0.47412286726103725
+      },
+      {
+        "id": "ckvHymGK3s0-cal-03",
+        "source_id": "ckvHymGK3s0",
+        "family": "UCQfuVTFgdPvZzINuSsiDEAA",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "bottom",
+        "distance": 0.4926947059328386,
+        "residual_degrees": 0.0,
+        "reference_intervals": [
+          [
+            40.11772237424533,
+            47.500287641531
+          ],
+          [
+            50.36664172901657,
+            56.00853722252506
+          ]
+        ]
+      },
+      {
+        "id": "ckvHymGK3s0-cal-04",
+        "source_id": "ckvHymGK3s0",
+        "family": "UCQfuVTFgdPvZzINuSsiDEAA",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "bottom",
+        "distance": 0.41598385508638,
+        "residual_degrees": 1.3258152346670045,
+        "reference_intervals": [
+          [
+            40.12379117593538,
+            47.494218839840954
+          ],
+          [
+            50.37271053070662,
+            56.00246842083501
+          ]
+        ]
+      },
+      {
+        "id": "ckvHymGK3s0-cal-05",
+        "source_id": "ckvHymGK3s0",
+        "family": "UCQfuVTFgdPvZzINuSsiDEAA",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "neutral",
+        "distance": 0.3164707986936494
+      },
+      {
+        "id": "iIIqHDGH0B8-targeted-00",
+        "source_id": "iIIqHDGH0B8",
+        "family": "UCpXCrn_wGaA1XC0o91bmaHA",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "standing",
+        "distance": 0.16154602989398076
+      },
+      {
+        "id": "iIIqHDGH0B8-targeted-01",
+        "source_id": "iIIqHDGH0B8",
+        "family": "UCpXCrn_wGaA1XC0o91bmaHA",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "standing",
+        "distance": 0.2650015991778599
+      },
+      {
+        "id": "iIIqHDGH0B8-targeted-02",
+        "source_id": "iIIqHDGH0B8",
+        "family": "UCpXCrn_wGaA1XC0o91bmaHA",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "standing",
+        "distance": 0.0988758192369407
+      },
+      {
+        "id": "iIIqHDGH0B8-targeted-03",
+        "source_id": "iIIqHDGH0B8",
+        "family": "UCpXCrn_wGaA1XC0o91bmaHA",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "standing",
+        "distance": 0.27703232069419154
+      },
+      {
+        "id": "iIIqHDGH0B8-targeted-06",
+        "source_id": "iIIqHDGH0B8",
+        "family": "UCpXCrn_wGaA1XC0o91bmaHA",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "standing",
+        "distance": 0.29229340643724244
+      },
+      {
+        "id": "iIIqHDGH0B8-targeted-07",
+        "source_id": "iIIqHDGH0B8",
+        "family": "UCpXCrn_wGaA1XC0o91bmaHA",
+        "context": "unloaded-bodyweight-nearside-bottom-v1",
+        "position": "bottom",
+        "distance": 0.16650490314497843,
+        "residual_degrees": 2.8064160008206827,
+        "reference_intervals": [
+          [
+            25.710563502186396,
+            33.462085414285625
+          ],
+          [
+            39.609161336359605,
+            46.8166330311135
+          ],
+          [
+            49.76906139407308,
+            56.60611755746855
+          ]
+        ]
+      }
+    ],
+    "meaning": "Empirical max family95th percentile; not a probability guarantee"
+  },
+  "reference_fits": 1,
+  "calibration_passes": 1
+}

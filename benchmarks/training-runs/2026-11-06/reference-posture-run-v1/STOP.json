@@ -1,0 +1,51 @@
+{
+  "status": "STOPPED_CANDIDATE_REJECTED_AT_STAGE_B",
+  "timestamp": "2026-11-05T16:42:35.265797+00:00",
+  "panel_passed": false,
+  "cycle_complete": false,
+  "candidate_promoted": false,
+  "model_sha256": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+  "checks": {
+    "position_overall": false,
+    "position_each_class": false,
+    "known_bottom_affirmation": true,
+    "positive_panel_size": true,
+    "positive_families": true,
+    "each_family_known_bottom": false,
+    "no_unsupported_positive_or_nonbottom_outputs": false,
+    "neutral_silence": false,
+    "real_guidance_coverage": false,
+    "all_real_guidance_correct": true
+  },
+  "counts": {
+    "new_pose_calls": 111,
+    "retries": 0,
+    "reference_fits": 1,
+    "calibration_passes": 1,
+    "neural_updates": 0,
+    "A_B_cap": 500,
+    "C_cap": 150,
+    "total_cap": 650
+  },
+  "protected_files": {
+    "benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/run.py": true,
+    "benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/render.py": true,
+    "benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/DECISIONS.json": true,
+    "benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/FINAL_MEDIA.json": true,
+    "benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/RESULTS.md": true,
+    "benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/MEDIA.json": true,
+    "benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/test_runner.py": true,
+    "benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/VERIFICATION.json": true,
+    "benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/CONTRACT.json": true,
+    "mirrorcoach/offline_squat_coach.py": true,
+    "mirrorcoach/stance_continuity.py": true,
+    "mirrorcoach/hip_practice.py": true,
+    ".git/index": true
+  },
+  "protected_behavioural_replay": "Not rerun; original files and outputs exact. No candidate production integration occurred.",
+  "stage_C_started": false,
+  "new_video_rendered_or_uploaded": false,
+  "sealed_final_used": false,
+  "reason": "Frozen position,per-family affirmation,neutral-silence and guidance coverage gates failed. Stop before delivery; no automatic retuning,retry or neural fallback.",
+  "next_action_authorized": false
+}

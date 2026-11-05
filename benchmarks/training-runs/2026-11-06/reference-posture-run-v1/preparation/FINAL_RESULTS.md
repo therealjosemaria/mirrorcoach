@@ -1,0 +1,9 @@
+# Completed source preparation
+
+FINAL_PACKET.json contains 62 frozen source-labelled images from 12 training-pool families: eight fit and four separate calibration families. The frame packet is 20,667,259 bytes, below 50 MiB. All image hashes, dimensions, family separation and per-source/position limits were checked. The original fifty-five rows are preserved exactly as the prefix; seven Carl Baird images were appended.
+
+The additional calibration recording is **Carl Baird — The Air Squat | Beginner Bodyweight Squat Variation** (`ckvHymGK3s0`). Source-only labels are three standing, two demonstrated bottom-hold and two neutral positions. An independent worker reviewed all seven positions before any candidate outputs. Required shoulders, hips, legs and shoes are visible; head/hair-top clipping is recorded. No clipped-foot image was admitted. The two low-hold frames are not independent demonstrations or a universal depth target. The existing source title establishes instructional context; no unverified narration quote or credential claim was added.
+
+The prior University Orthopedics candidate remains excluded. The alternate CrossFit recording received compatible source-view review but is unused: no packet rows, fit use or pose calls. After Carl admission the source screen stopped. Five contacts were prepared in the last batch, but only the first two were visually reviewed; three remain unopened. In total 45 recordings were preprocessed and 42 visually reviewed, within the authorized existing training-pool screen. No final-test footage was inspected.
+
+This worker performed zero pose calls, model fitting or training and downloaded no external sources or dependencies. Pose usability and the final usable-family gate belong to the root extraction stage. This preparation pass alone does not establish fitted-model or coaching success. The full end-to-end video deliverable remains the root task.

@@ -1,0 +1,413 @@
+{
+  "status": "ELEVEN_ADMITTED_FAMILIES_ONE_PENDING",
+  "source_recordings_screened": 40,
+  "admitted_source_pixel_families": 11,
+  "pending_independent_admission_families": 1,
+  "minimum_required_families": 12,
+  "new_pose_calls_by_preparation_worker": 0,
+  "new_external_acquisition": 0,
+  "sealed_final_media_review": 0,
+  "decode_note": "One H.264 mmco reference warning during overview extraction; retained, not claimed clean decoding.",
+  "sources": [
+    {
+      "source_id": "t_QsjDtqHN4",
+      "family": "UC3_26FatDlv_e6CyFYn9QHg",
+      "publisher": "Healthfx Physiotherapy",
+      "source_role": "training_pool",
+      "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+      "status": "admitted_early_input",
+      "source_pixel_review": "Clear full-body near-side source frames: 65.2 neutral; 66.8 and 70.8 bottom; 68.2 standing. The 72.0 turn is excluded.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "MdUaeVJGyR0",
+      "family": "UCPDohXN6jIefij0p3hA_4vw",
+      "publisher": "Washington Park Chiropractic",
+      "source_role": "training_pool",
+      "source_sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+      "status": "admitted_source_pixels",
+      "source_pixel_review": "Exact source-only review selects standing37/38/40, low-squat39/44 and intermediate42. All full-body near-side.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "zhGVm7IBPuY",
+      "family": "UCPpw6jRIL1B9nU0k7-GujOQ",
+      "publisher": "UCLA",
+      "source_role": "training_pool",
+      "source_sha256": "77206d215f014e23884da1bdf85157a8422aa86ec1b575386e8fc28295275bb7",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Prepared demonstration is frontal/oblique,not comparable near-side torso profile.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "P-yaD24bUE8",
+      "family": "UCIvSfdLy4M2v3EUHcw0_xaw",
+      "publisher": "Runna",
+      "source_role": "training_pool",
+      "source_sha256": "3100a354b3417893cd62445e5760088b56422f1e1a41809e76ff46afc28ef98b",
+      "status": "excluded_profile",
+      "source_pixel_review": "Native side bottom34/38 seconds clips foreground shoe. Cropping cannot recover missing pixels.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "TJ3Vdv0Acaw",
+      "family": "UCAsEmv7e4bcKbyVYcrDJxWA",
+      "publisher": "Form First",
+      "source_role": "training_pool",
+      "source_sha256": "f99a084d28755b7b70ee633139b399db0a47b39705c45d07edfe8275a7343934",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Two-person oblique/front coaching scene; no declared comparable sideprofile inreviewedsheet.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "AjS8ibRzTiU",
+      "family": "UCH9eCeOdGCEzdcLT4_PgRMA",
+      "publisher": "Get Strong with Emily",
+      "source_role": "training_pool",
+      "source_sha256": "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Bottomhold125.52/128.36isrear-sideoblique,previoussourceaudit explicitly notsagittalcalibration;notsame firstprofile.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "JjI2zj6eSxI",
+      "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+      "publisher": "CrossFit",
+      "source_role": "training_pool",
+      "source_sha256": "4151d9d2cd27b104f29105b6415b561af7799c401a4b5bbb0a6c3bdbb273f7e7",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Multiplepeople,oblique trainee and foregroundcoach inreviewedscene.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "BMZiC83SpF8",
+      "family": "UCQfuVTFgdPvZzINuSsiDEAA",
+      "publisher": "Dr. Carl Baird",
+      "source_role": "training_pool",
+      "source_sha256": "381a0e3c273ec80ef33b80962abcfab0418295451255ec438597a2cc34a95744",
+      "status": "excluded_cropped_feet",
+      "source_pixel_review": "Native side frames clip the feet; excluded rather than relaxing full-person admission.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "d6JniqUD92Y",
+      "family": "UCa46M147OvDWTr6ZkCB2PYw",
+      "publisher": "Fitness4Life Physical Therapy",
+      "source_role": "training_pool",
+      "source_sha256": "5f3ccbfa230ce57ff9a29ce41eddc05aad479a61263ba07d2aaff81fc554c3d6",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Reviewed standing/bottomdemonstration frontal.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "IHApHfNA2Ag",
+      "family": "UCZ0l8OzzQvaG2eOMqiOiZjw",
+      "publisher": "Hinge Health",
+      "source_role": "training_pool",
+      "source_sha256": "99a089848bb9561936ee055acceab177db31c7531ded49c20ff97277698ec2c5",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Reviewed deep-squatview isthree-quarter/frontoblique;not declaredcomparable near-sideprofile.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "Lk7l09-m1LU",
+      "family": "UCx0iVVV9Oj20rI_rrjyc5Dw",
+      "publisher": "Canberra Physio & Pilates Postnatal",
+      "source_role": "training_pool",
+      "source_sha256": "d16521f034ffd1695e9700bcf433c476f81f02a8cd0b05f82a11a7f5cb662878",
+      "status": "excluded_profile",
+      "source_pixel_review": "Multi-panel side candidate remains visibly oblique; root independently reviewed and excluded before candidate outputs.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "cB0cOX7gePg",
+      "family": "UCGku32OWE9nnRKrJiA4UlKA",
+      "publisher": "Nerd Fitness",
+      "source_role": "training_pool",
+      "source_sha256": "4f7fa1f79fe7446c5808db0c6e189f5963d3b975b236bb167be16e066d606764",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Multiplepeople/front-obliquetrainee inreviewedsource;no comparable sideframeadmitted.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "l83R5PblSMA",
+      "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+      "publisher": "PureGym",
+      "source_role": "training_pool",
+      "source_sha256": "7633b74e992de6f1e02efd990238f97d2012bb073e3886d30eaf6984ea308fcd",
+      "status": "admitted_early_input",
+      "source_pixel_review": "Clear full-body near-side section; standing, bottom and neutral source frames frozen in EARLY2_PACKET.json.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "B1-PSPaVhFs",
+      "family": "UCKxpNJ0TqA3WnYN5MPvfu-Q",
+      "publisher": "We Lift You",
+      "source_role": "training_pool",
+      "source_sha256": "2573b744453a5d5ede6427df362f713b0b0f95cfd99509dc22189d47ea609475",
+      "status": "admitted_source_pixels",
+      "source_pixel_review": "Full-body side standing18/25, bottom21.6/22 and neutral19. Labels frozen before new pose.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "iiKn5FiVUjI",
+      "family": "UCCgDGih2kSp0A6W_0cVYuaQ",
+      "publisher": "OPEX Fitness",
+      "source_role": "training_pool",
+      "source_sha256": "e7cd5b9f5c1e47877ce215d683e150096e29e34b02a764d311eed46e9b70f15c",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Demonstrator isoblique/frontside ratherthan comparable sideplane;bodyandfeetremainvisible.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "3gqTBy0KlxM",
+      "family": "UC04l_YQ-hYSUfB-juDAYq8Q",
+      "publisher": "Wodstar",
+      "source_role": "training_pool",
+      "source_sha256": "45609343009846174b8cc4b8aa06f42348bda392859f0dbacf20b1e549a94f92",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Deep squatgoodreferencecandidate infrontobliqueview;not firstnear-sideprofile.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "BADXwVRkyO8",
+      "family": "UCCyANo4b8WOJJeI1AFcVgWw",
+      "publisher": "KJ - Support Team",
+      "source_role": "training_pool",
+      "source_sha256": "39b7bcad62b0ec1e8dd29782eed13ae977bcc11cb47fee6f396aa22635ccb4ab",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Twopeople frontdemonstration; not comparable near-sideview.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "B5qiRNa2BBM",
+      "family": "UCcf215MCeKPhNEzVlIjjp-w",
+      "publisher": "Nick Korderas",
+      "source_role": "training_pool",
+      "source_sha256": "5e17f606d7519d3c9c2f971d05a1a006685f3e09d962be14dbc7ae89ab839b1a",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Frontoblique portraitdemonstration;no firstnear-sideprofileadmission.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "8uoaYwS6iFM",
+      "family": "IUHealth_TavioHenson",
+      "publisher": "IUHealth_TavioHenson",
+      "source_role": "training_pool",
+      "source_sha256": "e15c09f8411343326ac22e3533907520d650013ccb708f67da9ff7458ff9d16a",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Fullbodyviewsarefrontal;sidecloseupsdonotretainrequiredfullbody/feet.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "RClKKQqsvXA",
+      "family": "UCndvbnArPZw7jHRmE9qBcFg",
+      "publisher": "Buff Dudes Workouts",
+      "source_role": "training_pool",
+      "source_sha256": "309e03b622ed9b87f69311f548168313367838f08c28e5e5e0989fbbb358a519",
+      "status": "excluded_profile_view",
+      "source_pixel_review": "Camera tilted;front/oblique squatbody,standingheadcut inreviewedframes. No sourcecalibrationinvented.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "WTaypN04omQ",
+      "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+      "publisher": "Athletic Expression",
+      "source_role": "training_pool",
+      "source_sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "status": "admitted_source_pixels",
+      "source_pixel_review": "Clear full-body near-side standing and low squat. Selected timestamps and labels frozen before pose.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "551837",
+      "family": "USMC_FFI_2017_Holfinger",
+      "publisher": "USMC_FFI_2017_Holfinger",
+      "source_role": "training_pool",
+      "source_sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "status": "excluded_profile",
+      "source_pixel_review": "Full body but visibly oblique rather than the first near-side profile.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "HFnSsLIB7a4",
+      "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+      "publisher": "Strength Side",
+      "source_role": "training_pool",
+      "source_sha256": "1dd32773a2b03c018e6a258f1681dac36e8d8faf2aa38bba43b138a0d19d6148",
+      "status": "admitted_source_pixels",
+      "source_pixel_review": "Two full-body side deep-squat hold images at74/76 seconds. Other inset and standing sections excluded.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "H1H1WKSm5CU",
+      "family": "UCVGc6lazG7F15H1YUmpZLlQ",
+      "publisher": "Vast Fitness Academy",
+      "source_role": "training_pool",
+      "source_sha256": "fcd79039e2b623123d48a10230a1d8825707facd6f0058f5bb2c926fe3c29d52",
+      "status": "excluded_profile",
+      "source_pixel_review": "Two-person dowel demonstration with body overlap; not admitted to fill the quota.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "iczbNSZEGIU",
+      "family": "UCNRMF4aKRFUCdzvJVBEMFdQ",
+      "publisher": "WODprep",
+      "source_role": "training_pool",
+      "source_sha256": "d05b31d36b155706da597d65cfdfcbe6993be33fec959d14413fa13361bda633",
+      "status": "excluded_profile",
+      "source_pixel_review": "Unloaded side examples clip feet; clear bottom example includes a kettlebell and is outside unloaded task.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "jQr-Zo4m0os",
+      "family": "UCEtMRF1ywKMc4sf3EXYyDzw",
+      "publisher": "ScottHermanFitness",
+      "source_role": "training_pool",
+      "source_sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "status": "excluded_profile",
+      "source_pixel_review": "Frontal or oblique views; no selected comparable side endpoint.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "xqvCmoLULNY",
+      "family": "UCM1Nde-9eorUhq-teaWlgUA",
+      "publisher": "XHIT Daily",
+      "source_role": "training_pool",
+      "source_sha256": "b09d574027ae5a1538d994c963822f7fe96910016e5314a900fc5dc0298450e2",
+      "status": "excluded_profile",
+      "source_pixel_review": "Full-body view frontal/oblique; side close-ups clip lower body.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "family": "UCANHPTFjTMoL45WjQ2qaokg",
+      "publisher": "FITTR",
+      "source_role": "training_pool",
+      "source_sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+      "status": "excluded_profile",
+      "source_pixel_review": "Oblique views; not relabelled as near-side to fill family minimum.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "OMsKuGqWZuA",
+      "family": "UCT9CgZo1Olw_kBbP-7uceKw",
+      "publisher": "Nicole Sifuentes",
+      "source_role": "training_pool",
+      "source_sha256": "553694fc77989e1fc58e5bed18149326b5f764ee317522cc537f2165c5ca26a3",
+      "status": "excluded_profile",
+      "source_pixel_review": "Frontal demonstration.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "TzeD7vRnThs",
+      "family": "UCIwQwvTTa4vMmRB3Aa26B1Q",
+      "publisher": "Todd Jarratt",
+      "source_role": "training_pool",
+      "source_sha256": "0a3bf8d7cd1fc06cef403f5634333feb587c943e6185ca61e0aa55aa80efef9c",
+      "status": "admitted_source_pixels",
+      "source_pixel_review": "Full-body side standing and low-squat hold; later head-down demonstration not selected.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "LI4VnIgwkG8",
+      "family": "UCRKk-Vqbj4Uhe1SQSREFFrw",
+      "publisher": "University Orthopedics",
+      "source_role": "training_pool",
+      "source_sha256": "b865e41e46ac00046ea0b189e3bb23cb9bcbdeef02b721451f2137aff7d121af",
+      "status": "pending_independent_source_admission",
+      "source_pixel_review": "Unloaded Reaching Squat near-side bottom38/41.582 has full person and feet. Standing clips top of head and is excluded. Other loaded, assisted and offset variants excluded.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "VlBAp3zchVM",
+      "family": "UCcgvgLgtPf0SikgS6pOTupw",
+      "publisher": "iPhysio Perth",
+      "source_role": "training_pool",
+      "source_sha256": "bf5704a233a30fa4d916f0eb879c0a3dd11d2db52162d87a804e3e14107658bf",
+      "status": "excluded_profile",
+      "source_pixel_review": "Oblique view; later unstable-platform and single-leg variants outside task.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "6NrRS08ZpIk",
+      "family": "UCiFio83cHZZPbHp8_ZHGCdw",
+      "publisher": "CHI Health",
+      "source_role": "training_pool",
+      "source_sha256": "40dfbc60ceadc4232c295769355f01cd136ea0eef5f55280fac4432e85881859",
+      "status": "excluded_profile",
+      "source_pixel_review": "Frontal presenter; cropped lower body and no comparable side bottom selected.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "iIIqHDGH0B8",
+      "family": "UCpXCrn_wGaA1XC0o91bmaHA",
+      "publisher": "Shapeshift Wellness",
+      "source_role": "training_pool",
+      "source_sha256": "db77bc543d0a4f0b6ff34d2072b10873437104cda5db0289c1f70ac9a522b8a3",
+      "status": "admitted_source_pixels",
+      "source_pixel_review": "Full-body near-side standing and bottom210 seconds. Frontal and intermediate demonstrations excluded.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "oN0mB5oLXHY",
+      "family": "UCmVPDTBuR2S35eg6gOgDKxw",
+      "publisher": "Mathew Hawkes",
+      "source_role": "training_pool",
+      "source_sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "status": "admitted_source_pixels",
+      "source_pixel_review": "Full-body near-side bottom hold selected. Standing with head clipping excluded.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "K8ovxSsUON0",
+      "family": "UClUvbX0fRNEQh1g3NzryrFg",
+      "publisher": "Plymouth Crossfit Lower Town",
+      "source_role": "training_pool",
+      "source_sha256": "675d89ea5fb2578a60ea86331d2e1c8a97dfdc16cd82b78c87dce4c43e1607ff",
+      "status": "excluded_profile",
+      "source_pixel_review": "Side squat demonstrations clip feet/lower legs; multiple people and overlap.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "NGttLyYktTw",
+      "family": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+      "publisher": "wearecult",
+      "source_role": "training_pool",
+      "source_sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+      "status": "excluded_profile",
+      "source_pixel_review": "Full-body frontal view or cropped side close-up.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "mqYI2gZwHdg",
+      "family": "UCC21yx8sI8vV2lcgsKJs51g",
+      "publisher": "OMNIFUNCTION",
+      "source_role": "training_pool",
+      "source_sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "status": "excluded_profile",
+      "source_pixel_review": "Side bottom clips feet at lower boundary; do not repair by cropping.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "_cejdPlc4qw",
+      "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+      "publisher": "Paul Sandburg Fitness",
+      "source_role": "training_pool",
+      "source_sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "status": "admitted_source_pixels",
+      "source_pixel_review": "Full-body near-side standing, bottom and neutral positions selected; frontal sections excluded.",
+      "exclusion_is_form_fault": false
+    },
+    {
+      "source_id": "9Jg8CGu0VHE",
+      "family": "UCen0PcgSmq0VRUpnFmKDFNw",
+      "publisher": "Get Fit Done (formerly This is Fit Workouts)",
+      "source_role": "training_pool",
+      "source_sha256": "a54c7f4887980e3546b536e0840615e289b757d2d9206b578f9d593dfc9c35fe",
+      "status": "admitted_source_pixels",
+      "source_pixel_review": "Full-body near-side standing and bottom; black side padding retained as native source geometry.",
+      "exclusion_is_form_fault": false
+    }
+  ]
+}

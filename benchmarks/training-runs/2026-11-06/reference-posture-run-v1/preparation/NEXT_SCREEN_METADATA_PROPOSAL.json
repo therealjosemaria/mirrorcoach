@@ -1,0 +1,489 @@
+{
+  "status": "METADATA_ONLY_NOT_AUTHORIZATION_OR_ADMISSION",
+  "new_source_media_opened": 0,
+  "screen_limit_unchanged": 20,
+  "proposed_future_screen": [
+    {
+      "source_id": "WTaypN04omQ",
+      "source_family_id": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+      "publisher": "Athletic Expression",
+      "title": null,
+      "sha256": "dfea87f91cce528a49347ec055e833de33eb1c03c341589d934f0b63f6cb35a5",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "rank": 1,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "Existing CARD names Athletic side-view squat; source times 23.1, 23.766667, 24.8, 25.466667. Native full-person and endpoint re-admission still required.",
+      "priority_basis": "Explicit historical side-view annotation.",
+      "evidence_path": "benchmarks/training-runs/2026-11-03/knee-sequence-probe-v1/CARD.json"
+    },
+    {
+      "source_id": "551837",
+      "source_family_id": "USMC_FFI_2017_Holfinger",
+      "publisher": "USMC_FFI_2017_Holfinger",
+      "title": "Stationary Squat",
+      "sha256": "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "rank": 2,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Previously reviewed/exposed squat source with existing annotations; current compatible-view admission remains unknown."
+    },
+    {
+      "source_id": "HFnSsLIB7a4",
+      "source_family_id": "UC9BNGVGr_lvbn3d23ckuVOA",
+      "publisher": "Strength Side",
+      "title": "Everyone should do this Basic Squat: Here's How",
+      "sha256": "1dd32773a2b03c018e6a258f1681dac36e8d8faf2aa38bba43b138a0d19d6148",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": false,
+        "any_trained_family": false,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "none_in_trainingworker_artifacts"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": false,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "rank": 3,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "H1H1WKSm5CU",
+      "source_family_id": "UCVGc6lazG7F15H1YUmpZLlQ",
+      "publisher": "Vast Fitness Academy",
+      "title": "PT TIPS: Correct technique for performing the squat",
+      "sha256": "fcd79039e2b623123d48a10230a1d8825707facd6f0058f5bb2c926fe3c29d52",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "rank": 4,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "iczbNSZEGIU",
+      "source_family_id": "UCNRMF4aKRFUCdzvJVBEMFdQ",
+      "publisher": "WODprep",
+      "title": "Air Squats for CrossFit\u00ae Beginners (Learn To Squat The Right Way!)",
+      "sha256": "d05b31d36b155706da597d65cfdfcbe6993be33fec959d14413fa13361bda633",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "rank": 5,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "jQr-Zo4m0os",
+      "source_family_id": "UCEtMRF1ywKMc4sf3EXYyDzw",
+      "publisher": "ScottHermanFitness",
+      "title": "How To: Air Squat",
+      "sha256": "e23d97ed2f22bfa7dc3f6f9d2f3d3c7dc24b2088afe105726dc152532d26551a",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "rank": 6,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "xqvCmoLULNY",
+      "source_family_id": "UCM1Nde-9eorUhq-teaWlgUA",
+      "publisher": "XHIT Daily",
+      "title": "Exercise Tutorial - Squat",
+      "sha256": "b09d574027ae5a1538d994c963822f7fe96910016e5314a900fc5dc0298450e2",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "rank": 7,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Previously reviewed/exposed squat source with existing annotations; current compatible-view admission remains unknown."
+    },
+    {
+      "source_id": "Ul2idJKmpAc",
+      "source_family_id": "UCANHPTFjTMoL45WjQ2qaokg",
+      "publisher": "FITTR",
+      "title": "Bodyweight Squats | How To | Proper Form & Technique",
+      "sha256": "5794e62f10723824e6cd62572d3b0e571bcfe932a730cb2c6696d5974b84a475",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "rank": 8,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Previously reviewed/exposed squat source with existing annotations; current compatible-view admission remains unknown."
+    },
+    {
+      "source_id": "OMsKuGqWZuA",
+      "source_family_id": "UCT9CgZo1Olw_kBbP-7uceKw",
+      "publisher": "Nicole Sifuentes",
+      "title": "Bodyweight Squat",
+      "sha256": "553694fc77989e1fc58e5bed18149326b5f764ee317522cc537f2165c5ca26a3",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "rank": 9,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "TzeD7vRnThs",
+      "source_family_id": "UCIwQwvTTa4vMmRB3Aa26B1Q",
+      "publisher": "Todd Jarratt",
+      "title": "Strength - Bodyweight Squat",
+      "sha256": "0a3bf8d7cd1fc06cef403f5634333feb587c943e6185ca61e0aa55aa80efef9c",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "rank": 10,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "LI4VnIgwkG8",
+      "source_family_id": "UCRKk-Vqbj4Uhe1SQSREFFrw",
+      "publisher": "University Orthopedics",
+      "title": "Physical Therapy: Squat Pattern Progressions",
+      "sha256": "b865e41e46ac00046ea0b189e3bb23cb9bcbdeef02b721451f2137aff7d121af",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "rank": 11,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "VlBAp3zchVM",
+      "source_family_id": "UCcgvgLgtPf0SikgS6pOTupw",
+      "publisher": "iPhysio Perth",
+      "title": "Perth Physiotherapy - Squat Progressions - i Physio Perth",
+      "sha256": "bf5704a233a30fa4d916f0eb879c0a3dd11d2db52162d87a804e3e14107658bf",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "rank": 12,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "6NrRS08ZpIk",
+      "source_family_id": "UCiFio83cHZZPbHp8_ZHGCdw",
+      "publisher": "CHI Health",
+      "title": null,
+      "sha256": "40dfbc60ceadc4232c295769355f01cd136ea0eef5f55280fac4432e85881859",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "rank": 13,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "iIIqHDGH0B8",
+      "source_family_id": "UCpXCrn_wGaA1XC0o91bmaHA",
+      "publisher": "Shapeshift Wellness",
+      "title": null,
+      "sha256": "db77bc543d0a4f0b6ff34d2072b10873437104cda5db0289c1f70ac9a522b8a3",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "rank": 14,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "oN0mB5oLXHY",
+      "source_family_id": "UCmVPDTBuR2S35eg6gOgDKxw",
+      "publisher": "Mathew Hawkes",
+      "title": null,
+      "sha256": "27d5b5c9f9e1f2fb7b3209c4851ccbfc89e6950c0af25a85f911a1b8b53009ec",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "rank": 15,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "K8ovxSsUON0",
+      "source_family_id": "UClUvbX0fRNEQh1g3NzryrFg",
+      "publisher": "Plymouth Crossfit Lower Town",
+      "title": "Coaches Corner - Episode 1: Air Squats",
+      "sha256": "675d89ea5fb2578a60ea86331d2e1c8a97dfdc16cd82b78c87dce4c43e1607ff",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "rank": 16,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "NGttLyYktTw",
+      "source_family_id": "UCSE72IaHOL-1Tv-m3JHE4Cg",
+      "publisher": "wearecult",
+      "title": "Air Squat Tutorial | Proper Form & Benefits | Squat Workout at Home | cult fit | @cult.official",
+      "sha256": "08602b0d167f668eb6e0ee0c74ac66065893ead66d1d63fc8502c751e7158401",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": false,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": true,
+        "acquisition_relevance_review": true
+      },
+      "rank": 17,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "mqYI2gZwHdg",
+      "source_family_id": "UCC21yx8sI8vV2lcgsKJs51g",
+      "publisher": "OMNIFUNCTION",
+      "title": "Air Squat: Bodyweight Finisher for Leg and Glute Workouts",
+      "sha256": "3ac44426b1234377755a78519dd4f3af2903a422a017da8dea6646a05a95c074",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "rank": 18,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "_cejdPlc4qw",
+      "source_family_id": "UCALHtFFTBZZzei2ODpGnJ5w",
+      "publisher": "Paul Sandburg Fitness",
+      "title": "Air Squats",
+      "sha256": "c47391540647c6e8080860cd31d216fd7cc513853a8675edf1fc6783b1a7fbbb",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "rank": 19,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    },
+    {
+      "source_id": "9Jg8CGu0VHE",
+      "source_family_id": "UCen0PcgSmq0VRUpnFmKDFNw",
+      "publisher": "Get Fit Done (formerly This is Fit Workouts)",
+      "title": "Bodyweight Squats",
+      "sha256": "a54c7f4887980e3546b536e0840615e289b757d2d9206b578f9d593dfc9c35fe",
+      "assigned_role": "training_pool",
+      "model_exposure": {
+        "step152_weight_updates": true,
+        "step304_weight_updates": true,
+        "any_trained_family": true,
+        "old_development_evaluation": false,
+        "step304_new_development_evaluation": false,
+        "school_reused_evaluation": false,
+        "student_calls_before_split": "trainingonly"
+      },
+      "preparation_exposure": {
+        "training_worker_alignment_or_asr": true,
+        "university_candidate_request": false,
+        "acquisition_relevance_review": true
+      },
+      "rank": 20,
+      "admitted": false,
+      "new_media_review": false,
+      "view_evidence": "unknown from registry metadata",
+      "priority_basis": "Administrative screening priority from existing squat title/publisher metadata; not evidence of near-side suitability."
+    }
+  ],
+  "limits": "Only Athletic has explicit side-view evidence here. Remaining priorities are weak metadata heuristics; no positive family count is claimed. Source families overlapping prior screened publishers must stay grouped."
+}

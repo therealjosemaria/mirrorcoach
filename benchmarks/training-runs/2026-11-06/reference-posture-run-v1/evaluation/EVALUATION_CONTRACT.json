@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "source_panel_sha256": "9e361157f4b2a0d98d572062d034363545002f60f52547523922b489d0904117",
+  "status": "FROZEN_SOURCE_PROTOCOL_NOT_CANDIDATE_RESULTS",
+  "acceptance": {
+    "position_accuracy_overall_min": 0.9,
+    "position_accuracy_each_class_min": 0.9,
+    "accepted_bottom_affirmation_min": 0.9,
+    "validation_bottom_images_min": 24,
+    "validation_families_min": 4,
+    "per_family_affirmation_min": 0.75,
+    "real_guidance_opportunities_target_min": 4,
+    "real_guidance_families_target_min": 2,
+    "unsupported_emitted_review_panel_cues_max": 0,
+    "protected_case_regressions_max": 0,
+    "neutral_new_posture_decisions_max": 0
+  },
+  "tasks": [
+    "Position endpoint recognition scored separately for standing and bottom, including source-admitted missing/rejected predictions.",
+    "Accepted bottom affirmation accuracy and per-family accuracy scored against source-frozen positives.",
+    "Neutral positions must not initiate a fresh posture decision; no posture decision expected at standing.",
+    "Four fixed pairs test measured direction toward selected same-person target; they do not define mandatory global adjustment.",
+    "After fitting is frozen, independent union-of-compatible-intervals arithmetic determines conformity and nearest boundary; candidate labels cannot be their own ground truth.",
+    "Real global guidance minimum requires4 actual above-all-compatible-region inputs across2families; if absent report coverage gap, do not relabel target-pairs as necessary corrections."
+  ],
+  "no_training": true,
+  "no_new_pose_calls_by_evaluator": true,
+  "sealed_final_sources_opened": 0,
+  "no_posthoc_label_or_threshold_changes": true,
+  "fallback": "Report failing or untested condition and preserve incumbent; no retries, retuning, substitute replay or expanded sources automatically.",
+  "source_instruction_verification": "Image-based target direction frozen; exact verbal provenance is pending separate source evidence and cannot be silently invented.",
+  "delivery": "Root integrates actual frozen fitted-model outputs with existing renderer; no obsolete single-band torso engine substitution."
+}

@@ -1,0 +1,78 @@
+{
+  "status": "ALREADY_REVIEWED_REPLACEMENT_CANDIDATE_AWAITING_ROOT_DECISION",
+  "source_id": "rMvwVtlqjTE",
+  "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+  "source_role": "training_pool",
+  "publisher": "CrossFit",
+  "title": "The Air Squat",
+  "source_sha256": "9a87d799ba27c1ea2a5b3600a68de1323f5a9412087913fceb975911fa255f63",
+  "model_exposure": {
+    "step152_weight_updates": false,
+    "step304_weight_updates": true,
+    "any_trained_family": true,
+    "old_development_evaluation": false,
+    "step304_new_development_evaluation": false,
+    "school_reused_evaluation": false,
+    "student_calls_before_split": "trainingonly"
+  },
+  "preparation_exposure": {
+    "training_worker_alignment_or_asr": true,
+    "university_candidate_request": false,
+    "acquisition_relevance_review": true
+  },
+  "family_disjoint_from_current_twelve": true,
+  "already_reviewed_source_only": true,
+  "independent_admission_evidence": "Root reported independent source-only qualification of side-bottom19/26/33 in prior message; unused at that time because Carl filled the twelfth family.",
+  "native_images_availability": "Existing Pi native PNG paths and hashes recorded below; no new extraction or media opening needed. Existence was established by successful overview generator and receipts, not re-probed in this audit.",
+  "frozen_source_only_bottom_frames": [
+    {
+      "id": "rMvwVtlqjTE-existing-02",
+      "position": "bottom",
+      "fit_role": "fit",
+      "facing": "image_left",
+      "context": "unloaded-bodyweight-nearside-bottom-v1",
+      "requested_source_seconds": 19.237,
+      "path": "runs/reference-posture-run-v1/preparation/screen3batch1/rMvwVtlqjTE/02.png",
+      "sha256": "627567ec6c3ca8237939549f61b915446d50650cb57a17054f0195208cb4796d",
+      "size": [
+        854,
+        480
+      ]
+    },
+    {
+      "id": "rMvwVtlqjTE-existing-03",
+      "position": "bottom",
+      "fit_role": "fit",
+      "facing": "image_left",
+      "context": "unloaded-bodyweight-nearside-bottom-v1",
+      "requested_source_seconds": 26.451,
+      "path": "runs/reference-posture-run-v1/preparation/screen3batch1/rMvwVtlqjTE/03.png",
+      "sha256": "9e9c28b297cdce0ae045c54b568a08b864f0c86ad22868c598d1c3edd35c6c0b",
+      "size": [
+        854,
+        480
+      ]
+    },
+    {
+      "id": "rMvwVtlqjTE-existing-04",
+      "position": "bottom",
+      "fit_role": "fit",
+      "facing": "image_left",
+      "context": "unloaded-bodyweight-nearside-bottom-v1",
+      "requested_source_seconds": 33.665,
+      "path": "runs/reference-posture-run-v1/preparation/screen3batch1/rMvwVtlqjTE/04.png",
+      "sha256": "aafc5ff10bfe9b84aa1aa272ad516a0ef2a331c35da3cc539c02d38740f43939",
+      "size": [
+        854,
+        480
+      ]
+    }
+  ],
+  "standing_in_this_matched_view_not_required": true,
+  "standing_note": "48.093 is more oblique; not proposed. Use bottom-only already-reviewed side frames.",
+  "would_use_recordings": 13,
+  "recording_cap": 20,
+  "new_calls_by_auditor": 0,
+  "new_source_review": 0,
+  "no_extraction_done": true
+}

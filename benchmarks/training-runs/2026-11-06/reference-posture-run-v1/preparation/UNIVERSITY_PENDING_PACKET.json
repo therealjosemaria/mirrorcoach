@@ -1,0 +1,144 @@
+{
+  "status": "PENDING_INDEPENDENT_SOURCE_VIEW_ADMISSION",
+  "rows": [
+    {
+      "id": "LI4VnIgwkG8-unloaded-03",
+      "source_id": "LI4VnIgwkG8",
+      "family": "UCRKk-Vqbj4Uhe1SQSREFFrw",
+      "source_role": "training_pool",
+      "fit_role": "calibration",
+      "position": "bottom",
+      "context": "unloaded-bodyweight-nearside-bottom-v1",
+      "facing": "image_left",
+      "image_path": "/Users/josemosciaro/meta_pt/benchmarks/private/reference-posture-run-v1/preparation/university/native/03.png",
+      "image_sha256": "904ce56519f235d77269d9df57d7d8d376adc2bb8ddad5af6465b1cc7d31b16f",
+      "rgb_sha256": "611817ad4cb2a14da3d23a1a1eaf0655902196407c25bfc060c6e722c4ceb0f6",
+      "size": [
+        640,
+        360
+      ],
+      "transform": {
+        "native_size_wh": [
+          640,
+          360
+        ],
+        "crop_xywh_native": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "scale_xy": [
+          1,
+          1
+        ],
+        "pad_left_top": [
+          0,
+          0
+        ],
+        "rotation_degrees": 0,
+        "inverse_pixel_transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "source_seconds": 38,
+      "source_timestamp_basis": "Requested source-clock ffmpeg seek; image hash identifies exact input, native PTS not independently asserted.",
+      "source_sha256": "b865e41e46ac00046ea0b189e3bb23cb9bcbdeef02b721451f2137aff7d121af",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "label_basis": "Source-only visual review before any pose output.",
+      "review_note": "Unloaded Reaching Squat only. Full person visible at selected bottom frames. Some yaw; not calibrated sagittal truth. Standing head clips and is excluded."
+    },
+    {
+      "id": "LI4VnIgwkG8-unloaded-06",
+      "source_id": "LI4VnIgwkG8",
+      "family": "UCRKk-Vqbj4Uhe1SQSREFFrw",
+      "source_role": "training_pool",
+      "fit_role": "calibration",
+      "position": "bottom",
+      "context": "unloaded-bodyweight-nearside-bottom-v1",
+      "facing": "image_left",
+      "image_path": "/Users/josemosciaro/meta_pt/benchmarks/private/reference-posture-run-v1/preparation/university/native/06.png",
+      "image_sha256": "126f2ce30994d1d754e8d0245ada5d2fb4c51269bf21455951fcda55d4221a65",
+      "rgb_sha256": "26b51b848e21bc754d991859a5e265df5750bc208711edb51732db3d511ce413",
+      "size": [
+        640,
+        360
+      ],
+      "transform": {
+        "native_size_wh": [
+          640,
+          360
+        ],
+        "crop_xywh_native": [
+          0,
+          0,
+          640,
+          360
+        ],
+        "scale_xy": [
+          1,
+          1
+        ],
+        "pad_left_top": [
+          0,
+          0
+        ],
+        "rotation_degrees": 0,
+        "inverse_pixel_transform": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "source_seconds": 41.582,
+      "source_timestamp_basis": "Requested source-clock ffmpeg seek; image hash identifies exact input, native PTS not independently asserted.",
+      "source_sha256": "b865e41e46ac00046ea0b189e3bb23cb9bcbdeef02b721451f2137aff7d121af",
+      "model_exposure": {
+        "any_weight_updates": false,
+        "student_calls": false
+      },
+      "preparation_exposure": {
+        "acquisition_relevance_review": true,
+        "asr_or_teacher": false
+      },
+      "label_basis": "Source-only visual review before any pose output.",
+      "review_note": "Unloaded Reaching Squat only. Full person visible at selected bottom frames. Some yaw; not calibrated sagittal truth. Standing head clips and is excluded."
+    }
+  ],
+  "frame_count": 2,
+  "new_pose_calls": 0,
+  "fit_role_frozen": "calibration"
+}

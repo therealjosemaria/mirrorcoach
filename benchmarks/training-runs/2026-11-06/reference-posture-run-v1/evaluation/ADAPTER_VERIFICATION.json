@@ -1,0 +1,26 @@
+{
+  "status": "IMPLEMENTED_TESTED_NO_CANDIDATE_EXECUTION_BY_WORKER",
+  "timestamp": "2026-11-05T16:41:32.035211+00:00",
+  "hashes": {
+    "build_eval_packet.py": "ee9d2c7e8ba70e53beb47eebde6cde64b5a55ed0c062b5149663c910bda51cc8",
+    "score_candidate.py": "33c735d543bd1fa6a02c65923afa46c488dcbd1775065b5269fa5ed50e6d2f8f",
+    "evaluate.py": "2e2f623627250e19fe7c1b38b30885ac42d2ab7f788965fa30aad3c6512b7903",
+    "test_evaluate.py": "5cf2e365158b0a55ae74683411501204a2cd064d08291b9a0a31c5c479210970",
+    "test_packet_and_scorer.py": "e8218401b881519226bcd074fc88ddef2b3d2bf71b08ab3644934c9baf0af82c",
+    "INFERENCE_PACKET.json": "0e28323af440d6e7ecdb764c328bc36b6763e486855fdd5122ce2d916ccc947b",
+    "SOURCE_PANEL.json": "9e361157f4b2a0d98d572062d034363545002f60f52547523922b489d0904117",
+    "FACING_ADMISSION.json": "c5f449fd0f43943135a5ced8289680c745905459139ed0f9e98f020414e95dc5",
+    "EVALUATION_CONTRACT.json": "5309023d041341bc26ec1db1cdb597e336216e4a60258f266cc9d6b65e57d22f"
+  },
+  "tests": "17passed; existing pytest config warning",
+  "actual_model_calls_by_worker": 0,
+  "new_pose_calls": 0,
+  "new_fits": 0,
+  "score_definition": "Frozen90percent position overall/perclass and90percent known-bottom affirmation scored separately. Actual pipeline posture coverage is informative, not an extra90percent gate.",
+  "retained_denominators": {
+    "admitted_inputs": 46,
+    "source_positive_bottom": 24
+  },
+  "error_handling": "ValueError from measured out-of-profile posture records missed outcome/reason; position result retained independently. No retries or label changes.",
+  "expected_completion": "Panel runner does not declare overall cycle completion; protected regressions and complete actual-model audio/video remain root tasks."
+}

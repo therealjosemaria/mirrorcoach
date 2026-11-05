@@ -1,0 +1,5414 @@
+{
+  "actual_pipeline": {
+    "source_admitted": 46,
+    "source_excluded": 0,
+    "position_accuracy": 0.6052631578947368,
+    "position_by_class": {
+      "standing": 0.5,
+      "bottom": 0.6428571428571429
+    },
+    "affirmation_cases": 24,
+    "affirmation_accuracy": 0.625,
+    "guidance_cases": 0,
+    "guidance_accuracy": null,
+    "guidance_families": 0,
+    "unsupported_outputs": 1,
+    "neutral_new_posture_decisions": 1,
+    "missing_predictions": 0,
+    "per_family": {
+      "UCLg_-2eODOn18V7LOOC9rNg": {
+        "cases": 12,
+        "affirmation_cases": 6,
+        "affirmation_accuracy": 0.3333333333333333
+      },
+      "UCmGKSd-m_3xB_8xHAMargeg": {
+        "cases": 10,
+        "affirmation_cases": 6,
+        "affirmation_accuracy": 0.5
+      },
+      "UCJHhI0LA2vVOE-V9GtC13JA": {
+        "cases": 12,
+        "affirmation_cases": 6,
+        "affirmation_accuracy": 0.6666666666666666
+      },
+      "UCKIPOflZbfGRM8-IehI775w": {
+        "cases": 12,
+        "affirmation_cases": 6,
+        "affirmation_accuracy": 1.0
+      }
+    },
+    "records": [
+      {
+        "id": "DlS-GAF8Edg-bottom-47.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": false,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-bottom-57.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": false,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-bottom-59.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "neutral",
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": false,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-bottom-63.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": false,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-bottom-64.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-bottom-65.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-standing-27.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "standing",
+        "expected_outcome": null,
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-standing-67.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "standing",
+        "expected_outcome": null,
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-neutral-45.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "neutral",
+        "expected_outcome": null,
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-neutral-71.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "neutral",
+        "expected_outcome": null,
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-direction-51.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": false,
+        "position": "bottom",
+        "expected_outcome": null,
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-direction-55.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": false,
+        "position": "bottom",
+        "expected_outcome": null,
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-bottom-25.500",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-bottom-26.500",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-bottom-30.500",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": false,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-bottom-31.500",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": false,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-bottom-37.500",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": false,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-bottom-39.500",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-standing-28.000",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "standing",
+        "expected_outcome": null,
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-standing-34.000",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "standing",
+        "expected_outcome": null,
+        "predicted_position": "standing",
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-neutral-24.500",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "neutral",
+        "expected_outcome": null,
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": false,
+        "missing_prediction": false,
+        "unsupported_output": true,
+        "neutral_new_posture_decision": true
+      },
+      {
+        "id": "nMLe0iv77Mw-neutral-33.500",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "neutral",
+        "expected_outcome": null,
+        "predicted_position": "standing",
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-bottom-30.750",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": false,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-bottom-31.250",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-bottom-32.000",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-bottom-34.750",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": false,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-bottom-35.000",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-bottom-35.750",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-standing-28.250",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "standing",
+        "expected_outcome": null,
+        "predicted_position": "standing",
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-standing-29.000",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "standing",
+        "expected_outcome": null,
+        "predicted_position": "standing",
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-standing-33.500",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "standing",
+        "expected_outcome": null,
+        "predicted_position": "standing",
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-standing-39.500",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "standing",
+        "expected_outcome": null,
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-neutral-30.500",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "neutral",
+        "expected_outcome": null,
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-neutral-36.500",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "neutral",
+        "expected_outcome": null,
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-bottom-156.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-bottom-164.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-bottom-172.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-bottom-180.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-bottom-190.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-bottom-194.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-standing-152.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "standing",
+        "expected_outcome": null,
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-standing-186.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "standing",
+        "expected_outcome": null,
+        "predicted_position": "standing",
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-neutral-158.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "neutral",
+        "expected_outcome": null,
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-neutral-202.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "neutral",
+        "expected_outcome": null,
+        "predicted_position": null,
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": false,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-direction-206.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": false,
+        "position": "bottom",
+        "expected_outcome": null,
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": false,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-direction-208.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": false,
+        "position": "bottom",
+        "expected_outcome": null,
+        "predicted_position": "bottom",
+        "outcome": "adjustment",
+        "message": "Lift your chest a little.",
+        "direction": "less_forward_lean",
+        "position_correct": true,
+        "posture_correct": false,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      }
+    ],
+    "denominator": "All pre-frozen source-admitted cases,including candidate rejection and missing output."
+  },
+  "known_bottom": {
+    "source_admitted": 24,
+    "affirmation_cases": 24,
+    "affirmation_accuracy": 0.9166666666666666,
+    "unsupported_outputs": 0,
+    "missing_predictions": 0,
+    "per_family": {
+      "UCLg_-2eODOn18V7LOOC9rNg": {
+        "cases": 6,
+        "affirmation_cases": 6,
+        "affirmation_accuracy": 1.0
+      },
+      "UCmGKSd-m_3xB_8xHAMargeg": {
+        "cases": 6,
+        "affirmation_cases": 6,
+        "affirmation_accuracy": 0.6666666666666666
+      },
+      "UCJHhI0LA2vVOE-V9GtC13JA": {
+        "cases": 6,
+        "affirmation_cases": 6,
+        "affirmation_accuracy": 1.0
+      },
+      "UCKIPOflZbfGRM8-IehI775w": {
+        "cases": 6,
+        "affirmation_cases": 6,
+        "affirmation_accuracy": 1.0
+      }
+    },
+    "records": [
+      {
+        "id": "DlS-GAF8Edg-bottom-47.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-bottom-57.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-bottom-59.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-bottom-63.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-bottom-64.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "DlS-GAF8Edg-bottom-65.000",
+        "family_id": "UCLg_-2eODOn18V7LOOC9rNg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-bottom-25.500",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-bottom-26.500",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-bottom-30.500",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-bottom-31.500",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": false,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-bottom-37.500",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": null,
+        "message": null,
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": false,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "nMLe0iv77Mw-bottom-39.500",
+        "family_id": "UCmGKSd-m_3xB_8xHAMargeg",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-bottom-30.750",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-bottom-31.250",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-bottom-32.000",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-bottom-34.750",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-bottom-35.000",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "r0kHBKP02y0-bottom-35.750",
+        "family_id": "UCJHhI0LA2vVOE-V9GtC13JA",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-bottom-156.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-bottom-164.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-bottom-172.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-bottom-180.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-bottom-190.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      },
+      {
+        "id": "0KtrNQre5rQ-bottom-194.000",
+        "family_id": "UCKIPOflZbfGRM8-IehI775w",
+        "admitted": true,
+        "score_posture": true,
+        "position": "bottom",
+        "expected_outcome": "affirmation",
+        "predicted_position": "bottom",
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "direction": null,
+        "position_correct": true,
+        "posture_correct": true,
+        "missing_prediction": false,
+        "unsupported_output": false,
+        "neutral_new_posture_decision": false
+      }
+    ]
+  },
+  "pipeline_affirmation_informative_not_separate_gate": 0.625,
+  "target_relative_direction": {
+    "cases": 4,
+    "correct": 3,
+    "records": [
+      {
+        "id": "DlS-GAF8Edg-toward-47-from-51",
+        "correct": true,
+        "query_angle": 50.59234152678059,
+        "target_angle": 32.077757316519445
+      },
+      {
+        "id": "DlS-GAF8Edg-toward-47-from-55",
+        "correct": false,
+        "query_angle": 30.948665270947696,
+        "target_angle": 32.077757316519445
+      },
+      {
+        "id": "0KtrNQre5rQ-toward-180-from-206",
+        "correct": true,
+        "query_angle": 61.05061688405922,
+        "target_angle": 35.36352608240052
+      },
+      {
+        "id": "0KtrNQre5rQ-toward-180-from-208",
+        "correct": true,
+        "query_angle": 66.13925902278184,
+        "target_angle": 35.36352608240052
+      }
+    ],
+    "necessary_global_corrections_validated": false
+  },
+  "independent_control_membership": [
+    {
+      "id": "DlS-GAF8Edg-direction-51.000",
+      "oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            17.995507939325798,
+            50.936096518666304
+          ]
+        ],
+        "neighbours": [
+          "MdUaeVJGyR0-targeted-02",
+          "WTaypN04omQ-targeted-02",
+          "t_QsjDtqHN4-70.8"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      },
+      "actual_outcome": null,
+      "known_bottom_outcome": "affirmation",
+      "membership_agrees": false
+    },
+    {
+      "id": "DlS-GAF8Edg-direction-55.000",
+      "oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            18.84516551603624,
+            53.705155531280965
+          ]
+        ],
+        "neighbours": [
+          "MdUaeVJGyR0-targeted-02",
+          "WTaypN04omQ-targeted-02",
+          "l83R5PblSMA-4.8"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      },
+      "actual_outcome": null,
+      "known_bottom_outcome": "affirmation",
+      "membership_agrees": false
+    },
+    {
+      "id": "0KtrNQre5rQ-direction-206.000",
+      "oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            5.419493448902893,
+            25.265971431036533
+          ],
+          [
+            30.370830709669818,
+            62.578617862638275
+          ]
+        ],
+        "neighbours": [
+          "HFnSsLIB7a4-targeted-02",
+          "WTaypN04omQ-targeted-04",
+          "rMvwVtlqjTE-existing-04"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      },
+      "actual_outcome": "affirmation",
+      "known_bottom_outcome": "affirmation",
+      "membership_agrees": true
+    },
+    {
+      "id": "0KtrNQre5rQ-direction-208.000",
+      "oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            6.277132996816372,
+            26.039185247070343
+          ],
+          [
+            29.542258992955865,
+            63.70443715019654
+          ]
+        ],
+        "neighbours": [
+          "_cejdPlc4qw-targeted-06",
+          "rMvwVtlqjTE-existing-02",
+          "HFnSsLIB7a4-targeted-03"
+        ],
+        "outcome": "adjustment",
+        "direction": "less_forward",
+        "deviation_degrees": 2.434821872585303
+      },
+      "actual_outcome": "adjustment",
+      "known_bottom_outcome": "adjustment",
+      "membership_agrees": true
+    }
+  ],
+  "real_guidance": {
+    "cases": 1,
+    "families": 1,
+    "records": [
+      {
+        "id": "0KtrNQre5rQ-direction-208.000",
+        "family": "UCKIPOflZbfGRM8-IehI775w",
+        "oracle": {
+          "admitted": true,
+          "intervals": [
+            [
+              6.277132996816372,
+              26.039185247070343
+            ],
+            [
+              29.542258992955865,
+              63.70443715019654
+            ]
+          ],
+          "neighbours": [
+            "_cejdPlc4qw-targeted-06",
+            "rMvwVtlqjTE-existing-02",
+            "HFnSsLIB7a4-targeted-03"
+          ],
+          "outcome": "adjustment",
+          "direction": "less_forward",
+          "deviation_degrees": 2.434821872585303
+        },
+        "actual_pipeline_correct": true,
+        "known_bottom_correct": true
+      }
+    ],
+    "coverage_gap": true
+  },
+  "checks": {
+    "position_overall": false,
+    "position_each_class": false,
+    "known_bottom_affirmation": true,
+    "positive_panel_size": true,
+    "positive_families": true,
+    "each_family_known_bottom": false,
+    "no_unsupported_positive_or_nonbottom_outputs": false,
+    "neutral_silence": false,
+    "real_guidance_coverage": false,
+    "all_real_guidance_correct": true
+  },
+  "panel_passed": false,
+  "protected_regressions_verified": false,
+  "cycle_passed": false,
+  "scope": "Panel metrics only; protected-case verification and complete actual-model video delivery remain mandatory.",
+  "decisions": [
+    {
+      "id": "DlS-GAF8Edg-bottom-47.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "t_QsjDtqHN4-65.2",
+              "source_id": "t_QsjDtqHN4",
+              "family": "UC3_26FatDlv_e6CyFYn9QHg",
+              "position": "neutral",
+              "distance": 0.18386113065362275
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-03",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "neutral",
+              "distance": 0.21833094177840884
+            },
+            {
+              "id": "MdUaeVJGyR0-targeted-02",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.2446983590113506
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-02",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.2446983590113506
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.2790560001051523
+          },
+          {
+            "id": "t_QsjDtqHN4-70.8",
+            "source_id": "t_QsjDtqHN4",
+            "family": "UC3_26FatDlv_e6CyFYn9QHg",
+            "position": "bottom",
+            "distance": 0.32458617733908907
+          }
+        ],
+        "measured_degrees": 32.077757316519445,
+        "accepted_intervals": [
+          [
+            18.790570371951077,
+            50.141034086041024
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 32.077757316519445,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            18.790570371951077,
+            50.141034086041024
+          ]
+        ],
+        "neighbours": [
+          "MdUaeVJGyR0-targeted-02",
+          "WTaypN04omQ-targeted-02",
+          "t_QsjDtqHN4-70.8"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "DlS-GAF8Edg-bottom-57.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-02",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.30508560095027604
+            },
+            {
+              "id": "MdUaeVJGyR0-targeted-07",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.4189320021931679
+            },
+            {
+              "id": "WTaypN04omQ-targeted-03",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 0.4278103184864104
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "rMvwVtlqjTE-existing-02",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.30508560095027604
+          },
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.4189320021931679
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-06",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.4289892482026784
+          }
+        ],
+        "measured_degrees": 29.080830367029932,
+        "accepted_intervals": [
+          [
+            6.0824465395967575,
+            26.233871704289953
+          ],
+          [
+            28.70492934725214,
+            63.89912360741616
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 29.080830367029932,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            6.0824465395967575,
+            26.233871704289953
+          ],
+          [
+            28.70492934725214,
+            63.89912360741616
+          ]
+        ],
+        "neighbours": [
+          "rMvwVtlqjTE-existing-02",
+          "MdUaeVJGyR0-targeted-07",
+          "_cejdPlc4qw-targeted-06"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "DlS-GAF8Edg-bottom-59.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "neutral",
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "WTaypN04omQ-targeted-01",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "neutral",
+              "distance": 0.18582646835542926
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-03",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "neutral",
+              "distance": 0.31934748281404396
+            },
+            {
+              "id": "t_QsjDtqHN4-65.2",
+              "source_id": "t_QsjDtqHN4",
+              "family": "UC3_26FatDlv_e6CyFYn9QHg",
+              "position": "neutral",
+              "distance": 0.3653800539610923
+            }
+          ],
+          "reason": "neutral_position",
+          "distance_limit": 0.6080610440150571
+        },
+        "posture": null
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-02",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.3762895848299378
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.3812873408134082
+          },
+          {
+            "id": "l83R5PblSMA-4.8",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.382221326777145
+          }
+        ],
+        "measured_degrees": 36.44203657708661,
+        "accepted_intervals": [
+          [
+            18.68404667224027,
+            53.86627437507693
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 36.44203657708661,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            18.68404667224027,
+            53.86627437507693
+          ]
+        ],
+        "neighbours": [
+          "MdUaeVJGyR0-targeted-02",
+          "WTaypN04omQ-targeted-02",
+          "l83R5PblSMA-4.8"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "DlS-GAF8Edg-bottom-63.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "WTaypN04omQ-targeted-03",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 0.2596192805936492
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.43970509101967165
+            },
+            {
+              "id": "t_QsjDtqHN4-68.2",
+              "source_id": "t_QsjDtqHN4",
+              "family": "UC3_26FatDlv_e6CyFYn9QHg",
+              "position": "standing",
+              "distance": 0.44591759576068457
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "_cejdPlc4qw-targeted-06",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.43970509101967165
+          },
+          {
+            "id": "rMvwVtlqjTE-existing-02",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.48346173080666227
+          },
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.5145697384708467
+          }
+        ],
+        "measured_degrees": 29.265482345759853,
+        "accepted_intervals": [
+          [
+            6.170858731138695,
+            26.14545951274802
+          ],
+          [
+            28.79334153879408,
+            63.810711415874216
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 29.265482345759853,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            6.170858731138695,
+            26.14545951274802
+          ],
+          [
+            28.79334153879408,
+            63.810711415874216
+          ]
+        ],
+        "neighbours": [
+          "_cejdPlc4qw-targeted-06",
+          "rMvwVtlqjTE-existing-02",
+          "MdUaeVJGyR0-targeted-07"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "DlS-GAF8Edg-bottom-64.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-02",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.09793554175351211
+            },
+            {
+              "id": "WTaypN04omQ-targeted-02",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.13092678788946038
+            },
+            {
+              "id": "l83R5PblSMA-5.2",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "bottom",
+              "distance": 0.2884230665170064
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-02",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.09793554175351211
+            },
+            {
+              "id": "WTaypN04omQ-targeted-02",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.13092678788946038
+            },
+            {
+              "id": "l83R5PblSMA-5.2",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "bottom",
+              "distance": 0.2884230665170064
+            }
+          ],
+          "measured_degrees": 40.403796749596886,
+          "accepted_intervals": [
+            [
+              18.663885269958705,
+              55.3438147316671
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 40.403796749596886,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-02",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.09793554175351211
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.13092678788946038
+          },
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.2884230665170064
+          }
+        ],
+        "measured_degrees": 40.403796749596886,
+        "accepted_intervals": [
+          [
+            18.663885269958705,
+            55.3438147316671
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 40.403796749596886,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            18.663885269958705,
+            55.3438147316671
+          ]
+        ],
+        "neighbours": [
+          "MdUaeVJGyR0-targeted-02",
+          "WTaypN04omQ-targeted-02",
+          "l83R5PblSMA-5.2"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "DlS-GAF8Edg-bottom-65.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "WTaypN04omQ-targeted-02",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.06656188249355419
+            },
+            {
+              "id": "MdUaeVJGyR0-targeted-02",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.1079199348456077
+            },
+            {
+              "id": "l83R5PblSMA-5.2",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "bottom",
+              "distance": 0.24645147778680404
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "WTaypN04omQ-targeted-02",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.06656188249355419
+            },
+            {
+              "id": "MdUaeVJGyR0-targeted-02",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.1079199348456077
+            },
+            {
+              "id": "l83R5PblSMA-5.2",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "bottom",
+              "distance": 0.24645147778680404
+            }
+          ],
+          "measured_degrees": 39.257519347803886,
+          "accepted_intervals": [
+            [
+              18.64184959228548,
+              55.365850409340325
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 39.257519347803886,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.06656188249355419
+          },
+          {
+            "id": "MdUaeVJGyR0-targeted-02",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.1079199348456077
+          },
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.24645147778680404
+          }
+        ],
+        "measured_degrees": 39.257519347803886,
+        "accepted_intervals": [
+          [
+            18.64184959228548,
+            55.365850409340325
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 39.257519347803886,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            18.64184959228548,
+            55.365850409340325
+          ]
+        ],
+        "neighbours": [
+          "WTaypN04omQ-targeted-02",
+          "MdUaeVJGyR0-targeted-02",
+          "l83R5PblSMA-5.2"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "DlS-GAF8Edg-standing-27.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "WTaypN04omQ-targeted-03",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 0.3494321237464121
+            },
+            {
+              "id": "MdUaeVJGyR0-targeted-00",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "standing",
+              "distance": 0.40698979068432034
+            },
+            {
+              "id": "t_QsjDtqHN4-68.2",
+              "source_id": "t_QsjDtqHN4",
+              "family": "UC3_26FatDlv_e6CyFYn9QHg",
+              "position": "standing",
+              "distance": 0.5483165905608843
+            }
+          ],
+          "reason": "outside_calibrated_class_distance"
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "DlS-GAF8Edg-standing-67.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "_cejdPlc4qw-targeted-07",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "standing",
+              "distance": 0.18856501102215747
+            },
+            {
+              "id": "WTaypN04omQ-targeted-07",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 0.27939375598602323
+            },
+            {
+              "id": "l83R5PblSMA-3.8",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "neutral",
+              "distance": 0.3601591173217202
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "DlS-GAF8Edg-neutral-45.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-05",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "neutral",
+              "distance": 0.2224428273750728
+            },
+            {
+              "id": "WTaypN04omQ-targeted-00",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 0.3463915210484645
+            },
+            {
+              "id": "t_QsjDtqHN4-68.2",
+              "source_id": "t_QsjDtqHN4",
+              "family": "UC3_26FatDlv_e6CyFYn9QHg",
+              "position": "standing",
+              "distance": 0.39084331896188046
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "DlS-GAF8Edg-neutral-71.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-05",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "neutral",
+              "distance": 0.07810677642539335
+            },
+            {
+              "id": "WTaypN04omQ-targeted-00",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 0.12396480165224028
+            },
+            {
+              "id": "t_QsjDtqHN4-68.2",
+              "source_id": "t_QsjDtqHN4",
+              "family": "UC3_26FatDlv_e6CyFYn9QHg",
+              "position": "standing",
+              "distance": 0.22907692083794692
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "DlS-GAF8Edg-direction-51.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-02",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.14882322272549667
+            },
+            {
+              "id": "WTaypN04omQ-targeted-02",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.2754543039616481
+            },
+            {
+              "id": "t_QsjDtqHN4-65.2",
+              "source_id": "t_QsjDtqHN4",
+              "family": "UC3_26FatDlv_e6CyFYn9QHg",
+              "position": "neutral",
+              "distance": 0.3524828902516039
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-02",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.14882322272549667
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.2754543039616481
+          },
+          {
+            "id": "t_QsjDtqHN4-70.8",
+            "source_id": "t_QsjDtqHN4",
+            "family": "UC3_26FatDlv_e6CyFYn9QHg",
+            "position": "bottom",
+            "distance": 0.4406767569611878
+          }
+        ],
+        "measured_degrees": 50.59234152678059,
+        "accepted_intervals": [
+          [
+            17.995507939325798,
+            50.936096518666304
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 50.59234152678059,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            17.995507939325798,
+            50.936096518666304
+          ]
+        ],
+        "neighbours": [
+          "MdUaeVJGyR0-targeted-02",
+          "WTaypN04omQ-targeted-02",
+          "t_QsjDtqHN4-70.8"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "DlS-GAF8Edg-direction-55.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "WTaypN04omQ-targeted-01",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "neutral",
+              "distance": 0.23757327584989446
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-03",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "neutral",
+              "distance": 0.3262335414570755
+            },
+            {
+              "id": "MdUaeVJGyR0-targeted-02",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.3520092917027496
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-02",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.3520092917027496
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.38047396878155354
+          },
+          {
+            "id": "l83R5PblSMA-4.8",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.4300883955109712
+          }
+        ],
+        "measured_degrees": 30.948665270947696,
+        "accepted_intervals": [
+          [
+            18.84516551603624,
+            53.705155531280965
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 30.948665270947696,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            18.84516551603624,
+            53.705155531280965
+          ]
+        ],
+        "neighbours": [
+          "MdUaeVJGyR0-targeted-02",
+          "WTaypN04omQ-targeted-02",
+          "l83R5PblSMA-4.8"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "nMLe0iv77Mw-bottom-25.500",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-02",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.22826863993399987
+            },
+            {
+              "id": "MdUaeVJGyR0-targeted-02",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.313535694276781
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.31866588925046946
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-02",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.22826863993399987
+            },
+            {
+              "id": "MdUaeVJGyR0-targeted-02",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.313535694276781
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.31866588925046946
+            }
+          ],
+          "measured_degrees": 28.8923162348192,
+          "accepted_intervals": [
+            [
+              6.210486856995553,
+              26.10583138689116
+            ],
+            [
+              27.143978317503283,
+              62.61558945819989
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 28.8923162348192,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "rMvwVtlqjTE-existing-02",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.22826863993399987
+          },
+          {
+            "id": "MdUaeVJGyR0-targeted-02",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.313535694276781
+          },
+          {
+            "id": "HFnSsLIB7a4-targeted-02",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.31866588925046946
+          }
+        ],
+        "measured_degrees": 28.8923162348192,
+        "accepted_intervals": [
+          [
+            6.210486856995553,
+            26.10583138689116
+          ],
+          [
+            27.143978317503283,
+            62.61558945819989
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 28.8923162348192,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            6.210486856995553,
+            26.10583138689116
+          ],
+          [
+            27.143978317503283,
+            62.61558945819989
+          ]
+        ],
+        "neighbours": [
+          "rMvwVtlqjTE-existing-02",
+          "MdUaeVJGyR0-targeted-02",
+          "HFnSsLIB7a4-targeted-02"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "nMLe0iv77Mw-bottom-26.500",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "l83R5PblSMA-4.8",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "bottom",
+              "distance": 0.2971354649218194
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.33415886694647867
+            },
+            {
+              "id": "WTaypN04omQ-targeted-04",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.3587380027196783
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "l83R5PblSMA-4.8",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "bottom",
+              "distance": 0.2971354649218194
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.33415886694647867
+            },
+            {
+              "id": "WTaypN04omQ-targeted-04",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.3587380027196783
+            }
+          ],
+          "measured_degrees": 36.40340757310759,
+          "accepted_intervals": [
+            [
+              30.328382788342395,
+              62.6210657839657
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 36.40340757310759,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "l83R5PblSMA-4.8",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.2971354649218194
+          },
+          {
+            "id": "HFnSsLIB7a4-targeted-02",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.33415886694647867
+          },
+          {
+            "id": "WTaypN04omQ-targeted-04",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.3587380027196783
+          }
+        ],
+        "measured_degrees": 36.40340757310759,
+        "accepted_intervals": [
+          [
+            30.328382788342395,
+            62.6210657839657
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 36.40340757310759,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            30.328382788342395,
+            62.6210657839657
+          ]
+        ],
+        "neighbours": [
+          "l83R5PblSMA-4.8",
+          "HFnSsLIB7a4-targeted-02",
+          "WTaypN04omQ-targeted-04"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "nMLe0iv77Mw-bottom-30.500",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-03",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.8486362952174422
+            },
+            {
+              "id": "WTaypN04omQ-targeted-03",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 1.0477752991289573
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-03",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 1.0951874144823053
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "rMvwVtlqjTE-existing-03",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.8486362952174422
+          },
+          {
+            "id": "HFnSsLIB7a4-targeted-03",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 1.0951874144823053
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-06",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 1.1351542428096717
+          }
+        ],
+        "measured_degrees": 12.320639342801075,
+        "accepted_intervals": [
+          [
+            6.46835755787261,
+            26.229715700810672
+          ],
+          [
+            29.55629629672847,
+            63.69039984642394
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 12.320639342801075,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            6.46835755787261,
+            26.229715700810672
+          ],
+          [
+            29.55629629672847,
+            63.69039984642394
+          ]
+        ],
+        "neighbours": [
+          "rMvwVtlqjTE-existing-03",
+          "HFnSsLIB7a4-targeted-03",
+          "_cejdPlc4qw-targeted-06"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "nMLe0iv77Mw-bottom-31.500",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-00",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "standing",
+              "distance": 1.604606934989196
+            },
+            {
+              "id": "l83R5PblSMA-3.6",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "standing",
+              "distance": 1.7384642444827236
+            },
+            {
+              "id": "WTaypN04omQ-targeted-03",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 1.7475034202442936
+            }
+          ],
+          "reason": "outside_calibrated_class_distance"
+        },
+        "posture": null
+      },
+      "known_bottom": {
+        "outcome": null,
+        "message": null,
+        "reason": "Finite admitted forward torso inclination required"
+      },
+      "independent_oracle": {
+        "admitted": false,
+        "reason": "measured_bottom_angle_outside_declared_profile"
+      }
+    },
+    {
+      "id": "nMLe0iv77Mw-bottom-37.500",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-02",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.11863634400777193
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.41083241253055736
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-03",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.41140419361444075
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": null,
+          "message": null,
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-02",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.11863634400777193
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.41083241253055736
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-03",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.41140419361444075
+            }
+          ],
+          "measured_degrees": 27.465320378125117,
+          "accepted_intervals": [
+            [
+              6.21271998826102,
+              26.10359825562569
+            ],
+            [
+              29.47784598440051,
+              63.768850158751896
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "reason": "outside_supported_instruction_direction"
+        }
+      },
+      "known_bottom": {
+        "outcome": null,
+        "message": null,
+        "neighbours": [
+          {
+            "id": "rMvwVtlqjTE-existing-02",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.11863634400777193
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-06",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.41083241253055736
+          },
+          {
+            "id": "HFnSsLIB7a4-targeted-03",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.41140419361444075
+          }
+        ],
+        "measured_degrees": 27.465320378125117,
+        "accepted_intervals": [
+          [
+            6.21271998826102,
+            26.10359825562569
+          ],
+          [
+            29.47784598440051,
+            63.768850158751896
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "reason": "outside_supported_instruction_direction"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            6.21271998826102,
+            26.10359825562569
+          ],
+          [
+            29.47784598440051,
+            63.768850158751896
+          ]
+        ],
+        "neighbours": [
+          "rMvwVtlqjTE-existing-02",
+          "_cejdPlc4qw-targeted-06",
+          "HFnSsLIB7a4-targeted-03"
+        ],
+        "outcome": null,
+        "direction": null,
+        "deviation_degrees": 1.361722122499426
+      }
+    },
+    {
+      "id": "nMLe0iv77Mw-bottom-39.500",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "l83R5PblSMA-4.8",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "bottom",
+              "distance": 0.3041658144662579
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.3421499078533816
+            },
+            {
+              "id": "WTaypN04omQ-targeted-02",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.36099614953381365
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "l83R5PblSMA-4.8",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "bottom",
+              "distance": 0.3041658144662579
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.3421499078533816
+            },
+            {
+              "id": "WTaypN04omQ-targeted-02",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.36099614953381365
+            }
+          ],
+          "measured_degrees": 34.999784525108026,
+          "accepted_intervals": [
+            [
+              18.87953660660594,
+              62.662030059057265
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 34.999784525108026,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "l83R5PblSMA-4.8",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.3041658144662579
+          },
+          {
+            "id": "HFnSsLIB7a4-targeted-02",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.3421499078533816
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.36099614953381365
+          }
+        ],
+        "measured_degrees": 34.999784525108026,
+        "accepted_intervals": [
+          [
+            18.87953660660594,
+            62.662030059057265
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 34.999784525108026,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            18.87953660660594,
+            62.662030059057265
+          ]
+        ],
+        "neighbours": [
+          "l83R5PblSMA-4.8",
+          "HFnSsLIB7a4-targeted-02",
+          "WTaypN04omQ-targeted-02"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "nMLe0iv77Mw-standing-28.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-00",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "standing",
+              "distance": 0.4988128915862671
+            },
+            {
+              "id": "WTaypN04omQ-targeted-03",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 0.5213023183514599
+            },
+            {
+              "id": "t_QsjDtqHN4-68.2",
+              "source_id": "t_QsjDtqHN4",
+              "family": "UC3_26FatDlv_e6CyFYn9QHg",
+              "position": "standing",
+              "distance": 0.7046301672684179
+            }
+          ],
+          "reason": "outside_calibrated_class_distance"
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "nMLe0iv77Mw-standing-34.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "standing",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "l83R5PblSMA-6.4",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "standing",
+              "distance": 0.20334020901610014
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-07",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "standing",
+              "distance": 0.21584263922939953
+            },
+            {
+              "id": "TzeD7vRnThs-targeted-07",
+              "source_id": "TzeD7vRnThs",
+              "family": "UCIwQwvTTa4vMmRB3Aa26B1Q",
+              "position": "standing",
+              "distance": 0.2240020261483172
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 0.3200061024753963
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "nMLe0iv77Mw-neutral-24.500",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-02",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.2922699202206058
+            },
+            {
+              "id": "MdUaeVJGyR0-targeted-02",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.4123780324385468
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.4505543674992283
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-02",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.2922699202206058
+            },
+            {
+              "id": "MdUaeVJGyR0-targeted-02",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.4123780324385468
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.4505543674992283
+            }
+          ],
+          "measured_degrees": 21.9409067776846,
+          "accepted_intervals": [
+            [
+              6.311888945253715,
+              26.004429298633
+            ],
+            [
+              27.245380405761445,
+              63.6696812017592
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 21.9409067776846,
+          "reason": "matches_compatible_reference_region"
+        }
+      }
+    },
+    {
+      "id": "nMLe0iv77Mw-neutral-33.500",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "standing",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-00",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "standing",
+              "distance": 0.15876218842559933
+            },
+            {
+              "id": "WTaypN04omQ-targeted-03",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 0.21933531460799113
+            },
+            {
+              "id": "t_QsjDtqHN4-68.2",
+              "source_id": "t_QsjDtqHN4",
+              "family": "UC3_26FatDlv_e6CyFYn9QHg",
+              "position": "standing",
+              "distance": 0.29611506395981413
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 0.3200061024753963
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "r0kHBKP02y0-bottom-30.750",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-07",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.150102255715328
+            },
+            {
+              "id": "t_QsjDtqHN4-65.2",
+              "source_id": "t_QsjDtqHN4",
+              "family": "UC3_26FatDlv_e6CyFYn9QHg",
+              "position": "neutral",
+              "distance": 0.1722266471825995
+            },
+            {
+              "id": "WTaypN04omQ-targeted-02",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.204083056829441
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.150102255715328
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.204083056829441
+          },
+          {
+            "id": "t_QsjDtqHN4-70.8",
+            "source_id": "t_QsjDtqHN4",
+            "family": "UC3_26FatDlv_e6CyFYn9QHg",
+            "position": "bottom",
+            "distance": 0.24622737580153634
+          }
+        ],
+        "measured_degrees": 39.76202541380607,
+        "accepted_intervals": [
+          [
+            18.454488045412532,
+            52.09799157944197
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 39.76202541380607,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            18.454488045412532,
+            52.09799157944197
+          ]
+        ],
+        "neighbours": [
+          "MdUaeVJGyR0-targeted-07",
+          "WTaypN04omQ-targeted-02",
+          "t_QsjDtqHN4-70.8"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "r0kHBKP02y0-bottom-31.250",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-03",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.46851966668333334
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.6522925175537766
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-03",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.7371812850587334
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-03",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.46851966668333334
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.6522925175537766
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-03",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.7371812850587334
+            }
+          ],
+          "measured_degrees": 32.52332716438638,
+          "accepted_intervals": [
+            [
+              5.666745110767339,
+              27.031328147915943
+            ],
+            [
+              28.7546838496232,
+              64.49201229352921
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 32.52332716438638,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "rMvwVtlqjTE-existing-03",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.46851966668333334
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-06",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.6522925175537766
+          },
+          {
+            "id": "HFnSsLIB7a4-targeted-03",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.7371812850587334
+          }
+        ],
+        "measured_degrees": 32.52332716438638,
+        "accepted_intervals": [
+          [
+            5.666745110767339,
+            27.031328147915943
+          ],
+          [
+            28.7546838496232,
+            64.49201229352921
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 32.52332716438638,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            5.666745110767339,
+            27.031328147915943
+          ],
+          [
+            28.7546838496232,
+            64.49201229352921
+          ]
+        ],
+        "neighbours": [
+          "rMvwVtlqjTE-existing-03",
+          "_cejdPlc4qw-targeted-06",
+          "HFnSsLIB7a4-targeted-03"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "r0kHBKP02y0-bottom-32.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-03",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.3889603282886811
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.5603470760040874
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-03",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.6536110754426444
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-03",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.3889603282886811
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.5603470760040874
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-03",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.6536110754426444
+            }
+          ],
+          "measured_degrees": 34.32556023133577,
+          "accepted_intervals": [
+            [
+              5.410540189449934,
+              27.287533069233348
+            ],
+            [
+              28.498478928305794,
+              64.74821721484662
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 34.32556023133577,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "rMvwVtlqjTE-existing-03",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.3889603282886811
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-06",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.5603470760040874
+          },
+          {
+            "id": "HFnSsLIB7a4-targeted-03",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.6536110754426444
+          }
+        ],
+        "measured_degrees": 34.32556023133577,
+        "accepted_intervals": [
+          [
+            5.410540189449934,
+            27.287533069233348
+          ],
+          [
+            28.498478928305794,
+            64.74821721484662
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 34.32556023133577,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            5.410540189449934,
+            27.287533069233348
+          ],
+          [
+            28.498478928305794,
+            64.74821721484662
+          ]
+        ],
+        "neighbours": [
+          "rMvwVtlqjTE-existing-03",
+          "_cejdPlc4qw-targeted-06",
+          "HFnSsLIB7a4-targeted-03"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "r0kHBKP02y0-bottom-34.750",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-02",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.15033264995885406
+            },
+            {
+              "id": "WTaypN04omQ-targeted-02",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.17199856347364106
+            },
+            {
+              "id": "t_QsjDtqHN4-65.2",
+              "source_id": "t_QsjDtqHN4",
+              "family": "UC3_26FatDlv_e6CyFYn9QHg",
+              "position": "neutral",
+              "distance": 0.19931633784555544
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-02",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.15033264995885406
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.17199856347364106
+          },
+          {
+            "id": "t_QsjDtqHN4-70.8",
+            "source_id": "t_QsjDtqHN4",
+            "family": "UC3_26FatDlv_e6CyFYn9QHg",
+            "position": "bottom",
+            "distance": 0.25546901151226475
+          }
+        ],
+        "measured_degrees": 38.98689141518676,
+        "accepted_intervals": [
+          [
+            18.27097000783523,
+            50.66063445015687
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 38.98689141518676,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            18.27097000783523,
+            50.66063445015687
+          ]
+        ],
+        "neighbours": [
+          "MdUaeVJGyR0-targeted-02",
+          "WTaypN04omQ-targeted-02",
+          "t_QsjDtqHN4-70.8"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "r0kHBKP02y0-bottom-35.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-03",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.3929044152888543
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.5486921293172964
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-03",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.6571240885961245
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-03",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.3929044152888543
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.5486921293172964
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-03",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.6571240885961245
+            }
+          ],
+          "measured_degrees": 32.61703992889579,
+          "accepted_intervals": [
+            [
+              5.680442465790167,
+              27.017630792893115
+            ],
+            [
+              28.768381204646026,
+              64.47831493850639
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 32.61703992889579,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "rMvwVtlqjTE-existing-03",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.3929044152888543
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-06",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.5486921293172964
+          },
+          {
+            "id": "HFnSsLIB7a4-targeted-03",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.6571240885961245
+          }
+        ],
+        "measured_degrees": 32.61703992889579,
+        "accepted_intervals": [
+          [
+            5.680442465790167,
+            27.017630792893115
+          ],
+          [
+            28.768381204646026,
+            64.47831493850639
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 32.61703992889579,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            5.680442465790167,
+            27.017630792893115
+          ],
+          [
+            28.768381204646026,
+            64.47831493850639
+          ]
+        ],
+        "neighbours": [
+          "rMvwVtlqjTE-existing-03",
+          "_cejdPlc4qw-targeted-06",
+          "HFnSsLIB7a4-targeted-03"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "r0kHBKP02y0-bottom-35.750",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-02",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.22331408434896033
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.3202435589598046
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-03",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.4953312306022934
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "rMvwVtlqjTE-existing-02",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.22331408434896033
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.3202435589598046
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-03",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.4953312306022934
+            }
+          ],
+          "measured_degrees": 38.19488582150609,
+          "accepted_intervals": [
+            [
+              5.2414559155265525,
+              27.07486232836016
+            ],
+            [
+              28.506581911666046,
+              64.74011423148636
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 38.19488582150609,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "rMvwVtlqjTE-existing-02",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.22331408434896033
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-06",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.3202435589598046
+          },
+          {
+            "id": "HFnSsLIB7a4-targeted-03",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.4953312306022934
+          }
+        ],
+        "measured_degrees": 38.19488582150609,
+        "accepted_intervals": [
+          [
+            5.2414559155265525,
+            27.07486232836016
+          ],
+          [
+            28.506581911666046,
+            64.74011423148636
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 38.19488582150609,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            5.2414559155265525,
+            27.07486232836016
+          ],
+          [
+            28.506581911666046,
+            64.74011423148636
+          ]
+        ],
+        "neighbours": [
+          "rMvwVtlqjTE-existing-02",
+          "_cejdPlc4qw-targeted-06",
+          "HFnSsLIB7a4-targeted-03"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "r0kHBKP02y0-standing-28.250",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "standing",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "l83R5PblSMA-6.4",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "standing",
+              "distance": 0.14787293640924717
+            },
+            {
+              "id": "TzeD7vRnThs-targeted-07",
+              "source_id": "TzeD7vRnThs",
+              "family": "UCIwQwvTTa4vMmRB3Aa26B1Q",
+              "position": "standing",
+              "distance": 0.1553881667884139
+            },
+            {
+              "id": "MdUaeVJGyR0-targeted-03",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "standing",
+              "distance": 0.2288674532663208
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 0.3200061024753963
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "r0kHBKP02y0-standing-29.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "standing",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-03",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "standing",
+              "distance": 0.13033162103508256
+            },
+            {
+              "id": "TzeD7vRnThs-targeted-07",
+              "source_id": "TzeD7vRnThs",
+              "family": "UCIwQwvTTa4vMmRB3Aa26B1Q",
+              "position": "standing",
+              "distance": 0.1984005136622511
+            },
+            {
+              "id": "l83R5PblSMA-3.6",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "standing",
+              "distance": 0.212798428876049
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 0.3200061024753963
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "r0kHBKP02y0-standing-33.500",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "standing",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "l83R5PblSMA-6.4",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "standing",
+              "distance": 0.025292059446688248
+            },
+            {
+              "id": "TzeD7vRnThs-targeted-07",
+              "source_id": "TzeD7vRnThs",
+              "family": "UCIwQwvTTa4vMmRB3Aa26B1Q",
+              "position": "standing",
+              "distance": 0.03467518441519413
+            },
+            {
+              "id": "MdUaeVJGyR0-targeted-03",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "standing",
+              "distance": 0.12797691023723828
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 0.3200061024753963
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "r0kHBKP02y0-standing-39.500",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "_cejdPlc4qw-targeted-07",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "standing",
+              "distance": 0.15299143149378153
+            },
+            {
+              "id": "l83R5PblSMA-3.8",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "neutral",
+              "distance": 0.25880028533130806
+            },
+            {
+              "id": "WTaypN04omQ-targeted-07",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 0.3622624343683779
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "r0kHBKP02y0-neutral-30.500",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-07",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.23446849992060614
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.3085828717424225
+            },
+            {
+              "id": "t_QsjDtqHN4-65.2",
+              "source_id": "t_QsjDtqHN4",
+              "family": "UC3_26FatDlv_e6CyFYn9QHg",
+              "position": "neutral",
+              "distance": 0.38565633889071205
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "r0kHBKP02y0-neutral-36.500",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-05",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "neutral",
+              "distance": 0.14525193588194538
+            },
+            {
+              "id": "WTaypN04omQ-targeted-00",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 0.15654292981246068
+            },
+            {
+              "id": "TzeD7vRnThs-targeted-01",
+              "source_id": "TzeD7vRnThs",
+              "family": "UCIwQwvTTa4vMmRB3Aa26B1Q",
+              "position": "standing",
+              "distance": 0.2459835417862524
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "0KtrNQre5rQ-bottom-156.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.048325901683721986
+            },
+            {
+              "id": "WTaypN04omQ-targeted-04",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.18472981400615304
+            },
+            {
+              "id": "rMvwVtlqjTE-existing-04",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.2855703555189966
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.048325901683721986
+            },
+            {
+              "id": "WTaypN04omQ-targeted-04",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.18472981400615304
+            },
+            {
+              "id": "rMvwVtlqjTE-existing-04",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.2855703555189966
+            }
+          ],
+          "measured_degrees": 36.543990503005816,
+          "accepted_intervals": [
+            [
+              5.348696629437336,
+              25.33676825050209
+            ],
+            [
+              30.30003389020426,
+              62.64941468210383
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 36.543990503005816,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "HFnSsLIB7a4-targeted-02",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.048325901683721986
+          },
+          {
+            "id": "WTaypN04omQ-targeted-04",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.18472981400615304
+          },
+          {
+            "id": "rMvwVtlqjTE-existing-04",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.2855703555189966
+          }
+        ],
+        "measured_degrees": 36.543990503005816,
+        "accepted_intervals": [
+          [
+            5.348696629437336,
+            25.33676825050209
+          ],
+          [
+            30.30003389020426,
+            62.64941468210383
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 36.543990503005816,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            5.348696629437336,
+            25.33676825050209
+          ],
+          [
+            30.30003389020426,
+            62.64941468210383
+          ]
+        ],
+        "neighbours": [
+          "HFnSsLIB7a4-targeted-02",
+          "WTaypN04omQ-targeted-04",
+          "rMvwVtlqjTE-existing-04"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "0KtrNQre5rQ-bottom-164.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "WTaypN04omQ-targeted-04",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.08636187487019051
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.16728817599847012
+            },
+            {
+              "id": "l83R5PblSMA-5.2",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "bottom",
+              "distance": 0.3694543072418661
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "WTaypN04omQ-targeted-04",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.08636187487019051
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.16728817599847012
+            },
+            {
+              "id": "l83R5PblSMA-5.2",
+              "source_id": "l83R5PblSMA",
+              "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+              "position": "bottom",
+              "distance": 0.3694543072418661
+            }
+          ],
+          "measured_degrees": 35.29387675139629,
+          "accepted_intervals": [
+            [
+              30.25928163506152,
+              62.69016693724657
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 35.29387675139629,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "WTaypN04omQ-targeted-04",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.08636187487019051
+          },
+          {
+            "id": "HFnSsLIB7a4-targeted-02",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.16728817599847012
+          },
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.3694543072418661
+          }
+        ],
+        "measured_degrees": 35.29387675139629,
+        "accepted_intervals": [
+          [
+            30.25928163506152,
+            62.69016693724657
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 35.29387675139629,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            30.25928163506152,
+            62.69016693724657
+          ]
+        ],
+        "neighbours": [
+          "WTaypN04omQ-targeted-04",
+          "HFnSsLIB7a4-targeted-02",
+          "l83R5PblSMA-5.2"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "0KtrNQre5rQ-bottom-172.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.10335118718003229
+            },
+            {
+              "id": "rMvwVtlqjTE-existing-02",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.29759343407773814
+            },
+            {
+              "id": "MdUaeVJGyR0-targeted-07",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.31473848337688304
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.10335118718003229
+            },
+            {
+              "id": "rMvwVtlqjTE-existing-02",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.29759343407773814
+            },
+            {
+              "id": "MdUaeVJGyR0-targeted-07",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.31473848337688304
+            }
+          ],
+          "measured_degrees": 45.52408978337777,
+          "accepted_intervals": [
+            [
+              6.164758957760229,
+              26.151559286126485
+            ],
+            [
+              28.787241765415615,
+              63.81681118925268
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 45.52408978337777,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "_cejdPlc4qw-targeted-06",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.10335118718003229
+          },
+          {
+            "id": "rMvwVtlqjTE-existing-02",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.29759343407773814
+          },
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.31473848337688304
+          }
+        ],
+        "measured_degrees": 45.52408978337777,
+        "accepted_intervals": [
+          [
+            6.164758957760229,
+            26.151559286126485
+          ],
+          [
+            28.787241765415615,
+            63.81681118925268
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 45.52408978337777,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            6.164758957760229,
+            26.151559286126485
+          ],
+          [
+            28.787241765415615,
+            63.81681118925268
+          ]
+        ],
+        "neighbours": [
+          "_cejdPlc4qw-targeted-06",
+          "rMvwVtlqjTE-existing-02",
+          "MdUaeVJGyR0-targeted-07"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "0KtrNQre5rQ-bottom-180.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.15464193551658212
+            },
+            {
+              "id": "WTaypN04omQ-targeted-04",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.2267002881215987
+            },
+            {
+              "id": "rMvwVtlqjTE-existing-04",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.24836646167441206
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.15464193551658212
+            },
+            {
+              "id": "WTaypN04omQ-targeted-04",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.2267002881215987
+            },
+            {
+              "id": "rMvwVtlqjTE-existing-04",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.24836646167441206
+            }
+          ],
+          "measured_degrees": 35.36352608240052,
+          "accepted_intervals": [
+            [
+              5.383891460789963,
+              25.301573419149463
+            ],
+            [
+              30.335228721556888,
+              62.614219850751205
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 35.36352608240052,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "HFnSsLIB7a4-targeted-02",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.15464193551658212
+          },
+          {
+            "id": "WTaypN04omQ-targeted-04",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.2267002881215987
+          },
+          {
+            "id": "rMvwVtlqjTE-existing-04",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.24836646167441206
+          }
+        ],
+        "measured_degrees": 35.36352608240052,
+        "accepted_intervals": [
+          [
+            5.383891460789963,
+            25.301573419149463
+          ],
+          [
+            30.335228721556888,
+            62.614219850751205
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 35.36352608240052,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            5.383891460789963,
+            25.301573419149463
+          ],
+          [
+            30.335228721556888,
+            62.614219850751205
+          ]
+        ],
+        "neighbours": [
+          "HFnSsLIB7a4-targeted-02",
+          "WTaypN04omQ-targeted-04",
+          "rMvwVtlqjTE-existing-04"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "0KtrNQre5rQ-bottom-190.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-07",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.11708229376485363
+            },
+            {
+              "id": "WTaypN04omQ-targeted-02",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.18990502761228886
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.2928301983494885
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-07",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "bottom",
+              "distance": 0.11708229376485363
+            },
+            {
+              "id": "WTaypN04omQ-targeted-02",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.18990502761228886
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.2928301983494885
+            }
+          ],
+          "measured_degrees": 25.0218957193875,
+          "accepted_intervals": [
+            [
+              19.142345204213015,
+              62.399221461450196
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 25.0218957193875,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.11708229376485363
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.18990502761228886
+          },
+          {
+            "id": "HFnSsLIB7a4-targeted-02",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.2928301983494885
+          }
+        ],
+        "measured_degrees": 25.0218957193875,
+        "accepted_intervals": [
+          [
+            19.142345204213015,
+            62.399221461450196
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 25.0218957193875,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            19.142345204213015,
+            62.399221461450196
+          ]
+        ],
+        "neighbours": [
+          "MdUaeVJGyR0-targeted-07",
+          "WTaypN04omQ-targeted-02",
+          "HFnSsLIB7a4-targeted-02"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "0KtrNQre5rQ-bottom-194.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.1422096489787133
+            },
+            {
+              "id": "rMvwVtlqjTE-existing-04",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.17192854186329815
+            },
+            {
+              "id": "WTaypN04omQ-targeted-04",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.2825272890492687
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.1422096489787133
+            },
+            {
+              "id": "rMvwVtlqjTE-existing-04",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.17192854186329815
+            },
+            {
+              "id": "WTaypN04omQ-targeted-04",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.2825272890492687
+            }
+          ],
+          "measured_degrees": 35.1166934229135,
+          "accepted_intervals": [
+            [
+              5.254066091045006,
+              25.43139878889442
+            ],
+            [
+              30.20540335181193,
+              62.74404522049616
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 35.1166934229135,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "HFnSsLIB7a4-targeted-02",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.1422096489787133
+          },
+          {
+            "id": "rMvwVtlqjTE-existing-04",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.17192854186329815
+          },
+          {
+            "id": "WTaypN04omQ-targeted-04",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.2825272890492687
+          }
+        ],
+        "measured_degrees": 35.1166934229135,
+        "accepted_intervals": [
+          [
+            5.254066091045006,
+            25.43139878889442
+          ],
+          [
+            30.20540335181193,
+            62.74404522049616
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 35.1166934229135,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            5.254066091045006,
+            25.43139878889442
+          ],
+          [
+            30.20540335181193,
+            62.74404522049616
+          ]
+        ],
+        "neighbours": [
+          "HFnSsLIB7a4-targeted-02",
+          "rMvwVtlqjTE-existing-04",
+          "WTaypN04omQ-targeted-04"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "0KtrNQre5rQ-standing-152.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-00",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "standing",
+              "distance": 0.17489414318019944
+            },
+            {
+              "id": "WTaypN04omQ-targeted-03",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 0.30944847572895123
+            },
+            {
+              "id": "t_QsjDtqHN4-68.2",
+              "source_id": "t_QsjDtqHN4",
+              "family": "UC3_26FatDlv_e6CyFYn9QHg",
+              "position": "standing",
+              "distance": 0.4034043359148065
+            }
+          ],
+          "reason": "outside_calibrated_class_distance"
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "0KtrNQre5rQ-standing-186.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "standing",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "MdUaeVJGyR0-targeted-00",
+              "source_id": "MdUaeVJGyR0",
+              "family": "UCPDohXN6jIefij0p3hA_4vw",
+              "position": "standing",
+              "distance": 0.17056873195049016
+            },
+            {
+              "id": "t_QsjDtqHN4-68.2",
+              "source_id": "t_QsjDtqHN4",
+              "family": "UC3_26FatDlv_e6CyFYn9QHg",
+              "position": "standing",
+              "distance": 0.18695518366236918
+            },
+            {
+              "id": "WTaypN04omQ-targeted-03",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 0.20308036053422554
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 0.3200061024753963
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "0KtrNQre5rQ-neutral-158.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "WTaypN04omQ-targeted-03",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 0.8745004553428639
+            },
+            {
+              "id": "rMvwVtlqjTE-existing-03",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.9231783398264509
+            },
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 1.032528872733857
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "0KtrNQre5rQ-neutral-202.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": null,
+          "admitted": false,
+          "neighbours": [
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.41741546810384067
+            },
+            {
+              "id": "rMvwVtlqjTE-existing-02",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.5279296585757444
+            },
+            {
+              "id": "WTaypN04omQ-targeted-03",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "standing",
+              "distance": 0.6921471065319387
+            }
+          ],
+          "reason": "family_votes_disagree"
+        },
+        "posture": null
+      }
+    },
+    {
+      "id": "0KtrNQre5rQ-direction-206.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.27851651470866845
+            },
+            {
+              "id": "WTaypN04omQ-targeted-04",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.3277603320626268
+            },
+            {
+              "id": "rMvwVtlqjTE-existing-04",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.3393169947736367
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "neighbours": [
+            {
+              "id": "HFnSsLIB7a4-targeted-02",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.27851651470866845
+            },
+            {
+              "id": "WTaypN04omQ-targeted-04",
+              "source_id": "WTaypN04omQ",
+              "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+              "position": "bottom",
+              "distance": 0.3277603320626268
+            },
+            {
+              "id": "rMvwVtlqjTE-existing-04",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.3393169947736367
+            }
+          ],
+          "measured_degrees": 61.05061688405922,
+          "accepted_intervals": [
+            [
+              5.419493448902893,
+              25.265971431036533
+            ],
+            [
+              30.370830709669818,
+              62.578617862638275
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 61.05061688405922,
+          "reason": "matches_compatible_reference_region"
+        }
+      },
+      "known_bottom": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "HFnSsLIB7a4-targeted-02",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.27851651470866845
+          },
+          {
+            "id": "WTaypN04omQ-targeted-04",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.3277603320626268
+          },
+          {
+            "id": "rMvwVtlqjTE-existing-04",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.3393169947736367
+          }
+        ],
+        "measured_degrees": 61.05061688405922,
+        "accepted_intervals": [
+          [
+            5.419493448902893,
+            25.265971431036533
+          ],
+          [
+            30.370830709669818,
+            62.578617862638275
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 61.05061688405922,
+        "reason": "matches_compatible_reference_region"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            5.419493448902893,
+            25.265971431036533
+          ],
+          [
+            30.370830709669818,
+            62.578617862638275
+          ]
+        ],
+        "neighbours": [
+          "HFnSsLIB7a4-targeted-02",
+          "WTaypN04omQ-targeted-04",
+          "rMvwVtlqjTE-existing-04"
+        ],
+        "outcome": "affirmation",
+        "direction": null,
+        "deviation_degrees": 0
+      }
+    },
+    {
+      "id": "0KtrNQre5rQ-direction-208.000",
+      "usable": true,
+      "actual_pipeline": {
+        "position": {
+          "position": "bottom",
+          "admitted": true,
+          "neighbours": [
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.2826969171279102
+            },
+            {
+              "id": "rMvwVtlqjTE-existing-02",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.3056089815360602
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-03",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.33571816328080123
+            }
+          ],
+          "reason": "three_family_agreement",
+          "distance_limit": 1.320062430269403
+        },
+        "posture": {
+          "outcome": "adjustment",
+          "message": "Lift your chest a little.",
+          "neighbours": [
+            {
+              "id": "_cejdPlc4qw-targeted-06",
+              "source_id": "_cejdPlc4qw",
+              "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+              "position": "bottom",
+              "distance": 0.2826969171279102
+            },
+            {
+              "id": "rMvwVtlqjTE-existing-02",
+              "source_id": "rMvwVtlqjTE",
+              "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+              "position": "bottom",
+              "distance": 0.3056089815360602
+            },
+            {
+              "id": "HFnSsLIB7a4-targeted-03",
+              "source_id": "HFnSsLIB7a4",
+              "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+              "position": "bottom",
+              "distance": 0.33571816328080123
+            }
+          ],
+          "measured_degrees": 66.13925902278184,
+          "accepted_intervals": [
+            [
+              6.277132996816372,
+              26.039185247070343
+            ],
+            [
+              29.542258992955865,
+              63.70443715019654
+            ]
+          ],
+          "slack_degrees": 7.037909385160775,
+          "target_degrees": 63.70443715019654,
+          "reason": "guide_toward_compatible_region",
+          "direction": "less_forward_lean"
+        }
+      },
+      "known_bottom": {
+        "outcome": "adjustment",
+        "message": "Lift your chest a little.",
+        "neighbours": [
+          {
+            "id": "_cejdPlc4qw-targeted-06",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.2826969171279102
+          },
+          {
+            "id": "rMvwVtlqjTE-existing-02",
+            "source_id": "rMvwVtlqjTE",
+            "family": "UCtcQ6TPwXAYgZ1Mcl3M1vng",
+            "position": "bottom",
+            "distance": 0.3056089815360602
+          },
+          {
+            "id": "HFnSsLIB7a4-targeted-03",
+            "source_id": "HFnSsLIB7a4",
+            "family": "UC9BNGVGr_lvbn3d23ckuVOA",
+            "position": "bottom",
+            "distance": 0.33571816328080123
+          }
+        ],
+        "measured_degrees": 66.13925902278184,
+        "accepted_intervals": [
+          [
+            6.277132996816372,
+            26.039185247070343
+          ],
+          [
+            29.542258992955865,
+            63.70443715019654
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 63.70443715019654,
+        "reason": "guide_toward_compatible_region",
+        "direction": "less_forward_lean"
+      },
+      "independent_oracle": {
+        "admitted": true,
+        "intervals": [
+          [
+            6.277132996816372,
+            26.039185247070343
+          ],
+          [
+            29.542258992955865,
+            63.70443715019654
+          ]
+        ],
+        "neighbours": [
+          "_cejdPlc4qw-targeted-06",
+          "rMvwVtlqjTE-existing-02",
+          "HFnSsLIB7a4-targeted-03"
+        ],
+        "outcome": "adjustment",
+        "direction": "less_forward",
+        "deviation_degrees": 2.434821872585303
+      }
+    }
+  ],
+  "model_sha256": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+  "features_sha256": "ebac80310f02ec77b38b43dd789b417f91374f2dc0c1d139a9816b969c1e6d7e",
+  "packet_sha256": "0e28323af440d6e7ecdb764c328bc36b6763e486855fdd5122ce2d916ccc947b",
+  "contract_sha256": "5309023d041341bc26ec1db1cdb597e336216e4a60258f266cc9d6b65e57d22f"
+}

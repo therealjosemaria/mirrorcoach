@@ -1,0 +1,15 @@
+# Actual fitted-model video delivery
+
+The model worker implemented `scripts/render_reference_posture.py`; use that renderer rather than duplicating it. This document describes the integration audit, not a rendered result.
+
+1. Pin the fitted model hash and frozen source labels before evaluation. Preserve all old stance/hip evidence and results. Exclude the assessed torso angle from reference compatibility retrieval as specified in the plan.
+2. Build an ordered trace from actual model decisions and current measurements. Include position, context, compatible reference IDs, the full union of fitted angle intervals, nearest target, measured angle, decision/rejection and declared inverse crop/resize transforms. Never paste historical cue times or previous predictions into the new trace.
+3. The older measurement-driven renderer contains a27.02degree target ray and23.55–30.64degree fixed band. Those are historical Healthfx settings. They must not be presented as the new fitted reference region. Show the current intervals and selected source IDs dynamically; expose admission failures and coverage instead of depicting an unmeasured frame as approved.
+4. Feed actual model events into the existing causal queue. Keep the two-sample stability requirement, maximum0.25s sample gap and minimum2s speech pause. Speak one useful message at a time. Queue timing may delay a supported cue within the known squat context; it must not manufacture an outcome or repeat stale measurements as a fresh observation.
+5. Show the complete selected original clip, including unassessed parts clearly identified. Keep known exercise/view/person context explicit. This is an offline replay, not autonomous arbitrary-video or live-device validation.
+6. Use an English American male voice. Keep generated voice files private and mux them into the final WebM. Upload only that final video, never a separate voice sample or audio track.
+7. Verify source/model/audio hashes, full video duration, actual embedded audio, source/overlay alignment, visible reference annotations, readable captions, no speech overlap/truncation, strict full decode and measured speech-window volume. The renderer usesVP9/Vorbis; verify the actual container streams rather than relying on its suffix.
+8. Preserve protected historical inputs, policies, reports and outputs; run the relevant suite and report candidate failures honestly. A failed model/evaluation gate cannot be replaced by an old successful coach replay.
+9. Root publishes the compact final derivative and report in the existing private GitHub repository and verifies the resulting commit. Raw footage, selected images, weights, intermediate exports and standalone audio stay out of Git.
+
+The four frozen direction pairs are not automatically four mandatory corrective events. If every query matches some compatible accepted region, the video must reflect that, and the report must identify missing real-outlier evidence. A synthetic direction test is useful engineering evidence but cannot be relabelled as real corrective-coaching coverage.
