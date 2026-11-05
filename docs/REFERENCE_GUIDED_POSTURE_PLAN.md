@@ -1,7 +1,37 @@
 # Reference guided squat posture model plan
 
-Status: proposed for review, 5 November 2026. This is a planning deliverable,
+Status: realigned proposal, 6 November 2026. This is a planning deliverable,
 not authorization to run inference, fit a model or change the working coach.
+
+## Governing objective after realignment
+
+For this product, posture quality means conformity to context-matched accepted
+professional demonstration patterns. Similarity is the operational assessment
+target itself. We do not add a separate undefined universal-correctness test.
+
+Within any compatible learned accepted region, affirm the measured component.
+Outside it, select the sourced instruction that moves that component toward the
+nearest compatible accepted region, within the profile's supported cue directions.
+Multiple accepted variants remain valid; no exact median pose is required.
+The bell means this learned empirical region, without assuming a Gaussian shape.
+
+Evaluate three things: accepted-pattern recognition, reliable measurement of the
+deviation, and instruction direction toward the selected reference. A correction
+case is a visible reference-relative difference, not a required label of bad form.
+No exhaustive fault catalogue or separate broad form-correctness judgement is a
+prerequisite. Compatible exercise,position,view and reliable measurements are
+technical requirements for a meaningful similarity comparison.
+
+Position recognition and posture matching receive separate scores. Initial
+posture fitting can use already identified bottom snapshots,then assess the
+position recognizer independently. Candidate rejections count as missed
+opportunities among source-admitted inputs,not removals from the denominator.
+A model that affirms everything cannot pass the frozen deviation-direction panel.
+
+The initial torso profile retains its existing chest-lift direction. This
+realignment does not invent opposite instructions,extend the component scope or
+authorize execution. Historical proposal records remain unchanged; updated
+settings are in2026-11-06/reference-guided-posture-realignment-v2.
 
 ## Objective and first deliverable
 
@@ -277,6 +307,13 @@ increment; no silent wall-budget reset. Do not start duplicate jobs.
 
 ## Evaluation and proposed acceptance criteria
 
+All rates use source-admitted opportunities frozen before candidate output.
+Position rejection,missing decisions and silence on an admitted opportunity count
+as misses; report perception coverage separately. A reference-directed adjustment
+is judged by its compatibility and direction,not an additional universal
+correctness judgement. Position and posture scores are separate.
+
+
 Freeze source-only judgements before candidate predictions. Reviewers need not
 name a fault: labels can say accepted for this profile, or guide this measured
 component toward this specific demonstrated target. Jose is the qualified user
@@ -300,10 +337,10 @@ The first pilot's proposed checks are:
   incomplete. These small denominators remain a pilot estimate.
 - **Guidance direction:** every emitted instruction in the frozen review panel
   must point toward the source-supported accepted target. Aim for at least four
-  real visible guidance opportunities across at least two families. If the
+  visible reference-relative guidance opportunities across at least two families. If the
   collection cannot supply them, fitting/positive recognition can finish but
-  corrective usefulness remains unvalidated. Do not convert synthetic cases into
-  real correction accuracy or quietly find new sources after seeing outputs.
+  reference-directed guidance remains unevaluated. Do not convert synthetic cases into
+  reference-directed instruction performance or quietly find new sources after seeing outputs.
 - **Perturbation controls:** translation/scale/facing transformations preserve
   the intended decision; controlled extra inclination produces the expected
   reference-directed instruction. These test mechanisms, not real form accuracy.

@@ -1,5 +1,8 @@
 # Next increment and cycle record
 
+Latest user realignment,6November2026: accepted-pattern conformity IS the static posture coaching objective. Affirm within compatible learned regions; otherwise guide toward nearest compatible accepted region using sourced cue directions. Evaluate pattern matching,deviation measurement and instruction direction; no separate universal-correctness gate or exhaustive bad-form catalogue. Score position and posture separately; candidate rejection/silence counts as a miss on source-admitted opportunities. Read docs/REFERENCE_GUIDED_POSTURE_PLAN.md and2026-11-06/reference-guided-posture-realignment-v2/PROPOSED_SETTINGS.json. Scope,budgets,split and existing coach preserved. Planning only; no execution.
+
+
 ## Proposed next work: reference guided static posture model
 
 The user asked for a thorough plan,not execution. [Full proposed plan](REFERENCE_GUIDED_POSTURE_PLAN.md) defines one bottom-squat torso-inclination task with accepted reference patterns and sourced directional guidance. Reference fitting,not neural fine-tuning,is recommended first. Up to20existing trainingpool recordings proposed;exact frame admission and run freeze remain pending. Model fits,posecalls and neuralupdates0. Preserve combined stance/hip/torso coach,official split and old failures. No automatic training/inference,footdirection,movementmodel or new exercise follows this plan.

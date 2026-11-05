@@ -1,5 +1,8 @@
 # Mirror PT — portable training and pipeline handoff
 
+Latest user realignment,6November2026: accepted-pattern conformity IS the static posture coaching objective. Affirm within compatible learned regions; otherwise guide toward nearest compatible accepted region using sourced cue directions. Evaluate pattern matching,deviation measurement and instruction direction; no separate universal-correctness gate or exhaustive bad-form catalogue. Score position and posture separately; candidate rejection/silence counts as a miss on source-admitted opportunities. Read docs/REFERENCE_GUIDED_POSTURE_PLAN.md and2026-11-06/reference-guided-posture-realignment-v2/PROPOSED_SETTINGS.json. Scope,budgets,split and existing coach preserved. Planning only; no execution.
+
+
 ## Latest proposed work: reference guided static posture model
 
 User chose accepted static posture patterns and target-directed guidance before transition modelling. Read REFERENCE_GUIDED_POSTURE_PLAN.md and2026-11-05/reference-guided-posture-plan-v1/PROPOSED_SETTINGS.json. Recommended first fit is a family-balanced landmark reference model for bottom-squat torso inclination,not a new landmark network or language-model fine-tune. Standing/neutral examples support position admission. Proposal:up to20trainingpool sources,grouped14fit/6calibration target;official9validation and15sealedfinal preserved. New fit/inference/training counts remain0. Registry100IDs matches split100IDs,not frame-label readiness. Existing combined coach and all earlier results stay unchanged. No automatic execution follows planning.

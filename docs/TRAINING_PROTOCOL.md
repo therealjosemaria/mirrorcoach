@@ -1,5 +1,8 @@
 # Training and development protocol
 
+Latest user realignment,6November2026: accepted-pattern conformity IS the static posture coaching objective. Affirm within compatible learned regions; otherwise guide toward nearest compatible accepted region using sourced cue directions. Evaluate pattern matching,deviation measurement and instruction direction; no separate universal-correctness gate or exhaustive bad-form catalogue. Score position and posture separately; candidate rejection/silence counts as a miss on source-admitted opportunities. Read docs/REFERENCE_GUIDED_POSTURE_PLAN.md and2026-11-06/reference-guided-posture-realignment-v2/PROPOSED_SETTINGS.json. Scope,budgets,split and existing coach preserved. Planning only; no execution.
+
+
 ## Reference guided posture coaching contract
 
 Learn multiple accepted,context-matched static patterns. Affirm the supported component when it matches;for a clear supported deviation,choose the sourced instruction that moves it toward a compatible accepted target. Do not require a catalogue of all faults or treat an unusual pose as an injury diagnosis. Preserve allowed variants and do not turn one reference,frequency or a Gaussian assumption into universal correctness. Pose position recognition and reference matching are separate from movement transitions. Internal uncertainty/out-of-profile status is not a third spoken coaching category. Distinguish fitted reference models from neural gradient training;learning rate and epochs are not invented for nearest-neighbour fitting. Preparation/calibration/validation roles and budgets must be frozen per approved increment.
