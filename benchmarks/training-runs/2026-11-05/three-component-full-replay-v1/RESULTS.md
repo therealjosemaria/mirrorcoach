@@ -37,3 +37,7 @@ All original source frames are decoded to EOF and resampled at15fps. Current mea
 575tests plus4subtests passed,2optional skips and the existing configuration warning. All686older protected files,41selected run/input/index hashes and historical failures/successes remain unchanged. Zero new detections, neural training, dependencies or public-source acquisition. One already-compressed4,655,437byte existing source copied from the Pi. Media stays ignored and out of Git.
 
 Keep this as a complete offline presentation milestone. Do not impose another isolated transfer as a mandatory prerequisite to further integrated work. This exposed replay with supplied context does not establish autonomous live reliability. Next useful work should be driven by the actual coaching in this combined replay, without reopening deferred foot direction or adding exercises.
+
+## Audio playback follow-up
+
+User reported no audible voice in the downloaded original export. Its96kHz mono AAC contains speech at49s with measured mean−19.4dB. Cause on the user device remains unconfirmed. Added48kHz stereo AAC export with3dB gain and limiter; all video packets match the original and four voice windows have nonzero normal-level audio. Immediate MP3 sample starts with speech. Original retained; no coaching,threshold or model change. See AUDIO_COMPATIBILITY_FIX.json. User playback is not yet confirmed.

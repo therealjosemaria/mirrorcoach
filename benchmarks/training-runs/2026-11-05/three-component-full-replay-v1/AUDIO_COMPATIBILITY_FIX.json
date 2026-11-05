@@ -1,0 +1,37 @@
+{
+  "status": "compatible_audio_export_verified",
+  "cause": "Original has speech from49s at normal measured level. Cause of user playback silence not established.96kHz mono AAC is a compatibility suspect,not proven cause.",
+  "repair": "48kHz stereo AAC,160kbps,+3dB with limiter; original video packets identical. Immediate MP3 voice sample provided.",
+  "original_preserved": true,
+  "voice": "Reed (English (US))",
+  "video_sha256": "077ba5d26643b3d68b6a327d61fb9555cc4a9175ba428f82031640683030a40d",
+  "output": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/healthfx-full-three-component-american-male-48k.mp4",
+  "sample": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/american-male-immediate-sample.mp3",
+  "duration_seconds": 109.6,
+  "audio_sample_rate": 48000,
+  "audio_channels": 2,
+  "speech_windows": [
+    {
+      "source_seconds": 49,
+      "mean_db": -17.7,
+      "peak_db": -3.5
+    },
+    {
+      "source_seconds": 54.4,
+      "mean_db": -17.9,
+      "peak_db": -3.4
+    },
+    {
+      "source_seconds": 64.6,
+      "mean_db": -15.8,
+      "peak_db": -3.3
+    },
+    {
+      "source_seconds": 69.333469,
+      "mean_db": -16.9,
+      "peak_db": -3.2
+    }
+  ],
+  "user_playback_verified": false,
+  "new_training_or_pose_calls": 0
+}
