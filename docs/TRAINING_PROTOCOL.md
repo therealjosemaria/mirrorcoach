@@ -1,5 +1,10 @@
 # Training and development protocol
 
+## Verify decision automation independently of presentation
+
+For measurement-driven coaching, test that clock translation translates events and that changing old prediction text/outcomes cannot change new decisions. Keep supplied scene/position/context metadata explicit. Never search ahead for a favourable frame or conceal raw nonmatches behind speech deduplication. A single cue per component is a scoped delivery rule,not proof later posture remained correct. Separate perception,decision selection,coaching usefulness and media checks. Final review delivery is one video with audio embedded; no standalone audio uploads.
+
+
 ## Scope coaching claims to the behavior actually measured
 
 Hip-back initiation and continuous hip position at every depth are different tasks. A positive observed start can justify a past-tense start affirmation; it cannot certify later or complete posture. An offset returning toward an already-hinged anchor does not establish absence of earlier movement. Version the task prospectively, preserve old failures, test absence/forward-start controls, and require a new context after person/view/bout change. Do not present cue suppression alone as better perception. Exposed repair replays require a separate transfer before promotion.

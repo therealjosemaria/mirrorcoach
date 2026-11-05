@@ -1,11 +1,16 @@
-# Current: hip continuation stopped at unsupported We Lift You cue
+# Next increment and cycle record
+
+## Latest delivered: measurement-driven three-component decisions
+
+[Cycle result](../benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/RESULTS.md):5causal measurement events,fourspoken cues,full Healthfx109.6s replay,2.58MBWebM,American male embedded audio.588tests+4subtests pass,two skips;zero detections/training. No handpicked cue times or old predictions enter the coach. Context/admission metadata remains supplied;later true posture changes are not continuously handled. Next useful work should target one of those real gaps within the combined coach. Do not impose another isolated hip-transfer gate. Foot remains deferred. No separate audio uploads.
+
 
 ## Latest delivered: combined full-source replay
 
 [Complete replay result](../benchmarks/training-runs/2026-11-05/three-component-full-replay-v1/RESULTS.md): stance,torso inclination and hip-start on the entire109.69s Healthfx source, American male voice,4naturally spaced cues, mathematical lines and unmodified raw bands/rates. Cached assessment only49-72.8s; other parts remain visible/unassessed. Zero detections/training;575tests+4subtests pass. User explicitly chose combined progress over an isolated hip-transfer prerequisite. Assess the actual combined coaching before choosing another narrowly useful improvement; foot remains deferred.
 
 
-## Current: transfer the narrow hip-start repair before promotion
+## Historical proposal: isolated hip-start transfer (superseded)
 
 [Repair result](../benchmarks/training-runs/2026-11-05/hip-start-repair-v1/RESULTS.md): one exposed start opportunity passed with a specific past-tense affirmation, zero new detections/training; old3/4failure unchanged. Next proposed task is the exact start-only policy on one existing eligible cached recording, with old capabilities protected. If it fails, defer hips and proceed with stance/torso as requested. Foot direction remains deferred. No automatic source run or training.
 

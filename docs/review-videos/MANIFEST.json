@@ -1,6 +1,6 @@
 {
   "purpose": "User-authorized compact final review video archive in existing private repository. No raw source, private workouts, model weights or intermediate exports.",
-  "video_encoding": "WebM VP9 CRF38 same dimensions/frame rate; Opus32kbps48kHzmono.",
+  "video_encoding": "Prior5WebMs:VP9/Opus. Current measurement-driven WebM:VP9CRF38/Vorbisq2,48kHzmono,strict clean decode.",
   "source_credits": {
     "Healthfx": {
       "title": "Body Squat, a physiotherapy perspective",
@@ -14,6 +14,21 @@
   "rights": "Existing source rights status retained. Attribution is not a licence grant. Private project review derivatives only; no cleared redistribution rights asserted.",
   "videos": [
     {
+      "file": "healthfx-measurement-driven-three-components.webm",
+      "status": "current",
+      "bytes": 2582778,
+      "sha256": "5e7b63c70b088f55294677d1068b8a41c3fd2c83e7e3378c228e1e811dc0a603",
+      "duration": 109.609,
+      "width": 1120,
+      "height": 640,
+      "video_codec": "vp9",
+      "audio_codec": "vorbis",
+      "sample_rate": 48000,
+      "voice": "Reed (English (US))",
+      "decoded_to_eof": true,
+      "report": "benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/RESULTS.md"
+    },
+    {
       "file": "healthfx-current-three-components-american-male.webm",
       "bytes": 2641041,
       "sha256": "697ea54b5313875d0e38a18e6354ca180564a90efa5ebef612ccc3ebe6554ee6",
@@ -24,7 +39,8 @@
       "source_export_sha256": "077ba5d26643b3d68b6a327d61fb9555cc4a9175ba428f82031640683030a40d",
       "mean_audio_db": -25.1,
       "decoded_to_eof": true,
-      "voice": "Reed (English (US))"
+      "voice": "Reed (English (US))",
+      "status": "historical"
     },
     {
       "file": "healthfx-historical-math-four-components.webm",
@@ -37,7 +53,8 @@
       "source_export_sha256": "e1f730a04af61dd1998f841d091dfa2e81da48af187ab57939ad59de832e2b1e",
       "mean_audio_db": -18.7,
       "decoded_to_eof": true,
-      "voice": "Historical original voice retained"
+      "voice": "Historical original voice retained",
+      "status": "historical"
     },
     {
       "file": "healthfx-historical-four-components.webm",
@@ -50,7 +67,8 @@
       "source_export_sha256": "4b80ab3b516bd83bd7ef7cd7db5e6dbb0b2728d89669f1ebafbefc20521054d7",
       "mean_audio_db": -19.2,
       "decoded_to_eof": true,
-      "voice": "Historical original voice retained"
+      "voice": "Historical original voice retained",
+      "status": "historical"
     },
     {
       "file": "ucla-historical-stance-reference.webm",
@@ -63,7 +81,8 @@
       "source_export_sha256": "b5e6430ae06a8e672f1e5eaae5c2783cbf700f6fd640c2a4eff11d0d361d8a11",
       "mean_audio_db": -20.1,
       "decoded_to_eof": true,
-      "voice": "Historical original voice retained"
+      "voice": "Historical original voice retained",
+      "status": "historical"
     },
     {
       "file": "healthfx-historical-context-one-cue.webm",
@@ -76,8 +95,11 @@
       "source_export_sha256": "ae387fc3f9e81ee09b9c87ee8eedfd65ee3c20b888f5499395351e93687efb7e",
       "mean_audio_db": -24.0,
       "decoded_to_eof": true,
-      "voice": "Historical original voice retained"
+      "voice": "Historical original voice retained",
+      "status": "historical"
     }
   ],
-  "total_video_bytes": 4074942
+  "total_video_bytes": 6657720,
+  "current_video": "healthfx-measurement-driven-three-components.webm",
+  "future_delivery_rule": "Final video with embedded audio only; no separate audio uploads."
 }

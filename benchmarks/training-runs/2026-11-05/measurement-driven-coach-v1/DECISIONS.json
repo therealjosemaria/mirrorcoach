@@ -1,0 +1,1912 @@
+{
+  "scheduled": [
+    {
+      "id": "stance-1",
+      "component": "stance",
+      "outcome": "adjustment",
+      "message": "Move your feet a little farther apart.",
+      "evidence_time": 49.4,
+      "context_id": "reviewed-front-placement",
+      "evidence": {
+        "relative_ratio": 0.5702177509160674,
+        "consecutive_samples": 3
+      },
+      "duration_seconds": 2.558277,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/stance-adjust.aiff",
+      "audio_sha256": "bbaaa77e6ea71d6688cd0561af8e14bebec688ee06b255513fd6d0e3a413d11f",
+      "valid_until": 72.8,
+      "start": 49.4,
+      "end": 51.958276999999995
+    },
+    {
+      "id": "stance-2",
+      "component": "stance",
+      "outcome": "affirmation",
+      "message": "Good. Keep your feet at that width.",
+      "evidence_time": 54.4,
+      "context_id": "reviewed-front-placement",
+      "evidence": {
+        "relative_ratio": 0.974711001635184,
+        "consecutive_samples": 3
+      },
+      "duration_seconds": 2.765488,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/stance-affirm.aiff",
+      "audio_sha256": "1f74568c5e9f96e8ab05ecba176c50f36203d61e8b524b2a8ff997865a5a996d",
+      "valid_until": 72.8,
+      "start": 54.4,
+      "end": 57.165487999999996
+    },
+    {
+      "id": "hips-3",
+      "component": "hips",
+      "outcome": "affirmation",
+      "message": "Good. You moved your hips back.",
+      "evidence_time": 64.6,
+      "context_id": "reviewed-side-squat",
+      "evidence": {
+        "knee_bend_change_degrees": 11.778281283829159,
+        "hip_back_change_pixels": 6.0680694580078125,
+        "bout_id": "S1"
+      },
+      "duration_seconds": 2.733469,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/hip-start-short.aiff",
+      "audio_sha256": "7f1f7319debd1797315c828cc9499b847e8e693f0785d9a5494402837c7c089b",
+      "valid_until": 72.8,
+      "start": 64.6,
+      "end": 67.333469
+    },
+    {
+      "id": "torso-4",
+      "component": "torso",
+      "outcome": "affirmation",
+      "message": "Good. Keep your chest lifted.",
+      "evidence_time": 66.6,
+      "context_id": "reviewed-side-squat",
+      "evidence": {
+        "current_degrees": 30.21900851276745,
+        "target_degrees": 27.024640429944,
+        "minimum_degrees": 23.55277958610673,
+        "maximum_degrees": 30.63816690985974,
+        "criterion_id": "healthfx_low_nearside_v1"
+      },
+      "duration_seconds": 2.669478,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/torso-affirm.aiff",
+      "audio_sha256": "d1408c72b4c3f0f7aec962ece5a8e21aaa5b00ccdee30bf82375439c0d0b5ce4",
+      "valid_until": 72.8,
+      "start": 69.333469,
+      "end": 72.00294699999999
+    }
+  ],
+  "discarded": [
+    {
+      "id": "hips-5",
+      "component": "hips",
+      "outcome": "affirmation",
+      "message": "Good. You moved your hips back.",
+      "evidence_time": 68.8,
+      "context_id": "reviewed-side-squat",
+      "evidence": {
+        "knee_bend_change_degrees": 21.671839707468393,
+        "hip_back_change_pixels": 10.64370346069336,
+        "bout_id": "S2"
+      },
+      "duration_seconds": 2.733469,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/hip-start-short.aiff",
+      "audio_sha256": "7f1f7319debd1797315c828cc9499b847e8e693f0785d9a5494402837c7c089b",
+      "valid_until": 72.8,
+      "reason": "duplicate",
+      "discarded_at": 68.8
+    }
+  ],
+  "raw_events": [
+    {
+      "id": "stance-1",
+      "component": "stance",
+      "outcome": "adjustment",
+      "message": "Move your feet a little farther apart.",
+      "evidence_time": 49.4,
+      "context_id": "reviewed-front-placement",
+      "evidence": {
+        "relative_ratio": 0.5702177509160674,
+        "consecutive_samples": 3
+      },
+      "duration_seconds": 2.558277,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/stance-adjust.aiff",
+      "audio_sha256": "bbaaa77e6ea71d6688cd0561af8e14bebec688ee06b255513fd6d0e3a413d11f",
+      "valid_until": 72.8
+    },
+    {
+      "id": "stance-2",
+      "component": "stance",
+      "outcome": "affirmation",
+      "message": "Good. Keep your feet at that width.",
+      "evidence_time": 54.4,
+      "context_id": "reviewed-front-placement",
+      "evidence": {
+        "relative_ratio": 0.974711001635184,
+        "consecutive_samples": 3
+      },
+      "duration_seconds": 2.765488,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/stance-affirm.aiff",
+      "audio_sha256": "1f74568c5e9f96e8ab05ecba176c50f36203d61e8b524b2a8ff997865a5a996d",
+      "valid_until": 72.8
+    },
+    {
+      "id": "hips-3",
+      "component": "hips",
+      "outcome": "affirmation",
+      "message": "Good. You moved your hips back.",
+      "evidence_time": 64.6,
+      "context_id": "reviewed-side-squat",
+      "evidence": {
+        "knee_bend_change_degrees": 11.778281283829159,
+        "hip_back_change_pixels": 6.0680694580078125,
+        "bout_id": "S1"
+      },
+      "duration_seconds": 2.733469,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/hip-start-short.aiff",
+      "audio_sha256": "7f1f7319debd1797315c828cc9499b847e8e693f0785d9a5494402837c7c089b",
+      "valid_until": 72.8
+    },
+    {
+      "id": "torso-4",
+      "component": "torso",
+      "outcome": "affirmation",
+      "message": "Good. Keep your chest lifted.",
+      "evidence_time": 66.6,
+      "context_id": "reviewed-side-squat",
+      "evidence": {
+        "current_degrees": 30.21900851276745,
+        "target_degrees": 27.024640429944,
+        "minimum_degrees": 23.55277958610673,
+        "maximum_degrees": 30.63816690985974,
+        "criterion_id": "healthfx_low_nearside_v1"
+      },
+      "duration_seconds": 2.669478,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/torso-affirm.aiff",
+      "audio_sha256": "d1408c72b4c3f0f7aec962ece5a8e21aaa5b00ccdee30bf82375439c0d0b5ce4",
+      "valid_until": 72.8
+    },
+    {
+      "id": "hips-5",
+      "component": "hips",
+      "outcome": "affirmation",
+      "message": "Good. You moved your hips back.",
+      "evidence_time": 68.8,
+      "context_id": "reviewed-side-squat",
+      "evidence": {
+        "knee_bend_change_degrees": 21.671839707468393,
+        "hip_back_change_pixels": 10.64370346069336,
+        "bout_id": "S2"
+      },
+      "duration_seconds": 2.733469,
+      "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/hip-start-short.aiff",
+      "audio_sha256": "7f1f7319debd1797315c828cc9499b847e8e693f0785d9a5494402837c7c089b",
+      "valid_until": 72.8
+    }
+  ],
+  "hip_start_observations": [
+    {
+      "rep_id": "S1",
+      "source_seconds": 64.6,
+      "message": "Good. You moved your hips back.",
+      "outcome": "affirmation",
+      "evidence": {
+        "knee_bend_change_degrees": 11.778281283829159,
+        "hip_back_change_pixels": 6.0680694580078125,
+        "bout_id": "S1"
+      }
+    },
+    {
+      "rep_id": "S2",
+      "source_seconds": 68.8,
+      "message": "Good. You moved your hips back.",
+      "outcome": "affirmation",
+      "evidence": {
+        "knee_bend_change_degrees": 21.671839707468393,
+        "hip_back_change_pixels": 10.64370346069336,
+        "bout_id": "S2"
+      }
+    }
+  ],
+  "raw_per_rep": [
+    {
+      "rep_id": "F1",
+      "view": "front",
+      "source_window": [
+        53.4,
+        58.8
+      ],
+      "dense_samples": 28,
+      "components": {
+        "stance": {
+          "applicable": true,
+          "phase_expected_samples": 28,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 28,
+          "eligible_samples": 28,
+          "accepted": 22,
+          "rejected": 6,
+          "unavailable": 0,
+          "match_rate": 0.7857142857142857,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": false,
+          "all_matched": false,
+          "numeric": {
+            "ratio": {
+              "minimum": 1.1947378056046423,
+              "maximum": 1.462378532152678
+            },
+            "relative_ratio": {
+              "minimum": 0.8372995126359642,
+              "maximum": 1.0248682401416565
+            }
+          }
+        },
+        "torso": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        }
+      }
+    },
+    {
+      "rep_id": "F2",
+      "view": "front",
+      "source_window": [
+        59.2,
+        63.0
+      ],
+      "dense_samples": 20,
+      "components": {
+        "stance": {
+          "applicable": true,
+          "phase_expected_samples": 20,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 20,
+          "eligible_samples": 20,
+          "accepted": 18,
+          "rejected": 2,
+          "unavailable": 0,
+          "match_rate": 0.9,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": false,
+          "all_matched": false,
+          "numeric": {
+            "ratio": {
+              "minimum": 1.2186422017533238,
+              "maximum": 1.5089480455189712
+            },
+            "relative_ratio": {
+              "minimum": 0.8540522588462666,
+              "maximum": 1.0575052176126736
+            }
+          }
+        },
+        "torso": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        }
+      }
+    },
+    {
+      "rep_id": "S1",
+      "view": "near_side_image_left",
+      "source_window": [
+        64.2,
+        68.4
+      ],
+      "dense_samples": 21,
+      "components": {
+        "stance": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        },
+        "torso": {
+          "applicable": true,
+          "phase_expected_samples": 4,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 4,
+          "eligible_samples": 4,
+          "accepted": 1,
+          "rejected": 3,
+          "unavailable": 0,
+          "match_rate": 0.25,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": false,
+          "all_matched": false,
+          "numeric": {
+            "angle_degrees": {
+              "minimum": 30.21900851276745,
+              "maximum": 31.745017833524308
+            }
+          }
+        }
+      }
+    },
+    {
+      "rep_id": "S2",
+      "view": "near_side_image_left",
+      "source_window": [
+        68.4,
+        72.0
+      ],
+      "dense_samples": 19,
+      "components": {
+        "stance": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        },
+        "torso": {
+          "applicable": true,
+          "phase_expected_samples": 3,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 3,
+          "eligible_samples": 3,
+          "accepted": 3,
+          "rejected": 0,
+          "unavailable": 0,
+          "match_rate": 1.0,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": true,
+          "all_matched": true,
+          "numeric": {
+            "angle_degrees": {
+              "minimum": 28.361322220429727,
+              "maximum": 29.762514666575356
+            }
+          }
+        }
+      }
+    }
+  ],
+  "bands": {
+    "stance_ratio": 1.4268941849057097,
+    "stance_relative_tolerance": 0.1,
+    "torso": {
+      "id": "healthfx_low_nearside_v1",
+      "exercise": "bodyweight_squat",
+      "view_context": "healthfx_fixed_nearside_image_left",
+      "position_context": "selected_low_squat",
+      "target_degrees": 27.024640429944,
+      "minimum_degrees": 23.55277958610673,
+      "maximum_degrees": 30.63816690985974,
+      "pixel_perturbation_per_midpoint_axis": 1.0,
+      "margin_kind": "Experimental pixel-sensitivity tolerance,not calibrated model error or professional universal posture range.",
+      "basis": "Each midpoint independently perturbed +/-1 delivered inputpixel in x/y;inverse scale restored before all16cornerangles. Selected before policy execution;known current measurement already exposed,not blindvalidation.",
+      "affirmation": "Good. Keep your chest lifted.",
+      "excess_forward_adjustment": "Lift your chest a little.",
+      "less_forward": "Outside this one-direction task;internal stop,no additional coaching outcome."
+    }
+  },
+  "coverage": {
+    "measurements_source_seconds": [
+      49.0,
+      72.8
+    ],
+    "source_video_seconds": 109.691066
+  },
+  "trace": [
+    {
+      "timestamp": 49.0,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.5977766691418702,
+          "relationship": "narrower",
+          "retained_relationship": null
+        }
+      }
+    },
+    {
+      "timestamp": 49.2,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.5803108766694743,
+          "relationship": "narrower",
+          "retained_relationship": null
+        }
+      }
+    },
+    {
+      "timestamp": 49.4,
+      "context_id": "reviewed-front-placement",
+      "events": [
+        {
+          "id": "stance-1",
+          "component": "stance",
+          "outcome": "adjustment",
+          "message": "Move your feet a little farther apart.",
+          "evidence_time": 49.4,
+          "context_id": "reviewed-front-placement",
+          "evidence": {
+            "relative_ratio": 0.5702177509160674,
+            "consecutive_samples": 3
+          },
+          "duration_seconds": 2.558277,
+          "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/stance-adjust.aiff",
+          "audio_sha256": "bbaaa77e6ea71d6688cd0561af8e14bebec688ee06b255513fd6d0e3a413d11f",
+          "valid_until": 72.8
+        }
+      ],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.5702177509160674,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 49.6,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.5586441082490679,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 49.8,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.5531601292937509,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 50.0,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.58451105120279,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 50.2,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.7010366441188962,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 50.4,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.6493029711859439,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 50.6,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.6597330243105839,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 50.8,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.6782226832080515,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 51.0,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.7563970727340468,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 51.2,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.7922521108570427,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 51.4,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.8022367575074256,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 51.6,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.8825391734969641,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 51.8,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.8913557443041044,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 52.0,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.8902745564646686,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 52.2,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.880716632587493,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 52.4,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.8772927085090999,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 52.6,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9000294660579902,
+          "relationship": "matches",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 52.8,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9087654907316648,
+          "relationship": "matches",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 53.0,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.8983216193780842,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 53.2,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.8870516721081593,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 53.4,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.8752718512798522,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 53.6,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.8644235514049868,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 53.8,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.8813792664058351,
+          "relationship": "narrower",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 54.0,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9158680336709721,
+          "relationship": "matches",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 54.2,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9633836032385538,
+          "relationship": "matches",
+          "retained_relationship": "narrower"
+        }
+      }
+    },
+    {
+      "timestamp": 54.4,
+      "context_id": "reviewed-front-placement",
+      "events": [
+        {
+          "id": "stance-2",
+          "component": "stance",
+          "outcome": "affirmation",
+          "message": "Good. Keep your feet at that width.",
+          "evidence_time": 54.4,
+          "context_id": "reviewed-front-placement",
+          "evidence": {
+            "relative_ratio": 0.974711001635184,
+            "consecutive_samples": 3
+          },
+          "duration_seconds": 2.765488,
+          "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/stance-affirm.aiff",
+          "audio_sha256": "1f74568c5e9f96e8ab05ecba176c50f36203d61e8b524b2a8ff997865a5a996d",
+          "valid_until": 72.8
+        }
+      ],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.974711001635184,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 54.6,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9833100072983543,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 54.8,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9876027454824915,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 55.0,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9763920356624336,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 55.2,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 55.4,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0041567126297253,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 55.6,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0039639319285163,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 55.8,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0231985625790536,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 56.0,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0175141418908815,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 56.2,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9954372976799615,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 56.4,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0029160737970058,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 56.6,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.007622177421948,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 56.8,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0013687723196183,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 57.0,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9962697788194229,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 57.2,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0053790616026592,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 57.4,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0138785234892869,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 57.6,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0248682401416565,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 57.8,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0196155044845079,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 58.0,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9663081328490435,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 58.2,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9121516583708876,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 58.4,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.8875038319655314,
+          "relationship": "narrower",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 58.6,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.8372995126359642,
+          "relationship": "narrower",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 58.8,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.8387544343652136,
+          "relationship": "narrower",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 59.0,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.840482155381129,
+          "relationship": "narrower",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 59.2,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.8540522588462666,
+          "relationship": "narrower",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 59.4,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9164353586779591,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 59.6,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9288528017577663,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 59.8,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9670278902389069,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 60.0,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.9907190909912478,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 60.2,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0175740335563142,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 60.4,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0045877197321342,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 60.6,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0093563114112258,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 60.8,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0240099875419442,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 61.0,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0125205328862612,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 61.2,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.014502099616978,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 61.4,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.010262297326637,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 61.6,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.018007408257269,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 61.8,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0077680952996728,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 62.0,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0125271507118938,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 62.2,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0575052176126736,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 62.4,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 1.0452490807912915,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 62.6,
+      "context_id": "reviewed-front-placement",
+      "events": [],
+      "raw": {
+        "stance": {
+          "relative_ratio": 0.94095142689962,
+          "relationship": "matches",
+          "retained_relationship": "matches"
+        }
+      }
+    },
+    {
+      "timestamp": 62.8,
+      "context_id": "transition",
+      "events": [],
+      "raw": {}
+    },
+    {
+      "timestamp": 63.0,
+      "context_id": "transition",
+      "events": [],
+      "raw": {}
+    },
+    {
+      "timestamp": 63.2,
+      "context_id": "transition",
+      "events": [],
+      "raw": {}
+    },
+    {
+      "timestamp": 64.2,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "unavailable_reason": "This motion criterion requires observed knee bending"
+        }
+      }
+    },
+    {
+      "timestamp": 64.4,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "unavailable_reason": "This motion criterion requires observed knee bending"
+        }
+      }
+    },
+    {
+      "timestamp": 64.6,
+      "context_id": "reviewed-side-squat",
+      "events": [
+        {
+          "id": "hips-3",
+          "component": "hips",
+          "outcome": "affirmation",
+          "message": "Good. You moved your hips back.",
+          "evidence_time": 64.6,
+          "context_id": "reviewed-side-squat",
+          "evidence": {
+            "knee_bend_change_degrees": 11.778281283829159,
+            "hip_back_change_pixels": 6.0680694580078125,
+            "bout_id": "S1"
+          },
+          "duration_seconds": 2.733469,
+          "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/hip-start-short.aiff",
+          "audio_sha256": "7f1f7319debd1797315c828cc9499b847e8e693f0785d9a5494402837c7c089b",
+          "valid_until": 72.8
+        }
+      ],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 11.778281283829159,
+            "hip_back_change_pixels": 6.0680694580078125
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 64.8,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 27.08094631061462,
+            "hip_back_change_pixels": 11.89306640625
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 65.0,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 43.37960908716698,
+            "hip_back_change_pixels": 14.640518188476562
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 65.2,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 57.644814086585356,
+            "hip_back_change_pixels": 15.476451873779297
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 65.4,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 63.814721978530116,
+            "hip_back_change_pixels": 15.813640594482422
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 65.6,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 69.25907539840368,
+            "hip_back_change_pixels": 15.982830047607422
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 65.8,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 74.67831727141653,
+            "hip_back_change_pixels": 15.690010070800781
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 66.0,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 78.91804749128481,
+            "hip_back_change_pixels": 16.19912338256836
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 66.2,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 82.23355719879753,
+            "hip_back_change_pixels": 16.580394744873047
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 66.4,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 85.3449332960865,
+            "hip_back_change_pixels": 15.258407592773438
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 66.6,
+      "context_id": "reviewed-side-squat",
+      "events": [
+        {
+          "id": "torso-4",
+          "component": "torso",
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "evidence_time": 66.6,
+          "context_id": "reviewed-side-squat",
+          "evidence": {
+            "current_degrees": 30.21900851276745,
+            "target_degrees": 27.024640429944,
+            "minimum_degrees": 23.55277958610673,
+            "maximum_degrees": 30.63816690985974,
+            "criterion_id": "healthfx_low_nearside_v1"
+          },
+          "duration_seconds": 2.669478,
+          "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/torso-affirm.aiff",
+          "audio_sha256": "d1408c72b4c3f0f7aec962ece5a8e21aaa5b00ccdee30bf82375439c0d0b5ce4",
+          "valid_until": 72.8
+        }
+      ],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 85.04256933476013,
+            "hip_back_change_pixels": 16.44620132446289
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        },
+        "torso": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "relationship": "matches_selected_pattern",
+          "adjustment_direction": null,
+          "evidence": {
+            "current_degrees": 30.21900851276745,
+            "target_degrees": 27.024640429944,
+            "minimum_degrees": 23.55277958610673,
+            "maximum_degrees": 30.63816690985974,
+            "criterion_id": "healthfx_low_nearside_v1"
+          },
+          "scope": "Selected-pattern consistency; not general squat correctness"
+        }
+      }
+    },
+    {
+      "timestamp": 66.8,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 87.10063439475503,
+            "hip_back_change_pixels": 16.41620635986328
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        },
+        "torso": {
+          "outcome": "adjustment",
+          "message": "Lift your chest a little.",
+          "relationship": "more_forward_than_selected_pattern",
+          "adjustment_direction": "less_forward_lean",
+          "evidence": {
+            "current_degrees": 31.161829476332624,
+            "target_degrees": 27.024640429944,
+            "minimum_degrees": 23.55277958610673,
+            "maximum_degrees": 30.63816690985974,
+            "criterion_id": "healthfx_low_nearside_v1"
+          },
+          "scope": "Selected-pattern consistency; not general squat correctness"
+        }
+      }
+    },
+    {
+      "timestamp": 67.0,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "torso": {
+          "outcome": "adjustment",
+          "message": "Lift your chest a little.",
+          "relationship": "more_forward_than_selected_pattern",
+          "adjustment_direction": "less_forward_lean",
+          "evidence": {
+            "current_degrees": 30.771672854492195,
+            "target_degrees": 27.024640429944,
+            "minimum_degrees": 23.55277958610673,
+            "maximum_degrees": 30.63816690985974,
+            "criterion_id": "healthfx_low_nearside_v1"
+          },
+          "scope": "Selected-pattern consistency; not general squat correctness"
+        }
+      }
+    },
+    {
+      "timestamp": 67.2,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "torso": {
+          "outcome": "adjustment",
+          "message": "Lift your chest a little.",
+          "relationship": "more_forward_than_selected_pattern",
+          "adjustment_direction": "less_forward_lean",
+          "evidence": {
+            "current_degrees": 31.745017833524308,
+            "target_degrees": 27.024640429944,
+            "minimum_degrees": 23.55277958610673,
+            "maximum_degrees": 30.63816690985974,
+            "criterion_id": "healthfx_low_nearside_v1"
+          },
+          "scope": "Selected-pattern consistency; not general squat correctness"
+        }
+      }
+    },
+    {
+      "timestamp": 67.4,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {}
+    },
+    {
+      "timestamp": 67.6,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {}
+    },
+    {
+      "timestamp": 67.8,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {}
+    },
+    {
+      "timestamp": 68.0,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {}
+    },
+    {
+      "timestamp": 68.2,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {}
+    },
+    {
+      "timestamp": 68.4,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "unavailable_reason": "This motion criterion requires observed knee bending"
+        }
+      }
+    },
+    {
+      "timestamp": 68.6,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "unavailable_reason": "This motion criterion requires observed knee bending"
+        }
+      }
+    },
+    {
+      "timestamp": 68.8,
+      "context_id": "reviewed-side-squat",
+      "events": [
+        {
+          "id": "hips-5",
+          "component": "hips",
+          "outcome": "affirmation",
+          "message": "Good. You moved your hips back.",
+          "evidence_time": 68.8,
+          "context_id": "reviewed-side-squat",
+          "evidence": {
+            "knee_bend_change_degrees": 21.671839707468393,
+            "hip_back_change_pixels": 10.64370346069336,
+            "bout_id": "S2"
+          },
+          "duration_seconds": 2.733469,
+          "audio_path": "/Users/josemosciaro/meta_pt/benchmarks/private/three-component-full-replay-v1/hip-start-short.aiff",
+          "audio_sha256": "7f1f7319debd1797315c828cc9499b847e8e693f0785d9a5494402837c7c089b",
+          "valid_until": 72.8
+        }
+      ],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 21.671839707468393,
+            "hip_back_change_pixels": 10.64370346069336
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 69.0,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 40.81964183275872,
+            "hip_back_change_pixels": 16.536415100097656
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 69.2,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 53.05961114448323,
+            "hip_back_change_pixels": 19.11302947998047
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 69.4,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 64.3946965068069,
+            "hip_back_change_pixels": 20.957050323486328
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 69.6,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 73.41174011646733,
+            "hip_back_change_pixels": 21.4332275390625
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 69.8,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 79.87150988025378,
+            "hip_back_change_pixels": 21.148075103759766
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 70.0,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 83.90254796149574,
+            "hip_back_change_pixels": 21.466449737548828
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 70.2,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 86.35196102009965,
+            "hip_back_change_pixels": 21.61380386352539
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 70.4,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 87.27101771040032,
+            "hip_back_change_pixels": 21.242809295654297
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        }
+      }
+    },
+    {
+      "timestamp": 70.6,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "hips": {
+          "outcome": "affirmation",
+          "message": "Good. Your hips are moving back as you lower.",
+          "evidence": {
+            "knee_bend_change_degrees": 88.86825633076413,
+            "hip_back_change_pixels": 21.33483123779297
+          },
+          "assessed_practice": "hip-back movement during admitted squat lowering"
+        },
+        "torso": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "relationship": "matches_selected_pattern",
+          "adjustment_direction": null,
+          "evidence": {
+            "current_degrees": 29.762514666575356,
+            "target_degrees": 27.024640429944,
+            "minimum_degrees": 23.55277958610673,
+            "maximum_degrees": 30.63816690985974,
+            "criterion_id": "healthfx_low_nearside_v1"
+          },
+          "scope": "Selected-pattern consistency; not general squat correctness"
+        }
+      }
+    },
+    {
+      "timestamp": 70.8,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "torso": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "relationship": "matches_selected_pattern",
+          "adjustment_direction": null,
+          "evidence": {
+            "current_degrees": 29.15906019608489,
+            "target_degrees": 27.024640429944,
+            "minimum_degrees": 23.55277958610673,
+            "maximum_degrees": 30.63816690985974,
+            "criterion_id": "healthfx_low_nearside_v1"
+          },
+          "scope": "Selected-pattern consistency; not general squat correctness"
+        }
+      }
+    },
+    {
+      "timestamp": 71.0,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {
+        "torso": {
+          "outcome": "affirmation",
+          "message": "Good. Keep your chest lifted.",
+          "relationship": "matches_selected_pattern",
+          "adjustment_direction": null,
+          "evidence": {
+            "current_degrees": 28.361322220429727,
+            "target_degrees": 27.024640429944,
+            "minimum_degrees": 23.55277958610673,
+            "maximum_degrees": 30.63816690985974,
+            "criterion_id": "healthfx_low_nearside_v1"
+          },
+          "scope": "Selected-pattern consistency; not general squat correctness"
+        }
+      }
+    },
+    {
+      "timestamp": 71.2,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {}
+    },
+    {
+      "timestamp": 71.4,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {}
+    },
+    {
+      "timestamp": 71.6,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {}
+    },
+    {
+      "timestamp": 71.8,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {}
+    },
+    {
+      "timestamp": 72.0,
+      "context_id": "reviewed-side-squat",
+      "events": [],
+      "raw": {}
+    }
+  ],
+  "voice": "Reed (English (US))",
+  "new_pose_calls": 0,
+  "training_updates": 0,
+  "comparison": "Events selected causally from first admitted measurements, no manually chosen event timestamps. Context/admission metadata still supplied."
+}

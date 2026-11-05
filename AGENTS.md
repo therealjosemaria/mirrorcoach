@@ -1,5 +1,8 @@
 # Mirror PT: current agent instructions
 
+Latest authorized measurement-driven-coach-v1 PASSED bounded Healthfx replay: reusable OfflineSquatCoach generated5events from112ordered measurements; queue delivered4spaced American-male cues,duplicate hip suppressed. No manually encoded cue times or old prediction outputs enter engine. View/position/placement/rep contexts still supplied; not autonomous arbitrary-video coaching. Raw torso3nonmatches retained; one torso cue does not cover later changes.588tests+4subtests pass,two skips;43inputs/686olderfiles/index unchanged. Zero pose calls/training. Read2026-11-05/measurement-driven-coach-v1/RESULTS.md. Current final WebM in docs/review-videos is2.58MB,VP9/Vorbis,clean decode. USER DELIVERY RULE: upload only final video with audio embedded; no separate audio files. Historical sample remains historical,never repeat. Foot,tempo,counts,spine and live work remain deferred.
+
+
 Latest user authorization: compact final coaching review videos now belong in the existing PRIVATE GitHub repository. docs/review-videos/ contains5distinct WebM VP9/Opus final review derivatives (4.07MB total), source credits, hashes and an immediate American-male voice sample. This narrowly supersedes the earlier blanket video exclusion for final review derivatives only. Raw originals, intermediate/duplicate exports, private workout footage,weights and credentials remain excluded. Future completed review milestones should include one compact final video plus report; preserve historical versions/cues and mark the current three-component result. No public redistribution rights are asserted.
 
 

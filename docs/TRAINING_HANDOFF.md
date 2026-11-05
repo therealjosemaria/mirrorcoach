@@ -1,5 +1,10 @@
 # Mirror PT — portable training and pipeline handoff
 
+## Latest: reusable causal decision selection delivered
+
+Read `../benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/RESULTS.md`. OfflineSquatCoach now generates evidence times from measurements,not handpicked cue times or old cached outputs. Fiveevents,fourspoken cues on full Healthfx;588tests+4subtests pass,two skips;zero newposecalls/training. Knownexercise/view/placement/bout/position contexts remain supplied. One first torso cue does not assess later changes,whose raw nonmatches remain logged. This is a bounded automation gain,not demonstrated improvement in general coaching accuracy. New2.58MBWebM has American male audio embedded; no separate audio uploads. Foot remains deferred.
+
+
 ## Latest: complete original replay with three components and American male voice
 
 Read `../benchmarks/training-runs/2026-11-05/three-component-full-replay-v1/RESULTS.md`. Entire Healthfx original0-end displayed at normal speed,109.6s output, Reed (English (US)),4nonoverlapping cues with2s minimum pause. Cached geometry49-72.8s only; intro/loaded parts visible but unassessed. Stance raw78.6%/90%,torso low-core25%/100%,hip starts2/2; different denominators,not global accuracy.575tests+4subtests pass,two skips;zero detections/training. User approved combined replay instead of another isolated hip gate. Preserve that direction and deferred foot status.
