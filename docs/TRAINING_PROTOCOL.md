@@ -1,5 +1,10 @@
 # Training and development protocol
 
+## Reference guided posture coaching contract
+
+Learn multiple accepted,context-matched static patterns. Affirm the supported component when it matches;for a clear supported deviation,choose the sourced instruction that moves it toward a compatible accepted target. Do not require a catalogue of all faults or treat an unusual pose as an injury diagnosis. Preserve allowed variants and do not turn one reference,frequency or a Gaussian assumption into universal correctness. Pose position recognition and reference matching are separate from movement transitions. Internal uncertainty/out-of-profile status is not a third spoken coaching category. Distinguish fitted reference models from neural gradient training;learning rate and epochs are not invented for nearest-neighbour fitting. Preparation/calibration/validation roles and budgets must be frozen per approved increment.
+
+
 ## Verify decision automation independently of presentation
 
 For measurement-driven coaching, test that clock translation translates events and that changing old prediction text/outcomes cannot change new decisions. Keep supplied scene/position/context metadata explicit. Never search ahead for a favourable frame or conceal raw nonmatches behind speech deduplication. A single cue per component is a scoped delivery rule,not proof later posture remained correct. Separate perception,decision selection,coaching usefulness and media checks. Final review delivery is one video with audio embedded; no standalone audio uploads.

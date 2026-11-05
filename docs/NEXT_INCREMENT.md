@@ -1,5 +1,10 @@
 # Next increment and cycle record
 
+## Proposed next work: reference guided static posture model
+
+The user asked for a thorough plan,not execution. [Full proposed plan](REFERENCE_GUIDED_POSTURE_PLAN.md) defines one bottom-squat torso-inclination task with accepted reference patterns and sourced directional guidance. Reference fitting,not neural fine-tuning,is recommended first. Up to20existing trainingpool recordings proposed;exact frame admission and run freeze remain pending. Model fits,posecalls and neuralupdates0. Preserve combined stance/hip/torso coach,official split and old failures. No automatic training/inference,footdirection,movementmodel or new exercise follows this plan.
+
+
 ## Latest delivered: measurement-driven three-component decisions
 
 [Cycle result](../benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/RESULTS.md):5causal measurement events,fourspoken cues,full Healthfx109.6s replay,2.58MBWebM,American male embedded audio.588tests+4subtests pass,two skips;zero detections/training. No handpicked cue times or old predictions enter the coach. Context/admission metadata remains supplied;later true posture changes are not continuously handled. Next useful work should target one of those real gaps within the combined coach. Do not impose another isolated hip-transfer gate. Foot remains deferred. No separate audio uploads.

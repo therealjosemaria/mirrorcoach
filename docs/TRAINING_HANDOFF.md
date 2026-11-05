@@ -1,5 +1,10 @@
 # Mirror PT — portable training and pipeline handoff
 
+## Latest proposed work: reference guided static posture model
+
+User chose accepted static posture patterns and target-directed guidance before transition modelling. Read REFERENCE_GUIDED_POSTURE_PLAN.md and2026-11-05/reference-guided-posture-plan-v1/PROPOSED_SETTINGS.json. Recommended first fit is a family-balanced landmark reference model for bottom-squat torso inclination,not a new landmark network or language-model fine-tune. Standing/neutral examples support position admission. Proposal:up to20trainingpool sources,grouped14fit/6calibration target;official9validation and15sealedfinal preserved. New fit/inference/training counts remain0. Registry100IDs matches split100IDs,not frame-label readiness. Existing combined coach and all earlier results stay unchanged. No automatic execution follows planning.
+
+
 ## Latest: reusable causal decision selection delivered
 
 Read `../benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/RESULTS.md`. OfflineSquatCoach now generates evidence times from measurements,not handpicked cue times or old cached outputs. Fiveevents,fourspoken cues on full Healthfx;588tests+4subtests pass,two skips;zero newposecalls/training. Knownexercise/view/placement/bout/position contexts remain supplied. One first torso cue does not assess later changes,whose raw nonmatches remain logged. This is a bounded automation gain,not demonstrated improvement in general coaching accuracy. New2.58MBWebM has American male audio embedded; no separate audio uploads. Foot remains deferred.

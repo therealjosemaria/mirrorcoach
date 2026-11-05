@@ -1,0 +1,47 @@
+{
+  "status": "planning_metadata_audit_only",
+  "registry": "/Users/josemosciaro/Documents/Codex/2026-11-02/task/acquisition-100/source-preparation-100-manifest.json",
+  "registry_sha256": "4219d0996fab2288495e79800c4f1673394fb64747f9b37c63a12eba77d75760",
+  "registry_source_count": 100,
+  "split": "benchmarks/training-runs/2026-11-03/family-split-v4.json",
+  "split_sha256": "d31481cabe32aaf6afad370d10ace4abb06341f305f2f56806a16aa4231c8915",
+  "split_counts": {
+    "training_pool": {
+      "recordings": 70,
+      "families": 65,
+      "known_components": 65
+    },
+    "development_diagnostic": {
+      "recordings": 6,
+      "families": 6,
+      "known_components": 6
+    },
+    "validation": {
+      "recordings": 9,
+      "families": 9,
+      "known_components": 9
+    },
+    "final_test": {
+      "recordings": 15,
+      "families": 15,
+      "known_components": 15
+    }
+  },
+  "matching_registry_split_ids": 100,
+  "registry_only_ids": [],
+  "split_only_ids": [],
+  "native_frame_packet": "benchmarks/private/squat-reference-expansion-v1/geometry/native-reference-frames/PACKET.json",
+  "native_frame_packet_sha256": "5c8eb587db2e464b97b597b02ec8da10c9e71750998b9459c27cb09392e0f426",
+  "cached_native_frames": 45,
+  "cached_native_frame_sources": 11,
+  "cached_source_roles": {
+    "training_pool": 11
+  },
+  "admitted_new_full_squat_posture_training_frames": 0,
+  "admission_note": "No frame-level dataset for this new task has been selected,reviewed or fitted. Source-level qualification and cached pixels are not labelled pose examples.",
+  "final_source_media_inspected": 0,
+  "new_pose_calls": 0,
+  "model_fits": 0,
+  "neural_updates": 0,
+  "new_acquisition": 0
+}
