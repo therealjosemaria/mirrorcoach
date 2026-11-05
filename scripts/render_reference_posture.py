@@ -125,6 +125,26 @@ def band_details(prediction):
     return dict(intervals=intervals,current=angle,delta=angle-target,nearest=target)
 
 
+def component_title(row):
+    if row and row.get('component_scope')=='stance':
+        return 'STANCE WIDTH | preserved reference'
+    return 'TORSO | fitted reference matching'
+
+
+def cue_evidence_label(cue):
+    time=cue.get('evidence_time',cue['start'])
+    label=f"Cue evidence {time:.2f}s"
+    evidence=cue.get('evidence',{})
+    posture=evidence.get('prediction') or {}
+    if posture.get('measured_degrees') is not None:
+        label+=f" | {posture['measured_degrees']:.2f} deg | reference match"
+    elif 'relative_ratio' in evidence:
+        label+=f" | width/reference {evidence['relative_ratio']:.3f}"
+    elif 'hip_back_change_pixels' in evidence:
+        label+=f" | hips back {evidence['hip_back_change_pixels']:.1f} px"
+    return label
+
+
 def probe(path):
     return json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(path)]))
 
@@ -180,7 +200,7 @@ def render(video, trace_path, output, work_dir, fps=15):
                 return display_point(native_point(points[i],row['size'],row.get('transform')),native_size)
             def line(a,b,color,width=2):
                 if a is not None and b is not None:draw.line((a,b),fill=color,width=width)
-            if row:
+            if row and row.get('component_scope')!='stance':
                 points=[point(i) for i in (11,12,23,24)]
                 if all(p is not None for p in points):
                     shoulder=tuple((points[0][j]+points[1][j])/2 for j in (0,1));hip=tuple((points[2][j]+points[3][j])/2 for j in (0,1));length=math.dist(shoulder,hip)
@@ -192,6 +212,8 @@ def render(video, trace_path, output, work_dir, fps=15):
                         if target is not None:line(hip,reference_ray(hip,length,target,row['facing']),'#38bdf8',3)
                 chain=(24,26,28) if row.get('selected_side')=='right' else (23,25,27)
                 for a,b in zip(chain,chain[1:]):line(point(a),point(b),'#f472b6')
+            if row and row.get('component_scope')=='stance':
+                line(point(27),point(28),'#38bdf8',3)
             y=15
             def panel(text,color='white'):
                 nonlocal y
@@ -199,23 +221,27 @@ def render(video, trace_path, output, work_dir, fps=15):
                     if y>610:break
                     draw.text((655,y),part,font=font,fill=color);y+=21
                 y+=6
-            panel('FITTED REFERENCE POSTURE','#93c5fd')
-            panel('Yellow=current; green=fitted intervals; blue=selected target.','#cbd5e1')
+            panel(component_title(row),'#93c5fd')
+            panel('Blue=ankle width; known squat setup.' if row and row.get('component_scope')=='stance' else 'Yellow=current; green=reference regions; blue=target.','#cbd5e1')
             if row:
                 panel(f"Evidence {row['timestamp']:.3f}s")
-                position=(row.get('prediction') or {}).get('position')
-                if isinstance(position,dict):
-                    panel('Position: '+str(position.get('position') or 'rejected'))
-                    panel('Position reason: '+str(position.get('reason','unspecified')))
-                if bands['current'] is not None:panel(f"Current inclination {bands['current']:.2f} deg")
-                panel('Accepted intervals: '+('; '.join(f'{lo:.2f} to {hi:.2f}' for lo,hi in bands['intervals']) or 'not available'))
-                if bands['delta'] is not None:panel(f"Deviation {bands['delta']:+.2f} deg from nearest accepted region")
-                if 'slack_degrees' in pred:panel(f"Calibration slack {pred['slack_degrees']:.2f} deg")
-                panel('Raw result: '+str(pred.get('outcome') or 'no decision'),'#4ade80' if pred.get('outcome')=='affirmation' else '#fbbf24')
-                panel('Reason: '+str(pred.get('reason','position not assessed')))
-                for n in pred.get('neighbours',[]):panel('Ref '+str(n.get('source_id','?'))+' / '+str(n.get('family','?')),'#cbd5e1')
-                for key in ('stance','hips'):
-                    if row.get(key):panel(key+': '+str(row[key]))
+                if row.get('component_scope')=='stance':
+                    panel('Known squat setup; stance-width guidance.')
+                    panel(row.get('stance','No new stance judgement on this sample.'))
+                else:
+                    position=(row.get('prediction') or {}).get('position')
+                    if isinstance(position,dict):
+                        panel('Position: '+str(position.get('position') or 'rejected'))
+                        panel('Position reason: '+str(position.get('reason','unspecified')))
+                    if bands['current'] is not None:panel(f"Current inclination {bands['current']:.2f} deg")
+                    panel('Accepted intervals: '+('; '.join(f'{lo:.2f} to {hi:.2f}' for lo,hi in bands['intervals']) or 'not available'))
+                    if bands['delta'] is not None:panel(f"Deviation {bands['delta']:+.2f} deg from nearest accepted region")
+                    if 'slack_degrees' in pred:panel(f"Calibration slack {pred['slack_degrees']:.2f} deg")
+                    panel('Raw result: '+str(pred.get('outcome') or 'no decision'),'#4ade80' if pred.get('outcome')=='affirmation' else '#fbbf24')
+                    panel('Reason: '+str(pred.get('reason','position not assessed')))
+                    for n in pred.get('neighbours',[]):panel('Ref '+str(n.get('source_id','?'))+' / '+str(n.get('family','?')),'#cbd5e1')
+                    for key in ('stance','hips'):
+                        if row.get(key):panel(key+': '+str(row[key]))
             else:
                 panel('Unassessed: no current trace evidence.','#94a3b8')
                 panel('Original source remains visible; no stale state carried forward.','#94a3b8')
@@ -223,8 +249,10 @@ def render(video, trace_path, output, work_dir, fps=15):
             draw.text((12,445),'PT SPEAKING' if cue else 'COACHING PAUSE',font=font,fill='#cbd5e1')
             if cue:
                 for j,part in enumerate(textwrap.wrap(cue['message'],40)):draw.text((12,477+j*30),part,font=big,fill='#fbbf24' if cue.get('outcome')=='adjustment' else '#86efac')
-            draw.text((12,590),'American male English | actual scheduled speech',font=font,fill='#cbd5e1')
-            draw.text((12,615),'Reference conformity; not a whole-body safety score.',font=font,fill='#94a3b8')
+            if cue:
+                draw.text((12,555),cue_evidence_label(cue),font=font,fill='#cbd5e1')
+            draw.text((12,590),'American male English | naturally spaced coaching',font=font,fill='#cbd5e1')
+            draw.text((12,615),'Assessed: stance width, hip-back start, torso inclination.',font=font,fill='#94a3b8')
             encoder.stdin.write(canvas.tobytes());index+=1
         encoder.stdin.close();decoder.stdout.close()
         if encoder.wait()!=0 or decoder.wait()!=0:raise ValueError('Full-source encode/decode failed')

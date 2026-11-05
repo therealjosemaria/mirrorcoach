@@ -1,5 +1,8 @@
 # Reference guided squat posture model plan
 
+Latest delivered reference-context-replay-v2: complete Healthfx109.60sWebM with American male audio,measurement overlays and4naturallyqueued cues. Same fitted reference bank6950ba79; known squat context supports approximate component matching without exact endpoint veto. Newtorso affirmation uses actual67.4/67.6reference matches; preserved stance/hip-start cues unchanged. All40torso samples retained,ownfamily excluded; zero newposecalls/refits/neuraltraining.631tests+4subtests pass,two skips;13protected hashes and oldStageB scores unchanged. Read benchmarks/training-runs/2026-11-06/reference-context-replay-v2/RESULTS.md,CONTRACT.json,AUDIT.md and FINAL_MEDIA.json. Final video: docs/review-videos/healthfx-approximate-reference-coaching.webm. This is a completed known-context offline replay,not autonomous arbitrary-video/live validation. Earlier failed endpoint criteria remain historical; no further experiment follows automatically.
+
+
 Status: realigned proposal, 6 November 2026. This is a planning deliverable,
 not authorization to run inference, fit a model or change the working coach.
 

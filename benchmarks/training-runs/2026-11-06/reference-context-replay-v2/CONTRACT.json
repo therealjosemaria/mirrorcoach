@@ -1,0 +1,55 @@
+{
+  "version": "known-squat-approximate-reference-replay-v2",
+  "started_at_utc": "2026-11-05T17:07:04.528060+00:00",
+  "user_authorization": "Continue through workingvideo; no further routine permissions. Approximate familiarcue matching, not exactphase recognition.",
+  "task": "In known Healthfx unloaded squat context, match visible torso component approximately to unchanged fitted professional reference regions, affirm match or give supported target-directed chest-lift instruction. Preserve stance and hip-start cues.",
+  "scope": {
+    "source": "Healthfx \u2014 Body Squat, a physiotherapy perspective \u2014 COMPLETE ORIGINAL, 109.69seconds",
+    "known_exercise_window": [
+      49,
+      72.8
+    ],
+    "torso_comparable_view_window": [
+      64.2,
+      72.0
+    ],
+    "front_and_side_measurement_rows": 112,
+    "reference_bank_sha256": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+    "position_classifier": "Informational only; no3-vote phasegate for known-exercise coaching. Reference-context distance checks remain.",
+    "spoken_outcomes": [
+      "affirmation",
+      "supported adjustment"
+    ],
+    "matching": "Same fitted bank, feature scaling, intervals and calibration; no numerical retuning. Outside supported instruction directions creates no invented defect/cue.",
+    "history": "Original StageB scores/stop unchanged. This separately authorized contextual replay does not claim prior gatepassed."
+  },
+  "limits": {
+    "new_pose_calls": 0,
+    "new_reference_fits": 0,
+    "neural_updates": 0,
+    "new_downloads": 0,
+    "paid_compute": 0,
+    "wall_minutes": 90,
+    "final_videos": 1,
+    "standalone_audio_uploads": 0
+  },
+  "acceptance": [
+    "Full original source normal speed through EOF, including complete squat demonstrations.",
+    "Actual torso cues come from frozenreference bank plus currentcachedmeasurements; no manuallyselected favourable cue times.",
+    "Knownexercisecontext sufficient for naturallydelivered componentguidance; exactendpoint recognition not a gate.",
+    "At least one verified fittedreference torso cue, existing stance/hip cues preserved; supportedadjustments only.",
+    "All40sideobservations and raw nonmatches retained; own-sourcefamily excluded from reference retrieval.",
+    "Nonoverlapping American male English speech,>=2secondsquiet, within knownexercisecontext.",
+    "Measurement lines and acceptedreference regions visible, explicit assessedvsunassessed sections.",
+    "Strict fullmedia decode, embeddedaudio and audiblespeechwindow checks, visualQA, regressiontests, privateGitpublication verified."
+  ],
+  "inputs_sha256": {
+    "mirrorcoach/reference_posture.py": "02cf48e57d3fc5f9e036af96074f149505b116676de825c515fcde1b7b8bc619",
+    "benchmarks/training-runs/2026-11-06/reference-posture-run-v1/features.py": "8afadd8af068819b3fc63024fcde95122cd3ff2996514151c63932f795d900e6",
+    "benchmarks/training-runs/2026-11-06/reference-posture-run-v1/FIT_RESULT.json": "56dc0eba05e4e97250ce8bf5c0a0b7ccf25e29b244948f2cc3a0194c0525fa67",
+    "benchmarks/private/reference-posture-run-v1/candidate/model.json": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+    "benchmarks/private/four-component-measurement-v2/POSE_TRACE.json": "05c885dae21a8065895f20c48918cd280fce67940fb969f999eb68d83d87735c",
+    "benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/DECISIONS.json": "10bdabadd5ea75e1c08cbe84389f82ef42c6a2c2ba6b7f173f7df82b3c45edd8",
+    "benchmarks/private/three-component-full-replay-v1/healthfx-original.mp4": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de"
+  }
+}

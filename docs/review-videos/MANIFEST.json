@@ -1,6 +1,6 @@
 {
   "purpose": "User-authorized compact final review video archive in existing private repository. No raw source, private workouts, model weights or intermediate exports.",
-  "video_encoding": "Prior5WebMs:VP9/Opus. Current measurement-driven WebM:VP9CRF38/Vorbisq2,48kHzmono,strict clean decode.",
+  "video_encoding": "Current: VP9/Vorbis,48kHzmono,embeddedAmericanmaleEnglish. Prior versions retain their recorded codecs.",
   "source_credits": {
     "Healthfx": {
       "title": "Body Squat, a physiotherapy perspective",
@@ -14,8 +14,25 @@
   "rights": "Existing source rights status retained. Attribution is not a licence grant. Private project review derivatives only; no cleared redistribution rights asserted.",
   "videos": [
     {
-      "file": "healthfx-measurement-driven-three-components.webm",
+      "file": "healthfx-approximate-reference-coaching.webm",
       "status": "current",
+      "bytes": 8603793,
+      "sha256": "c11ba6a0db36261c76dac514ffb05a359bd1f91d082db4c437f5df3901ba969c",
+      "duration": 109.603,
+      "width": 1120,
+      "height": 640,
+      "video_codec": "vp9",
+      "audio_codec": "vorbis",
+      "sample_rate": 48000,
+      "voice": "Reed (English (US))",
+      "decoded_to_eof": true,
+      "report": "benchmarks/training-runs/2026-11-06/reference-context-replay-v2/RESULTS.md",
+      "coaching_starts_seconds": 49.4,
+      "torso_speech_seconds": 69.333469
+    },
+    {
+      "file": "healthfx-measurement-driven-three-components.webm",
+      "status": "previous",
       "bytes": 2582778,
       "sha256": "5e7b63c70b088f55294677d1068b8a41c3fd2c83e7e3378c228e1e811dc0a603",
       "duration": 109.609,

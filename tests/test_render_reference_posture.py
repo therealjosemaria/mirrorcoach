@@ -84,3 +84,16 @@ def test_direct_and_nested_model_outputs_and_rejection_are_not_fabricated():
 
 def test_malformed_fitted_band_cannot_silently_use_a_default():
     with pytest.raises(ValueError):render.band_details(dict(measured_degrees=25,accepted_intervals=[[40,20]]))
+
+
+def test_component_titles_keep_stance_separate_from_torso_matching():
+    assert render.component_title({'component_scope':'stance'})=='STANCE WIDTH | preserved reference'
+    assert render.component_title({'component_scope':'torso'})=='TORSO | fitted reference matching'
+    assert render.component_title(None)=='TORSO | fitted reference matching'
+
+
+def test_queued_cue_displays_earlier_evidence_not_current_frame_time():
+    cue=dict(start=69.33,evidence_time=67.6,evidence=dict(prediction=dict(measured_degrees=21.14)))
+    label=render.cue_evidence_label(cue)
+    assert '67.60s' in label and '21.14 deg' in label and '69.33' not in label
+    assert 'width/reference 0.570' in render.cue_evidence_label(dict(start=49.4,evidence=dict(relative_ratio=.57)))

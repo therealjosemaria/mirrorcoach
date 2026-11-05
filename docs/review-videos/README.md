@@ -1,6 +1,11 @@
 # Mirror PT review videos
 
-## Current: measurement-driven coach
+## Current: approximate reference coaching — Healthfx COMPLETE ORIGINAL
+
+[Watch/download the full video with audio](healthfx-approximate-reference-coaching.webm) — **1m50s,8.60MB,American male English**. Coaching starts at**0:49**; torso guidance at**1:09**. Measurements,learned reference regions and the evidence behind each queued cue are shown. Known squat context is supplied; exact phase recognition does not block useful feedback. [Results and actual cues](../../benchmarks/training-runs/2026-11-06/reference-context-replay-v2/RESULTS.md).
+
+
+## Previous: measurement-driven coach
 
 [Watch/download the current full video](healthfx-measurement-driven-three-components.webm) —2.58MB,American male voice,coaching starts0:49.4. The coach now selects stance,hip-start and torso events from incoming measurements; view/position contexts remain supplied. [Result and limitations](../../benchmarks/training-runs/2026-11-05/measurement-driven-coach-v1/RESULTS.md).
 
@@ -23,7 +28,7 @@ Full original source sequence, about1m50s. Coaching begins at0:49. Stance, hip-s
 |[HISTORICAL — UCLA stance setup with reference](ucla-historical-stance-reference.webm)|8.0s|0.20MB|
 |[HISTORICAL — Healthfx context-to-coaching, one cue](healthfx-historical-context-one-cue.webm)|12.0s|0.10MB|
 
-Six videos total **6.66MB**. VP9 WebM video; current uses Vorbis48kHz audio, historical versions retain Opus. Original display dimensions and timing retained; recompression is lossy. Sizes and hashes: [MANIFEST.json](MANIFEST.json). Download the file if GitHub does not play it inline.
+Seven videos total **15.26MB**. VP9 WebM video; current uses Vorbis48kHz audio, historical versions retain Opus. Original display dimensions and timing retained; recompression is lossy. Sizes and hashes: [MANIFEST.json](MANIFEST.json). Download the file if GitHub does not play it inline.
 
 ## Source credits and scope
 

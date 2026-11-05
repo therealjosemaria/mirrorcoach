@@ -1,0 +1,171 @@
+{
+  "known_exercise_context": true,
+  "exact_position_gate": false,
+  "source": "Healthfx \u2014 Body Squat, a physiotherapy perspective \u2014 COMPLETE ORIGINAL",
+  "measurements": 112,
+  "torso_samples": 40,
+  "torso_matches": 21,
+  "upright_return_outside_profile": 4,
+  "visibility_misses": 0,
+  "raw_torso_events": 17,
+  "scheduled_messages": 4,
+  "new_pose_calls": 0,
+  "new_fits": 0,
+  "neural_updates": 0,
+  "protected_hashes_preserved": 13,
+  "historical_score_unchanged": true,
+  "per_rep_match_coverage": [
+    {
+      "rep_id": "S1",
+      "source_window": [
+        64.2,
+        68.4
+      ],
+      "last_boundary_inclusive": false,
+      "samples": 21,
+      "reference_matches": 12,
+      "raw_nonmatches": 9,
+      "match_fraction": 0.5714285714285714,
+      "meaning": "Descriptive coverage across standing,transition and low samples, not form accuracy. Shared boundary belongs to later repetition."
+    },
+    {
+      "rep_id": "S2",
+      "source_window": [
+        68.4,
+        72.0
+      ],
+      "last_boundary_inclusive": true,
+      "samples": 19,
+      "reference_matches": 9,
+      "raw_nonmatches": 10,
+      "match_fraction": 0.47368421052631576,
+      "meaning": "Descriptive coverage across standing,transition and low samples, not form accuracy. Shared boundary belongs to later repetition."
+    }
+  ],
+  "observed_cue_time_and_delivered_time_distinguished": true,
+  "trace_sha256": "08a1a43b3e35fbe94fb0c8b4a8461e7996d0364ddfb11adc70bdce254f0ac286",
+  "cue_evidence": {
+    "consecutive_samples": 2,
+    "previous_time": 67.4,
+    "prediction": {
+      "outcome": "affirmation",
+      "message": "Good. Keep your chest lifted.",
+      "neighbours": [
+        {
+          "id": "MdUaeVJGyR0-targeted-07",
+          "source_id": "MdUaeVJGyR0",
+          "family": "UCPDohXN6jIefij0p3hA_4vw",
+          "position": "bottom",
+          "distance": 0.2818880860433589
+        },
+        {
+          "id": "WTaypN04omQ-targeted-02",
+          "source_id": "WTaypN04omQ",
+          "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+          "position": "bottom",
+          "distance": 0.3318520993371679
+        },
+        {
+          "id": "l83R5PblSMA-5.2",
+          "source_id": "l83R5PblSMA",
+          "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+          "position": "bottom",
+          "distance": 0.3683144721707876
+        }
+      ],
+      "measured_degrees": 21.13946940754565,
+      "accepted_intervals": [
+        [
+          18.752342565538143,
+          55.255357436087664
+        ]
+      ],
+      "slack_degrees": 7.037909385160775,
+      "target_degrees": 21.13946940754565,
+      "reason": "matches_compatible_reference_region"
+    }
+  },
+  "outside_supported_instruction_direction": 15,
+  "preserved_stance_per_rep": [
+    {
+      "rep_id": "F1",
+      "view": "front",
+      "source_window": [
+        53.4,
+        58.8
+      ],
+      "dense_samples": 28,
+      "components": {
+        "stance": {
+          "applicable": true,
+          "phase_expected_samples": 28,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 28,
+          "eligible_samples": 28,
+          "accepted": 22,
+          "rejected": 6,
+          "unavailable": 0,
+          "match_rate": 0.7857142857142857,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": false,
+          "all_matched": false,
+          "numeric": {
+            "ratio": {
+              "minimum": 1.1947378056046423,
+              "maximum": 1.462378532152678
+            },
+            "relative_ratio": {
+              "minimum": 0.8372995126359642,
+              "maximum": 1.0248682401416565
+            }
+          }
+        },
+        "torso": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        }
+      }
+    },
+    {
+      "rep_id": "F2",
+      "view": "front",
+      "source_window": [
+        59.2,
+        63.0
+      ],
+      "dense_samples": 20,
+      "components": {
+        "stance": {
+          "applicable": true,
+          "phase_expected_samples": 20,
+          "precondition_excluded_samples": 0,
+          "expected_eligible_samples": 20,
+          "eligible_samples": 20,
+          "accepted": 18,
+          "rejected": 2,
+          "unavailable": 0,
+          "match_rate": 0.9,
+          "eligible_coverage": 1.0,
+          "all_eligible_matched": false,
+          "all_matched": false,
+          "numeric": {
+            "ratio": {
+              "minimum": 1.2186422017533238,
+              "maximum": 1.5089480455189712
+            },
+            "relative_ratio": {
+              "minimum": 0.8540522588462666,
+              "maximum": 1.0575052176126736
+            }
+          }
+        },
+        "torso": {
+          "applicable": false,
+          "status": "N/A",
+          "reason": "wrong_view_for_this_component"
+        }
+      }
+    }
+  ]
+}
