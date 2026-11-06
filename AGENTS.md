@@ -1,5 +1,8 @@
 # Mirror PT: current agent instructions
 
+Latest squat-teaching-intro-v1: user-selected squat gets four source-grounded, naturally spaced introductory instructions, followed by the preserved Healthfx correction and affirmations. Current52second phone MP4 with American male audio embedded: docs/review-videos/healthfx-squat-teaching-and-coaching.mp4. Direct private playback http://100.64.230.61:8768/squat-teaching-v1/healthfx-squat-teaching-and-coaching.mp4 (Tailscale; existing24hservice). Read benchmarks/training-runs/2026-11-07/squat-teaching-intro-v1/RESULTS.md and SOURCES.md. Reusable SquatTeachingSession gives one introduction and can use a caller-supplied standing state; it does not detect standing/toe direction. Fitted model and prior coach unchanged; zero posecalls/refits/training. User wording review pending.636tests+4subtests pass,2skips.
+
+
 Latest phone delivery: docs/review-videos/healthfx-squat-coaching.mp4 is the current29second exercise-only H264/AAC fast-start MP4 with4embedded American-male cues. Direct private playback http://100.64.230.61:8768/healthfx-coaching-v2/healthfx-squat-coaching.mp4 (existingTailscale required; existing24hreviewservice restarted,limits unchanged). Read PHONE_PLAYBACK.json under2026-11-06/reference-context-replay-v2. Prefer direct playable links and phone-compatible MP4 over GitHub blob preview; keep GitHub as archive. Trim to brief setup through3–5safterlastshownrep; demonstration videos need not contain3sets. No separate audio. Full-source WebM and historical scores preserved. No newposecalls/training.
 
 

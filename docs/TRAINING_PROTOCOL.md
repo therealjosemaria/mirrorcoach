@@ -1,5 +1,17 @@
 # Training and development protocol
 
+## Teach before coaching
+
+For a selected exercise, give a concise, trainer-sourced introduction and setup
+instructions with natural pauses before the existing affirmation/correction flow.
+Provide instructions in understandable language; avoid presenting one angle or
+stance as universally required. Introduce once per exercise session, not each rep.
+Do not claim the user is standing or that feet are aligned unless supported by a
+reliable observation. A supplied standing state may select an appropriate setup
+instruction; unknown is not an observed state. User reviews teaching language.
+Keep existing coaching decisions and model results separate and preserved.
+
+
 ## Phone video delivery
 
 Deliver a phone-compatible H264/AAC MP4 with fast-start and audio embedded.

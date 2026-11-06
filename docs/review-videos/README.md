@@ -1,6 +1,13 @@
 # Mirror PT review videos
 
-## Current: phone playback — trimmed Healthfx squat coaching
+## Current: learn the squat, then receive coaching
+
+**[▶ PLAY VIDEO WITH AUDIO](http://100.64.230.61:8768/squat-teaching-v1/healthfx-squat-teaching-and-coaching.mp4)** —52seconds,1.46MB,American male voice. Existing Tailscale connection required. Four spoken teaching messages precede the preserved four coaching cues. [GitHub archive](healthfx-squat-teaching-and-coaching.mp4) · [results and sources](../../benchmarks/training-runs/2026-11-07/squat-teaching-intro-v1/RESULTS.md).
+
+Exercise context is supplied; standing and toe direction are not automatically assessed in this demonstration. The user will review the phrasing.
+
+
+## Previous: trimmed Healthfx squat coaching
 
 **[▶ PLAY VIDEO WITH AUDIO](http://100.64.230.61:8768/healthfx-coaching-v2/healthfx-squat-coaching.mp4)** —29seconds,1.34MB. Uses the existing Tailscale connection; opens the video directly. [Player page](http://100.64.230.61:8768/healthfx-coaching-v2/) · [GitHub archive](healthfx-squat-coaching.mp4).
 
@@ -35,7 +42,7 @@ Full original source sequence, about1m50s. Coaching begins at0:49. Stance, hip-s
 |[HISTORICAL — UCLA stance setup with reference](ucla-historical-stance-reference.webm)|8.0s|0.20MB|
 |[HISTORICAL — Healthfx context-to-coaching, one cue](healthfx-historical-context-one-cue.webm)|12.0s|0.10MB|
 
-Eight archived videos total **16.60MB**. Current phone video is H264/AAC MP4. Earlier WebM versions retain their documented Vorbis/Opus audio. Original display dimensions and timing retained; recompression is lossy. Sizes and hashes: [MANIFEST.json](MANIFEST.json). Download the file if GitHub does not play it inline.
+Nine archived videos total **18.06MB**. Current phone video is H264/AAC MP4. Earlier WebM versions retain their documented Vorbis/Opus audio. Original display dimensions and timing retained; recompression is lossy. Sizes and hashes: [MANIFEST.json](MANIFEST.json). Download the file if GitHub does not play it inline.
 
 ## Source credits and scope
 

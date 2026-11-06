@@ -1,0 +1,45 @@
+{
+  "title": "Selected squat: teach, then coach",
+  "started_utc": "2026-11-06T15:15:21.120991+00:00",
+  "exercise": "user-selected unloaded squat",
+  "intro": [
+    "Today we're going to learn how to do a squat.",
+    "Place your feet about shoulder-width apart, with your toes turned slightly out.",
+    "Bend your hips and knees, and move your hips back. Keep your chest lifted.",
+    "Lower as far as is comfortable, then stand back up."
+  ],
+  "mode": "One-time instruction before preserved existing coaching. Pause between sentences; assume selected exercise, do not infer user posture or claim toe direction was detected.",
+  "teaching_sources": {
+    "feet": [
+      "Royal Navy 2. Air Squat: existing source review",
+      "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/",
+      "https://www.cuh.nhs.uk/patient-information/knee-exercises/"
+    ],
+    "hips": [
+      "Healthfx Body Squat: existing transcript",
+      "Washington Park Chiropractic Air Squat: existing transcript"
+    ],
+    "chest": [
+      "Healthfx Body Squat: existing transcript",
+      "Emily bottom squat hold: existing transcript"
+    ],
+    "depth_and_return": [
+      "https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/home-exercises-improve-strength-and-balance-following-hospital-admission",
+      "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/"
+    ]
+  },
+  "source_video": "docs/review-videos/healthfx-squat-coaching.mp4",
+  "source_sha256": "06c8d807782e49f72f0313d3f53d2a92754464be2651d3a6957c73abb770b64e",
+  "demonstration": "Existing Healthfx 29 second squat video and four embedded coaching cues; no changes to old decisions",
+  "delivery": "One MP4 with English US male voice and timed captions; paused demonstration frame during teaching, then normal speed.",
+  "bounds": {
+    "new_pose_calls": 0,
+    "reference_refits": 0,
+    "neural_updates": 0,
+    "new_videos": 0,
+    "intro_messages": 4,
+    "minimum_pause_seconds": 1.2
+  },
+  "success": "Four clear instructor-sourced teaching messages before the unchanged four coaching cues; valid audio/video, natural pauses and explicit paused-frame instruction; user can review language.",
+  "limitations": "Known squat context supplied. No autonomous standing or toe-direction classification, no personalized fault verdict, no assumed universal squat depth; no claim of new posture-model accuracy."
+}
