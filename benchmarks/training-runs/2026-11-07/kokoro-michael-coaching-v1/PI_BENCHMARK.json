@@ -1,0 +1,28 @@
+{
+  "model": "Kokoro-82M v1.0 quantized ONNX",
+  "voice": "am_michael",
+  "device": "Raspberry Pi 5, 8GB",
+  "environment": "Temporary isolated Python runtime; low-priority process; existing services unchanged",
+  "model_sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "model_load_seconds": 1.324753419496119,
+  "runs": [
+    {
+      "kind": "first",
+      "synthesis_seconds": 2.3151535615324974,
+      "audio_seconds": 2.517333333333333
+    },
+    {
+      "kind": "warm",
+      "synthesis_seconds": 2.2783295046538115,
+      "audio_seconds": 2.517333333333333
+    }
+  ],
+  "peak_rss_kib": 296688,
+  "phrase": "Move your feet a little farther apart.",
+  "network_and_playback_latency_measured": false,
+  "concurrent_pose_workload_tested": false,
+  "streaming_first_audio_measured": false,
+  "persistent_service_created": false,
+  "runtime_retention": "Temporary /tmp; may disappear after reboot."
+}

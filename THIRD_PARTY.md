@@ -1,5 +1,10 @@
 # Third-party provenance
 
+## Kokoro voice experiment — 7 November 2026
+
+[Kokoro-82M v1.0](https://huggingface.co/hexgrad/Kokoro-82M) model weights are Apache-2.0. The [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) wrapper is MIT. The user selected American male voice `am_michael`; the experiment uses an 8-bit ONNX model in isolated temporary Mac/Pi environments. Model/voice files and standalone generated audio are not in Git. Runtime dependencies have their own retained package notices; no claim is made that all dependency licences are identical. Hashes, test conditions and source links are in `benchmarks/training-runs/2026-11-07/kokoro-voice-research-v1/RESULT.json` and `kokoro-michael-coaching-v1/PI_BENCHMARK.json`.
+
+
 Audit date: 29 October 2026. Root project code has no distribution licence selected yet.
 
 ## HMR2 spine-head research probe — 4 November 2026

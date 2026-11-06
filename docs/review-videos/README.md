@@ -1,11 +1,16 @@
 # Mirror PT review videos
 
+## Current: squat teaching and coaching with Michael
+
+**[▶ PLAY VIDEO WITH MICHAEL](http://100.64.230.61:8768/squat-michael-v1/healthfx-squat-coaching-michael.mp4)** —52seconds,1.40MB,with audio embedded. Existing Tailscale connection required; private review service runs for24hours. Same teaching, coaching, cue times and visual stream as the prior version. [Results and Pi voice timing](../../benchmarks/training-runs/2026-11-07/kokoro-michael-coaching-v1/RESULTS.md).
+
+
 ## Voice audition: two American male voices
 
 [▶ Play the Kokoro comparison with audio](http://100.64.230.61:8768/kokoro-voice-audition/kokoro-male-voice-audition.mp4) —13seconds,0.16MB. Voice1 is Michael; voice2 is Adam. Both speak the same coaching cue. Existing Tailscale required. [Research and test details](../../benchmarks/training-runs/2026-11-07/kokoro-voice-research-v1/RESULTS.md). The teaching/coaching video below remains unchanged.
 
 
-## Current: learn the squat, then receive coaching
+## Previous: learn the squat, then receive coaching
 
 **[▶ PLAY VIDEO WITH AUDIO](http://100.64.230.61:8768/squat-teaching-v1/healthfx-squat-teaching-and-coaching.mp4)** —52seconds,1.46MB,American male voice. Existing Tailscale connection required. Four spoken teaching messages precede the preserved four coaching cues. [GitHub archive](healthfx-squat-teaching-and-coaching.mp4) · [results and sources](../../benchmarks/training-runs/2026-11-07/squat-teaching-intro-v1/RESULTS.md).
 
@@ -47,7 +52,7 @@ Full original source sequence, about1m50s. Coaching begins at0:49. Stance, hip-s
 |[HISTORICAL — UCLA stance setup with reference](ucla-historical-stance-reference.webm)|8.0s|0.20MB|
 |[HISTORICAL — Healthfx context-to-coaching, one cue](healthfx-historical-context-one-cue.webm)|12.0s|0.10MB|
 
-10 archived videos total **18.23MB**. Current phone video is H264/AAC MP4. Earlier WebM versions retain their documented Vorbis/Opus audio. Original display dimensions and timing retained; recompression is lossy. Sizes and hashes: [MANIFEST.json](MANIFEST.json). Download the file if GitHub does not play it inline.
+11 archived videos total **19.63MB**. Current phone video is H264/AAC MP4. Earlier WebM versions retain their documented Vorbis/Opus audio. Original display dimensions and timing retained; recompression is lossy. Sizes and hashes: [MANIFEST.json](MANIFEST.json). Download the file if GitHub does not play it inline.
 
 ## Source credits and scope
 

@@ -1,5 +1,8 @@
 # Mirror PT: current agent instructions
 
+Latest voice delivery: user selected Kokoro-82M Michael. The current52-second teaching/coaching video is docs/review-videos/healthfx-squat-coaching-michael.mp4, with all8original cue texts/times and the H264 visual stream exactly preserved; only the embedded voice changes. Direct private playback http://100.64.230.61:8768/squat-michael-v1/healthfx-squat-coaching-michael.mp4 (Tailscale; existing24-hour service). Same model tested twice on Pi5:1.325sload,2.315sfirst/2.278swarm synthesis for2.517s audio; no network/playback/concurrent-pose latency measured. Temporary Pi runtime, no persistent API.638tests+4subtests pass,2skips; no posecalls/refits/neuraltraining. Read benchmarks/training-runs/2026-11-07/kokoro-michael-coaching-v1/RESULTS.md.
+
+
 Latest voice research: Kokoro-82M v1.0 quantized ONNX tested locally on Apple M1 Pro in an isolated temporary environment, with American male Michael and Adam reading the same coaching cue. Direct13-second video with embedded audio: http://100.64.230.61:8768/kokoro-voice-audition/kokoro-male-voice-audition.mp4 (existing Tailscale review service,24-hour limit). See benchmarks/training-runs/2026-11-07/kokoro-voice-research-v1/RESULTS.md. User preference and Pi5 latency are unmeasured; existing trainer voice and coaching remain unchanged. No pretrained weights or standalone audio in Git.
 
 
