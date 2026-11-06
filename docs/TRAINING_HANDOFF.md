@@ -1,5 +1,8 @@
 # Mirror PT — portable training and pipeline handoff
 
+Latest voice research: Kokoro-82M v1.0 quantized ONNX tested locally on Apple M1 Pro in an isolated temporary environment, with American male Michael and Adam reading the same coaching cue. Direct13-second video with embedded audio: http://100.64.230.61:8768/kokoro-voice-audition/kokoro-male-voice-audition.mp4 (existing Tailscale review service,24-hour limit). See benchmarks/training-runs/2026-11-07/kokoro-voice-research-v1/RESULTS.md. User preference and Pi5 latency are unmeasured; existing trainer voice and coaching remain unchanged. No pretrained weights or standalone audio in Git.
+
+
 Latest squat-teaching-intro-v1: user-selected squat gets four source-grounded, naturally spaced introductory instructions, followed by the preserved Healthfx correction and affirmations. Current52second phone MP4 with American male audio embedded: docs/review-videos/healthfx-squat-teaching-and-coaching.mp4. Direct private playback http://100.64.230.61:8768/squat-teaching-v1/healthfx-squat-teaching-and-coaching.mp4 (Tailscale; existing24hservice). Read benchmarks/training-runs/2026-11-07/squat-teaching-intro-v1/RESULTS.md and SOURCES.md. Reusable SquatTeachingSession gives one introduction and can use a caller-supplied standing state; it does not detect standing/toe direction. Fitted model and prior coach unchanged; zero posecalls/refits/training. User wording review pending.636tests+4subtests pass,2skips.
 
 

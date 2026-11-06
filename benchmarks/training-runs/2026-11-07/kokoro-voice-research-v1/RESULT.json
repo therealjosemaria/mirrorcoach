@@ -1,0 +1,45 @@
+{
+  "candidate": "Kokoro-82M v1.0, 8-bit ONNX",
+  "model_license": "Apache-2.0",
+  "onnx_wrapper": "kokoro-onnx 0.6.1, MIT",
+  "model_sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb",
+  "model_bytes": 92361271,
+  "voices_bytes": 28214398,
+  "voices_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+  "runtime": "Isolated temporary Python environment on Apple M1 Pro, 16GB",
+  "performance": {
+    "model_load_seconds": 0.717546499799937,
+    "voices": [
+      {
+        "voice": "am_michael",
+        "duration": 5.290666666666667,
+        "inference_seconds": 1.39,
+        "sample_rate": 24000
+      },
+      {
+        "voice": "am_adam",
+        "duration": 4.544,
+        "inference_seconds": 0.608,
+        "sample_rate": 24000
+      }
+    ]
+  },
+  "pi_inference_tested": false,
+  "video": "docs/review-videos/kokoro-male-voice-audition.mp4",
+  "video_sha256": "477d1fcb7dcde773e4bed238c2241c21bf2cda72526dfad25f487a903f47a6a1",
+  "video_bytes": 163428,
+  "video_duration_seconds": 13.2,
+  "embedded_audio": true,
+  "strict_decode": true,
+  "speech_levels_db": [
+    -14.9,
+    -14.6
+  ],
+  "direct_url": "http://100.64.230.61:8768/kokoro-voice-audition/kokoro-male-voice-audition.mp4",
+  "http_stream_and_seeking_verified": true,
+  "tailnet_required": true,
+  "service_lifetime_hours": 24,
+  "trained": false,
+  "voice_quality": "Subjective; awaiting user comparison",
+  "project_dependencies_changed": false
+}
