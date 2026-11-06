@@ -1,6 +1,13 @@
 # Mirror PT review videos
 
-## Current: approximate reference coaching — Healthfx COMPLETE ORIGINAL
+## Current: phone playback — trimmed Healthfx squat coaching
+
+**[▶ PLAY VIDEO WITH AUDIO](http://100.64.230.61:8768/healthfx-coaching-v2/healthfx-squat-coaching.mp4)** —29seconds,1.34MB. Uses the existing Tailscale connection; opens the video directly. [Player page](http://100.64.230.61:8768/healthfx-coaching-v2/) · [GitHub archive](healthfx-squat-coaching.mp4).
+
+H264/AAC MP4 with fast-start and seeking. All four American-male cues remain embedded; first speech2.4seconds in. Trimmed from original47–76seconds: brief setup,complete unloaded demonstration,and a short finish buffer. Original evidence times remain labelled in the overlay. The existing private review service retains its24hour runtime; GitHub archive persists if it stops.
+
+
+## Previous: full-source approximate reference coaching
 
 [Watch/download the full video with audio](healthfx-approximate-reference-coaching.webm) — **1m50s,8.60MB,American male English**. Coaching starts at**0:49**; torso guidance at**1:09**. Measurements,learned reference regions and the evidence behind each queued cue are shown. Known squat context is supplied; exact phase recognition does not block useful feedback. [Results and actual cues](../../benchmarks/training-runs/2026-11-06/reference-context-replay-v2/RESULTS.md).
 
@@ -28,7 +35,7 @@ Full original source sequence, about1m50s. Coaching begins at0:49. Stance, hip-s
 |[HISTORICAL — UCLA stance setup with reference](ucla-historical-stance-reference.webm)|8.0s|0.20MB|
 |[HISTORICAL — Healthfx context-to-coaching, one cue](healthfx-historical-context-one-cue.webm)|12.0s|0.10MB|
 
-Seven videos total **15.26MB**. VP9 WebM video; current uses Vorbis48kHz audio, historical versions retain Opus. Original display dimensions and timing retained; recompression is lossy. Sizes and hashes: [MANIFEST.json](MANIFEST.json). Download the file if GitHub does not play it inline.
+Eight archived videos total **16.60MB**. Current phone video is H264/AAC MP4. Earlier WebM versions retain their documented Vorbis/Opus audio. Original display dimensions and timing retained; recompression is lossy. Sizes and hashes: [MANIFEST.json](MANIFEST.json). Download the file if GitHub does not play it inline.
 
 ## Source credits and scope
 

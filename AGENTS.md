@@ -1,5 +1,8 @@
 # Mirror PT: current agent instructions
 
+Latest phone delivery: docs/review-videos/healthfx-squat-coaching.mp4 is the current29second exercise-only H264/AAC fast-start MP4 with4embedded American-male cues. Direct private playback http://100.64.230.61:8768/healthfx-coaching-v2/healthfx-squat-coaching.mp4 (existingTailscale required; existing24hreviewservice restarted,limits unchanged). Read PHONE_PLAYBACK.json under2026-11-06/reference-context-replay-v2. Prefer direct playable links and phone-compatible MP4 over GitHub blob preview; keep GitHub as archive. Trim to brief setup through3–5safterlastshownrep; demonstration videos need not contain3sets. No separate audio. Full-source WebM and historical scores preserved. No newposecalls/training.
+
+
 Latest delivered reference-context-replay-v2: complete Healthfx109.60sWebM with American male audio,measurement overlays and4naturallyqueued cues. Same fitted reference bank6950ba79; known squat context supports approximate component matching without exact endpoint veto. Newtorso affirmation uses actual67.4/67.6reference matches; preserved stance/hip-start cues unchanged. All40torso samples retained,ownfamily excluded; zero newposecalls/refits/neuraltraining.631tests+4subtests pass,two skips;13protected hashes and oldStageB scores unchanged. Read benchmarks/training-runs/2026-11-06/reference-context-replay-v2/RESULTS.md,CONTRACT.json,AUDIT.md and FINAL_MEDIA.json. Final video: docs/review-videos/healthfx-approximate-reference-coaching.webm. This is a completed known-context offline replay,not autonomous arbitrary-video/live validation. Earlier failed endpoint criteria remain historical; no further experiment follows automatically.
 
 

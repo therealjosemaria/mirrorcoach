@@ -1,5 +1,17 @@
 # Training and development protocol
 
+## Phone video delivery
+
+Deliver a phone-compatible H264/AAC MP4 with fast-start and audio embedded.
+Trim to brief relevant setup before the first demonstrated sequence,then3–5seconds
+after the last shown repetition. Do not require or search for three sets in an
+instructional demonstration. Keep relevant exercise context and embedded cue audio.
+Provide a verified direct-play link or native playable attachment; a GitHub blob
+listing is only an archive,not proof of playback. Verify MIME,byte-range seeking,
+full decode and audible speech windows. State private-network requirements and
+hosting lifetime honestly. Never publish a separate audio file.
+
+
 ## Approximate Reference Coaching Principle
 
 User clarification,6November2026. Aim for useful approximation to familiar,
