@@ -1,5 +1,16 @@
 # Training and development protocol
 
+## Guide during the movement
+
+For a known selected exercise, pace instruction and feedback with observations:
+provide a clear action prompt, respond to the movement and guide the return. A
+short “good” may affirm a supported component; it is not a claim that all aspects
+of form were observed. Give a specific, sourced adjustment when evidence supports
+it. Avoid redundant affirmations and overlapping speech. Invitations such as “try
+six” are goals,not counts of completed repetitions. Record which timing events
+were observed, which context was supplied and which components remain unseen.
+
+
 ## Teach before coaching
 
 For a selected exercise, give a concise, trainer-sourced introduction and setup

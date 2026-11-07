@@ -1,0 +1,30 @@
+{
+  "objective": "Guide a known squat with teaching, an evidence-based stance correction, lower prompt, stance-specific affirmation and return prompt, then invite six repetitions.",
+  "source_video": "docs/review-videos/healthfx-squat-coaching-michael.mp4",
+  "source_sha256": "aae46b50d216cff912870cfcfd6666ac7509af7236ae34b6a8cc5d8b7ce951ca",
+  "pose_trace_sha256": "05c885dae21a8065895f20c48918cd280fce67940fb969f999eb68d83d87735c",
+  "stance_trace_sha256": "10bdabadd5ea75e1c08cbe84389f82ef42c6a2c2ba6b7f173f7df82b3c45edd8",
+  "source_clock_origin": 47,
+  "intro_seconds": 22.733333333333334,
+  "known_exercise_and_front_view_supplied": true,
+  "sample_window": [
+    52.6,
+    58.8
+  ],
+  "movement_rule": "Lock an initial upright baseline from first valid sample; descent is two frames at least8deg more knee bend; return begins after at least20deg bend and two frames at least2deg above the minimum; standing is two frames within10deg of baseline. Both knee landmarks visibility >=0.8. No prediction or smoothing from future frames.",
+  "phase_labels": "Operational motion timings only; no claim of exact anatomical depth or general validated movement recognition.",
+  "outputs": [
+    "Let us begin, lower down.",
+    "Good stance. Now stand back up.",
+    "Now try six squats."
+  ],
+  "cue_policy": "Keep prior four teaching utterances and stance adjustment; condense redundant affirmations in the spoken sequence, with prior files and raw measurements preserved. Good stance is conditional on existing observed/retained stance match.",
+  "limits": {
+    "new_pose_calls": 0,
+    "neural_updates": 0,
+    "new_video_sources": 0,
+    "new_audio_publication": 0
+  },
+  "delivery": "One trimmed iPhone-compatible MP4 with Michael voice embedded and source-clock evidence visible.",
+  "exposure": "Known exposed Healthfx demonstration; threshold choices are exploratory, not a held-out validation."
+}
