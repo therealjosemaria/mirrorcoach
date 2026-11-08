@@ -1,5 +1,18 @@
 # Training and development protocol
 
+## Accepted language and model-assisted review
+
+Use [COACHING_LANGUAGE.md](COACHING_LANGUAGE.md) as the durable wording reference
+and `mirrorcoach/natural_squat_teaching.py` for reusable future presentation text.
+Gemini 3.8 Flash High reviews should include actual timestamped video frames and
+audio transcription, plus source/context guidance. Review findings for factual
+errors before adopting them; no automatic script changes, new posture rules or
+video generation follow. Keep instructions concise, pauses natural and feedback
+within the known exercise/set; exact phase timing is not mandatory. Preserve
+silence when no useful supported advice is needed. The frame/transcript route
+cannot assess voice tone or continuous motion. Prior videos and scores remain
+historical evidence under their original words and criteria.
+
 ## Guide during the movement
 
 For a known selected exercise, pace instruction and feedback with observations:

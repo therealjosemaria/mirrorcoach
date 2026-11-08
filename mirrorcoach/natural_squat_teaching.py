@@ -5,7 +5,7 @@ The caller supplies observed evidence; no pose or foot-direction detection occur
 
 INTRO = "Today we're going to learn how to do a squat."
 SETUP = "Place your feet about shoulder-width apart, with your toes slightly out."
-LOWER = "And as you lower, bend your knees, move your hips back, and keep your chest lifted."
+LOWER = "As you lower, move your hips back and keep your chest up."
 DEPTH = "Go as low as is comfortable, then come back up."
 
 
@@ -22,5 +22,5 @@ def feedback(*, stance=None, hips=None):
     if stance == 'matches':
         return 'Good stance.'
     if hips == 'matches':
-        return 'Good, your hips are moving back.'
+        return 'Good, hips back.'
     return None
