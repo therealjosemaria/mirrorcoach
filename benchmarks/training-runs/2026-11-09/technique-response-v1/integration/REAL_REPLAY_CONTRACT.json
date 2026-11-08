@@ -1,0 +1,11 @@
+{
+  "freeze": "before integration implementation and scoring",
+  "stable_samples": 2,
+  "sources": ["Healthfx front setup49/50 and confirmed54.0/54.2/54.4 plus58.4/58.6/58.8 jitter", "Healthfx torso67.4/67.6 retained bank matches", "PureGym hip3.6anchor through4.0/4.2/4.4/4.6"],
+  "expected_starts": ["Move your feet a little farther apart.", "That's it. Keep your feet there.", "Good, keep your chest up.", "Good, hips back."],
+  "assertions": ["exactly one stance correction", "two distinct observations before any initial cue", "no old jitter correction", "no duplicate component affirmation", "starts not before evidence", "playback starts acknowledged", "all cue evidence source-grounded", "separate explicit person/view contexts and native source clocks"],
+  "hip_single_case": "Healthfx single movement window may await confirmation; never pool it with Washington or PureGym to obtain stable2",
+  "audio": "No audio produced; estimated duration=max(1,0.3+word_count/2.5) seconds is a logical queue test only",
+  "budgets": {"new_pose_calls":0,"refits":0,"training":0,"new_downloads":0},
+  "torso": "Reuse current compatible bank intervals; changing per-query regions is not physical improvement evidence"
+}

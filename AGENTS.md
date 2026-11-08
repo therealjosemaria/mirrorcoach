@@ -1,3 +1,19 @@
+Latest technique-response-v1: three parallel component adapters plus shared
+response-history/causal queue and state-conditioned language. Original18 phrases
+preserved;34 distinct combined strings,16 additional. Real cached stance/hip/torso
+retention and21 fitted-bank positives preserved; progress/recurrence/overshoot/
+stagnation tests are synthetic, not real trainee validation. Gemini3.8FlashHigh
+reviewed text and sampled frames; unsupported reviewer spine/timing claims rejected.
+Kokoro-82M Michael eight phrases transcribe exactly (47 words) via Groq Whisper;
+measured-duration queue derivative preserves four cues. No newpose/refit/training.
+716tests+24subtests pass,twoexisting skips. One shared Healthfx session/queue
+replays allthree components at50.0/54.2/65.0/67.6s; independently audited.
+Activity/person/view/attempt context supplied, not floor/walking detection.
+No learned hip upper/reverse cue; no sourced torso lean-forward cue. Read
+benchmarks/training-runs/2026-11-09/technique-response-v1/RESULTS.md and
+review/ADJUDICATION.md before extending. Review2fps active/4fps disputed transitions;
+no change to pose inference rate. No new video without useful new evidence.
+
 # Mirror PT: current agent instructions
 
 Latest coaching-dictionary-v1: 18 source-grounded variants across stance width, hip-back and torso inclination, from 8 relevant existing instruction recordings in a 10-recording screen. Read docs/COACHING_LANGUAGE.md and benchmarks/training-runs/2026-11-09/coaching-dictionary-v1/RESULTS.md. mirrorcoach/coaching_dictionary.py maps six explicit admitted performance conditions to affirmation/adjustment alternatives; natural_squat_teaching.feedback prioritizes warranted adjustments over unrelated praise. Variant choice is explicit, not per-frame chatter. Gemini 3.8 Flash High reviewed candidates; two final torso edits followed its critique. 619 full tests plus 4 subtests passed (2 skips), then 17 focused tests passed after final wording edits. No new detection/training/video/threshold changes or expanded real corrective-accuracy claim.

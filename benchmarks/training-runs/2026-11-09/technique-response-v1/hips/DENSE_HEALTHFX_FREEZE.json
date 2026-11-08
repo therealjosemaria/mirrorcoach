@@ -1,0 +1,25 @@
+{
+  "frozen_before_new_adapter_replay": true,
+  "source": "t_QsjDtqHN4 Healthfx",
+  "raw_landmarks": "benchmarks/private/four-component-measurement-v2/POSE_TRACE.json",
+  "original_admission": "benchmarks/training-runs/2026-11-04/four-component-measurement-v2/CONTRACT.json; original S1 side-view descent64.2 through66.8, minimum knee bend10 and positive hip-back rule",
+  "setup_source_seconds": 64.2,
+  "current_source_seconds": [
+    64.8,
+    65.0
+  ],
+  "expected": [
+    "inside",
+    "inside"
+  ],
+  "selection_basis": "Two successive already-admitted dense early-lowering observations, not chosen by running a new model or changing a threshold. Distinct rawframes/windows; sharedanchor/correlated evidence, not two independent people or repetitions. Old HF pair64.6->65.666667 is not duplicated.",
+  "locking": "Use existing LockedHipLeg setup64.2; retain same leg and image dimensions for both current measurements. If setup/inputs unavailable or dimensions differ, report gap.",
+  "criteria": "Both adapter responses inside, affirmation Good, hips back.; derived deltas agree numerically with historical dense hip measurements; no raw reconstruction from output labels",
+  "caps": {
+    "new_pose_calls": 0,
+    "training": 0,
+    "new_labels": 0,
+    "threshold_changes": 0
+  },
+  "context": "Same woman,continuous side-view S1 Healthfx bout,pre-admitted lowering; phase/context supplied,not automatically detected."
+}

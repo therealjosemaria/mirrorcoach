@@ -1,0 +1,508 @@
+{
+  "passed": true,
+  "real_cases": [
+    {
+      "case_id": "HF_FOLLOW",
+      "name": "Healthfx \u2014 Body Squat, a physiotherapy perspective \u2014 side view",
+      "source_seconds": [
+        64.6,
+        65.666667
+      ],
+      "evidence_kind": "real_cached_exposed_positive",
+      "expected": "inside",
+      "passed": true,
+      "result": {
+        "component": "hips",
+        "relation": "inside",
+        "value": 9.78240966796875,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 0.0,
+        "reference_id": "hip-practice-direction-v1",
+        "evidence_id": "HF_FOLLOW",
+        "correction": null,
+        "affirmation": "Good, hips back.",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "positive projected hip-back movement with admitted knee bending",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 59.15922383575307,
+          "hip_back_change_pixels": 9.78240966796875
+        }
+      }
+    },
+    {
+      "case_id": "WA_FOLLOW",
+      "name": "Washington Park Chiropractic \u2014 Air Squat \u2014 side view",
+      "source_seconds": [
+        37.245125,
+        39.665125
+      ],
+      "evidence_kind": "real_cached_exposed_positive",
+      "expected": "inside",
+      "passed": true,
+      "result": {
+        "component": "hips",
+        "relation": "inside",
+        "value": 14.568824768066406,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 0.0,
+        "reference_id": "hip-practice-direction-v1",
+        "evidence_id": "WA_FOLLOW",
+        "correction": null,
+        "affirmation": "Good, hips back.",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "positive projected hip-back movement with admitted knee bending",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 31.08021337222206,
+          "hip_back_change_pixels": 14.568824768066406
+        }
+      }
+    },
+    {
+      "case_id": "PureGym-4.0",
+      "name": "PureGym \u2014 How to bodyweight squat",
+      "source_seconds": [
+        3.6,
+        4.0
+      ],
+      "evidence_kind": "real_cached_exposed_positive",
+      "expected": "inside",
+      "passed": true,
+      "result": {
+        "component": "hips",
+        "relation": "inside",
+        "value": 34.79970932006836,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 0.0,
+        "reference_id": "PureGym-locked-direction-v1",
+        "evidence_id": "PureGym-4.0",
+        "correction": null,
+        "affirmation": "Good, hips back.",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "positive projected hip-back movement with admitted knee bending",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 55.00220356038837,
+          "hip_back_change_pixels": 34.79970932006836
+        }
+      }
+    },
+    {
+      "case_id": "PureGym-4.2",
+      "name": "PureGym \u2014 How to bodyweight squat",
+      "source_seconds": [
+        3.6,
+        4.2
+      ],
+      "evidence_kind": "real_cached_exposed_positive",
+      "expected": "inside",
+      "passed": true,
+      "result": {
+        "component": "hips",
+        "relation": "inside",
+        "value": 43.412742614746094,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 0.0,
+        "reference_id": "PureGym-locked-direction-v1",
+        "evidence_id": "PureGym-4.2",
+        "correction": null,
+        "affirmation": "Good, hips back.",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "positive projected hip-back movement with admitted knee bending",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 74.54765357220646,
+          "hip_back_change_pixels": 43.412742614746094
+        }
+      }
+    },
+    {
+      "case_id": "PureGym-4.4",
+      "name": "PureGym \u2014 How to bodyweight squat",
+      "source_seconds": [
+        3.6,
+        4.4
+      ],
+      "evidence_kind": "real_cached_exposed_positive",
+      "expected": "inside",
+      "passed": true,
+      "result": {
+        "component": "hips",
+        "relation": "inside",
+        "value": 51.857051849365234,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 0.0,
+        "reference_id": "PureGym-locked-direction-v1",
+        "evidence_id": "PureGym-4.4",
+        "correction": null,
+        "affirmation": "Good, hips back.",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "positive projected hip-back movement with admitted knee bending",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 90.06837062601812,
+          "hip_back_change_pixels": 51.857051849365234
+        }
+      }
+    },
+    {
+      "case_id": "PureGym-4.6",
+      "name": "PureGym \u2014 How to bodyweight squat",
+      "source_seconds": [
+        3.6,
+        4.6
+      ],
+      "evidence_kind": "real_cached_exposed_positive",
+      "expected": "inside",
+      "passed": true,
+      "result": {
+        "component": "hips",
+        "relation": "inside",
+        "value": 55.2899169921875,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 0.0,
+        "reference_id": "PureGym-locked-direction-v1",
+        "evidence_id": "PureGym-4.6",
+        "correction": null,
+        "affirmation": "Good, hips back.",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "positive projected hip-back movement with admitted knee bending",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 92.6186867742297,
+          "hip_back_change_pixels": 55.2899169921875
+        }
+      }
+    }
+  ],
+  "synthetic_cases": [
+    {
+      "case_id": "initial_no_back",
+      "evidence_kind": "synthetic",
+      "expected": "below",
+      "passed": true,
+      "result": {
+        "component": "hips",
+        "relation": "below",
+        "value": -12,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 12,
+        "reference_id": "synthetic-fixed-window",
+        "evidence_id": "initial_no_back",
+        "correction": "As you lower, move your hips back.",
+        "affirmation": null,
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "admitted lowering lacks positive projected hip-back movement",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 50,
+          "hip_back_change_pixels": -12
+        }
+      }
+    },
+    {
+      "case_id": "toward_back_but_still_forward",
+      "evidence_kind": "synthetic",
+      "expected": "below",
+      "passed": true,
+      "result": {
+        "component": "hips",
+        "relation": "below",
+        "value": -6,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 6,
+        "reference_id": "synthetic-fixed-window",
+        "evidence_id": "toward_back_but_still_forward",
+        "correction": "As you lower, move your hips back.",
+        "affirmation": null,
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "admitted lowering lacks positive projected hip-back movement",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 50,
+          "hip_back_change_pixels": -6
+        }
+      }
+    },
+    {
+      "case_id": "stagnation",
+      "evidence_kind": "synthetic",
+      "expected": "below",
+      "passed": true,
+      "result": {
+        "component": "hips",
+        "relation": "below",
+        "value": -6,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 6,
+        "reference_id": "synthetic-fixed-window",
+        "evidence_id": "stagnation",
+        "correction": "As you lower, move your hips back.",
+        "affirmation": null,
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "admitted lowering lacks positive projected hip-back movement",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 50,
+          "hip_back_change_pixels": -6
+        }
+      }
+    },
+    {
+      "case_id": "following",
+      "evidence_kind": "synthetic",
+      "expected": "inside",
+      "passed": true,
+      "result": {
+        "component": "hips",
+        "relation": "inside",
+        "value": 8,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 0.0,
+        "reference_id": "synthetic-fixed-window",
+        "evidence_id": "following",
+        "correction": null,
+        "affirmation": "Good, hips back.",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "positive projected hip-back movement with admitted knee bending",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 50,
+          "hip_back_change_pixels": 8
+        }
+      }
+    },
+    {
+      "case_id": "recurrence",
+      "evidence_kind": "synthetic",
+      "expected": "below",
+      "passed": true,
+      "result": {
+        "component": "hips",
+        "relation": "below",
+        "value": -4,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 4,
+        "reference_id": "synthetic-fixed-window",
+        "evidence_id": "recurrence",
+        "correction": "As you lower, move your hips back.",
+        "affirmation": null,
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "admitted lowering lacks positive projected hip-back movement",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 50,
+          "hip_back_change_pixels": -4
+        }
+      }
+    },
+    {
+      "case_id": "ascent_is_not_lowering",
+      "evidence_kind": "synthetic",
+      "expected": "unavailable",
+      "passed": true,
+      "result": {
+        "component": "hips",
+        "relation": "unavailable",
+        "value": null,
+        "lower": 0.0,
+        "upper": null,
+        "distance": null,
+        "reference_id": "synthetic-fixed-window",
+        "evidence_id": "ascent_is_not_lowering",
+        "correction": null,
+        "affirmation": null,
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "caller-supplied phase is not an admitted lowering window",
+        "phase": "ascent",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels"
+      }
+    },
+    {
+      "case_id": "explicit_floor_context",
+      "evidence_kind": "synthetic",
+      "expected": "unavailable",
+      "passed": true,
+      "result": {
+        "component": "hips",
+        "relation": "unavailable",
+        "value": null,
+        "lower": 0.0,
+        "upper": null,
+        "distance": null,
+        "reference_id": "synthetic-fixed-window",
+        "evidence_id": "explicit_floor_context",
+        "correction": null,
+        "affirmation": null,
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "context/actor/view/leg/window compatibility not admitted",
+        "phase": "floor",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels"
+      }
+    },
+    {
+      "case_id": "unsupported_upper_direction",
+      "evidence_kind": "synthetic",
+      "expected": "above with no spoken cue",
+      "passed": true,
+      "result": {
+        "component": "hips",
+        "relation": "above",
+        "value": 15,
+        "lower": 0.0,
+        "upper": 10,
+        "distance": 5,
+        "reference_id": "synthetic-upper-only",
+        "evidence_id": "unsupported_upper_direction",
+        "correction": null,
+        "affirmation": null,
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "outside selected upper; reverse-direction coaching unsupported",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": "lowering",
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 50,
+          "hip_back_change_pixels": 15
+        }
+      }
+    }
+  ],
+  "protected_sha256": {
+    "benchmarks/training-runs/2026-11-04/hip-practice-baseline-v1/CONTRACT.json": "7e9aa66dada382fff3def6521cc3eb10eeaa3a4ec23ee325575d702242c9b719",
+    "benchmarks/training-runs/2026-11-05/visible-leg-lock-v1/REPLAY.json": "60b4e91503268527a2c4d27553230ea9ce40691f98302e94a468bbefc55027cc",
+    "mirrorcoach/hip_practice.py": "2ad85abcc1c733324bbe1c9c201c5aa19f7f66b479cc181840b9eee9e47d857f",
+    "mirrorcoach/locked_hip_leg.py": "c71a2a33f9c0dbc915803312fab23abb8ca61c4b639a3ac978f1dbed04002053",
+    "benchmarks/private/hip-back-guidance-v1/full0.json": "638e8fcc136e12f25d6e1a163c3281be3ef17f025c320270b606e4c539f1466d",
+    "benchmarks/private/hip-back-guidance-v1/full1.json": "834ea42172f5e31447e21d20c6b86f2a2507a14344d2b4b53c34d7614d003e08",
+    "benchmarks/private/hip-back-transfer-v1/frame0.json": "ccd039b7c419f77753c9a20e76eb50e01e33f10232e3d4ad27a5dfa7552bcf9b",
+    "benchmarks/private/hip-back-transfer-v1/frame1.json": "80dd7a6da075aa0e9372ca75d7f179b24467b14efba48538b5cb49ea3772dde1"
+  },
+  "protected_unchanged": true,
+  "new_pose_calls": 0,
+  "training_updates": 0,
+  "reference_fits": 0,
+  "source_downloads": 0,
+  "review_model_calls": 0,
+  "scope": "Exposed cached following regressions and labelled synthetic controls; not real corrective accuracy."
+}

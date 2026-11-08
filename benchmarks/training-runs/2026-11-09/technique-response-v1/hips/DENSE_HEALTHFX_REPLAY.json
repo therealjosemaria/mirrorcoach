@@ -1,0 +1,174 @@
+{
+  "passed": true,
+  "observations": [
+    {
+      "source_seconds": 64.8,
+      "anchor_source_seconds": 64.2,
+      "current_id": "side-1944",
+      "anchor_id": "side-1926",
+      "rep_id": "S1",
+      "actor": "Healthfx-demonstrator",
+      "view": "near_side_image_left",
+      "image_size": [
+        384,
+        192
+      ],
+      "locked_side": "left",
+      "locked_indices": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "evidence_kind": "real_cached_previously_admitted",
+      "first": {
+        "observable": true,
+        "hip_y_pixels": 81.20809936523438,
+        "hip_relative_ankle_x_pixels": 4.373313903808594,
+        "knee_internal_degrees": 172.40004993256485,
+        "minimum_visibility": 0.9789962768554688
+      },
+      "second": {
+        "observable": true,
+        "hip_y_pixels": 87.54738807678223,
+        "hip_relative_ankle_x_pixels": 16.266380310058594,
+        "knee_internal_degrees": 145.31910362195023,
+        "minimum_visibility": 0.9152162671089172
+      },
+      "adapter_kwargs": {
+        "facing": "image_left",
+        "phase": "lowering",
+        "reference_id": "Healthfx-S1-prefix-64.2",
+        "evidence_id": "side-1944",
+        "context_compatible": true,
+        "minimum_bend": 10.0
+      },
+      "result": {
+        "component": "hips",
+        "relation": "inside",
+        "value": 11.89306640625,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 0.0,
+        "reference_id": "Healthfx-S1-prefix-64.2",
+        "evidence_id": "side-1944",
+        "correction": null,
+        "affirmation": "Good, hips back.",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "positive projected hip-back movement with admitted knee bending",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 27.08094631061462,
+          "hip_back_change_pixels": 11.89306640625
+        }
+      },
+      "expected": "inside",
+      "old_geometry_agrees": true,
+      "passed": true
+    },
+    {
+      "source_seconds": 65.0,
+      "anchor_source_seconds": 64.2,
+      "current_id": "side-1950",
+      "anchor_id": "side-1926",
+      "rep_id": "S1",
+      "actor": "Healthfx-demonstrator",
+      "view": "near_side_image_left",
+      "image_size": [
+        384,
+        192
+      ],
+      "locked_side": "left",
+      "locked_indices": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "evidence_kind": "real_cached_previously_admitted",
+      "first": {
+        "observable": true,
+        "hip_y_pixels": 81.20809936523438,
+        "hip_relative_ankle_x_pixels": 4.373313903808594,
+        "knee_internal_degrees": 172.40004993256485,
+        "minimum_visibility": 0.9789962768554688
+      },
+      "second": {
+        "observable": true,
+        "hip_y_pixels": 92.4254379272461,
+        "hip_relative_ankle_x_pixels": 19.013832092285156,
+        "knee_internal_degrees": 129.02044084539787,
+        "minimum_visibility": 0.9529755115509033
+      },
+      "adapter_kwargs": {
+        "facing": "image_left",
+        "phase": "lowering",
+        "reference_id": "Healthfx-S1-prefix-64.2",
+        "evidence_id": "side-1950",
+        "context_compatible": true,
+        "minimum_bend": 10.0
+      },
+      "result": {
+        "component": "hips",
+        "relation": "inside",
+        "value": 14.640518188476562,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 0.0,
+        "reference_id": "Healthfx-S1-prefix-64.2",
+        "evidence_id": "side-1950",
+        "correction": null,
+        "affirmation": "Good, hips back.",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "positive projected hip-back movement with admitted knee bending",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 43.37960908716698,
+          "hip_back_change_pixels": 14.640518188476562
+        }
+      },
+      "expected": "inside",
+      "old_geometry_agrees": true,
+      "passed": true
+    }
+  ],
+  "protected_sha256": {
+    "benchmarks/private/four-component-measurement-v2/POSE_TRACE.json": "05c885dae21a8065895f20c48918cd280fce67940fb969f999eb68d83d87735c",
+    "benchmarks/training-runs/2026-11-04/four-component-measurement-v2/CONTRACT.json": "a7b6b7986d97bb6997b87784bb3c1146d67c0a46f93f75654a9e764e0af6ae49",
+    "benchmarks/training-runs/2026-11-04/four-component-measurement-v2/MEASUREMENTS.json": "d9f0220b50c04638592845c367dbbcecf67e9e3b47900e5788bb07b84825fff7",
+    "mirrorcoach/hip_practice.py": "2ad85abcc1c733324bbe1c9c201c5aa19f7f66b479cc181840b9eee9e47d857f",
+    "mirrorcoach/locked_hip_leg.py": "c71a2a33f9c0dbc915803312fab23abb8ca61c4b639a3ac978f1dbed04002053"
+  },
+  "protected_unchanged": true,
+  "source_id": "t_QsjDtqHN4",
+  "source_name": "Healthfx \u2014 Body Squat, a physiotherapy perspective",
+  "same_bout": true,
+  "distinct_current_frames": true,
+  "independent_samples": false,
+  "source_context": "S1 side-view lowering; prior admitted operational window and fixed model-left leg",
+  "caveat": "Two correlated prefix windows share the same setup; not new human labels, independent reps, correction examples or phase recognition.",
+  "new_pose_calls": 0,
+  "training": 0,
+  "reference_fits": 0,
+  "new_labels": 0,
+  "threshold_changes": 0,
+  "reproducible": true
+}

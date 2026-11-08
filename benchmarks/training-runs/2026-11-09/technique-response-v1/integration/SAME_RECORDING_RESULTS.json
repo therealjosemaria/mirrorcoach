@@ -1,0 +1,1019 @@
+{
+  "passed": true,
+  "source": "Healthfx \u2014 Body Squat, a physiotherapy perspective",
+  "source_id": "t_QsjDtqHN4",
+  "new_pose_calls": 0,
+  "training": 0,
+  "refits": 0,
+  "session_instances": 1,
+  "queue_instances": 1,
+  "three_components": true,
+  "trace": [
+    {
+      "source_pts_seconds": 49.0,
+      "input_assessment": {
+        "component": "stance",
+        "relation": "below",
+        "value": 0.5977766691418702,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.3022233308581298,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1470",
+        "correction": "Move your feet a little farther apart.",
+        "affirmation": null,
+        "reason": "narrower_than_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "packet": {
+        "events": [],
+        "states": {
+          "stance": {
+            "state": "awaiting_confirmation",
+            "relation": "below"
+          }
+        },
+        "invalidate_all": true,
+        "invalidate_components": [
+          "stance",
+          "stance"
+        ],
+        "context_id": "Healthfx:front:setup",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "queue_start": null
+    },
+    {
+      "source_pts_seconds": 50.0,
+      "input_assessment": {
+        "component": "stance",
+        "relation": "below",
+        "value": 0.58451105120279,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.31548894879721,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1500",
+        "correction": "Move your feet a little farther apart.",
+        "affirmation": null,
+        "reason": "narrower_than_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "packet": {
+        "events": [
+          {
+            "id": "technique-1",
+            "component": "stance",
+            "message": "Move your feet a little farther apart.",
+            "outcome": "adjustment",
+            "evidence_time": 50.0,
+            "context_id": "Healthfx:front:setup",
+            "response_state": "needs_adjustment",
+            "reference_id": "Healthfx-front55.2-selected-width",
+            "attempt_id": "known_squat_demonstration",
+            "evidence": {
+              "component": "stance",
+              "relation": "below",
+              "value": 0.58451105120279,
+              "lower": 0.9,
+              "upper": 1.1,
+              "distance": 0.31548894879721,
+              "reference_id": "Healthfx-front55.2-selected-width",
+              "evidence_id": "front-1500",
+              "correction": "Move your feet a little farther apart.",
+              "affirmation": null,
+              "reason": "narrower_than_selected_target",
+              "source_ids": [
+                "t_QsjDtqHN4",
+                "9jzO-mRvLok",
+                "MdUaeVJGyR0",
+                "AjS8ibRzTiU"
+              ]
+            }
+          }
+        ],
+        "states": {
+          "stance": {
+            "state": "needs_adjustment",
+            "relation": "below",
+            "distance": 0.31548894879721,
+            "reminders": 0
+          }
+        },
+        "invalidate_all": false,
+        "invalidate_components": [],
+        "context_id": "Healthfx:front:setup",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "queue_start": {
+        "id": "technique-1",
+        "component": "stance",
+        "message": "Move your feet a little farther apart.",
+        "outcome": "adjustment",
+        "evidence_time": 50.0,
+        "context_id": "Healthfx:front:setup",
+        "response_state": "needs_adjustment",
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "attempt_id": "known_squat_demonstration",
+        "evidence": {
+          "component": "stance",
+          "relation": "below",
+          "value": 0.58451105120279,
+          "lower": 0.9,
+          "upper": 1.1,
+          "distance": 0.31548894879721,
+          "reference_id": "Healthfx-front55.2-selected-width",
+          "evidence_id": "front-1500",
+          "correction": "Move your feet a little farther apart.",
+          "affirmation": null,
+          "reason": "narrower_than_selected_target",
+          "source_ids": [
+            "t_QsjDtqHN4",
+            "9jzO-mRvLok",
+            "MdUaeVJGyR0",
+            "AjS8ibRzTiU"
+          ]
+        },
+        "duration_seconds": 2.496,
+        "start": 50.0,
+        "end": 52.496
+      }
+    },
+    {
+      "source_pts_seconds": 54.0,
+      "input_assessment": {
+        "component": "stance",
+        "relation": "inside",
+        "value": 0.9158680336709721,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.0,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1620",
+        "correction": null,
+        "affirmation": "Good stance.",
+        "reason": "matches_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "packet": {
+        "events": [],
+        "states": {
+          "stance": {
+            "state": "awaiting_confirmation",
+            "relation": "inside"
+          }
+        },
+        "invalidate_all": false,
+        "invalidate_components": [
+          "stance"
+        ],
+        "context_id": "Healthfx:front:setup",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "queue_start": null
+    },
+    {
+      "source_pts_seconds": 54.2,
+      "input_assessment": {
+        "component": "stance",
+        "relation": "inside",
+        "value": 0.9633836032385538,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.0,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1626",
+        "correction": null,
+        "affirmation": "Good stance.",
+        "reason": "matches_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "packet": {
+        "events": [
+          {
+            "id": "technique-2",
+            "component": "stance",
+            "message": "That's it. Keep your feet there.",
+            "outcome": "affirmation",
+            "evidence_time": 54.2,
+            "context_id": "Healthfx:front:setup",
+            "response_state": "corrected",
+            "reference_id": "Healthfx-front55.2-selected-width",
+            "attempt_id": "known_squat_demonstration",
+            "evidence": {
+              "component": "stance",
+              "relation": "inside",
+              "value": 0.9633836032385538,
+              "lower": 0.9,
+              "upper": 1.1,
+              "distance": 0.0,
+              "reference_id": "Healthfx-front55.2-selected-width",
+              "evidence_id": "front-1626",
+              "correction": null,
+              "affirmation": "Good stance.",
+              "reason": "matches_selected_target",
+              "source_ids": [
+                "t_QsjDtqHN4",
+                "9jzO-mRvLok",
+                "MdUaeVJGyR0",
+                "AjS8ibRzTiU"
+              ]
+            }
+          }
+        ],
+        "states": {
+          "stance": {
+            "state": "corrected",
+            "relation": "inside",
+            "distance": 0.0,
+            "reminders": 0
+          }
+        },
+        "invalidate_all": false,
+        "invalidate_components": [],
+        "context_id": "Healthfx:front:setup",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "queue_start": {
+        "id": "technique-2",
+        "component": "stance",
+        "message": "That's it. Keep your feet there.",
+        "outcome": "affirmation",
+        "evidence_time": 54.2,
+        "context_id": "Healthfx:front:setup",
+        "response_state": "corrected",
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "attempt_id": "known_squat_demonstration",
+        "evidence": {
+          "component": "stance",
+          "relation": "inside",
+          "value": 0.9633836032385538,
+          "lower": 0.9,
+          "upper": 1.1,
+          "distance": 0.0,
+          "reference_id": "Healthfx-front55.2-selected-width",
+          "evidence_id": "front-1626",
+          "correction": null,
+          "affirmation": "Good stance.",
+          "reason": "matches_selected_target",
+          "source_ids": [
+            "t_QsjDtqHN4",
+            "9jzO-mRvLok",
+            "MdUaeVJGyR0",
+            "AjS8ibRzTiU"
+          ]
+        },
+        "duration_seconds": 1.7493333333333334,
+        "start": 54.2,
+        "end": 55.949333333333335
+      }
+    },
+    {
+      "source_pts_seconds": 54.4,
+      "input_assessment": {
+        "component": "stance",
+        "relation": "inside",
+        "value": 0.974711001635184,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.0,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1632",
+        "correction": null,
+        "affirmation": "Good stance.",
+        "reason": "matches_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "packet": {
+        "events": [],
+        "states": {
+          "stance": {
+            "state": "maintained",
+            "relation": "inside",
+            "distance": 0.0,
+            "reminders": 0
+          }
+        },
+        "invalidate_all": false,
+        "invalidate_components": [],
+        "context_id": "Healthfx:front:setup",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "queue_start": null
+    },
+    {
+      "source_pts_seconds": 58.4,
+      "input_assessment": {
+        "component": "stance",
+        "relation": "unavailable",
+        "value": 0.8875038319655314,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": null,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1752",
+        "correction": null,
+        "affirmation": null,
+        "reason": "placement_not_confirmed",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "packet": {
+        "events": [],
+        "states": {
+          "stance": {
+            "state": "unavailable",
+            "retained_relation": "inside"
+          }
+        },
+        "invalidate_all": false,
+        "invalidate_components": [
+          "stance"
+        ],
+        "context_id": "Healthfx:front:setup",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "queue_start": null
+    },
+    {
+      "source_pts_seconds": 58.6,
+      "input_assessment": {
+        "component": "stance",
+        "relation": "unavailable",
+        "value": 0.8372995126359642,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": null,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1758",
+        "correction": null,
+        "affirmation": null,
+        "reason": "placement_not_confirmed",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "packet": {
+        "events": [],
+        "states": {
+          "stance": {
+            "state": "unavailable",
+            "retained_relation": "inside"
+          }
+        },
+        "invalidate_all": false,
+        "invalidate_components": [
+          "stance"
+        ],
+        "context_id": "Healthfx:front:setup",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "queue_start": null
+    },
+    {
+      "source_pts_seconds": 58.8,
+      "input_assessment": {
+        "component": "stance",
+        "relation": "unavailable",
+        "value": 0.8387544343652136,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": null,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1764",
+        "correction": null,
+        "affirmation": null,
+        "reason": "placement_not_confirmed",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "packet": {
+        "events": [],
+        "states": {
+          "stance": {
+            "state": "unavailable",
+            "retained_relation": "inside"
+          }
+        },
+        "invalidate_all": false,
+        "invalidate_components": [
+          "stance"
+        ],
+        "context_id": "Healthfx:front:setup",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "queue_start": null
+    },
+    {
+      "source_pts_seconds": 62.8,
+      "input_assessment": null,
+      "packet": {
+        "events": [],
+        "states": {},
+        "invalidate_all": true,
+        "invalidate_components": [],
+        "context_id": "Healthfx:front:setup",
+        "activity": "paused",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "paused"
+      },
+      "queue_start": null
+    },
+    {
+      "source_pts_seconds": 64.8,
+      "input_assessment": {
+        "component": "hips",
+        "relation": "inside",
+        "value": 11.89306640625,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 0.0,
+        "reference_id": "Healthfx-S1-prefix-64.2",
+        "evidence_id": "side-1944",
+        "correction": null,
+        "affirmation": "Good, hips back.",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "positive projected hip-back movement with admitted knee bending",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 27.08094631061462,
+          "hip_back_change_pixels": 11.89306640625
+        }
+      },
+      "packet": {
+        "events": [],
+        "states": {
+          "hips": {
+            "state": "awaiting_confirmation",
+            "relation": "inside"
+          }
+        },
+        "invalidate_all": true,
+        "invalidate_components": [
+          "hips",
+          "hips"
+        ],
+        "context_id": "Healthfx:near-side:known-squat",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "queue_start": null
+    },
+    {
+      "source_pts_seconds": 65.0,
+      "input_assessment": {
+        "component": "hips",
+        "relation": "inside",
+        "value": 14.640518188476562,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 0.0,
+        "reference_id": "Healthfx-S1-prefix-64.2",
+        "evidence_id": "side-1950",
+        "correction": null,
+        "affirmation": "Good, hips back.",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "positive projected hip-back movement with admitted knee bending",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 43.37960908716698,
+          "hip_back_change_pixels": 14.640518188476562
+        }
+      },
+      "packet": {
+        "events": [
+          {
+            "id": "technique-3",
+            "component": "hips",
+            "message": "Good, hips back.",
+            "outcome": "affirmation",
+            "evidence_time": 65.0,
+            "context_id": "Healthfx:near-side:known-squat",
+            "response_state": "accepted",
+            "reference_id": "Healthfx-S1-prefix-64.2",
+            "attempt_id": "known_squat_demonstration",
+            "evidence": {
+              "component": "hips",
+              "relation": "inside",
+              "value": 14.640518188476562,
+              "lower": 0.0,
+              "upper": null,
+              "distance": 0.0,
+              "reference_id": "Healthfx-S1-prefix-64.2",
+              "evidence_id": "side-1950",
+              "correction": null,
+              "affirmation": "Good, hips back.",
+              "source_ids": [
+                "t_QsjDtqHN4",
+                "MdUaeVJGyR0",
+                "AjS8ibRzTiU"
+              ],
+              "reason": "positive projected hip-back movement with admitted knee bending",
+              "phase": "lowering",
+              "context_supplied": true,
+              "reference_phase": null,
+              "lower_inclusive": false,
+              "units": "pixels",
+              "evidence": {
+                "knee_bend_change_degrees": 43.37960908716698,
+                "hip_back_change_pixels": 14.640518188476562
+              }
+            }
+          }
+        ],
+        "states": {
+          "hips": {
+            "state": "accepted",
+            "relation": "inside",
+            "distance": 0.0,
+            "reminders": 0
+          }
+        },
+        "invalidate_all": false,
+        "invalidate_components": [],
+        "context_id": "Healthfx:near-side:known-squat",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "queue_start": {
+        "id": "technique-3",
+        "component": "hips",
+        "message": "Good, hips back.",
+        "outcome": "affirmation",
+        "evidence_time": 65.0,
+        "context_id": "Healthfx:near-side:known-squat",
+        "response_state": "accepted",
+        "reference_id": "Healthfx-S1-prefix-64.2",
+        "attempt_id": "known_squat_demonstration",
+        "evidence": {
+          "component": "hips",
+          "relation": "inside",
+          "value": 14.640518188476562,
+          "lower": 0.0,
+          "upper": null,
+          "distance": 0.0,
+          "reference_id": "Healthfx-S1-prefix-64.2",
+          "evidence_id": "side-1950",
+          "correction": null,
+          "affirmation": "Good, hips back.",
+          "source_ids": [
+            "t_QsjDtqHN4",
+            "MdUaeVJGyR0",
+            "AjS8ibRzTiU"
+          ],
+          "reason": "positive projected hip-back movement with admitted knee bending",
+          "phase": "lowering",
+          "context_supplied": true,
+          "reference_phase": null,
+          "lower_inclusive": false,
+          "units": "pixels",
+          "evidence": {
+            "knee_bend_change_degrees": 43.37960908716698,
+            "hip_back_change_pixels": 14.640518188476562
+          }
+        },
+        "duration_seconds": 1.216,
+        "start": 65.0,
+        "end": 66.216
+      }
+    },
+    {
+      "source_pts_seconds": 67.4,
+      "input_assessment": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 27.244186351202117,
+        "lower": 18.59225683764948,
+        "upper": 55.41544316397633,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-67.4",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.59225683764948,
+            55.41544316397633
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "packet": {
+        "events": [],
+        "states": {
+          "torso": {
+            "state": "awaiting_confirmation",
+            "relation": "inside"
+          }
+        },
+        "invalidate_all": false,
+        "invalidate_components": [
+          "torso",
+          "torso"
+        ],
+        "context_id": "Healthfx:near-side:known-squat",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "queue_start": null
+    },
+    {
+      "source_pts_seconds": 67.6,
+      "input_assessment": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 21.13946940754565,
+        "lower": 18.752342565538143,
+        "upper": 55.255357436087664,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-67.6",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.752342565538143,
+            55.255357436087664
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "packet": {
+        "events": [
+          {
+            "id": "technique-4",
+            "component": "torso",
+            "message": "Good, keep your chest up.",
+            "outcome": "affirmation",
+            "evidence_time": 67.6,
+            "context_id": "Healthfx:near-side:known-squat",
+            "response_state": "accepted",
+            "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+            "attempt_id": "known_squat_demonstration",
+            "evidence": {
+              "component": "torso",
+              "relation": "inside",
+              "value": 21.13946940754565,
+              "lower": 18.752342565538143,
+              "upper": 55.255357436087664,
+              "distance": 0.0,
+              "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+              "evidence_id": "retained-healthfx-67.6",
+              "correction": null,
+              "affirmation": "Good, keep your chest up.",
+              "reason": "matches_selected_compatible_reference",
+              "source_ids": [
+                "t_QsjDtqHN4",
+                "MdUaeVJGyR0",
+                "AjS8ibRzTiU"
+              ],
+              "direction": null,
+              "cue_supported": true,
+              "context_origin": "caller_supplied",
+              "unit": "degrees_from_vertical",
+              "accepted_intervals": [
+                [
+                  18.752342565538143,
+                  55.255357436087664
+                ]
+              ],
+              "selected_interval": 0,
+              "reference_selection": "caller_supplied_compatible_bank_regions"
+            }
+          }
+        ],
+        "states": {
+          "torso": {
+            "state": "accepted",
+            "relation": "inside",
+            "distance": 0.0,
+            "reminders": 0
+          }
+        },
+        "invalidate_all": false,
+        "invalidate_components": [
+          "torso"
+        ],
+        "context_id": "Healthfx:near-side:known-squat",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "queue_start": {
+        "id": "technique-4",
+        "component": "torso",
+        "message": "Good, keep your chest up.",
+        "outcome": "affirmation",
+        "evidence_time": 67.6,
+        "context_id": "Healthfx:near-side:known-squat",
+        "response_state": "accepted",
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "attempt_id": "known_squat_demonstration",
+        "evidence": {
+          "component": "torso",
+          "relation": "inside",
+          "value": 21.13946940754565,
+          "lower": 18.752342565538143,
+          "upper": 55.255357436087664,
+          "distance": 0.0,
+          "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+          "evidence_id": "retained-healthfx-67.6",
+          "correction": null,
+          "affirmation": "Good, keep your chest up.",
+          "reason": "matches_selected_compatible_reference",
+          "source_ids": [
+            "t_QsjDtqHN4",
+            "MdUaeVJGyR0",
+            "AjS8ibRzTiU"
+          ],
+          "direction": null,
+          "cue_supported": true,
+          "context_origin": "caller_supplied",
+          "unit": "degrees_from_vertical",
+          "accepted_intervals": [
+            [
+              18.752342565538143,
+              55.255357436087664
+            ]
+          ],
+          "selected_interval": 0,
+          "reference_selection": "caller_supplied_compatible_bank_regions"
+        },
+        "duration_seconds": 1.4933333333333334,
+        "start": 67.6,
+        "end": 69.09333333333333
+      }
+    },
+    {
+      "source_pts_seconds": 73.0,
+      "input_assessment": null,
+      "packet": {
+        "events": [],
+        "states": {},
+        "invalidate_all": true,
+        "invalidate_components": [],
+        "context_id": "Healthfx:near-side:known-squat",
+        "activity": "ended",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "new_context_required"
+      },
+      "queue_start": null
+    }
+  ],
+  "queue_starts": [
+    {
+      "id": "technique-1",
+      "component": "stance",
+      "message": "Move your feet a little farther apart.",
+      "outcome": "adjustment",
+      "evidence_time": 50.0,
+      "context_id": "Healthfx:front:setup",
+      "response_state": "needs_adjustment",
+      "reference_id": "Healthfx-front55.2-selected-width",
+      "attempt_id": "known_squat_demonstration",
+      "evidence": {
+        "component": "stance",
+        "relation": "below",
+        "value": 0.58451105120279,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.31548894879721,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1500",
+        "correction": "Move your feet a little farther apart.",
+        "affirmation": null,
+        "reason": "narrower_than_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "duration_seconds": 2.496,
+      "start": 50.0,
+      "end": 52.496
+    },
+    {
+      "id": "technique-2",
+      "component": "stance",
+      "message": "That's it. Keep your feet there.",
+      "outcome": "affirmation",
+      "evidence_time": 54.2,
+      "context_id": "Healthfx:front:setup",
+      "response_state": "corrected",
+      "reference_id": "Healthfx-front55.2-selected-width",
+      "attempt_id": "known_squat_demonstration",
+      "evidence": {
+        "component": "stance",
+        "relation": "inside",
+        "value": 0.9633836032385538,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.0,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1626",
+        "correction": null,
+        "affirmation": "Good stance.",
+        "reason": "matches_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "duration_seconds": 1.7493333333333334,
+      "start": 54.2,
+      "end": 55.949333333333335
+    },
+    {
+      "id": "technique-3",
+      "component": "hips",
+      "message": "Good, hips back.",
+      "outcome": "affirmation",
+      "evidence_time": 65.0,
+      "context_id": "Healthfx:near-side:known-squat",
+      "response_state": "accepted",
+      "reference_id": "Healthfx-S1-prefix-64.2",
+      "attempt_id": "known_squat_demonstration",
+      "evidence": {
+        "component": "hips",
+        "relation": "inside",
+        "value": 14.640518188476562,
+        "lower": 0.0,
+        "upper": null,
+        "distance": 0.0,
+        "reference_id": "Healthfx-S1-prefix-64.2",
+        "evidence_id": "side-1950",
+        "correction": null,
+        "affirmation": "Good, hips back.",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "reason": "positive projected hip-back movement with admitted knee bending",
+        "phase": "lowering",
+        "context_supplied": true,
+        "reference_phase": null,
+        "lower_inclusive": false,
+        "units": "pixels",
+        "evidence": {
+          "knee_bend_change_degrees": 43.37960908716698,
+          "hip_back_change_pixels": 14.640518188476562
+        }
+      },
+      "duration_seconds": 1.216,
+      "start": 65.0,
+      "end": 66.216
+    },
+    {
+      "id": "technique-4",
+      "component": "torso",
+      "message": "Good, keep your chest up.",
+      "outcome": "affirmation",
+      "evidence_time": 67.6,
+      "context_id": "Healthfx:near-side:known-squat",
+      "response_state": "accepted",
+      "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+      "attempt_id": "known_squat_demonstration",
+      "evidence": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 21.13946940754565,
+        "lower": 18.752342565538143,
+        "upper": 55.255357436087664,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-67.6",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.752342565538143,
+            55.255357436087664
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "duration_seconds": 1.4933333333333334,
+      "start": 67.6,
+      "end": 69.09333333333333
+    }
+  ],
+  "duration_origin": "Actual offline Kokoro-82M Michael PCM durations; scheduling and acknowledgement simulated",
+  "audio_video_rendered": false,
+  "context_origin": "supplied prior admitted person/view/phase/placement",
+  "input_hashes_preserved": {
+    "benchmarks/training-runs/2026-11-04/four-component-measurement-v2/MEASUREMENTS.json": "d9f0220b50c04638592845c367dbbcecf67e9e3b47900e5788bb07b84825fff7",
+    "benchmarks/training-runs/2026-11-09/technique-response-v1/hips/DENSE_HEALTHFX_REPLAY.json": "8efff486901b4267d7f3dfcf8a0372bd7a8ce057e091d4d7f3e4bfcaa839b018",
+    "benchmarks/training-runs/2026-11-09/technique-response-v1/torso/RETAINED_CONTEXT_REPLAY.json": "66e2d6891a21eb978993028b2aa3e67271aecaf8c91782d30d2d1c60e40073e9",
+    "benchmarks/training-runs/2026-11-09/technique-response-v1/speech/SYNTHESIS.json": "3e9fea3e25a04e337f5a425c217b513a12e4462833978ca6f579b9ab0a15ea70"
+  },
+  "limitations": "Sparse previously exposed admitted observations; no claim every frame assessed or listener complied"
+}

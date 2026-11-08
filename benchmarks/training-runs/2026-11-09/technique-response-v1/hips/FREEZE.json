@@ -1,0 +1,54 @@
+{
+  "status": "frozen_before_first_test",
+  "task": "admitted hip-back initiation/lowering response adapter",
+  "component": "hips",
+  "preserved_default": {
+    "minimum_knee_bend_degrees": 10,
+    "strict_positive_backward_change_pixels": 0,
+    "upper": null
+  },
+  "context": "caller-supplied same person, camera/view, coordinates, selected leg, squat variation and comparable lowering window/anchor; no automatic phase or activity recognition",
+  "expected_real_cases": [
+    {
+      "id": "HF_FOLLOW",
+      "expected": "inside"
+    },
+    {
+      "id": "WA_FOLLOW",
+      "expected": "inside"
+    },
+    {
+      "id": "PureGym-4.0",
+      "expected": "inside"
+    },
+    {
+      "id": "PureGym-4.2",
+      "expected": "inside"
+    },
+    {
+      "id": "PureGym-4.4",
+      "expected": "inside"
+    },
+    {
+      "id": "PureGym-4.6",
+      "expected": "inside"
+    }
+  ],
+  "expected_synthetic_cases": {
+    "backward": "inside; affirmation only",
+    "zero_or_forward_during_admitted_lowering": "below; sourced hip-back guidance",
+    "optional_finite_upper_exceeded": "above; no unsupported reverse instruction",
+    "phase_missing_hold_ascent_standing_walking_floor": "unavailable; no posture claim",
+    "incompatible_reference_context_or_upper_phase": "unavailable",
+    "invalid_missing_nonfinite": "unavailable"
+  },
+  "acceptance": "all six old exposed positive windows retain following judgement; correct dict contract and supported sign direction; no reverse cue; no invalid or unadmitted input yields posture feedback; old policy/files preserved",
+  "limits": "These exposed cached positives are regression evidence, not independent generalization or real corrective-response validation. Synthetic chronology cannot prove real overcorrection/stagnation detection. Pixel distance is not comparable across crops/cameras/actors/reference anchors. No calibrated error tolerance or learned upper boundary exists.",
+  "caps": {
+    "new_pose_calls": 0,
+    "neural_training": 0,
+    "reference_fits": 0,
+    "downloads": 0,
+    "review_model_calls": 0
+  }
+}

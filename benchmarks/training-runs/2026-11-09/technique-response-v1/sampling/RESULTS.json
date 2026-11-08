@@ -1,0 +1,494 @@
+{
+  "source_sha256": "8e126144cde9fce71b77c07b36a609672e039463183647af74884202acf00ec6",
+  "cached_trace_sha256": "60b4e91503268527a2c4d27553230ea9ce40691f98302e94a468bbefc55027cc",
+  "cached_episodes": [
+    {
+      "id": "episode-0",
+      "phase": "setup",
+      "start": 3.6,
+      "end": 3.8
+    },
+    {
+      "id": "episode-1",
+      "phase": "lowering",
+      "start": 3.8,
+      "end": 4.8
+    },
+    {
+      "id": "episode-2",
+      "phase": "hold",
+      "start": 4.8,
+      "end": 5.2
+    },
+    {
+      "id": "episode-3",
+      "phase": "rising",
+      "start": 5.2,
+      "end": 6.6
+    },
+    {
+      "id": "episode-4",
+      "phase": "hold",
+      "start": 6.6,
+      "end": 6.800000001
+    }
+  ],
+  "comparisons": [
+    {
+      "fps": 1,
+      "frames": 4,
+      "samples": [
+        {
+          "requested_seconds": 3.6,
+          "frame_index": 90,
+          "actual_seconds": 3.6,
+          "cached_state": "setup",
+          "cached_state_time": 3.6,
+          "interpolated_knee_angle": 164.69475917407482,
+          "sparse_interval_speed": null,
+          "sparse_interval_state": "setup"
+        },
+        {
+          "requested_seconds": 4.6,
+          "frame_index": 115,
+          "actual_seconds": 4.6,
+          "cached_state": "lowering",
+          "cached_state_time": 4.6,
+          "interpolated_knee_angle": 72.07607239984512,
+          "sparse_interval_speed": -92.61868677422974,
+          "sparse_interval_state": "lowering"
+        },
+        {
+          "requested_seconds": 5.6,
+          "frame_index": 140,
+          "actual_seconds": 5.6,
+          "cached_state": "rising",
+          "cached_state_time": 5.6,
+          "interpolated_knee_angle": 101.98496087042959,
+          "sparse_interval_speed": 29.908888470584472,
+          "sparse_interval_state": "rising"
+        },
+        {
+          "requested_seconds": 6.6,
+          "frame_index": 165,
+          "actual_seconds": 6.6,
+          "cached_state": "hold",
+          "cached_state_time": 6.6,
+          "interpolated_knee_angle": 170.283822469333,
+          "sparse_interval_speed": 68.2988615989034,
+          "sparse_interval_state": "rising"
+        }
+      ],
+      "cached_episode_exposure": [
+        {
+          "episode": "episode-0",
+          "phase": "setup",
+          "reference_start": 3.6,
+          "first_exposure": 3.6,
+          "delay_seconds": 0.0,
+          "missed": false
+        },
+        {
+          "episode": "episode-1",
+          "phase": "lowering",
+          "reference_start": 3.8,
+          "first_exposure": 4.6,
+          "delay_seconds": 0.8,
+          "missed": false
+        },
+        {
+          "episode": "episode-2",
+          "phase": "hold",
+          "reference_start": 4.8,
+          "first_exposure": null,
+          "delay_seconds": null,
+          "missed": true
+        },
+        {
+          "episode": "episode-3",
+          "phase": "rising",
+          "reference_start": 5.2,
+          "first_exposure": 5.6,
+          "delay_seconds": 0.4,
+          "missed": false
+        },
+        {
+          "episode": "episode-4",
+          "phase": "hold",
+          "reference_start": 6.6,
+          "first_exposure": 6.6,
+          "delay_seconds": 0.0,
+          "missed": false
+        }
+      ],
+      "missed_episodes": 1,
+      "sparse_interval_transitions": [
+        {
+          "time": 3.6,
+          "phase": "setup"
+        },
+        {
+          "time": 4.6,
+          "phase": "lowering"
+        },
+        {
+          "time": 5.6,
+          "phase": "rising"
+        }
+      ],
+      "sparse_vs_cached_state_disagreements": 1
+    },
+    {
+      "fps": 2,
+      "frames": 7,
+      "samples": [
+        {
+          "requested_seconds": 3.6,
+          "frame_index": 90,
+          "actual_seconds": 3.6,
+          "cached_state": "setup",
+          "cached_state_time": 3.6,
+          "interpolated_knee_angle": 164.69475917407482,
+          "sparse_interval_speed": null,
+          "sparse_interval_state": "setup"
+        },
+        {
+          "requested_seconds": 4.1,
+          "frame_index": 102,
+          "actual_seconds": 4.08,
+          "cached_state": "lowering",
+          "cached_state_time": 4.0,
+          "interpolated_knee_angle": 101.87437560895921,
+          "sparse_interval_speed": -130.87579909399085,
+          "sparse_interval_state": "lowering"
+        },
+        {
+          "requested_seconds": 4.6,
+          "frame_index": 115,
+          "actual_seconds": 4.6,
+          "cached_state": "lowering",
+          "cached_state_time": 4.6,
+          "interpolated_knee_angle": 72.07607239984512,
+          "sparse_interval_speed": -57.30442924829639,
+          "sparse_interval_state": "lowering"
+        },
+        {
+          "requested_seconds": 5.1,
+          "frame_index": 127,
+          "actual_seconds": 5.08,
+          "cached_state": "hold",
+          "cached_state_time": 5.0,
+          "interpolated_knee_angle": 72.59549469350048,
+          "sparse_interval_speed": 1.0821297784486807,
+          "sparse_interval_state": "hold"
+        },
+        {
+          "requested_seconds": 5.6,
+          "frame_index": 140,
+          "actual_seconds": 5.6,
+          "cached_state": "rising",
+          "cached_state_time": 5.6,
+          "interpolated_knee_angle": 101.98496087042959,
+          "sparse_interval_speed": 56.51820418640217,
+          "sparse_interval_state": "rising"
+        },
+        {
+          "requested_seconds": 6.1,
+          "frame_index": 152,
+          "actual_seconds": 6.08,
+          "cached_state": "rising",
+          "cached_state_time": 6.0,
+          "interpolated_knee_angle": 156.9755219883027,
+          "sparse_interval_speed": 114.56366899556886,
+          "sparse_interval_state": "rising"
+        },
+        {
+          "requested_seconds": 6.6,
+          "frame_index": 165,
+          "actual_seconds": 6.6,
+          "cached_state": "hold",
+          "cached_state_time": 6.6,
+          "interpolated_knee_angle": 170.283822469333,
+          "sparse_interval_speed": 25.592885540442907,
+          "sparse_interval_state": "rising"
+        }
+      ],
+      "cached_episode_exposure": [
+        {
+          "episode": "episode-0",
+          "phase": "setup",
+          "reference_start": 3.6,
+          "first_exposure": 3.6,
+          "delay_seconds": 0.0,
+          "missed": false
+        },
+        {
+          "episode": "episode-1",
+          "phase": "lowering",
+          "reference_start": 3.8,
+          "first_exposure": 4.08,
+          "delay_seconds": 0.28,
+          "missed": false
+        },
+        {
+          "episode": "episode-2",
+          "phase": "hold",
+          "reference_start": 4.8,
+          "first_exposure": 5.08,
+          "delay_seconds": 0.28,
+          "missed": false
+        },
+        {
+          "episode": "episode-3",
+          "phase": "rising",
+          "reference_start": 5.2,
+          "first_exposure": 5.6,
+          "delay_seconds": 0.4,
+          "missed": false
+        },
+        {
+          "episode": "episode-4",
+          "phase": "hold",
+          "reference_start": 6.6,
+          "first_exposure": 6.6,
+          "delay_seconds": 0.0,
+          "missed": false
+        }
+      ],
+      "missed_episodes": 0,
+      "sparse_interval_transitions": [
+        {
+          "time": 3.6,
+          "phase": "setup"
+        },
+        {
+          "time": 4.08,
+          "phase": "lowering"
+        },
+        {
+          "time": 5.08,
+          "phase": "hold"
+        },
+        {
+          "time": 5.6,
+          "phase": "rising"
+        }
+      ],
+      "sparse_vs_cached_state_disagreements": 1
+    },
+    {
+      "fps": 4,
+      "frames": 13,
+      "samples": [
+        {
+          "requested_seconds": 3.6,
+          "frame_index": 90,
+          "actual_seconds": 3.6,
+          "cached_state": "setup",
+          "cached_state_time": 3.6,
+          "interpolated_knee_angle": 164.69475917407482,
+          "sparse_interval_speed": null,
+          "sparse_interval_state": "setup"
+        },
+        {
+          "requested_seconds": 3.85,
+          "frame_index": 96,
+          "actual_seconds": 3.84,
+          "cached_state": "lowering",
+          "cached_state_time": 3.8,
+          "interpolated_knee_angle": 134.23321018253895,
+          "sparse_interval_speed": -126.92312079806622,
+          "sparse_interval_state": "lowering"
+        },
+        {
+          "requested_seconds": 4.1,
+          "frame_index": 102,
+          "actual_seconds": 4.08,
+          "cached_state": "lowering",
+          "cached_state_time": 4.0,
+          "interpolated_knee_angle": 101.87437560895921,
+          "sparse_interval_speed": -134.82847738991546,
+          "sparse_interval_state": "lowering"
+        },
+        {
+          "requested_seconds": 4.35,
+          "frame_index": 109,
+          "actual_seconds": 4.36,
+          "cached_state": "lowering",
+          "cached_state_time": 4.2,
+          "interpolated_knee_angle": 77.73053195881903,
+          "sparse_interval_speed": -86.22801303621486,
+          "sparse_interval_state": "lowering"
+        },
+        {
+          "requested_seconds": 4.6,
+          "frame_index": 115,
+          "actual_seconds": 4.6,
+          "cached_state": "lowering",
+          "cached_state_time": 4.6,
+          "interpolated_knee_angle": 72.07607239984512,
+          "sparse_interval_speed": -23.560248162391364,
+          "sparse_interval_state": "lowering"
+        },
+        {
+          "requested_seconds": 4.85,
+          "frame_index": 121,
+          "actual_seconds": 4.84,
+          "cached_state": "hold",
+          "cached_state_time": 4.8,
+          "interpolated_knee_angle": 71.77720059523386,
+          "sparse_interval_speed": -1.2452991858802172,
+          "sparse_interval_state": "hold"
+        },
+        {
+          "requested_seconds": 5.1,
+          "frame_index": 127,
+          "actual_seconds": 5.08,
+          "cached_state": "hold",
+          "cached_state_time": 5.0,
+          "interpolated_knee_angle": 72.59549469350048,
+          "sparse_interval_speed": 3.4095587427775786,
+          "sparse_interval_state": "hold"
+        },
+        {
+          "requested_seconds": 5.35,
+          "frame_index": 134,
+          "actual_seconds": 5.36,
+          "cached_state": "rising",
+          "cached_state_time": 5.2,
+          "interpolated_knee_angle": 78.87742086110991,
+          "sparse_interval_speed": 22.435450598605076,
+          "sparse_interval_state": "rising"
+        },
+        {
+          "requested_seconds": 5.6,
+          "frame_index": 140,
+          "actual_seconds": 5.6,
+          "cached_state": "rising",
+          "cached_state_time": 5.6,
+          "interpolated_knee_angle": 101.98496087042959,
+          "sparse_interval_speed": 96.28141670549893,
+          "sparse_interval_state": "rising"
+        },
+        {
+          "requested_seconds": 5.85,
+          "frame_index": 146,
+          "actual_seconds": 5.84,
+          "cached_state": "rising",
+          "cached_state_time": 5.8,
+          "interpolated_knee_angle": 131.68110917547284,
+          "sparse_interval_speed": 123.73395127101344,
+          "sparse_interval_state": "rising"
+        },
+        {
+          "requested_seconds": 6.1,
+          "frame_index": 152,
+          "actual_seconds": 6.08,
+          "cached_state": "rising",
+          "cached_state_time": 6.0,
+          "interpolated_knee_angle": 156.9755219883027,
+          "sparse_interval_speed": 105.39338672012427,
+          "sparse_interval_state": "rising"
+        },
+        {
+          "requested_seconds": 6.35,
+          "frame_index": 159,
+          "actual_seconds": 6.36,
+          "cached_state": "rising",
+          "cached_state_time": 6.2,
+          "interpolated_knee_angle": 170.17861120573218,
+          "sparse_interval_speed": 47.15389006224815,
+          "sparse_interval_state": "rising"
+        },
+        {
+          "requested_seconds": 6.6,
+          "frame_index": 165,
+          "actual_seconds": 6.6,
+          "cached_state": "hold",
+          "cached_state_time": 6.6,
+          "interpolated_knee_angle": 170.283822469333,
+          "sparse_interval_speed": 0.43838026500336613,
+          "sparse_interval_state": "hold"
+        }
+      ],
+      "cached_episode_exposure": [
+        {
+          "episode": "episode-0",
+          "phase": "setup",
+          "reference_start": 3.6,
+          "first_exposure": 3.6,
+          "delay_seconds": 0.0,
+          "missed": false
+        },
+        {
+          "episode": "episode-1",
+          "phase": "lowering",
+          "reference_start": 3.8,
+          "first_exposure": 3.84,
+          "delay_seconds": 0.04,
+          "missed": false
+        },
+        {
+          "episode": "episode-2",
+          "phase": "hold",
+          "reference_start": 4.8,
+          "first_exposure": 4.84,
+          "delay_seconds": 0.04,
+          "missed": false
+        },
+        {
+          "episode": "episode-3",
+          "phase": "rising",
+          "reference_start": 5.2,
+          "first_exposure": 5.36,
+          "delay_seconds": 0.16,
+          "missed": false
+        },
+        {
+          "episode": "episode-4",
+          "phase": "hold",
+          "reference_start": 6.6,
+          "first_exposure": 6.6,
+          "delay_seconds": 0.0,
+          "missed": false
+        }
+      ],
+      "missed_episodes": 0,
+      "sparse_interval_transitions": [
+        {
+          "time": 3.6,
+          "phase": "setup"
+        },
+        {
+          "time": 3.84,
+          "phase": "lowering"
+        },
+        {
+          "time": 4.84,
+          "phase": "hold"
+        },
+        {
+          "time": 5.36,
+          "phase": "rising"
+        },
+        {
+          "time": 6.6,
+          "phase": "hold"
+        }
+      ],
+      "sparse_vs_cached_state_disagreements": 0
+    }
+  ],
+  "new_pose_calls": 0,
+  "training": 0,
+  "downloads": 0,
+  "caveat": "Cached slope labels are a descriptive proxy, not human phase truth. A screenshot label exposure is not a motion inference.",
+  "contact_sheet": {
+    "path": "/private/tmp/mirrorpt-technique-response-sampling/puregym-review-1-2-4fps.png",
+    "decoded_pixels_sha256": "7d90e606933d2570f0e40c79f0432ec68f37450d70c3dcb341b8f77be83a1812",
+    "width": 1280,
+    "height": 1635
+  },
+  "reproducible": true,
+  "reproducibility_method": "Two independent metric computations and frame extractions, identical metrics/source/cache hashes and sheet decoded RGB SHA256."
+}

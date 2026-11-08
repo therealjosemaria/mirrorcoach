@@ -1,0 +1,72 @@
+{
+  "source": "Healthfx \u2014 Body Squat, a physiotherapy perspective \u2014 original recording",
+  "source_path": "benchmarks/private/three-component-full-replay-v1/healthfx-original.mp4",
+  "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+  "scope": "Eight sparse context anchors, not fps sampling or independent technique ground truth",
+  "model_calls": 0,
+  "pose_calls": 0,
+  "labels_origin": "Previously supplied known source/view contexts; no expected correctness labels",
+  "selection": "Accurate ffmpeg input seek; source frame timestamps checked against ffprobe timeline",
+  "anchors": [
+    {
+      "requested_source_pts_seconds": 49,
+      "selected_source_pts_seconds": 49.0,
+      "label": "known front context",
+      "image_sha256": "0e0ef0df5db381f3020b4847561fdbc722e6235a48fe0760525b1a1a423239a2",
+      "private_image_path": "/private/tmp/mirrorpt-technique-response-sampling/healthfx-context-49.0.png"
+    },
+    {
+      "requested_source_pts_seconds": 50,
+      "selected_source_pts_seconds": 50.0,
+      "label": "known front context",
+      "image_sha256": "1c468b0745fc45bec8de0216208016b402dd70bd56b4255707d7691033dfd955",
+      "private_image_path": "/private/tmp/mirrorpt-technique-response-sampling/healthfx-context-50.0.png"
+    },
+    {
+      "requested_source_pts_seconds": 54.0,
+      "selected_source_pts_seconds": 54.0,
+      "label": "known front context",
+      "image_sha256": "e39cec3f92a85c5bd7c785bf8003cc10fdeb963962e6aaed2bef334acff090ab",
+      "private_image_path": "/private/tmp/mirrorpt-technique-response-sampling/healthfx-context-54.0.png"
+    },
+    {
+      "requested_source_pts_seconds": 54.2,
+      "selected_source_pts_seconds": 54.2,
+      "label": "known front context",
+      "image_sha256": "410cee08a3a732f569e76cc95bca6a34f2150eae0295253c7d5df5517837f1a1",
+      "private_image_path": "/private/tmp/mirrorpt-technique-response-sampling/healthfx-context-54.2.png"
+    },
+    {
+      "requested_source_pts_seconds": 58.6,
+      "selected_source_pts_seconds": 58.6,
+      "label": "known front context",
+      "image_sha256": "c05b1623eb5abe17c0c89a7526238f9e12f7de515a07922088164695e3d0d07b",
+      "private_image_path": "/private/tmp/mirrorpt-technique-response-sampling/healthfx-context-58.6.png"
+    },
+    {
+      "requested_source_pts_seconds": 62.8,
+      "selected_source_pts_seconds": 62.8,
+      "label": "known front context",
+      "image_sha256": "cb9591f307970214897a1565691061abc4481a5eb55cdcee12d2cab8cb5362cf",
+      "private_image_path": "/private/tmp/mirrorpt-technique-response-sampling/healthfx-context-62.8.png"
+    },
+    {
+      "requested_source_pts_seconds": 67.4,
+      "selected_source_pts_seconds": 67.4,
+      "label": "known near-side context",
+      "image_sha256": "353d8d4932eb557e537876d726812441d11c6617e22b744fcaa9dbb4dc191e8f",
+      "private_image_path": "/private/tmp/mirrorpt-technique-response-sampling/healthfx-context-67.4.png"
+    },
+    {
+      "requested_source_pts_seconds": 67.6,
+      "selected_source_pts_seconds": 67.6,
+      "label": "known near-side context",
+      "image_sha256": "b6a92d24952c91dc09239691621dd2407463ea180d51929fcc4f19fd52e26fad",
+      "private_image_path": "/private/tmp/mirrorpt-technique-response-sampling/healthfx-context-67.6.png"
+    }
+  ],
+  "private_sheet_path": "/private/tmp/mirrorpt-technique-response-sampling/healthfx-context-anchors.png",
+  "sheet_sha256": "14c52fffb512d1b93b899e4cd18346bace91c6ca23fd7e8224d12114c6b04e4b",
+  "images_in_git": false,
+  "visual_verification": "Inspected all eight frames: full demonstrator visible, source times legible; front context through62.8s and near-side67.4/67.6s. No correctness labels."
+}

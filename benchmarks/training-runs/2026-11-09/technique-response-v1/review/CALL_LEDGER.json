@@ -1,0 +1,20 @@
+{
+  "maximum_calls": 6,
+  "maximum_rounds": 2,
+  "calls": [
+    {
+      "number": 1,
+      "kind": "text",
+      "model": "gemini-3.8-flash-high",
+      "status": "completed",
+      "returncode": 0
+    },
+    {
+      "number": 2,
+      "kind": "sampled_frames_and_revised_text",
+      "round": 2,
+      "model": "gemini-3.8-flash-high",
+      "status": "completed"
+    }
+  ]
+}

@@ -136,3 +136,30 @@ Legacy frozen coach/measurement modules retain their earlier messages. New
 delivery integrations should consume the reusable wording above rather than
 copying phrases from historical renderers. Live phone/glasses integration has not
 been updated by this wording-only change.
+
+## Response-aware delivery: technique-response-v1
+
+The original18-phrase dictionary and its six performance conditions stay intact.
+`technique_language.py` adds state-conditioned paraphrases on supported actions;
+`technique_session.py` tracks evidence and acknowledged delivery. The combined
+catalogue has34 distinct phrases (16 additional unique strings), not34 different
+validated posture faults. See `LANGUAGE_INVENTORY.json` in the cycle report.
+
+| Evidence/history | Delivery example | Required limit |
+| --- | --- | --- |
+| Selected stance too wide | Bring your feet a little closer together. | Compatible selected target; real overwide correction remains unvalidated. |
+| Clear partial progress, still narrow | Better. Move your feet slightly wider. | Comparable measurements/reference; prior adjustment actually played. |
+| Unchanged on a later attempt | Step your feet a little wider. / Widen your stance a little. | Response time elapsed; actual playback history; bounded reminders. |
+| Supported stance adjustment confirmed | That's it. Keep your feet there. | Distinct admitted confirming evidence, not a missing-landmark assumption. |
+| Narrow stance recurs | Step your feet a little wider again. | Supported fresh placement evidence; never ankle-coordinate jitter alone. |
+| Stance overshoots wide | Bring your feet a little closer together. | Explicit supported opposite action, not vague less alone. |
+| Hips improve, still need backward movement | Better. Move your hips back a little more. | Comparable lowering windows; not different phases/anchors/people. |
+| Hip reminders | Sit your hips back as you lower. / Hips back as you go down. | Existing sourced direction; no learned upper or move-forward cue. |
+| Torso improves, still beyond compatible region | Better. Lift your chest slightly more. | Stable compatible reference basis; not spinal rounding. |
+| Torso reminders | Bring your chest up a little. / Raise your chest a little. | Supported chest-lift direction only. |
+| Torso recurrence | Chest up a little on this one. | Current supported need, not a fabricated chest-dropping diagnosis. |
+
+Gemini3.8FlashHigh reviewed initial/revised timelines and timestamped source
+frames. Adopted/rejected findings are recorded in the cycle's review/ADJUDICATION.md.
+Paraphrase approval does not expand accepted posture measurements. Unsupported
+reverse hips/torso directions stay an explicit internal coverage gap.

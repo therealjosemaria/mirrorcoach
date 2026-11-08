@@ -1,0 +1,62 @@
+{
+  "scope": "selected-reference stance width only",
+  "model": "MediaPipe Pose Full cached landmarks; no model calls",
+  "band": [
+    0.9,
+    1.1
+  ],
+  "reference_id": "Healthfx-front55.2-selected-width",
+  "real_cases": [
+    {
+      "time": 49.0,
+      "expected": "below",
+      "placement_confirmed": true
+    },
+    {
+      "time": 50.0,
+      "expected": "below",
+      "placement_confirmed": true
+    },
+    {
+      "time": 54.4,
+      "expected": "inside",
+      "placement_confirmed": true
+    },
+    {
+      "time": 58.4,
+      "expected": "unavailable",
+      "placement_confirmed": false
+    },
+    {
+      "time": 58.6,
+      "expected": "unavailable",
+      "placement_confirmed": false
+    },
+    {
+      "time": 58.8,
+      "expected": "unavailable",
+      "placement_confirmed": false
+    },
+    {
+      "time": 62.8,
+      "expected": "unavailable",
+      "placement_confirmed": false,
+      "comparable_view": false
+    }
+  ],
+  "synthetic_cases": {
+    "below": 0.8,
+    "lower_boundary": 0.9,
+    "inside": 1.0,
+    "upper_boundary": 1.1,
+    "above": 1.2
+  },
+  "criteria": "Expected relation and specific directional cue; no fresh cue from unconfirmed placement; unavailable cannot become praise. Wider correction is target-relative, synthetic only. No new acceptance range, universal-width claim, or automatic foot movement detection.",
+  "protected_sha256": {
+    "mirrorcoach/stance_reference.py": "de067092ca55e0fb8a2e071f2d5c229768a813f1ced107676e776e660e8e801a",
+    "mirrorcoach/stance_feedback.py": "661762d308c37d58dbfd7db865e904e73103b6a4128c426826439c2c8c93480a",
+    "mirrorcoach/stance_continuity.py": "193d1497bdc88c19cb5af3249e318882ef8bba0cc30a3490f00c01b780d1e8f6",
+    "benchmarks/training-runs/2026-11-04/four-component-measurement-v2/MEASUREMENTS.json": "d9f0220b50c04638592845c367dbbcecf67e9e3b47900e5788bb07b84825fff7",
+    "benchmarks/training-runs/2026-11-05/stance-continuity-v1/evaluation/SOURCE_LABELS.json": "21d2495013f70f8405b877f19136fac668fe51e2ff902079e68a93a144b6984a"
+  }
+}

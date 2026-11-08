@@ -1,0 +1,13 @@
+{
+  "source": "Healthfx — Body Squat, a physiotherapy perspective",
+  "source_id": "t_QsjDtqHN4",
+  "same_person": true,
+  "inputs": "Existing cached geometry and compatible existing bank regions; no prior output messages used as decisions",
+  "expected_messages": ["Move your feet a little farther apart.", "That's it. Keep your feet there.", "Good, hips back.", "Good, keep your chest up."],
+  "expected_components": ["stance", "stance", "hips", "torso"],
+  "stable_samples": 2,
+  "queue_duration": "Measured Kokoro Michael PCM durations",
+  "contexts": "Supplied front setup then near-side known squat; explicit pause during view/placement change, review window ends73s",
+  "checks": ["one shared session/queue", "causal source clock", "no overlap plus1.2s gap", "no late jitter correction", "no duplicate praise"],
+  "limits": "Sparse previously exposed admitted observations; no claim every frame assessed or listener complied"
+}

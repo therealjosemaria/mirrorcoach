@@ -1,0 +1,1628 @@
+{
+  "status": "all_21_retained_fitted_bank_positives_preserved",
+  "bank_sha256": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+  "own_source_family_excluded": "UC3_26FatDlv_e6CyFYn9QHg",
+  "new_pose_calls": 0,
+  "refits": 0,
+  "neural_training": 0,
+  "scope": "Known squat context; no new exact-position veto. Unchanged bank replay, not new independent validation.",
+  "retained_cue_evidence": [
+    {
+      "source_pts_seconds": 67.4,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 27.244186351202117,
+        "lower": 18.59225683764948,
+        "upper": 55.41544316397633,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-67.4",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.59225683764948,
+            55.41544316397633
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.20040455894800888
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.2318830659335216
+          },
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.24378977038122715
+          }
+        ],
+        "measured_degrees": 27.244186351202117,
+        "accepted_intervals": [
+          [
+            18.59225683764948,
+            55.41544316397633
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 27.244186351202117,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 67.6,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 21.13946940754565,
+        "lower": 18.752342565538143,
+        "upper": 55.255357436087664,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-67.6",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.752342565538143,
+            55.255357436087664
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.2818880860433589
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.3318520993371679
+          },
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.3683144721707876
+          }
+        ],
+        "measured_degrees": 21.13946940754565,
+        "accepted_intervals": [
+          [
+            18.752342565538143,
+            55.255357436087664
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 21.13946940754565,
+        "reason": "matches_compatible_reference_region"
+      }
+    }
+  ],
+  "all_retained_positive_rows": [
+    {
+      "source_pts_seconds": 65.0,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 23.06048915206218,
+        "lower": 18.74119846791865,
+        "upper": 63.95586202956203,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-65.0",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.74119846791865,
+            63.95586202956203
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.30380172201454203
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.4115061230543421
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-06",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.462587971904719
+          }
+        ],
+        "measured_degrees": 23.06048915206218,
+        "accepted_intervals": [
+          [
+            18.74119846791865,
+            63.95586202956203
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 23.06048915206218,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 65.2,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 24.451551591867396,
+        "lower": 18.70810984173142,
+        "upper": 55.29959015989439,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-65.2",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.70810984173142,
+            55.29959015989439
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.2385234079858783
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.32752758588222947
+          },
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.36865706441518376
+          }
+        ],
+        "measured_degrees": 24.451551591867396,
+        "accepted_intervals": [
+          [
+            18.70810984173142,
+            55.29959015989439
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 24.451551591867396,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 65.4,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 24.888001046567737,
+        "lower": 18.708725298869524,
+        "upper": 55.29897470275628,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-65.4",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.708725298869524,
+            55.29897470275628
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.2835059534983137
+          },
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.28465698112928883
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.304086545449145
+          }
+        ],
+        "measured_degrees": 24.888001046567737,
+        "accepted_intervals": [
+          [
+            18.708725298869524,
+            55.29897470275628
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 24.888001046567737,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 66.0,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 27.870213325866366,
+        "lower": 18.580401606393636,
+        "upper": 63.759403967278615,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-66.0",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.580401606393636,
+            63.759403967278615
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.15698957247733578
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-01",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.1692921761765528
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.26144423614726714
+          }
+        ],
+        "measured_degrees": 27.870213325866366,
+        "accepted_intervals": [
+          [
+            18.580401606393636,
+            63.759403967278615
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 27.870213325866366,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 66.2,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 28.588365258793754,
+        "lower": 18.554334003913958,
+        "upper": 63.7854715697583,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-66.2",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.554334003913958,
+            63.7854715697583
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.13171547056389002
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-01",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.1326215403772019
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.2661698651917114
+          }
+        ],
+        "measured_degrees": 28.588365258793754,
+        "accepted_intervals": [
+          [
+            18.554334003913958,
+            63.7854715697583
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 28.588365258793754,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 66.4,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 29.147986283698422,
+        "lower": 18.509644804659445,
+        "upper": 55.49805519696636,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-66.4",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.509644804659445,
+            55.49805519696636
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.16967464948402095
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.21344359115036726
+          },
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.26350510279578787
+          }
+        ],
+        "measured_degrees": 29.147986283698422,
+        "accepted_intervals": [
+          [
+            18.509644804659445,
+            55.49805519696636
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 29.147986283698422,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 66.6,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 30.219008512767417,
+        "lower": 18.486264638122897,
+        "upper": 55.52143536350291,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-66.6",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.486264638122897,
+            55.52143536350291
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.2173828178906034
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.2680289518934601
+          },
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.3014344694809304
+          }
+        ],
+        "measured_degrees": 30.219008512767417,
+        "accepted_intervals": [
+          [
+            18.486264638122897,
+            55.52143536350291
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 30.219008512767417,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 66.8,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 31.161829476332624,
+        "lower": 18.392856216775442,
+        "upper": 64.30420428070524,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-66.8",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.392856216775442,
+            64.30420428070524
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.2244684366580384
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.2734551172163623
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-06",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.3009433567423909
+          }
+        ],
+        "measured_degrees": 31.161829476332624,
+        "accepted_intervals": [
+          [
+            18.392856216775442,
+            64.30420428070524
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 31.161829476332624,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 67.0,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 30.771672854492195,
+        "lower": 18.470180325786743,
+        "upper": 64.22688017169394,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-67.0",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.470180325786743,
+            64.22688017169394
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.23935362324046722
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-06",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.28396582822425176
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.29202943966904654
+          }
+        ],
+        "measured_degrees": 30.771672854492195,
+        "accepted_intervals": [
+          [
+            18.470180325786743,
+            64.22688017169394
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 30.771672854492195,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 67.2,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 31.745017833524308,
+        "lower": 18.421979886820047,
+        "upper": 64.27508061066062,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-67.2",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.421979886820047,
+            64.27508061066062
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "_cejdPlc4qw-targeted-06",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.2294308067636518
+          },
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.25026697080538995
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.33524801002135635
+          }
+        ],
+        "measured_degrees": 31.745017833524308,
+        "accepted_intervals": [
+          [
+            18.421979886820047,
+            64.27508061066062
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 31.745017833524308,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 67.4,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 27.244186351202117,
+        "lower": 18.59225683764948,
+        "upper": 55.41544316397633,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-67.4",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.59225683764948,
+            55.41544316397633
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.20040455894800888
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.2318830659335216
+          },
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.24378977038122715
+          }
+        ],
+        "measured_degrees": 27.244186351202117,
+        "accepted_intervals": [
+          [
+            18.59225683764948,
+            55.41544316397633
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 27.244186351202117,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 67.6,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 21.13946940754565,
+        "lower": 18.752342565538143,
+        "upper": 55.255357436087664,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-67.6",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.752342565538143,
+            55.255357436087664
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.2818880860433589
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.3318520993371679
+          },
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.3683144721707876
+          }
+        ],
+        "measured_degrees": 21.13946940754565,
+        "accepted_intervals": [
+          [
+            18.752342565538143,
+            55.255357436087664
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 21.13946940754565,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 69.2,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 23.408588679184952,
+        "lower": 18.77053879785589,
+        "upper": 55.23716120376992,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-69.2",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.77053879785589,
+            55.23716120376992
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "MdUaeVJGyR0-targeted-07",
+            "source_id": "MdUaeVJGyR0",
+            "family": "UCPDohXN6jIefij0p3hA_4vw",
+            "position": "bottom",
+            "distance": 0.3248431264939024
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.37912604235612973
+          },
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.4036870429783416
+          }
+        ],
+        "measured_degrees": 23.408588679184952,
+        "accepted_intervals": [
+          [
+            18.77053879785589,
+            55.23716120376992
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 23.408588679184952,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 69.8,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 27.368295849849407,
+        "lower": 18.609938382171798,
+        "upper": 63.72986719150046,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-69.8",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.609938382171798,
+            63.72986719150046
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.19058808615380562
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-01",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.21028802629491708
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.25216607910941563
+          }
+        ],
+        "measured_degrees": 27.368295849849407,
+        "accepted_intervals": [
+          [
+            18.609938382171798,
+            63.72986719150046
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 27.368295849849407,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 70.0,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 29.809141640448114,
+        "lower": 18.55263903201488,
+        "upper": 63.78716654165737,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-70.0",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.55263903201488,
+            63.78716654165737
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.15503287319074946
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-01",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.15627001263707768
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.29525120217429013
+          }
+        ],
+        "measured_degrees": 29.809141640448114,
+        "accepted_intervals": [
+          [
+            18.55263903201488,
+            63.78716654165737
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 29.809141640448114,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 70.2,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 30.22550524782143,
+        "lower": 18.557873383686683,
+        "upper": 63.78193218998557,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-70.2",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.557873383686683,
+            63.78193218998557
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "_cejdPlc4qw-targeted-01",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.1339105892174311
+          },
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.13440269479285188
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.28355079992091653
+          }
+        ],
+        "measured_degrees": 30.22550524782143,
+        "accepted_intervals": [
+          [
+            18.557873383686683,
+            63.78193218998557
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 30.22550524782143,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 70.4,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 29.46430598155269,
+        "lower": 18.522283032738827,
+        "upper": 63.817522540933425,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-70.4",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.522283032738827,
+            63.817522540933425
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.1439974469171104
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-01",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.16001045268539502
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.22480696168869788
+          }
+        ],
+        "measured_degrees": 29.46430598155269,
+        "accepted_intervals": [
+          [
+            18.522283032738827,
+            63.817522540933425
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 29.46430598155269,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 70.6,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 29.762514666575356,
+        "lower": 18.4835677331301,
+        "upper": 63.85623784054216,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-70.6",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.4835677331301,
+            63.85623784054216
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.1399512467370034
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-01",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.15691249872829746
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.21676767726427365
+          }
+        ],
+        "measured_degrees": 29.762514666575356,
+        "accepted_intervals": [
+          [
+            18.4835677331301,
+            63.85623784054216
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 29.762514666575356,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 70.8,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 29.15906019608489,
+        "lower": 18.47436659045247,
+        "upper": 63.86543898321978,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-70.8",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.47436659045247,
+            63.86543898321978
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.09987907202057043
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-01",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.10580146672513935
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.24924188288742088
+          }
+        ],
+        "measured_degrees": 29.15906019608489,
+        "accepted_intervals": [
+          [
+            18.47436659045247,
+            63.86543898321978
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 29.15906019608489,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 71.0,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 28.361322220429727,
+        "lower": 18.55607326727425,
+        "upper": 63.783732306398,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-71.0",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.55607326727425,
+            63.783732306398
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.1615360066374858
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-01",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.18238896500411145
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.23460582353337042
+          }
+        ],
+        "measured_degrees": 28.361322220429727,
+        "accepted_intervals": [
+          [
+            18.55607326727425,
+            63.783732306398
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 28.361322220429727,
+        "reason": "matches_compatible_reference_region"
+      }
+    },
+    {
+      "source_pts_seconds": 71.2,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 23.293740299945483,
+        "lower": 18.72496022211788,
+        "upper": 63.61484535155437,
+        "distance": 0.0,
+        "reference_id": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+        "evidence_id": "retained-healthfx-71.2",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            18.72496022211788,
+            63.61484535155437
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions"
+      },
+      "bank_prediction": {
+        "outcome": "affirmation",
+        "message": "Good. Keep your chest lifted.",
+        "neighbours": [
+          {
+            "id": "l83R5PblSMA-5.2",
+            "source_id": "l83R5PblSMA",
+            "family": "UCBbB-PR9CsGcMnswP04TbhQ",
+            "position": "bottom",
+            "distance": 0.2665151421079259
+          },
+          {
+            "id": "_cejdPlc4qw-targeted-01",
+            "source_id": "_cejdPlc4qw",
+            "family": "UCALHtFFTBZZzei2ODpGnJ5w",
+            "position": "bottom",
+            "distance": 0.29879866840174446
+          },
+          {
+            "id": "WTaypN04omQ-targeted-02",
+            "source_id": "WTaypN04omQ",
+            "family": "UC3UHwZ02ro0nOyt5WUPcgYQ",
+            "position": "bottom",
+            "distance": 0.3098557727084056
+          }
+        ],
+        "measured_degrees": 23.293740299945483,
+        "accepted_intervals": [
+          [
+            18.72496022211788,
+            63.61484535155437
+          ]
+        ],
+        "slack_degrees": 7.037909385160775,
+        "target_degrees": 23.293740299945483,
+        "reason": "matches_compatible_reference_region"
+      }
+    }
+  ],
+  "inputs_sha256": {
+    "benchmarks/private/reference-posture-run-v1/candidate/model.json": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+    "benchmarks/training-runs/2026-11-06/reference-context-replay-v2/DECISIONS.json": "bfd2dbd29f0e152d652f97d6723098a5f5000925168c1e39f99a141b5017e58b"
+  },
+  "caution": "Regions depend on current compatible neighbours; reference change alone is not physical progress. Old narrow-band departures are historical diagnostics only."
+}

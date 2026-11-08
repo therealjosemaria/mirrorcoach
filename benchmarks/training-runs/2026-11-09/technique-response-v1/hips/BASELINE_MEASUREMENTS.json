@@ -1,0 +1,59 @@
+{
+  "purpose": "Minimal numeric regression fixture; no source image/video/raw pose weights",
+  "cases": [
+    {
+      "case_id": "HF_FOLLOW",
+      "measurements": [
+        {
+          "observable": true,
+          "hip_y_pixels": 83.85870552062988,
+          "hip_relative_ankle_x_pixels": 10.441383361816406,
+          "knee_internal_degrees": 160.6217686487357,
+          "minimum_visibility": 0.9607888460159302
+        },
+        {
+          "observable": true,
+          "hip_y_pixels": 104.40331649780273,
+          "hip_relative_ankle_x_pixels": 20.223793029785156,
+          "knee_internal_degrees": 101.46254481298263,
+          "minimum_visibility": 0.9375994205474854
+        }
+      ],
+      "source_paths": [
+        "benchmarks/private/hip-back-guidance-v1/full0.json",
+        "benchmarks/private/hip-back-guidance-v1/full1.json"
+      ],
+      "source_sha256": [
+        "638e8fcc136e12f25d6e1a163c3281be3ef17f025c320270b606e4c539f1466d",
+        "834ea42172f5e31447e21d20c6b86f2a2507a14344d2b4b53c34d7614d003e08"
+      ]
+    },
+    {
+      "case_id": "WA_FOLLOW",
+      "measurements": [
+        {
+          "observable": true,
+          "hip_y_pixels": 191.38170719146729,
+          "hip_relative_ankle_x_pixels": -10.127811431884766,
+          "knee_internal_degrees": 176.29825608699193,
+          "minimum_visibility": 0.9651950001716614
+        },
+        {
+          "observable": true,
+          "hip_y_pixels": 193.03139448165894,
+          "hip_relative_ankle_x_pixels": 4.441013336181641,
+          "knee_internal_degrees": 145.21804271476987,
+          "minimum_visibility": 0.9527987837791443
+        }
+      ],
+      "source_paths": [
+        "benchmarks/private/hip-back-transfer-v1/frame0.json",
+        "benchmarks/private/hip-back-transfer-v1/frame1.json"
+      ],
+      "source_sha256": [
+        "ccd039b7c419f77753c9a20e76eb50e01e33f10232e3d4ad27a5dfa7552bcf9b",
+        "80dd7a6da075aa0e9372ca75d7f179b24467b14efba48538b5cb49ea3772dde1"
+      ]
+    }
+  ]
+}

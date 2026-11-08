@@ -1,0 +1,229 @@
+{
+  "status": "numeric_and_supported_direction_adapter_pass",
+  "new_pose_calls": 0,
+  "refits": 0,
+  "training": 0,
+  "known_exposed_positive": {
+    "component": "torso",
+    "relation": "inside",
+    "value": 30.04530099149876,
+    "lower": 23.55277958610673,
+    "upper": 30.63816690985974,
+    "distance": 0.0,
+    "reference_id": "healthfx_low_nearside_v1",
+    "evidence_id": "Hfull2_67.3",
+    "correction": null,
+    "affirmation": "Good, keep your chest up.",
+    "reason": "matches_selected_compatible_reference",
+    "source_ids": [
+      "t_QsjDtqHN4",
+      "MdUaeVJGyR0",
+      "AjS8ibRzTiU"
+    ],
+    "direction": null,
+    "cue_supported": true,
+    "context_origin": "caller_supplied",
+    "unit": "degrees_from_vertical"
+  },
+  "cached_trace": [
+    {
+      "source_pts_seconds": 66.6,
+      "rep_id": "S1",
+      "original_match": true,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 30.21900851276745,
+        "lower": 23.55277958610673,
+        "upper": 30.63816690985974,
+        "distance": 0.0,
+        "reference_id": "healthfx_low_nearside_v1",
+        "evidence_id": "side-1998",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical"
+      }
+    },
+    {
+      "source_pts_seconds": 66.8,
+      "rep_id": "S1",
+      "original_match": false,
+      "response": {
+        "component": "torso",
+        "relation": "above",
+        "value": 31.161829476332624,
+        "lower": 23.55277958610673,
+        "upper": 30.63816690985974,
+        "distance": 0.5236625664728827,
+        "reference_id": "healthfx_low_nearside_v1",
+        "evidence_id": "side-2004",
+        "correction": "Lift your chest a little.",
+        "affirmation": null,
+        "reason": "above_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": "less_forward_lean",
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical"
+      }
+    },
+    {
+      "source_pts_seconds": 67.0,
+      "rep_id": "S1",
+      "original_match": false,
+      "response": {
+        "component": "torso",
+        "relation": "above",
+        "value": 30.771672854492195,
+        "lower": 23.55277958610673,
+        "upper": 30.63816690985974,
+        "distance": 0.13350594463245358,
+        "reference_id": "healthfx_low_nearside_v1",
+        "evidence_id": "side-2010",
+        "correction": "Lift your chest a little.",
+        "affirmation": null,
+        "reason": "above_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": "less_forward_lean",
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical"
+      }
+    },
+    {
+      "source_pts_seconds": 67.2,
+      "rep_id": "S1",
+      "original_match": false,
+      "response": {
+        "component": "torso",
+        "relation": "above",
+        "value": 31.745017833524308,
+        "lower": 23.55277958610673,
+        "upper": 30.63816690985974,
+        "distance": 1.1068509236645667,
+        "reference_id": "healthfx_low_nearside_v1",
+        "evidence_id": "side-2016",
+        "correction": "Lift your chest a little.",
+        "affirmation": null,
+        "reason": "above_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": "less_forward_lean",
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical"
+      }
+    },
+    {
+      "source_pts_seconds": 70.6,
+      "rep_id": "S2",
+      "original_match": true,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 29.762514666575356,
+        "lower": 23.55277958610673,
+        "upper": 30.63816690985974,
+        "distance": 0.0,
+        "reference_id": "healthfx_low_nearside_v1",
+        "evidence_id": "side-2118",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical"
+      }
+    },
+    {
+      "source_pts_seconds": 70.8,
+      "rep_id": "S2",
+      "original_match": true,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 29.15906019608489,
+        "lower": 23.55277958610673,
+        "upper": 30.63816690985974,
+        "distance": 0.0,
+        "reference_id": "healthfx_low_nearside_v1",
+        "evidence_id": "side-2124",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical"
+      }
+    },
+    {
+      "source_pts_seconds": 71.0,
+      "rep_id": "S2",
+      "original_match": true,
+      "response": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 28.361322220429727,
+        "lower": 23.55277958610673,
+        "upper": 30.63816690985974,
+        "distance": 0.0,
+        "reference_id": "healthfx_low_nearside_v1",
+        "evidence_id": "side-2130",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical"
+      }
+    }
+  ],
+  "trace_scope": "Two selected low-squat windows, not continuous full descent/ascent; context supplied from prior eligibility",
+  "corrective_accuracy": "UNMEASURED: first low window numeric departures remain, not independent fault labels",
+  "input_sha256": {
+    "benchmarks/training-runs/2026-11-04/torso-inclination-feedback-v1/CONTRACT.json": "d82721a2c37002678f95917f7386256de7282c6796d980dadb2a490bb5fff96f",
+    "benchmarks/private/hip-back-guidance-v1/full2.json": "4263c7f30c15059a4b6fb720a9cc66440ca34937cadc46a6a352fa901fdddaba",
+    "benchmarks/training-runs/2026-11-04/torso-inclination-v1/measurement/measure_cached.py": "f76db8cdc938f89b4d33c71d8bc0db8638f73df3deaf74fe4fea58ea9a54d51f",
+    "benchmarks/training-runs/2026-11-04/four-component-measurement-v2/MEASUREMENTS.json": "d9f0220b50c04638592845c367dbbcecf67e9e3b47900e5788bb07b84825fff7",
+    "mirrorcoach/torso_inclination.py": "779032bf179440e88ba8baf16bbcca03668120bec3ec30a52d302ea3b6bbf5a7",
+    "mirrorcoach/coaching_dictionary.py": "14a3cc65c5b00267c6531f2ac6b0dbe486fc1ca802170805a6588706bed31888"
+  }
+}

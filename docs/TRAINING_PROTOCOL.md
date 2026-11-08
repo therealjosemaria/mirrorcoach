@@ -619,3 +619,38 @@ verified private repository. Inspect staged paths and secrets; exclude credentia
 source media, tensor weights, optimizer tensors and bulky derived caches. Verify
 the remote commit. Preserve unrelated changes; never force-push. New instructions
 and current handoff supersede archived next-action notes.
+
+## Response-aware coaching and failure isolation (9 November 2026)
+
+Use the technique-response cycle contract in docs/TECHNIQUE_RESPONSE_CYCLE.md.
+Keep component workers separate, then test the shared chronological session and
+queue against real cached measurements and clearly labelled controlled scenarios.
+
+- Separate landmark failure, mathematical interpretation, reference compatibility,
+  response-history error, language and delivery. Isolate a failing recording;
+  preserve its evidence and expected result. Fix the smallest supported cause,
+  rerun unchanged semantic checks, and document what changed. Do not exclude a
+  valid variation simply to improve a score.
+- Phrase variants must preserve the admitted component/action direction. Track
+  partial progress, confirmation, recurrence, unchanged attempts and supported
+  overshoot. Do not infer listening/compliance from merely queued text.
+- Revoke stale offers as well as pending queue entries on interruption, context,
+  reference or relation changes. Reference-range movement is not trainee movement;
+  carry that cause through confirmation before describing progress/overshoot.
+- Retain established planted-foot state through missing/jitter evidence; make no
+  fresh praise or fault from absence. Re-establish context after explicit off-task
+  exit. Supplied activity labels do not establish automatic floor/walking detection.
+- Sample visual review adaptively:2fps active overview,4fps disputed fast windows,
+  sparse/1fps stable context. Record actual source timestamps. These are review
+  frames, not a claim of inference frequency or independent movement accuracy.
+- Use external review as critique. Check findings against measurements/images;
+  reject unsupported anatomical, timing and qualification claims. Do not fit model
+  references to reviewer prose. Preserve initial/revised review records.
+- Test actual voice PCM durations when delivery matters; keep stand-alone audio
+  private. Transcription is an intelligibility check, not human tone approval or
+  concurrent live latency validation. No new video unless it adds evidence.
+
+Close each cycle with separate useful-coaching, preservation, synthetic-edge and
+real-evidence results. A mechanics pass is not real corrective accuracy. Keep
+supported progress; target the next unresolved real case before training/refitting
+or collecting a larger corpus. Minimize risk and lost effort, not merely step count.

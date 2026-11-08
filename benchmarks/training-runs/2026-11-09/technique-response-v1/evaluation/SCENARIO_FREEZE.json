@@ -1,0 +1,78 @@
+{
+  "expected": {
+    "stance": [
+      "corrected",
+      "improving_still_outside",
+      "needs_adjustment",
+      "overcorrected",
+      "recurred",
+      "reminder"
+    ],
+    "hips": [
+      "corrected",
+      "improving_still_outside",
+      "needs_adjustment",
+      "recurred",
+      "reminder"
+    ],
+    "torso": [
+      "corrected",
+      "improving_still_outside",
+      "needs_adjustment",
+      "overcorrected_unsupported_direction",
+      "recurred",
+      "reminder"
+    ]
+  },
+  "times": [
+    0,
+    5,
+    10,
+    18,
+    31,
+    36,
+    40,
+    45,
+    50,
+    55
+  ],
+  "values": {
+    "stance": [
+      0.6,
+      0.72,
+      0.72,
+      0.72,
+      0.72,
+      1.0,
+      1.0,
+      0.6,
+      1.4,
+      1.0
+    ],
+    "hips": [
+      -20,
+      -12,
+      -12,
+      -12,
+      -12,
+      8,
+      8,
+      -20,
+      8,
+      8
+    ],
+    "torso": [
+      50,
+      42,
+      42,
+      42,
+      42,
+      27,
+      27,
+      50,
+      15,
+      27
+    ]
+  },
+  "labels": "Controlled numeric inputs; unchanged expected behaviour after bug repairs."
+}

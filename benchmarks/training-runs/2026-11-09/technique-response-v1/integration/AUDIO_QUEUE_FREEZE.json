@@ -1,0 +1,6 @@
+{
+  "change": "Use completed Kokoro Michael PCM durations instead of text-length estimates in a separate replay derivative",
+  "preserve": "Old replay, evidence, default criteria, expected cue messages and original scores",
+  "checks": ["same four cue messages", "starts no earlier than evidence", "no overlap plus 1.2-second gap", "same jitter suppression"],
+  "playback": "Simulated queue; synthesized phrases exist privately but no human response/speaker latency claim"
+}

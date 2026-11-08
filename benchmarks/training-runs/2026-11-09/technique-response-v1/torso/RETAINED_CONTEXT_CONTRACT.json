@@ -1,0 +1,10 @@
+{
+  "freeze": "before multi-interval implementation and scoring",
+  "source": "2026-11-06/reference-context-replay-v2/DECISIONS.json",
+  "bank_prefix": "6950ba79",
+  "cases": {"67.4": "inside", "67.6": "inside"},
+  "preserve": "old single-band behavior and historical departures, not promoted as correction opportunities",
+  "method": "use already selected compatible accepted_intervals verbatim; no convex hull across gaps, no refit, no new pose calls",
+  "synthetic": ["membership in second interval", "gap is not a match", "nearest directional boundary", "tie has no invented correction", "invalid regions rejected"],
+  "limit": "reference regions can change with current compatible neighbours; changes in region selection cannot alone establish trainee improvement"
+}

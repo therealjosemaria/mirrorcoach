@@ -1,0 +1,30 @@
+{
+  "status": "frozen_before_cadence_scoring",
+  "question": "Which screenshot cadence exposes short cached-trace phases and phase changes?",
+  "source": "/private/tmp/mirrorpt-puregym-review.mp4",
+  "cached_trace": "benchmarks/training-runs/2026-11-05/visible-leg-lock-v1/REPLAY.json",
+  "source_window_seconds": [
+    3.6,
+    6.8
+  ],
+  "sample_grids": "3.6 + n/fps, n>=0, <=6.8; fps in 1,2,4; no bonus endpoint",
+  "reference_label_rule": "Backward difference of consecutive cached knee angles / elapsed seconds: < -10deg/s lowering; > +10deg/s rising; otherwise hold. First sample setup. This is a descriptive fixed trace proxy, not human phase truth. Near-bottom and returned holds get separate episode IDs.",
+  "sample_observation_rule": "At a sampled time expose latest cached reference state at or before time; no future cache label. A transient episode not sampled before its next transition is missed.",
+  "sparse_slope_diagnostic": "Also linearly interpolate cached angles to screenshot times and apply same slope threshold to sparse intervals; interpolation is not new pose inference. Do not conflate label exposure with reliable phase estimation from a single still.",
+  "metrics": [
+    "screenshots",
+    "first_exposure_delay_for_each_cached_phase_episode",
+    "missed_cached_episodes",
+    "sparse_slope_transition_times"
+  ],
+  "contact_sheets": "existing video pixels only; timestamped private sheets; no new detector",
+  "reproducibility": "two independent executions reproduce computed metrics and source/cache SHA256 exactly; contact-sheet decoded pixels identical",
+  "caps": {
+    "new_pose_calls": 0,
+    "training": 0,
+    "downloads": 0,
+    "model_review_calls": 0
+  },
+  "scope_limit": "single already exposed PureGym squat and selected .2sec knee trace; no general optimal fps, human-groundtruth accuracy, live responsiveness or phase-trained model claim",
+  "source_frame_mapping": "Source25fps; nearest frame index round(requested_seconds*25) (Python ties-to-even); use actual frame index/25 for all label-exposure and delay calculations; retain requested time."
+}

@@ -1,0 +1,295 @@
+{
+  "model": "MediaPipe Pose Full (cached upstream landmarks only)",
+  "new_pose_calls": 0,
+  "training_or_fits": 0,
+  "real_cases": [
+    {
+      "source_time": 49.0,
+      "expected": "below",
+      "actual": {
+        "component": "stance",
+        "relation": "below",
+        "value": 0.5977766691418702,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.3022233308581298,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1470",
+        "correction": "Move your feet a little farther apart.",
+        "affirmation": null,
+        "reason": "narrower_than_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "source_time": 50.0,
+      "expected": "below",
+      "actual": {
+        "component": "stance",
+        "relation": "below",
+        "value": 0.58451105120279,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.31548894879721,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1500",
+        "correction": "Move your feet a little farther apart.",
+        "affirmation": null,
+        "reason": "narrower_than_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "source_time": 54.4,
+      "expected": "inside",
+      "actual": {
+        "component": "stance",
+        "relation": "inside",
+        "value": 0.974711001635184,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.0,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1632",
+        "correction": null,
+        "affirmation": "Good stance.",
+        "reason": "matches_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "source_time": 58.4,
+      "expected": "unavailable",
+      "actual": {
+        "component": "stance",
+        "relation": "unavailable",
+        "value": 0.8875038319655314,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": null,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1752",
+        "correction": null,
+        "affirmation": null,
+        "reason": "placement_not_confirmed",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "source_time": 58.6,
+      "expected": "unavailable",
+      "actual": {
+        "component": "stance",
+        "relation": "unavailable",
+        "value": 0.8372995126359642,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": null,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1758",
+        "correction": null,
+        "affirmation": null,
+        "reason": "placement_not_confirmed",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "source_time": 58.8,
+      "expected": "unavailable",
+      "actual": {
+        "component": "stance",
+        "relation": "unavailable",
+        "value": 0.8387544343652136,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": null,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1764",
+        "correction": null,
+        "affirmation": null,
+        "reason": "placement_not_confirmed",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "source_time": 62.8,
+      "expected": "unavailable",
+      "actual": {
+        "component": "stance",
+        "relation": "unavailable",
+        "value": 0.8551302111508293,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": null,
+        "reference_id": "Healthfx-front55.2-selected-width",
+        "evidence_id": "front-1884",
+        "correction": null,
+        "affirmation": null,
+        "reason": "incomparable_view",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      },
+      "passed": true
+    }
+  ],
+  "synthetic_cases": [
+    {
+      "case": "below",
+      "actual": {
+        "component": "stance",
+        "relation": "below",
+        "value": 0.8,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.09999999999999998,
+        "reference_id": "controlled-selected-target",
+        "evidence_id": "synthetic-below",
+        "correction": "Move your feet a little farther apart.",
+        "affirmation": null,
+        "reason": "narrower_than_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      }
+    },
+    {
+      "case": "lower_boundary",
+      "actual": {
+        "component": "stance",
+        "relation": "inside",
+        "value": 0.9,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.0,
+        "reference_id": "controlled-selected-target",
+        "evidence_id": "synthetic-lower_boundary",
+        "correction": null,
+        "affirmation": "Good stance.",
+        "reason": "matches_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      }
+    },
+    {
+      "case": "inside",
+      "actual": {
+        "component": "stance",
+        "relation": "inside",
+        "value": 1.0,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.0,
+        "reference_id": "controlled-selected-target",
+        "evidence_id": "synthetic-inside",
+        "correction": null,
+        "affirmation": "Good stance.",
+        "reason": "matches_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      }
+    },
+    {
+      "case": "upper_boundary",
+      "actual": {
+        "component": "stance",
+        "relation": "inside",
+        "value": 1.1,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.0,
+        "reference_id": "controlled-selected-target",
+        "evidence_id": "synthetic-upper_boundary",
+        "correction": null,
+        "affirmation": "Good stance.",
+        "reason": "matches_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      }
+    },
+    {
+      "case": "above",
+      "actual": {
+        "component": "stance",
+        "relation": "above",
+        "value": 1.2,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.09999999999999987,
+        "reference_id": "controlled-selected-target",
+        "evidence_id": "synthetic-above",
+        "correction": "Bring your feet a little closer together.",
+        "affirmation": null,
+        "reason": "wider_than_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ]
+      }
+    }
+  ],
+  "protected_files_unchanged": {
+    "mirrorcoach/stance_reference.py": true,
+    "mirrorcoach/stance_feedback.py": true,
+    "mirrorcoach/stance_continuity.py": true,
+    "benchmarks/training-runs/2026-11-04/four-component-measurement-v2/MEASUREMENTS.json": true,
+    "benchmarks/training-runs/2026-11-05/stance-continuity-v1/evaluation/SOURCE_LABELS.json": true
+  },
+  "tests": "51 passed, existing pytest config warning"
+}

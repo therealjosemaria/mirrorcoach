@@ -1,0 +1,3084 @@
+{
+  "cases": [
+    {
+      "evidence_type": "synthetic numeric scenarios, not video validation",
+      "component": "stance",
+      "expected_states": [
+        "corrected",
+        "improving_still_outside",
+        "needs_adjustment",
+        "overcorrected",
+        "recurred",
+        "reminder"
+      ],
+      "observed_states": [
+        "awaiting_confirmation",
+        "corrected",
+        "improving_still_outside",
+        "maintained",
+        "needs_adjustment",
+        "overcorrected",
+        "recurred",
+        "reminder",
+        "unchanged"
+      ],
+      "duration_origin": "estimated 2 seconds per cue; no audio synthesis or latency claim",
+      "spoken_timeline": [
+        {
+          "id": "technique-1",
+          "component": "stance",
+          "message": "Move your feet a little farther apart.",
+          "outcome": "adjustment",
+          "evidence_time": 0.2,
+          "context_id": "stance-controlled",
+          "response_state": "needs_adjustment",
+          "reference_id": "controlled-selected-width",
+          "attempt_id": "0",
+          "evidence": {
+            "component": "stance",
+            "relation": "below",
+            "value": 0.6,
+            "lower": 0.9,
+            "upper": 1.1,
+            "distance": 0.30000000000000004,
+            "reference_id": "controlled-selected-width",
+            "evidence_id": "stance-0.2",
+            "correction": "Move your feet a little farther apart.",
+            "affirmation": null,
+            "reason": "narrower_than_selected_target",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "9jzO-mRvLok",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ]
+          },
+          "duration_seconds": 2.0,
+          "start": 0.2,
+          "end": 2.2
+        },
+        {
+          "id": "technique-2",
+          "component": "stance",
+          "message": "Better. Move your feet slightly wider.",
+          "outcome": "adjustment",
+          "evidence_time": 5,
+          "context_id": "stance-controlled",
+          "response_state": "improving_still_outside",
+          "reference_id": "controlled-selected-width",
+          "attempt_id": "1",
+          "evidence": {
+            "component": "stance",
+            "relation": "below",
+            "value": 0.72,
+            "lower": 0.9,
+            "upper": 1.1,
+            "distance": 0.18000000000000005,
+            "reference_id": "controlled-selected-width",
+            "evidence_id": "stance-5",
+            "correction": "Move your feet a little farther apart.",
+            "affirmation": null,
+            "reason": "narrower_than_selected_target",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "9jzO-mRvLok",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ]
+          },
+          "duration_seconds": 2.0,
+          "start": 5,
+          "end": 7.0
+        },
+        {
+          "id": "technique-3",
+          "component": "stance",
+          "message": "Step your feet a little wider.",
+          "outcome": "adjustment",
+          "evidence_time": 18,
+          "context_id": "stance-controlled",
+          "response_state": "reminder",
+          "reference_id": "controlled-selected-width",
+          "attempt_id": "3",
+          "evidence": {
+            "component": "stance",
+            "relation": "below",
+            "value": 0.72,
+            "lower": 0.9,
+            "upper": 1.1,
+            "distance": 0.18000000000000005,
+            "reference_id": "controlled-selected-width",
+            "evidence_id": "stance-18",
+            "correction": "Move your feet a little farther apart.",
+            "affirmation": null,
+            "reason": "narrower_than_selected_target",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "9jzO-mRvLok",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ]
+          },
+          "duration_seconds": 2.0,
+          "start": 18,
+          "end": 20.0
+        },
+        {
+          "id": "technique-4",
+          "component": "stance",
+          "message": "Widen your stance a little.",
+          "outcome": "adjustment",
+          "evidence_time": 31,
+          "context_id": "stance-controlled",
+          "response_state": "reminder",
+          "reference_id": "controlled-selected-width",
+          "attempt_id": "4",
+          "evidence": {
+            "component": "stance",
+            "relation": "below",
+            "value": 0.72,
+            "lower": 0.9,
+            "upper": 1.1,
+            "distance": 0.18000000000000005,
+            "reference_id": "controlled-selected-width",
+            "evidence_id": "stance-31",
+            "correction": "Move your feet a little farther apart.",
+            "affirmation": null,
+            "reason": "narrower_than_selected_target",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "9jzO-mRvLok",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ]
+          },
+          "duration_seconds": 2.0,
+          "start": 31,
+          "end": 33.0
+        },
+        {
+          "id": "technique-5",
+          "component": "stance",
+          "message": "That's it. Keep your feet there.",
+          "outcome": "affirmation",
+          "evidence_time": 36.2,
+          "context_id": "stance-controlled",
+          "response_state": "corrected",
+          "reference_id": "controlled-selected-width",
+          "attempt_id": "5",
+          "evidence": {
+            "component": "stance",
+            "relation": "inside",
+            "value": 1.0,
+            "lower": 0.9,
+            "upper": 1.1,
+            "distance": 0.0,
+            "reference_id": "controlled-selected-width",
+            "evidence_id": "stance-36.2",
+            "correction": null,
+            "affirmation": "Good stance.",
+            "reason": "matches_selected_target",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "9jzO-mRvLok",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ]
+          },
+          "duration_seconds": 2.0,
+          "start": 36.2,
+          "end": 38.2
+        },
+        {
+          "id": "technique-6",
+          "component": "stance",
+          "message": "Step your feet a little wider again.",
+          "outcome": "adjustment",
+          "evidence_time": 45.2,
+          "context_id": "stance-controlled",
+          "response_state": "recurred",
+          "reference_id": "controlled-selected-width",
+          "attempt_id": "7",
+          "evidence": {
+            "component": "stance",
+            "relation": "below",
+            "value": 0.6,
+            "lower": 0.9,
+            "upper": 1.1,
+            "distance": 0.30000000000000004,
+            "reference_id": "controlled-selected-width",
+            "evidence_id": "stance-45.2",
+            "correction": "Move your feet a little farther apart.",
+            "affirmation": null,
+            "reason": "narrower_than_selected_target",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "9jzO-mRvLok",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ]
+          },
+          "duration_seconds": 2.0,
+          "start": 45.2,
+          "end": 47.2
+        },
+        {
+          "id": "technique-7",
+          "component": "stance",
+          "message": "Bring your feet a little closer together.",
+          "outcome": "adjustment",
+          "evidence_time": 50.2,
+          "context_id": "stance-controlled",
+          "response_state": "overcorrected",
+          "reference_id": "controlled-selected-width",
+          "attempt_id": "8",
+          "evidence": {
+            "component": "stance",
+            "relation": "above",
+            "value": 1.4,
+            "lower": 0.9,
+            "upper": 1.1,
+            "distance": 0.2999999999999998,
+            "reference_id": "controlled-selected-width",
+            "evidence_id": "stance-50.2",
+            "correction": "Bring your feet a little closer together.",
+            "affirmation": null,
+            "reason": "wider_than_selected_target",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "9jzO-mRvLok",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ]
+          },
+          "duration_seconds": 2.0,
+          "start": 50.2,
+          "end": 52.2
+        },
+        {
+          "id": "technique-8",
+          "component": "stance",
+          "message": "That's it. Keep your feet there.",
+          "outcome": "affirmation",
+          "evidence_time": 55.2,
+          "context_id": "stance-controlled",
+          "response_state": "corrected",
+          "reference_id": "controlled-selected-width",
+          "attempt_id": "9",
+          "evidence": {
+            "component": "stance",
+            "relation": "inside",
+            "value": 1.0,
+            "lower": 0.9,
+            "upper": 1.1,
+            "distance": 0.0,
+            "reference_id": "controlled-selected-width",
+            "evidence_id": "stance-55.2",
+            "correction": null,
+            "affirmation": "Good stance.",
+            "reason": "matches_selected_target",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "9jzO-mRvLok",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ]
+          },
+          "duration_seconds": 2.0,
+          "start": 55.2,
+          "end": 57.2
+        }
+      ],
+      "trace": [
+        {
+          "time": 0,
+          "value": 0.6,
+          "packet": {
+            "events": [],
+            "states": {
+              "stance": {
+                "state": "awaiting_confirmation",
+                "relation": "below"
+              }
+            },
+            "invalidate_all": true,
+            "invalidate_components": [
+              "stance",
+              "stance"
+            ],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 0.2,
+          "value": 0.6,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-1",
+                "component": "stance",
+                "message": "Move your feet a little farther apart.",
+                "outcome": "adjustment",
+                "evidence_time": 0.2,
+                "context_id": "stance-controlled",
+                "response_state": "needs_adjustment",
+                "reference_id": "controlled-selected-width",
+                "attempt_id": "0",
+                "evidence": {
+                  "component": "stance",
+                  "relation": "below",
+                  "value": 0.6,
+                  "lower": 0.9,
+                  "upper": 1.1,
+                  "distance": 0.30000000000000004,
+                  "reference_id": "controlled-selected-width",
+                  "evidence_id": "stance-0.2",
+                  "correction": "Move your feet a little farther apart.",
+                  "affirmation": null,
+                  "reason": "narrower_than_selected_target",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "9jzO-mRvLok",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ]
+                }
+              }
+            ],
+            "states": {
+              "stance": {
+                "state": "needs_adjustment",
+                "relation": "below",
+                "distance": 0.30000000000000004,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 5,
+          "value": 0.72,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-2",
+                "component": "stance",
+                "message": "Better. Move your feet slightly wider.",
+                "outcome": "adjustment",
+                "evidence_time": 5,
+                "context_id": "stance-controlled",
+                "response_state": "improving_still_outside",
+                "reference_id": "controlled-selected-width",
+                "attempt_id": "1",
+                "evidence": {
+                  "component": "stance",
+                  "relation": "below",
+                  "value": 0.72,
+                  "lower": 0.9,
+                  "upper": 1.1,
+                  "distance": 0.18000000000000005,
+                  "reference_id": "controlled-selected-width",
+                  "evidence_id": "stance-5",
+                  "correction": "Move your feet a little farther apart.",
+                  "affirmation": null,
+                  "reason": "narrower_than_selected_target",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "9jzO-mRvLok",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ]
+                }
+              }
+            ],
+            "states": {
+              "stance": {
+                "state": "improving_still_outside",
+                "relation": "below",
+                "distance": 0.18000000000000005,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 5.2,
+          "value": 0.72,
+          "packet": {
+            "events": [],
+            "states": {
+              "stance": {
+                "state": "unchanged",
+                "relation": "below",
+                "distance": 0.18000000000000005,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 10,
+          "value": 0.72,
+          "packet": {
+            "events": [],
+            "states": {
+              "stance": {
+                "state": "unchanged",
+                "relation": "below",
+                "distance": 0.18000000000000005,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 10.2,
+          "value": 0.72,
+          "packet": {
+            "events": [],
+            "states": {
+              "stance": {
+                "state": "unchanged",
+                "relation": "below",
+                "distance": 0.18000000000000005,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 18,
+          "value": 0.72,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-3",
+                "component": "stance",
+                "message": "Step your feet a little wider.",
+                "outcome": "adjustment",
+                "evidence_time": 18,
+                "context_id": "stance-controlled",
+                "response_state": "reminder",
+                "reference_id": "controlled-selected-width",
+                "attempt_id": "3",
+                "evidence": {
+                  "component": "stance",
+                  "relation": "below",
+                  "value": 0.72,
+                  "lower": 0.9,
+                  "upper": 1.1,
+                  "distance": 0.18000000000000005,
+                  "reference_id": "controlled-selected-width",
+                  "evidence_id": "stance-18",
+                  "correction": "Move your feet a little farther apart.",
+                  "affirmation": null,
+                  "reason": "narrower_than_selected_target",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "9jzO-mRvLok",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ]
+                }
+              }
+            ],
+            "states": {
+              "stance": {
+                "state": "reminder",
+                "relation": "below",
+                "distance": 0.18000000000000005,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 18.2,
+          "value": 0.72,
+          "packet": {
+            "events": [],
+            "states": {
+              "stance": {
+                "state": "unchanged",
+                "relation": "below",
+                "distance": 0.18000000000000005,
+                "reminders": 1
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 31,
+          "value": 0.72,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-4",
+                "component": "stance",
+                "message": "Widen your stance a little.",
+                "outcome": "adjustment",
+                "evidence_time": 31,
+                "context_id": "stance-controlled",
+                "response_state": "reminder",
+                "reference_id": "controlled-selected-width",
+                "attempt_id": "4",
+                "evidence": {
+                  "component": "stance",
+                  "relation": "below",
+                  "value": 0.72,
+                  "lower": 0.9,
+                  "upper": 1.1,
+                  "distance": 0.18000000000000005,
+                  "reference_id": "controlled-selected-width",
+                  "evidence_id": "stance-31",
+                  "correction": "Move your feet a little farther apart.",
+                  "affirmation": null,
+                  "reason": "narrower_than_selected_target",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "9jzO-mRvLok",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ]
+                }
+              }
+            ],
+            "states": {
+              "stance": {
+                "state": "reminder",
+                "relation": "below",
+                "distance": 0.18000000000000005,
+                "reminders": 1
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 31.2,
+          "value": 0.72,
+          "packet": {
+            "events": [],
+            "states": {
+              "stance": {
+                "state": "unchanged",
+                "relation": "below",
+                "distance": 0.18000000000000005,
+                "reminders": 2
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 36,
+          "value": 1.0,
+          "packet": {
+            "events": [],
+            "states": {
+              "stance": {
+                "state": "awaiting_confirmation",
+                "relation": "inside"
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [
+              "stance"
+            ],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 36.2,
+          "value": 1.0,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-5",
+                "component": "stance",
+                "message": "That's it. Keep your feet there.",
+                "outcome": "affirmation",
+                "evidence_time": 36.2,
+                "context_id": "stance-controlled",
+                "response_state": "corrected",
+                "reference_id": "controlled-selected-width",
+                "attempt_id": "5",
+                "evidence": {
+                  "component": "stance",
+                  "relation": "inside",
+                  "value": 1.0,
+                  "lower": 0.9,
+                  "upper": 1.1,
+                  "distance": 0.0,
+                  "reference_id": "controlled-selected-width",
+                  "evidence_id": "stance-36.2",
+                  "correction": null,
+                  "affirmation": "Good stance.",
+                  "reason": "matches_selected_target",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "9jzO-mRvLok",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ]
+                }
+              }
+            ],
+            "states": {
+              "stance": {
+                "state": "corrected",
+                "relation": "inside",
+                "distance": 0.0,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 40,
+          "value": 1.0,
+          "packet": {
+            "events": [],
+            "states": {
+              "stance": {
+                "state": "maintained",
+                "relation": "inside",
+                "distance": 0.0,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 40.2,
+          "value": 1.0,
+          "packet": {
+            "events": [],
+            "states": {
+              "stance": {
+                "state": "maintained",
+                "relation": "inside",
+                "distance": 0.0,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 45,
+          "value": 0.6,
+          "packet": {
+            "events": [],
+            "states": {
+              "stance": {
+                "state": "awaiting_confirmation",
+                "relation": "below"
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [
+              "stance"
+            ],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 45.2,
+          "value": 0.6,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-6",
+                "component": "stance",
+                "message": "Step your feet a little wider again.",
+                "outcome": "adjustment",
+                "evidence_time": 45.2,
+                "context_id": "stance-controlled",
+                "response_state": "recurred",
+                "reference_id": "controlled-selected-width",
+                "attempt_id": "7",
+                "evidence": {
+                  "component": "stance",
+                  "relation": "below",
+                  "value": 0.6,
+                  "lower": 0.9,
+                  "upper": 1.1,
+                  "distance": 0.30000000000000004,
+                  "reference_id": "controlled-selected-width",
+                  "evidence_id": "stance-45.2",
+                  "correction": "Move your feet a little farther apart.",
+                  "affirmation": null,
+                  "reason": "narrower_than_selected_target",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "9jzO-mRvLok",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ]
+                }
+              }
+            ],
+            "states": {
+              "stance": {
+                "state": "recurred",
+                "relation": "below",
+                "distance": 0.30000000000000004,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 50,
+          "value": 1.4,
+          "packet": {
+            "events": [],
+            "states": {
+              "stance": {
+                "state": "awaiting_confirmation",
+                "relation": "above"
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [
+              "stance"
+            ],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 50.2,
+          "value": 1.4,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-7",
+                "component": "stance",
+                "message": "Bring your feet a little closer together.",
+                "outcome": "adjustment",
+                "evidence_time": 50.2,
+                "context_id": "stance-controlled",
+                "response_state": "overcorrected",
+                "reference_id": "controlled-selected-width",
+                "attempt_id": "8",
+                "evidence": {
+                  "component": "stance",
+                  "relation": "above",
+                  "value": 1.4,
+                  "lower": 0.9,
+                  "upper": 1.1,
+                  "distance": 0.2999999999999998,
+                  "reference_id": "controlled-selected-width",
+                  "evidence_id": "stance-50.2",
+                  "correction": "Bring your feet a little closer together.",
+                  "affirmation": null,
+                  "reason": "wider_than_selected_target",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "9jzO-mRvLok",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ]
+                }
+              }
+            ],
+            "states": {
+              "stance": {
+                "state": "overcorrected",
+                "relation": "above",
+                "distance": 0.2999999999999998,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 55,
+          "value": 1.0,
+          "packet": {
+            "events": [],
+            "states": {
+              "stance": {
+                "state": "awaiting_confirmation",
+                "relation": "inside"
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [
+              "stance"
+            ],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 55.2,
+          "value": 1.0,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-8",
+                "component": "stance",
+                "message": "That's it. Keep your feet there.",
+                "outcome": "affirmation",
+                "evidence_time": 55.2,
+                "context_id": "stance-controlled",
+                "response_state": "corrected",
+                "reference_id": "controlled-selected-width",
+                "attempt_id": "9",
+                "evidence": {
+                  "component": "stance",
+                  "relation": "inside",
+                  "value": 1.0,
+                  "lower": 0.9,
+                  "upper": 1.1,
+                  "distance": 0.0,
+                  "reference_id": "controlled-selected-width",
+                  "evidence_id": "stance-55.2",
+                  "correction": null,
+                  "affirmation": "Good stance.",
+                  "reason": "matches_selected_target",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "9jzO-mRvLok",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ]
+                }
+              }
+            ],
+            "states": {
+              "stance": {
+                "state": "corrected",
+                "relation": "inside",
+                "distance": 0.0,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 60,
+          "packet": {
+            "events": [],
+            "states": {},
+            "invalidate_all": true,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "missing",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "paused"
+          },
+          "activity_label_origin": "controlled caller input"
+        },
+        {
+          "time": 61,
+          "packet": {
+            "events": [],
+            "states": {},
+            "invalidate_all": true,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "paused",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "paused"
+          },
+          "activity_label_origin": "controlled caller input"
+        },
+        {
+          "time": 62,
+          "packet": {
+            "events": [],
+            "states": {},
+            "invalidate_all": true,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "off_task",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "new_context_required"
+          },
+          "activity_label_origin": "controlled caller input"
+        },
+        {
+          "time": 63,
+          "packet": {
+            "events": [],
+            "states": {},
+            "invalidate_all": true,
+            "invalidate_components": [],
+            "context_id": "stance-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "new_context_required"
+          },
+          "activity_label_origin": "controlled caller input"
+        }
+      ],
+      "discarded": []
+    },
+    {
+      "evidence_type": "synthetic numeric scenarios, not video validation",
+      "component": "hips",
+      "expected_states": [
+        "corrected",
+        "improving_still_outside",
+        "needs_adjustment",
+        "recurred",
+        "reminder"
+      ],
+      "observed_states": [
+        "awaiting_confirmation",
+        "corrected",
+        "improving_still_outside",
+        "maintained",
+        "needs_adjustment",
+        "recurred",
+        "reminder",
+        "unchanged"
+      ],
+      "duration_origin": "estimated 2 seconds per cue; no audio synthesis or latency claim",
+      "spoken_timeline": [
+        {
+          "id": "technique-1",
+          "component": "hips",
+          "message": "As you lower, move your hips back.",
+          "outcome": "adjustment",
+          "evidence_time": 0.2,
+          "context_id": "hips-controlled",
+          "response_state": "needs_adjustment",
+          "reference_id": "controlled-comparable-lowering-window",
+          "attempt_id": "0",
+          "evidence": {
+            "component": "hips",
+            "relation": "below",
+            "value": -20,
+            "lower": 0.0,
+            "upper": null,
+            "distance": 20,
+            "reference_id": "controlled-comparable-lowering-window",
+            "evidence_id": "hips-0.2",
+            "correction": "As you lower, move your hips back.",
+            "affirmation": null,
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ],
+            "reason": "admitted lowering lacks positive projected hip-back movement",
+            "phase": "lowering",
+            "context_supplied": true,
+            "reference_phase": null,
+            "lower_inclusive": false,
+            "units": "pixels",
+            "evidence": {
+              "knee_bend_change_degrees": 50,
+              "hip_back_change_pixels": -20
+            }
+          },
+          "duration_seconds": 2.0,
+          "start": 0.2,
+          "end": 2.2
+        },
+        {
+          "id": "technique-2",
+          "component": "hips",
+          "message": "Better. Move your hips back a little more.",
+          "outcome": "adjustment",
+          "evidence_time": 5,
+          "context_id": "hips-controlled",
+          "response_state": "improving_still_outside",
+          "reference_id": "controlled-comparable-lowering-window",
+          "attempt_id": "1",
+          "evidence": {
+            "component": "hips",
+            "relation": "below",
+            "value": -12,
+            "lower": 0.0,
+            "upper": null,
+            "distance": 12,
+            "reference_id": "controlled-comparable-lowering-window",
+            "evidence_id": "hips-5",
+            "correction": "As you lower, move your hips back.",
+            "affirmation": null,
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ],
+            "reason": "admitted lowering lacks positive projected hip-back movement",
+            "phase": "lowering",
+            "context_supplied": true,
+            "reference_phase": null,
+            "lower_inclusive": false,
+            "units": "pixels",
+            "evidence": {
+              "knee_bend_change_degrees": 50,
+              "hip_back_change_pixels": -12
+            }
+          },
+          "duration_seconds": 2.0,
+          "start": 5,
+          "end": 7.0
+        },
+        {
+          "id": "technique-3",
+          "component": "hips",
+          "message": "Sit your hips back as you lower.",
+          "outcome": "adjustment",
+          "evidence_time": 18,
+          "context_id": "hips-controlled",
+          "response_state": "reminder",
+          "reference_id": "controlled-comparable-lowering-window",
+          "attempt_id": "3",
+          "evidence": {
+            "component": "hips",
+            "relation": "below",
+            "value": -12,
+            "lower": 0.0,
+            "upper": null,
+            "distance": 12,
+            "reference_id": "controlled-comparable-lowering-window",
+            "evidence_id": "hips-18",
+            "correction": "As you lower, move your hips back.",
+            "affirmation": null,
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ],
+            "reason": "admitted lowering lacks positive projected hip-back movement",
+            "phase": "lowering",
+            "context_supplied": true,
+            "reference_phase": null,
+            "lower_inclusive": false,
+            "units": "pixels",
+            "evidence": {
+              "knee_bend_change_degrees": 50,
+              "hip_back_change_pixels": -12
+            }
+          },
+          "duration_seconds": 2.0,
+          "start": 18,
+          "end": 20.0
+        },
+        {
+          "id": "technique-4",
+          "component": "hips",
+          "message": "Hips back as you go down.",
+          "outcome": "adjustment",
+          "evidence_time": 31,
+          "context_id": "hips-controlled",
+          "response_state": "reminder",
+          "reference_id": "controlled-comparable-lowering-window",
+          "attempt_id": "4",
+          "evidence": {
+            "component": "hips",
+            "relation": "below",
+            "value": -12,
+            "lower": 0.0,
+            "upper": null,
+            "distance": 12,
+            "reference_id": "controlled-comparable-lowering-window",
+            "evidence_id": "hips-31",
+            "correction": "As you lower, move your hips back.",
+            "affirmation": null,
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ],
+            "reason": "admitted lowering lacks positive projected hip-back movement",
+            "phase": "lowering",
+            "context_supplied": true,
+            "reference_phase": null,
+            "lower_inclusive": false,
+            "units": "pixels",
+            "evidence": {
+              "knee_bend_change_degrees": 50,
+              "hip_back_change_pixels": -12
+            }
+          },
+          "duration_seconds": 2.0,
+          "start": 31,
+          "end": 33.0
+        },
+        {
+          "id": "technique-5",
+          "component": "hips",
+          "message": "That's it, hips back.",
+          "outcome": "affirmation",
+          "evidence_time": 36.2,
+          "context_id": "hips-controlled",
+          "response_state": "corrected",
+          "reference_id": "controlled-comparable-lowering-window",
+          "attempt_id": "5",
+          "evidence": {
+            "component": "hips",
+            "relation": "inside",
+            "value": 8,
+            "lower": 0.0,
+            "upper": null,
+            "distance": 0.0,
+            "reference_id": "controlled-comparable-lowering-window",
+            "evidence_id": "hips-36.2",
+            "correction": null,
+            "affirmation": "Good, hips back.",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ],
+            "reason": "positive projected hip-back movement with admitted knee bending",
+            "phase": "lowering",
+            "context_supplied": true,
+            "reference_phase": null,
+            "lower_inclusive": false,
+            "units": "pixels",
+            "evidence": {
+              "knee_bend_change_degrees": 50,
+              "hip_back_change_pixels": 8
+            }
+          },
+          "duration_seconds": 2.0,
+          "start": 36.2,
+          "end": 38.2
+        },
+        {
+          "id": "technique-6",
+          "component": "hips",
+          "message": "Move your hips back as you lower.",
+          "outcome": "adjustment",
+          "evidence_time": 45.2,
+          "context_id": "hips-controlled",
+          "response_state": "recurred",
+          "reference_id": "controlled-comparable-lowering-window",
+          "attempt_id": "7",
+          "evidence": {
+            "component": "hips",
+            "relation": "below",
+            "value": -20,
+            "lower": 0.0,
+            "upper": null,
+            "distance": 20,
+            "reference_id": "controlled-comparable-lowering-window",
+            "evidence_id": "hips-45.2",
+            "correction": "As you lower, move your hips back.",
+            "affirmation": null,
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ],
+            "reason": "admitted lowering lacks positive projected hip-back movement",
+            "phase": "lowering",
+            "context_supplied": true,
+            "reference_phase": null,
+            "lower_inclusive": false,
+            "units": "pixels",
+            "evidence": {
+              "knee_bend_change_degrees": 50,
+              "hip_back_change_pixels": -20
+            }
+          },
+          "duration_seconds": 2.0,
+          "start": 45.2,
+          "end": 47.2
+        },
+        {
+          "id": "technique-7",
+          "component": "hips",
+          "message": "That's it, hips back.",
+          "outcome": "affirmation",
+          "evidence_time": 50.2,
+          "context_id": "hips-controlled",
+          "response_state": "corrected",
+          "reference_id": "controlled-comparable-lowering-window",
+          "attempt_id": "8",
+          "evidence": {
+            "component": "hips",
+            "relation": "inside",
+            "value": 8,
+            "lower": 0.0,
+            "upper": null,
+            "distance": 0.0,
+            "reference_id": "controlled-comparable-lowering-window",
+            "evidence_id": "hips-50.2",
+            "correction": null,
+            "affirmation": "Good, hips back.",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ],
+            "reason": "positive projected hip-back movement with admitted knee bending",
+            "phase": "lowering",
+            "context_supplied": true,
+            "reference_phase": null,
+            "lower_inclusive": false,
+            "units": "pixels",
+            "evidence": {
+              "knee_bend_change_degrees": 50,
+              "hip_back_change_pixels": 8
+            }
+          },
+          "duration_seconds": 2.0,
+          "start": 50.2,
+          "end": 52.2
+        }
+      ],
+      "trace": [
+        {
+          "time": 0,
+          "value": -20,
+          "packet": {
+            "events": [],
+            "states": {
+              "hips": {
+                "state": "awaiting_confirmation",
+                "relation": "below"
+              }
+            },
+            "invalidate_all": true,
+            "invalidate_components": [
+              "hips",
+              "hips"
+            ],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 0.2,
+          "value": -20,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-1",
+                "component": "hips",
+                "message": "As you lower, move your hips back.",
+                "outcome": "adjustment",
+                "evidence_time": 0.2,
+                "context_id": "hips-controlled",
+                "response_state": "needs_adjustment",
+                "reference_id": "controlled-comparable-lowering-window",
+                "attempt_id": "0",
+                "evidence": {
+                  "component": "hips",
+                  "relation": "below",
+                  "value": -20,
+                  "lower": 0.0,
+                  "upper": null,
+                  "distance": 20,
+                  "reference_id": "controlled-comparable-lowering-window",
+                  "evidence_id": "hips-0.2",
+                  "correction": "As you lower, move your hips back.",
+                  "affirmation": null,
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ],
+                  "reason": "admitted lowering lacks positive projected hip-back movement",
+                  "phase": "lowering",
+                  "context_supplied": true,
+                  "reference_phase": null,
+                  "lower_inclusive": false,
+                  "units": "pixels",
+                  "evidence": {
+                    "knee_bend_change_degrees": 50,
+                    "hip_back_change_pixels": -20
+                  }
+                }
+              }
+            ],
+            "states": {
+              "hips": {
+                "state": "needs_adjustment",
+                "relation": "below",
+                "distance": 20,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 5,
+          "value": -12,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-2",
+                "component": "hips",
+                "message": "Better. Move your hips back a little more.",
+                "outcome": "adjustment",
+                "evidence_time": 5,
+                "context_id": "hips-controlled",
+                "response_state": "improving_still_outside",
+                "reference_id": "controlled-comparable-lowering-window",
+                "attempt_id": "1",
+                "evidence": {
+                  "component": "hips",
+                  "relation": "below",
+                  "value": -12,
+                  "lower": 0.0,
+                  "upper": null,
+                  "distance": 12,
+                  "reference_id": "controlled-comparable-lowering-window",
+                  "evidence_id": "hips-5",
+                  "correction": "As you lower, move your hips back.",
+                  "affirmation": null,
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ],
+                  "reason": "admitted lowering lacks positive projected hip-back movement",
+                  "phase": "lowering",
+                  "context_supplied": true,
+                  "reference_phase": null,
+                  "lower_inclusive": false,
+                  "units": "pixels",
+                  "evidence": {
+                    "knee_bend_change_degrees": 50,
+                    "hip_back_change_pixels": -12
+                  }
+                }
+              }
+            ],
+            "states": {
+              "hips": {
+                "state": "improving_still_outside",
+                "relation": "below",
+                "distance": 12,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 5.2,
+          "value": -12,
+          "packet": {
+            "events": [],
+            "states": {
+              "hips": {
+                "state": "unchanged",
+                "relation": "below",
+                "distance": 12,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 10,
+          "value": -12,
+          "packet": {
+            "events": [],
+            "states": {
+              "hips": {
+                "state": "unchanged",
+                "relation": "below",
+                "distance": 12,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 10.2,
+          "value": -12,
+          "packet": {
+            "events": [],
+            "states": {
+              "hips": {
+                "state": "unchanged",
+                "relation": "below",
+                "distance": 12,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 18,
+          "value": -12,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-3",
+                "component": "hips",
+                "message": "Sit your hips back as you lower.",
+                "outcome": "adjustment",
+                "evidence_time": 18,
+                "context_id": "hips-controlled",
+                "response_state": "reminder",
+                "reference_id": "controlled-comparable-lowering-window",
+                "attempt_id": "3",
+                "evidence": {
+                  "component": "hips",
+                  "relation": "below",
+                  "value": -12,
+                  "lower": 0.0,
+                  "upper": null,
+                  "distance": 12,
+                  "reference_id": "controlled-comparable-lowering-window",
+                  "evidence_id": "hips-18",
+                  "correction": "As you lower, move your hips back.",
+                  "affirmation": null,
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ],
+                  "reason": "admitted lowering lacks positive projected hip-back movement",
+                  "phase": "lowering",
+                  "context_supplied": true,
+                  "reference_phase": null,
+                  "lower_inclusive": false,
+                  "units": "pixels",
+                  "evidence": {
+                    "knee_bend_change_degrees": 50,
+                    "hip_back_change_pixels": -12
+                  }
+                }
+              }
+            ],
+            "states": {
+              "hips": {
+                "state": "reminder",
+                "relation": "below",
+                "distance": 12,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 18.2,
+          "value": -12,
+          "packet": {
+            "events": [],
+            "states": {
+              "hips": {
+                "state": "unchanged",
+                "relation": "below",
+                "distance": 12,
+                "reminders": 1
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 31,
+          "value": -12,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-4",
+                "component": "hips",
+                "message": "Hips back as you go down.",
+                "outcome": "adjustment",
+                "evidence_time": 31,
+                "context_id": "hips-controlled",
+                "response_state": "reminder",
+                "reference_id": "controlled-comparable-lowering-window",
+                "attempt_id": "4",
+                "evidence": {
+                  "component": "hips",
+                  "relation": "below",
+                  "value": -12,
+                  "lower": 0.0,
+                  "upper": null,
+                  "distance": 12,
+                  "reference_id": "controlled-comparable-lowering-window",
+                  "evidence_id": "hips-31",
+                  "correction": "As you lower, move your hips back.",
+                  "affirmation": null,
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ],
+                  "reason": "admitted lowering lacks positive projected hip-back movement",
+                  "phase": "lowering",
+                  "context_supplied": true,
+                  "reference_phase": null,
+                  "lower_inclusive": false,
+                  "units": "pixels",
+                  "evidence": {
+                    "knee_bend_change_degrees": 50,
+                    "hip_back_change_pixels": -12
+                  }
+                }
+              }
+            ],
+            "states": {
+              "hips": {
+                "state": "reminder",
+                "relation": "below",
+                "distance": 12,
+                "reminders": 1
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 31.2,
+          "value": -12,
+          "packet": {
+            "events": [],
+            "states": {
+              "hips": {
+                "state": "unchanged",
+                "relation": "below",
+                "distance": 12,
+                "reminders": 2
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 36,
+          "value": 8,
+          "packet": {
+            "events": [],
+            "states": {
+              "hips": {
+                "state": "awaiting_confirmation",
+                "relation": "inside"
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [
+              "hips"
+            ],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 36.2,
+          "value": 8,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-5",
+                "component": "hips",
+                "message": "That's it, hips back.",
+                "outcome": "affirmation",
+                "evidence_time": 36.2,
+                "context_id": "hips-controlled",
+                "response_state": "corrected",
+                "reference_id": "controlled-comparable-lowering-window",
+                "attempt_id": "5",
+                "evidence": {
+                  "component": "hips",
+                  "relation": "inside",
+                  "value": 8,
+                  "lower": 0.0,
+                  "upper": null,
+                  "distance": 0.0,
+                  "reference_id": "controlled-comparable-lowering-window",
+                  "evidence_id": "hips-36.2",
+                  "correction": null,
+                  "affirmation": "Good, hips back.",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ],
+                  "reason": "positive projected hip-back movement with admitted knee bending",
+                  "phase": "lowering",
+                  "context_supplied": true,
+                  "reference_phase": null,
+                  "lower_inclusive": false,
+                  "units": "pixels",
+                  "evidence": {
+                    "knee_bend_change_degrees": 50,
+                    "hip_back_change_pixels": 8
+                  }
+                }
+              }
+            ],
+            "states": {
+              "hips": {
+                "state": "corrected",
+                "relation": "inside",
+                "distance": 0.0,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 40,
+          "value": 8,
+          "packet": {
+            "events": [],
+            "states": {
+              "hips": {
+                "state": "maintained",
+                "relation": "inside",
+                "distance": 0.0,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 40.2,
+          "value": 8,
+          "packet": {
+            "events": [],
+            "states": {
+              "hips": {
+                "state": "maintained",
+                "relation": "inside",
+                "distance": 0.0,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 45,
+          "value": -20,
+          "packet": {
+            "events": [],
+            "states": {
+              "hips": {
+                "state": "awaiting_confirmation",
+                "relation": "below"
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [
+              "hips"
+            ],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 45.2,
+          "value": -20,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-6",
+                "component": "hips",
+                "message": "Move your hips back as you lower.",
+                "outcome": "adjustment",
+                "evidence_time": 45.2,
+                "context_id": "hips-controlled",
+                "response_state": "recurred",
+                "reference_id": "controlled-comparable-lowering-window",
+                "attempt_id": "7",
+                "evidence": {
+                  "component": "hips",
+                  "relation": "below",
+                  "value": -20,
+                  "lower": 0.0,
+                  "upper": null,
+                  "distance": 20,
+                  "reference_id": "controlled-comparable-lowering-window",
+                  "evidence_id": "hips-45.2",
+                  "correction": "As you lower, move your hips back.",
+                  "affirmation": null,
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ],
+                  "reason": "admitted lowering lacks positive projected hip-back movement",
+                  "phase": "lowering",
+                  "context_supplied": true,
+                  "reference_phase": null,
+                  "lower_inclusive": false,
+                  "units": "pixels",
+                  "evidence": {
+                    "knee_bend_change_degrees": 50,
+                    "hip_back_change_pixels": -20
+                  }
+                }
+              }
+            ],
+            "states": {
+              "hips": {
+                "state": "recurred",
+                "relation": "below",
+                "distance": 20,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 50,
+          "value": 8,
+          "packet": {
+            "events": [],
+            "states": {
+              "hips": {
+                "state": "awaiting_confirmation",
+                "relation": "inside"
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [
+              "hips"
+            ],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 50.2,
+          "value": 8,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-7",
+                "component": "hips",
+                "message": "That's it, hips back.",
+                "outcome": "affirmation",
+                "evidence_time": 50.2,
+                "context_id": "hips-controlled",
+                "response_state": "corrected",
+                "reference_id": "controlled-comparable-lowering-window",
+                "attempt_id": "8",
+                "evidence": {
+                  "component": "hips",
+                  "relation": "inside",
+                  "value": 8,
+                  "lower": 0.0,
+                  "upper": null,
+                  "distance": 0.0,
+                  "reference_id": "controlled-comparable-lowering-window",
+                  "evidence_id": "hips-50.2",
+                  "correction": null,
+                  "affirmation": "Good, hips back.",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ],
+                  "reason": "positive projected hip-back movement with admitted knee bending",
+                  "phase": "lowering",
+                  "context_supplied": true,
+                  "reference_phase": null,
+                  "lower_inclusive": false,
+                  "units": "pixels",
+                  "evidence": {
+                    "knee_bend_change_degrees": 50,
+                    "hip_back_change_pixels": 8
+                  }
+                }
+              }
+            ],
+            "states": {
+              "hips": {
+                "state": "corrected",
+                "relation": "inside",
+                "distance": 0.0,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 55,
+          "value": 8,
+          "packet": {
+            "events": [],
+            "states": {
+              "hips": {
+                "state": "maintained",
+                "relation": "inside",
+                "distance": 0.0,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 55.2,
+          "value": 8,
+          "packet": {
+            "events": [],
+            "states": {
+              "hips": {
+                "state": "maintained",
+                "relation": "inside",
+                "distance": 0.0,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 60,
+          "packet": {
+            "events": [],
+            "states": {},
+            "invalidate_all": true,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "missing",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "paused"
+          },
+          "activity_label_origin": "controlled caller input"
+        },
+        {
+          "time": 61,
+          "packet": {
+            "events": [],
+            "states": {},
+            "invalidate_all": true,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "paused",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "paused"
+          },
+          "activity_label_origin": "controlled caller input"
+        },
+        {
+          "time": 62,
+          "packet": {
+            "events": [],
+            "states": {},
+            "invalidate_all": true,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "off_task",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "new_context_required"
+          },
+          "activity_label_origin": "controlled caller input"
+        },
+        {
+          "time": 63,
+          "packet": {
+            "events": [],
+            "states": {},
+            "invalidate_all": true,
+            "invalidate_components": [],
+            "context_id": "hips-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "new_context_required"
+          },
+          "activity_label_origin": "controlled caller input"
+        }
+      ],
+      "discarded": []
+    },
+    {
+      "evidence_type": "synthetic numeric scenarios, not video validation",
+      "component": "torso",
+      "expected_states": [
+        "corrected",
+        "improving_still_outside",
+        "needs_adjustment",
+        "overcorrected_unsupported_direction",
+        "recurred",
+        "reminder"
+      ],
+      "observed_states": [
+        "awaiting_confirmation",
+        "corrected",
+        "improving_still_outside",
+        "maintained",
+        "needs_adjustment",
+        "overcorrected_unsupported_direction",
+        "recurred",
+        "reminder",
+        "unchanged"
+      ],
+      "duration_origin": "estimated 2 seconds per cue; no audio synthesis or latency claim",
+      "spoken_timeline": [
+        {
+          "id": "technique-1",
+          "component": "torso",
+          "message": "Lift your chest a little.",
+          "outcome": "adjustment",
+          "evidence_time": 0.2,
+          "context_id": "torso-controlled",
+          "response_state": "needs_adjustment",
+          "reference_id": "controlled-compatible-torso",
+          "attempt_id": "0",
+          "evidence": {
+            "component": "torso",
+            "relation": "above",
+            "value": 50.0,
+            "lower": 23.5,
+            "upper": 30.6,
+            "distance": 19.4,
+            "reference_id": "controlled-compatible-torso",
+            "evidence_id": "torso-0.2",
+            "correction": "Lift your chest a little.",
+            "affirmation": null,
+            "reason": "above_selected_compatible_reference",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ],
+            "direction": "less_forward_lean",
+            "cue_supported": true,
+            "context_origin": "caller_supplied",
+            "unit": "degrees_from_vertical"
+          },
+          "duration_seconds": 2.0,
+          "start": 0.2,
+          "end": 2.2
+        },
+        {
+          "id": "technique-2",
+          "component": "torso",
+          "message": "Better. Lift your chest slightly more.",
+          "outcome": "adjustment",
+          "evidence_time": 5,
+          "context_id": "torso-controlled",
+          "response_state": "improving_still_outside",
+          "reference_id": "controlled-compatible-torso",
+          "attempt_id": "1",
+          "evidence": {
+            "component": "torso",
+            "relation": "above",
+            "value": 42.0,
+            "lower": 23.5,
+            "upper": 30.6,
+            "distance": 11.399999999999999,
+            "reference_id": "controlled-compatible-torso",
+            "evidence_id": "torso-5",
+            "correction": "Lift your chest a little.",
+            "affirmation": null,
+            "reason": "above_selected_compatible_reference",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ],
+            "direction": "less_forward_lean",
+            "cue_supported": true,
+            "context_origin": "caller_supplied",
+            "unit": "degrees_from_vertical"
+          },
+          "duration_seconds": 2.0,
+          "start": 5,
+          "end": 7.0
+        },
+        {
+          "id": "technique-3",
+          "component": "torso",
+          "message": "Bring your chest up a little.",
+          "outcome": "adjustment",
+          "evidence_time": 18,
+          "context_id": "torso-controlled",
+          "response_state": "reminder",
+          "reference_id": "controlled-compatible-torso",
+          "attempt_id": "3",
+          "evidence": {
+            "component": "torso",
+            "relation": "above",
+            "value": 42.0,
+            "lower": 23.5,
+            "upper": 30.6,
+            "distance": 11.399999999999999,
+            "reference_id": "controlled-compatible-torso",
+            "evidence_id": "torso-18",
+            "correction": "Lift your chest a little.",
+            "affirmation": null,
+            "reason": "above_selected_compatible_reference",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ],
+            "direction": "less_forward_lean",
+            "cue_supported": true,
+            "context_origin": "caller_supplied",
+            "unit": "degrees_from_vertical"
+          },
+          "duration_seconds": 2.0,
+          "start": 18,
+          "end": 20.0
+        },
+        {
+          "id": "technique-4",
+          "component": "torso",
+          "message": "Raise your chest a little.",
+          "outcome": "adjustment",
+          "evidence_time": 31,
+          "context_id": "torso-controlled",
+          "response_state": "reminder",
+          "reference_id": "controlled-compatible-torso",
+          "attempt_id": "4",
+          "evidence": {
+            "component": "torso",
+            "relation": "above",
+            "value": 42.0,
+            "lower": 23.5,
+            "upper": 30.6,
+            "distance": 11.399999999999999,
+            "reference_id": "controlled-compatible-torso",
+            "evidence_id": "torso-31",
+            "correction": "Lift your chest a little.",
+            "affirmation": null,
+            "reason": "above_selected_compatible_reference",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ],
+            "direction": "less_forward_lean",
+            "cue_supported": true,
+            "context_origin": "caller_supplied",
+            "unit": "degrees_from_vertical"
+          },
+          "duration_seconds": 2.0,
+          "start": 31,
+          "end": 33.0
+        },
+        {
+          "id": "technique-5",
+          "component": "torso",
+          "message": "That's it, keep your chest up.",
+          "outcome": "affirmation",
+          "evidence_time": 36.2,
+          "context_id": "torso-controlled",
+          "response_state": "corrected",
+          "reference_id": "controlled-compatible-torso",
+          "attempt_id": "5",
+          "evidence": {
+            "component": "torso",
+            "relation": "inside",
+            "value": 27.0,
+            "lower": 23.5,
+            "upper": 30.6,
+            "distance": 0.0,
+            "reference_id": "controlled-compatible-torso",
+            "evidence_id": "torso-36.2",
+            "correction": null,
+            "affirmation": "Good, keep your chest up.",
+            "reason": "matches_selected_compatible_reference",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ],
+            "direction": null,
+            "cue_supported": true,
+            "context_origin": "caller_supplied",
+            "unit": "degrees_from_vertical"
+          },
+          "duration_seconds": 2.0,
+          "start": 36.2,
+          "end": 38.2
+        },
+        {
+          "id": "technique-6",
+          "component": "torso",
+          "message": "Chest up a little on this one.",
+          "outcome": "adjustment",
+          "evidence_time": 45.2,
+          "context_id": "torso-controlled",
+          "response_state": "recurred",
+          "reference_id": "controlled-compatible-torso",
+          "attempt_id": "7",
+          "evidence": {
+            "component": "torso",
+            "relation": "above",
+            "value": 50.0,
+            "lower": 23.5,
+            "upper": 30.6,
+            "distance": 19.4,
+            "reference_id": "controlled-compatible-torso",
+            "evidence_id": "torso-45.2",
+            "correction": "Lift your chest a little.",
+            "affirmation": null,
+            "reason": "above_selected_compatible_reference",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ],
+            "direction": "less_forward_lean",
+            "cue_supported": true,
+            "context_origin": "caller_supplied",
+            "unit": "degrees_from_vertical"
+          },
+          "duration_seconds": 2.0,
+          "start": 45.2,
+          "end": 47.2
+        },
+        {
+          "id": "technique-7",
+          "component": "torso",
+          "message": "That's it, keep your chest up.",
+          "outcome": "affirmation",
+          "evidence_time": 55.2,
+          "context_id": "torso-controlled",
+          "response_state": "corrected",
+          "reference_id": "controlled-compatible-torso",
+          "attempt_id": "9",
+          "evidence": {
+            "component": "torso",
+            "relation": "inside",
+            "value": 27.0,
+            "lower": 23.5,
+            "upper": 30.6,
+            "distance": 0.0,
+            "reference_id": "controlled-compatible-torso",
+            "evidence_id": "torso-55.2",
+            "correction": null,
+            "affirmation": "Good, keep your chest up.",
+            "reason": "matches_selected_compatible_reference",
+            "source_ids": [
+              "t_QsjDtqHN4",
+              "MdUaeVJGyR0",
+              "AjS8ibRzTiU"
+            ],
+            "direction": null,
+            "cue_supported": true,
+            "context_origin": "caller_supplied",
+            "unit": "degrees_from_vertical"
+          },
+          "duration_seconds": 2.0,
+          "start": 55.2,
+          "end": 57.2
+        }
+      ],
+      "trace": [
+        {
+          "time": 0,
+          "value": 50,
+          "packet": {
+            "events": [],
+            "states": {
+              "torso": {
+                "state": "awaiting_confirmation",
+                "relation": "above"
+              }
+            },
+            "invalidate_all": true,
+            "invalidate_components": [
+              "torso",
+              "torso"
+            ],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 0.2,
+          "value": 50,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-1",
+                "component": "torso",
+                "message": "Lift your chest a little.",
+                "outcome": "adjustment",
+                "evidence_time": 0.2,
+                "context_id": "torso-controlled",
+                "response_state": "needs_adjustment",
+                "reference_id": "controlled-compatible-torso",
+                "attempt_id": "0",
+                "evidence": {
+                  "component": "torso",
+                  "relation": "above",
+                  "value": 50.0,
+                  "lower": 23.5,
+                  "upper": 30.6,
+                  "distance": 19.4,
+                  "reference_id": "controlled-compatible-torso",
+                  "evidence_id": "torso-0.2",
+                  "correction": "Lift your chest a little.",
+                  "affirmation": null,
+                  "reason": "above_selected_compatible_reference",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ],
+                  "direction": "less_forward_lean",
+                  "cue_supported": true,
+                  "context_origin": "caller_supplied",
+                  "unit": "degrees_from_vertical"
+                }
+              }
+            ],
+            "states": {
+              "torso": {
+                "state": "needs_adjustment",
+                "relation": "above",
+                "distance": 19.4,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 5,
+          "value": 42,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-2",
+                "component": "torso",
+                "message": "Better. Lift your chest slightly more.",
+                "outcome": "adjustment",
+                "evidence_time": 5,
+                "context_id": "torso-controlled",
+                "response_state": "improving_still_outside",
+                "reference_id": "controlled-compatible-torso",
+                "attempt_id": "1",
+                "evidence": {
+                  "component": "torso",
+                  "relation": "above",
+                  "value": 42.0,
+                  "lower": 23.5,
+                  "upper": 30.6,
+                  "distance": 11.399999999999999,
+                  "reference_id": "controlled-compatible-torso",
+                  "evidence_id": "torso-5",
+                  "correction": "Lift your chest a little.",
+                  "affirmation": null,
+                  "reason": "above_selected_compatible_reference",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ],
+                  "direction": "less_forward_lean",
+                  "cue_supported": true,
+                  "context_origin": "caller_supplied",
+                  "unit": "degrees_from_vertical"
+                }
+              }
+            ],
+            "states": {
+              "torso": {
+                "state": "improving_still_outside",
+                "relation": "above",
+                "distance": 11.399999999999999,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 5.2,
+          "value": 42,
+          "packet": {
+            "events": [],
+            "states": {
+              "torso": {
+                "state": "unchanged",
+                "relation": "above",
+                "distance": 11.399999999999999,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 10,
+          "value": 42,
+          "packet": {
+            "events": [],
+            "states": {
+              "torso": {
+                "state": "unchanged",
+                "relation": "above",
+                "distance": 11.399999999999999,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 10.2,
+          "value": 42,
+          "packet": {
+            "events": [],
+            "states": {
+              "torso": {
+                "state": "unchanged",
+                "relation": "above",
+                "distance": 11.399999999999999,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 18,
+          "value": 42,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-3",
+                "component": "torso",
+                "message": "Bring your chest up a little.",
+                "outcome": "adjustment",
+                "evidence_time": 18,
+                "context_id": "torso-controlled",
+                "response_state": "reminder",
+                "reference_id": "controlled-compatible-torso",
+                "attempt_id": "3",
+                "evidence": {
+                  "component": "torso",
+                  "relation": "above",
+                  "value": 42.0,
+                  "lower": 23.5,
+                  "upper": 30.6,
+                  "distance": 11.399999999999999,
+                  "reference_id": "controlled-compatible-torso",
+                  "evidence_id": "torso-18",
+                  "correction": "Lift your chest a little.",
+                  "affirmation": null,
+                  "reason": "above_selected_compatible_reference",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ],
+                  "direction": "less_forward_lean",
+                  "cue_supported": true,
+                  "context_origin": "caller_supplied",
+                  "unit": "degrees_from_vertical"
+                }
+              }
+            ],
+            "states": {
+              "torso": {
+                "state": "reminder",
+                "relation": "above",
+                "distance": 11.399999999999999,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 18.2,
+          "value": 42,
+          "packet": {
+            "events": [],
+            "states": {
+              "torso": {
+                "state": "unchanged",
+                "relation": "above",
+                "distance": 11.399999999999999,
+                "reminders": 1
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 31,
+          "value": 42,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-4",
+                "component": "torso",
+                "message": "Raise your chest a little.",
+                "outcome": "adjustment",
+                "evidence_time": 31,
+                "context_id": "torso-controlled",
+                "response_state": "reminder",
+                "reference_id": "controlled-compatible-torso",
+                "attempt_id": "4",
+                "evidence": {
+                  "component": "torso",
+                  "relation": "above",
+                  "value": 42.0,
+                  "lower": 23.5,
+                  "upper": 30.6,
+                  "distance": 11.399999999999999,
+                  "reference_id": "controlled-compatible-torso",
+                  "evidence_id": "torso-31",
+                  "correction": "Lift your chest a little.",
+                  "affirmation": null,
+                  "reason": "above_selected_compatible_reference",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ],
+                  "direction": "less_forward_lean",
+                  "cue_supported": true,
+                  "context_origin": "caller_supplied",
+                  "unit": "degrees_from_vertical"
+                }
+              }
+            ],
+            "states": {
+              "torso": {
+                "state": "reminder",
+                "relation": "above",
+                "distance": 11.399999999999999,
+                "reminders": 1
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 31.2,
+          "value": 42,
+          "packet": {
+            "events": [],
+            "states": {
+              "torso": {
+                "state": "unchanged",
+                "relation": "above",
+                "distance": 11.399999999999999,
+                "reminders": 2
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 36,
+          "value": 27,
+          "packet": {
+            "events": [],
+            "states": {
+              "torso": {
+                "state": "awaiting_confirmation",
+                "relation": "inside"
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [
+              "torso"
+            ],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 36.2,
+          "value": 27,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-5",
+                "component": "torso",
+                "message": "That's it, keep your chest up.",
+                "outcome": "affirmation",
+                "evidence_time": 36.2,
+                "context_id": "torso-controlled",
+                "response_state": "corrected",
+                "reference_id": "controlled-compatible-torso",
+                "attempt_id": "5",
+                "evidence": {
+                  "component": "torso",
+                  "relation": "inside",
+                  "value": 27.0,
+                  "lower": 23.5,
+                  "upper": 30.6,
+                  "distance": 0.0,
+                  "reference_id": "controlled-compatible-torso",
+                  "evidence_id": "torso-36.2",
+                  "correction": null,
+                  "affirmation": "Good, keep your chest up.",
+                  "reason": "matches_selected_compatible_reference",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ],
+                  "direction": null,
+                  "cue_supported": true,
+                  "context_origin": "caller_supplied",
+                  "unit": "degrees_from_vertical"
+                }
+              }
+            ],
+            "states": {
+              "torso": {
+                "state": "corrected",
+                "relation": "inside",
+                "distance": 0.0,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 40,
+          "value": 27,
+          "packet": {
+            "events": [],
+            "states": {
+              "torso": {
+                "state": "maintained",
+                "relation": "inside",
+                "distance": 0.0,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 40.2,
+          "value": 27,
+          "packet": {
+            "events": [],
+            "states": {
+              "torso": {
+                "state": "maintained",
+                "relation": "inside",
+                "distance": 0.0,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 45,
+          "value": 50,
+          "packet": {
+            "events": [],
+            "states": {
+              "torso": {
+                "state": "awaiting_confirmation",
+                "relation": "above"
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [
+              "torso"
+            ],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 45.2,
+          "value": 50,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-6",
+                "component": "torso",
+                "message": "Chest up a little on this one.",
+                "outcome": "adjustment",
+                "evidence_time": 45.2,
+                "context_id": "torso-controlled",
+                "response_state": "recurred",
+                "reference_id": "controlled-compatible-torso",
+                "attempt_id": "7",
+                "evidence": {
+                  "component": "torso",
+                  "relation": "above",
+                  "value": 50.0,
+                  "lower": 23.5,
+                  "upper": 30.6,
+                  "distance": 19.4,
+                  "reference_id": "controlled-compatible-torso",
+                  "evidence_id": "torso-45.2",
+                  "correction": "Lift your chest a little.",
+                  "affirmation": null,
+                  "reason": "above_selected_compatible_reference",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ],
+                  "direction": "less_forward_lean",
+                  "cue_supported": true,
+                  "context_origin": "caller_supplied",
+                  "unit": "degrees_from_vertical"
+                }
+              }
+            ],
+            "states": {
+              "torso": {
+                "state": "recurred",
+                "relation": "above",
+                "distance": 19.4,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 50,
+          "value": 15,
+          "packet": {
+            "events": [],
+            "states": {
+              "torso": {
+                "state": "awaiting_confirmation",
+                "relation": "below"
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [
+              "torso"
+            ],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 50.2,
+          "value": 15,
+          "packet": {
+            "events": [],
+            "states": {
+              "torso": {
+                "state": "overcorrected_unsupported_direction",
+                "relation": "below",
+                "distance": 8.5,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 55,
+          "value": 27,
+          "packet": {
+            "events": [],
+            "states": {
+              "torso": {
+                "state": "awaiting_confirmation",
+                "relation": "inside"
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [
+              "torso"
+            ],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 55.2,
+          "value": 27,
+          "packet": {
+            "events": [
+              {
+                "id": "technique-7",
+                "component": "torso",
+                "message": "That's it, keep your chest up.",
+                "outcome": "affirmation",
+                "evidence_time": 55.2,
+                "context_id": "torso-controlled",
+                "response_state": "corrected",
+                "reference_id": "controlled-compatible-torso",
+                "attempt_id": "9",
+                "evidence": {
+                  "component": "torso",
+                  "relation": "inside",
+                  "value": 27.0,
+                  "lower": 23.5,
+                  "upper": 30.6,
+                  "distance": 0.0,
+                  "reference_id": "controlled-compatible-torso",
+                  "evidence_id": "torso-55.2",
+                  "correction": null,
+                  "affirmation": "Good, keep your chest up.",
+                  "reason": "matches_selected_compatible_reference",
+                  "source_ids": [
+                    "t_QsjDtqHN4",
+                    "MdUaeVJGyR0",
+                    "AjS8ibRzTiU"
+                  ],
+                  "direction": null,
+                  "cue_supported": true,
+                  "context_origin": "caller_supplied",
+                  "unit": "degrees_from_vertical"
+                }
+              }
+            ],
+            "states": {
+              "torso": {
+                "state": "corrected",
+                "relation": "inside",
+                "distance": 0.0,
+                "reminders": 0
+              }
+            },
+            "invalidate_all": false,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "active"
+          }
+        },
+        {
+          "time": 60,
+          "packet": {
+            "events": [],
+            "states": {},
+            "invalidate_all": true,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "missing",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "paused"
+          },
+          "activity_label_origin": "controlled caller input"
+        },
+        {
+          "time": 61,
+          "packet": {
+            "events": [],
+            "states": {},
+            "invalidate_all": true,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "paused",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "paused"
+          },
+          "activity_label_origin": "controlled caller input"
+        },
+        {
+          "time": 62,
+          "packet": {
+            "events": [],
+            "states": {},
+            "invalidate_all": true,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "off_task",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "new_context_required"
+          },
+          "activity_label_origin": "controlled caller input"
+        },
+        {
+          "time": 63,
+          "packet": {
+            "events": [],
+            "states": {},
+            "invalidate_all": true,
+            "invalidate_components": [],
+            "context_id": "torso-controlled",
+            "activity": "active",
+            "activity_origin": "supplied_by_caller_not_detected_here",
+            "coaching_status": "new_context_required"
+          },
+          "activity_label_origin": "controlled caller input"
+        }
+      ],
+      "discarded": []
+    }
+  ],
+  "new_pose_calls": 0,
+  "training_or_fits": 0
+}

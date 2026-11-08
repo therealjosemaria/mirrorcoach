@@ -1,0 +1,28 @@
+{
+  "status": "frozen before implementation and scoring",
+  "scope": "Selected-compatible-reference torso inclination, not spinal curvature or universal form",
+  "reference": {
+    "id": "healthfx_low_nearside_v1",
+    "exercise": "bodyweight_squat",
+    "view_context": "healthfx_fixed_nearside_image_left",
+    "position_context": "selected_low_squat",
+    "minimum_degrees": 23.55277958610673,
+    "target_degrees": 27.024640429944,
+    "maximum_degrees": 30.63816690985974
+  },
+  "expectations": {
+    "inside_inclusive": "inside, chest-up affirmation, zero distance",
+    "above": "above, chest-lift guidance toward selected reference, distance from upper bound",
+    "below": "below, no unsupported instruction to lean forward, no affirmation",
+    "invalid_or_unobservable": "unavailable, no speech",
+    "different_view_or_position_or_exercise": "unavailable, no speech",
+    "real_current_67.3": "inside; existing accepted low torso positive",
+    "real_trace": "preserve three numeric departures in first low window and four matches; these are not independent correction ground truth"
+  },
+  "real_evidence": [
+    "benchmarks/private/hip-back-guidance-v1/full2.json",
+    "benchmarks/training-runs/2026-11-04/four-component-measurement-v2/MEASUREMENTS.json"
+  ],
+  "budgets": {"new_pose_calls": 0, "refits": 0, "training": 0, "downloads": 0},
+  "stop": "Do not promote a source-only numeric departure as a verified fault; preserve all original rules, raw scores, and assets."
+}
