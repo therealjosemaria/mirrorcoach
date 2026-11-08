@@ -12,6 +12,16 @@ def _number(value):
     return type(value) in (int, float) and math.isfinite(value)
 
 
+def _departure(value, basis):
+    """Measure a value against one explicit basis, never mix two moving bands."""
+    if not _number(value):return None
+    lower,upper,intervals=basis
+    if intervals:
+        return min(max(lo-value, value-hi, 0.) for lo,hi in intervals)
+    if not _number(lower) or upper is not None and not _number(upper):return None
+    return max(lower-value, value-upper if upper is not None else 0., 0.)
+
+
 class TechniqueSession:
     def __init__(self, *, stable_samples=2, response_seconds=4., reminder_seconds=12.,
                  max_reminders=2, change_floors=None):
@@ -118,7 +128,8 @@ class TechniqueSession:
             if changed_basis:
                 self._revoke(component)
                 packet['invalidate_components'].append(component)
-                h['delivered']=None;h['distance']=None;h['reminders']=0
+                # Cancel pending old-basis text, but never erase what was played.
+                h['distance']=None
                 h['basis_changed_pending']=True
             h['basis']=basis
             changed_basis=h.get('basis_changed_pending',False)
@@ -132,6 +143,9 @@ class TechniqueSession:
                 packet['states'][component]={'state':'awaiting_confirmation','relation':relation}
                 continue
             old=h['confirmed'];distance=row['distance'];text=None;outcome=None
+            reference_only_change=(changed_basis and old is not None and
+                _number(h.get('confirmed_value')) and _number(row.get('value')) and
+                abs(row['value']-h['confirmed_value'])<=self.floors[component])
             delivered=h['delivered']
             last_cue=h['last_cue'];elapsed=math.inf if delivered is None else timestamp-delivered['time']
             if relation=='inside':
@@ -142,17 +156,26 @@ class TechniqueSession:
                         text={'stance':"That's it. Keep your feet there.",
                               'hips':"That's it, hips back.",
                               'torso':"That's it, keep your chest up."}[component]
-                h['reminders']=0
+                if not reference_only_change:h['reminders']=0
             else:
                 changed=old is not None and relation!=old
                 overshoot=old in ('below','above') and changed and not changed_basis
-                previous_distance=(delivered['distance'] if delivered and delivered['relation']==relation
-                                   else h['distance'])
-                meaningful=(previous_distance is not None and
+                same_direction=delivered and delivered['relation']==relation
+                previous_distance=delivered['distance'] if same_direction else h['distance']
+                comparable_on_played_basis=True
+                if same_direction and delivered['basis']!=basis:
+                    # Compare BOTH observations on the current target, and require
+                    # progress toward the played target too. Bound shifts alone
+                    # cannot produce "Better" or erase actual delivery history.
+                    previous_distance=_departure(delivered['value'],basis)
+                    on_played_basis=_departure(row.get('value'),delivered['basis'])
+                    comparable_on_played_basis=(on_played_basis is not None and
+                        delivered['distance']-on_played_basis>=max(self.floors[component],.2*delivered['distance']))
+                meaningful=(previous_distance is not None and comparable_on_played_basis and
                             previous_distance-distance>=max(self.floors[component],.2*previous_distance))
                 if not row.get('correction'):
                     state='overcorrected_unsupported_direction' if overshoot else 'unsupported_direction'
-                elif old is None or changed:
+                elif old is None or changed and not reference_only_change:
                     state='overcorrected' if overshoot else 'recurred' if old=='inside' and not changed_basis else 'needs_adjustment'
                     text=row['correction'];outcome='adjustment';h['reminders']=0
                 elif meaningful:
@@ -175,6 +198,7 @@ class TechniqueSession:
                     elif delivered is None and last_cue is not None and timestamp-last_cue>=self.reminder:
                         state='unheard_adjustment_retry';text=row['correction'];outcome='adjustment'
             h['confirmed']=relation
+            h['confirmed_value']=row.get('value')
             h['basis_changed_pending']=False
             # Keep distance at last voiced cue for cumulative progress; initialization still anchors it.
             if text or h['distance'] is None or old!=relation:h['distance']=distance
@@ -205,7 +229,10 @@ class TechniqueSession:
                 or h['reference']!=e['reference_id'] or h['last_relation']!=e['evidence']['relation']):
             return False
         h['delivered']={'time':started_at,'outcome':e['outcome'],
-                        'relation':e['evidence']['relation'],'distance':e['evidence']['distance']}
+                        'relation':e['evidence']['relation'],'distance':e['evidence']['distance'],
+                        'value':e['evidence'].get('value'),
+                        'basis':(e['evidence'].get('lower'),e['evidence'].get('upper'),
+                                 tuple(tuple(x) for x in e['evidence'].get('accepted_intervals',())))}
         h['last_attempt']=e['attempt_id']
         if e['response_state'] in ('reminder','moving_away'):h['reminders']+=1
         self.latest_playback=started_at

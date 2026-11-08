@@ -1,3 +1,12 @@
+Latest goal-alignment review: docs/GOAL_ALIGNMENT_REVIEW.md supersedes the next-task
+recommendation in the completed technique-response cycle. A bounded history repair
+preserves acknowledged speech and reminder limits across changing references;
+progress requires common-basis evidence, not reference movement alone. Old Healthfx
+four-cue replay remains exactly unchanged. Current next proposal is one complete
+cached-input coaching slice (116observations), before isolated expansion/training.
+No new pose/model/audio calls or live integration in this review. See
+docs/reviews/2026-11-09-goal-alignment/ for diagnosis, independent audit and checks.
+
 Latest technique-response-v1: three parallel component adapters plus shared
 response-history/causal queue and state-conditioned language. Original18 phrases
 preserved;34 distinct combined strings,16 additional. Real cached stance/hip/torso

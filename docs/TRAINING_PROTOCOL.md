@@ -654,3 +654,14 @@ Close each cycle with separate useful-coaching, preservation, synthetic-edge and
 real-evidence results. A mechanics pass is not real corrective accuracy. Keep
 supported progress; target the next unresolved real case before training/refitting
 or collecting a larger corpus. Minimize risk and lost effort, not merely step count.
+
+
+### Keep delivery history separate from reference history
+
+A new compatible reference basis must not erase whether/when an instruction was
+played or reset an exhausted reminder budget. Cancel stale pending text separately.
+Before crediting physical progress, compare both measurements on a common basis
+and check that they also move toward the played target. A reference-only relation
+change is not trainee compliance or a new failed attempt. Preserve the controlled
+checks and real replay when repairing this distinction; see the9November2026
+goal-alignment review. No wording/model/training change is implied by that repair.

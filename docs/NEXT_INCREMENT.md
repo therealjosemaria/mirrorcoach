@@ -1,3 +1,11 @@
+# Current next priority — 9 November 2026
+
+Read [the goal-alignment review](GOAL_ALIGNMENT_REVIEW.md). Next proposed product
+step: one complete cached-input squat coaching slice, preserving all working
+components, rather than another isolated example or training run. The history
+repair and its new checks are documented there. Full-input execution remains
+prospective. Entries below are retained historical context, not automatic tasks.
+
 # Next increment and cycle record
 
 Latest squat-guided-replay-v1: user-requested movement-following sequence on the exposed Healthfx demonstration. Existing teaching and initial stance correction, then Michael says lower down, “Good stance. Now stand back up,” and “Now try six squats.” Return and near-standing cues derive causally from cached MediaPipe Pose Full knee measurements; stance affirmation requires an existing retained match. No universal90-degree rule. Narrower/unknown stance alternatives are synthetic-tested, not real transfer evidence. Known exercise/view/person/window supplied; thresholds exploratory. Earlier coach/model/video preserved, redundant affirmations condensed in this presentation. No new posecalls/refits/training. Current52-second MP4: docs/review-videos/healthfx-guided-squat-michael.mp4; direct http://100.64.230.61:8768/squat-guided-v1/healthfx-guided-squat-michael.mp4 (Tailscale,24h).643tests+4subtests pass,2skips. Read benchmarks/training-runs/2026-11-08/squat-guided-replay-v1/RESULTS.md. User review pending; live/general recognition not validated.

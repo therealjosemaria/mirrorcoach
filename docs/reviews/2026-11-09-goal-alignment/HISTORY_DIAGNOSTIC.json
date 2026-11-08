@@ -1,0 +1,187 @@
+{
+  "kind": "controlled numeric read-only diagnosis, not real video accuracy or changed regression score",
+  "cause": "Reference-basis changes erase delivery record, conflating comparability with whether playback happened",
+  "trace": [
+    {
+      "time": 0,
+      "value": 50,
+      "upper": 30.0,
+      "packet": {
+        "events": [
+          {
+            "id": "technique-1",
+            "component": "torso",
+            "message": "Lift your chest a little.",
+            "outcome": "adjustment",
+            "evidence_time": 0,
+            "context_id": "same-person-view-exercise",
+            "response_state": "needs_adjustment",
+            "reference_id": "controlled-same-bank",
+            "attempt_id": null,
+            "evidence": {
+              "component": "torso",
+              "relation": "above",
+              "value": 50.0,
+              "lower": 20.0,
+              "upper": 30.0,
+              "distance": 20.0,
+              "reference_id": "controlled-same-bank",
+              "evidence_id": "controlled-0",
+              "correction": "Lift your chest a little.",
+              "affirmation": null,
+              "reason": "above_selected_compatible_reference",
+              "source_ids": [
+                "t_QsjDtqHN4",
+                "MdUaeVJGyR0",
+                "AjS8ibRzTiU"
+              ],
+              "direction": "less_forward_lean",
+              "cue_supported": true,
+              "context_origin": "caller_supplied",
+              "unit": "degrees_from_vertical"
+            }
+          }
+        ],
+        "states": {
+          "torso": {
+            "state": "needs_adjustment",
+            "relation": "above",
+            "distance": 20.0,
+            "reminders": 0
+          }
+        },
+        "invalidate_all": true,
+        "invalidate_components": [
+          "torso",
+          "torso"
+        ],
+        "context_id": "same-person-view-exercise",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "delivery_record": {
+        "time": 0,
+        "outcome": "adjustment",
+        "relation": "above",
+        "distance": 20.0
+      }
+    },
+    {
+      "time": 5,
+      "value": 45,
+      "upper": 30.1,
+      "packet": {
+        "events": [],
+        "states": {
+          "torso": {
+            "state": "unchanged",
+            "relation": "above",
+            "distance": 14.899999999999999,
+            "reminders": 0
+          }
+        },
+        "invalidate_all": false,
+        "invalidate_components": [
+          "torso"
+        ],
+        "context_id": "same-person-view-exercise",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "delivery_record": null
+    },
+    {
+      "time": 10,
+      "value": 40,
+      "upper": 30.2,
+      "packet": {
+        "events": [],
+        "states": {
+          "torso": {
+            "state": "unchanged",
+            "relation": "above",
+            "distance": 9.8,
+            "reminders": 0
+          }
+        },
+        "invalidate_all": false,
+        "invalidate_components": [
+          "torso"
+        ],
+        "context_id": "same-person-view-exercise",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "delivery_record": null
+    },
+    {
+      "time": 15,
+      "value": 35,
+      "upper": 30.3,
+      "packet": {
+        "events": [
+          {
+            "id": "technique-2",
+            "component": "torso",
+            "message": "Lift your chest a little.",
+            "outcome": "adjustment",
+            "evidence_time": 15,
+            "context_id": "same-person-view-exercise",
+            "response_state": "unheard_adjustment_retry",
+            "reference_id": "controlled-same-bank",
+            "attempt_id": null,
+            "evidence": {
+              "component": "torso",
+              "relation": "above",
+              "value": 35.0,
+              "lower": 20.3,
+              "upper": 30.3,
+              "distance": 4.699999999999999,
+              "reference_id": "controlled-same-bank",
+              "evidence_id": "controlled-3",
+              "correction": "Lift your chest a little.",
+              "affirmation": null,
+              "reason": "above_selected_compatible_reference",
+              "source_ids": [
+                "t_QsjDtqHN4",
+                "MdUaeVJGyR0",
+                "AjS8ibRzTiU"
+              ],
+              "direction": "less_forward_lean",
+              "cue_supported": true,
+              "context_origin": "caller_supplied",
+              "unit": "degrees_from_vertical"
+            }
+          }
+        ],
+        "states": {
+          "torso": {
+            "state": "unheard_adjustment_retry",
+            "relation": "above",
+            "distance": 4.699999999999999,
+            "reminders": 0
+          }
+        },
+        "invalidate_all": false,
+        "invalidate_components": [
+          "torso"
+        ],
+        "context_id": "same-person-view-exercise",
+        "activity": "active",
+        "activity_origin": "supplied_by_caller_not_detected_here",
+        "coaching_status": "active"
+      },
+      "delivery_record": null
+    }
+  ],
+  "desired_invariants": [
+    "Preserve fact and time of acknowledged playback across compatible neighbour changes",
+    "Never infer physical progress solely from changing reference bounds",
+    "Compare progress only against an explicitly comparable target basis",
+    "Preserve no-stale-cue and unsupported-direction protections"
+  ],
+  "implementation_changed": false
+}
