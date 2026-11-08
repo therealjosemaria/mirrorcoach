@@ -3,6 +3,8 @@
 The caller supplies observed evidence; no pose or foot-direction detection occurs here.
 """
 
+from mirrorcoach.coaching_dictionary import CUES, choose
+
 INTRO = "Today we're going to learn how to do a squat."
 SETUP = "Place your feet about shoulder-width apart, with your toes slightly out."
 LOWER = "As you lower, move your hips back and keep your chest up."
@@ -13,14 +15,15 @@ def introduction():
     return (INTRO, SETUP, LOWER, DEPTH)
 
 
-def feedback(*, stance=None, hips=None):
+def feedback(*, stance=None, hips=None, torso=None, variant=0):
     """Return at most one brief cue, based only on an established observation."""
-    if stance not in (None, 'matches', 'narrower') or hips not in (None, 'matches'):
-        raise ValueError('Unsupported observation')
-    if stance == 'narrower':
-        return 'Move your feet a little farther apart.'
-    if stance == 'matches':
-        return 'Good stance.'
-    if hips == 'matches':
-        return 'Good, hips back.'
+    observations = [('stance', stance), ('hips', hips), ('torso', torso)]
+    for component, value in observations:
+        if value is not None and (not isinstance(value, str) or (component, value) not in CUES):
+            raise ValueError('Unsupported observation')
+    # A supported adjustment takes priority over praising another component.
+    for outcome in ('adjustment', 'affirmation'):
+        for component, value in observations:
+            if value is not None and CUES[component, value].outcome == outcome:
+                return choose(component, value, variant=variant)
     return None

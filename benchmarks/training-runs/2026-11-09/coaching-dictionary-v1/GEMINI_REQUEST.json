@@ -1,0 +1,298 @@
+{
+  "task": "Text-only editorial and evidence-applicability review of 18 squat coaching phrases. Do not use tools or edit files. Return JSON with overall, flags (component, observation, phrase, concern, suggested_rewrite), and source_limits. Review natural concise spoken American English. Do not invent a bad posture or new measurements. Each group is an ALREADY ADMITTED measurement decision, and variants must express the same action. Corrections take priority over unrelated praise. Feedback within the known exercise/set is acceptable; no exact phase timing gate. Existing user-approved defaults Good stance and Good hips back should remain unless there is a substantive evidence problem. Do not claim source narrations are direct corrections of an observed defect, and do not certify training or clinical safety. Chest up does not mean vertically upright or spinal curvature. Stance target is selected per compatible person/view; sources differ in accepted width and must not be pooled into a universal shoulder width. Suggest only clear improvements, not extra variants to meet a quota.",
+  "entries": [
+    {
+      "component": "stance",
+      "observation": "matches",
+      "outcome": "affirmation",
+      "condition": "Current or retained stance-width match to the selected compatible target.",
+      "sources": [
+        "9jzO-mRvLok",
+        "MdUaeVJGyR0",
+        "AjS8ibRzTiU",
+        "B1-PSPaVhFs",
+        "jQr-Zo4m0os",
+        "oN0mB5oLXHY"
+      ],
+      "phrases": [
+        "Good stance.",
+        "Good, keep your feet there.",
+        "Good, keep them that far apart."
+      ]
+    },
+    {
+      "component": "stance",
+      "observation": "narrower",
+      "outcome": "adjustment",
+      "condition": "Admitted current stance narrower than selected target; missing landmarks are not evidence.",
+      "sources": [
+        "9jzO-mRvLok",
+        "MdUaeVJGyR0",
+        "AjS8ibRzTiU",
+        "B1-PSPaVhFs",
+        "jQr-Zo4m0os",
+        "oN0mB5oLXHY"
+      ],
+      "phrases": [
+        "Move your feet a little farther apart.",
+        "Step your feet a little wider.",
+        "Widen your stance a little."
+      ]
+    },
+    {
+      "component": "hips",
+      "observation": "matches",
+      "outcome": "affirmation",
+      "condition": "Admitted lowering observations show supported backward hip movement with knee bending.",
+      "sources": [
+        "t_QsjDtqHN4",
+        "MdUaeVJGyR0",
+        "AjS8ibRzTiU",
+        "3gqTBy0KlxM",
+        "B1-PSPaVhFs",
+        "oN0mB5oLXHY"
+      ],
+      "phrases": [
+        "Good, hips back.",
+        "That's it, you're moving your hips back.",
+        "Good, you're sitting back."
+      ]
+    },
+    {
+      "component": "hips",
+      "observation": "needs_back",
+      "outcome": "adjustment",
+      "condition": "Admitted lowering evidence supports hip-back guidance; never infer this from a still image, a hold or ascent.",
+      "sources": [
+        "t_QsjDtqHN4",
+        "MdUaeVJGyR0",
+        "AjS8ibRzTiU",
+        "3gqTBy0KlxM",
+        "B1-PSPaVhFs",
+        "oN0mB5oLXHY"
+      ],
+      "phrases": [
+        "As you lower, move your hips back.",
+        "Move your hips back as you go down.",
+        "Sit your hips back a little as you lower."
+      ]
+    },
+    {
+      "component": "torso",
+      "observation": "matches",
+      "outcome": "affirmation",
+      "condition": "Admitted torso inclination matches compatible references at a comparable squat position/view.",
+      "sources": [
+        "t_QsjDtqHN4",
+        "MdUaeVJGyR0",
+        "AjS8ibRzTiU"
+      ],
+      "phrases": [
+        "Good, keep your chest up.",
+        "That's it, keep your chest lifted.",
+        "Good, keep your chest in that position."
+      ]
+    },
+    {
+      "component": "torso",
+      "observation": "needs_lift",
+      "outcome": "adjustment",
+      "condition": "Supported chest-lift direction toward a compatible reference; not spinal rounding or all out-of-range angles.",
+      "sources": [
+        "t_QsjDtqHN4",
+        "MdUaeVJGyR0",
+        "AjS8ibRzTiU"
+      ],
+      "phrases": [
+        "Lift your chest a little.",
+        "Bring your chest up a little.",
+        "Keep your chest a little higher."
+      ]
+    }
+  ],
+  "source_excerpts": [
+    {
+      "source_id": "9jzO-mRvLok",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/9jzO-mRvLok/raw-asr.json",
+      "sha256": "7f1f860673ce2164c78fa63cec0f4c1a765888059fcfaa1b32e6bbbd29c59884",
+      "segments": [
+        {
+          "start": 13.18,
+          "end": 14.559,
+          "text": "shoulder-width apart with the toe"
+        },
+        {
+          "start": 28.81,
+          "end": 30.34,
+          "text": "is on the heels and the chest is held"
+        }
+      ]
+    },
+    {
+      "source_id": "t_QsjDtqHN4",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/t_QsjDtqHN4/raw-asr.json",
+      "sha256": "b548579fe0c6a01b5a67942f8c74dc0daed7831209b4487e1a9d5ece54865fc7",
+      "segments": [
+        {
+          "start": 16.54,
+          "end": 20.52,
+          "text": " this movement by moving your bum backwards as if you were going to go to sit"
+        },
+        {
+          "start": 30.72,
+          "end": 33.88,
+          "text": " reaching back with my bum. Most of my weights going through my heels right now."
+        },
+        {
+          "start": 54.52,
+          "end": 60.2,
+          "text": " with my bum as I come down, keeping my chest up. Knees are staying over top of my"
+        },
+        {
+          "start": 77.6,
+          "end": 80.64,
+          "text": " weight out front actually makes it easier to sit back because now you have the"
+        },
+        {
+          "start": 80.64,
+          "end": 83.86,
+          "text": " counterbalance. So I'm going to hold the ball right in front of me at chest"
+        }
+      ]
+    },
+    {
+      "source_id": "MdUaeVJGyR0",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/MdUaeVJGyR0/raw-asr.json",
+      "sha256": "6e2a6805f1f76ed09134f4d39b4fa7bf13576b765d30f4adbe51c22bd90ef920",
+      "segments": [
+        {
+          "start": 18.2,
+          "end": 21.08,
+          "text": " Feet underneath your shoulders, chest is going to stay up."
+        },
+        {
+          "start": 21.08,
+          "end": 24.56,
+          "text": " We're going to push our hips down and back and we're going to drive our knees out so"
+        }
+      ]
+    },
+    {
+      "source_id": "AjS8ibRzTiU",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/AjS8ibRzTiU/raw-asr.json",
+      "sha256": "fb71f1771a6a64f39af9fa76737272ebb393e06c7ea0a428bed9035bd5fde79d",
+      "segments": [
+        {
+          "start": 0,
+          "end": 3.96,
+          "text": " For the body weight squat, begin with your feet parallel hip width apart or a little bit wider,"
+        },
+        {
+          "start": 14.44,
+          "end": 19.26,
+          "text": " press up. You'll notice that with this exercise, we'll drive our hips backward first, so break"
+        },
+        {
+          "start": 61.7,
+          "end": 66.3,
+          "text": " just like this. Drive your hips back first, bend the knees soon thereafter"
+        },
+        {
+          "start": 110.6,
+          "end": 118.08,
+          "text": " want to make sure that our torso is remaining upright not way far forward like this. So if you"
+        },
+        {
+          "start": 123.98,
+          "end": 131.58,
+          "text": " of pressing back and that your torso is maintaining that upright position. As a quick last note if you"
+        }
+      ]
+    },
+    {
+      "source_id": "WTaypN04omQ",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/WTaypN04omQ/raw-asr.json",
+      "sha256": "9230d467bf9c4c6d0faf45691f96d7d5b18d8dc2c1486153b3f636b6781fdc97",
+      "segments": []
+    },
+    {
+      "source_id": "l83R5PblSMA",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/l83R5PblSMA/raw-asr.json",
+      "sha256": "1a243edadf5ac8e39ad47562f0d6fcbf1821e66dd08f4982345ec6b91b01a0b8",
+      "segments": []
+    },
+    {
+      "source_id": "3gqTBy0KlxM",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/3gqTBy0KlxM/raw-asr.json",
+      "sha256": "0eb39e232e80cffdacb2c973e3838af705281c33e4c10a0f6feca0f2f3c87c6d",
+      "segments": [
+        {
+          "start": 4.0,
+          "end": 10.0,
+          "text": " Send the hips back and down, descending to the bottom or squat, with the crease of the hips below the knee."
+        },
+        {
+          "start": 21.0,
+          "end": 26.0,
+          "text": " Keep the arch in the lower back by lifting the chest for a good lumbar curve."
+        }
+      ]
+    },
+    {
+      "source_id": "B1-PSPaVhFs",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/B1-PSPaVhFs/raw-asr.json",
+      "sha256": "bb3375e5ac1c4307f120e80614de75bad173655f8cbdd1b54ab4055385c6e5e7",
+      "segments": [
+        {
+          "start": 4.8,
+          "end": 11.28,
+          "text": " First, start by standing up pro with legs a little bit wider than your shoulder width"
+        },
+        {
+          "start": 14.56,
+          "end": 19.84,
+          "text": " Start the movement with a slight hip hinge by moving your hips backwards and go down"
+        }
+      ]
+    },
+    {
+      "source_id": "jQr-Zo4m0os",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/jQr-Zo4m0os/raw-asr.json",
+      "sha256": "283dc13511b7bc5c1a4bcf93b41bb06c71d569aec88f80b0a57320c03a73ceb5",
+      "segments": [
+        {
+          "start": 43.41,
+          "end": 45.66,
+          "text": "shoulder width apart and you also want"
+        },
+        {
+          "start": 45.66,
+          "end": 46.86,
+          "text": "to make sure you're keeping your chest"
+        },
+        {
+          "start": 51.329,
+          "end": 53.07,
+          "text": "hips back below your knees and bring"
+        }
+      ]
+    },
+    {
+      "source_id": "oN0mB5oLXHY",
+      "path": "/home/jmos0905/meta_pt_migrations/2026-11-01T145729Z/workspace/meta_pt/runs/pi-preprocessing-b-2026-11-02/training-transcripts-v2/oN0mB5oLXHY/raw-asr.json",
+      "sha256": "7fbed3034127404e58d8ed3a9dae13f189ee0ac39658435dda70f11bc7774acf",
+      "segments": [
+        {
+          "start": 29.72,
+          "end": 35.3,
+          "text": " to shoulder width apart. Have your feet in a natural, relaxed forward pointing direction."
+        },
+        {
+          "start": 55.46,
+          "end": 59.18,
+          "text": " throughout and you should be sinking your hips down and backwards. You should feel your"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "overall": "The coaching phrases across the six admitted measurement groups are generally concise, natural spoken American English and align well with the source evidence. The approved defaults ('Good stance.' and 'Good hips back.') remain well-supported and are retained without substantive evidence issues. Corrective adjustments appropriately emphasize actionable movement without extraneous praise. Only two phrases warrant substantive editorial flags: one for robotic phrasing that implies a static freeze rather than dynamic torso control, and one that improperly uses a stative maintenance verb ('Keep') for an active corrective adjustment.",
+  "flags": [
+    {
+      "component": "torso",
+      "observation": "matches",
+      "phrase": "Good, keep your chest in that position.",
+      "concern": "The phrasing 'in that position' sounds robotic and overly clinical for spoken gym coaching. In dynamic squatting, it risks cueing a rigid, static hold rather than maintaining fluid posture through the range of motion.",
+      "suggested_rewrite": "Good, keep your chest right there."
+    },
+    {
+      "component": "torso",
+      "observation": "needs_lift",
+      "phrase": "Keep your chest a little higher.",
+      "concern": "'Keep' is a retention verb rather than an action verb. In an adjustment outcome where the chest is currently dropped, telling the lifter to 'keep' a position they have not yet attained is contradictory and causes confusion during real-time movement.",
+      "suggested_rewrite": "Raise your chest a little."
+    }
+  ],
+  "source_limits": [
+    "Stance target variability: Sources prescribe differing baseline widths (e.g., hip-width in AjS8ibRzTiU, shoulder-width in 9jzO-mRvLok and oN0mB5oLXHY, wider than shoulder-width in B1-PSPaVhFs). Stance targets cannot be pooled into a universal shoulder-width requirement; targets must be selected per compatible user anthropometry and camera viewpoint.",
+    "Torso inclination vs. spinal curvature: Cues to lift or keep the chest up address relative torso inclination to prevent excessive forward tilt during descent. They do not imply a perfectly vertical torso, nor do they diagnose or measure spinal curvature, lumbar hyperextension, or clinical spinal mechanics.",
+    "Demonstration narrations vs. defect detection: The cited sources provide general instructional narrations for standard repetitions rather than automated real-time defect detections or clinical interventions. They do not certify training efficacy or clinical safety.",
+    "Movement-phase applicability: Evidence for backward hip movement (e.g., t_QsjDtqHN4, AjS8ibRzTiU, B1-PSPaVhFs) applies strictly to initiating and executing the descent/lowering phase. It cannot be inferred from still images, static holds, or the ascent phase."
+  ]
+}

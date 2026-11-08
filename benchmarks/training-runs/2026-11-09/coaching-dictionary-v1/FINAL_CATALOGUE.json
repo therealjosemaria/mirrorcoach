@@ -1,0 +1,110 @@
+[
+  {
+    "component": "stance",
+    "observation": "matches",
+    "outcome": "affirmation",
+    "condition": "Current or retained stance-width match to the selected compatible target.",
+    "sources": [
+      "9jzO-mRvLok",
+      "MdUaeVJGyR0",
+      "AjS8ibRzTiU",
+      "B1-PSPaVhFs",
+      "jQr-Zo4m0os",
+      "oN0mB5oLXHY"
+    ],
+    "phrases": [
+      "Good stance.",
+      "Good, keep your feet there.",
+      "Good, keep them that far apart."
+    ]
+  },
+  {
+    "component": "stance",
+    "observation": "narrower",
+    "outcome": "adjustment",
+    "condition": "Admitted current stance narrower than selected target; missing landmarks are not evidence.",
+    "sources": [
+      "9jzO-mRvLok",
+      "MdUaeVJGyR0",
+      "AjS8ibRzTiU",
+      "B1-PSPaVhFs",
+      "jQr-Zo4m0os",
+      "oN0mB5oLXHY"
+    ],
+    "phrases": [
+      "Move your feet a little farther apart.",
+      "Step your feet a little wider.",
+      "Widen your stance a little."
+    ]
+  },
+  {
+    "component": "hips",
+    "observation": "matches",
+    "outcome": "affirmation",
+    "condition": "Admitted lowering observations show supported backward hip movement with knee bending.",
+    "sources": [
+      "t_QsjDtqHN4",
+      "MdUaeVJGyR0",
+      "AjS8ibRzTiU",
+      "3gqTBy0KlxM",
+      "B1-PSPaVhFs",
+      "oN0mB5oLXHY"
+    ],
+    "phrases": [
+      "Good, hips back.",
+      "That's it, you're moving your hips back.",
+      "Good, you're sitting back."
+    ]
+  },
+  {
+    "component": "hips",
+    "observation": "needs_back",
+    "outcome": "adjustment",
+    "condition": "Admitted lowering evidence supports hip-back guidance; never infer this from a still image, a hold or ascent.",
+    "sources": [
+      "t_QsjDtqHN4",
+      "MdUaeVJGyR0",
+      "AjS8ibRzTiU",
+      "3gqTBy0KlxM",
+      "B1-PSPaVhFs",
+      "oN0mB5oLXHY"
+    ],
+    "phrases": [
+      "As you lower, move your hips back.",
+      "Move your hips back as you go down.",
+      "Sit your hips back a little as you lower."
+    ]
+  },
+  {
+    "component": "torso",
+    "observation": "matches",
+    "outcome": "affirmation",
+    "condition": "Admitted torso inclination matches compatible references at a comparable squat position/view.",
+    "sources": [
+      "t_QsjDtqHN4",
+      "MdUaeVJGyR0",
+      "AjS8ibRzTiU"
+    ],
+    "phrases": [
+      "Good, keep your chest up.",
+      "That's it, keep your chest lifted.",
+      "Good, chest up."
+    ]
+  },
+  {
+    "component": "torso",
+    "observation": "needs_lift",
+    "outcome": "adjustment",
+    "condition": "Supported chest-lift direction toward a compatible reference; not spinal rounding or all out-of-range angles.",
+    "sources": [
+      "t_QsjDtqHN4",
+      "MdUaeVJGyR0",
+      "AjS8ibRzTiU"
+    ],
+    "phrases": [
+      "Lift your chest a little.",
+      "Bring your chest up a little.",
+      "Raise your chest a little."
+    ]
+  }
+]
