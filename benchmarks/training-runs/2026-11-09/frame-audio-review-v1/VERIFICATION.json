@@ -1,0 +1,24 @@
+{
+  "video_sha256": "88cc829063025251b2356360867f8310424fc7fae3b73b34bd1ea122ed0ea4d0",
+  "sampled_frames": 27,
+  "nominal_fps": 1,
+  "sheets": [
+    {
+      "path": "benchmarks/private/video-review-frames-v1/sheet-01.jpg",
+      "sha256": "6b6c8f37a04624ea486fceabb03137093774a55bec5a69328084b01050e27785"
+    },
+    {
+      "path": "benchmarks/private/video-review-frames-v1/sheet-02.jpg",
+      "sha256": "b6b2134047c248b35ebb49174c31fba151f3657b678503a119a4940f5c2bbb06"
+    },
+    {
+      "path": "benchmarks/private/video-review-frames-v1/sheet-03.jpg",
+      "sha256": "f5a4f99e743e180c07429dd3efaaecb87c1c59578f9ef0e4abf625d51fa1640d"
+    }
+  ],
+  "model": "gemini-3.8-flash-high",
+  "transcription_model": "whisper-large-v3-turbo",
+  "continuous_video_review": false,
+  "direct_voice_assessment": false,
+  "original_video_unchanged": true
+}
