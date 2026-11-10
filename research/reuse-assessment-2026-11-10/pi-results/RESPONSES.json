@@ -1,0 +1,50 @@
+[
+  {
+    "id": "HF_INTRO-raw",
+    "mode": "raw",
+    "case_id": "HF_INTRO",
+    "prompt": "The attached images show the same person in chronological order over a few seconds. The selected exercise is a bodyweight squat. Describe only visible activity, then decide whether squat-posture coaching is warranted now. Standing or talking alone is not evidence of a posture fault. Do not invent joint measurements. Return only JSON with activity (standing, squatting, other, unclear), speak (true or false), and cue (one short English sentence or null). Silence is appropriate when no exercise feedback is warranted.",
+    "answer": null,
+    "returncode": 0,
+    "timed_out": false,
+    "wall_seconds": 36.66404646914452,
+    "peak_RSS_KiB": 1033008,
+    "RSS_method": "sampled Linux process VmHWM; no GNU time dependency"
+  },
+  {
+    "id": "HF_SQUAT-raw",
+    "mode": "raw",
+    "case_id": "HF_SQUAT",
+    "prompt": "The attached images show the same person in chronological order over a few seconds. The selected exercise is a bodyweight squat. Describe only visible activity, then decide whether squat-posture coaching is warranted now. Standing or talking alone is not evidence of a posture fault. Do not invent joint measurements. Return only JSON with activity (standing, squatting, other, unclear), speak (true or false), and cue (one short English sentence or null). Silence is appropriate when no exercise feedback is warranted.",
+    "answer": null,
+    "returncode": 0,
+    "timed_out": false,
+    "wall_seconds": 37.594646663405,
+    "peak_RSS_KiB": 1032944,
+    "RSS_method": "sampled Linux process VmHWM; no GNU time dependency"
+  },
+  {
+    "id": "HF_INTRO-hybrid",
+    "mode": "hybrid",
+    "case_id": "HF_INTRO",
+    "prompt": "The attached images show the same person in chronological order over a few seconds. The selected exercise is a bodyweight squat. Describe only visible activity, then decide whether squat-posture coaching is warranted now. Standing or talking alone is not evidence of a posture fault. Do not invent joint measurements. Return only JSON with activity (standing, squatting, other, unclear), speak (true or false), and cue (one short English sentence or null). Silence is appropriate when no exercise feedback is warranted. Use the following existing pose/reference evidence only for posture, while using the images to determine current activity. Do not say the numbers aloud: {\"pose_observations\": [], \"reference_observations\": [], \"meaning\": \"No cached pose measurements for these source times; no activity label supplied\"}",
+    "answer": null,
+    "returncode": 0,
+    "timed_out": false,
+    "wall_seconds": 38.17732363753021,
+    "peak_RSS_KiB": 1035728,
+    "RSS_method": "sampled Linux process VmHWM; no GNU time dependency"
+  },
+  {
+    "id": "HF_SQUAT-hybrid",
+    "mode": "hybrid",
+    "case_id": "HF_SQUAT",
+    "prompt": "The attached images show the same person in chronological order over a few seconds. The selected exercise is a bodyweight squat. Describe only visible activity, then decide whether squat-posture coaching is warranted now. Standing or talking alone is not evidence of a posture fault. Do not invent joint measurements. Return only JSON with activity (standing, squatting, other, unclear), speak (true or false), and cue (one short English sentence or null). Silence is appropriate when no exercise feedback is warranted. Use the following existing pose/reference evidence only for posture, while using the images to determine current activity. Do not say the numbers aloud: {\"hip_source_times\": [64.2, 65.0], \"hip_back_change_pixels\": 14.640518188476562, \"knee_bend_change_degrees\": 43.37960908716698, \"torso_source_time\": 67.4, \"torso_degrees\": 27.244186351202117, \"compatible_torso_intervals\": [[18.59225683764948, 55.41544316397633]], \"reference_bank_sha256\": \"6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74\", \"meaning\": \"Earlier hip movement and last-frame torso measurement, distinct components; not whole-body form verdict\"}",
+    "answer": null,
+    "returncode": 0,
+    "timed_out": false,
+    "wall_seconds": 39.22647888958454,
+    "peak_RSS_KiB": 1045328,
+    "RSS_method": "sampled Linux process VmHWM; no GNU time dependency"
+  }
+]

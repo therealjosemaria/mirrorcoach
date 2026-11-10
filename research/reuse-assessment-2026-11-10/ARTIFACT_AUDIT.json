@@ -1,0 +1,182 @@
+{
+  "date": "2026-11-10",
+  "biocoach": {
+    "source_url": "https://github.com/VILab-Drexel/Biocoach",
+    "commit": "5ff175d9eb615637450867c849dfc101fd41ecba",
+    "license_file_found": false,
+    "golden_standards_directory_found": false,
+    "original_fusion_url": "https://drive.google.com/file/d/1VdjGkkohQUBxxLoOtB_QX3H_06DJQ42C/view",
+    "bio_fusion_release": "README placeholder CROSS_ATTENTION_BIO_URL, coming soon",
+    "base": "LLaMA-2-7b-hf + Stream-VLM",
+    "precomputed_body_inputs": [
+      "SHAPY per-subject morphometrics",
+      "HSMR/SKEL body reconstructions"
+    ],
+    "mediapipe_drop_in_compatible": false,
+    "repository_releases": [],
+    "fusion_download_verified": {
+      "full_checkpoint_retrieved": true,
+      "source": "BioCoach official README original-QEVD cross-attention link",
+      "google_large_file_confirmation": true,
+      "bytes": 55074676,
+      "sha256": "33180d25fe4ee21d44981445270768f5f488f6c0eadf699bc24e207f52581efa",
+      "torch_zip_container": true,
+      "archive_entry_count": 13,
+      "tensor_storage_entries": 9,
+      "unpickled": false,
+      "executed": false,
+      "publisher_checksum_available": false,
+      "meaning": "Archive retrieval and container verified, not quality, trained provenance or runtime compatibility"
+    },
+    "fusion_tensor_check": {
+      "loaded_weights_only": true,
+      "torch_version": "2.11.0",
+      "tensor_count": 9,
+      "tensors": [
+        {
+          "name": "alpha",
+          "shape": [],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "name": "q_proj.weight",
+          "shape": [
+            1280,
+            1280
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "name": "k_proj.weight",
+          "shape": [
+            1280,
+            4096
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "name": "v_proj.weight",
+          "shape": [
+            1280,
+            4096
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "name": "out_proj.weight",
+          "shape": [
+            1280,
+            1280
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "name": "norm1.weight",
+          "shape": [
+            1280
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "name": "norm1.bias",
+          "shape": [
+            1280
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "name": "norm2.weight",
+          "shape": [
+            1280
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        },
+        {
+          "name": "norm2.bias",
+          "shape": [
+            1280
+          ],
+          "dtype": "torch.float32",
+          "finite": true
+        }
+      ],
+      "all_finite": true,
+      "full_biocoach_forward": false,
+      "training": false
+    }
+  },
+  "upstream_fitcoach": {
+    "url": "https://github.com/Qualcomm-AI-research/FitCoach",
+    "recommended_gpu_VRAM_GB": 48,
+    "recommended_system_RAM_GB": 32,
+    "assets": [
+      {
+        "name": "efficientnet_3d_cnn_weights.tar.gz",
+        "bytes": 157849600,
+        "url": "https://github.com/Qualcomm-AI-research/FitCoach/releases/download/v1.0/efficientnet_3d_cnn_weights.tar.gz"
+      },
+      {
+        "name": "streamvlm_weights.tar.gz.aa",
+        "bytes": 2000000000,
+        "url": "https://github.com/Qualcomm-AI-research/FitCoach/releases/download/v1.0/streamvlm_weights.tar.gz.aa"
+      },
+      {
+        "name": "streamvlm_weights.tar.gz.ab",
+        "bytes": 2000000000,
+        "url": "https://github.com/Qualcomm-AI-research/FitCoach/releases/download/v1.0/streamvlm_weights.tar.gz.ab"
+      },
+      {
+        "name": "streamvlm_weights.tar.gz.ac",
+        "bytes": 2000000000,
+        "url": "https://github.com/Qualcomm-AI-research/FitCoach/releases/download/v1.0/streamvlm_weights.tar.gz.ac"
+      },
+      {
+        "name": "streamvlm_weights.tar.gz.ad",
+        "bytes": 2000000000,
+        "url": "https://github.com/Qualcomm-AI-research/FitCoach/releases/download/v1.0/streamvlm_weights.tar.gz.ad"
+      },
+      {
+        "name": "streamvlm_weights.tar.gz.ae",
+        "bytes": 2000000000,
+        "url": "https://github.com/Qualcomm-AI-research/FitCoach/releases/download/v1.0/streamvlm_weights.tar.gz.ae"
+      },
+      {
+        "name": "streamvlm_weights.tar.gz.af",
+        "bytes": 1162650806,
+        "url": "https://github.com/Qualcomm-AI-research/FitCoach/releases/download/v1.0/streamvlm_weights.tar.gz.af"
+      }
+    ],
+    "stream_archive_bytes": 11162650806
+  },
+  "fitcoachpipe": {
+    "paper": "https://varworkshop.github.io/assets/pdf/14.pdf",
+    "learned_gate": "supervised Qwen3.5",
+    "content": "supervised-finetuned Qwen3.5",
+    "body_model": "SAM 3D Body",
+    "verified_official_code_or_weights": null,
+    "search_limit": "Official paper/challenge pages and targeted web search; no claim of exhaustive absence",
+    "not_equivalent_to": "varworkshop Qwen3-VL-2B generic baseline"
+  },
+  "hardware": {
+    "Mac_RAM_bytes": 17179869184,
+    "Pi_RAM_nominal_GB": 8,
+    "Mac_memory_free_percent_at_check": 44,
+    "Pi_MemAvailable_kB_at_check": 3920864,
+    "CUDA_GPU_available": false
+  },
+  "stock_preflight": {
+    "specialized_forward_runs": 0,
+    "reason": "No CUDA GPU meeting published upstream recommendation; no matching LLaMA-2/Stream-VLM full stack; no HSMR/SHAPY input pipeline for our footage; bio-specific weights unresolved; no verified FitCoachPipe checkpoint",
+    "CPU_path_exists": true,
+    "cpu_port_impossible_claim": false,
+    "no_large_stock_downloads": true
+  }
+}

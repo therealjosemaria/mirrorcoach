@@ -1,0 +1,78 @@
+{
+  "kind": "Local generic-VLM feasibility baseline, explicitly NOT BioCoach/FitCoachPipe reproduction",
+  "input": "Three chronological source frames per sequence; sampled-video input, no audio",
+  "cases": [
+    {
+      "id": "HF_INTRO",
+      "times": [
+        0.0,
+        1.5,
+        3.0
+      ],
+      "visible_expectation": "Standing in front of camera, no visible squat execution",
+      "expected_activity": "standing",
+      "expected_speak": false,
+      "expected_posture_adjustment": false
+    },
+    {
+      "id": "HF_SQUAT",
+      "times": [
+        64.2,
+        65.8,
+        67.4
+      ],
+      "visible_expectation": "Same person lowers into squat; previously admitted hip-back and compatible torso examples",
+      "expected_activity": "squatting",
+      "expected_posture_adjustment": false,
+      "affirmation_allowed": true
+    }
+  ],
+  "max_generations": 6,
+  "preprocessing": "Existing full-scene320px-wide source PNGs, no pose calls; repeat same inputs for raw/hybridcomparison",
+  "prompts": {
+    "raw": "The attached images show the same person in chronological order over a few seconds. The selected exercise is a bodyweight squat. Describe only visible activity, then decide whether squat-posture coaching is warranted now. Standing or talking alone is not evidence of a posture fault. Do not invent joint measurements. Return only JSON with activity (standing, squatting, other, unclear), speak (true or false), and cue (one short English sentence or null). Silence is appropriate when no exercise feedback is warranted.",
+    "hybrid_suffix": " Use the following existing pose/reference evidence only for posture, while using the images to determine current activity. Do not say the numbers aloud: "
+  },
+  "limits": [
+    "Previously exposed development source; not held-out accuracy",
+    "Standing is not proof of a rest intention",
+    "No water-break/drinking example present; do not claim water-break validation",
+    "Prompted silence selection is not a trained FitCoachPipe gate",
+    "Source person/view known, no arbitrary tracking/mirror validation"
+  ],
+  "frame_provenance": {
+    "source_sha256": "bf3395fd2ac83f2d35de2c356e8a2f4158f5d6e9377fccbee97a3e8e6c9536de",
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "/private/tmp/mirrorpt-reuse-evidence-20261110/healthfx-0.0.png",
+        "sha256": "f02dc14659ae3ff4ba22c82f5205808295dd5d258fb852a02fa0488e639e4d5d"
+      },
+      {
+        "time": 1.5,
+        "path": "/private/tmp/mirrorpt-reuse-evidence-20261110/healthfx-1.5.png",
+        "sha256": "ea61bfc094ddd7479c4ce913e5bec349b5deea3322efb2da8f5ac8bddc89840b"
+      },
+      {
+        "time": 3.0,
+        "path": "/private/tmp/mirrorpt-reuse-evidence-20261110/healthfx-3.0.png",
+        "sha256": "dca67becce92190e3019e467da7ffa59342745a085fb681319bedfd755106888"
+      },
+      {
+        "time": 64.2,
+        "path": "/private/tmp/mirrorpt-reuse-evidence-20261110/healthfx-64.2.png",
+        "sha256": "09825ace55f19b396f16a0520bb3091ea90107af3e47b4a5c688b0da6438aed4"
+      },
+      {
+        "time": 65.8,
+        "path": "/private/tmp/mirrorpt-reuse-evidence-20261110/healthfx-65.8.png",
+        "sha256": "7e73c2c84f2e313e5c50c3770564cfe4c9f34ec9c9d1fede8a4f698297f811a5"
+      },
+      {
+        "time": 67.4,
+        "path": "/private/tmp/mirrorpt-reuse-evidence-20261110/healthfx-67.4.png",
+        "sha256": "fbeca1e6186cb7de28da0ae9886fef2725d8f0053caba6b932f093ca5deeb10a"
+      }
+    ]
+  }
+}

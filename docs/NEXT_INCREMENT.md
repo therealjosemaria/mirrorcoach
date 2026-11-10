@@ -1,3 +1,12 @@
+# Current model-reuse decision —10November2026
+
+See [local adopt/adapt/retain assessment](../research/reuse-assessment-2026-11-10/RESULTS.md).
+Keep existing coaching working. No new generic VLM is admitted by the six-call
+local test. Verify a compatible specialized release or define a bounded local port
+before another custom expansion/training run. Pi first, Mac fallback, cloud deferred.
+The earlier complete-input proposal and historical entries below are not automatic
+next tasks; the user has explicitly prioritized contextual model reuse assessment.
+
 # Current next priority — 9 November 2026
 
 Read [the goal-alignment review](GOAL_ALIGNMENT_REVIEW.md). Next proposed product

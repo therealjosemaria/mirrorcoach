@@ -1,0 +1,84 @@
+{
+  "loaded_weights_only": true,
+  "torch_version": "2.11.0",
+  "tensor_count": 9,
+  "tensors": [
+    {
+      "name": "alpha",
+      "shape": [],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    {
+      "name": "q_proj.weight",
+      "shape": [
+        1280,
+        1280
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    {
+      "name": "k_proj.weight",
+      "shape": [
+        1280,
+        4096
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    {
+      "name": "v_proj.weight",
+      "shape": [
+        1280,
+        4096
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    {
+      "name": "out_proj.weight",
+      "shape": [
+        1280,
+        1280
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    {
+      "name": "norm1.weight",
+      "shape": [
+        1280
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    {
+      "name": "norm1.bias",
+      "shape": [
+        1280
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    {
+      "name": "norm2.weight",
+      "shape": [
+        1280
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    {
+      "name": "norm2.bias",
+      "shape": [
+        1280
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    }
+  ],
+  "all_finite": true,
+  "full_biocoach_forward": false,
+  "training": false
+}

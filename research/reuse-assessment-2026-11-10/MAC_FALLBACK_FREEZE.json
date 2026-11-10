@@ -1,0 +1,18 @@
+{
+  "model": "Existing Qwen3-VL-2B-Instruct 4bit MLX base, no historical fine-tuned adapter",
+  "max_generations": 2,
+  "combined_with_Pi_max_generations": 6,
+  "max_tokens": 96,
+  "max_runtime_seconds": 120,
+  "maximum_combined_inference_seconds": 600,
+  "cases": [
+    "HF_INTRO",
+    "HF_SQUAT"
+  ],
+  "prompt_mode": "raw, exact LOCAL_BASELINE_FREEZE prompt",
+  "same_source_frames": true,
+  "new_training": false,
+  "cloud": false,
+  "parameters_sha256": "4750d95a2162829e127a94e83ac350d498d02070aab216c4687da48804a06ffb",
+  "model_path": "/Users/josemosciaro/Documents/Codex/2026-11-01/task-3/training_smoke_2026-11-02/base/qwen3-vl-2b-4bit"
+}

@@ -1,0 +1,106 @@
+{
+  "all_checks_passed": true,
+  "model_forwards": 0,
+  "generations": 0,
+  "cases": [
+    {
+      "case": "HF_INTRO",
+      "images": [
+        {
+          "source": "/private/tmp/mirrorpt-reuse-evidence-20261110/healthfx-0.0.png",
+          "grid": [
+            1,
+            12,
+            22
+          ],
+          "recovered_size": [
+            352,
+            192
+          ],
+          "resized_pixel_MAE": 0.0
+        },
+        {
+          "source": "/private/tmp/mirrorpt-reuse-evidence-20261110/healthfx-1.5.png",
+          "grid": [
+            1,
+            12,
+            22
+          ],
+          "recovered_size": [
+            352,
+            192
+          ],
+          "resized_pixel_MAE": 0.0
+        },
+        {
+          "source": "/private/tmp/mirrorpt-reuse-evidence-20261110/healthfx-3.0.png",
+          "grid": [
+            1,
+            12,
+            22
+          ],
+          "recovered_size": [
+            352,
+            192
+          ],
+          "resized_pixel_MAE": 0.0
+        }
+      ],
+      "processor_visible_images": [
+        "/private/tmp/mirrorpt-reuse-evidence-20261110/processor-HF_INTRO-0.png",
+        "/private/tmp/mirrorpt-reuse-evidence-20261110/processor-HF_INTRO-1.png",
+        "/private/tmp/mirrorpt-reuse-evidence-20261110/processor-HF_INTRO-2.png"
+      ]
+    },
+    {
+      "case": "HF_SQUAT",
+      "images": [
+        {
+          "source": "/private/tmp/mirrorpt-reuse-evidence-20261110/healthfx-64.2.png",
+          "grid": [
+            1,
+            12,
+            22
+          ],
+          "recovered_size": [
+            352,
+            192
+          ],
+          "resized_pixel_MAE": 0.0
+        },
+        {
+          "source": "/private/tmp/mirrorpt-reuse-evidence-20261110/healthfx-65.8.png",
+          "grid": [
+            1,
+            12,
+            22
+          ],
+          "recovered_size": [
+            352,
+            192
+          ],
+          "resized_pixel_MAE": 0.0
+        },
+        {
+          "source": "/private/tmp/mirrorpt-reuse-evidence-20261110/healthfx-67.4.png",
+          "grid": [
+            1,
+            12,
+            22
+          ],
+          "recovered_size": [
+            352,
+            192
+          ],
+          "resized_pixel_MAE": 0.0
+        }
+      ],
+      "processor_visible_images": [
+        "/private/tmp/mirrorpt-reuse-evidence-20261110/processor-HF_SQUAT-0.png",
+        "/private/tmp/mirrorpt-reuse-evidence-20261110/processor-HF_SQUAT-1.png",
+        "/private/tmp/mirrorpt-reuse-evidence-20261110/processor-HF_SQUAT-2.png"
+      ]
+    }
+  ],
+  "meaning": "Numeric patch-order/identity sanity check against resized source images, not proof of semantic reasoning or all runtime equivalence"
+}

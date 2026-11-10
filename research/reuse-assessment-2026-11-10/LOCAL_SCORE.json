@@ -1,0 +1,66 @@
+{
+  "specialized_system_head_to_head_completed": false,
+  "specialized_forward_calls": 0,
+  "local_generic_baseline_generations": 6,
+  "maximum_generations": 6,
+  "Pi": {
+    "model": "SmolVLM2-500M-Video-Instruct Q8",
+    "requests": 4,
+    "valid_structured_answers": 0,
+    "wall_seconds": [
+      36.66404646914452,
+      37.594646663405,
+      38.17732363753021,
+      39.22647888958454
+    ],
+    "max_sampled_RSS_KiB": 1045328,
+    "actual_raw_outputs": {
+      "HF_INTRO-raw": "standing, squatting, talking alone, standing, squatting, talking alone, standing, squatting, talking alone",
+      "HF_SQUAT-raw": "standing, squatting, talking alone, squatting, talking alone",
+      "HF_INTRO-hybrid": "standing, squatting, talking alone is not evidence of a posture fault.",
+      "HF_SQUAT-hybrid": "standing"
+    },
+    "verdict": "Do not promote this tested runtime/model/prompt configuration; repetition and inadequate responsiveness; cause not fully isolated, no family-wide claim"
+  },
+  "Mac": {
+    "model": "Existing Qwen3-VL-2B-Instruct 4bit base, no old adapters",
+    "requests": 2,
+    "valid_structured_answers": 0,
+    "seconds": [
+      1.8848169171251357,
+      1.6642923750914633
+    ],
+    "token_limit": 96,
+    "both_hit_token_limit": true,
+    "verdict": "Local latency feasible for further research; quality/interface not passed. Truncation is not proof that every underlying judgement was wrong.",
+    "visual_findings": [
+      "Intro partial activity says squatting while frames show standing",
+      "Squat text describes arms at sides while source shows hands behind head",
+      "No spinal-straightness finding is justified by our torso-inclination measurements"
+    ]
+  },
+  "input_sanity": true,
+  "new_pose_calls": 0,
+  "training_updates": 0,
+  "cloud_inference_calls": 0,
+  "production_models_changed": false,
+  "limits": [
+    "Two exposed short sequences; not held-out general accuracy",
+    "No actual water-break clip tested",
+    "Sampled images, no live streaming/audio",
+    "CPU per-request model loading on Pi; not warmed persistent-service latency",
+    "Mac peak MLX is allocation, not complete process RSS",
+    "No whole BioCoach/FitCoachPipe runtime executed or comparative superiority claimed"
+  ],
+  "setup_repairs": [
+    {
+      "event": "Pi first launch missing /usr/bin/time",
+      "model_calls_before_failure": 0,
+      "repair": "stdlib process timer and Linux VmHWM; original failed claim retained remotely"
+    },
+    {
+      "event": "Standalone generic AutoProcessor audit required missing Torchvision",
+      "repair": "Use exact MLX-patched Qwen3VLProcessor; numerical audit passed without a model forward"
+    }
+  ]
+}

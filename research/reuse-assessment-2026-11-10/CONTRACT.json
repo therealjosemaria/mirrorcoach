@@ -1,0 +1,32 @@
+{
+  "task": "adopt/adapt/retain local assessment of BioCoach and FitCoachPipe",
+  "primary_order": [
+    "Pi local",
+    "Mac local fallback",
+    "cloud deferred"
+  ],
+  "new_training": false,
+  "new_pose_calls": 0,
+  "maximum_local_vlm_generations": 6,
+  "maximum_existing_clips": 2,
+  "maximum_sampled_frames_per_clip": 8,
+  "maximum_new_download_GiB": 4,
+  "maximum_single_generation_seconds": 120,
+  "maximum_local_inference_seconds": 600,
+  "constraints": [
+    "preserve existing model/geometry/coach and old results",
+    "specialized-release failures reported explicitly; generic baselines separately labelled",
+    "no mixing restricted research datasets into our corpus",
+    "no cloud model calls or paid GPU",
+    "no large BioCoach dependency stack installed before artifact and memory preflight"
+  ],
+  "protected_sha256": {
+    ".git/index": "f39224e0c4d7500296c96865f620d6bb15d1cf4caaa5b5115b42431a52324aa6",
+    "mirrorcoach/reference_posture.py": "02cf48e57d3fc5f9e036af96074f149505b116676de825c515fcde1b7b8bc619",
+    "mirrorcoach/technique_session.py": "cb9c1253b0345e524bae3f0eb8a9949a43a3618fe453a6125e4ed31a8b130c27",
+    "mirrorcoach/stance_response.py": "6e46fcdbae16ceded75ce46f8bc18ced8aa1f9dbae873aa8be57a05118cf0f44",
+    "mirrorcoach/hip_response.py": "4f3e7867da372987851a9aba15cca94a085cb85def5d7612eb50ea9b9c94a13b",
+    "mirrorcoach/torso_response.py": "7276304e8e16df714a4519904150d7fa21ed6f0937778a9707b56be805b85b93",
+    "mirrorcoach/natural_squat_teaching.py": "622918da56c171c96536bbbf0a242d32c9a2492ae97aa136a9905684f5cee81e"
+  }
+}

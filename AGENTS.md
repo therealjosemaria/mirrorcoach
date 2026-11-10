@@ -1,3 +1,15 @@
+Latest local reuse assessment10November2026: read
+research/reuse-assessment-2026-11-10/RESULTS.md before selecting another model.
+BioCoach original fusion archive retrieved/weights-only inspected (9finite tensors),
+not full BioCoach reproduction; stock7B/body-feature stack fails local preflight.
+FitCoachPipe trained code/weights release remains unverified. Six local generic VLM
+calls: Pi SmolVLM2-500M Q8~37–39s/request, unusable structured output; Mac existing
+Qwen3-VL-2B4bit~1.7–1.9s but truncated/misgrounded output. Pixel sanity check passes.
+No new model promoted; preserve incumbent geometry/reference/audio. Adapt research
+designs only with an explicit compatible release/port evaluation, not paper-score
+claims. Local-first:Pi,thenMac;cloud last and currently deferred. Zero training or
+new pose calls.724tests+24subtests and6helper tests pass. No new video.
+
 Latest goal-alignment review: docs/GOAL_ALIGNMENT_REVIEW.md supersedes the next-task
 recommendation in the completed technique-response cycle. A bounded history repair
 preserves acknowledged speech and reminder limits across changing references;
