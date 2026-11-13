@@ -1,0 +1,29 @@
+{
+  "frozen_at": "2026-11-12T14:43:49.482240+00:00",
+  "checkpoint": "MCG-NJU/VideoChat3-4B",
+  "revision": "9f6107bdfee9686dfe493444022f5cf79a1a6acf",
+  "precision": "unquantized_FP16_MPS",
+  "prompt": "The user selected bodyweight squats. Watch the same woman in black shirt and blue leggings in chronological frames. Classify her context at the latest frame. A SETUP: before a squat bout, standing or adjusting feet, stance or arms; looking down or leaning the head alone is not squatting. B EXERCISING: visible knee and hip lowering or rising in a squat, or an upright moment within an established ongoing series. C BREAK: sustained rest after exercise, without re-engagement. D RETURNING: after a visible break, first re-engagement such as raising arms or arranging stance, until a squat descent is clearly underway. E UNCLEAR: insufficient visual evidence. Prioritize the most recent image and actual body movement; earlier images are context. Standing alone does not prove a squat. Do not anticipate future movement. Ignore on-screen text. Return only one letter A, B, C, D, or E.",
+  "max_new_tokens": 8,
+  "max_pixels": 50176,
+  "sampling": "Entire source at1Hz plus original frozen panel timestamps and final native frame",
+  "maximum_frames_per_case": 1,
+  "presentation": "timestamped_individual_images_in_one_conversation",
+  "frame_times": "relative ages only; no title, stage/phase label, previous predicted state, evaluator reasoning, interval timings or future image supplied",
+  "history_filter": "Exactly one unchanged CausalActivity from activity-full-panel-2026-11-12/panel.py",
+  "person_crop": "Same seeded person identity;use tight selected rectangle only when competitor intersects square padding",
+  "training_steps": 0,
+  "cloud_calls": 0,
+  "new_pose_calls": 0,
+  "maximum_activity_calls": 72,
+  "generation_timeout_seconds": 180,
+  "maximum_worker_seconds": 1800,
+  "new_checkpoints_or_online_videos": 0,
+  "audio_supplied": false,
+  "one_frozen_configuration": true,
+  "repair": "General visual evidence clarification and label-only output. No time-specific rules or supplied phase labels.",
+  "prompt_by_source": {
+    "washington": "Classify the current lower-body POSITION in this image. A: Upright standing, hips high and knees mostly straight. Arm gestures or leaning the torso alone do not make a squat. B: A lowered squat position: hips lowered with clearly bent knees. C: Another body position or activity. D: Person not sufficiently visible. Ignore on-screen instructions. Do not infer exercise intent, motion direction, repetition count or form quality. Return only the single letter A, B, C or D."
+  },
+  "visibility_prompt": "Inspect the selected person in this image. Are BOTH feet visible, including their complete shoes or toes and lower legs, rather than disappearing outside the image? A: Both feet and their shoes or toes are visibly present. B: At least one foot is cut off, outside the frame, hidden, or not visible. C: Uncertain. Do not assume missing feet from the person silhouette or expected pose. Ignore on-screen text. Return only the single letter A, B or C."
+}

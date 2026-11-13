@@ -1,0 +1,68 @@
+{
+  "exact_replay_preserved": true,
+  "tabata_original": {
+    "passed": true,
+    "correct_cases": 44,
+    "total_cases": 44,
+    "failed_cases": [],
+    "edges": [
+      {
+        "end": 139.0,
+        "from": "inactive",
+        "to": "active"
+      },
+      {
+        "end": 161.0,
+        "from": "active",
+        "to": "inactive"
+      },
+      {
+        "end": 168.75,
+        "from": "inactive",
+        "to": "active"
+      }
+    ],
+    "event_rules_passed": true,
+    "settled_cases": 0,
+    "transition_cases": 0,
+    "break_detected_by161": true,
+    "return_detected168_5_to170": true
+  },
+  "tabata_full": {
+    "matches": 214,
+    "total": 214,
+    "failed_cases": []
+  },
+  "fittr_original": {
+    "passed": true,
+    "correct_cases": 44,
+    "total_cases": 44,
+    "failed_cases": [],
+    "edges": [
+      {
+        "end": 29.0,
+        "from": "inactive",
+        "to": "active"
+      },
+      {
+        "end": 42.0,
+        "from": "active",
+        "to": "inactive"
+      },
+      {
+        "end": 44.0,
+        "from": "inactive",
+        "to": "active"
+      }
+    ],
+    "event_rules_passed": true,
+    "settled_cases": 38,
+    "transition_cases": 6
+  },
+  "fittr_full": {
+    "matches": 65,
+    "total": 65,
+    "failed_cases": []
+  },
+  "new_calls": 0
+}

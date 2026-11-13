@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "codecs": {
+    "video": "h264",
+    "audio": "aac"
+  },
+  "duration_seconds": 22.4,
+  "bytes": 1150522,
+  "sha256": "28f3b50b642e88d916c5d96c68ce56d948e7466475613538bb57a6ab2444dca9",
+  "fast_start": true,
+  "full_video_and_audio_decode": true,
+  "decoded_audio_windows": [
+    {
+      "message": "Good stance.",
+      "clip_start": 1.8300525000056957,
+      "rms": 0.0968073382973671,
+      "peak": 0.6913695931434631
+    },
+    {
+      "message": "Good, keep your chest up.",
+      "clip_start": 12.826497917991944,
+      "rms": 0.08757287263870239,
+      "peak": 0.5555946826934814
+    }
+  ],
+  "reviewed_pause_peak": 0.0,
+  "protected_files_unchanged": 2790,
+  "git_index_unchanged": true,
+  "both_prior_tests_reproduce_exactly": true,
+  "new_tests_passed": 12,
+  "existing_component_tests_passed": 119,
+  "existing_activity_guard_tests_passed": 7,
+  "existing_start_restart_tests_passed": 17,
+  "warning": "Existing pytest configuration warning: asyncio_default_fixture_loop_scope is unknown in this runtime.",
+  "neural_training_steps": 0,
+  "reference_refits": 0,
+  "cloud_calls": 0,
+  "pose_calls": 113,
+  "activity_calls": 24,
+  "required_main_suite": {
+    "passed": 724,
+    "skipped": 2,
+    "subtests_passed": 24,
+    "seconds": 3.3,
+    "warning": "Existing unknown asyncio_default_fixture_loop_scope configuration option"
+  }
+}

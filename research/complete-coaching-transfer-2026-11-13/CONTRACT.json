@@ -1,0 +1,94 @@
+{
+  "frozen_at": "2026-11-13T00:58:44.114024+00:00",
+  "task": "One different existing video through complete local activity,pose,reference-coach,queue,Michael-audio and measured-delay review video.",
+  "source": {
+    "name": "Washington Park Chiropractic \u2014 How to Perform a Squat / Part3:The Air Squat \u2014 ORIGINAL",
+    "id": "MdUaeVJGyR0",
+    "path": "/Users/josemosciaro/meta_pt/benchmarks/private/complete-coaching-transfer-2026-11-13/washington-original.mp4",
+    "sha256": "6fa25c9c69fc5c328ff01789ca9ad91a0181897f88adbcae2382df9aefb56dfb",
+    "family": "UCPDohXN6jIefij0p3hA_4vw",
+    "role": "training_pool",
+    "previous_exposure": "Previously used for language/hip/reference research;new to the latest complete activity-to-audio pipeline,not untouched holdout.",
+    "window": [
+      27.0,
+      49.341
+    ],
+    "views": {
+      "front": [
+        27.0,
+        35.6
+      ],
+      "transition": [
+        35.6,
+        37.2
+      ],
+      "side": [
+        37.2,
+        49.341
+      ]
+    },
+    "side_facing": "image_left",
+    "provided_context": "User-selected squat,one reviewed trainee seed,reviewed camera-view profile and planted front setup. No supplied activity labels or cue times.",
+    "reviewed_activity": {
+      "front_bout": [
+        29.5,
+        35.2
+      ],
+      "standing_turn_pause": [
+        35.8,
+        38.4
+      ],
+      "side_bout": [
+        38.5,
+        45.0
+      ]
+    }
+  },
+  "models": {
+    "activity": "Same MCG-NJU/VideoChat3-4B FP16 primary+conditionalvisibility/focusedobserver",
+    "pose": "MediaPipe0.10.21PoseFull static/complexity1,smooth off,segmentation off,confidence.5;modelassetlockretained",
+    "torso": "ExistingReferencePostureModel6950ba79,no refit,excludeWashingtonfamily",
+    "speech": "Existing Kokoro-82M v1.0int8ONNX,Michael;35approvedphrasespre-cachedonlocalPi"
+  },
+  "criteria": {
+    "stance": "Navyreference.jsonselectedtargetratio1.1152032,+/-10%;minimumvisibility.6,span20/10px;frontplacementconfirmedfromsourceandretaineduntilviewtransition",
+    "hip": "Same LockedHipLegsetupselectionandhip_response;minvisibility.8;10degreebend;3pxhiplowering;onlycausalmeasuredloweringfromlaststandinganchor",
+    "torso": "Same featureextractandbank calibrated intervals,side-only,no exactendpoint gate,no inventedreversecue",
+    "activity": "Same initial-start/pause/restart andselected-persontrack;refinementtriggerandvisibilityguardunchanged",
+    "language": "Currentacceptedsource-groundedEnglishphrases;existingTechniqueSession/LiveCueQueue;Michaelonly",
+    "timing": "Measureeachinferenceandposecost;evaluatecausalarrivalswithone-slotlatest-availableframeworker,ratherthanpretendallresultsinstant. Audio precached lookup;queuegaps2s;staleactivitynativeage>2.5sblocked;newcueevidenceage<=1.0s."
+  },
+  "acceptance": [
+    "Bothpreviouspassingregressionpanels44/44andfull214/214,65/65preservedexactly",
+    "No thresholds,referencefit,modelweightsoroldcoachingoutcomeschanged",
+    "Atleast2measurement-groundedspokenjudgmentsfromadmittedcomponentsifsourcecoverageallows;reportcoveragegapsandanynew-sourcefailurehonestly",
+    "No newcueafterreceivedpause/unknownuntilfreshacceptedactivityandpose;reportoverlapwithindependentlyreviewedpause separately",
+    "Allcuearrivalscausal;nooverlap;stalequeuedcuescancelled;sourcecontextandviewadmissionslisted",
+    "Onecomplete27s-through-endnormal-speedvideo,measurementlines/current+acceptedreferencevaluesandembeddedMichaelEnglishvoice;no separateaudio delivery",
+    "H264/AACfaststartMP4,full decodeandnonzeroaudiospeechwindows,visualQAandactualresultledger"
+  ],
+  "limits": {
+    "new_activity_calls_max": 72,
+    "new_person_detections_max": 24,
+    "new_pose_calls_max": 128,
+    "new_voice_phrases_max": 35,
+    "new_downloaded_videos": 0,
+    "training_steps": 0,
+    "reference_refits": 0,
+    "cloud_calls": 0,
+    "new_sources_evaluated": 1,
+    "final_videos": 1
+  },
+  "required_preserved": {
+    "research/activity-descent-visibility-2026-11-13/SCORE.json": "0d1c3c7ce3faa49caae3a2607949469f853c77553ce9b8d2ebbb03b71d7dc0ff",
+    "research/activity-descent-visibility-2026-11-13/COMBINED_RESPONSES.json": "163c6dcfe96dce67ed393d613d56d51cd04bc4a60c0d0dd5a07c16f492833fd7",
+    "research/activity-descent-visibility-2026-11-13/guard.py": "747dbc57f1d3f382ae1a77939a2227d5e80549af11bb1c33c85ca5aa65f869d2",
+    "research/activity-partial-descent-check-2026-11-13/recheck.py": "793061cdd076d3103fd359fc6d99462a6edfdfcacba356c467fc99728d9fb8f8",
+    "research/activity-initial-start-repair-2026-11-13/initial_start.py": "d326ec8ff4f38832454c15c35396768e995c40b6d9ced26852f0cfc4d274c880",
+    "research/activity-restart-repair-2026-11-13/restart.py": "853532904562d1f6dac755e757b13c08d39b901dbe2ff84d8e3cd818a0a56c6c",
+    "research/activity-person-lock-2026-11-13/tracker.py": "621114989d7fb1fb4213c44c7cd3b049c8508501cde634eb24a3f5c7b88a1ca8",
+    "research/activity-person-focus-2026-11-13/focus.py": "b136040b3f3996199a6e3d236c3142ea7018ccb546176243e93eb63d14bcb3ce",
+    "benchmarks/private/reference-posture-run-v1/candidate/model.json": "6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74",
+    "benchmarks/training-runs/2026-11-04/stance-reference-run-v2/reference.json": "29408e5926e2353eb1d7abbe743685db4121a45b521e201bc99668305dc438b5"
+  }
+}

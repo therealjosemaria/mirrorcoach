@@ -1,0 +1,54 @@
+{
+  "samples": 113,
+  "pose_found": 113,
+  "stance_setup": {
+    "ratio": 1.0539789823943433,
+    "confirmed_at": 27.4,
+    "setup": [
+      {
+        "time": 27.0,
+        "observable": true,
+        "shoulder_span_pixels": 44.02284622192383,
+        "ankle_span_pixels": 46.39915466308594,
+        "ratio": 1.0539789823943433,
+        "minimum_visibility": 0.8855908513069153
+      },
+      {
+        "time": 27.2,
+        "observable": true,
+        "shoulder_span_pixels": 42.287750244140625,
+        "ankle_span_pixels": 46.13788604736328,
+        "ratio": 1.091046125201615,
+        "minimum_visibility": 0.8871980309486389
+      },
+      {
+        "time": 27.4,
+        "observable": true,
+        "shoulder_span_pixels": 43.40435028076172,
+        "ankle_span_pixels": 45.3424072265625,
+        "ratio": 1.0446512142968258,
+        "minimum_visibility": 0.9331455230712891
+      }
+    ]
+  },
+  "counts": {
+    "stance": {
+      "inside": 41,
+      "below": 0,
+      "above": 0,
+      "unavailable": 72
+    },
+    "hips": {
+      "inside": 12,
+      "below": 0,
+      "above": 0,
+      "unavailable": 101
+    },
+    "torso": {
+      "inside": 25,
+      "below": 13,
+      "above": 1,
+      "unavailable": 74
+    }
+  }
+}

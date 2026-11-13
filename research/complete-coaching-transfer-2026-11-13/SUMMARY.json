@@ -1,0 +1,112 @@
+{
+  "spoken_cues": [
+    {
+      "message": "Good stance.",
+      "component": "stance",
+      "source_start": 28.830052500005696,
+      "clip_start": 1.8300525000056957,
+      "source_end": 29.875385833339028,
+      "outcome": "affirmation",
+      "evidence": {
+        "component": "stance",
+        "relation": "inside",
+        "value": 0.945100392374074,
+        "lower": 0.9,
+        "upper": 1.1,
+        "distance": 0.0,
+        "reference_id": "royal-navy-selected-stance-v2",
+        "evidence_id": "washington:28.800000",
+        "correction": null,
+        "affirmation": "Good stance.",
+        "reason": "matches_selected_target",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "9jzO-mRvLok",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "continuity": "reviewed_planted_setup_until_view_change",
+        "placement_confirmed_at": 27.4,
+        "native_time": 28.77875,
+        "pose_available_at": 28.830052500005696
+      }
+    },
+    {
+      "message": "Good, keep your chest up.",
+      "component": "torso",
+      "source_start": 39.826497917991944,
+      "clip_start": 12.826497917991944,
+      "source_end": 41.319831251325276,
+      "outcome": "affirmation",
+      "evidence": {
+        "component": "torso",
+        "relation": "inside",
+        "value": 9.823954767165278,
+        "lower": 5.760545887742589,
+        "upper": 39.47128737189604,
+        "distance": 0.0,
+        "reference_id": "torso-bank-6950ba79",
+        "evidence_id": "washington:39.800000",
+        "correction": null,
+        "affirmation": "Good, keep your chest up.",
+        "reason": "matches_selected_compatible_reference",
+        "source_ids": [
+          "t_QsjDtqHN4",
+          "MdUaeVJGyR0",
+          "AjS8ibRzTiU"
+        ],
+        "direction": null,
+        "cue_supported": true,
+        "context_origin": "caller_supplied",
+        "unit": "degrees_from_vertical",
+        "accepted_intervals": [
+          [
+            5.760545887742589,
+            39.47128737189604
+          ],
+          [
+            42.67757890928773,
+            64.22102425927032
+          ]
+        ],
+        "selected_interval": 0,
+        "reference_selection": "caller_supplied_compatible_bank_regions",
+        "native_time": 39.78975,
+        "pose_available_at": 39.826497917991944
+      }
+    }
+  ],
+  "activity_timing": {
+    "processing_median": 0.8078653959964868,
+    "processing_max": 1.6444709169882117,
+    "arrival_age_median": 0.8302463334895478,
+    "arrival_age_max": 1.6591792503215466
+  },
+  "pose_timing": {
+    "processing_median": 0.026810209004906937,
+    "processing_max": 0.1498451659863349
+  },
+  "dropped_activity": [],
+  "dropped_poses": [],
+  "reviewed_pause": [
+    35.8,
+    38.4
+  ],
+  "reviewed_pause_speech_overlap": [
+    {
+      "message": "Good stance.",
+      "seconds": 0.0
+    },
+    {
+      "message": "Good, keep your chest up.",
+      "seconds": 0.0
+    }
+  ],
+  "stop_commands": [],
+  "two_grounded_judgments": true,
+  "offline_replay_of_measured_independent_worker_costs": true,
+  "simultaneous_end_to_end_hardware_latency_measured": false,
+  "supplied_context": "User-selected squat,one reviewed trainee seed,reviewed camera-view profile and planted front setup. No supplied activity labels or cue times.",
+  "training_steps": 0,
+  "cloud_calls": 0
+}
