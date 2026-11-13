@@ -1,0 +1,52 @@
+{
+  "frozen_at": "2026-11-13T06:25:49.866420+00:00",
+  "task": "Deliver the already confirmed pending hip affirmation within the ongoing squat exercise, without changing model decisions, posture criteria or old output files.",
+  "policy": {
+    "only_retained_type": "Already offered and pending hip affirmation with inside lowering evidence. No retained correction or new event from missing evidence.",
+    "retention_seconds": 6.0,
+    "other_component_maximum_age_seconds": 1.0,
+    "current_pose_maximum_age_seconds": 1.0,
+    "queue_gap_seconds": 2.0,
+    "why_six_seconds": "Allow one brief cached utterance plus the existing two-second speech gap; bounded original-observation age, never refreshed by retention.",
+    "required": "Same context, selected hip reference and active activity; fresh currently observable hip/leg pose; only neutral phase-unavailable evidence may bridge.",
+    "cancel_on": [
+      "pause or unknown activity",
+      "person/exercise/view context change",
+      "unobservable or stale current pose",
+      "contradictory admitted hip evidence",
+      "selected reference change",
+      "original observation age above six seconds"
+    ],
+    "acknowledgement": "Existing session acknowledge only at actual scheduled playback start; original evidence id/time/value remain unchanged."
+  },
+  "acceptance": [
+    "New Washington replay speaks one supported hip affirmation after the existing torso cue, with no overlap and original hip evidence age at most six seconds.",
+    "Original stance and torso words and start times unchanged; all activity arrivals, landmark measurements and reference comparisons unchanged.",
+    "Silence throughout the reviewed turn/pause and no new speech after received pause or unknown activity.",
+    "Counterfactual pause, missing, stale, changed context/reference, contradiction and expiration checks cancel retained pending feedback.",
+    "No duplicate praise, recycled evidence counted as fresh, retained adjustment, or unlimited waiting.",
+    "Tabata44/44 and214/214,FITTR44/44 and65/65 reproduce exactly; full repository suite passes.",
+    "One revised compact MP4 with Michael embedded; old MP4 and all historical evidence preserved."
+  ],
+  "limits": {
+    "new_model_calls": 0,
+    "new_pose_calls": 0,
+    "new_audio_model_calls": 0,
+    "training_steps": 0,
+    "reference_refits": 0,
+    "new_sources": 0,
+    "new_videos": 1,
+    "wall_minutes": 45
+  },
+  "inputs": {
+    "research/complete-coaching-transfer-2026-11-13/CONTRACT.json": "721b0f0e700411b25e0bbab17085bba82e5a17922b01bb4f68e8acdc0917e22a",
+    "research/complete-coaching-transfer-2026-11-13/COACH_REPLAY.json": "7674613fbdf947c0c0e94e28c6693a1aba7c1800525b0ed63b3dc5b87cd79a56",
+    "research/complete-coaching-transfer-2026-11-13/TIMELINE.json": "27bc4ad89608baac642b6f991d1f22bee2de570578f9509eab1d38bcf97bd92e",
+    "research/complete-coaching-transfer-2026-11-13/POSE_ARRIVALS.json": "1363a72180246eb71541efb6c6ee1e4f64105376862621850a47a806971613fd",
+    "research/complete-coaching-transfer-2026-11-13/ACTIVITY_ARRIVALS.json": "0e0fdf01769166b8d05f17360a675ccf7dd1fadf397e6b4bffac07136d88f011",
+    "research/complete-coaching-transfer-2026-11-13/MEASUREMENTS.json": "bee7be024489534c26ad4c415098bad88408c6d1e3887d84956a9f05fc1f8cd5",
+    "research/complete-coaching-transfer-2026-11-13/RETENTION.json": "3f17164af6a23d7c034e52716e4835c6a72b29226d57ca96b7e48663ac584a82",
+    "research/complete-coaching-transfer-2026-11-13/MEDIA.json": "a69c707b5182200e4825733ea45176f2c0b25f9024f20111eb374e839d127bae",
+    "docs/review-videos/washington-complete-local-coaching-michael.mp4": "28f3b50b642e88d916c5d96c68ce56d948e7466475613538bb57a6ab2444dca9"
+  }
+}
