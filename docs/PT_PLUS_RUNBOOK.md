@@ -1,0 +1,129 @@
+# PT Plus runbook
+
+## Open the preview
+
+Deploy only `preview/pt-plus/` as a static site with the existing project’s
+preview protection. Git pushes to the preview branch do not trigger deployment.
+The directory is prebuilt and needs no install command,
+build command, environment variables, or backend. From the repository root,
+serve that same directory locally with:
+
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1 --directory preview/pt-plus
+```
+
+Open [the local preview](http://127.0.0.1:8080/) and choose **Select Squats**.
+Save the default 4×6 plan or enter another plan. Tap **Begin workout** and
+watch the timer and simulated counts. **Start next set** resumes from rest,
+**Finish workout** ends early, and **New workout** resets to the defaults.
+The timer includes rest. Reloading the page starts a new demo. The preview
+has no camera, microphone, account, model, or Pi dependency.
+
+If you edit the shared workout page or stylesheet, generate the static assets
+from the repository root with `PYTHONPATH=. python3 scripts/build_pt_plus_preview.py`.
+Append `--check` to verify the checked-in assets.
+
+## Component diagram
+
+```mermaid
+flowchart LR
+    Preview["Static preview in browser"] --> Demo["In-memory simulated session"]
+    Demo --> Preview
+    Glasses["Ray-Ban Meta glasses"] --> Bridge["Native iPhone relay"]
+    Browser["Private workout browser"] --> Pi["Pi workout service"]
+    Bridge -->|"Fresh JPEGs"| Pi
+    Bridge -.->|"Scoped audio"| Mac["Optional Mac ASR, intent and speech"]
+    Mac -.->|"Typed proposal"| Pi
+    Pi -->|"Status, timing and cues"| Browser
+    Pi -.->|"Authorized replies and cues"| Mac
+    Mac -.->|"Playback audio"| Bridge
+```
+
+The split development service keeps authoritative plan revisions, readiness,
+rep counts, set transitions and timing on the Pi. Synthetic controls and the
+Pi browser page share markup, styling and rendering. The static run uses a
+fixed timer for counts. The development relay provides a candidate private
+HTTPS client; wiring it into the signed bridge and published workout page is
+a separate device integration step.
+
+## Session sequence
+
+```mermaid
+sequenceDiagram
+    actor T as Trainee
+    participant W as Workout browser
+    participant B as Native iPhone relay
+    participant P as Pi workout service
+    participant M as Optional Mac voice
+    T->>W: Select Squats and review suggested plan
+    B->>P: Register the camera generation and send fresh frames
+    alt Manual workout controls
+        T->>W: Save sets and reps
+        W->>P: Save exact plan revision
+        T->>W: Begin workout
+        W->>P: Confirm saved plan
+    else Voice available
+        M->>P: Propose plan from trainee reply
+        P-->>M: Read back saved values and ask if ready
+        B-->>P: Acknowledge completed playback
+        M->>P: Propose explicit readiness from fresh reply
+    end
+    P->>P: Validate explicit start and fresh framing
+    loop Workout and rest
+        B->>P: Send timestamped frames
+        P-->>W: Update timer, counts, readiness and cues
+        opt Speech available
+            P-->>M: Send authorized cue
+            M-->>B: Render and relay audio
+        end
+    end
+    T->>W: Finish or start a new workout
+```
+
+## Local development
+
+The two Python entry points bind to loopback. In separate terminals, run
+`python3 -m mirrorcoach.pi_squat_service --split-voice` and
+`python3 -m mirrorcoach.pi_squat_browser`. Set distinct temporary control,
+relay and voice credentials when the service prompts. Use the same control
+credential at the browser server prompt. Visit
+[the local control page](http://127.0.0.1:8780/). The service without a model
+accepts synthetic observations for development. A separately provisioned
+MediaPipe Pose Landmarker Full artifact with `--pose-model` enables JPEG
+analysis. This path requires the corresponding MediaPipe Tasks, Pillow and
+NumPy runtime. The artifact and credentials stay outside Git.
+
+| Interruption | Recovery |
+| --- | --- |
+| Missing or unclear voice | Use the sets and reps fields, **Save plan**, then **Begin workout**. |
+| Missing audio playback | Follow on-screen cues and use the manual controls. |
+| Frame loss or poor framing | Reframe or reconnect. The service preserves completed counts and waits for fresh evidence. |
+| Missed rest prompt | Use **Start next set** when framing is ready. |
+| Pi or browser connection lost | The page displays the last confirmed status. Reconnect to restore controls. Restarting the development service clears the in-memory session. |
+| iPhone backgrounded | Reopen the bridge and reconnect the glasses. The staged CameraAccess preview stops when backgrounded. |
+
+Run the checks from the repository root:
+
+```sh
+python3 -m pytest tests/test_pi_squat_development.py tests/test_pi_squat_guided.py
+PYTHONPATH=. python3 ios/DevelopmentTests/run_workout_browser_smoke.py
+PYTHONPATH=. python3 ios/DevelopmentTests/run_split_workout_smoke.py
+PYTHONPATH=. python3 scripts/build_pt_plus_preview.py --check
+```
+
+The Swift package adds a `PiSquatBridge` library. The focused wire smoke
+compiles `ios/Sources/PiSquatBridge/PiSquatBridge.swift` together with
+`ios/DevelopmentTests/SplitSquatRelaySmoke.swift`. Pass the compiled executable
+as `--wire` to `ios/DevelopmentTests/run_split_squat_relay_smoke.py`. It
+generates a JPEG and checks frame relay and exact playback acknowledgement.
+
+## Physical acceptance remaining
+
+Use a signed bridge, the intended authenticated workout origin, a private
+route to the Pi, and the paired glasses. With the phone unlocked, verify the
+Safari tap, bridge foreground, capture start, first fresh decode, and first
+and subsequent Pi frame sequences under one run ID. Keep the first Bluetooth
+Classic run short and retain only timing and status. If Safari handoff fails,
+start the bridge natively to isolate capture and relay. Record first-frame
+delay with clock uncertainty. Physical capture, full-body framing in a real
+mirror, and wearer audibility require their own tests.

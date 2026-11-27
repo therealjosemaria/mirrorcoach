@@ -19,6 +19,7 @@ mirrorcoach = "mirrorcoach.cli:main"
 include = ["mirrorcoach*"]
 
 [tool.setuptools.package-data]
+"mirrorcoach" = ["workout_web/*.css", "workout_web/*.js"]
 "mirrorcoach.vendor" = ["LICENSE"]
 
 [tool.pytest.ini_options]

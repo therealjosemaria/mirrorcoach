@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'"><title>Squats · PT Plus</title><link rel="stylesheet" href="/workout.css"><script src="/demo.js" defer></script><script src="/workout.js" defer></script></head>
+<body><main data-stage="initialized">
+<header><span class="brand">PT PLUS</span><span id="status" data-tone="waiting" role="status">Demo</span></header>
+<h1>Squats</h1>
+<p class="muted">Interactive demo. Reps and timing are simulated. No camera or microphone needed.</p><noscript>Enable JavaScript to try the demo.</noscript>
+<p role="alert" id="feedback" hidden></p>
+<p id="connect-note" hidden>Connect your glasses in the iPhone app, then return here.</p>
+<section aria-label="Workout progress" class="stats">
+  <div class="time"><span>Elapsed time</span><strong id="elapsed" role="timer">00:00</strong></div>
+  <div><span>Sets done</span><strong id="sets-done">0 <em>/ 4</em></strong></div>
+  <div><span>Reps this set</span><strong id="reps-done">0 <em>/ 6</em></strong></div>
+</section>
+<section aria-label="Workout controls" class="controls">
+  <form method="post" action="/squats" id="select-form">
+    <input type="hidden" name="ticket" value=""><button type="submit" class="primary">Select Squats</button></form>
+  <form method="post" action="/save-plan" id="plan-form" data-draft="false" hidden>
+    <input type="hidden" name="ticket" value=""><div class="numbers"><label for="sets">Sets<input id="sets" name="sets" type="number" inputmode="numeric" min="1" max="8" step="1" required value="4"></label>
+    <label for="reps">Reps per set<input id="reps" name="reps" type="number" inputmode="numeric" min="1" max="30" step="1" required value="6"></label></div>
+    <p id="saved-plan">Save a plan to unlock Begin workout.</p>
+    <p id="start-hint" hidden>Get your full body in the mirror to begin.</p>
+    <button type="submit">Save plan</button>
+    <button id="begin" class="primary" type="submit" formaction="/begin" disabled>Begin workout</button>
+  </form>
+  <div class="actions" hidden id="workout-actions">
+    <form method="post" action="/next-set" id="next-form" hidden><input type="hidden" name="ticket" value=""><button class="primary" type="submit">Start next set</button></form>
+    <form method="post" action="/finish" id="finish-form" hidden><input type="hidden" name="ticket" value=""><button class="stop" type="submit">Cancel setup</button></form>
+    <form method="post" action="/new-workout" id="new-form" hidden><input type="hidden" name="ticket" value=""><button class="primary" type="submit">New workout</button></form>
+  </div>
+</section>
+<p class="cue" role="status" id="guidance" hidden></p>
+<details><summary>Demo status</summary><ul id="checks"><li><span class="check-dot" data-state="unknown"></span><div><strong>Simulated input</strong><small>This demo generates counts on a timer.</small></div></li></ul></details>
+<p id="voice-note" class="muted" hidden>Voice unavailable. Use the controls on this page.</p>
+
+</main></body></html>

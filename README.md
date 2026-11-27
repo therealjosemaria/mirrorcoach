@@ -1,10 +1,19 @@
-> **Continue the training project:** [Portable training handoff](docs/TRAINING_HANDOFF.md).
-> Current Pi/Mac/university architecture, all attempt records, checkpoints and recovery.
+# PT Plus
 
-# Mirror PT
+PT Plus is a squat-coaching prototype. The [static workout preview](preview/pt-plus/)
+lets you choose a plan, start a simulated workout, see reps and elapsed time,
+rest, finish, and reset. It runs entirely in your browser.
 
-Mirror PT is the product name; existing `mirrorcoach` package and CLI identifiers
-are retained for compatibility.
+The development pipeline uses an iPhone bridge for glasses video, a Raspberry
+Pi for workout state and decisions, and a Mac for optional voice. See the
+[preview and development runbook](docs/PT_PLUS_RUNBOOK.md) for setup, fallback
+controls, architecture diagrams, and the physical acceptance checklist. The
+`mirrorcoach` package and CLI identifiers are retained for compatibility.
+
+The [portable training handoff](docs/TRAINING_HANDOFF.md) records earlier
+Mirror PT research and checkpoints.
+
+## Earlier research
 
 **Latest measured replay:** current/referencegeometry,bands andper-repcounts now
 overlaythecompleteHealthfxfront/side demonstration,with1realstance-wideningcue
