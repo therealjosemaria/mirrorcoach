@@ -1,3 +1,13 @@
+## PT Plus live app
+
+Use GitHub's `codex/pt-plus-live` as the starting branch for live app work.
+Start from the current remote revision, use a clean checkout for the change,
+run the focused checks in `docs/PT_PLUS_RUNBOOK.md`, and commit and push the
+verified changes to that branch. Send the verified GitHub commit link.
+Keep temporary rehearsals, media, model weights, credentials, and local
+device settings out of commits. A source push and starting a private
+workout are separate operations.
+
 Latest local reuse assessment10November2026: read
 research/reuse-assessment-2026-11-10/RESULTS.md before selecting another model.
 BioCoach original fusion archive retrieved/weights-only inspected (9finite tensors),

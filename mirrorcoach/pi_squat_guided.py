@@ -18,6 +18,7 @@ CHECKS = {
     "microphone": "Microphone availability",
 }
 FRAME_CHECKS = ("body", "center", "landmarks", "blur", "light")
+FRAMING_CHECKS = {"body", "center", "landmarks"}
 YES = {"yes", "yes please", "yes i'm ready", "yes i am ready", "i agree", "start workout", "begin squatting",
        "that sounds good. let's do it"}
 NO = {"no", "no thanks", "no thank you", "do not start", "stop", "cancel"}
@@ -34,6 +35,20 @@ SMALL_NUMBERS = dict(zip(
 
 def check(state, reason):
     return {"state": state, "reason": reason}
+
+
+def framing_cue_current(event, state):
+    requirement = event.get("framing")
+    if requirement is None:
+        return True
+    if not state:
+        return False
+    condition, revision = requirement["condition"], requirement["revision"]
+    if condition == "recovery":
+        return state["ready"] and state["revision"] == revision
+    if condition == "video":
+        return state["has_video"] and not state["fresh"] and state["sequence"] == revision
+    return state["fresh"] and state["red_checks"].get(condition) == revision
 
 
 def normalize(text):
@@ -67,6 +82,12 @@ class ReadinessChecks:
         self.streaks = {}
         self.problem = None
         self.warned_at = -math.inf
+        self.once_per_set = False
+        self.spoken_framing = set()
+        self.framing_revision = 0
+        self.check_revisions = dict.fromkeys(FRAME_CHECKS, 0)
+        self.cropped_frames = 0
+        self.crop_revision = self.warned_crop_revision = None
 
     def reset_camera(self):
         for name in ("video", *FRAME_CHECKS):
@@ -74,17 +95,31 @@ class ReadinessChecks:
             self.latest.pop(name, None)
             self.streaks.pop(name, None)
         self.problem = None
+        self.spoken_framing.clear()
+        self.framing_revision += 1
+        self.check_revisions = dict.fromkeys(FRAME_CHECKS, self.framing_revision)
+        self.cropped_frames = 0
 
     def update_phone(self, facts):
         for name in ("audio", "microphone"):
             if name in facts:
                 self.rows[name] = facts[name]
 
-    def update_frame(self, measurements):
+    def update_frame(self, measurements, *, confirmed_crop=False):
+        if confirmed_crop:
+            if self.cropped_frames == 0:
+                self.framing_revision += 1
+                self.crop_revision = self.framing_revision
+            self.cropped_frames += 1
+        else:
+            self.cropped_frames = 0
         problems = []
         for name in FRAME_CHECKS:
             measured = measurements.get(name, check("unknown", f"{CHECKS[name]} is unavailable."))
             state = measured["state"]
+            if state != self.latest.get(name, {}).get("state"):
+                self.framing_revision += 1
+                self.check_revisions[name] = self.framing_revision
             self.latest[name] = measured
             previous, length = self.streaks.get(name, (None, 0))
             length = length + 1 if previous == state else 1
@@ -95,6 +130,16 @@ class ReadinessChecks:
             if state == "red":
                 problems.append(name)
         self.problem = next((name for name in ("light", "body", "center", "landmarks", "blur") if name in problems), None)
+
+    def framing_state(self, now, session, ready):
+        red_checks = {name: self.check_revisions[name] for name, row in self.latest.items()
+                      if row["state"] == "red"}
+        if self.cropped_frames:
+            red_checks["crop"] = self.crop_revision
+        return {"has_video": session.arrival is not None,
+                "fresh": session.arrival is not None and now - session.arrival <= FRAME_GAP,
+                "ready": ready, "revision": self.framing_revision, "sequence": session.sequence,
+                "red_checks": red_checks}
 
     def snapshot(self, now, arrival):
         rows = self.rows.copy()
@@ -107,8 +152,12 @@ class ReadinessChecks:
                     rows[name] = check("unknown", f"{CHECKS[name]} awaits a fresh frame.")
         return {name: {"label": CHECKS[name], **row} for name, row in rows.items()}
 
-    def motion_allowed(self):
-        return all(self.latest.get(name, {}).get("state") == "green" for name in FRAME_CHECKS)
+    def motion_allowed(self, *, replay_clear_landmarks_near_edge=False, center_is_advice=False):
+        return all(self.latest.get(name, {}).get("state") == "green"
+                   or ((name == "body" and replay_clear_landmarks_near_edge
+                        or name == "center" and center_is_advice)
+                       and self.latest.get(name, {}).get("state") == "red")
+                   for name in FRAME_CHECKS)
 
     def vision_qualified(self, now, session):
         rows = self.snapshot(now, session.arrival)
@@ -125,8 +174,21 @@ class ReadinessChecks:
         row = self.rows[self.problem]
         if row["state"] != "red" or self.streaks[self.problem][1] < 2:
             return None
+        if self.once_per_set and self.problem in FRAMING_CHECKS:
+            if self.problem in self.spoken_framing:
+                return None
+            self.spoken_framing.add(self.problem)
         self.warned_at = now
-        return event("quality", row["reason"])
+        return {**event("quality", row["reason"]),
+                "framing": {"condition": self.problem, "revision": self.check_revisions[self.problem]}}
+
+    def crop_cue(self, now, event):
+        if self.cropped_frames < 3 or self.warned_crop_revision == self.crop_revision or now - self.warned_at < 8:
+            return None
+        self.warned_crop_revision = self.crop_revision
+        self.warned_at = now
+        return {**event("quality", "You're out of frame. Please step back into view."),
+                "framing": {"condition": "crop", "revision": self.crop_revision}}
 
 
 class GuidedSquat:
@@ -282,17 +344,24 @@ class GuidedSquat:
             self.rest_at, self.nudged = now, False
             self.message = "Take about 30 seconds, or start when ready."
             return [*events, session.event("rest", self.message)]
-        warning = self.checks.quality_cue(now, session.event)
+        warning = self.frame_warning(now, session)
         return [*events, warning] if warning else events
+
+    def frame_warning(self, now, session):
+        return self.checks.quality_cue(now, session.event)
 
     def tick(self, now, session):
         if self.stage == "rest" and not self.nudged and self.rest_at is not None and now - self.rest_at >= 30:
             self.nudged = True
             return [session.event("rest", "Ready for the next set?")]
+        return self.lost_feed_warning(now, session)
+
+    def lost_feed_warning(self, now, session):
         if (self.stage == "active" and session.arrival is not None and now - session.arrival > FRAME_GAP
                 and now - self.checks.warned_at >= 8):
             self.checks.warned_at = now
-            return [session.event("quality", "I lost the view. Face the mirror so I can see you.")]
+            return [{**session.event("quality", "I lost the view. Face the mirror so I can see you."),
+                     "framing": {"condition": "video", "revision": session.sequence}}]
         return []
 
     def status(self, now, session):

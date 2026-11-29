@@ -1,14 +1,17 @@
 """Opt-in Pi development adapter. Media never leaves this process or touches disk."""
 
+from dataclasses import replace
 from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
 
 from .pi_squat_guided import check
 from .pi_squat_session import Observation
+from .direct_view_geometry import DirectViewProfile, ReplayViewProfile, frontal_evidence, hip_turn
 
 MODEL_SHA = "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1"
 MODEL_NAME = "MediaPipe Pose Landmarker Full Tasks 1.2.3"
+ANGLE_SETUP = "Stand upright and stay in one view while I check the squat angle."
 MAX_SIDE = 640
 REQUIRED = (0, 11, 12, 23, 24, 25, 26, 27, 28, 31, 32)
 PARTS = {
@@ -16,7 +19,11 @@ PARTS = {
     15: "left hand", 16: "right hand", 23: "left hip", 24: "right hip", 25: "left knee",
     26: "right knee", 27: "left ankle", 28: "right ankle", 31: "left foot", 32: "right foot",
 }
-TORSO = (11, 12, 23, 24)
+SHOULDERS = (11, 12)
+HIPS = (23, 24)
+TORSO = SHOULDERS + HIPS
+PHONE_SQUAT_POINTS = (0, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32)
+ALL_COUNT_POINTS = (*REQUIRED, 29, 30)
 
 
 def pixel_checks(rgb, np):
@@ -41,7 +48,12 @@ def inside_frame(point):
     return confidence is not None and confidence >= .6 and .01 <= x <= .99 and .01 <= y <= .99
 
 
-def pose_checks(points, mirror_bounds=None):
+def inside_direct_view(point):
+    x, y, _, _ = point
+    return inside_frame(point) and .03 <= x <= .97 and .025 <= y <= .97
+
+
+def pose_checks(points, mirror_bounds=None, *, direct_view=False, shoulders_optional=False):
     if not points:
         return {"body": check("red", "Step into the mirror so I can see your whole body."),
                 "center": check("unknown", "Need visible shoulders and hips to check center."),
@@ -50,8 +62,15 @@ def pose_checks(points, mirror_bounds=None):
     def visible(index):
         return inside_frame(points[index])
 
-    if not all(visible(i) for i in REQUIRED):
+    required = PHONE_SQUAT_POINTS if direct_view and shoulders_optional else REQUIRED
+    if not all(visible(i) for i in required):
         body = check("red", "Step back until I can see your head and both feet.")
+    elif direct_view:
+        direct_points = PHONE_SQUAT_POINTS if shoulders_optional else ALL_COUNT_POINTS
+        reason = ("Head and both leg chains have in-frame squat landmarks." if shoulders_optional
+                  else "Head and both feet have in-frame landmark evidence.")
+        body = (check("green", reason) if all(inside_direct_view(points[i]) for i in direct_points)
+                else check("red", "Keep your whole body in view, with space above your head and below your shoes."))
     elif mirror_bounds is None:
         body = check("unknown", "Body landmarks are detected. Head and feet inside the mirror are unverified.")
     else:
@@ -61,20 +80,38 @@ def pose_checks(points, mirror_bounds=None):
                     top + margin_y <= points[i][1] <= bottom - margin_y for i in REQUIRED)
         body = (check("unknown", "Landmarks clear the measured mirror edges. Shoe visibility is unverified.") if clear else
                 check("red", "Step back so your head and feet clear the mirror edges."))
-    if all(visible(i) for i in TORSO):
-        x = sum(points[i][0] for i in TORSO) / len(TORSO)
+    center_points = HIPS if direct_view and shoulders_optional else TORSO
+    if all(visible(i) for i in center_points):
+        x = sum(points[i][0] for i in center_points) / len(center_points)
         center = (check("green", "Your torso is near the center.") if .28 <= x <= .72 else
                   check("red", "Move toward the center of the mirror."))
     else:
         center = check("unknown", "Need visible shoulders and hips to check center.")
-    missing = [name for i, name in PARTS.items() if not visible(i)]
+    inspected = required if direct_view else PARTS
+    missing = [PARTS[i] for i in inspected if not visible(i)]
     landmarks = (check("red", "Bring these into view: " + ", ".join(missing[:4]) + ".") if missing else
-                 check("green", "Head, arms, torso, and leg landmarks are visible."))
+                 check("green", "Shoulder view is partial. Both leg chains are visible for counting."
+                       if direct_view and shoulders_optional
+                       else "Head, shoulders, torso, and both leg chains have sufficient landmark confidence."
+                       if direct_view else "Head, arms, torso, and leg landmarks are visible."))
     return {"body": body, "center": center, "landmarks": landmarks}
 
 
+def all_count_landmarks_inside(points):
+    return bool(points) and all(inside_frame(points[i]) for i in ALL_COUNT_POINTS)
+
+
+def confirmed_crop(points, bounds):
+    if not points or bounds is None or sum(inside_frame(points[i]) for i in TORSO) < 2:
+        return False
+    left, top, right, bottom = bounds
+    return any(confidence is not None and confidence >= .65 and
+               (x < left or x > right or y < top or y > bottom)
+               for x, y, _, confidence in (points[i] for i in ALL_COUNT_POINTS))
+
+
 class PiSquatPose:
-    def __init__(self, model_path, *, mirror_bounds=None):
+    def __init__(self, model_path, *, mirror_bounds=None, direct_view=False, frontal_profile=False, replay_near_edge=False):
         import mediapipe as mp
         import numpy as np
         from PIL import Image
@@ -88,6 +125,9 @@ class PiSquatPose:
             if not (0 <= left < right <= 1 and 0 <= top < bottom <= 1):
                 raise ValueError("Measured mirror bounds must be normalized and ordered")
         self.mirror_bounds = mirror_bounds
+        self.direct_view = direct_view
+        self.replay_near_edge = replay_near_edge
+        self.frontal_profile = frontal_profile
         self.mp, self.np, self.image, self.features = mp, np, Image, features
         vision = mp.tasks.vision
         self.detector = vision.PoseLandmarker.create_from_options(vision.PoseLandmarkerOptions(
@@ -99,11 +139,16 @@ class PiSquatPose:
 
     def reset(self):
         self.side = None
+        self.front_metrics = None
+        self.angle_profile = ReplayViewProfile() if self.replay_near_edge else DirectViewProfile()
+        self.replay_full_frames = 0
+        self.replay_full_body_seen = False
+        self.replay_upper_loss = 0
 
     def close(self):
         self.detector.close()
 
-    def __call__(self, encoded):
+    def __call__(self, encoded, *, allow_upper_occlusion=False):
         with self.image.open(BytesIO(encoded)) as image:
             width, height = image.size
             if image.format != "JPEG" or not 0 < min(width, height) <= max(width, height) <= MAX_SIDE:
@@ -111,17 +156,131 @@ class PiSquatPose:
             rgb = self.np.asarray(image.convert("RGB"))
         quality = pixel_checks(rgb, self.np)
         result = self.detector.detect(self.mp.Image(image_format=self.mp.ImageFormat.SRGB, data=rgb))
-        if len(result.pose_landmarks) != 1:
-            return Observation(None, False, quality={**quality, **pose_checks(None)})
-        points = [(p.x, p.y, p.z, p.visibility) for p in result.pose_landmarks[0]]
-        quality.update(pose_checks(points, self.mirror_bounds))
-        # Preserve legacy angle availability. Guided readiness separately requires measured coverage.
-        framed = all(inside_frame(points[i]) for i in REQUIRED)
-        if not framed:
-            return Observation(None, False, quality=quality)
+        points = [(p.x, p.y, p.z, p.visibility) for p in result.pose_landmarks[0]] if len(result.pose_landmarks) == 1 else None
+        world = [(p.x, p.y, p.z) for p in result.pose_world_landmarks[0]] if len(result.pose_world_landmarks) == 1 else None
+        observed = self.observe_landmarks(points, world, width, height, quality, allow_upper_occlusion=allow_upper_occlusion)
+        bounds = (0., 0., 1., 1.) if self.direct_view else self.mirror_bounds
+        if quality["blur"]["state"] == quality["light"]["state"] == "green" and confirmed_crop(points, bounds):
+            return replace(observed, confirmed_crop=True, replay_pose_continuity=False)
+        return observed
+
+    def observe_landmarks(self, points, world, width, height, quality, *, allow_upper_occlusion=False):
+        self.front_metrics = None
+        if not points:
+            if self.replay_near_edge:
+                self.reset()
+            camera_check = pose_checks(None)
+            if self.direct_view:
+                camera_check["body"]["reason"] = "Step into the camera view so your head and shoes are visible."
+            return Observation(None, False, quality={**quality, **camera_check})
+        shoulders_optional = (
+            allow_upper_occlusion and self.direct_view and self.angle_profile.mode is not None
+            and not all(inside_frame(points[i]) for i in SHOULDERS)
+            and all(inside_direct_view(points[i]) for i in PHONE_SQUAT_POINTS)
+        )
+        if self.direct_view and world:
+            self.front_metrics = frontal_evidence(points, world, shoulders_optional=shoulders_optional)
+        quality.update(pose_checks(points, self.mirror_bounds, direct_view=self.direct_view,
+                                   shoulders_optional=shoulders_optional))
+        if self.direct_view:
+            for name, old, new in (
+                ("center", "center of the mirror", "center of the camera view"),
+                ("blur", "Hold the glasses steady", "Keep the phone on its stand"),
+            ):
+                quality[name]["reason"] = quality[name]["reason"].replace(old, new)
+        prior_view = self.angle_profile.mode
         geometry = self.features(points, width, height)
+        if self.replay_near_edge:
+            side_observation = self.observe_replay_view(points, world, geometry, quality, prior_view)
+            if side_observation is not None:
+                return side_observation
+        framed = shoulders_optional or all(inside_frame(points[i]) for i in REQUIRED)
+        if not framed:
+            if self.replay_near_edge:
+                self.angle_profile.angle(None, None, points)
+            support = self.replay_continuity_support(points, width, height, quality)
+            return Observation(None, False, quality=quality, replay_pose_continuity=support)
         if self.side is None:
             sides = [side for side in ("left", "right") if geometry[f"{side}_knee_degrees"] is not None]
             if sides:
                 self.side = max(sides, key=lambda side: geometry[f"{side}_visibility"])
-        return Observation(geometry.get(f"{self.side}_knee_degrees"), True, quality=quality)
+        angle = geometry.get(f"{self.side}_knee_degrees")
+        if self.direct_view and self.frontal_profile:
+            if self.replay_near_edge:
+                angle = self.angle_profile.angle(angle, self.front_metrics, points)
+            else:
+                angle = self.angle_profile.angle(angle, self.front_metrics)
+            if angle is None and quality["landmarks"]["state"] == "green":
+                quality["landmarks"] = check("unknown", ANGLE_SETUP)
+        frontal = self.angle_profile.mode == "frontal"
+        # All REQUIRED landmarks already passed the in-image gate above. An
+        # isolated heel or border-buffer alert must not feed the counter, but
+        # it need not invalidate a continuously visible hip–knee–ankle chain.
+        edge_only = (frontal and angle is not None and quality["body"]["state"] == "red"
+                     and all(quality[name]["state"] == "green" for name in ("center", "landmarks", "blur", "light")))
+        whole_pose = self.direct_view and all_count_landmarks_inside(points)
+        full_body = angle is not None and whole_pose
+        near_edge = self.replay_near_edge and full_body and quality["body"]["state"] == "red"
+        return Observation(angle, True, quality=quality, confirm_upright=frontal, edge_only=edge_only,
+                           replay_clear_landmarks_near_edge=near_edge, full_body_landmarks_inside=full_body,
+                           upper_body_occluded=shoulders_optional and angle is not None,
+                           replay_pose_continuity=angle is None and self.replay_continuity_support(points, width, height, quality),
+                           replay_two_feet_seen=self.replay_near_edge and whole_pose,
+                           replay_view_changed=self.replay_near_edge and prior_view is not None and prior_view != self.angle_profile.mode)
+
+    def observe_replay_view(self, points, world, geometry, quality, prior_view):
+        upper_visible = all(inside_direct_view(points[i]) for i in (0, *TORSO))
+        if not upper_visible:
+            self.replay_full_frames = 0
+            self.replay_upper_loss += 1
+            self.angle_profile.side_standing.clear()
+            if self.replay_upper_loss >= 4:
+                self.reset()
+            if prior_view == "side":
+                return Observation(None, False, quality=quality)
+            return None
+        self.replay_upper_loss = 0
+        self.replay_full_frames = self.replay_full_frames + 1 if all_count_landmarks_inside(points) else 0
+        self.replay_full_body_seen |= self.replay_full_frames >= 3
+        if not self.replay_full_body_seen:
+            return None
+        candidates = {}
+        for side, name in enumerate(("left", "right")):
+            angle = geometry[f"{name}_knee_degrees"]
+            if (angle is not None and all(inside_direct_view(points[i + side]) for i in (23, 25, 27, 29))
+                    and inside_frame(points[31 + side])):
+                indices = (23, 25, 27, 29, 31)
+                candidates[side] = angle, min(points[i + side][3] for i in indices)
+        visible = {side: value[0] for side, value in sorted(candidates.items(), key=lambda item: -item[1][1])}
+        turn = hip_turn(world) if world else None
+        self.angle_profile.follow_turn(turn, visible, points, self.front_metrics)
+        if self.angle_profile.mode != "side":
+            return None
+        angle = self.angle_profile.side_angle(turn, visible, points)
+        if angle is None:
+            return Observation(None, False, quality=quality)
+        quality["body"] = check("green", "Head and the tracked profile leg and shoe are in view.")
+        quality["landmarks"] = check("green", "Tracking one visible hip, knee, ankle and shoe in profile.")
+        return Observation(angle, True, quality=quality, confirm_upright=True,
+                           replay_view_changed=prior_view != self.angle_profile.mode)
+
+    def replay_continuity_support(self, points, width, height, quality):
+        if not self.replay_near_edge or self.angle_profile.mode != "frontal":
+            return False
+        if (not all(quality[key]["state"] == "green" for key in ("center", "blur", "light"))
+                or not all(inside_direct_view(points[i]) for i in (0, *TORSO))):
+            return False
+        # An interrupted angle estimate with two visible planted feet can
+        # preserve the observed rep through ascent. This is not a stand signal.
+        if all_count_landmarks_inside(points):
+            return all(self.angle_profile.foot_still_planted(points, side) for side in (0, 1))
+        # Ignore coordinates inferred for the occluded limb. A confidently
+        # cropped landmark still terminates continuity.
+        if confirmed_crop(points, (0., 0., 1., 1.)):
+            return False
+        geometry = self.features(points, width, height)
+        return any(
+            all(inside_direct_view(points[i + index]) for i in (25, 27, 31))
+            and self.angle_profile.supports_bottom(points, index, geometry[f"{side}_knee_degrees"])
+            for index, side in enumerate(("left", "right"))
+        )

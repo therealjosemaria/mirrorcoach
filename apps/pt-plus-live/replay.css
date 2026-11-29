@@ -1,0 +1,8 @@
+nav { display: flex; gap: 1rem; align-items: center; margin: .75rem 0 1.2rem; }
+nav a { color: inherit; }
+.source-link textarea { display: block; width: 100%; min-height: 5.5rem; margin-top: .5rem; padding: .75rem; border: 1px solid #505b4f; border-radius: 10px; background: #1c231e; color: #f1f4ed; font: inherit; font-size: 1rem; line-height: 1.4; overflow-wrap: anywhere; resize: vertical; }
+.link-actions { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+#replay-view { width: 100%; background: #161a19; margin-top: .75rem; border-radius: .5rem; }
+.replay-measures { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: 1rem 0; }
+.replay-measures dt { font-size: .85rem; }
+.replay-measures dd { margin: .2rem 0 0; font-variant-numeric: tabular-nums; font-size: 1.35rem; }

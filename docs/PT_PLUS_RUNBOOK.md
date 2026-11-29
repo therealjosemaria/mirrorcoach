@@ -1,5 +1,50 @@
 # PT Plus runbook
 
+## Run the live browser app
+
+Use the private repository's `codex/pt-plus-live` branch for the live app.
+The browser sends camera frames to the Pi and accepts setup replies through
+short microphone windows. The Pi owns the workout state, and the Mac handles
+Whisper transcription, MiniCPM intent for open replies, and coach speech.
+Camera reconnects preserve completed reps and sets and reacquire a stable
+upright pose before reopening the counter.
+
+Run the app on the Mac from a clean, committed checkout. Supply your existing
+local configuration for the SSH alias, the Pi's pinned MediaPipe runtime and
+pose bundle, and the Mac's Whisper tiny.en checkpoint, local llama-server,
+and intent GGUF. The Mac requires the Whisper Python environment, FFmpeg,
+and the built-in Alex voice. The Pi requires its existing private Tailscale
+Serve setup. Set these shell variables locally and leave them out of Git.
+
+```sh
+python3 apps/pt-plus-live/launch_joined.py \
+  --pi "$PT_PI_ALIAS" --pi-python "$PT_PI_PYTHON" \
+  --pose-model "$PT_PI_POSE_MODEL" --port "$PT_HTTPS_PORT" \
+  --whisper-model "$PT_MAC_WHISPER" --llama-server "$PT_MAC_LLAMA_SERVER" \
+  --intent-model "$PT_MAC_INTENT_MODEL"
+```
+
+The launcher prints the Git revision and the private HTTPS URL. It stages that
+revision on the Pi, reserves a separate route on the selected unused port,
+and uses an ephemeral token over SSH for the Mac voice worker. Keep the
+launcher running during the session. `--duration` bounds the session and
+defaults to two hours. `--media-dir` can point to locally held hash-pinned
+catalogue clips on the Pi. Upload replay in the browser also works with a
+local file. Recording data, keys and weights stay outside the archive.
+
+Open the private URL with Tailscale connected. Enable the camera and
+microphone, select Squats, and give the plan when **Listening — speak now**
+appears. A clear plan starts when framing is ready. **Try voice again**
+opens a fresh turn after a miss. **Continue without voice** starts with the
+typed plan when framing is ready. **Stop camera** preserves workout progress.
+
+Check source changes from the repository root:
+
+```sh
+python3 -B -m unittest discover -s apps/pt-plus-live -p 'test*.py'
+PYTHONPATH=. python3 scripts/build_pt_plus_preview.py --check
+```
+
 ## Open the preview
 
 Deploy only `preview/pt-plus/` as a static site with the existing project’s

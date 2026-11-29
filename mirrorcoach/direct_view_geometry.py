@@ -1,0 +1,184 @@
+"""Compute an independent frontal signal from MediaPipe world landmarks."""
+from math import acos, degrees, dist, hypot, isfinite
+from statistics import median
+
+CHAINS = ((23, 25, 27), (24, 26, 28))
+
+
+def hip_turn(world):
+    """Side-on evidence independent of knees and ankles."""
+    x, z = (world[23][j] - world[24][j] for j in (0, 2))
+    length = hypot(x, z)
+    return abs(z) / length if length >= .035 and isfinite(length) else None
+
+
+def frontal_evidence(points, world, *, shoulders_optional=False):
+    required = {23, 24, 25, 26, 27, 28}
+    if not shoulders_optional:
+        required.update((11, 12))
+    if len(world) != 33 or len(points) != 33:
+        return None
+    for i in required:
+        if points[i][3] < .6 or not all(isfinite(v) for v in world[i]):
+            return None
+    angles = []
+    for hip, knee, ankle in CHAINS:
+        a, b = [tuple(world[j][i] - world[knee][i] for i in range(3)) for j in (hip, ankle)]
+        denominator = dist(a, (0., 0., 0.)) * dist(b, (0., 0., 0.))
+        if denominator < 1e-6:
+            return None
+        cosine = sum(x * y for x, y in zip(a, b)) / denominator
+        angles.append(degrees(acos(max(-1., min(1., cosine)))))
+    orientation = []
+    torso_axes = [(23, 24)]
+    if not shoulders_optional:
+        torso_axes.append((11, 12))
+    for left, right in torso_axes:
+        x, z = (world[left][j] - world[right][j] for j in (0, 2))
+        length = hypot(x, z)
+        if length < .035:
+            return None
+        orientation.append(abs(z) / length)
+    return {"angles": angles, "turn": max(orientation), "agreement": abs(angles[0] - angles[1])}
+
+
+class DirectViewProfile:
+    """Lock the measurement view during setup, and reset on a new capture."""
+
+    def __init__(self):
+        self.mode = None
+        self.anchor = None
+        self.upright = []
+
+    def angle(self, projected, signals):
+        if self.mode == "projected":
+            return projected
+        if not signals:
+            if self.mode is None:
+                self.upright.clear()
+            return None
+        angle = sum(signals["angles"]) / 2
+        if self.mode == "frontal":
+            if signals["turn"] <= .38 and signals["agreement"] <= 24:
+                return min(180., max(0., 180 + angle - self.anchor))
+            return None
+        if signals["turn"] >= .50:
+            self.mode = "projected"
+            return projected
+        if (projected is None or projected < 175 or signals["turn"] > .25 or
+                signals["agreement"] > 12 or not 150 <= angle <= 180):
+            self.upright.clear()
+            return None
+        self.upright.append(angle)
+        self.upright = self.upright[-6:]
+        if len(self.upright) < 6 or max(self.upright) - min(self.upright) > 4:
+            return None
+        self.anchor, self.mode = median(self.upright), "frontal"
+        return min(180., 180 + angle - self.anchor)
+
+
+class ReplayViewProfile:
+    """Calibrate a stable frontal or oblique replay from observed standing geometry."""
+
+    def __init__(self):
+        self.mode = None
+        self.standing = []
+        self.side_frames = 0
+        self.side_standing = []
+
+    def follow_turn(self, turn, candidates, points, signals):
+        if self.mode in {"projected", "side"}:
+            if turn is not None and turn <= .40 and signals is not None and candidates:
+                self.calibrate_front(max(candidates.values()), signals, points)
+            else:
+                self.standing.clear()
+            return
+
+        if self.mode != "frontal" or turn is None or turn < .70:
+            self.side_standing.clear()
+            return
+        side = next((side for side in candidates if candidates[side] >= 160), None)
+        if side is None:
+            self.side_standing.clear()
+            return
+        if self.side_standing and self.side_standing[-1][0] != side:
+            self.side_standing.clear()
+        span = self.leg_span(points, side)
+        foot = points[27 + side][:2]
+        self.side_standing = (self.side_standing + [(side, candidates[side], span, foot)])[-4:]
+        _, angles, spans, feet = zip(*self.side_standing)
+        if (len(spans) == 4 and min(spans) >= .13 and max(spans) - min(spans) <= .025
+                and max(angles) - min(angles) <= 9 and max(dist(f, feet[0]) for f in feet) <= .025):
+            self.mode = "side"
+            self.side = side
+            self.side_span = median(spans)
+            self.side_anchor = median(angles)
+            self.side_standing.clear()
+
+    def side_angle(self, turn, candidates, points):
+        if turn is None or turn < .55 or self.side not in candidates:
+            return None
+        span = self.leg_span(points, self.side) / self.side_span
+        return self.count_signal(candidates[self.side] - self.side_anchor, span)
+
+    @staticmethod
+    def count_signal(change_from_standing, span):
+        angle = 180 + 1.5 * change_from_standing
+        # Calibrated count signal. Bottom needs both knee bend and lower hips.
+        if span > .79:
+            angle = max(95., angle)
+        return min(180. if span >= .91 else 174., max(0., angle))
+
+    def angle(self, projected, signals, points):
+        if self.mode == "projected":
+            return projected
+        if signals is None:
+            self.standing.clear()
+            self.side_frames = 0
+            return None
+        turn, agreement = signals["turn"], signals["agreement"]
+        angle = sum(signals["angles"]) / 2
+        hip_to_ankle = self.leg_span(points, 0), self.leg_span(points, 1)
+        span = sum(hip_to_ankle) / 2
+        if self.mode is None:
+            self.side_frames = self.side_frames + 1 if turn >= .55 and projected is not None else 0
+            if self.side_frames >= 4:
+                self.mode = "projected"
+                return projected
+            if not self.calibrate_front(projected, signals, points):
+                return None
+
+        if turn >= .60 or agreement > 30:
+            return None
+        return self.count_signal(angle - self.anchor, span / self.span)
+
+    def calibrate_front(self, projected, signals, points):
+        angle = sum(signals["angles"]) / 2
+        span = (self.leg_span(points, 0) + self.leg_span(points, 1)) / 2
+        if (signals["turn"] >= .55 or signals["agreement"] > 12 or angle < 150 or span < .13
+                or projected is None or projected < 165):
+            self.standing.clear()
+            return False
+        feet = [points[index][:2] for index in (27, 28)]
+        self.standing = (self.standing + [(angle, span, *feet)])[-6:]
+        angles, spans, left, right = zip(*self.standing)
+        if len(spans) < 6 or max(angles) - min(angles) > 6 or max(spans) - min(spans) > .025:
+            return False
+        self.anchor = median(angles)
+        self.span = median(spans)
+        self.anchors = [tuple(map(median, zip(*foot))) for foot in (left, right)]
+        self.mode = "frontal"
+        self.standing.clear()
+        return True
+
+    @staticmethod
+    def leg_span(points, side):
+        return points[27 + side][1] - points[23 + side][1]
+
+    def supports_bottom(self, points, side, angle):
+        return (self.mode == "frontal" and angle is not None and angle <= 115
+                and .0 < self.leg_span(points, side) <= .75 * self.span
+                and self.foot_still_planted(points, side))
+
+    def foot_still_planted(self, points, side):
+        return dist(points[27 + side][:2], self.anchors[side]) <= .08 * self.span

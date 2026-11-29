@@ -36,15 +36,22 @@ ROLE_ROUTES = {
     "/v1/control/new-workout": ("control",),
     "/v1/voice-connection": ("voice",),
     "/v1/voice-reply": ("voice",),
+    "/v1/voice-request": ("relay",),
+    "/v1/voice-retry-plan": ("relay",),
+    "/v1/voice-reserve": ("relay",),
 }
 
 
 class SquatDevelopment:
-    def __init__(self, pose=None, *, sets=4, reps=6, clock=None, split_voice=False):
+    def __init__(self, pose=None, *, sets=4, reps=6, clock=None, split_voice=False, phone_tracking=False,
+                 replay_tracking=False, auto_start_voice_plan=False):
         self.pose = pose
-        self.session = PiSquatSession()
+        self.phone_tracking = phone_tracking
+        self.replay_tracking = replay_tracking
+        self.session = PiSquatSession(phone_tracking=phone_tracking, replay_tracking=replay_tracking)
         self.split_voice = split_voice
-        self.guided = (SplitVoiceSquat if split_voice else GuidedSquat)(sets, reps)
+        self.guided = (SplitVoiceSquat(sets, reps, auto_start_voice_plan=auto_start_voice_plan)
+                       if split_voice else GuidedSquat(sets, reps))
         self.clock = clock if clock is not None else time.monotonic
 
     def status(self):
@@ -95,7 +102,7 @@ class SquatDevelopment:
                     raise ValueError("Use planned completion or End Workout")
                 events = [self.session.finish_set(now)]
             elif path == "/v1/end":
-                self.session = PiSquatSession()
+                self.session = PiSquatSession(phone_tracking=self.phone_tracking, replay_tracking=self.replay_tracking)
                 self.guided.reset()
             elif path == "/v1/squatting":
                 if self.session.started:
@@ -126,12 +133,21 @@ class SquatDevelopment:
                 events = self.guided.change_voice_epoch(epoch, now, self.session)
             elif self.split_voice and path == "/v1/voice-played":
                 events = self.guided.acknowledge_playback(body, now, self.session)
+            elif self.split_voice and path == "/v1/voice-request":
+                events = self.guided.open_workout_reply(body["voice_epoch"], now, self.session)
+            elif self.split_voice and path == "/v1/voice-retry-plan":
+                events = self.guided.retry_plan_from_browser(body["voice_epoch"], now, self.session)
+            elif self.split_voice and path == "/v1/voice-reserve":
+                events = self.guided.reserve_browser_reply(body["voice_epoch"], body["prompt_id"], now, self.session)
             elif self.split_voice and path == "/v1/voice-reply":
                 events = self.guided.voice_reply(body, now, self.session)
             elif self.split_voice and path == "/v1/control/save-plan":
                 events = self.guided.save_browser_plan(body["sets"], body["reps"], body["revision"], now, self.session)
             elif self.split_voice and path == "/v1/control/begin":
-                events = self.guided.begin_from_browser(body["sets"], body["reps"], body["revision"], now, self.session)
+                events = self.guided.begin_from_browser(
+                    body["sets"], body["reps"], body["revision"], now, self.session,
+                    when_framed=body.get("when_framed") is True,
+                )
             elif self.split_voice and path == "/v1/control/next-set":
                 events = self.guided.next_set_from_browser(body["revision"], now, self.session)
             elif self.split_voice and path == "/v1/control/finish":
@@ -158,11 +174,30 @@ class SquatDevelopment:
                     image = b64decode(body["jpeg"], validate=True)
                     if not 0 < len(image) <= MAX_JPEG:
                         raise ValueError("JPEG exceeded the transport budget")
-                    observed = self.pose(image)
+                    if (self.phone_tracking and self.guided.stage in {"active", "rest"}
+                            and not self.session.camera_reacquiring):
+                        observed = self.pose(image, allow_upper_occlusion=True)
+                    else:
+                        observed = self.pose(image)
                 if self.guided.enabled:
-                    self.guided.checks.update_frame(observed.quality or {})
-                    observed = Observation(observed.angle, observed.framed and self.guided.checks.motion_allowed(),
-                                           False, observed.cue)
+                    self.guided.checks.update_frame(observed.quality or {}, confirmed_crop=observed.confirmed_crop)
+                    # Only a replay pose can opt in, and only after strict readiness.
+                    # A framing warning remains visible; missing landmarks still fail closed.
+                    near_edge = (self.guided.stage == "active" and observed.replay_clear_landmarks_near_edge)
+                    center_is_advice = (self.phone_tracking and self.guided.stage in {"active", "rest"}
+                                        and (observed.full_body_landmarks_inside or observed.upper_body_occluded))
+                    allowed = self.guided.checks.motion_allowed(
+                        replay_clear_landmarks_near_edge=near_edge, center_is_advice=center_is_advice,
+                    )
+                    if center_is_advice and allowed and self.guided.checks.latest["center"]["state"] == "red":
+                        self.session.tracking["center_only_frames"] += 1
+                    if self.phone_tracking and allowed and observed.upper_body_occluded:
+                        self.session.tracking["upper_body_occluded_frames"] += 1
+                    observed = Observation(observed.angle, observed.framed and allowed, False, observed.cue,
+                                           confirm_upright=observed.confirm_upright, edge_only=observed.edge_only,
+                                           replay_pose_continuity=observed.replay_pose_continuity,
+                                           replay_two_feet_seen=observed.replay_two_feet_seen,
+                                           replay_view_changed=observed.replay_view_changed)
                 now = self.clock()
                 events = self.session.receive(generation, sequence, seconds, now, observed)
                 if self.guided.enabled:

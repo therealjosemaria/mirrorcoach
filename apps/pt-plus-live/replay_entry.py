@@ -1,0 +1,57 @@
+"""Serve the candidate under the existing authenticated private Pi route."""
+import argparse
+from hashlib import sha256
+import json
+from pathlib import Path
+import subprocess
+import sys
+from time import monotonic
+
+from mac_worker import MacClient
+from mirrorcoach.pi_squat_pose import PiSquatPose
+from mirrorcoach.pi_squat_service import SquatDevelopment
+from replay_workout import ReplaySite
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--model", required=True)
+    parser.add_argument("--port", required=True, type=int)
+    parser.add_argument("--duration", required=True, type=int)
+    parser.add_argument("--fixture-voice", action="store_true")
+    parser.add_argument("--media-dir", type=Path, help="Optional local directory for hash-pinned replay videos")
+    args = parser.parse_args()
+    voice = json.loads(sys.stdin.readline())
+    tailnet = json.loads(subprocess.check_output(["tailscale", "status", "--json"], timeout=3))
+    host = tailnet["Self"]["DNSName"].rstrip(".")
+    owner = tailnet["User"][str(tailnet["Self"]["UserID"])]["LoginName"]
+    if host not in tailnet.get("CertDomains", []) or not owner:
+        raise SystemExit("A private Pi certificate and owner identity are required")
+    assets = {}
+    for name, filename, expected in (
+        ("marine", "551837.mp4", "cd930f1e2397e7cae28bc338860623948851be111ad444d6379f69c92311f572"),
+        ("emily", "AjS8ibRzTiU-480p.mp4", "bde2da53eedb24228db76bb24c76cc64af4c307cdf5de7642bc7dda209765d40"),
+    ):
+        if args.media_dir is None:
+            break
+        path = args.media_dir / filename
+        if path.is_file() and path.stat().st_size <= 16 * 1024 * 1024:
+            movie = path.read_bytes()
+            if sha256(movie).hexdigest() == expected:
+                assets["/replay/assets/" + name + ".mp4"] = movie
+    pose = PiSquatPose(args.model, direct_view=True, frontal_profile=True)
+    try:
+        app = SquatDevelopment(pose, reps=6, sets=4, split_voice=True, phone_tracking=True,
+                               auto_start_voice_plan=True)
+        worker = MacClient(voice["port"], voice["token"])
+        with ReplaySite(app, args.model, f"{host}:{args.port}", owner, args.duration, worker, assets, fixture_voice=args.fixture_voice) as server:
+            print(json.dumps({"origin": server.origin, "loopback": server.server_port}), flush=True)
+            while monotonic() < server.expires:
+                server.tick_sources()
+                server.handle_request()
+    finally:
+        pose.close()
+
+
+if __name__ == "__main__":
+    main()

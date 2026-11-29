@@ -8,6 +8,11 @@ from numbers import Real
 from .vendor.rep_counter import HysteresisRepCounter
 
 FRAME_GAP = .25
+READY_FRAMES = 3
+UPRIGHT_ANGLE = 175.
+PHONE_MOTION_GAP = .45
+REPLAY_POSE_GAP_LIMIT = 1.25
+REPLAY_OBSERVED_HOLD_LIMIT = 1.75
 PAUSE_CANDIDATE = 2.5
 MAX_SETS = 64
 COUNTER_SETTINGS = dict(upper_threshold=175., lower_threshold=90., min_rep_duration=.6, max_rep_duration=30.)
@@ -24,10 +29,21 @@ class Observation:
     rest_confirmed: bool = False
     cue: str | None = None
     quality: dict | None = None
+    confirm_upright: bool = False
+    edge_only: bool = False
+    replay_clear_landmarks_near_edge: bool = False
+    full_body_landmarks_inside: bool = False
+    upper_body_occluded: bool = False
+    replay_pose_continuity: bool = False
+    replay_two_feet_seen: bool = False
+    replay_view_changed: bool = False
+    confirmed_crop: bool = False
 
 
 class PiSquatSession:
-    def __init__(self):
+    def __init__(self, *, phone_tracking=False, replay_tracking=False):
+        self.phone_tracking = phone_tracking
+        self.active_frame_gap = PHONE_MOTION_GAP if phone_tracking or replay_tracking else FRAME_GAP
         self.generation = None
         self.retired_generations = deque(maxlen=64)
         self.sequence = -1
@@ -42,6 +58,9 @@ class PiSquatSession:
         self.sets_completed = 0
         self.last_cue = None
         self.cue_id = 0
+        self.camera_upright_frames = None
+        self.tracking = dict(center_only_frames=0, bridged_gaps=0, lost_motion_gaps=0,
+                             rejected_active_frames=0, upper_body_occluded_frames=0)
         self._reset_motion()
 
     def _reset_motion(self):
@@ -49,6 +68,10 @@ class PiSquatSession:
         self.upright_since = None
         self.armed = False
         self.lowered = False
+        self.pending_upright = False
+        self.frontal_descent_at = None
+        self.trusted_motion = None
+        self.replay_pose_gap_started = None
 
     def preview(self, generation):
         if generation == self.generation:
@@ -59,22 +82,33 @@ class PiSquatSession:
             self.retired_generations.append(self.generation)
         self.generation = generation
         self.sequence = -1
+        self.suspend_camera()
+
+    def suspend_camera(self):
+        """Discard this camera's pose history and keep completed workout progress."""
         self.frame_time = self.arrival = None
         self.framed = False
         self.ready_frames = 0
         self.last_cue = None
+        self.camera_upright_frames = 0 if self.phone_tracking and self.started else None
         self._reset_motion()
 
     def ready(self, now):
-        return self.ready_frames >= 3 and self.framed and self.arrival is not None and now - self.arrival <= FRAME_GAP
+        return self.ready_frames >= READY_FRAMES and self.framed and self.arrival is not None and now - self.arrival <= FRAME_GAP
 
     def clear_workout(self):
         self.started = self.resting = False
         self.current = self.sets_completed = 0
         self.previous_sets.clear()
+        self.tracking = dict.fromkeys(self.tracking, 0)
         self.ready_frames = 0
         self.last_cue = None
+        self.camera_upright_frames = None
         self._reset_motion()
+
+    @property
+    def camera_reacquiring(self):
+        return self.camera_upright_frames is not None
 
     def begin(self, now):
         if self.started or not self.ready(now):
@@ -116,23 +150,64 @@ class PiSquatSession:
         framed = observation.framed and not isinstance(angle, bool) and isinstance(angle, Real) and (
             math.isfinite(angle) and 0 <= angle <= 180
         )
-        disconnected = self.frame_time is None or seconds - self.frame_time > FRAME_GAP or (
-            self.arrival is not None and now - self.arrival > FRAME_GAP
+        limit = self.active_frame_gap if self.started else FRAME_GAP
+        gap = max(seconds - self.frame_time, now - self.arrival) if (
+            self.frame_time is not None and self.arrival is not None
+        ) else math.inf
+        disconnected = gap > limit
+        fresh_motion = self.trusted_motion is not None and all(
+            0 <= current - prior <= limit for current, prior in zip((seconds, now), self.trusted_motion)
         )
+        if self.started:
+            if not framed:
+                self.tracking["rejected_active_frames"] += 1
+            elif fresh_motion and FRAME_GAP < gap <= limit:
+                self.tracking["bridged_gaps"] += 1
+            if disconnected and self.lowered:
+                self.tracking["lost_motion_gaps"] += 1
         self.sequence, self.frame_time, self.arrival = sequence, seconds, now
-        if disconnected or not framed:
+        if observation.replay_view_changed:
             self._reset_motion()
             self.ready_frames = 0
+            fresh_motion = False
+        if (not framed and observation.replay_pose_continuity and self.started and not self.resting
+                and (self.pending_upright or self.armed and observation.replay_two_feet_seen)
+                and fresh_motion and not disconnected):
+            if self.replay_pose_gap_started is None:
+                self.replay_pose_gap_started = self.trusted_motion
+            pose_limit = REPLAY_POSE_GAP_LIMIT if observation.replay_two_feet_seen else REPLAY_OBSERVED_HOLD_LIMIT
+            if all(current - previous <= pose_limit
+                   for current, previous in zip((seconds, now), self.replay_pose_gap_started)):
+                self.trusted_motion = (seconds, now)
+                self.ready_frames = 0
+                self.framed = False
+                return []
+        self.replay_pose_gap_started = None
+        retain = observation.confirm_upright and observation.edge_only and fresh_motion and not disconnected
+        if disconnected or not framed and not retain:
+            self._reset_motion()
+        if disconnected or not framed:
+            self.ready_frames = 0
             self.last_cue = None
+            if self.camera_reacquiring:
+                self.camera_upright_frames = 0
         self.framed = framed
         if not framed:
             return []
-        self.ready_frames = min(3, self.ready_frames + 1)
+        if observation.confirm_upright and not fresh_motion:
+            self._reset_motion()
+        self.trusted_motion = (seconds, now)
+        self.ready_frames = min(READY_FRAMES, self.ready_frames + 1)
         if not self.started:
             return []
-        if observation.rest_confirmed and angle >= 175 and self.current and not self.resting and self.ready(now):
+        if self.camera_reacquiring:
+            self.camera_upright_frames = self.camera_upright_frames + 1 if angle >= UPRIGHT_ANGLE else 0
+            if self.camera_upright_frames < READY_FRAMES:
+                return []
+            self.camera_upright_frames = None
+        if observation.rest_confirmed and angle >= UPRIGHT_ANGLE and self.current and not self.resting and self.ready(now):
             return [self.finish_set(now)]
-        if angle >= 175:
+        if angle >= UPRIGHT_ANGLE:
             self.armed = True
             if self.upright_since is None:
                 self.upright_since = seconds
@@ -142,11 +217,24 @@ class PiSquatSession:
             if self.resting:
                 self.resting = False
             self.lowered = True
+            if observation.confirm_upright and self.frontal_descent_at is None:
+                self.frontal_descent_at = seconds
         _, completed = self.counter.update(angle, timestamp=seconds)
         events = []
-        if completed and self.lowered:
+        valid_completion = completed and self.lowered and (not self.phone_tracking or self.ready(now))
+        if observation.confirm_upright:
+            if self.frontal_descent_at is not None and self.counter.smoothed_angle <= self.counter._flex_zone_max:
+                self.pending_upright = True
+            valid_completion = False
+            if self.frontal_descent_at is not None and angle >= UPRIGHT_ANGLE and self.ready(now):
+                duration = seconds - self.frontal_descent_at
+                valid_completion = self.pending_upright and self.counter.min_rep_duration <= duration <= self.counter.max_rep_duration
+                self.frontal_descent_at = None
+                self.pending_upright = False
+        if valid_completion:
             self.current += 1
             self.lowered = False
+            self.pending_upright = False
             events.append(self.event("count", str(self.current)))
         code = observation.cue
         if not self.resting and code in CUES and self.last_cue != code:
@@ -160,11 +248,13 @@ class PiSquatSession:
             "generation": self.generation,
             "sequence": self.sequence,
             "ready": ready,
+            "camera_reacquiring": self.camera_reacquiring,
             "started": self.started,
             "resting": self.resting,
             "current_reps": self.current,
             "completed_sets": list(self.previous_sets),
             "sets_completed": self.sets_completed,
+            "tracking": self.tracking.copy(),
             "candidate_pause": ready and self.started and not self.resting and self.upright_since is not None
                                and self.frame_time - self.upright_since >= PAUSE_CANDIDATE,
             "events": list(events),

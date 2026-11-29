@@ -24,7 +24,7 @@ DONE = {"complete", "stopped", "refused"}
 FORM_ERROR = {
     "/squats": "The exercise list changed. Try selecting Squats again.",
     "/save-plan": "The plan could not be saved. Review the current plan and try again.",
-    "/begin": "Review the saved plan and wait for a clear camera view before you begin.",
+    "/begin": "Enable the camera and check your set and rep targets before continuing.",
     "/next-set": "Wait for a clear camera view before starting the next set.",
     "/finish": "The workout state changed. Check the status before trying again.",
     "/new-workout": "Finish the current workout before starting another.",
@@ -76,6 +76,12 @@ def display_state(status):
     return {"stage": stage, "connected": status["generation"] is not None, "revision": workout["revision"],
             "sets": workout["sets"], "reps": workout["reps"], "saved": workout["accepted_plan"],
             "can_begin": workout["can_begin"], "vision_ready": workout["vision_ready"],
+            "manual_start_pending": workout.get("manual_start_pending", False),
+            "voice_start_pending": workout.get("voice_start_pending", False),
+            "readiness_waits_for_view": workout.get("readiness_waits_for_view", False),
+            "camera_reacquiring": status.get("camera_reacquiring", False),
+            "motion_ready": status["ready"] and not status.get("camera_reacquiring", False),
+            "tracking": status.get("tracking", {}),
             "elapsed": workout["elapsed_seconds"], "running": workout["timer_running"],
             "sets_done": status["sets_completed"], "current_reps": status["current_reps"],
             "audio_available": workout["voice_epoch"] is not None and workout["checks"]["audio"]["state"] == "green",
@@ -88,9 +94,13 @@ def display_label(view):
     if not view["connected"]:
         return "Waiting for glasses", "waiting"
     if stage == "active":
+        if view.get("camera_reacquiring"):
+            return "Waiting to resume", "waiting"
         return ("Live", "live") if view["vision_ready"] else ("Waiting for a clear view", "waiting")
     if stage == "rest":
         return "Resting", "waiting"
+    if view.get("manual_start_pending") or view.get("voice_start_pending"):
+        return "Start queued", "waiting"
     if stage in DONE:
         return {"complete": "Complete", "stopped": "Ended", "refused": "Canceled"}[stage], "done"
     return ("Ready to begin", "live") if view["can_begin"] else ("Setup", "waiting")
@@ -102,13 +112,12 @@ def elapsed(seconds):
     return f"{hours}:{minutes:02d}:{seconds:02d}" if hours else f"{minutes:02d}:{seconds:02d}"
 
 
-def page(view, message="", draft=None, *, demo=False):
+def page(view, message="", draft=None, *, demo=False, phone_camera=False):
     stage, connected = view["stage"], view["connected"]
     online = view.get("online", True)
     label, tone = display_label(view) if online else ("Connection lost", "waiting")
-    saved = f"Saved plan · {view['saved'][0]} × {view['saved'][1]}" if view["saved"] else "Save a plan to unlock Begin workout."
+    saved = f"Saved plan · {view['saved'][0]} × {view['saved'][1]}" if view["saved"] else "Set your targets, then tap Begin workout."
     sets, reps = draft or (view["sets"], view["reps"])
-    matches_saved = view["saved"] is not None and [str(sets), str(reps)] == list(map(str, view["saved"]))
     ticket = f'<input type="hidden" name="ticket" value="{escape(view.get("ticket", ""), quote=True)}">'
 
     def hidden(visible):
@@ -120,7 +129,55 @@ def page(view, message="", draft=None, *, demo=False):
     checks = "".join(f'<li><span class="check-dot" data-state="{escape(row["state"])}"></span>'
                      f'<div><strong>{escape(row["label"])}</strong><small>{escape(row["reason"])}</small></div></li>'
                      for row in view["checks"])
+    pending = view.get("manual_start_pending") or view.get("voice_start_pending")
+    live_start = ""
+    plan_begin = f'<button id="begin" class="primary" type="submit" formaction="/begin"{disabled(view["can_begin"])}>Begin workout</button>'
+    if phone_camera:
+        plan_begin = ""
+        live_start = f"""<section id="manual-start" aria-label="Start workout"
+            class="start-dock"{hidden(stage in SETUP)}>
+          <p id="manual-start-status" role="status">{escape(view.get("message") or "")}</p>
+          <button id="begin" class="primary" type="submit" form="plan-form" formaction="/begin"{disabled(connected and not pending)}>
+            {'Start requested' if pending else 'Continue without voice'}</button>
+          <button id="cancel-manual-start" type="submit" form="finish-form"{hidden(pending)}>Cancel setup</button>
+        </section>"""
     scripts = ('<script src="/demo.js" defer></script>' if demo else '') + '<script src="/workout.js" defer></script>'
+    camera = ""
+    voice = ""
+    framing = "Get your full body in the mirror to begin."
+    connect = "Connect your glasses in the iPhone app, then return here."
+    if phone_camera:
+        scripts += '<meta name="voice-session" content="{{VOICE_KEY}}"><script src="/camera.js" defer></script>'
+        scripts += '<script src="/captions.js" defer></script><script src="/voice-browser.js" defer></script>'
+        framing = "Keep your whole body in the camera view to begin."
+        connect = ""
+        if not connected:
+            label = "Camera off"
+        camera = """<section class="camera-panel" aria-label="Live camera">
+<video id="camera-view" autoplay muted playsinline hidden></video>
+<label for="camera-facing">Camera</label>
+<select id="camera-facing">
+  <option value="default" selected>Default camera (MacBook or webcam)</option>
+  <option value="user">Front camera</option>
+  <option value="environment">Rear camera</option>
+</select>
+<p id="camera-status" role="status">Position the camera so your head and shoes are in view.</p>
+<p id="camera-detail" role="status" class="muted"></p>
+<p id="counting-status" role="status" class="muted"></p>
+<button type="button" id="camera-on" class="primary">Enable camera and microphone</button>
+<button type="button" id="camera-off" class="stop" hidden>Stop camera</button></section>"""
+        voice = """<details id="voice-panel"><summary>Coach audio and microphone</summary>
+<button type="button" id="enable">Enable coach audio</button>
+<button type="button" id="speaker-test">Test speaker</button>
+<button type="button" id="mic-enable" disabled>Enable microphone</button>
+<button type="button" id="reply" disabled>Reply</button>
+<button type="button" id="mute" disabled>Mute</button>
+<label><input id="spoken-count" type="checkbox"> Speak rep counts</label>
+<p id="voice-status" role="status">Coach audio and microphone turn on with the camera.</p>
+<p id="voice-detail" role="status" class="muted"></p>
+<p id="voice-plan" hidden></p></details>"""
+    voice_reply = ('<button id="retry-plan" type="button" hidden>Try voice again</button>'
+                   '<p id="plan-voice-help" class="muted" aria-live="polite" hidden></p>') if phone_camera else ""
     demo_notice = ('<p class="muted">Interactive demo. Reps and timing are simulated. '
                    'No camera or microphone needed.</p><noscript>Enable JavaScript to try the demo.</noscript>') if demo else ''
     refresh = '' if demo else '<a class="refresh" href="/">Refresh status</a>'
@@ -132,17 +189,19 @@ def page(view, message="", draft=None, *, demo=False):
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 {preview_csp}<title>Squats · PT Plus</title><link rel="stylesheet" href="/workout.css">{scripts}</head>
-<body><main data-stage="{escape(stage)}">
+<body><main data-stage="{escape(stage)}"{' data-phone-camera' if phone_camera else ''}>
 <header><span class="brand">PT PLUS</span><span id="status" data-tone="{tone}" role="status">{escape(label)}</span></header>
+{'<p id="listening-indicator" class="listening-indicator" role="status" aria-atomic="true" hidden>Listening — speak now</p>' if phone_camera else ''}
 <h1>Squats</h1>
 {demo_notice}
 <p role="alert" id="feedback"{hidden(bool(message))}>{escape(message)}</p>
-<p id="connect-note"{hidden(not connected)}>Connect your glasses in the iPhone app, then return here.</p>
-<section aria-label="Workout progress" class="stats">
-  <div class="time"><span>Elapsed time</span><strong id="elapsed" role="timer">{elapsed(view['elapsed'])}</strong></div>
-  <div><span>Sets done</span><strong id="sets-done">{view['sets_done']} <em>/ {view['sets']}</em></strong></div>
-  <div><span>Reps this set</span><strong id="reps-done">{view['current_reps']} <em>/ {view['reps']}</em></strong></div>
-</section>
+<p id="connect-note"{hidden(bool(connect) and not connected)}>{connect}</p>
+<div class="workout-layout">
+<div class="workout-main">
+{camera}
+{'<div role="status" aria-label="Coach" id="coach-caption" class="cue" hidden></div>' if phone_camera else ''}
+{'<p id="voice-heard" class="muted" aria-live="polite" hidden></p>' if phone_camera else ''}
+
 <section aria-label="Workout controls" class="controls">
   <form method="post" action="/squats" id="select-form"{hidden(connected and stage == 'initialized')}>
     {ticket}<button type="submit" class="primary"{disabled(connected)}>Select Squats</button></form>
@@ -150,20 +209,32 @@ def page(view, message="", draft=None, *, demo=False):
     {ticket}<div class="numbers"><label for="sets">Sets<input id="sets" name="sets" type="number" inputmode="numeric" min="1" max="8" step="1" required value="{escape(str(sets), quote=True)}"></label>
     <label for="reps">Reps per set<input id="reps" name="reps" type="number" inputmode="numeric" min="1" max="30" step="1" required value="{escape(str(reps), quote=True)}"></label></div>
     <p id="saved-plan">{escape(saved)}</p>
-    <p id="start-hint"{hidden(view['saved'] is not None and not view['can_begin'])}>Get your full body in the mirror to begin.</p>
+    <p id="start-hint"{hidden(not view['can_begin'])}>{framing}</p>
+{voice_reply}
     <button type="submit"{disabled(True)}>Save plan</button>
-    <button id="begin" class="primary" type="submit" formaction="/begin"{disabled(view['can_begin'] and matches_saved)}>Begin workout</button>
+    {plan_begin}
   </form>
   <div class="actions"{hidden(stage in SETUP | RUNNING | DONE)} id="workout-actions">
     <form method="post" action="/next-set" id="next-form"{hidden(stage == 'rest')}>{ticket}<button class="primary" type="submit"{disabled(view['vision_ready'])}>Start next set</button></form>
-    <form method="post" action="/finish" id="finish-form"{hidden(stage in SETUP | RUNNING)}>{ticket}<button class="stop" type="submit"{disabled(True)}>{'Finish workout' if stage in RUNNING else 'Cancel setup'}</button></form>
+    <form method="post" action="/finish" id="finish-form"{hidden(stage in SETUP | RUNNING and not (phone_camera and pending))}>{ticket}<button class="stop" type="submit"{disabled(True)}>{'Finish workout' if stage in RUNNING else 'Cancel setup'}</button></form>
     <form method="post" action="/new-workout" id="new-form"{hidden(stage in DONE)}>{ticket}<button class="primary" type="submit"{disabled(True)}>New workout</button></form>
   </div>
 </section>
+<section id="workout-progress" aria-label="Workout progress" class="stats"{hidden(stage in RUNNING | {"complete", "stopped"})}>
+  <div class="time"><span>Elapsed time</span><strong id="elapsed" role="timer">{elapsed(view['elapsed'])}</strong></div>
+  <div><span>Sets done</span><strong id="sets-done">{view['sets_done']} <em>/ {view['sets']}</em></strong></div>
+  <div><span>Reps this set</span><strong id="reps-done">{view['current_reps']} <em>/ {view['reps']}</em></strong></div>
+</section>
+{voice}
 <p class="cue" role="status" id="guidance"{hidden(bool(view['cue']))}>{escape(view['cue'] or '')}</p>
-<details><summary>{'Demo status' if demo else 'Readiness checks'}</summary><ul id="checks">{checks}</ul></details>
+{live_start}
+</div>
+<aside class="workout-side">
+<details id="readiness-panel"><summary>{'Demo status' if demo else 'Readiness checks'}</summary><ul id="checks">{checks}</ul></details>
 <p id="voice-note" class="muted"{hidden(online and connected and not view['audio_available'] and stage in SETUP | RUNNING)}>Voice unavailable. Use the controls on this page.</p>
 {refresh}
+</aside>
+</div>
 </main></body></html>'''
 
 
@@ -193,6 +264,8 @@ class WorkoutBrowser(HTTPServer):
 
 
 class ControlPage(BaseHTTPRequestHandler):
+    allow_queued_start = False
+
     def log_message(self, *_):
         pass
 
@@ -266,11 +339,22 @@ class ControlPage(BaseHTTPRequestHandler):
                     raise ValueError()
                 sets, reps = map(int, draft)
                 body = {"sets": sets, "reps": reps}
+            if self.path == "/begin" and self.allow_queued_start:
+                if self.server.lease is None:
+                    raise ValueError("Enable the camera before continuing")
+                body["when_framed"] = True
             status = self.server.pi.status()
             if status["generation"] is None or not hmac.compare_digest(form["ticket"][0], self.server.token(status)):
                 self.html(409, self.server.view(status), "The plan or glasses changed. Review the current status and try again.", draft)
                 return
-            body.update(generation=status["generation"], revision=status["workout"]["revision"])
+            workout = status["workout"]
+            if self.path == "/begin" and not self.allow_queued_start:
+                if (workout["stage"] != "waiting_readiness" or not workout["can_begin"]
+                        or tuple(workout["accepted_plan"] or ()) != (sets, reps)):
+                    self.html(409, self.server.view(status),
+                              "Review the saved plan and wait for a clear camera view before you begin.", draft)
+                    return
+            body.update(generation=status["generation"], revision=workout["revision"])
             self.server.pi.request(ACTIONS[self.path], body)
         except (ValueError, PiRejected):
             try:
@@ -280,11 +364,14 @@ class ControlPage(BaseHTTPRequestHandler):
         except PiUnavailable:
             self.unavailable(draft)
         else:
-            self.send_response(303)
-            self.send_header("Location", "/")
-            self.send_header("Content-Length", "0")
-            self.send_header("Cache-Control", "no-store")
-            self.end_headers()
+            self.action_success()
+
+    def action_success(self):
+        self.send_response(303)
+        self.send_header("Location", "/")
+        self.send_header("Content-Length", "0")
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
 
 
 def main():

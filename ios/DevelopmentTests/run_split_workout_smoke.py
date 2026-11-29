@@ -136,7 +136,8 @@ def default_path():
         assert accepted["events"][0]["text"] == "That's 4 sets of 6 squats."
         assert not x.reply("yes", confirm, offer)["started"]
         assert x.listen("readback")["prompt_id"] is None
-        assert x.listen("ready")["prompt_id"] is None  # The framing check remains closed.
+        unframed = x.status()["workout"]
+        assert unframed["pending_playback"] is None and unframed["readiness_waits_for_view"]
         x.frames(179, 4)
         readiness = x.listen("ready")
         assert readiness["prompt_id"] != offer["prompt_id"]

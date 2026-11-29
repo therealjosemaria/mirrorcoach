@@ -1,6 +1,11 @@
 # PT Plus
 
-PT Plus is a squat-coaching prototype. The [static workout preview](preview/pt-plus/)
+PT Plus is a squat-coaching prototype. The [live browser app](apps/pt-plus-live/)
+uses the browser camera, the Raspberry Pi for squat tracking, and the Mac for
+voice. The [live-app runbook](docs/PT_PLUS_RUNBOOK.md#run-the-live-browser-app)
+describes how to run a committed revision on your private network.
+
+The [static workout preview](preview/pt-plus/)
 lets you choose a plan, start a simulated workout, see reps and elapsed time,
 rest, finish, and reset. It runs entirely in your browser.
 
