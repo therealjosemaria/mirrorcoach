@@ -199,6 +199,16 @@ class PublicWorkoutTests(unittest.TestCase):
         self.assertTrue(self.poses[1].closed)
         self.assertFalse(json.loads(self.request("GET", "/api/status", cookie=a)[2])["connected"])
 
+    def test_failed_pose_reset_releases_capture_and_model_capacity(self):
+        self.start_site(max_models=1)
+        a, _, _ = self.start()
+        b, _, _ = self.start(CLIENT_B)
+        with patch.object(Pose, "reset", side_effect=ValueError("Fixture init failure")):
+            self.assertEqual(self.capture_open(a)[0], 409)
+        self.assertTrue(self.poses[0].closed)
+        self.assertFalse(json.loads(self.request("GET", "/api/status", cookie=a)[2])["connected"])
+        self.assertEqual(self.capture_open(b, CLIENT_B)[0], 200)
+
     def test_expiry_never_disposes_borrowed_source_or_revives_a_capability(self):
         self.start_site(max_sessions=1, max_models=1, idle=10, ttl=12)
         a, _, _ = self.start()

@@ -153,10 +153,13 @@ class WorkoutContext:
                 self.replay.release()
             if self.pi.app.pose is None:
                 self.pi.app.pose = self.resources.pose(self.model_path, direct_view=True, frontal_profile=True)
+            prior_lease = self.lease
             try:
                 return PhoneServer.open_camera(self)
-            except BaseException:
-                if self.lease is None:
+            except Exception:
+                if self.lease != prior_lease:
+                    self.close_camera()
+                elif prior_lease is None:
                     self.free_pose()
                 raise
 
