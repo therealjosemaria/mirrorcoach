@@ -47,12 +47,13 @@ REPLAY_PREVIEW_POST_HEADERS = {
 class ReplayLane:
     token = PhoneServer.token
 
-    def __init__(self, model, host, owner, worker, *, fixture_voice=False):
+    def __init__(self, model, host, owner, worker, *, fixture_voice=False, pose_factory=None):
         self.source_model = model
         self.host, self.owner = host, owner
         self.origin = "https://" + host
         self.worker = worker
         self.fixture_voice = fixture_voice
+        self.pose_factory = pose_factory
         self.nonce = uuid4().bytes
         self.pi = LocalWorkout(SquatDevelopment(reps=30, sets=1, split_voice=True))
         self.model = None
@@ -67,7 +68,8 @@ class ReplayLane:
             raise PiRejected()
         self.release()
         if self.model is None:
-            self.model = PiSquatPose(self.source_model, direct_view=True, frontal_profile=True, replay_near_edge=True)
+            factory = self.pose_factory or PiSquatPose
+            self.model = factory(self.source_model, direct_view=True, frontal_profile=True, replay_near_edge=True)
         self.full, self.paused_at, self.pause_elapsed = full, None, 0.0
         self.dialogue = full and self.fixture_voice
         self.start_requested = not self.dialogue

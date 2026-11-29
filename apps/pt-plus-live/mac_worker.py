@@ -1,6 +1,6 @@
 """Private loopback Mac worker. The Pi owns all session and speech decisions."""
 from base64 import b64decode, b64encode
-from http.client import HTTPConnection
+from http.client import HTTPConnection, HTTPException
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import hmac
 import json
@@ -12,8 +12,8 @@ class MacClient:
     def __init__(self, port, token):
         self.port, self.token = port, token
 
-    def request(self, action, value):
-        connection = HTTPConnection("127.0.0.1", self.port, timeout=8)
+    def request(self, action, value, *, timeout=8):
+        connection = HTTPConnection("127.0.0.1", self.port, timeout=timeout)
         try:
             connection.request("POST", "/" + action, json.dumps(value),
                                {"Content-Type": "application/json", "Authorization": "Bearer " + self.token})
@@ -23,6 +23,13 @@ class MacClient:
             return json.loads(response.read(600_001))
         finally:
             connection.close()
+
+    def available(self):
+        try:
+            response = self.request("health", {}, timeout=.4)
+        except (OSError, HTTPException, ValueError):
+            return False
+        return isinstance(response, dict) and response.get("ready") is True
 
     def transcribe(self, pcm):
         return self.request("asr", {"pcm": b64encode(pcm).decode()})["text"]
@@ -81,6 +88,8 @@ def main():
         whisper(bytes(32_000))
 
         def work(action, body):
+            if action == "/health" and body == {}:
+                return {"ready": True}
             if action in {"/asr", "/plan-asr"}:
                 pcm = b64decode(body["pcm"], validate=True)
                 if not 0 < len(pcm) <= MAX_PCM_BYTES or len(pcm) % 2:

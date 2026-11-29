@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 from scripts.build_pt_plus_live_preview import ASSETS, LIVE, build, pi_origin
 
@@ -69,6 +70,41 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
                 pi_origin(origin)
         self.assertEqual(pi_origin(self.origin), self.origin)
         self.assertEqual(pi_origin(self.origin.split(":18471")[0]), self.origin.split(":18471")[0])
+
+    def test_public_bundle_uses_only_the_same_origin_gateway(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            gateway = root / "gateway.mjs"
+            gateway.write_text("export default async function gateway() {}\n", encoding="utf-8")
+            output = root / "build"
+            with patch("scripts.build_pt_plus_live_preview.PUBLIC_GATEWAY", gateway):
+                build(output, None, self.revision, public=True)
+            self.assertEqual((output / "api/pt-plus-gateway.mjs").read_bytes(), gateway.read_bytes())
+            config = json.loads((output / "vercel.json").read_text(encoding="utf-8"))
+            self.assertEqual(config["regions"], ["syd1"])
+            self.assertIn({"source": "/api/pt-plus/:route*", "destination": "/api/pt-plus-gateway?route=:route*"}, config["rewrites"])
+            headers = {item["key"]: item["value"] for item in config["headers"][0]["headers"]}
+            self.assertIn("connect-src 'self';", headers["Content-Security-Policy"])
+            for route in ("/replay", "/replay.html"):
+                self.assertIn({"source": route, "headers": [
+                    {"key": "Permissions-Policy", "value": "camera=(), microphone=()"},
+                ]}, config["headers"])
+            self.assertIn(self.revision, (output / "preview-config.js").read_text(encoding="utf-8"))
+            self.assertNotIn("piOrigin", (output / "preview-config.js").read_text(encoding="utf-8"))
+            live = (output / "index.html").read_text(encoding="utf-8")
+            self.assertIn("PT Plus streams camera frames and short voice replies", live)
+            replay = (output / "replay.html").read_text(encoding="utf-8")
+            self.assertIn('id="public-replay-catalogue" hidden', replay)
+            self.assertIn('id="file" type="file"', replay)
+            for html in (live, replay):
+                self.assertLess(html.index("/public-transport.js"), html.index("/preview-transport.js"))
+                self.assertEqual(html.index('<main'), html.index('<main data-preview-app hidden'))
+                self.assertNotIn("Tailscale", html)
+                self.assertNotIn("{{", html)
+
+    def test_public_rejects_a_tailnet_destination(self):
+        with TemporaryDirectory() as tmp, self.assertRaisesRegex(ValueError, "same-origin"):
+            build(Path(tmp), self.origin, self.revision, public=True)
 
     def test_rejects_stale_build_directory_and_missing_revision(self):
         with TemporaryDirectory() as tmp:

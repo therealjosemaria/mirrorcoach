@@ -79,6 +79,59 @@ from the approved Vercel origin still needs its own Safari check. If that
 request is blocked, keep using the private workout origin until a protected
 same-origin gateway is separately approved and tested.
 
+## Public workout without sign-in
+
+Build the public site and Function together from the release revision:
+
+```sh
+PYTHONPATH=. python3 -B scripts/build_pt_plus_live_preview.py \
+  --public --revision "$(git rev-parse HEAD)" --output "$PT_PUBLIC_OUT"
+```
+
+The browser uses the Vercel origin for all requests. Its gateway sends only
+workout routes to a single Cloudflare Worker. The Worker binds one Cloudflare
+Workers VPC Service on the existing Pi tunnel. The VPC Service targets only
+the dedicated workout process at `127.0.0.1` and its configured HTTP port. Neither
+the Pi workout listener nor the Mac worker has a public listener. Keep
+the existing owner-only service on its separate route.
+
+Configure these values on the services, with a new random URL-safe forward
+key shared by the three server processes. Keep the key out of the frontend,
+Git, command-line arguments and logs.
+
+| Service | Configuration |
+| --- | --- |
+| Vercel Production Function | Exact public HTTPS origin in `PT_PLUS_PUBLIC_ORIGIN`, exact HTTPS Worker origin in `PT_PLUS_GATEWAY_ORIGIN`, secret in `PT_PLUS_FORWARD_KEY`. |
+| Cloudflare Worker | Deploy `preview/pt-plus-live/worker/relay.mjs`. Bind the dedicated VPC Service as `PT_PLUS_SERVICE`, set its canonical `http://127.0.0.1:<port>` in `PT_PLUS_INTERNAL_ORIGIN` and set the same `PT_PLUS_FORWARD_KEY` as a secret. |
+| Pi workout process | Run the independent loopback process below using the same release SHA. Supply `forward_key` and the dedicated Mac voice reverse-forward `port` and `token` via a private JSON input file. |
+| Mac voice process | Run `apps/pt-plus-live/mac_worker.py` in the local Whisper runtime. Its private JSON input uses `port`, `token`, `llama`, `checkpoint`, `whisper` and `log`. Forward only its listener port to Pi loopback over SSH. |
+
+```sh
+PYTHONPATH=. "$PT_PI_PYTHON" -uB apps/pt-plus-live/public_workout.py \
+  --origin "$PT_PUBLIC_ORIGIN" --gateway-host "127.0.0.1:$PT_GATEWAY_PORT" \
+  --port "$PT_GATEWAY_PORT" --revision "$(git rev-parse HEAD)" \
+  --model "$PT_PI_POSE_MODEL" < "$PT_PI_PRIVATE_CONFIG"
+```
+
+Run the Pi process independently of the Mac connection so counting, rest,
+and button controls continue when voice is unavailable. Voice readiness
+requires an authenticated health response from the configured Mac worker.
+Visitors enable camera and microphone from the workout page. In a degraded
+voice session they can continue with buttons and re-enable voice when the
+worker returns.
+
+Sessions use a short-lived, in-memory workout with a secure, host-only cookie.
+The Pi limits admission and active pose and voice workloads. The app accepts
+live video frames, short replies, and local-file replay. The public build
+ships without the private video catalogue assets. Do not turn on body or
+transcript collection in infrastructure logging.
+
+For release, verify the exact signed-out HTTPS origin and matching Pi
+revision. Check anonymous access from two clean browser profiles, camera and
+mic permissions, counts and speech with captions, button-only operation
+when the Mac worker disconnects, and rejection of untrusted gateway requests.
+Exercise this on iPhone Safari before replacing the current public demo.
+
 ## Open the preview
 
 Deploy only `preview/pt-plus/` as a static site with the existing project’s

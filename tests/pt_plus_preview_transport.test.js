@@ -4,12 +4,13 @@ const test = require("node:test");
 const vm = require("node:vm");
 
 const source = fs.readFileSync("preview/pt-plus-live/preview-transport.js", "utf-8");
+const publicSource = fs.readFileSync("preview/pt-plus-live/public-transport.js", "utf-8");
 const origin = "https://workout-pi.example-tailnet.ts.net:18471";
 const revision = "a".repeat(40);
 const tickets = {voice_session: "b".repeat(32), replay_session: "c".repeat(32), revision};
 const settle = () => new Promise(resolve => setImmediate(resolve));
 
-function setup(respond) {
+function setup(respond, {publicMode = false, replayActive = false} = {}) {
   const calls = [];
   const gate = {hidden: false};
   const status = {textContent: ""};
@@ -17,21 +18,39 @@ function setup(respond) {
   const app = {hidden: true};
   const voice = {content: ""};
   const replay = {content: ""};
+  const notice = {hidden: true};
+  const noticeStatus = {textContent: ""};
+  const reload = {hidden: true, addEventListener(_type, fn) { this.click = fn; }};
+  const catalogue = {hidden: true};
+  const media = {stopped: 0, reloaded: 0};
+  const cameraStop = {click() { media.stopped++; }};
+  const replayStop = {disabled: false, click() { media.stopped++; }};
   const document = {
-    getElementById(id) { return {"preview-connect": gate, "preview-connection": status, "preview-retry": retry}[id]; },
+    getElementById(id) {
+      return {
+        "preview-connect": gate, "preview-connection": status, "preview-retry": retry,
+        "public-connection-notice": notice, "public-connection-status": noticeStatus, "public-session-reload": reload,
+        "public-replay-catalogue": catalogue, "camera-off": replayActive ? undefined : cameraStop,
+        stop: replayActive ? replayStop : undefined,
+      }[id];
+    },
     querySelector(selector) {
       return {"main[data-preview-app]": app, 'meta[name="voice-session"]': voice, 'meta[name="replay-session"]': replay}[selector];
     },
   };
   const window = {
-    ptPlusPreviewConfig: {piOrigin: origin, revision},
+    ptPlusPreviewConfig: publicMode ? {revision} : {piOrigin: origin, revision},
+    location: {reload() { media.reloaded++; }},
     fetch(url, options) {
       calls.push({url, options});
-      return respond();
+      return respond(url, options);
     },
   };
-  vm.runInNewContext(source, {window, document, AbortSignal});
-  return {client: window.ptPlusPreview, calls, gate, status, retry, app, voice, replay};
+  const context = vm.createContext({window, document, AbortSignal});
+  if (publicMode) vm.runInContext(publicSource, context);
+  vm.runInContext(source, context);
+  return {client: window.ptPlusPreview, calls, gate, status, retry, app, voice, replay,
+          notice, noticeStatus, reload, catalogue, media};
 }
 
 const bootstrap = value => ({ok: true, json: async () => value});
@@ -97,4 +116,93 @@ test("transport keeps media and workout actions on fixed Pi routes and omits bro
   ]) await assert.rejects(env.client.fetch(route), {name: "TypeError"});
   await assert.rejects(env.client.fetch("/api/status", {method: "POST"}), {name: "TypeError"});
   assert.equal(env.calls.length, accepted.length);
+});
+
+test("public session can retry capacity without a sign-in or private route", async () => {
+  let response = {ok: false, status: 429};
+  const env = setup(() => response, {publicMode: true});
+  await settle();
+  assert.equal(env.app.hidden, true);
+  assert.equal(env.retry.hidden, false);
+  assert.match(env.status.textContent, /busy/);
+  assert.deepEqual(env.media, {stopped: 0, reloaded: 0});
+  response = {...bootstrap(tickets), status: 201};
+  await env.retry.click();
+  await env.client.ready;
+  assert.equal(env.app.hidden, false);
+  assert.equal(env.voice.content, tickets.voice_session);
+  assert.equal(env.replay.content, tickets.replay_session);
+  assert.deepEqual(env.calls.map(({url, options}) => [url, options.method, options.body]),
+    Array(2).fill(["/api/pt-plus/sessions", "POST", ""]));
+  assert.equal(env.calls[1].options.credentials, "same-origin");
+});
+
+test("public app forwards only listed routes on the same origin", async () => {
+  const env = setup(() => bootstrap(tickets), {publicMode: true});
+  await env.client.ready;
+  await env.client.fetch("/camera/frame", {method: "POST", credentials: "omit", mode: "cors", redirect: "follow"});
+  await env.client.fetch("/replay/frame", {method: "POST"});
+  await env.client.fetch("/voice/capture", {method: "POST"});
+  await env.client.fetch("/api/status");
+  assert.deepEqual(env.calls.slice(1).map(entry => entry.url), [
+    "/camera/frame", "/replay/frame", "/voice/capture", "/api/status",
+  ].map(path => "/api/pt-plus" + path));
+  for (const {options} of env.calls) {
+    assert.equal(options.mode, "same-origin");
+    assert.equal(options.credentials, "same-origin");
+    assert.equal(options.redirect, "error");
+    assert.equal(options.cache, "no-store");
+  }
+  for (const route of ["/api/preview-bootstrap", "/camera/frame?next=bad", "https://foreign.example/api/status"]) {
+    await assert.rejects(env.client.fetch(route), {name: "TypeError"});
+  }
+  await assert.rejects(env.client.fetch("/sessions", {method: "POST"}), {name: "TypeError"});
+  assert.equal(env.calls.length, 5);
+});
+
+test("public replay exposes link controls only for a published approved listing", async () => {
+  let entries = {};
+  const env = setup(url => url.endsWith("/sessions") ? bootstrap(tickets) : {
+    ok: true, clone: () => ({json: async () => entries}),
+  }, {publicMode: true});
+  await env.client.ready;
+  await env.client.fetch("/replay/catalogue");
+  await settle();
+  assert.equal(env.catalogue.hidden, true);
+  entries = {external: {path: "https://unapproved.example/clip.mp4"}};
+  await env.client.fetch("/replay/catalogue");
+  await settle();
+  assert.equal(env.catalogue.hidden, true);
+  entries = {approved: {path: "/replay/assets/marine.mp4"}};
+  await env.client.fetch("/replay/catalogue");
+  await settle();
+  assert.equal(env.catalogue.hidden, false);
+});
+
+test("transient failures keep the workout open and expiry ends media once", async () => {
+  for (const [code, replayActive] of [[401, false], [410, true]]) {
+    let response = bootstrap(tickets);
+    const env = setup(() => response, {publicMode: true, replayActive});
+    await env.client.ready;
+    response = {ok: false, status: 503};
+    await env.client.fetch("/api/status");
+    assert.equal(env.notice.hidden, false);
+    assert.equal(env.reload.hidden, true);
+    assert.equal(env.app.hidden, false);
+    assert.equal(env.media.stopped, 0);
+    response = {ok: true, status: 200};
+    await env.client.fetch("/api/status");
+    assert.equal(env.notice.hidden, true);
+    response = {ok: false, status: code};
+    await assert.rejects(env.client.fetch("/api/status"), /session expired/);
+    assert.equal(env.notice.hidden, false);
+    assert.equal(env.reload.hidden, false);
+    assert.equal(env.app.inert, true);
+    assert.equal(env.app.hidden, false);
+    await assert.rejects(env.client.fetch("/camera/open", {method: "POST"}), /session expired/);
+    assert.deepEqual(env.media, {stopped: 1, reloaded: 0});
+    assert.equal(env.calls.length, 4);
+    env.reload.click();
+    assert.equal(env.media.reloaded, 1);
+  }
 });
