@@ -28,6 +28,7 @@ def arguments():
     parser.add_argument("--llama-server", type=Path, required=True, help="Local llama-server on the Mac")
     parser.add_argument("--intent-model", type=Path, required=True, help="Local intent GGUF on the Mac")
     parser.add_argument("--media-dir", help="Optional pinned replay video directory on the Pi")
+    parser.add_argument("--browser-preview-origin", help="Exact approved HTTPS origin of the protected workout preview")
     args = parser.parse_args()
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", args.pi):
         parser.error("--pi must be an SSH host alias")
@@ -87,7 +88,9 @@ def main():
                     raise SystemExit("The Mac voice worker did not become ready.")
                 command = ["env", "PYTHONPATH=.", "python3", "-uB", "apps/pt-plus-live/serve_session.py",
                            "--runtime", args.pi_python, "--model", args.pose_model,
-                           "--port", str(args.port), "--duration", str(args.duration)]
+                           "--port", str(args.port), "--duration", str(args.duration), "--revision", revision]
+                if args.browser_preview_origin:
+                    command.extend(("--browser-preview-origin", args.browser_preview_origin))
                 if args.media_dir:
                     command.extend(("--media-dir", args.media_dir))
                 target = join(["cd", directory]) + " && exec " + join(command)

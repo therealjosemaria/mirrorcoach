@@ -45,6 +45,40 @@ python3 -B -m unittest discover -s apps/pt-plus-live -p 'test*.py'
 PYTHONPATH=. python3 scripts/build_pt_plus_preview.py --check
 ```
 
+## Protected live preview candidate
+
+The candidate uses a static frontend on an authenticated HTTPS deployment. The
+owner's browser sends frames and short microphone replies directly to the Pi
+over Tailscale. The Pi accepts one configured browser origin, verifies the
+Tailscale Serve owner and expected Host, and retains the live camera, voice,
+and replay session checks. The Mac voice worker still uses the existing private
+connection to the Pi. The frontend bundle contains the Pi origin and Git revision.
+
+Use an isolated port and the same full Git revision for the bundle and Pi:
+
+```sh
+PYTHONPATH=. python3 -B scripts/build_pt_plus_live_preview.py \
+  --pi-origin "$PT_PI_ORIGIN" --revision "$(git rev-parse HEAD)" \
+  --output "$PT_PREVIEW_OUT"
+```
+
+The output directory must be empty. In the live launcher command, add
+`--browser-preview-origin "$PT_PREVIEW_ORIGIN"` for the exact, separately
+authorized HTTPS deployment. The deployment needs Vercel Authentication or
+equivalent preview protection administered at the project level. A static
+bundle cannot enforce that protection. Leave the public demo on its existing
+deployment.
+
+Before enabling media on the real iPhone, verify that the exact hosted URL
+denies a signed-out visit and, with Tailscale connected, that it reaches the Pi
+with the matching revision. Verify that other origins and tailnet identities
+cannot open the session. Then use Safari to test the camera, short voice reply,
+framing, counts, coach audio and Stop. A browser test across private HTTPS
+origins checks CORS and application behavior. The public-to-private request
+from the approved Vercel origin still needs its own Safari check. If that
+request is blocked, keep using the private workout origin until a protected
+same-origin gateway is separately approved and tested.
+
 ## Open the preview
 
 Deploy only `preview/pt-plus/` as a static site with the existing project’s

@@ -8,7 +8,7 @@ from browser_voice import VoiceLane
 from mirrorcoach.pi_squat_pose import ANGLE_SETUP, PiSquatPose
 from mirrorcoach.pi_squat_service import SquatDevelopment
 from split_workout_voice import MAX_PCM_BYTES
-from phone_workout import LocalWorkout, PhonePage, PhoneServer, PiRejected
+from phone_workout import CONTENT_TYPE, LocalWorkout, PhonePage, PhoneServer, PiRejected
 
 HERE = Path(__file__).resolve().parent
 LEASE_SECONDS = 8
@@ -29,6 +29,19 @@ CATALOGUE = {
     },
 }
 ASSET_PATHS = frozenset(entry["path"] for entry in CATALOGUE.values())
+REPLAY_KEYS = CONTENT_TYPE | {"x-pt-replay"}
+REPLAY_LEASE_KEYS = REPLAY_KEYS | {"x-pt-capture"}
+REPLAY_PREVIEW_POST_HEADERS = {
+    "/replay/open": REPLAY_KEYS | {"x-pt-reps", "x-pt-sets", "x-pt-replay-mode"},
+    "/replay/frame": REPLAY_LEASE_KEYS | {"x-pt-sequence", "x-pt-frame-time"},
+    **dict.fromkeys(("/replay/" + action for action in (
+        "close", "voice-state", "voice-cue", "voice-ended", "voice-cancel", "voice-request",
+        "pause", "resume", "next-set", "save-plan", "begin", "finish",
+    )), REPLAY_LEASE_KEYS),
+    "/replay/voice-enable": REPLAY_LEASE_KEYS | {"x-pt-spoken-count"},
+    "/replay/voice-arm": REPLAY_LEASE_KEYS | {"x-voice-prompt"},
+    "/replay/voice-capture": REPLAY_LEASE_KEYS | {"x-voice-prompt", "x-voice-turn"},
+}
 
 
 class ReplayLane:
@@ -166,8 +179,12 @@ class ReplayLane:
 
 
 class ReplayPage(PhonePage):
+    preview_get_paths = PhonePage.preview_get_paths | {"/api/preview-bootstrap", "/replay/catalogue"} | ASSET_PATHS
+    preview_post_headers = PhonePage.preview_post_headers | REPLAY_PREVIEW_POST_HEADERS
+
     def end_headers(self):
         if getattr(self, "is_replay", False):
+            self.add_preview_cors()
             self.send_header("Permissions-Policy", "camera=(), microphone=()")
             self.send_header("Referrer-Policy", "no-referrer")
             self.send_header("X-PT-Revision", "pt-plus-short-finish-1")
@@ -206,6 +223,14 @@ class ReplayPage(PhonePage):
         self.respond(code, markup.encode())
 
     def do_GET(self):
+        if self.path == "/api/preview-bootstrap":
+            if not self.preview_request():
+                return self.json_response(403, {})
+            return self.json_response(200, {
+                "voice_session": self.server.nonce.hex(),
+                "replay_session": self.server.replay.nonce.hex(),
+                "revision": self.server.git_revision,
+            })
         if self.path not in {"/replay", "/replay/", "/replay.js", "/replay.css", "/replay/catalogue"} | ASSET_PATHS:
             return super().do_GET()
         self.is_replay = True
@@ -233,7 +258,7 @@ class ReplayPage(PhonePage):
         self.is_replay = True
         parent = self.server
         lane = parent.replay
-        if (not self.host_valid() or self.headers.get_all("Origin") != [parent.origin]
+        if (not self.host_valid() or not self.post_origin_valid()
                 or self.headers.get_all("X-PT-Replay") != [lane.nonce.hex()]):
             return self.json_response(403, {})
         action = self.path.removeprefix("/replay/")
@@ -258,11 +283,12 @@ class ReplayPage(PhonePage):
                     return self.replay_control(lane, action)
                 if lane.paused_at is not None:
                     raise PiRejected()
+                replay_path = self.path
                 self.server, self.path = lane, "/camera/frame"
                 try:
                     result = lane.progress(super().handle_camera())
                 finally:
-                    self.server = parent
+                    self.server, self.path = parent, replay_path
                 return self.json_response(200, result)
         except (OSError, PiRejected, ValueError):
             return self.json_response(409, {"message": "The test capture ended or the Pi rejected the frame. Start a new replay."})
@@ -367,10 +393,12 @@ class ReplayPage(PhonePage):
 
 
 class ReplaySite(PhoneServer):
-    def __init__(self, app, model, host, owner, lifetime, worker, assets, *, fixture_voice=False):
-        super().__init__(app, host, owner, lifetime, worker)
-        self.RequestHandlerClass = ReplayPage
+    def __init__(self, app, model, host, owner, lifetime, worker, assets, *, fixture_voice=False,
+                 browser_preview_origin=None, revision=None):
         self.replay = ReplayLane(model, host, owner, worker, fixture_voice=fixture_voice)
+        super().__init__(app, host, owner, lifetime, worker, browser_preview_origin=browser_preview_origin,
+                         revision=revision)
+        self.RequestHandlerClass = ReplayPage
         self.assets = assets
 
     def open_camera(self):

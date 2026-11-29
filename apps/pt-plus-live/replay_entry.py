@@ -10,6 +10,7 @@ from time import monotonic
 from mac_worker import MacClient
 from mirrorcoach.pi_squat_pose import PiSquatPose
 from mirrorcoach.pi_squat_service import SquatDevelopment
+from phone_workout import exact_https_origin, git_sha
 from replay_workout import ReplaySite
 
 
@@ -20,7 +21,11 @@ def main():
     parser.add_argument("--duration", required=True, type=int)
     parser.add_argument("--fixture-voice", action="store_true")
     parser.add_argument("--media-dir", type=Path, help="Optional local directory for hash-pinned replay videos")
+    parser.add_argument("--browser-preview-origin", type=exact_https_origin)
+    parser.add_argument("--revision", type=git_sha)
     args = parser.parse_args()
+    if args.browser_preview_origin and not args.revision:
+        parser.error("--browser-preview-origin requires --revision")
     voice = json.loads(sys.stdin.readline())
     tailnet = json.loads(subprocess.check_output(["tailscale", "status", "--json"], timeout=3))
     host = tailnet["Self"]["DNSName"].rstrip(".")
@@ -44,7 +49,9 @@ def main():
         app = SquatDevelopment(pose, reps=6, sets=4, split_voice=True, phone_tracking=True,
                                auto_start_voice_plan=True)
         worker = MacClient(voice["port"], voice["token"])
-        with ReplaySite(app, args.model, f"{host}:{args.port}", owner, args.duration, worker, assets, fixture_voice=args.fixture_voice) as server:
+        with ReplaySite(app, args.model, f"{host}:{args.port}", owner, args.duration, worker, assets,
+                        fixture_voice=args.fixture_voice, browser_preview_origin=args.browser_preview_origin,
+                        revision=args.revision) as server:
             print(json.dumps({"origin": server.origin, "loopback": server.server_port}), flush=True)
             while monotonic() < server.expires:
                 server.tick_sources()

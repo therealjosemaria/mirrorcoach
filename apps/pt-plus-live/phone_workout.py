@@ -13,14 +13,55 @@ import subprocess
 from threading import BoundedSemaphore, RLock
 import sys
 from time import monotonic
+from urllib.parse import urlsplit
 from uuid import uuid4
 
-from mirrorcoach.pi_squat_browser import ControlPage, PiRejected, display_state, page
+from mirrorcoach.pi_squat_browser import ACTIONS, ControlPage, PiRejected, display_state, page
 from mirrorcoach.pi_squat_pose import PiSquatPose
 from mirrorcoach.pi_squat_service import MAX_JPEG, SquatDevelopment
 from browser_voice import VoiceLane
 from mac_worker import MacClient
 from split_workout_voice import MAX_PCM_BYTES
+
+
+CONTENT_TYPE = frozenset({"content-type"})
+LIVE_CAMERA_KEYS = CONTENT_TYPE | {"x-pt-capture"}
+LIVE_VOICE_KEYS = CONTENT_TYPE | {"x-voice-session"}
+LIVE_PREVIEW_POST_HEADERS = {
+    **dict.fromkeys(ACTIONS, CONTENT_TYPE),
+    **dict.fromkeys(("/camera/switch", "/camera/close"), LIVE_CAMERA_KEYS),
+    "/camera/open": CONTENT_TYPE,
+    "/camera/frame": LIVE_CAMERA_KEYS | {"x-pt-sequence", "x-pt-frame-time"},
+    **dict.fromkeys(("/voice/" + action for action in (
+        "enable", "mic", "mute", "count", "request", "retry-plan", "cue", "ended", "cancel",
+    )), LIVE_VOICE_KEYS),
+    "/voice/arm": LIVE_VOICE_KEYS | {"x-voice-prompt", "x-voice-mode"},
+    "/voice/capture": LIVE_VOICE_KEYS | {"x-voice-prompt", "x-voice-turn"},
+}
+DNS_LABEL = re.compile(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?")
+GIT_SHA = re.compile(r"[0-9a-f]{40}")
+
+
+def exact_https_origin(value):
+    """Accept the canonical HTTPS Origin a browser actually serializes."""
+    try:
+        parsed = urlsplit(value)
+        host, port = parsed.hostname, parsed.port
+    except ValueError as exc:
+        raise ValueError("Expected one exact HTTPS DNS origin") from exc
+    if (parsed.scheme != "https" or not host or "." not in host or len(host) > 253
+            or not all(DNS_LABEL.fullmatch(label) for label in host.split("."))
+            or not re.search(r"[a-z]", host.rsplit(".", 1)[-1])
+            or port in {0, 443}
+            or value != "https://" + host + (f":{port}" if port else "")):
+        raise ValueError("Expected one exact HTTPS DNS origin")
+    return value
+
+
+def git_sha(value):
+    if not GIT_SHA.fullmatch(value):
+        raise ValueError("Expected a full lowercase Git SHA")
+    return value
 
 
 class LocalWorkout:
@@ -53,12 +94,18 @@ class PhoneServer(ThreadingHTTPServer):
     request_queue_size = 3
     daemon_threads = True
 
-    def __init__(self, app, host, owner, lifetime, worker):
+    def __init__(self, app, host, owner, lifetime, worker, *, browser_preview_origin=None, revision=None):
+        self.origin = "https://" + host
+        self.browser_preview_origin = (exact_https_origin(browser_preview_origin)
+                                       if browser_preview_origin is not None else None)
+        self.git_revision = git_sha(revision) if revision is not None else None
+        if self.browser_preview_origin and (not self.git_revision or self.browser_preview_origin == self.origin):
+            raise ValueError("Preview access requires a distinct HTTPS origin and full Git SHA")
         self.pi = LocalWorkout(app)
         self.voice = self.pi.voice = VoiceLane(self.pi, worker.transcribe, worker.interpret, worker.synthesize,
                                               plan_asr=worker.transcribe_plan)
         self.slots = BoundedSemaphore(8)
-        self.host, self.origin = host, "https://" + host
+        self.host = host
         self.owner = owner
         self.nonce = uuid4().bytes
         self.lease = None
@@ -93,6 +140,8 @@ class PhoneServer(ThreadingHTTPServer):
         data = display_state(status)
         data["connected"] = self.lease is not None
         data["ticket"] = self.token(status)
+        if getattr(self, "git_revision", None):
+            data["git_revision"] = self.git_revision
         if not data["connected"]:
             data["counting_status"] = "Camera off"
         elif data["camera_reacquiring"]:
@@ -159,12 +208,74 @@ class PhonePage(ControlPage):
         super().setup()
         self.close_connection = True
 
-    def host_valid(self):
+    preview_get_paths = frozenset({"/api/status", "/voice/state"})
+    preview_post_headers = LIVE_PREVIEW_POST_HEADERS
+
+    def owner_host_valid(self):
         return (self.headers.get_all("Host") == [self.server.host]
-                and self.headers.get_all("Tailscale-User-Login") == [self.server.owner]
+                and self.headers.get_all("Tailscale-User-Login") == [self.server.owner])
+
+    def preview_headers(self, method):
+        if method == "GET" and self.path in self.preview_get_paths:
+            return frozenset()
+        if method == "POST":
+            return self.preview_post_headers.get(self.path)
+        return None
+
+    def preview_request(self, method=None):
+        origin = self.server.browser_preview_origin
+        return bool(origin and self.owner_host_valid()
+                    and self.headers.get_all("Origin") == [origin]
+                    and self.preview_headers(method or self.command) is not None)
+
+    def host_valid(self):
+        if self.preview_request():
+            return True
+        return (self.owner_host_valid()
+                and self.headers.get_all("Origin") in (None, [self.server.origin])
                 and self.headers.get("Sec-Fetch-Site") not in {"cross-site", "same-site"})
 
+    def get_origin_valid(self):
+        return self.preview_request() or super().get_origin_valid()
+
+    def post_origin_valid(self):
+        return self.preview_request() or super().post_origin_valid()
+
+    def add_preview_cors(self):
+        if not self.server.browser_preview_origin:
+            return
+        if self.command == "OPTIONS":
+            self.send_header("Vary", "Origin, Access-Control-Request-Method, Access-Control-Request-Headers, "
+                             "Access-Control-Request-Private-Network")
+            if getattr(self, "preview_preflight_accepted", False):
+                self.send_header("Access-Control-Allow-Origin", self.server.browser_preview_origin)
+        elif self.preview_headers(self.command) is not None:
+            self.send_header("Vary", "Origin")
+            if self.preview_request():
+                self.send_header("Access-Control-Allow-Origin", self.server.browser_preview_origin)
+
+    def do_OPTIONS(self):
+        methods = self.headers.get_all("Access-Control-Request-Method", [])
+        requested = self.headers.get_all("Access-Control-Request-Headers", [])
+        private = self.headers.get_all("Access-Control-Request-Private-Network")
+        if (len(methods) != 1 or not self.preview_request(methods[0])
+                or len(requested) > 1 or private not in (None, ["true"])):
+            return self.json_response(403, {})
+        headers = [name.strip().lower() for name in requested[0].split(",")] if requested else []
+        if len(headers) != len(set(headers)) or not set(headers) <= self.preview_headers(methods[0]):
+            return self.json_response(403, {})
+        self.preview_preflight_accepted = True
+        self.send_response(204)
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("Access-Control-Allow-Methods", methods[0])
+        if headers:
+            self.send_header("Access-Control-Allow-Headers", ", ".join(sorted(headers)))
+        if private:
+            self.send_header("Access-Control-Allow-Private-Network", "true")
+        self.end_headers()
+
     def end_headers(self):
+        self.add_preview_cors()
         self.send_header("Permissions-Policy", "camera=(self), microphone=(self)")
         self.send_header("Referrer-Policy", "no-referrer")
         self.send_header("X-PT-Revision", "pt-plus-voice-setup-recovery-1")
@@ -193,7 +304,7 @@ class PhonePage(ControlPage):
         return super().do_GET()
 
     def do_POST(self):
-        if not self.host_valid() or self.headers.get_all("Origin") != [self.server.origin]:
+        if not self.host_valid() or not self.post_origin_valid():
             return self.json_response(403, {"message": "Open the workout from its private page."})
         if self.path.startswith("/voice/"):
             return self.handle_voice()

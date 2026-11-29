@@ -286,8 +286,15 @@ class ControlPage(BaseHTTPRequestHandler):
     def host_valid(self):
         return self.headers.get_all("Host") == [self.server.origin.removeprefix("http://")]
 
+    def get_origin_valid(self):
+        return self.headers.get("Sec-Fetch-Site") != "cross-site" or self.path == "/"
+
+    def post_origin_valid(self):
+        return (self.headers.get_all("Origin") == [self.server.origin]
+                and self.headers.get("Sec-Fetch-Site") != "cross-site")
+
     def do_GET(self):
-        if not self.host_valid() or self.headers.get("Sec-Fetch-Site") == "cross-site" and self.path != "/":
+        if not self.host_valid() or not self.get_origin_valid():
             self.respond(403, b"Unavailable")
             return
         assets = {"/workout.js": "text/javascript; charset=utf-8", "/workout.css": "text/css; charset=utf-8"}
@@ -320,8 +327,8 @@ class ControlPage(BaseHTTPRequestHandler):
 
     def do_POST(self):
         lengths = self.headers.get_all("Content-Length", [])
-        if (self.path not in ACTIONS or not self.host_valid() or self.headers.get_all("Origin") != [self.server.origin]
-                or self.headers.get("Sec-Fetch-Site") == "cross-site" or self.headers.get("Transfer-Encoding") is not None
+        if (self.path not in ACTIONS or not self.host_valid() or not self.post_origin_valid()
+                or self.headers.get("Transfer-Encoding") is not None
                 or self.headers.get("Content-Type") != "application/x-www-form-urlencoded"
                 or len(lengths) != 1 or not lengths[0].isdigit() or not 0 < int(lengths[0]) <= 192):
             self.respond(403, b"Use the workout controls on this page.")

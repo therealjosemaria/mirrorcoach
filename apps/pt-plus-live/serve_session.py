@@ -37,7 +37,11 @@ def main():
     parser.add_argument("--duration", default=1800, type=int)
     parser.add_argument("--fixture-voice", action="store_true")
     parser.add_argument("--media-dir")
+    parser.add_argument("--browser-preview-origin")
+    parser.add_argument("--revision")
     args = parser.parse_args()
+    if args.browser_preview_origin and not args.revision:
+        parser.error("--browser-preview-origin requires --revision")
     if port_in_use(status(), args.port):
         raise SystemExit("This private Serve port is already in use.")
     for sig in (signal.SIGINT, signal.SIGTERM, signal.SIGHUP):
@@ -46,6 +50,8 @@ def main():
     with subprocess.Popen(
         [args.runtime, "-uB", str(script), "--model", args.model, "--port", str(args.port), "--duration",
          str(args.duration), *(["--media-dir", args.media_dir] if args.media_dir else []),
+         *(["--browser-preview-origin", args.browser_preview_origin] if args.browser_preview_origin else []),
+         *(["--revision", args.revision] if args.revision else []),
          *(["--fixture-voice"] if args.fixture_voice else [])], stdin=sys.stdin, stdout=subprocess.PIPE, text=True,
     ) as workout:
         try:
