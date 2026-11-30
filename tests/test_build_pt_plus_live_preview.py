@@ -96,6 +96,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
                 headers = headers_for(route)
                 self.assertEqual(headers["Permissions-Policy"], "camera=(), microphone=()")
                 self.assertIn("connect-src 'self' https://d34w7g4gy10iej.cloudfront.net/video/ "
+                              "https://commons.wikimedia.org/w/api.php "
                               "https://upload.wikimedia.org/wikipedia/commons/;",
                               headers["Content-Security-Policy"])
             self.assertIn(self.revision, (output / "preview-config.js").read_text(encoding="utf-8"))

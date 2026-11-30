@@ -128,7 +128,7 @@ def build(destination, origin, revision, *, public=False):
             "Load the Marine sample or paste a supported link to test a video without choosing a file.",
         )
         replay = replay.replace("You can replay the approved Marine and Get Strong with Emily videos by link. For other videos you have permission to use, choose a file below.",
-                                "Use a direct DVIDS or Wikimedia Commons video file link. YouTube watch links require a clip in the PT Plus catalogue.")
+                                "Use a Wikimedia Commons video file page or a direct DVIDS or Commons video link. YouTube watch links require a clip in the PT Plus catalogue.")
     connect_source = "'self'" if public else origin
     csp = (
         "default-src 'none'; script-src 'self'; style-src 'self'; "
@@ -144,11 +144,12 @@ def build(destination, origin, revision, *, public=False):
     }
     replay_headers = [{"key": "Permissions-Policy", "value": "camera=(), microphone=()"}]
     if public:
-        # Only replay can fetch bytes from the two approved public media hosts.
+        # Only replay can look up Commons files or fetch from the approved media hosts.
         del headers["Content-Security-Policy"]
         replay_csp = csp.replace(
             "connect-src 'self';",
             "connect-src 'self' https://d34w7g4gy10iej.cloudfront.net/video/ "
+            "https://commons.wikimedia.org/w/api.php "
             "https://upload.wikimedia.org/wikipedia/commons/;",
         )
         replay_headers.append({"key": "Content-Security-Policy", "value": replay_csp})

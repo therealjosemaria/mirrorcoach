@@ -25,6 +25,7 @@
   const retryAudio = byId("retry-coach-audio");
   const replaySession = document.querySelector('meta[name="replay-session"]');
   const sizeLimit = 64 * 1024 * 1024;
+  const linkedVideoTypes = new Set(["video/mp4", "video/webm", "video/quicktime"]);
   const frameStep = 0.1;
   const batchLimit = 140000;
   const frameBatchType = "application/vnd.ptplus.replay-frames";
@@ -121,17 +122,53 @@
         /^\/video\/\d{4}\/(DOD_\d+)\/\1(?:-\d+x\d+-\d+k)?\.mp4$/.test(pathname)) {
       return {source: reference, name: "DVIDS video", credit: dvidsDisclaimer};
     }
-    if (origin === "https://upload.wikimedia.org" && !/%(?:2f|5c)/i.test(pathname) &&
-        /^\/wikipedia\/commons\/(?:transcoded\/)?[a-f0-9]\/[a-f0-9]{2}\/[^/]+(?:\/[^/]+)?\.(?:mp4|webm|mov)$/i.test(pathname)) {
+    if (isCommonsVideo({origin, pathname})) {
       return {source: reference, name: "Wikimedia Commons video", credit: "Source: Wikimedia Commons."};
     }
     return null;
   }
 
+  function isCommonsVideo({origin, pathname}) {
+    return origin === "https://upload.wikimedia.org" && !/%(?:2f|5c)/i.test(pathname) &&
+      /^\/wikipedia\/commons\/(?:transcoded\/)?[a-f0-9]\/[a-f0-9]{2}\/[^/]+(?:\/[^/]+)?\.(?:mp4|webm|mov)$/i.test(pathname);
+  }
+
+  function commonsFileTitle(reference) {
+    if (!publicReplay || !reference) return null;
+    const {origin, pathname} = new URL(reference);
+    if (origin !== "https://commons.wikimedia.org" || !pathname.startsWith("/wiki/")) return null;
+    try {
+      const title = decodeURIComponent(pathname.slice("/wiki/".length));
+      return title.length <= 260 && /^File:[^/\\|#\[\]{}<>\x00-\x1f\x7f]+\.(?:mp4|webm|mov)$/i.test(title) ? title : null;
+    } catch {
+      return null;
+    }
+  }
+
+  async function resolveCommonsFile(title, options) {
+    const api = new URL("https://commons.wikimedia.org/w/api.php");
+    api.search = new URLSearchParams({
+      action: "query", format: "json", formatversion: "2", origin: "*", redirects: "1",
+      titles: title, prop: "imageinfo", iiprop: "url|mime|size",
+    });
+    const response = await window.fetch(api.href, options);
+    if (!response.ok) throw Error("Commons lookup failed.");
+    const page = (await response.json())?.query?.pages?.[0];
+    const info = page?.imageinfo?.[0];
+    if (page?.ns !== 6 || typeof page.title !== "string" || !info || !linkedVideoTypes.has(info.mime) ||
+        !Number.isInteger(info.size) || info.size <= 0 || info.size > sizeLimit) throw Error("Unsupported Commons file.");
+    const videoURL = new URL(info.url);
+    if (!isCommonsVideo(videoURL) || videoURL.username || videoURL.password) {
+      throw Error("Unexpected Commons media address.");
+    }
+    return {source: videoURL.origin + videoURL.pathname, name: page.title.slice(5).replace(/_/g, " ").replace(/\.[^.]+$/, ""),
+      credit: "Source: Wikimedia Commons."};
+  }
+
   async function readLinkedVideo(response, signal) {
     const type = response.headers.get("Content-Type")?.split(";", 1)[0]?.toLowerCase();
     const length = Number(response.headers.get("Content-Length"));
-    if (!response.ok || !["video/mp4", "video/webm", "video/quicktime"].includes(type) ||
+    if (!response.ok || !linkedVideoTypes.has(type) ||
         !response.body || length > sizeLimit) throw Error("Unsupported video response.");
     const reader = response.body.getReader();
     const parts = [];
@@ -174,12 +211,13 @@
       }
     } catch {}
     const direct = directVideo(url);
-    const entries = direct || !url ? {} : await catalogue;
+    const commons = commonsFileTitle(url);
+    const entries = direct || commons || !url ? {} : await catalogue;
     if (id !== loadID || run) return;
     const item = direct ?? (url && Object.hasOwn(entries, url) ? entries[url] : null);
-    if (!item) {
+    if (!item && !commons) {
       sourceStatus.textContent = publicReplay
-        ? "Use the Marine sample, a direct DVIDS or Wikimedia Commons video link, or choose a file."
+        ? "Use the Marine sample, a Wikimedia Commons video page, a supported direct video link, or choose a file."
         : "PT Plus can only analyze links in its video catalogue. Use Choose a video file for this clip.";
       return;
     }
@@ -189,15 +227,19 @@
     try {
       const signal = AbortSignal.any([request.signal, AbortSignal.timeout(30000)]);
       const options = {cache: "no-store", signal, redirect: "error"};
-      const response = direct ? await window.fetch(direct.source, {
+      const browserOptions = {
         ...options, mode: "cors", credentials: "omit", referrerPolicy: "no-referrer",
-      }) : await fetch(item.path, options);
+      };
+      const linked = commons ? await resolveCommonsFile(commons, browserOptions) : direct;
+      if (id !== loadID || run) return;
+      const response = linked ? await window.fetch(linked.source, browserOptions) : await fetch(item.path, options);
       const blob = await readLinkedVideo(response, signal);
       if (!blob.size) throw Error("Empty video response.");
       if (id === loadID && !run) {
         clearSource();
         file.value = "";
-        chooseVideo(blob, item.name, item.credit);
+        const {name, credit} = linked ?? item;
+        chooseVideo(blob, name, credit);
       }
     } catch {
       request.abort();
