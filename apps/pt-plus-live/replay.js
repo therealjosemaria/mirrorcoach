@@ -393,9 +393,9 @@
     canvas.width = Math.round(video.videoWidth * scale);
     canvas.height = Math.round(video.videoHeight * scale);
     ctx.decoder = document.createElement("video");
-    Object.assign(ctx.decoder, {id: "replay-decoder", muted: true, playsInline: true, preload: "auto", src: objectURL});
-    ctx.decoder.setAttribute("aria-hidden", "true");
+    Object.assign(ctx.decoder, {hidden: true, muted: true, playsInline: true, preload: "auto", src: objectURL});
     document.body.append(ctx.decoder);
+    // WebKit needs an explicit load before seeking its first paused frame.
     ctx.decoder.load();
     ctx.buffer = [];
     ctx.covered = 0;
