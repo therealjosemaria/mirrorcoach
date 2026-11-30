@@ -144,6 +144,9 @@ confirmed video timestamps. Spoken counts use the same timing and prepare the
 next numbers ahead of time. A clear side view can establish a squat from one
 visible hip, knee, and ankle. A short tracking gap can hold an already measured
 squat until a fresh, upright measurement confirms the return on the same leg.
+When the view ends above the ankle, a side-view replay can count from a clearly
+tracked torso, hip and knee after a stable standing setup. It measures lowering,
+bend and return from the visible landmarks.
 Interactive workout rehearsal processes each sample in turn to keep manual
 controls aligned.
 

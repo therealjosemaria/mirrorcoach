@@ -8,6 +8,74 @@ from mirrorcoach.pi_squat_session import Observation, PiSquatSession
 
 
 class ReplayViewChangeTest(TestCase):
+    def test_one_visible_thigh_can_count_with_both_ankles_out_of_frame(self):
+        pose = PiSquatPose.__new__(PiSquatPose)
+        pose.replay_near_edge = True
+        pose.reset()
+        points = [(.5, .45, 0., .95)] * 33
+        points[11] = points[12] = (.51, .24, 0., .95)
+        points[25] = (.51, .72, 0., .95)
+        points[26] = (.5, .72, 0., .4)
+        points[27] = points[28] = (.5, 1.05, 0., .0)
+        world = points.copy()
+        world[24] = (.51, .45, .15, .95)
+        quality = {name: check("green", "Visible") for name in FRAME_CHECKS}
+
+        def observe():
+            return pose.observe_replay_upper_leg(
+                points, quality.copy(), pose.angle_profile.mode, .9, 16 / 9,
+            )
+
+        for _ in range(3):
+            self.assertIsNone(observe())
+        self.assertEqual(observe().angle, 174)
+        self.assertEqual(observe().angle, 180)
+        self.assertEqual(pose.angle_profile.upper_leg_side, 0)
+
+        session = PiSquatSession(replay_tracking=True)
+        session.preview("fixture")
+        seq = 0
+
+        def feed(frames):
+            nonlocal seq
+            for _ in range(frames):
+                seq += 1
+                now = seq / 10
+                session.receive("fixture", seq, now, now, observe())
+
+        feed(5)
+        session.begin(.5)
+        feed(3)
+        standing = points.copy()
+        points[23], points[25] = (.42, .68, 0., .95), (.56, .70, 0., .95)
+        feed(10)
+        self.assertEqual(session.current, 0)
+        points[:] = standing
+        feed(8)
+        self.assertEqual(session.current, 1)
+
+        points[25] = (.56, .70, 0., .2)
+        self.assertFalse(observe().framed)
+
+    def test_partial_body_signal_requires_lowering_and_an_articulated_bend(self):
+        profile = ReplayViewProfile()
+        standing = (.45, 5, .24, 10)
+        for _ in range(4):
+            profile.calibrate_upper_leg(0, standing)
+        self.assertEqual(profile.mode, "upper-leg")
+
+        for observation in (
+            (.46, 12, .24, 83),  # Hip hinge.
+            (.46, 65, .24, 83),  # Knee raise without lowering.
+            (.62, 55, .24, 10),  # Rigid-body displacement and rotation.
+        ):
+            with self.subTest(observation=observation):
+                self.assertGreater(profile.upper_leg_signal(observation), 125)
+
+        self.assertLess(profile.upper_leg_signal((.62, 62, .24, 72)), 100)
+        self.assertLess(profile.upper_leg_signal(standing), 175)
+        self.assertEqual(profile.upper_leg_signal(standing), 180)
+
     def test_side_replay_can_start_with_one_visible_ankle_and_hidden_feet(self):
         pose = PiSquatPose.__new__(PiSquatPose)
         pose.replay_near_edge = True

@@ -208,6 +208,10 @@ class PiSquatPose:
             self.replay_scene = scene
             if cut:
                 observed = replace(observed, replay_view_changed=True, replay_pose_continuity=False)
+            if self.angle_profile.mode == "upper-leg" and observed.framed:
+                # The profile checks the visible head, torso and tracked
+                # thigh. Cropped footwear does not invalidate that evidence.
+                return observed
         bounds = (0., 0., 1., 1.) if self.direct_view else self.mirror_bounds
         if quality["blur"]["state"] == quality["light"]["state"] == "green" and confirmed_crop(points, bounds):
             return replace(observed, confirmed_crop=True, replay_pose_continuity=False)
@@ -259,7 +263,7 @@ class PiSquatPose:
                 return Observation(None, False, quality=quality, replay_view_changed=True)
             if not usable:
                 self.angle_profile.oblique_standing.clear()
-            side_observation = self.observe_replay_view(points, world, geometry, quality, prior_view)
+            side_observation = self.observe_replay_view(points, world, geometry, quality, prior_view, width / height)
             if side_observation is not None:
                 return side_observation
         framed = shoulders_optional or all(inside_frame(points[i]) for i in REQUIRED)
@@ -296,23 +300,30 @@ class PiSquatPose:
                            replay_two_feet_seen=self.replay_near_edge and whole_pose,
                            replay_view_changed=self.replay_near_edge and prior_view is not None and prior_view != self.angle_profile.mode)
 
-    def observe_replay_view(self, points, world, geometry, quality, prior_view):
+    def observe_replay_view(self, points, world, geometry, quality, prior_view, aspect=1.):
         upper_visible = all(inside_direct_view(points[i]) for i in (0, *TORSO))
         if not upper_visible:
             self.replay_full_frames = 0
             self.replay_upper_loss += 1
             self.angle_profile.side_standing.clear()
+            self.angle_profile.upper_leg_standing.clear()
+            self.angle_profile.upper_leg_upright = 0
             if self.replay_upper_loss >= 4:
                 self.reset()
-            if prior_view == "side":
+            if prior_view in ("side", "upper-leg"):
                 return Observation(None, False, quality=quality)
             return None
         self.replay_upper_loss = 0
         self.replay_full_frames = self.replay_full_frames + 1 if all_count_landmarks_inside(points) else 0
         self.replay_full_body_seen |= self.replay_full_frames >= 3
         turn = hip_turn(world) if world else None
+        if prior_view == "upper-leg":
+            return self.observe_replay_upper_leg(points, quality, prior_view, turn, aspect)
         if self.replay_ankle_view or not self.replay_full_body_seen:
-            return self.observe_replay_ankle_view(points, geometry, quality, prior_view, turn)
+            observation = self.observe_replay_ankle_view(points, geometry, quality, prior_view, turn)
+            if observation is not None or self.replay_ankle_view:
+                return observation
+            return self.observe_replay_upper_leg(points, quality, prior_view, turn, aspect)
         candidates = {}
         for side, name in enumerate(("left", "right")):
             angle = geometry[f"{name}_knee_degrees"]
@@ -331,6 +342,31 @@ class PiSquatPose:
         quality["landmarks"] = check("green", "Tracking one visible hip, knee, ankle and shoe in profile.")
         return Observation(angle, True, quality=quality, confirm_upright=True,
                            replay_view_changed=prior_view != self.angle_profile.mode)
+
+    def observe_replay_upper_leg(self, points, quality, prior_view, turn, aspect):
+        profile = self.angle_profile
+        locked = prior_view == "upper-leg"
+        good_view = (turn is not None and turn >= (.55 if locked else .70)
+                     and all(quality[name]["state"] == "green" for name in ("center", "light", "blur")))
+        sides = (profile.upper_leg_side,) if locked else (0, 1)
+        candidates = [
+            side for side in sides if good_view and inside_direct_view(points[25 + side])
+            and (locked or (points[27 + side][1] > .97 and not inside_direct_view(points[27 + side])))
+        ]
+        if not candidates:
+            profile.upper_leg_standing.clear()
+            profile.upper_leg_upright = 0
+            return Observation(None, False, quality=quality) if locked else None
+        side = max(candidates, key=lambda item: points[25 + item][3])
+        measurement = profile.upper_leg_measurement(points, side, aspect)
+        if not locked:
+            profile.calibrate_upper_leg(side, measurement)
+            if profile.mode != "upper-leg":
+                return None
+        quality["body"] = check("green", "Head, torso and the tracked knee are in view.")
+        quality["landmarks"] = check("green", "Tracking the visible hip and thigh for squat counting.")
+        return Observation(profile.upper_leg_signal(measurement), True, quality=quality, confirm_upright=True,
+                           replay_setup_pose=True, replay_view_changed=not locked)
 
     def observe_replay_ankle_view(self, points, geometry, quality, prior_view, turn):
         profile = self.angle_profile

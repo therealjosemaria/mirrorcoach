@@ -1,5 +1,5 @@
 """Compute an independent frontal signal from MediaPipe world landmarks."""
-from math import acos, degrees, dist, hypot, isfinite
+from math import acos, atan2, degrees, dist, hypot, isfinite
 from statistics import median
 
 CHAINS = ((23, 25, 27), (24, 26, 28))
@@ -87,6 +87,49 @@ class ReplayViewProfile:
         self.side_standing = []
         self.oblique_standing = []
         self.oblique_upright = 0
+        self.upper_leg_standing = []
+        self.upper_leg_upright = 0
+
+    @staticmethod
+    def upper_leg_measurement(points, side, aspect):
+        shoulder, hip, knee = (points[index + side] for index in (11, 23, 25))
+        dx, dy = (knee[0] - hip[0]) * aspect, knee[1] - hip[1]
+        ux, uy = (hip[0] - shoulder[0]) * aspect, hip[1] - shoulder[1]
+        tilt = degrees(atan2(abs(dx), dy))
+        flexion = degrees(atan2(abs(ux * dy - uy * dx), ux * dx + uy * dy))
+        return hip[1], tilt, hypot(dx, dy), flexion
+
+    def calibrate_upper_leg(self, side, measurement):
+        hip, tilt, length, flexion = measurement
+        if tilt > 18 or flexion > 30 or length < .12:
+            self.upper_leg_standing.clear()
+            return
+        if self.upper_leg_standing and self.upper_leg_standing[-1][0] != side:
+            self.upper_leg_standing.clear()
+        self.upper_leg_standing = (self.upper_leg_standing + [(side, hip, tilt, length, flexion)])[-4:]
+        _, hips, tilts, lengths, flexions = zip(*self.upper_leg_standing)
+        scale = median(lengths)
+        if (len(hips) == 4 and max(hips) - min(hips) <= .12 * scale
+                and max(tilts) - min(tilts) <= 10 and max(lengths) - min(lengths) <= .15 * scale):
+            self.mode = "upper-leg"
+            self.upper_leg_side = side
+            self.upper_leg_anchor = median(hips), median(tilts), scale, median(flexions)
+            self.upper_leg_standing.clear()
+
+    def upper_leg_signal(self, measurement):
+        hip, tilt, _, flexion = measurement
+        height, standing_tilt, scale, standing_flexion = self.upper_leg_anchor
+        drop = (hip - height) / scale
+        upright = (abs(drop) <= .15 and abs(tilt - standing_tilt) <= 10
+                   and abs(flexion - standing_flexion) <= 18)
+        self.upper_leg_upright = min(2, self.upper_leg_upright + 1) if upright else 0
+        if self.upper_leg_upright == 2:
+            return 180.
+        # Encode depth for the existing counter. Relative torso/thigh flexion
+        # prevents movement of the whole image from supplying the bend.
+        if drop >= .55 and tilt - standing_tilt >= 45 and flexion - standing_flexion >= 35:
+            return 80.
+        return 174. if upright else 145.
 
     def calibrate_oblique(self, turn, knees, points):
         if self.mode is not None:

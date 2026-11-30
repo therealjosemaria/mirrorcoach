@@ -343,7 +343,10 @@
   function showReadiness(ctx, status) {
     const reason = status.counting_status;
     const note = status.vision_ready
-      ? (status.replay_view === "side" ? "Side view ready. Tracking the visible leg." : "Full body ready.")
+      ? ({
+        "side": "Side view ready. Tracking the visible leg.",
+        "upper-leg": "Side view ready. Tracking the hip and knee for counts.",
+      }[status.replay_view] ?? "Full body ready.")
       : ({
           "Turn toward more light.": "This section is too dark to track. If it stays blocked, try a brighter recording.",
           "Move away from the glare.": "Glare makes this section hard to track. If it stays blocked, try another recording.",
