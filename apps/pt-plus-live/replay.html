@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#15191f">
 <meta name="replay-session" content="{{REPLAY_KEY}}">
 <title>Replay · PT Plus</title>
 <link rel="stylesheet" href="/workout.css">
@@ -11,10 +12,11 @@
 <script src="/replay.js" defer></script>
 </head>
 <body>
-<main>
-<header><span>PT PLUS</span><h1>Squat video replay</h1></header>
-<nav aria-label="Video source"><a href="/">Live camera</a> <strong aria-current="page">Upload video</strong></nav>
-<p>Run a private test from a video. PT Plus sends resized frames to your Pi and discards them after processing.</p>
+<main class="replay-page">
+<header><span class="brand">PT PLUS</span></header>
+<h1>Squat video replay</h1>
+<nav class="source-tabs" aria-label="Video source"><a href="/">Live camera</a><strong aria-current="page">Upload video</strong></nav>
+<p class="muted replay-description">Run a private test from a video. PT Plus sends resized frames to your Pi and discards them after processing.</p>
 <section class="camera-panel" aria-label="Replay source">
   <label for="source-link">Paste a video link</label>
   <div class="source-link">
@@ -33,7 +35,7 @@
   <p id="credit" class="muted" hidden></p>
   <video id="replay-view" preload="auto" muted playsinline hidden></video>
 </section>
-<section aria-label="Replay controls">
+<section class="replay-panel" aria-label="Replay controls">
   <label><input type="checkbox" id="full-workout"> Rehearse a complete workout</label>
   <label id="sets-label" for="sets-target" hidden>Sets</label>
   <input id="sets-target" type="number" min="1" max="8" value="4" hidden>
@@ -48,7 +50,7 @@
   <button id="finish-workout" type="button" hidden>End Workout</button>
   <button id="stop" class="stop" type="button" disabled>Stop replay</button>
 </section>
-<section aria-label="Test result">
+<section class="replay-panel" aria-label="Test result">
   <p id="run-status" role="status">Test session is idle.</p>
   <dl class="replay-measures">
     <div><dt>Video time</dt><dd id="video-time">0.0 s</dd></div>

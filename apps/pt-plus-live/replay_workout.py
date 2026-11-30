@@ -218,10 +218,8 @@ class ReplayPage(PhonePage):
             return super().html(code, view, message, draft)
         # Reuse the live HTML exactly, adding only the optional source navigation.
         from mirrorcoach.pi_squat_browser import page
-        markup = page(view, message, draft, phone_camera=True).replace(
+        markup = page(view, message, draft, phone_camera=True, video_replay=True).replace(
             "{{VOICE_KEY}}", self.server.nonce.hex())
-        markup = markup.replace('<section class="camera-panel"', '<nav class="actions" aria-label="Video source">'
-                                '<a href="/replay">Upload video</a></nav><section class="camera-panel"', 1)
         self.respond(code, markup.encode())
 
     def do_GET(self):

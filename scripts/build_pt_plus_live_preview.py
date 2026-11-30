@@ -114,16 +114,11 @@ def build(destination, origin, revision, *, public=False):
     if any(destination.iterdir()):
         raise ValueError("Build to an empty directory to keep unrelated files out of the preview.")
 
-    live = page(INITIAL_VIEW, phone_camera=True).replace(
-        '<section class="camera-panel"',
-        '<nav class="actions" aria-label="Video source"><a href="/replay">Upload video</a></nav>'
-        '<section class="camera-panel"',
-        1,
-    )
+    live = page(INITIAL_VIEW, phone_camera=True, video_replay=True)
     replay = (LIVE / "replay.html").read_text(encoding="utf-8")
     if public:
         live = live.replace('<button type="button" id="camera-on"',
-            '<p class="muted">PT Plus streams camera frames and short voice replies for workout processing during your session.</p>\n'
+            '<p class="muted camera-privacy">PT Plus streams camera frames and short voice replies for workout processing during your session.</p>\n'
             '<button type="button" id="camera-on"', 1)
         replay = replay.replace(REPLAY_DESCRIPTION, "Replay a workout from a video. PT Plus sends resized frames for squat counting.")
         replay = replay.replace('<label for="source-link">', '<div id="public-replay-catalogue" hidden><label for="source-link">', 1)

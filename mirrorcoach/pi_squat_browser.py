@@ -112,7 +112,7 @@ def elapsed(seconds):
     return f"{hours}:{minutes:02d}:{seconds:02d}" if hours else f"{minutes:02d}:{seconds:02d}"
 
 
-def page(view, message="", draft=None, *, demo=False, phone_camera=False):
+def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_replay=False):
     stage, connected = view["stage"], view["connected"]
     online = view.get("online", True)
     label, tone = display_label(view) if online else ("Connection lost", "waiting")
@@ -142,6 +142,9 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False):
           <button id="cancel-manual-start" type="submit" form="finish-form"{hidden(pending)}>Cancel setup</button>
         </section>"""
     scripts = ('<script src="/demo.js" defer></script>' if demo else '') + '<script src="/workout.js" defer></script>'
+    source_tabs = ('<nav class="source-tabs" aria-label="Video source">'
+                   '<strong aria-current="page">Live camera</strong><a href="/replay">Upload video</a></nav>'
+                   if video_replay else '')
     camera = ""
     voice = ""
     framing = "Get your full body in the mirror to begin."
@@ -157,7 +160,7 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False):
 <video id="camera-view" autoplay muted playsinline hidden></video>
 <label for="camera-facing">Camera</label>
 <select id="camera-facing">
-  <option value="default" selected>Default camera (MacBook or webcam)</option>
+  <option value="default" selected>Default camera</option>
   <option value="user">Front camera</option>
   <option value="environment">Rear camera</option>
 </select>
@@ -188,6 +191,7 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False):
         label, tone = "Demo", "waiting"
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#15191f">
 {preview_csp}<title>Squats · PT Plus</title><link rel="stylesheet" href="/workout.css">{scripts}</head>
 <body><main data-stage="{escape(stage)}"{' data-phone-camera' if phone_camera else ''}>
 <header><span class="brand">PT PLUS</span><span id="status" data-tone="{tone}" role="status">{escape(label)}</span></header>
@@ -196,8 +200,14 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False):
 {demo_notice}
 <p role="alert" id="feedback"{hidden(bool(message))}>{escape(message)}</p>
 <p id="connect-note"{hidden(bool(connect) and not connected)}>{connect}</p>
+{source_tabs}
 <div class="workout-layout">
 <div class="workout-main">
+<section id="workout-progress" aria-label="Workout progress" class="stats"{hidden(stage in RUNNING | {"complete", "stopped"})}>
+  <div class="rep-stat"><span>Reps this set</span><strong id="reps-done">{view['current_reps']} <em>/ {view['reps']}</em></strong></div>
+  <div><span>Sets done</span><strong id="sets-done">{view['sets_done']} <em>/ {view['sets']}</em></strong></div>
+  <div class="time"><span>Elapsed time</span><strong id="elapsed" role="timer">{elapsed(view['elapsed'])}</strong></div>
+</section>
 {camera}
 {'<div role="status" aria-label="Coach" id="coach-caption" class="cue" hidden></div>' if phone_camera else ''}
 {'<p id="voice-heard" class="muted" aria-live="polite" hidden></p>' if phone_camera else ''}
@@ -219,11 +229,6 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False):
     <form method="post" action="/finish" id="finish-form"{hidden(stage in SETUP | RUNNING and not (phone_camera and pending))}>{ticket}<button class="stop" type="submit"{disabled(True)}>{'Finish workout' if stage in RUNNING else 'Cancel setup'}</button></form>
     <form method="post" action="/new-workout" id="new-form"{hidden(stage in DONE)}>{ticket}<button class="primary" type="submit"{disabled(True)}>New workout</button></form>
   </div>
-</section>
-<section id="workout-progress" aria-label="Workout progress" class="stats"{hidden(stage in RUNNING | {"complete", "stopped"})}>
-  <div class="time"><span>Elapsed time</span><strong id="elapsed" role="timer">{elapsed(view['elapsed'])}</strong></div>
-  <div><span>Sets done</span><strong id="sets-done">{view['sets_done']} <em>/ {view['sets']}</em></strong></div>
-  <div><span>Reps this set</span><strong id="reps-done">{view['current_reps']} <em>/ {view['reps']}</em></strong></div>
 </section>
 {voice}
 <p class="cue" role="status" id="guidance"{hidden(bool(view['cue']))}>{escape(view['cue'] or '')}</p>

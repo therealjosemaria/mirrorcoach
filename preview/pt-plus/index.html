@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#15191f">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'"><title>Squats · PT Plus</title><link rel="stylesheet" href="/workout.css"><script src="/demo.js" defer></script><script src="/workout.js" defer></script></head>
 <body><main data-stage="initialized">
 <header><span class="brand">PT PLUS</span><span id="status" data-tone="waiting" role="status">Demo</span></header>
@@ -8,8 +9,14 @@
 <p class="muted">Interactive demo. Reps and timing are simulated. No camera or microphone needed.</p><noscript>Enable JavaScript to try the demo.</noscript>
 <p role="alert" id="feedback" hidden></p>
 <p id="connect-note" hidden>Connect your glasses in the iPhone app, then return here.</p>
+
 <div class="workout-layout">
 <div class="workout-main">
+<section id="workout-progress" aria-label="Workout progress" class="stats" hidden>
+  <div class="rep-stat"><span>Reps this set</span><strong id="reps-done">0 <em>/ 6</em></strong></div>
+  <div><span>Sets done</span><strong id="sets-done">0 <em>/ 4</em></strong></div>
+  <div class="time"><span>Elapsed time</span><strong id="elapsed" role="timer">00:00</strong></div>
+</section>
 
 
 
@@ -31,11 +38,6 @@
     <form method="post" action="/finish" id="finish-form" hidden><input type="hidden" name="ticket" value=""><button class="stop" type="submit">Cancel setup</button></form>
     <form method="post" action="/new-workout" id="new-form" hidden><input type="hidden" name="ticket" value=""><button class="primary" type="submit">New workout</button></form>
   </div>
-</section>
-<section id="workout-progress" aria-label="Workout progress" class="stats" hidden>
-  <div class="time"><span>Elapsed time</span><strong id="elapsed" role="timer">00:00</strong></div>
-  <div><span>Sets done</span><strong id="sets-done">0 <em>/ 4</em></strong></div>
-  <div><span>Reps this set</span><strong id="reps-done">0 <em>/ 6</em></strong></div>
 </section>
 
 <p class="cue" role="status" id="guidance" hidden></p>
