@@ -35,6 +35,17 @@
 
 #replay-view { margin: 12px 0 0; }
 
+/* WebKit needs this paused decoder in the layout to prepare frames. */
+#replay-decoder {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+  object-fit: contain;
+}
+
 .replay-measures {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

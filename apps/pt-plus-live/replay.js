@@ -28,6 +28,7 @@
   const batchLimit = 140000;
   const frameBatchType = "application/vnd.ptplus.replay-frames";
   const startingBuffer = 2.4;
+  const maximumStartingBuffer = 7.2;
   const maximumLookahead = 4;
   const canvas = document.createElement("canvas");
   const pixels = canvas.getContext("2d", {alpha: false});
@@ -360,7 +361,8 @@
   async function processAhead(ctx) {
     let batch = await encodeBatch(ctx, 0);
     while (run === ctx && batch.next > batch.first) {
-      if (ctx.covered - video.currentTime >= maximumLookahead) {
+      const limit = ctx.hasPlayed ? maximumLookahead : maximumStartingBuffer;
+      if (ctx.covered - video.currentTime >= limit) {
         await wait(40);
         continue;
       }
@@ -379,6 +381,8 @@
       }
       ctx.buffer.push(...data.frames);
       ctx.covered = batch.next * frameStep;
+      ctx.lastDelivery = performance.now();
+      ctx.firstDelivery ??= {at: ctx.lastDelivery, covered: ctx.covered};
       batch = following;
     }
     ctx.scanned = true;
@@ -389,8 +393,10 @@
     canvas.width = Math.round(video.videoWidth * scale);
     canvas.height = Math.round(video.videoHeight * scale);
     ctx.decoder = document.createElement("video");
-    Object.assign(ctx.decoder, {hidden: true, muted: true, playsInline: true, preload: "auto", src: objectURL});
+    Object.assign(ctx.decoder, {id: "replay-decoder", muted: true, playsInline: true, preload: "auto", src: objectURL});
+    ctx.decoder.setAttribute("aria-hidden", "true");
     document.body.append(ctx.decoder);
+    ctx.decoder.load();
     ctx.buffer = [];
     ctx.covered = 0;
     runStatus.textContent = "Preparing the first few seconds…";
@@ -411,8 +417,16 @@
       if (!video.paused && !ctx.scanned && runway <= .12) {
         video.pause();
         runStatus.textContent = "Waiting for the next pose checks…";
-      } else if (video.paused && (ctx.scanned || runway >= startingBuffer)) {
-        await video.play();
+      } else if (video.paused) {
+        let required = startingBuffer;
+        if (!ctx.hasPlayed && ctx.firstDelivery && ctx.lastDelivery > ctx.firstDelivery.at) {
+          const rate = (ctx.covered - ctx.firstDelivery.covered) * 1000 / (ctx.lastDelivery - ctx.firstDelivery.at);
+          required = Math.min(maximumStartingBuffer, Math.max(required, video.duration * (1 - rate) + .9));
+        }
+        if (ctx.scanned || runway >= required - .001) {
+          ctx.hasPlayed = true;
+          await video.play();
+        }
       }
       await wait(16);
     }
