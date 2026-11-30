@@ -33,7 +33,7 @@ function browser({manual = true, jpegBytes = 80} = {}) {
     "camera-on": target(),
     "camera-off": target(),
     "camera-facing": target({value: "default"}),
-    "camera-status": target(),
+    "camera-status": target({dataset: {}}),
     "camera-detail": target(),
   };
   const main = {dataset: {stage: "setup"}, hasAttribute: () => manual};
@@ -141,8 +141,9 @@ function browser({manual = true, jpegBytes = 80} = {}) {
   }
 
   const frames = () => trace.requests.filter(entry => entry.url === "/camera/frame");
-  const row = (sequence, count, event) => ({
-    sequence, workout: workout(count), events: event === undefined ? [] : [{kind: "count", text: String(event)}],
+  const row = (sequence, count, event, {armed = true, visible = true} = {}) => ({
+    sequence, workout: {...workout(count), count_ready: armed, motion_ready: visible},
+    events: event === undefined ? [] : [{kind: "count", text: String(event)}],
   });
   async function reply(index, rows) {
     frames()[index].reply({frames: rows});
@@ -174,7 +175,46 @@ test("slow acknowledgement leaves capture running and sends only the latest thre
   assert.deepEqual(burst.stamps, [333, 417, 500]);
   await live.reply(1, [live.row(1, 1), live.row(2, 2, 2), live.row(3, 2, 3)]);
   assert.deepEqual(live.trace.sounds, [1, 2], "only the Pi's confirmed count is spoken");
-  assert.match(live.elements["camera-status"].textContent, /frames · 4/);
+  assert.equal(live.elements["camera-status"].dataset.readiness, "green");
+});
+
+test("one start runs before framing and the preview stays in sync as the trainee steps in and out", async () => {
+  const live = browser();
+  const status = live.elements["camera-status"];
+  await live.begin();
+  assert.equal(status.dataset.readiness, "amber");
+  assert.equal(live.frames().length, 1, "start does not require preframing");
+  await live.reply(0, [live.row(0, 0, undefined, {armed: false, visible: false})]);
+  assert.equal(status.dataset.readiness, "amber");
+  await live.advance(90);
+  await live.reply(1, [live.row(1, 0, undefined, {armed: true, visible: false})]);
+  assert.equal(status.dataset.readiness, "amber", "an armed counter by itself cannot make the preview green");
+  await live.advance(90);
+  await live.reply(2, [live.row(2, 0, undefined, {armed: false, visible: true})]);
+  assert.equal(status.dataset.readiness, "amber", "a visible person still has to establish a starting pose");
+  await live.advance(90);
+  await live.reply(3, [live.row(3, 0)]);
+  assert.equal(status.dataset.readiness, "green");
+  await live.advance(90);
+  await live.reply(4, [live.row(4, 1, 1)]);
+  assert.equal(status.dataset.readiness, "green");
+  assert.deepEqual(live.trace.sounds, [1]);
+  await live.advance(90);
+  await live.reply(5, [live.row(5, 1, undefined, {armed: false, visible: false})]);
+  assert.equal(status.dataset.readiness, "amber");
+  await live.advance(90);
+  await live.reply(6, [live.row(6, 1)]);
+  assert.equal(status.dataset.readiness, "green");
+  assert.deepEqual(live.trace.sounds, [1], "reacquisition cannot invent or repeat a rep");
+
+  await live.advance(1100, false);
+  assert.equal(status.dataset.readiness, "amber", "an unchanged camera frame cannot keep a green light");
+  assert.match(status.textContent, /fresh camera frames/);
+  await live.advance(90);
+  await live.reply(7, [live.row(7, 1)]);
+  assert.equal(status.dataset.readiness, "green");
+  await live.finish();
+  assert.equal(status.dataset.readiness, "", "finishing normally is not a camera failure");
 });
 
 test("wire size splits available captures and old captures expire before the next send", async () => {
@@ -206,6 +246,7 @@ test("a malformed suffix leaves every row unapplied and stops capture without re
   assert.equal(live.trace.tracks[0].readyState, "ended");
   assert.equal(live.trace.requests.at(-1).url, "/camera/close");
   assert.match(live.elements["camera-status"].textContent, /Resume camera/);
+  assert.equal(live.elements["camera-status"].dataset.readiness, "red");
 });
 
 test("Finish stops the track and discards pending and late frames before the Pi responds", async () => {

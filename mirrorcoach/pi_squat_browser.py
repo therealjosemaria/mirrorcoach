@@ -169,6 +169,7 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
         camera_hint = ("Keep the camera steady with your squat movement visible." if manual_camera
                        else "Position the camera so your head and shoes are in view.")
         camera_button = "Enable camera and microphone"
+        camera_status = f'<p id="camera-status" role="status">{camera_hint}</p>'
         sound = ""
         stop_camera = '<button type="button" id="camera-off" class="stop" hidden>Stop camera</button>'
         if manual_camera:
@@ -178,15 +179,16 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
                      '<button type="button" id="live-audio-retry" hidden>Enable count audio</button>')
         camera = f"""<section class="camera-panel" aria-label="Live camera">
 <video id="camera-view" autoplay muted playsinline hidden></video>
+{camera_status if manual_camera else ''}
 <label for="camera-facing">Camera</label>
 <select id="camera-facing">
   <option value="default" selected>Default camera</option>
   <option value="user">Front camera</option>
   <option value="environment">Rear camera</option>
 </select>
-<p id="camera-status" role="status">{camera_hint}</p>
+{'' if manual_camera else camera_status}
 <p id="camera-detail" role="status" class="muted"></p>
-<p id="counting-status" role="status" class="muted"></p>
+{'' if manual_camera else '<p id="counting-status" role="status" class="muted"></p>'}
 <button type="button" id="camera-on" class="primary"{hidden(not manual_camera or stage not in DONE)}>{camera_button}</button>
 {stop_camera}{sound}</section>"""
     if phone_camera and not manual_camera:

@@ -14,17 +14,20 @@
   const maxWireBytes = 140000;
   const maxQueuedFrames = 3;
   const maxQueueAge = 400;
+  const previewFreshnessMs = 1000;
   const cameraLost = "Camera disconnected. Workout progress is saved.";
   const canvas = document.createElement("canvas");
   const context = canvas.getContext("2d", {alpha: false});
   let stream, lease, sequence, timer, frameRequest, lastFrame, presented, pending, currentFacing, closing;
   let epoch = 0, samplingStart;
+  let readinessTimer;
   const liveQueue = [];
 
   function detach() {
     epoch += 1;
     countAudio?.pause();
     clearTimeout(timer);
+    clearTimeout(readinessTimer);
     if (frameRequest !== undefined) video.cancelVideoFrameCallback?.(frameRequest);
     frameRequest = presented = undefined;
     liveQueue.length = 0;
@@ -50,14 +53,31 @@
     on.textContent = stage === "active" ? "Resume camera" : "Begin squat workout";
   }
 
-  function stop(message) {
+  function showCameraStatus(message, readiness = "") {
+    if (label.textContent !== message) label.textContent = message;
+    if (manualCamera && label.dataset.readiness !== readiness) label.dataset.readiness = readiness;
+  }
+
+  function showLiveReadiness(view) {
+    clearTimeout(readinessTimer);
+    if (view.stage === "active" && view.count_ready && view.motion_ready) {
+      showCameraStatus("Ready to squat", "green");
+      readinessTimer = setTimeout(() => showCameraStatus("Waiting for fresh camera frames.", "amber"), previewFreshnessMs);
+    } else {
+      const message = view.motion_ready ? "Stand upright to start counting."
+        : "Get into view and stand upright so PT Plus can count.";
+      showCameraStatus(message, "amber");
+    }
+  }
+
+  function stop(message, failed = false) {
     detach();
     video.hidden = true;
     if (off) off.hidden = true;
     on.disabled = false;
     on.hidden = false;
     facing.disabled = false;
-    label.textContent = message;
+    showCameraStatus(message, failed ? "red" : "");
     closeLease(lease);
     lease = currentFacing = undefined;
     updateStartButton();
@@ -140,7 +160,7 @@
   async function sampleLive(expected) {
     if (expected !== epoch || !lease) return;
     if (!liveTrack()) {
-      stop(cameraLost);
+      stop(cameraLost, true);
       return;
     }
     const started = performance.now();
@@ -156,7 +176,7 @@
         void flushLive(expected);
       }
     } catch {
-      if (expected === epoch) stop("The browser could not read fresh camera frames. Tap Resume camera.");
+      if (expected === epoch) stop("The browser could not read fresh camera frames. Tap Resume camera.", true);
       return;
     }
     if (expected === epoch) {
@@ -220,14 +240,14 @@
           || !frames.every((row, index) => validLiveRow(row, first + index))) {
         throw Error("Invalid camera frame receipt");
       }
-      showFramesReceived(first + frameCount - 1);
+      showLiveReadiness(frames.at(-1).workout);
       for (const row of frames) {
         if (expected !== epoch) return;
         publishLive(row, expected);
       }
     } catch {
       // A failed request may already have reached the Pi. The next lease resumes the confirmed count.
-      if (expected === epoch) stop("The camera connection was interrupted. Tap Resume camera.");
+      if (expected === epoch) stop("The camera connection was interrupted. Tap Resume camera.", true);
     } finally {
       clearTimeout(deadline);
       if (pending === request) pending = undefined;
@@ -259,7 +279,7 @@
     }
     stream = candidate;
     const disconnect = () => {
-      if (expected === epoch) stop(cameraLost);
+      if (expected === epoch) stop(cameraLost, true);
     };
     track.addEventListener("ended", disconnect, {once: true});
     track.addEventListener("mute", disconnect, {once: true});
@@ -315,7 +335,7 @@
     on.hidden = true;
     if (off) off.hidden = false;
     facing.disabled = false;
-    label.textContent = message;
+    showCameraStatus(message, "amber");
     if (manualCamera) {
       countAudio?.cameraReady();
       samplingStart = performance.now();
@@ -331,7 +351,7 @@
     on.disabled = facing.disabled = true;
     countAudio?.start();
     detail.textContent = "";
-    label.textContent = "Waiting for camera permission…";
+    showCameraStatus("Waiting for camera permission…", "amber");
     try {
       const ready = connectCamera(requested, expected)
         .then(connected => connected && prepareLease(null, expected));
@@ -339,7 +359,7 @@
       const opened = await ready;
       if (!opened || expected !== epoch) return;
       if (manualCamera) {
-        label.textContent = "Starting squat workout…";
+        showCameraStatus("Starting squat workout…", "amber");
         if (!(await beginSquats(opened.workout, expected)) || expected !== epoch) return;
       }
       resume(requested, expected, "Camera on. Checking for fresh frames…");
@@ -353,7 +373,9 @@
         NotReadableError: "Your browser could not start the camera. Check whether another app is using it.",
         SecurityError: "Open the private Live camera link over HTTPS to enable the camera.",
       };
-      stop(cameraErrors[error?.name] || "Could not connect the camera to PT Plus. Check Tailscale and try again.");
+      const fallback = manualCamera ? "Could not connect the camera to PT Plus. Try again."
+        : "Could not connect the camera to PT Plus. Check Tailscale and try again.";
+      stop(cameraErrors[error?.name] || fallback, true);
     }
   });
 
@@ -366,7 +388,7 @@
     detail.textContent = "";
     detach();
     const expected = epoch;
-    label.textContent = "Switching camera. Workout progress is saved.";
+    showCameraStatus("Switching camera. Workout progress is saved.", "amber");
     try {
       if (!(await prepareLease(previousLease, expected))) return;
       try {
@@ -380,7 +402,7 @@
         resume(previous, expected, "The other camera was unavailable. Original camera restored.");
       }
     } catch {
-      if (expected === epoch) stop("Camera unavailable. Workout progress is saved. Enable the camera to continue.");
+      if (expected === epoch) stop("Camera unavailable. Workout progress is saved. Enable the camera to continue.", true);
     }
   });
 

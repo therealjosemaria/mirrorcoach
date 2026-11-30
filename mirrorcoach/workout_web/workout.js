@@ -48,7 +48,7 @@
     if (view.stage === "active") {
       if (demo) return ["Demo in progress", "live"];
       if (manualCamera) {
-        if (!view.count_ready) return ["Getting ready", "waiting"];
+        if (!view.count_ready || !view.motion_ready) return ["Getting ready", "waiting"];
         return [view.current_reps ? "Counting reps" : "Ready to squat", "live"];
       }
       if (view.camera_reacquiring) return ["Waiting to resume", "waiting"];
@@ -116,7 +116,7 @@
       const dockHasCancel = phoneCamera && (view.manual_start_pending || view.voice_start_pending);
       lookup("finish-form").hidden = dockHasCancel || !(setup.has(stage) || running.has(stage));
     }
-    if (phoneCamera) text(lookup("counting-status"), view.counting_status || "");
+    if (phoneCamera && !manualCamera) text(lookup("counting-status"), view.counting_status || "");
     lookup("connect-note").hidden = phoneCamera || view.connected;
     lookup("workout-actions").hidden = !(setup.has(stage) || running.has(stage) || done.has(stage));
     lookup("new-form").hidden = !done.has(stage);

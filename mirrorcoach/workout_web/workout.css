@@ -259,6 +259,20 @@ li small { display: block; margin-top: 2px; color: var(--muted); line-height: 1.
   background: var(--surface-raised);
 }
 
+[data-manual-camera] #camera-view {
+  outline: 5px solid var(--camera-outline, transparent);
+  outline-offset: -5px;
+}
+
+[data-manual-camera] .camera-panel:has(#camera-status[data-readiness="amber"]) { --camera-outline: #b97000; }
+[data-manual-camera] .camera-panel:has(#camera-status[data-readiness="green"]) { --camera-outline: #23824d; }
+[data-manual-camera] #camera-status[data-readiness="red"] {
+  border: 2px solid var(--danger);
+  border-radius: 10px;
+  padding: 10px 12px;
+  color: var(--danger);
+}
+
 .start-dock {
   position: fixed;
   z-index: 2;
