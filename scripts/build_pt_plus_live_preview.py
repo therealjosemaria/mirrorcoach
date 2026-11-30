@@ -27,8 +27,10 @@ WORKOUT_TRANSPORT = '<script src="/preview-transport.js" defer></script>'
 PUBLIC_ADAPTER = '<script src="/public-transport.js" defer></script>'
 PUBLIC_NOTICE = """<aside id="public-connection-notice" aria-label="Workout service" hidden>
   <p id="public-connection-status" role="status" class="cue"></p>
-  <button id="public-session-reload" type="button" class="primary" hidden>Start a new session</button>
-</aside>"""
+{replay_recovery}</aside>"""
+REPLAY_SESSION_RECOVERY = (
+    '  <button id="public-session-reload" type="button" class="primary" hidden>Start a new session</button>\n'
+)
 REPLAY_DESCRIPTION = "Run a private test from a video. PT Plus sends resized frames to your Pi and discards them after processing."
 PUBLIC_COPY = {
     "camera.js": {
@@ -78,7 +80,8 @@ def hosted_page(markup, token=None, *, public=False):
     markup = markup.replace("<head>", "<head>" + scripts)
     if token is not None:
         markup = markup.replace(token, "")
-    notice = PUBLIC_NOTICE + "\n" if public else ""
+    recovery = REPLAY_SESSION_RECOVERY if token is not None else ""
+    notice = PUBLIC_NOTICE.format(replay_recovery=recovery) + "\n" if public else ""
     markup, replaced = re.subn(r"<main(?=\s|>)", notice + "<main data-preview-app hidden", markup, count=1)
     if replaced != 1 or markup.count("</main>") != 1:
         raise ValueError("The workout controls could not be gated.")

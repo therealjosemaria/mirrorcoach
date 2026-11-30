@@ -49,12 +49,15 @@
     expired = true;
     generation++;
     remember(undefined);
-    // Stop local media using the workout's normal controls before leaving its last view visible.
     window.dispatchEvent(new Event("pt-camera-stop-request"));
+    app.inert = true;
+    if (app.hasAttribute("data-manual-camera")) {
+      window.location.reload();
+      return;
+    }
     const replay = document.getElementById("stop");
     if (replayRecovery) replayRecovery();
     else if (replay && !replay.disabled) replay.click();
-    app.inert = true;
     reload.hidden = false;
     announce(replayRecovery ? "This session expired. Start a new session to replay from the beginning. Your selection and settings stay in this tab." : ended);
     reload.focus?.();
@@ -189,7 +192,7 @@
     }
     return response;
   }
-  reload.addEventListener("click", () => replayRecovery ? renewReplay() : window.location.reload());
+  reload?.addEventListener("click", () => replayRecovery ? renewReplay() : window.location.reload());
   window.ptPlusPublicConnection = Object.freeze({
     starting: "Connecting to PT Plus…",
     revisionMismatch: "PT Plus was updated. Reload this page to reconnect.",

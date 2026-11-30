@@ -117,7 +117,8 @@ The tab also keeps a session proof so it can reconnect to the same workout
 after moving between Wi-Fi and cellular. A successful reconnect preserves
 the workout and its count, and does not renew the workout's maximum lifetime.
 The Pi admits up to six browser sessions per network address and 16 in total.
-Idle browser sessions expire after two minutes. Live Camera and Replay share
+Idle browser sessions expire after two minutes. On expiry, Live Camera stops
+any capture and returns to **Begin squat workout**. Live Camera and Replay share
 one pose-processing slot. The app accepts
 live camera frames and linked-video replay. The public build
 ships without the private video catalogue assets. Do not turn on body or

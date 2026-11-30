@@ -15,7 +15,7 @@ function setup(respond, {publicMode = false, replayActive = false, storage = new
   const gate = {hidden: false};
   const status = {textContent: ""};
   const retry = {hidden: true, addEventListener(_type, fn) { this.click = fn; }};
-  const app = {hidden: true};
+  const app = {hidden: true, hasAttribute(name) { return name === "data-manual-camera" && !replayActive; }};
   const voice = {content: ""};
   const replay = {content: ""};
   const notice = {hidden: true};
@@ -23,12 +23,14 @@ function setup(respond, {publicMode = false, replayActive = false, storage = new
   const reload = {hidden: true, addEventListener(_type, fn) { this.click = fn; }};
   const media = {stopped: 0, reloaded: 0};
   const replayStop = {disabled: false, click() { media.stopped++; }};
+  const replayStart = {disabled: false, focus() {}};
   const document = {
     getElementById(id) {
       return {
         "preview-connect": gate, "preview-connection": status, "preview-retry": retry,
-        "public-connection-notice": notice, "public-connection-status": noticeStatus, "public-session-reload": reload,
+        "public-connection-notice": notice, "public-connection-status": noticeStatus, "public-session-reload": replayActive ? reload : null,
         stop: replayActive ? replayStop : undefined,
+        start: replayActive ? replayStart : undefined,
       }[id];
     },
     querySelector(selector) {
@@ -53,7 +55,7 @@ function setup(respond, {publicMode = false, replayActive = false, storage = new
   if (publicMode) vm.runInContext(publicSource, context);
   vm.runInContext(source, context);
   return {client: window.ptPlusPreview, calls, gate, status, retry, app, voice, replay,
-          notice, noticeStatus, reload, media};
+          notice, noticeStatus, reload, media, publicConnection: window.ptPlusPublicConnection};
 }
 
 const bootstrap = value => ({ok: true, json: async () => value, clone() { return bootstrap(value); }});
@@ -181,32 +183,54 @@ test("public replay catalogue cannot forward an external media request to the ga
   assert.equal(env.calls[1].url, "/api/pt-plus/replay/catalogue");
 });
 
-test("transient failures keep the workout open and expiry ends media once", async () => {
-  for (const [code, replayActive] of [[401, false], [410, true]]) {
+test("temporary failures leave Live open and confirmed expiry automatically reloads once", async () => {
+  for (const code of [401, 410]) {
+    const storage = new Map();
     let response = bootstrap(tickets);
-    const env = setup(() => response, {publicMode: true, replayActive});
+    const env = setup(() => response, {publicMode: true, storage});
     await env.client.ready;
     response = {ok: false, status: 503};
     await env.client.fetch("/api/status");
     assert.equal(env.notice.hidden, false);
-    assert.equal(env.reload.hidden, true);
-    assert.equal(env.app.hidden, false);
-    assert.equal(env.media.stopped, 0);
+    assert.deepEqual(env.media, {stopped: 0, reloaded: 0});
     response = {ok: true, status: 200};
     await env.client.fetch("/api/status");
     assert.equal(env.notice.hidden, true);
     response = {ok: false, status: code};
-    await assert.rejects(env.client.fetch("/api/status"), /session expired/);
-    assert.equal(env.notice.hidden, false);
-    assert.equal(env.reload.hidden, false);
+    const results = await Promise.allSettled([
+      env.client.fetch("/api/status"),
+      env.client.fetch("/camera/frame", {method: "POST"}),
+    ]);
+    assert.ok(results.every(result => result.status === "rejected" && /session expired/.test(result.reason.message)));
     assert.equal(env.app.inert, true);
-    assert.equal(env.app.hidden, false);
+    assert.equal(env.notice.hidden, true);
+    assert.equal(storage.size, 0);
     await assert.rejects(env.client.fetch("/camera/open", {method: "POST"}), /session expired/);
-    assert.deepEqual(env.media, {stopped: 1, reloaded: 0});
-    assert.equal(env.calls.length, code === 401 ? 5 : 4);
-    env.reload.click();
-    assert.equal(env.media.reloaded, 1);
+    assert.deepEqual(env.media, {stopped: 1, reloaded: 1});
+    assert.equal(env.calls.length, code === 401 ? 6 : 5);
   }
+});
+
+test("Replay expiry keeps its in-place recovery and does not reload", async () => {
+  const renewed = {...tickets, voice_session: "d".repeat(32), replay_session: "e".repeat(32)};
+  let response = bootstrap(tickets);
+  const env = setup(() => response, {publicMode: true, replayActive: true});
+  env.replay.content = tickets.replay_session;
+  let recovered = 0;
+  env.publicConnection.onReplayExpiry(() => { recovered++; });
+  await env.client.ready;
+  response = {ok: false, status: 410};
+  await assert.rejects(env.client.fetch("/api/status"), /session expired/);
+  assert.equal(recovered, 1);
+  assert.equal(env.reload.hidden, false);
+  assert.equal(env.app.inert, true);
+  assert.match(env.noticeStatus.textContent, /Your selection and settings stay in this tab/);
+  response = bootstrap(renewed);
+  await env.reload.click();
+  assert.equal(env.app.inert, false);
+  assert.equal(env.reload.hidden, true);
+  assert.equal(env.replay.content, renewed.replay_session);
+  assert.equal(env.media.reloaded, 0);
 });
 
 test("network change reuses one authenticated workout and retries only rejected requests", async () => {

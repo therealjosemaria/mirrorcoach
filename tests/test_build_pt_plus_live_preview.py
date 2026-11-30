@@ -141,10 +141,13 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             live = (output / "index.html").read_text(encoding="utf-8")
             self.assertIn("PT Plus streams camera frames to count reps", live)
             self.assertNotIn("short voice replies", live)
+            self.assertNotIn('id="public-session-reload"', live)
+            self.assertIn('>Begin squat workout</button>', live)
             replay = (output / "replay.html").read_text(encoding="utf-8")
             self.assertIn('id="source-link"', replay)
             self.assertNotIn('id="load-sample"', replay)
             self.assertIn('id="load-link"', replay)
+            self.assertIn('id="public-session-reload"', replay)
             for removed in ('id="paste-link"', 'id="link-help"', 'id="video-source-help"', 'Use a Wikimedia'):
                 self.assertNotIn(removed, replay)
             replay_script = (output / "replay.js").read_text(encoding="utf-8")
