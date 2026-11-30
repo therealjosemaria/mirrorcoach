@@ -822,8 +822,11 @@
       await finish(ctx, message);
     } catch (error) {
       const unavailable = !ctx.lease && error.http === 409;
+      const retryable = [409, 429, 502, 503, 504].includes(error.http)
+        || error instanceof TypeError || ["AbortError", "TimeoutError"].includes(error.name);
       await finish(ctx, unavailable ? "Could not start replay. Close any other workout in this tab or try again shortly."
-        : error.name === "AbortError" ? "The Pi stopped confirming frames." : error.message, {keepSource: unavailable});
+        : retryable ? "Replay was interrupted. Start replay again when the connection is ready."
+        : error.message, {keepSource: retryable});
     }
   });
 

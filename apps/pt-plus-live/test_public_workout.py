@@ -157,6 +157,47 @@ class PublicWorkoutTests(unittest.TestCase):
         self.assertEqual(self.request("GET", "/voice/state")[0], 401)
         self.assertEqual(self.poses, [])
 
+    def test_network_change_resumes_the_same_workout_without_using_a_new_slot(self):
+        self.start_site(max_sessions=2)
+        cookie, boot, _ = self.start()
+        self.start()
+        token = cookie.split("=", 1)[1]
+        camera = json.loads(self.capture_open(cookie)[2])
+        self.assertEqual(self.request("GET", "/api/status", cookie=cookie, client=CLIENT_B)[0], 401)
+        self.assertEqual(self.request("POST", "/sessions", cookie=cookie, client=CLIENT_B)[0], 409)
+        proof = (("X-Voice-Session", boot["voice_session"]),)
+        for invalid_cookie, invalid_proof in ((None, proof), (cookie, (("X-Voice-Session", "f" * 32),))):
+            self.assertEqual(self.request("POST", "/sessions", cookie=invalid_cookie,
+                                          client=CLIENT_B, extra=invalid_proof)[0], 401)
+        with self.site.registry.borrow(token, CLIENT_A):
+            self.assertEqual(self.request("POST", "/sessions", cookie=cookie, client=CLIENT_B, extra=proof)[0], 409)
+
+        form = (("Content-Type", "application/x-www-form-urlencoded"),)
+        selected = self.request("POST", "/squats", cookie=cookie, extra=form,
+                                body=urlencode({"ticket": camera["workout"]["ticket"]}).encode())
+        selected_view = json.loads(selected[2])["view"]
+        plan = self.request("POST", "/begin", cookie=cookie, extra=form,
+                            body=urlencode({"ticket": selected_view["ticket"], "sets": 2, "reps": 5}).encode())
+        self.assertEqual(plan[0], 200)
+        images = [STANDING_JPEG] * 15 + [BOTTOM_JPEG] * 18 + [STANDING_JPEG] * 19
+        for sequence, image in enumerate(images, start=1):
+            headers = (("Content-Type", "image/jpeg"), ("X-PT-Capture", camera["capture"]),
+                       ("X-PT-Sequence", str(sequence)), ("X-PT-Frame-Time", f"{sequence / 12:.3f}"))
+            self.assertEqual(self.request("POST", "/camera/frame", cookie=cookie, body=image, extra=headers)[0], 200)
+        before = json.loads(self.request("GET", "/api/status", cookie=cookie)[2])
+        self.assertEqual((before["current_reps"], before["saved"]), (1, [2, 5]))
+
+        code, headers, response = self.request("POST", "/sessions", cookie=cookie, client=CLIENT_B, extra=proof)
+        self.assertEqual(code, 200)
+        self.assertNotIn("Set-Cookie", headers)
+        self.assertEqual(json.loads(response), boot)
+        self.assertEqual(len(self.site.registry.sessions), 2)
+        self.assertEqual(self.request("GET", "/api/status", cookie=cookie)[0], 401)
+        after = json.loads(self.request("GET", "/api/status", cookie=cookie, client=CLIENT_B)[2])
+        self.assertEqual((after["stage"], after["current_reps"], after["saved"], after["ticket"]),
+                         ("active", 1, [2, 5], before["ticket"]))
+        self.assertEqual(self.request("POST", "/sessions")[0], 429)
+
     def test_two_visitors_keep_separate_pose_camera_workout_and_voice_state(self):
         self.start_site()
         a, boot_a, _ = self.start()

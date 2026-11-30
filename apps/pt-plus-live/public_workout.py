@@ -207,10 +207,15 @@ class WorkoutContext:
 class Session:
     context: WorkoutContext
     bucket: str
+    admission_bucket: str
     idle_at: float
     expires: float
     borrowers: int = 0
     retired: bool = False
+
+
+class SessionNetworkChanged(Exception):
+    pass
 
 
 class SessionRegistry:
@@ -246,18 +251,35 @@ class SessionRegistry:
         with self.lock:
             existing = self.available(token)
             if existing is not None:
-                return (token, existing.context) if existing.bucket == bucket else (None, None)
+                if existing.bucket != bucket:
+                    raise SessionNetworkChanged()
+                return token, existing.context
             # Expired in-flight entries still occupy their slot until the worker exits.
             # Cookie-free callers behind one shared address can have separate
             # sessions. Entries are kept at least until idle expiry, bounding
             # repeated allocations even if callers clear their cookies.
-            if len(self.sessions) >= self.max_sessions or sum(row.bucket == bucket for row in self.sessions.values()) >= 2:
+            if len(self.sessions) >= self.max_sessions or sum(
+                row.admission_bucket == bucket for row in self.sessions.values()
+            ) >= 2:
                 return None, None
             token = secrets.token_urlsafe(32)
             context = self.factory()
             now = self.clock()
-            self.sessions[token] = Session(context, bucket, now + self.idle_seconds, now + self.ttl)
+            self.sessions[token] = Session(context, bucket, bucket, now + self.idle_seconds, now + self.ttl)
             return token, context
+
+    def resume(self, token, bucket, proof):
+        """Move an existing browser session without changing its allocation or hard expiry."""
+        with self.lock:
+            row = self.available(token)
+            if row is None or not secrets.compare_digest(row.context.nonce.hex(), proof):
+                return 401, None
+            if row.bucket != bucket:
+                if row.borrowers:
+                    return 409, None
+                row.bucket = bucket
+            row.idle_at = self.clock() + self.idle_seconds
+            return 200, row.context
 
     @contextmanager
     def borrow(self, token, bucket, *, update=False):
@@ -364,12 +386,25 @@ class PublicPage(ReplayPage):
     def start_session(self, token, bucket):
         if self.headers.get_all("Content-Length") != ["0"] or self.headers.get_all("Transfer-Encoding") is not None:
             return self.json_response(400, {"message": "The workout start request must be empty."})
-        allocated, context = self.server.registry.open(token, bucket)
-        if context is None:
-            self.rate_limited = True
-            return self.json_response(429, {"message": "PT Plus is busy. Please try again shortly."})
-        if allocated != token:
-            self.new_cookie = allocated
+        proof = self.headers.get_all("X-Voice-Session")
+        if proof is not None:
+            if len(proof) != 1 or re.fullmatch(r"[a-f0-9]{32}", proof[0]) is None:
+                return self.json_response(400, {"message": "Invalid workout reconnect request."})
+            status, context = self.server.registry.resume(token, bucket, proof[0])
+            if status == 401:
+                return self.json_response(401, {"message": "The workout could not be resumed."})
+            if status == 409:
+                return self.json_response(409, {"message": "The previous connection is finishing. Try again in a moment."})
+        else:
+            try:
+                allocated, context = self.server.registry.open(token, bucket)
+            except SessionNetworkChanged:
+                return self.json_response(409, {"message": "The network changed. Return to the tab where this workout started."})
+            if context is None:
+                self.rate_limited = True
+                return self.json_response(429, {"message": "PT Plus is busy. Please try again shortly."})
+            if allocated != token:
+                self.new_cookie = allocated
         return self.json_response(200, {"voice_session": context.nonce.hex(), "replay_session": context.replay.nonce.hex(),
                                         "revision": context.git_revision})
 

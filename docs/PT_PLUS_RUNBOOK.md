@@ -123,6 +123,9 @@ voice session they can continue with buttons and re-enable voice when the
 worker returns.
 
 Sessions use a short-lived, in-memory workout with a secure, host-only cookie.
+The tab also keeps a session proof so it can reconnect to the same workout
+after moving between Wi-Fi and cellular. A successful reconnect preserves
+the plan and counts, and does not renew the workout's maximum lifetime.
 The Pi limits admission and active pose and voice workloads. The app accepts
 live video frames, short replies, and linked-video replay. The public build
 ships without the private video catalogue assets. Do not turn on body or

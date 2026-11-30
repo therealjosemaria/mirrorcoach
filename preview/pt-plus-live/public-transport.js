@@ -4,7 +4,10 @@
   const prefix = "/api/pt-plus";
   const busy = "PT Plus is busy. Try again in a moment.";
   const unavailable = "PT Plus could not connect. Check your connection and try again.";
+  const changed = "The network changed. Return to the tab where this workout started.";
   const ended = "This session expired. Start a new session when you’re ready.";
+  const proofStorageKey = "pt-plus-workout-resume";
+  const proofFormat = /^[a-f0-9]{32}$/;
   const notice = document.getElementById("public-connection-notice");
   const status = document.getElementById("public-connection-status");
   const reload = document.getElementById("public-session-reload");
@@ -14,6 +17,19 @@
   let interruptedPath;
   let generation = 0;
   let replayRecovery;
+  let proof, reconnecting, networkVersion = 0;
+  try {
+    const stored = window.sessionStorage?.getItem(proofStorageKey);
+    if (proofFormat.test(stored ?? "")) proof = stored;
+  } catch {}
+
+  function remember(value) {
+    proof = value;
+    try {
+      if (value) window.sessionStorage?.setItem(proofStorageKey, value);
+      else window.sessionStorage?.removeItem(proofStorageKey);
+    } catch {}
+  }
 
   function send(path, options = {}) {
     // WebKit can omit the workout origin on POST when the policy is no-referrer.
@@ -32,6 +48,7 @@
     if (expired) return;
     expired = true;
     generation++;
+    remember(undefined);
     // Stop local media using the workout's normal controls before leaving its last view visible.
     document.getElementById("camera-off")?.click();
     const replay = document.getElementById("stop");
@@ -43,10 +60,55 @@
     reload.focus?.();
   }
 
+  function sessionRequest(signal, key) {
+    return send("/sessions", {method: "POST", body: "", signal,
+      headers: key ? {"X-Voice-Session": key} : undefined});
+  }
+
+  async function resumeRequest(signal, key) {
+    const reply = await sessionRequest(signal, key);
+    if (reply.status !== 409) return reply;
+    await new Promise(resolve => setTimeout(resolve, 250));
+    return sessionRequest(signal, key);
+  }
+
+  function reconnect() {
+    if (reconnecting) return reconnecting;
+    const key = proof;
+    reconnecting = (async () => {
+      const signal = AbortSignal.timeout(6000);
+      const reply = await resumeRequest(signal, key);
+      if (reply.status === 401) return false;
+      if (!reply.ok) throw new Error(unavailable);
+      const session = await reply.json();
+      if (session.revision !== window.ptPlusPreviewConfig.revision ||
+          session.voice_session !== key) throw new Error(unavailable);
+      networkVersion++;
+      announce("");
+      return true;
+    })().finally(() => { reconnecting = undefined; });
+    return reconnecting;
+  }
+
   async function request(path, options) {
     if (expired) throw new Error(ended);
     const sent = generation;
-    const response = await send(path, options);
+    const network = networkVersion;
+    let response;
+    try {
+      response = await send(path, options);
+      if (sent === generation && response.status === 401 && proof &&
+          (network !== networkVersion || await reconnect())) {
+        // The gateway/Pi returned 401 before dispatch. Retry only that
+        // rejected request, never a POST whose transport outcome is unknown.
+        options.signal?.throwIfAborted();
+        if (sent !== generation) throw new Error(ended);
+        response = await send(path, options);
+      }
+    } catch (error) {
+      if (!expired && !options.signal?.aborted) announce(unavailable);
+      throw error;
+    }
     if (sent !== generation) throw new Error(ended);
     if ([401, 410].includes(response.status)) expire();
     if (expired) throw new Error(ended);
@@ -99,12 +161,26 @@
     }
   }
 
-  const bootstrap = signal => send("/sessions", {method: "POST", body: "", signal});
+  async function bootstrap(signal) {
+    let response = await (proof ? resumeRequest(signal, proof) : sessionRequest(signal));
+    if (proof && response.status === 401) {
+      remember(undefined);
+      response = await sessionRequest(signal);
+    }
+    if (response.ok) {
+      const session = await response.clone().json();
+      if (session.revision === window.ptPlusPreviewConfig.revision &&
+          typeof session.voice_session === "string" && proofFormat.test(session.voice_session)) {
+        remember(session.voice_session);
+      }
+    }
+    return response;
+  }
   reload.addEventListener("click", () => replayRecovery ? renewReplay() : window.location.reload());
   window.ptPlusPublicConnection = Object.freeze({
     starting: "Connecting to PT Plus…",
     revisionMismatch: "PT Plus was updated. Reload this page to reconnect.",
-    unavailable: code => code === 429 ? busy : unavailable,
+    unavailable: code => code === 429 ? busy : code === 409 ? changed : unavailable,
     bootstrap,
     onReplayExpiry: onExpiry => { replayRecovery = onExpiry; },
     request,

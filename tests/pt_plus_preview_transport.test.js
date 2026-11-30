@@ -10,7 +10,7 @@ const revision = "a".repeat(40);
 const tickets = {voice_session: "b".repeat(32), replay_session: "c".repeat(32), revision};
 const settle = () => new Promise(resolve => setImmediate(resolve));
 
-function setup(respond, {publicMode = false, replayActive = false} = {}) {
+function setup(respond, {publicMode = false, replayActive = false, storage = new Map()} = {}) {
   const calls = [];
   const gate = {hidden: false};
   const status = {textContent: ""};
@@ -40,19 +40,24 @@ function setup(respond, {publicMode = false, replayActive = false} = {}) {
   const window = {
     ptPlusPreviewConfig: publicMode ? {revision} : {piOrigin: origin, revision},
     location: {reload() { media.reloaded++; }},
+    sessionStorage: {
+      getItem: key => storage.get(key),
+      setItem: (key, value) => storage.set(key, value),
+      removeItem: key => storage.delete(key),
+    },
     fetch(url, options) {
       calls.push({url, options});
       return respond(url, options);
     },
   };
-  const context = vm.createContext({window, document, AbortSignal});
+  const context = vm.createContext({window, document, AbortSignal, setTimeout});
   if (publicMode) vm.runInContext(publicSource, context);
   vm.runInContext(source, context);
   return {client: window.ptPlusPreview, calls, gate, status, retry, app, voice, replay,
           notice, noticeStatus, reload, media};
 }
 
-const bootstrap = value => ({ok: true, json: async () => value});
+const bootstrap = value => ({ok: true, json: async () => value, clone() { return bootstrap(value); }});
 
 test("preview waits for an exact owner-authorized response before opening controls", async () => {
   const env = setup(() => bootstrap(tickets));
@@ -195,8 +200,53 @@ test("transient failures keep the workout open and expiry ends media once", asyn
     assert.equal(env.app.hidden, false);
     await assert.rejects(env.client.fetch("/camera/open", {method: "POST"}), /session expired/);
     assert.deepEqual(env.media, {stopped: 1, reloaded: 0});
-    assert.equal(env.calls.length, 4);
+    assert.equal(env.calls.length, code === 401 ? 5 : 4);
     env.reload.click();
     assert.equal(env.media.reloaded, 1);
   }
+});
+
+test("network change reuses one authenticated workout and retries only rejected requests", async () => {
+  const storage = new Map();
+  let switched = false;
+  let rebound = false;
+  let resumed = 0;
+  const env = setup(async (url, options) => {
+    if (url.endsWith("/sessions")) {
+      if (switched) {
+        assert.equal(options.headers["X-Voice-Session"], tickets.voice_session);
+        resumed++;
+        await settle();
+        rebound = true;
+      }
+      return bootstrap(tickets);
+    }
+    return rebound ? bootstrap({current_reps: 1}) : {ok: false, status: 401};
+  }, {publicMode: true, storage});
+  await env.client.ready;
+  switched = true;
+  const replies = await Promise.all([env.client.fetch("/api/status"), env.client.fetch("/camera/frame", {method: "POST"})]);
+  assert.equal(resumed, 1);
+  assert.equal((await replies[0].json()).current_reps, 1);
+  assert.equal(replies[1].ok, true);
+  assert.equal(env.calls.filter(row => row.url.endsWith("/camera/frame")).length, 2);
+  assert.deepEqual(env.media, {stopped: 0, reloaded: 0});
+  assert.equal(env.app.inert, undefined);
+  assert.equal(env.notice.hidden, true);
+
+  const reload = setup(() => bootstrap(tickets), {publicMode: true, storage});
+  await reload.client.ready;
+  assert.equal(reload.calls[0].options.headers["X-Voice-Session"], tickets.voice_session);
+});
+
+test("unknown outcome of a transport failure does not retry a workout action", async () => {
+  const env = setup(url => {
+    if (url.endsWith("/sessions")) return bootstrap(tickets);
+    throw new Error("Network disconnected");
+  }, {publicMode: true});
+  await env.client.ready;
+  await assert.rejects(env.client.fetch("/finish", {method: "POST"}), /Network disconnected/);
+  assert.equal(env.calls.length, 2);
+  assert.match(env.noticeStatus.textContent, /could not connect/);
+  assert.equal(env.media.stopped, 0);
 });
