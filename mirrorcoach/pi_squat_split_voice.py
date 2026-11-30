@@ -56,9 +56,11 @@ def explicit_plan(text, current_reps):
 class SplitVoiceSquat(GuidedSquat):
     """Validate spoken plans and start only when the Pi has fresh framing."""
 
-    def __init__(self, sets=4, reps=6, *, auto_start_voice_plan=False, manual_counting=False):
+    def __init__(self, sets=4, reps=6, *, auto_start_voice_plan=False, manual_counting=False,
+                 continuous_counting=False):
         self.auto_start_voice_plan = auto_start_voice_plan
         self.manual_counting = manual_counting
+        self.continuous_counting = continuous_counting
         super().__init__(sets, reps)
 
     def reset(self):
@@ -98,7 +100,7 @@ class SplitVoiceSquat(GuidedSquat):
         self.stage = "waiting_plan"
         self.revision += 1
         if self.manual_counting:
-            self.message = "Choose sets and reps, then save setup."
+            self.message = "Start workout when you're ready." if self.continuous_counting else "Choose sets and reps, then save setup."
             return []
         self.message = "Choose the recommended plan or say your target."
         return [self._prompt_cue(now, session, "offer")]
@@ -108,6 +110,8 @@ class SplitVoiceSquat(GuidedSquat):
             raise ValueError("The plan changed. Review it and try again")
 
     def browser_target(self, sets, reps, revision):
+        if self.continuous_counting:
+            raise ValueError("Continuous workouts count without a set or rep target")
         self.check_revision(revision)
         stages = SETUP_STAGES | {"initialized"} if self.manual_counting else SETUP_STAGES
         if self.stage not in stages or type(sets) is not int or type(reps) is not int:
@@ -123,6 +127,13 @@ class SplitVoiceSquat(GuidedSquat):
             self.revision += 1
             return self._start(now, session)
         return self._commit_plan(target, now, session)
+
+    def start_continuous_from_browser(self, revision, now, session):
+        self.check_revision(revision)
+        if self.stage not in SETUP_STAGES | {"initialized"}:
+            raise ValueError("Finish this workout before starting another")
+        self.revision += 1
+        return self._start(now, session)
 
     def begin_from_browser(self, sets, reps, revision, now, session, *, when_framed=False):
         if self.manual_counting:
@@ -156,6 +167,8 @@ class SplitVoiceSquat(GuidedSquat):
             self.clear_start_request("The start request expired. Tap Continue without voice to try again.")
 
     def next_set_from_browser(self, revision, now, session):
+        if self.continuous_counting:
+            raise ValueError("Continuous workouts do not use sets")
         self.check_revision(revision)
         if self.stage != "rest" or not (self.manual_counting or self.checks.vision_qualified(now, session)):
             raise ValueError("Wait for a clear camera view before the next set")
@@ -187,6 +200,10 @@ class SplitVoiceSquat(GuidedSquat):
         started = self.started_at is not None
         self.stage = "stopped" if started else "refused"
         self.message = "Workout ended." if started else "Setup canceled."
+        if self.continuous_counting:
+            self.revision += 1
+            if started:
+                self.message = "Workout complete."
         self.ended_at = now if started else None
         self.finish_offer_until = None
         self.manual_start_until = None
@@ -426,6 +443,9 @@ class SplitVoiceSquat(GuidedSquat):
                 *self._start(now, session)]
 
     def process(self, now, session, events):
+        if self.continuous_counting:
+            warning = self.frame_warning(now, session) if self.stage == "active" else None
+            return [*events, warning] if warning else events
         self.expire_manual_start(now)
         if self.start_pending and self.checks.vision_qualified(now, session):
             return self._start_voice_plan(now, session) if self.voice_start_pending else self._start(now, session)
@@ -462,7 +482,10 @@ class SplitVoiceSquat(GuidedSquat):
         elapsed = 0
         if self.started_at is not None:
             elapsed = (self.ended_at if self.ended_at is not None else now) - self.started_at
+        can_begin = (self.stage in SETUP_STAGES | {"initialized"} if self.continuous_counting
+                     else self.stage in SETUP_STAGES and vision_ready)
         return {**super().status(now, session), "accepted_plan": self.accepted,
+                "continuous_counting": self.continuous_counting,
                 "readback_confirmed": self.readback_confirmed, "pending_playback": self.pending_playback,
                 "reply_purpose": self.reply_purpose if self.prompt_id(now) else None,
                 "finish_pending": self.finish_offer_until is not None,
@@ -471,7 +494,7 @@ class SplitVoiceSquat(GuidedSquat):
                     and self.prompt_id(now) is None and self.checks.rows["audio"]["state"] == "green",
                 "voice_epoch": self.voice_epoch, "vision_ready": vision_ready,
                 "readiness_waits_for_view": self.stage == "waiting_readiness" and self.speech_due == "ready" and not vision_ready,
-                "can_begin": self.stage in SETUP_STAGES and vision_ready,
+                "can_begin": can_begin,
                 "manual_start_pending": self.manual_start_until is not None,
                 "voice_start_pending": self.voice_start_pending,
                 "auto_start_voice_plan": self.auto_start_voice_plan,

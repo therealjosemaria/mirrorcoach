@@ -46,8 +46,8 @@ def main():
                 assets["/replay/assets/" + name + ".mp4"] = movie
     pose = PiSquatPose(args.model, direct_view=True, frontal_profile=True, browser_counting=True)
     try:
-        app = SquatDevelopment(pose, reps=6, sets=4, split_voice=True, phone_tracking=True,
-                               manual_counting=True)
+        app = SquatDevelopment(pose, split_voice=True, phone_tracking=True,
+                               manual_counting=True, continuous_counting=True)
         worker = MacClient(voice.get("port"), voice.get("token"))
         with ReplaySite(app, args.model, f"{host}:{args.port}", owner, args.duration, worker, assets,
                         fixture_voice=args.fixture_voice, browser_preview_origin=args.browser_preview_origin,

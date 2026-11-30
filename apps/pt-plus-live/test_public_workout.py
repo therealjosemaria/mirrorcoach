@@ -72,7 +72,8 @@ class Pose:
 
 
 class PublicWorkoutTests(unittest.TestCase):
-    def start_site(self, *, max_sessions=8, max_models=2, ttl=200, idle=30, manual_live=False):
+    def start_site(self, *, max_sessions=8, max_models=2, ttl=200, idle=30, manual_live=False,
+                   continuous_live=False):
         self.time = 101.
         self.poses = []
         self.worker = Worker()
@@ -87,7 +88,8 @@ class PublicWorkoutTests(unittest.TestCase):
             self.site = PublicSite("test-model", self.worker, origin=ORIGIN, gateway_host=HOST,
                                    revision=REVISION, forward_key=FORWARD_KEY, max_sessions=max_sessions,
                                    max_models=max_models, idle_seconds=idle, ttl=ttl, clock=lambda: self.time,
-                                   pose_factory=pose_factory, manual_live=manual_live)
+                                   pose_factory=pose_factory, manual_live=manual_live,
+                                   continuous_live=continuous_live)
         self.addCleanup(self.site.server_close)
 
     def request(self, method, path, *, client=CLIENT_A, cookie=None, extra=(), body=b"", override=None):
@@ -298,6 +300,110 @@ class PublicWorkoutTests(unittest.TestCase):
                 self.assertEqual(self.request("GET", path, cookie=cookie)[0], 404)
         self.assertEqual(json.loads(self.request("GET", "/replay/catalogue", cookie=cookie)[2]), {})
         self.assertEqual(self.request("GET", "/api/status", cookie=cookie, override={"Origin": "null"})[0], 403)
+
+    def test_continuous_live_counts_beyond_plan_limits_until_explicit_finish(self):
+        self.start_site(manual_live=True, continuous_live=True)
+        self.worker.online = False
+        cookie, _, _ = self.start()
+        form = (("Content-Type", "application/x-www-form-urlencoded"),)
+
+        def control(action, ticket, **fields):
+            return self.request("POST", action, cookie=cookie, extra=form,
+                                body=urlencode({"ticket": ticket, **fields}).encode())
+
+        def status():
+            return json.loads(self.request("GET", "/api/status", cookie=cookie)[2])
+
+        disconnected = status()
+        self.assertFalse(disconnected["can_begin"])
+        self.assertEqual(control("/begin", disconnected["ticket"])[0], 409)
+        camera = json.loads(self.capture_open(cookie)[2])
+        view, lease = camera["workout"], camera["capture"]
+        self.assertTrue(view["continuous_counting"] and view["can_begin"])
+        self.assertFalse(view["vision_ready"])
+        pre_start = view["ticket"]
+        self.assertEqual(control("/save-plan", pre_start, sets=2, reps=1)[0], 409)
+        self.assertEqual(control("/begin", pre_start, sets=2, reps=1)[0], 409)
+        started = control("/begin", pre_start)
+        self.assertEqual(started[0], 200)
+        view = json.loads(started[2])["view"]
+        self.assertEqual((view["stage"], view["saved"], view["current_reps"]), ("active", None, 0))
+        self.assertTrue(view["running"])
+        self.assertFalse(view["manual_start_pending"] or view["voice_start_pending"])
+        self.assertEqual(control("/finish", pre_start)[0], 409)
+        self.assertEqual(control("/begin", view["ticket"])[0], 409)
+        self.assertEqual(control("/next-set", view["ticket"])[0], 409)
+
+        sequence, media_time = 0, 0.
+        count_lines = []
+
+        def frames(image, amount):
+            nonlocal sequence, media_time, view
+            for _ in range(amount):
+                sequence += 1
+                media_time += 1 / 12
+                headers = (("Content-Type", "image/jpeg"), ("X-PT-Sequence", str(sequence)),
+                           ("X-PT-Frame-Time", f"{media_time:.3f}"), ("X-PT-Capture", lease))
+                response = self.request("POST", "/camera/frame", cookie=cookie, extra=headers, body=image)
+                self.assertEqual(response[0], 200)
+                state = json.loads(response[2])
+                for event in state["events"]:
+                    self.assertEqual(event["kind"], "count")
+                    count_lines.append(event["text"])
+                view = state["workout"]
+
+        def reps(amount):
+            for _ in range(amount):
+                frames(BOTTOM_JPEG, 12)
+                frames(STANDING_JPEG, 12)
+
+        frames(STANDING_JPEG, 12)
+        reps(2)
+        frames(STANDING_JPEG, 48)
+        self.assertEqual((view["stage"], view["current_reps"], view["sets_done"]), ("active", 2, 0))
+        # Reconnecting a stream must discard a descent on the prior lens.
+        frames(BOTTOM_JPEG, 12)
+        old_capture = (("X-PT-Capture", lease),)
+        switched = self.request("POST", "/camera/switch", cookie=cookie, extra=old_capture)
+        self.assertEqual(switched[0], 200)
+        camera = json.loads(switched[2])
+        lease, sequence = camera["capture"], 0
+        self.assertEqual(camera["workout"]["current_reps"], 2)
+        self.assertEqual(self.request("POST", "/camera/switch", cookie=cookie, extra=old_capture)[0], 409)
+        frames(STANDING_JPEG, 17)
+        self.assertEqual(view["current_reps"], 2)
+        reps(4)
+        self.assertEqual((view["stage"], view["current_reps"]), ("active", 6))
+
+        self.assertEqual(self.request("POST", "/camera/close", cookie=cookie,
+                                      extra=(("X-PT-Capture", lease),))[0], 200)
+        paused = status()
+        self.assertEqual((paused["stage"], paused["current_reps"]), ("active", 6))
+        self.assertFalse(paused["connected"])
+        camera = json.loads(self.capture_open(cookie)[2])
+        lease, sequence = camera["capture"], 0
+        frames(STANDING_JPEG, 12)
+        reps(27)
+        self.assertEqual((view["stage"], view["current_reps"], view["sets_done"]), ("active", 33, 0))
+        self.assertEqual(count_lines, [str(i) for i in range(1, 34)])
+        active_ticket = view["ticket"]
+        completed = control("/finish", active_ticket)
+        self.assertEqual(completed[0], 200)
+        view = json.loads(completed[2])["view"]
+        self.assertEqual((view["stage"], view["current_reps"], view["message"]), ("stopped", 33, "Workout complete."))
+        self.assertFalse(view["running"])
+        reps(1)
+        self.assertEqual(view["current_reps"], 33)
+        self.assertEqual(control("/new-workout", active_ticket)[0], 409)
+        new = control("/new-workout", view["ticket"])
+        self.assertEqual(new[0], 200)
+        view = json.loads(new[2])["view"]
+        self.assertEqual((view["stage"], view["current_reps"], view["sets_done"]), ("initialized", 0, 0))
+        self.assertEqual(control("/begin", view["ticket"])[0], 200)
+        frames(STANDING_JPEG, 12)
+        reps(1)
+        self.assertEqual((view["stage"], view["current_reps"]), ("active", 1))
+        self.assertEqual(self.worker.health_checks, 0)
 
     def test_manual_live_start_button_uses_current_targets_without_readiness(self):
         self.start_site(manual_live=True)

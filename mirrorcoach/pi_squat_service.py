@@ -45,15 +45,19 @@ ROLE_ROUTES = {
 
 class SquatDevelopment:
     def __init__(self, pose=None, *, sets=4, reps=6, clock=None, split_voice=False, phone_tracking=False,
-                 replay_tracking=False, auto_start_voice_plan=False, manual_counting=False):
+                 replay_tracking=False, auto_start_voice_plan=False, manual_counting=False,
+                 continuous_counting=False):
+        if continuous_counting and not (split_voice and manual_counting):
+            raise ValueError("Continuous counting requires the manual live controls")
         self.pose = pose
         self.phone_tracking = phone_tracking
         self.replay_tracking = replay_tracking
         self.session = PiSquatSession(phone_tracking=phone_tracking, replay_tracking=replay_tracking)
         self.split_voice = split_voice
         self.manual_counting = manual_counting
+        self.continuous_counting = continuous_counting
         self.guided = (SplitVoiceSquat(sets, reps, auto_start_voice_plan=auto_start_voice_plan,
-                                       manual_counting=manual_counting)
+                                       manual_counting=manual_counting, continuous_counting=continuous_counting)
                        if split_voice else GuidedSquat(sets, reps))
         self.clock = clock if clock is not None else time.monotonic
 
@@ -148,6 +152,10 @@ class SquatDevelopment:
                 events = self.guided.voice_reply(body, now, self.session)
             elif self.split_voice and path == "/v1/control/save-plan":
                 events = self.guided.save_browser_plan(body["sets"], body["reps"], body["revision"], now, self.session)
+            elif self.continuous_counting and path == "/v1/control/begin":
+                if set(body) != {"generation", "revision"}:
+                    raise ValueError("Start accepts only the current workout ticket")
+                events = self.guided.start_continuous_from_browser(body["revision"], now, self.session)
             elif self.split_voice and path == "/v1/control/begin":
                 events = self.guided.begin_from_browser(
                     body["sets"], body["reps"], body["revision"], now, self.session,

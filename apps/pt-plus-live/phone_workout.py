@@ -143,6 +143,9 @@ class PhoneServer(ThreadingHTTPServer):
         data["ticket"] = self.token(status)
         if getattr(self, "git_revision", None):
             data["git_revision"] = self.git_revision
+        data["continuous_counting"] = self.pi.app.continuous_counting
+        if data["continuous_counting"]:
+            data["can_begin"] = data["can_begin"] and data["connected"]
         if self.pi.app.manual_counting:
             data["counting_status"] = (
                 "Camera off" if not data["connected"]
@@ -330,8 +333,10 @@ class PhonePage(ControlPage):
             with self.server.pi.lock:
                 if (self.path in {"/save-plan", "/begin"} and self.server.pi.app.manual_counting
                         and self.server.lease is None):
+                    message = ("Enable the camera first." if self.server.pi.app.continuous_counting
+                               else "Enable the camera first, then save setup.")
                     return self.json_response(409, {"view": self.server.view(self.server.pi.status()),
-                                                   "message": "Enable the camera first, then save setup."})
+                                                    "message": message})
                 return super().do_POST()
         try:
             with self.server.pi.lock:
@@ -451,8 +456,8 @@ def main():
         raise SystemExit("A private Pi certificate and owner identity are required")
     model = PiSquatPose(args.model, direct_view=True, frontal_profile=True, browser_counting=True)
     try:
-        app = SquatDevelopment(model, reps=6, sets=4, split_voice=True, phone_tracking=True,
-                               manual_counting=True)
+        app = SquatDevelopment(model, split_voice=True, phone_tracking=True,
+                               manual_counting=True, continuous_counting=True)
         with PhoneServer(app, f"{host}:{args.port}", owner, args.duration, worker=None) as server:
             print(json.dumps({"origin": server.origin, "loopback": server.server_port}), flush=True)
             while monotonic() < server.expires:

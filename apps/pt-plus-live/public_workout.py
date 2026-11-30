@@ -134,7 +134,7 @@ class WorkoutContext:
     browser_preview_origin = None
     assets = {}
 
-    def __init__(self, origin, host, revision, model, resources, *, manual_live=False):
+    def __init__(self, origin, host, revision, model, resources, *, manual_live=False, continuous_live=False):
         self.origin = origin
         self.host = host
         self.git_revision = revision
@@ -142,7 +142,8 @@ class WorkoutContext:
         self.resources = resources
         self.count_audio = resources.count_audio
         self.pi = LocalWorkout(SquatDevelopment(reps=6, sets=4, split_voice=True, phone_tracking=True,
-                                                 auto_start_voice_plan=not manual_live, manual_counting=manual_live))
+                                                 auto_start_voice_plan=not manual_live, manual_counting=manual_live,
+                                                 continuous_counting=continuous_live))
         self.voice = None
         if not manual_live:
             self.voice = self.pi.voice = VoiceLane(self.pi, resources.transcribe, resources.interpret,
@@ -459,7 +460,7 @@ class PublicSite(ThreadingHTTPServer):
 
     def __init__(self, model, worker, *, origin, gateway_host, revision, forward_key, port=0, max_sessions=16,
                  max_models=1, idle_seconds=120, ttl=2700, clock=monotonic, pose_factory=PiSquatPose,
-                 manual_live=False):
+                 manual_live=False, continuous_live=False):
         self.origin = exact_https_origin(origin)
         parsed = urlsplit("https://" + gateway_host)
         if (not parsed.hostname or re.fullmatch(r"[a-z0-9.-]+", parsed.hostname) is None
@@ -475,7 +476,8 @@ class PublicSite(ThreadingHTTPServer):
             raise ValueError("Invalid workout limits")
         resource = WorkoutResources(max_models, worker, pose_factory, clock)
         self.registry = SessionRegistry(
-            lambda: WorkoutContext(self.origin, self.host, self.git_revision, model, resource, manual_live=manual_live),
+            lambda: WorkoutContext(self.origin, self.host, self.git_revision, model, resource,
+                                   manual_live=manual_live, continuous_live=continuous_live),
             max_sessions, idle_seconds, ttl, clock,
         )
         self.slots = BoundedSemaphore(12)
@@ -527,7 +529,7 @@ def main():
     worker = MacClient(mac_port, mac_token)
     with PublicSite(args.model, worker, origin=args.origin, gateway_host=args.gateway_host, revision=args.revision,
                     forward_key=config["forward_key"], port=args.port, max_models=args.max_models,
-                    manual_live=True) as site:
+                    manual_live=True, continuous_live=True) as site:
         print(json.dumps({"loopback": site.server_port, "revision": site.git_revision}), flush=True)
         try:
             while True:

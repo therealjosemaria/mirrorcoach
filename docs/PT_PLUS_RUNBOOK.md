@@ -3,14 +3,15 @@
 ## Run the live browser app
 
 Use the private repository's `codex/pt-plus-live` branch for the live app.
-Adjust sets and reps with the − and + buttons. Targets are saved on that
-device as you change them. Enable the camera, then tap **Start workout**.
-The Pi counts observed squat movement as it gets usable frames. The live page uses manual controls and requests camera permission only.
+Enable the camera, then tap **Start workout**. The Pi counts completed
+squats as it gets usable frames. The running total stays in place while
+you pause. Tap **Finish workout** to end the workout and **New workout**
+to start again at zero. The live page requests camera permission only.
 
 The Pi can count from one clearly tracked shoulder, hip and knee when the
 head or ankles are cropped. It measures a lowering and a return toward the
 starting position. A new lens or an interruption resets partial movement and
-preserves completed reps and sets. **Stop camera** preserves workout progress.
+preserves completed reps. **Stop camera** preserves workout progress.
 
 To start a private route, use a clean committed checkout and supply the SSH
 alias, pinned Pi runtime, pose bundle and an unused private Tailscale port.
@@ -62,7 +63,7 @@ Before enabling media on the real iPhone, verify that the exact hosted URL
 denies a signed-out visit and, with Tailscale connected, that it reaches the Pi
 with the matching revision. Verify that other origins and tailnet identities
 cannot open the session. Then use Safari to test the camera, Start workout,
-counts with usable framing, next set and Stop camera. A browser test across private HTTPS
+counts with usable framing, Finish workout and Stop camera. A browser test across private HTTPS
 origins checks CORS and application behavior. The public-to-private request
 from the approved Vercel origin still needs its own Safari check. If that
 request is blocked, keep using the private workout origin until a protected
@@ -103,13 +104,13 @@ PYTHONPATH=. "$PT_PI_PYTHON" -uB apps/pt-plus-live/public_workout.py \
 ```
 
 Run the Pi process independently. Visitors enable the camera and tap Start
-workout to begin live counting. Manual setup, rest, next set and finish use the
-Pi. Replay speech is available when the optional worker responds.
+workout to begin live counting. The Pi keeps one running rep total until
+Finish workout. Replay speech is available when the optional worker responds.
 
 Sessions use a short-lived, in-memory workout with a secure, host-only cookie.
 The tab also keeps a session proof so it can reconnect to the same workout
 after moving between Wi-Fi and cellular. A successful reconnect preserves
-the plan and counts, and does not renew the workout's maximum lifetime.
+the workout and its count, and does not renew the workout's maximum lifetime.
 The Pi limits admission and active pose and voice workloads. The app accepts
 live camera frames and linked-video replay. The public build
 ships without the private video catalogue assets. Do not turn on body or

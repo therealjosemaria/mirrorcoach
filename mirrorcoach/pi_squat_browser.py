@@ -116,10 +116,6 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
     stage, connected = view["stage"], view["connected"]
     online = view.get("online", True)
     label, tone = display_label(view) if online else ("Connection lost", "waiting")
-    setup_hint = "Start workout when you’re ready." if connected else "Enable the camera to start."
-    plan_action = "/begin" if manual_camera else "/save-plan"
-    saved = f"Saved plan · {view['saved'][0]} × {view['saved'][1]}" if view["saved"] else (
-        setup_hint if manual_camera else "Set your targets, then tap Begin workout.")
     sets, reps = draft or (view["sets"], view["reps"])
     ticket = f'<input type="hidden" name="ticket" value="{escape(view.get("ticket", ""), quote=True)}">'
 
@@ -130,19 +126,9 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
         return "" if enabled and online else " disabled"
 
     def plan_number(field, label, value, maximum):
-        readonly = " readonly" if manual_camera else ""
         number = (f'<input id="{field}" name="{field}" type="number" inputmode="numeric"'
-                  f' min="1" max="{maximum}" step="1" required value="{escape(str(value), quote=True)}"{readonly}>')
-        if not manual_camera:
-            return f'<label for="{field}">{label}{number}</label>'
-        return f'''<div>
-      <label for="{field}">{label}</label>
-      <div class="plan-stepper">
-        <button type="button" data-plan-step="down" aria-controls="{field}" aria-label="Decrease {label.lower()}">−</button>
-        {number}
-        <button type="button" data-plan-step="up" aria-controls="{field}" aria-label="Increase {label.lower()}">+</button>
-      </div>
-    </div>'''
+                  f' min="1" max="{maximum}" step="1" required value="{escape(str(value), quote=True)}">')
+        return f'<label for="{field}">{label}{number}</label>'
 
     select = "" if manual_camera else f"""<form method="post" action="/squats" id="select-form"{hidden(connected and stage == 'initialized')}>
     {ticket}<button type="submit" class="primary"{disabled(connected)}>Select Squats</button></form>"""
@@ -152,9 +138,7 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
     pending = view.get("manual_start_pending") or view.get("voice_start_pending")
     live_start = ""
     plan_begin = f'<button id="begin" class="primary" type="submit" formaction="/begin"{disabled(view["can_begin"])}>Begin workout</button>'
-    if manual_camera:
-        plan_begin = ""
-    elif phone_camera:
+    if phone_camera and not manual_camera:
         plan_begin = ""
         live_start = f"""<section id="manual-start" aria-label="Start workout"
             class="start-dock"{hidden(stage in SETUP)}>
@@ -220,7 +204,33 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
                    'form-action \'none\'; base-uri \'none\'">') if demo else ''
     if demo:
         label, tone = "Demo", "waiting"
-    start_hint = "" if manual_camera else f'<p id="start-hint"{hidden(not view["can_begin"])}>{framing}</p>'
+    if manual_camera:
+        label = "Ready to start" if online and connected and stage not in RUNNING | DONE else label
+        rep_progress = (f'<div class="rep-stat"><span id="reps-done-label">Reps counted</span>'
+                        f'<strong id="reps-done">{view["current_reps"]}</strong></div>')
+        setup_form = f"""<form method="post" action="/begin" id="plan-form"{hidden(connected and stage not in RUNNING | DONE)}>
+    {ticket}<button class="primary" type="submit"{disabled(connected)}>Start workout</button>
+  </form>"""
+        next_form = ""
+        show_finish = stage in RUNNING
+    else:
+        rep_progress = f"""<div class="rep-stat"><span id="reps-done-label">Reps this set</span>
+    <strong id="reps-done">{view["current_reps"]} <em>/ {view["reps"]}</em></strong></div>
+  <div><span>Sets done</span><strong id="sets-done">{view["sets_done"]} <em>/ {view["sets"]}</em></strong></div>"""
+        saved = (f"Saved plan · {view['saved'][0]} × {view['saved'][1]}" if view["saved"]
+                 else "Set your targets, then tap Begin workout.")
+        setup_form = f"""<form method="post" action="/save-plan" id="plan-form" data-draft="{'true' if draft is not None else 'false'}"{hidden(stage in SETUP)}>
+    {ticket}<div class="numbers">{plan_number("sets", "Sets", sets, 8)}
+    {plan_number("reps", "Reps per set", reps, 30)}</div>
+    <p id="saved-plan">{escape(saved)}</p>
+    <p id="start-hint"{hidden(not view["can_begin"])}>{framing}</p>
+{voice_reply}
+    <button type="submit"{disabled(True)}>Save plan</button>
+    {plan_begin}
+  </form>"""
+        next_form = (f'<form method="post" action="/next-set" id="next-form"{hidden(stage == "rest")}>{ticket}'
+                     f'<button class="primary" type="submit"{disabled(view["vision_ready"])}>Start next set</button></form>')
+        show_finish = stage in SETUP | RUNNING and not (phone_camera and pending)
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
@@ -236,8 +246,7 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
 <div class="workout-layout">
 <div class="workout-main">
 <section id="workout-progress" aria-label="Workout progress" class="stats"{hidden(stage in RUNNING | {"complete", "stopped"})}>
-  <div class="rep-stat"><span id="reps-done-label">Reps this set</span><strong id="reps-done">{view['current_reps']} <em>/ {view['reps']}</em></strong></div>
-  <div><span>Sets done</span><strong id="sets-done">{view['sets_done']} <em>/ {view['sets']}</em></strong></div>
+  {rep_progress}
   <div class="time"><span>Elapsed time</span><strong id="elapsed" role="timer">{elapsed(view['elapsed'])}</strong></div>
 </section>
 {camera}
@@ -246,18 +255,10 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
 
 <section aria-label="Workout controls" class="controls">
   {select}
-  <form method="post" action="{plan_action}" id="plan-form" data-draft="{'true' if draft is not None else 'false'}"{hidden(stage in SETUP or manual_camera and stage == 'initialized')}>
-    {ticket}<div class="numbers">{plan_number("sets", "Sets", sets, 8)}
-    {plan_number("reps", "Reps per set", reps, 30)}</div>
-    <p id="saved-plan">{escape(saved)}</p>
-    {start_hint}
-{voice_reply}
-    <button type="submit"{disabled(not manual_camera or connected)}>{'Start workout' if manual_camera else 'Save plan'}</button>
-    {plan_begin}
-  </form>
+  {setup_form}
   <div class="actions"{hidden(stage in SETUP | RUNNING | DONE)} id="workout-actions">
-    <form method="post" action="/next-set" id="next-form"{hidden(stage == 'rest')}>{ticket}<button class="primary" type="submit"{disabled(manual_camera or view['vision_ready'])}>Start next set</button></form>
-    <form method="post" action="/finish" id="finish-form"{hidden(stage in SETUP | RUNNING and not (phone_camera and pending))}>{ticket}<button class="stop" type="submit"{disabled(True)}>{'Finish workout' if stage in RUNNING else 'Cancel setup'}</button></form>
+    {next_form}
+    <form method="post" action="/finish" id="finish-form"{hidden(show_finish)}>{ticket}<button class="stop" type="submit"{disabled(True)}>{'Finish workout' if stage in RUNNING else 'Cancel setup'}</button></form>
     <form method="post" action="/new-workout" id="new-form"{hidden(stage in DONE)}>{ticket}<button class="primary" type="submit"{disabled(True)}>New workout</button></form>
   </div>
 </section>
@@ -372,17 +373,20 @@ class ControlPage(BaseHTTPRequestHandler):
         draft = None
         try:
             form = parse_qs(self.rfile.read(int(lengths[0])).decode("ascii"), strict_parsing=True, max_num_fields=3)
-            fields = {"ticket", "sets", "reps"} if self.path in PLAN_ACTIONS else {"ticket"}
+            app = getattr(self.server.pi, "app", None)
+            continuous_begin = self.path == "/begin" and getattr(app, "continuous_counting", False)
+            plan_action = self.path in PLAN_ACTIONS and not continuous_begin
+            fields = {"ticket", "sets", "reps"} if plan_action else {"ticket"}
             if form.keys() != fields or any(len(values) != 1 for values in form.values()):
                 raise ValueError()
             body = {}
-            if self.path in PLAN_ACTIONS:
+            if plan_action:
                 draft = form["sets"][0], form["reps"][0]
                 if any(re.fullmatch(r"[0-9]{1,2}", n) is None for n in draft):
                     raise ValueError()
                 sets, reps = map(int, draft)
                 body = {"sets": sets, "reps": reps}
-            if self.path == "/begin" and self.allow_queued_start:
+            if self.path == "/begin" and self.allow_queued_start and not continuous_begin:
                 if self.server.lease is None:
                     raise ValueError("Enable the camera before continuing")
                 body["when_framed"] = True
@@ -391,7 +395,7 @@ class ControlPage(BaseHTTPRequestHandler):
                 self.html(409, self.server.view(status), "The plan or glasses changed. Review the current status and try again.", draft)
                 return
             workout = status["workout"]
-            if self.path == "/begin" and not self.allow_queued_start:
+            if self.path == "/begin" and not self.allow_queued_start and not continuous_begin:
                 if (workout["stage"] != "waiting_readiness" or not workout["can_begin"]
                         or tuple(workout["accepted_plan"] or ()) != (sets, reps)):
                     self.html(409, self.server.view(status),

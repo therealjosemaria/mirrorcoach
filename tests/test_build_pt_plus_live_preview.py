@@ -36,13 +36,14 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertIn('>Enable camera</button>', live)
             self.assertIn('action="/begin" id="plan-form"', live)
             self.assertIn('>Start workout</button>', live)
-            for control in ("camera-on", "camera-off", "camera-facing", "next-form", "finish-form"):
+            for control in ("camera-on", "camera-off", "camera-facing", "finish-form", "new-form"):
                 self.assertIn(f'id="{control}"', live)
-            for control in ("select-form", "begin", "mic-enable", "coach-caption", "voice-panel", "listening-indicator"):
+            for control in ("select-form", "sets", "reps", "sets-done", "next-form", "begin",
+                            "mic-enable", "coach-caption", "voice-panel", "listening-indicator"):
                 self.assertNotIn(f'id="{control}"', live)
             self.assertNotIn('/voice-browser.js', live)
             self.assertNotIn('name="voice-session"', live)
-            self.assertIn('id="reps-done-label">Reps this set', live)
+            self.assertIn('id="reps-done-label">Reps counted', live)
             for control in ("source-link", "file", "start", "stop", "coach-caption", "speech"):
                 self.assertIn(f'id="{control}"', replay)
             self.assertIn('href="/replay"', live)
@@ -72,14 +73,17 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
     def test_live_manual_controls_do_not_depend_on_perfect_framing(self):
         view = {**INITIAL_VIEW, "connected": True, "vision_ready": False, "can_begin": False}
         setup = page(view, phone_camera=True, manual_camera=True)
-        self.assertIn('<button type="submit">Start workout</button>', setup)
+        button = '<button class="primary" type="submit">Start workout</button>'
+        self.assertIn(button, setup)
         self.assertNotRegex(setup, r'id="plan-form"[^>]+ hidden')
-        for field, label, maximum in (("sets", "sets", 8), ("reps", "reps per set", 30)):
-            self.assertIn(f'type="button" data-plan-step="down" aria-controls="{field}" aria-label="Decrease {label}"', setup)
-            self.assertIn(f'type="button" data-plan-step="up" aria-controls="{field}" aria-label="Increase {label}"', setup)
-            self.assertRegex(setup, rf'id="{field}" name="{field}"[^>]+min="1" max="{maximum}"[^>]+ readonly')
-        rest = page({**view, "stage": "rest"}, phone_camera=True, manual_camera=True)
-        self.assertRegex(rest, r'id="next-form">[^<]*<input[^>]*><button class="primary" type="submit">Start next set</button>')
+        self.assertRegex(page({**view, "connected": False}, phone_camera=True, manual_camera=True),
+                         r'id="plan-form" hidden')
+        active = page({**view, "stage": "active", "current_reps": 31}, phone_camera=True, manual_camera=True)
+        self.assertIn('<strong id="reps-done">31</strong>', active)
+        self.assertIn('>Finish workout</button>', active)
+        self.assertRegex(active, r'id="plan-form" hidden')
+        for control in ("sets", "reps", "sets-done", "next-form"):
+            self.assertNotIn(f'id="{control}"', active)
         guided = page(view, phone_camera=True)
         self.assertIn("Continue without voice", guided)
         self.assertIn('/voice-browser.js', guided)
