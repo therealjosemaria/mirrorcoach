@@ -34,12 +34,12 @@
   <p id="source-status" role="status">Choose a video to begin.</p>
   <p id="credit" class="muted" hidden></p>
   <video id="replay-view" preload="auto" muted playsinline hidden></video>
-  <dl class="replay-count" id="replay-count" hidden>
-    <dt>Reps counted</dt><dd id="count">0</dd>
-  </dl>
-  <p id="run-status" role="status">Test session is idle.</p>
   <p id="count-state" role="status" class="muted"></p>
 </section>
+<dl class="replay-count" id="replay-count" hidden>
+  <dt>Reps counted</dt><dd id="count">0</dd>
+</dl>
+<p id="run-status" role="status">Test session is idle.</p>
 <section class="replay-panel" aria-label="Replay controls">
   <label><input type="checkbox" id="full-workout"> Rehearse a complete workout</label>
   <label id="sets-label" for="sets-target" hidden>Sets</label>
@@ -59,7 +59,7 @@
   <dl class="replay-measures">
     <div><dt>Video time</dt><dd id="video-time">0.0 s</dd></div>
     <div id="set-measure" hidden><dt>Sets completed</dt><dd id="sets">0</dd></div>
-    <div id="set-reps-measure" hidden><dt>Current set reps</dt><dd id="current-reps">0</dd></div>
+    <div id="set-reps-measure" hidden><dt id="set-reps-label">Current set reps</dt><dd id="current-reps">0</dd></div>
     <div id="timer-measure" hidden><dt>Elapsed workout time</dt><dd id="timer">0:00</dd></div>
     <div><dt>Frames processed</dt><dd id="frames">0</dd></div>
   </dl>

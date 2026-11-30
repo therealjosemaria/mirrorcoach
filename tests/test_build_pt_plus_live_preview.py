@@ -108,7 +108,8 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertNotIn('id="load-sample"', replay)
             self.assertNotIn('id="file" type="file"', replay)
             self.assertIn('id="full-workout"', replay)
-            self.assertRegex(replay, r'id="replay-view"[^\n]*\n  <dl[^\n]*id="replay-count"')
+            self.assertRegex(replay, r'</section>\n<dl[^\n]*id="replay-count"[^\n]*\n  <dt>Reps counted</dt><dd id="count">0</dd>')
+            self.assertIn('id="set-reps-label">Current set reps', replay)
             for html in (live, replay):
                 self.assertLess(html.index("/public-transport.js"), html.index("/preview-transport.js"))
                 self.assertEqual(html.index('<main'), html.index('<main data-preview-app hidden'))

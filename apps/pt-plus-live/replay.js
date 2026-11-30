@@ -395,8 +395,10 @@
       nextSet.disabled = data.paused || !status.vision_ready || !status.current_reps;
       endWorkout.hidden = !setup && !usable;
       endWorkout.disabled = data.paused;
-      byId("sets").textContent = String(status.sets_done);
-      byId("current-reps").textContent = String(status.current_reps);
+      const finishedSet = status.stage === "rest" || status.stage === "complete";
+      showStatus(byId("sets"), String(status.sets_done));
+      showStatus(byId("set-reps-label"), finishedSet ? "Last set reps" : "Current set reps");
+      showStatus(byId("current-reps"), String(finishedSet ? data.completed_sets.at(-1) ?? 0 : status.current_reps));
       byId("timer").textContent = Math.floor(status.elapsed / 60) + ":" + String(status.elapsed % 60).padStart(2, "0");
       if (plan && run.revision !== status.revision && setup) {
         [sets.value, target.value] = plan;
@@ -783,6 +785,10 @@
     byId("replay-count").hidden = false;
     byId("count").textContent = "0";
     byId("frames").textContent = "0";
+    showStatus(byId("sets"), "0");
+    showStatus(byId("set-reps-label"), "Current set reps");
+    showStatus(byId("current-reps"), "0");
+    showStatus(byId("timer"), "0:00");
     byId("video-time").textContent = "0.0 s";
     byId("guidance").textContent = "";
     showStatus(countState, "");
@@ -808,7 +814,12 @@
         await playTimedReplay(ctx);
         if (run === ctx) await Promise.race([ctx.countPlayback, wait(1500)]);
       }
-      await finish(ctx, ctx.everActive ? "Replay finished." : "Counting never started. The recording needs a clear squat view.");
+      const finalStage = ctx.workout?.stage;
+      const message = ctx.full && finalStage === "complete" ? "Workout complete."
+        : ctx.full && finalStage === "stopped" ? "Workout ended."
+        : !ctx.everActive ? "Counting never started. The recording needs a clear squat view."
+        : ctx.full ? "Video ended before the workout was complete." : "Replay finished.";
+      await finish(ctx, message);
     } catch (error) {
       const unavailable = !ctx.lease && error.http === 409;
       await finish(ctx, unavailable ? "Could not start replay. Close any other workout in this tab or try again shortly."
