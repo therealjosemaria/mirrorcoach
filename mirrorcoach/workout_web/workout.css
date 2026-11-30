@@ -379,3 +379,10 @@ main[data-live-layout] .workout-side details { margin-top: 12px; }
   font-size: clamp(2.25rem, 10.5vw, 4rem);
   line-height: 1.04;
 }
+
+@media (max-height: 460px) {
+  main[data-live-layout] .workout-layout { margin-top: 6px; }
+  [data-live-layout] .camera-frame:has(#camera-view:not([hidden])) { margin-bottom: 8px; }
+  [data-live-layout] .stats > div { padding-block: 6px; }
+  [data-live-layout] .stats strong { font-size: 2rem; }
+}
