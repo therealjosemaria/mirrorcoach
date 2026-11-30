@@ -204,7 +204,7 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
 <div class="workout-layout">
 <div class="workout-main">
 <section id="workout-progress" aria-label="Workout progress" class="stats"{hidden(stage in RUNNING | {"complete", "stopped"})}>
-  <div class="rep-stat"><span>Reps this set</span><strong id="reps-done">{view['current_reps']} <em>/ {view['reps']}</em></strong></div>
+  <div class="rep-stat"><span id="reps-done-label">Reps this set</span><strong id="reps-done">{view['current_reps']} <em>/ {view['reps']}</em></strong></div>
   <div><span>Sets done</span><strong id="sets-done">{view['sets_done']} <em>/ {view['sets']}</em></strong></div>
   <div class="time"><span>Elapsed time</span><strong id="elapsed" role="timer">{elapsed(view['elapsed'])}</strong></div>
 </section>

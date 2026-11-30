@@ -35,6 +35,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertIn('name="replay-session" content=""', replay)
             for control in ("camera-on", "mic-enable", "coach-caption", "begin", "finish-form"):
                 self.assertIn(f'id="{control}"', live)
+            self.assertIn('id="reps-done-label">Reps this set', live)
             for control in ("source-link", "file", "full-workout", "start", "stop", "pause"):
                 self.assertIn(f'id="{control}"', replay)
             self.assertIn('href="/replay"', live)

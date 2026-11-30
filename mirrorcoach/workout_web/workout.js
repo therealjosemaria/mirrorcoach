@@ -92,7 +92,9 @@
     lookup("workout-progress").hidden = !(running.has(stage) || stage === "complete" || stage === "stopped");
     text(lookup("elapsed"), elapsed(view.elapsed));
     text(lookup("sets-done"), `${view.sets_done} / ${view.sets}`);
-    text(lookup("reps-done"), `${view.current_reps} / ${view.reps}`);
+    const completedFinalSet = phoneCamera && stage === "complete";
+    text(lookup("reps-done-label"), completedFinalSet ? "Reps in final set" : "Reps this set");
+    text(lookup("reps-done"), `${completedFinalSet ? view.reps : view.current_reps} / ${view.reps}`);
     if (phoneCamera) text(lookup("counting-status"), view.counting_status || "");
     text(lookup("saved-plan"), view.saved ? `Saved plan · ${view.saved[0]} × ${view.saved[1]}` : phoneCamera ? "Set your targets, then tap Continue without voice." : "Set your targets, then tap Begin workout.");
     lookup("connect-note").hidden = phoneCamera || view.connected;
