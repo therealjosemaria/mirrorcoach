@@ -43,6 +43,7 @@ class Observation:
     replay_setup_pose: bool = False
     replay_profile_ankle: bool = False
     replay_ankle_jitter: bool = False
+    replay_upper_leg: bool = False
 
 
 class PiSquatSession:
@@ -81,6 +82,7 @@ class PiSquatSession:
         self.trusted_motion = None
         self.replay_pose_gap_started = None
         self.replay_profile_ankle_gap = False
+        self.replay_upper_leg_gap_started = None
         self.replay_setup_angles = deque(maxlen=READY_FRAMES)
 
     def preview(self, generation):
@@ -199,7 +201,25 @@ class PiSquatSession:
             self._reset_motion()
             self.ready_frames = 0
             fresh_motion = False
-        if (not framed and observation.replay_pose_continuity and self.started and not self.resting
+        # Keep a measured squat bottom through one brief, implausible thigh
+        # estimate. Do not use that estimate to arm or complete a repetition.
+        upper_leg = self.replay_tracking and observation.replay_upper_leg
+        upper_gap = self.replay_upper_leg_gap_started
+        if (upper_leg and not framed and observation.replay_pose_continuity
+                and not observation.confirmed_crop and self.started and not self.resting
+                and self.pending_upright and fresh_motion and not disconnected):
+            last_good = self.trusted_motion[0] if upper_gap is None else upper_gap
+            if seconds - last_good <= FRAME_GAP:
+                self.replay_upper_leg_gap_started = last_good
+                self.ready_frames = 0
+                self.framed = False
+                return []
+        if upper_gap is not None:
+            self.replay_upper_leg_gap_started = None
+            if not (upper_leg and framed and seconds - upper_gap <= FRAME_GAP):
+                self._reset_motion()
+                fresh_motion = False
+        if (not upper_leg and not framed and observation.replay_pose_continuity and self.started and not self.resting
                 and (self.pending_upright or self.armed and observation.replay_two_feet_seen)
                 and fresh_motion and not disconnected):
             if self.replay_pose_gap_started is None:

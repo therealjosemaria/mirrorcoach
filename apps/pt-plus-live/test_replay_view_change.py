@@ -21,9 +21,9 @@ class ReplayViewChangeTest(TestCase):
         world[24] = (.51, .45, .15, .95)
         quality = {name: check("green", "Visible") for name in FRAME_CHECKS}
 
-        def observe():
+        def observe(turn=.9):
             return pose.observe_replay_upper_leg(
-                points, quality.copy(), pose.angle_profile.mode, .9, 16 / 9,
+                points, quality.copy(), pose.angle_profile.mode, turn, 16 / 9,
             )
 
         for _ in range(3):
@@ -36,26 +36,68 @@ class ReplayViewChangeTest(TestCase):
         session.preview("fixture")
         seq = 0
 
-        def feed(frames):
+        def feed(frames, turn=.9):
             nonlocal seq
             for _ in range(frames):
                 seq += 1
                 now = seq / 10
-                session.receive("fixture", seq, now, now, observe())
+                session.receive("fixture", seq, now, now, observe(turn))
 
         feed(5)
         session.begin(.5)
         feed(3)
         standing = points.copy()
         points[23], points[25] = (.42, .68, 0., .95), (.56, .70, 0., .95)
-        feed(10)
+        feed(5)
+        self.assertTrue(session.pending_upright)
+        knee = points[25]
+        points[25] = (.425, .685, 0., .95)
+        glitch = observe(.37)
+        self.assertFalse(glitch.framed)
+        self.assertTrue(glitch.replay_upper_leg and glitch.replay_pose_continuity)
+        feed(1, .37)
+        self.assertTrue(session.pending_upright)
+        points[25] = knee
+        turned = observe(.37)
+        self.assertFalse(turned.framed or turned.replay_pose_continuity)
+        feed(4)
         self.assertEqual(session.current, 0)
         points[:] = standing
         feed(8)
         self.assertEqual(session.current, 1)
 
         points[25] = (.56, .70, 0., .2)
-        self.assertFalse(observe().framed)
+        obscured = observe()
+        self.assertFalse(obscured.framed or obscured.replay_pose_continuity)
+
+    def test_upper_leg_gap_does_not_join_motion_across_a_cut_or_missing_tracking(self):
+        for missing, same_profile, cut, expected in (
+            (1, True, False, 1), (2, True, False, 0), (1, False, False, 0), (1, True, True, 0),
+        ):
+            with self.subTest(missing=missing, same_profile=same_profile, cut=cut):
+                session = PiSquatSession(replay_tracking=True)
+                session.preview("fixture")
+                sequence = 0
+
+                def feed(observation, frames=1):
+                    nonlocal sequence
+                    for _ in range(frames):
+                        sequence += 1
+                        now = sequence / 10
+                        session.receive("fixture", sequence, now, now, observation)
+
+                upright = Observation(180, True, confirm_upright=True, replay_upper_leg=True)
+                feed(upright, 4)
+                session.begin(.4)
+                feed(upright, 3)
+                feed(Observation(80, True, confirm_upright=True, replay_upper_leg=True), 8)
+                self.assertTrue(session.pending_upright)
+                feed(Observation(None, False, replay_pose_continuity=True, replay_upper_leg=True), missing)
+                self.assertEqual(session.current, 0)
+                feed(Observation(180, True, confirm_upright=True, replay_upper_leg=same_profile,
+                                 replay_view_changed=cut))
+                feed(upright, 4)
+                self.assertEqual(session.current, expected)
 
     def test_partial_body_signal_requires_lowering_and_an_articulated_bend(self):
         profile = ReplayViewProfile()

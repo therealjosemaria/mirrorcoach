@@ -146,7 +146,10 @@ visible hip, knee, and ankle. A short tracking gap can hold an already measured
 squat until a fresh, upright measurement confirms the return on the same leg.
 When the view ends above the ankle, a side-view replay can count from a clearly
 tracked torso, hip and knee after a stable standing setup. It measures lowering,
-bend and return from the visible landmarks.
+bend and return from the visible landmarks. If a single thigh estimate jumps
+after a measured squat bottom, the counter can wait up to 250 ms for reliable
+measurements on the same side. A camera cut or a missing tracked knee clears
+the partial movement.
 Interactive workout rehearsal processes each sample in turn to keep manual
 controls aligned.
 
