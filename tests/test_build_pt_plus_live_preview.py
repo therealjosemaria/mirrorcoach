@@ -34,8 +34,8 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertIn('name="replay-session" content=""', replay)
             self.assertIn('data-manual-camera', live)
             self.assertIn('>Enable camera</button>', live)
-            self.assertIn('action="/save-plan" id="plan-form"', live)
-            self.assertIn('>Save setup</button>', live)
+            self.assertIn('action="/begin" id="plan-form"', live)
+            self.assertIn('>Start workout</button>', live)
             for control in ("camera-on", "camera-off", "camera-facing", "next-form", "finish-form"):
                 self.assertIn(f'id="{control}"', live)
             for control in ("select-form", "begin", "mic-enable", "coach-caption", "voice-panel", "listening-indicator"):
@@ -72,7 +72,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
     def test_live_manual_controls_do_not_depend_on_perfect_framing(self):
         view = {**INITIAL_VIEW, "connected": True, "vision_ready": False, "can_begin": False}
         setup = page(view, phone_camera=True, manual_camera=True)
-        self.assertIn('<button type="submit">Save setup</button>', setup)
+        self.assertIn('<button type="submit">Start workout</button>', setup)
         self.assertNotRegex(setup, r'id="plan-form"[^>]+ hidden')
         for field, label, maximum in (("sets", "sets", 8), ("reps", "reps per set", 30)):
             self.assertIn(f'type="button" data-plan-step="down" aria-controls="{field}" aria-label="Decrease {label}"', setup)

@@ -298,6 +298,20 @@ class PublicWorkoutTests(unittest.TestCase):
         self.assertEqual(json.loads(self.request("GET", "/replay/catalogue", cookie=cookie)[2]), {})
         self.assertEqual(self.request("GET", "/api/status", cookie=cookie, override={"Origin": "null"})[0], 403)
 
+    def test_manual_live_start_button_uses_current_targets_without_readiness(self):
+        self.start_site(manual_live=True)
+        self.worker.online = False
+        cookie, _, _ = self.start()
+        camera = json.loads(self.capture_open(cookie)[2])
+        result = self.request("POST", "/begin", cookie=cookie,
+                              extra=(("Content-Type", "application/x-www-form-urlencoded"),),
+                              body=urlencode({"ticket": camera["workout"]["ticket"], "sets": 3, "reps": 8}).encode())
+        self.assertEqual(result[0], 200)
+        view = json.loads(result[2])["view"]
+        self.assertEqual((view["stage"], view["saved"]), ("active", [3, 8]))
+        self.assertFalse(view["vision_ready"] or view["manual_start_pending"])
+        self.assertEqual(self.worker.health_checks, 0)
+
     def test_manual_live_save_starts_without_frames_or_a_worker(self):
         self.start_site(manual_live=True)
         self.worker.online = False

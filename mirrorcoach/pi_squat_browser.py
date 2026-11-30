@@ -116,7 +116,8 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
     stage, connected = view["stage"], view["connected"]
     online = view.get("online", True)
     label, tone = display_label(view) if online else ("Connection lost", "waiting")
-    setup_hint = ("Save setup to start the workout." if connected else "Enable the camera, then save your setup.")
+    setup_hint = "Start workout when you’re ready." if connected else "Enable the camera to start."
+    plan_action = "/begin" if manual_camera else "/save-plan"
     saved = f"Saved plan · {view['saved'][0]} × {view['saved'][1]}" if view["saved"] else (
         setup_hint if manual_camera else "Set your targets, then tap Begin workout.")
     sets, reps = draft or (view["sets"], view["reps"])
@@ -245,13 +246,13 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
 
 <section aria-label="Workout controls" class="controls">
   {select}
-  <form method="post" action="/save-plan" id="plan-form" data-draft="{'true' if draft is not None else 'false'}"{hidden(stage in SETUP or manual_camera and stage == 'initialized')}>
+  <form method="post" action="{plan_action}" id="plan-form" data-draft="{'true' if draft is not None else 'false'}"{hidden(stage in SETUP or manual_camera and stage == 'initialized')}>
     {ticket}<div class="numbers">{plan_number("sets", "Sets", sets, 8)}
     {plan_number("reps", "Reps per set", reps, 30)}</div>
     <p id="saved-plan">{escape(saved)}</p>
     {start_hint}
 {voice_reply}
-    <button type="submit"{disabled(not manual_camera or connected)}>{'Save setup' if manual_camera else 'Save plan'}</button>
+    <button type="submit"{disabled(not manual_camera or connected)}>{'Start workout' if manual_camera else 'Save plan'}</button>
     {plan_begin}
   </form>
   <div class="actions"{hidden(stage in SETUP | RUNNING | DONE)} id="workout-actions">

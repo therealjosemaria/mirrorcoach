@@ -12,8 +12,10 @@
   const main = document.querySelector("main");
   const phoneCamera = main.hasAttribute("data-phone-camera");
   const manualCamera = main.hasAttribute("data-manual-camera");
-  const saveSetup = manualCamera ? plan.querySelector('button[type="submit"]') : null;
+  const startWorkout = manualCamera ? plan.querySelector('button[type="submit"]') : null;
   const planSteps = plan.querySelectorAll("[data-plan-step]");
+  const planFields = [sets, reps];
+  const planKey = "pt-plus-live-targets";
   const setup = new Set(["waiting_plan", "waiting_readiness"]);
   const running = new Set(["active", "rest"]);
   const done = new Map([["complete", "Complete"], ["stopped", "Ended"], ["refused", "Canceled"]]);
@@ -22,6 +24,20 @@
   let online = true;
   let actionPending = false;
   let actionSequence = 0;
+  let rememberedPlan = null;
+
+  if (manualCamera) {
+    try {
+      const stored = JSON.parse(localStorage.getItem(planKey));
+      if (Array.isArray(stored) && stored.length === planFields.length && stored.every((value, i) =>
+        Number.isInteger(value) && value >= Number(planFields[i].min) && value <= Number(planFields[i].max))) {
+        rememberedPlan = stored;
+        if (!draft && (main.dataset.stage === "initialized" || setup.has(main.dataset.stage))) {
+          [sets.value, reps.value] = rememberedPlan;
+        }
+      }
+    } catch {}
+  }
 
   if (phoneCamera) {
     const desktop = matchMedia("(min-width: 960px)");
@@ -67,14 +83,14 @@
 
   function applyFormState(view) {
     if (!draft) {
-      sets.value = view.sets;
-      reps.value = view.reps;
+      const saved = manualCamera && (view.stage === "initialized" || setup.has(view.stage)) && rememberedPlan;
+      [sets.value, reps.value] = saved || [view.sets, view.reps];
     }
     const valid = sets.validity.valid && reps.validity.valid;
     if (manualCamera) {
-      saveSetup.disabled = !online || actionPending || !view.connected || !valid;
+      startWorkout.disabled = !online || actionPending || !view.connected || !valid;
       updatePlanSteps();
-      text(saveSetup, actionPending ? "Saving setup…" : "Save setup");
+      text(startWorkout, actionPending ? "Starting workout…" : "Start workout");
       return;
     }
     const pendingStart = view.manual_start_pending || view.voice_start_pending;
@@ -116,7 +132,7 @@
     text(lookup("reps-done-label"), completedFinalSet ? "Reps in final set" : "Reps this set");
     text(lookup("reps-done"), `${completedFinalSet ? view.reps : view.current_reps} / ${view.reps}`);
     if (phoneCamera) text(lookup("counting-status"), view.counting_status || "");
-    const hint = manualCamera ? (view.connected ? "Save setup to start the workout." : "Enable the camera, then save your setup.")
+    const hint = manualCamera ? (view.connected ? "Start workout when you’re ready." : "Enable the camera to start.")
       : phoneCamera ? "Set your targets, then tap Continue without voice." : "Set your targets, then tap Begin workout.";
     text(lookup("saved-plan"), view.saved ? `Saved plan · ${view.saved[0]} × ${view.saved[1]}` : hint);
     lookup("connect-note").hidden = phoneCamera || view.connected;
@@ -157,8 +173,12 @@
     });
   }
 
-  [sets, reps].forEach(input => input.addEventListener("input", () => {
+  planFields.forEach(input => input.addEventListener("input", () => {
     draft = true;
+    if (manualCamera) {
+      rememberedPlan = planFields.map(field => field.valueAsNumber);
+      try { localStorage.setItem(planKey, JSON.stringify(rememberedPlan)); } catch {}
+    }
     if (latest) applyFormState(latest);
     else updatePlanSteps();
   }));
@@ -233,7 +253,7 @@
         actionSequence += 1;
         submitButtons.forEach(button => { button.disabled = true; });
         if (manualCamera && form === plan) {
-          text(saveSetup, "Saving setup…");
+          text(startWorkout, "Starting workout…");
           updatePlanSteps();
         }
         const signal = AbortSignal.timeout(5000);

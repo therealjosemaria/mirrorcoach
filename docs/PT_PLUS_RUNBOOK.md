@@ -3,9 +3,9 @@
 ## Run the live browser app
 
 Use the private repository's `codex/pt-plus-live` branch for the live app.
-Enable the camera, enter sets and reps, then tap **Save setup**. The workout
-starts on that tap. The Pi counts observed squat movement as it gets usable
-frames. The live page uses manual controls and requests camera permission only.
+Adjust sets and reps with the − and + buttons. Targets are saved on that
+device as you change them. Enable the camera, then tap **Start workout**.
+The Pi counts observed squat movement as it gets usable frames. The live page uses manual controls and requests camera permission only.
 
 The Pi can count from one clearly tracked shoulder, hip and knee when the
 head or ankles are cropped. It measures a lowering and a return toward the
@@ -61,7 +61,7 @@ deployment.
 Before enabling media on the real iPhone, verify that the exact hosted URL
 denies a signed-out visit and, with Tailscale connected, that it reaches the Pi
 with the matching revision. Verify that other origins and tailnet identities
-cannot open the session. Then use Safari to test the camera, Save setup,
+cannot open the session. Then use Safari to test the camera, Start workout,
 counts with usable framing, next set and Stop camera. A browser test across private HTTPS
 origins checks CORS and application behavior. The public-to-private request
 from the approved Vercel origin still needs its own Safari check. If that
@@ -102,8 +102,8 @@ PYTHONPATH=. "$PT_PI_PYTHON" -uB apps/pt-plus-live/public_workout.py \
   --model "$PT_PI_POSE_MODEL" < "$PT_PI_PRIVATE_CONFIG"
 ```
 
-Run the Pi process independently. Visitors enable the camera and use Save
-setup to start live counting. Manual setup, rest, next set and finish use the
+Run the Pi process independently. Visitors enable the camera and tap Start
+workout to begin live counting. Manual setup, rest, next set and finish use the
 Pi. Replay speech is available when the optional worker responds.
 
 Sessions use a short-lived, in-memory workout with a secure, host-only cookie.
