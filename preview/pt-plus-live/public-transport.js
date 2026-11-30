@@ -5,7 +5,6 @@
   const busy = "PT Plus is busy. Try again in a moment.";
   const unavailable = "PT Plus could not connect. Check your connection and try again.";
   const ended = "This session expired. Start a new session when you’re ready.";
-  const cataloguePaths = new Set(["/replay/assets/marine.mp4", "/replay/assets/emily.mp4"]);
   const notice = document.getElementById("public-connection-notice");
   const status = document.getElementById("public-connection-status");
   const reload = document.getElementById("public-session-reload");
@@ -57,12 +56,6 @@
     } else if (response.ok && path === interruptedPath) {
       interruptedPath = undefined;
       announce("");
-    }
-    if (response.ok && path === "/replay/catalogue") {
-      const group = document.getElementById("public-replay-catalogue");
-      if (group) response.clone().json().then(entries => {
-        group.hidden = !Object.values(entries ?? {}).some(item => cataloguePaths.has(item?.path));
-      }).catch(() => {});
     }
     return response;
   }

@@ -21,7 +21,6 @@ function setup(respond, {publicMode = false, replayActive = false} = {}) {
   const notice = {hidden: true};
   const noticeStatus = {textContent: ""};
   const reload = {hidden: true, addEventListener(_type, fn) { this.click = fn; }};
-  const catalogue = {hidden: true};
   const media = {stopped: 0, reloaded: 0};
   const cameraStop = {click() { media.stopped++; }};
   const replayStop = {disabled: false, click() { media.stopped++; }};
@@ -30,7 +29,7 @@ function setup(respond, {publicMode = false, replayActive = false} = {}) {
       return {
         "preview-connect": gate, "preview-connection": status, "preview-retry": retry,
         "public-connection-notice": notice, "public-connection-status": noticeStatus, "public-session-reload": reload,
-        "public-replay-catalogue": catalogue, "camera-off": replayActive ? undefined : cameraStop,
+        "camera-off": replayActive ? undefined : cameraStop,
         stop: replayActive ? replayStop : undefined,
       }[id];
     },
@@ -50,7 +49,7 @@ function setup(respond, {publicMode = false, replayActive = false} = {}) {
   if (publicMode) vm.runInContext(publicSource, context);
   vm.runInContext(source, context);
   return {client: window.ptPlusPreview, calls, gate, status, retry, app, voice, replay,
-          notice, noticeStatus, reload, catalogue, media};
+          notice, noticeStatus, reload, media};
 }
 
 const bootstrap = value => ({ok: true, json: async () => value});
@@ -163,23 +162,15 @@ test("public app forwards only listed routes on the same origin", async () => {
   assert.equal(env.calls.length, 5);
 });
 
-test("public replay exposes link controls only for a published approved listing", async () => {
-  let entries = {};
-  const env = setup(url => url.endsWith("/sessions") ? bootstrap(tickets) : {
-    ok: true, clone: () => ({json: async () => entries}),
-  }, {publicMode: true});
+test("public replay catalogue cannot forward an external media request to the gateway", async () => {
+  const media = "https://upload.wikimedia.org/wikipedia/commons/a/aa/example.webm";
+  const entries = {external: {path: media}};
+  const env = setup(url => url.endsWith("/sessions") ? bootstrap(tickets) : bootstrap(entries), {publicMode: true});
   await env.client.ready;
-  await env.client.fetch("/replay/catalogue");
-  await settle();
-  assert.equal(env.catalogue.hidden, true);
-  entries = {external: {path: "https://unapproved.example/clip.mp4"}};
-  await env.client.fetch("/replay/catalogue");
-  await settle();
-  assert.equal(env.catalogue.hidden, true);
-  entries = {approved: {path: "/replay/assets/marine.mp4"}};
-  await env.client.fetch("/replay/catalogue");
-  await settle();
-  assert.equal(env.catalogue.hidden, false);
+  assert.deepEqual(await (await env.client.fetch("/replay/catalogue")).json(), entries);
+  await assert.rejects(env.client.fetch(media), {name: "TypeError"});
+  assert.equal(env.calls.length, 2);
+  assert.equal(env.calls[1].url, "/api/pt-plus/replay/catalogue");
 });
 
 test("transient failures keep the workout open and expiry ends media once", async () => {

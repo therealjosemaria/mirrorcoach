@@ -120,11 +120,15 @@ def build(destination, origin, revision, *, public=False):
         live = live.replace('<button type="button" id="camera-on"',
             '<p class="muted camera-privacy">PT Plus streams camera frames and short voice replies for workout processing during your session.</p>\n'
             '<button type="button" id="camera-on"', 1)
+        live = live.replace(">Upload video</a>", ">Video replay</a>", 1)
+        replay = replay.replace(">Upload video</strong>", ">Video replay</strong>", 1)
         replay = replay.replace(REPLAY_DESCRIPTION, "Replay a workout from a video. PT Plus sends resized frames for squat counting.")
-        replay = replay.replace('<label for="source-link">', '<div id="public-replay-catalogue" hidden><label for="source-link">', 1)
-        replay = replay.replace('<label for="file">', '</div>\n  <label for="file">', 1)
+        replay = replay.replace(
+            "YouTube links work only for clips in the PT Plus catalogue. For other clips, choose a video file you have permission to use.",
+            "Load the Marine sample or paste a supported link to test a video without choosing a file.",
+        )
         replay = replay.replace("You can replay the approved Marine and Get Strong with Emily videos by link. For other videos you have permission to use, choose a file below.",
-                                "Paste a link from the PT Plus video catalogue, or choose a file below.")
+                                "Use a direct DVIDS or Wikimedia Commons video file link. YouTube watch links require a clip in the PT Plus catalogue.")
     connect_source = "'self'" if public else origin
     csp = (
         "default-src 'none'; script-src 'self'; style-src 'self'; "
@@ -138,6 +142,16 @@ def build(destination, origin, revision, *, public=False):
         "Referrer-Policy": "no-referrer",
         "X-Content-Type-Options": "nosniff",
     }
+    replay_headers = [{"key": "Permissions-Policy", "value": "camera=(), microphone=()"}]
+    if public:
+        # Only replay can fetch bytes from the two approved public media hosts.
+        del headers["Content-Security-Policy"]
+        replay_csp = csp.replace(
+            "connect-src 'self';",
+            "connect-src 'self' https://d34w7g4gy10iej.cloudfront.net/video/ "
+            "https://upload.wikimedia.org/wikipedia/commons/;",
+        )
+        replay_headers.append({"key": "Content-Security-Policy", "value": replay_csp})
     vercel = {
         "$schema": "https://openapi.vercel.sh/vercel.json",
         "framework": None,
@@ -145,8 +159,11 @@ def build(destination, origin, revision, *, public=False):
         "buildCommand": "",
         "headers": [
             {"source": "/(.*)", "headers": [{"key": key, "value": value} for key, value in headers.items()]},
+            *([{"source": "/((?!replay(?:\\.html)?$).*)", "headers": [
+                {"key": "Content-Security-Policy", "value": csp},
+            ]}] if public else []),
             *(
-                {"source": path, "headers": [{"key": "Permissions-Policy", "value": "camera=(), microphone=()"}]}
+                {"source": path, "headers": replay_headers}
                 for path in ("/replay", "/replay.html")
             ),
         ],

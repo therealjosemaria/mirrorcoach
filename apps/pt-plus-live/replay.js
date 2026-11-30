@@ -34,11 +34,15 @@
   const canvas = document.createElement("canvas");
   const pixels = canvas.getContext("2d", {alpha: false});
   const sampleURL = "https://www.dvidshub.net/video/551837/stationary-squat";
+  const sampleMedia = "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104849840/DOD_104849840-512x288-442k.mp4";
+  const dvidsDisclaimer = "The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.";
+  const publicReplay = Boolean(window.ptPlusPublicConnection);
   const catalogue = fetch("/replay/catalogue", {cache: "no-store"}).then(r => r.ok ? r.json() : {}).catch(() => ({}));
   let selected, objectURL, loadID = 0, sourceRequest, run;
   let sequence = 0, repCount = 0;
 
-  catalogue.then(entries => { sample.hidden = !Object.hasOwn(entries, sampleURL); });
+  if (publicReplay) sample.hidden = false;
+  else catalogue.then(entries => { sample.hidden = !Object.hasOwn(entries, sampleURL); });
 
   function clearSource() {
     sourceRequest?.abort();
@@ -106,12 +110,52 @@
     chooseVideo(picked, picked.name, null);
   });
 
+  function directVideo(reference) {
+    if (!publicReplay || !reference) return null;
+    if (reference === sampleURL || reference === sampleMedia) return {
+      source: sampleMedia, name: "Stationary Squat · U.S. Marine Corps",
+      credit: "Stationary Squat by CPT Matthew Holfinger, via DVIDS. " + dvidsDisclaimer,
+    };
+    const {origin, pathname} = new URL(reference);
+    if (origin === "https://d34w7g4gy10iej.cloudfront.net" &&
+        /^\/video\/\d{4}\/(DOD_\d+)\/\1(?:-\d+x\d+-\d+k)?\.mp4$/.test(pathname)) {
+      return {source: reference, name: "DVIDS video", credit: dvidsDisclaimer};
+    }
+    if (origin === "https://upload.wikimedia.org" && !/%(?:2f|5c)/i.test(pathname) &&
+        /^\/wikipedia\/commons\/(?:transcoded\/)?[a-f0-9]\/[a-f0-9]{2}\/[^/]+(?:\/[^/]+)?\.(?:mp4|webm|mov)$/i.test(pathname)) {
+      return {source: reference, name: "Wikimedia Commons video", credit: "Source: Wikimedia Commons."};
+    }
+    return null;
+  }
+
+  async function readLinkedVideo(response, signal) {
+    const type = response.headers.get("Content-Type")?.split(";", 1)[0]?.toLowerCase();
+    const length = Number(response.headers.get("Content-Length"));
+    if (!response.ok || !["video/mp4", "video/webm", "video/quicktime"].includes(type) ||
+        !response.body || length > sizeLimit) throw Error("Unsupported video response.");
+    const reader = response.body.getReader();
+    const parts = [];
+    let size = 0;
+    try {
+      for (;;) {
+        signal.throwIfAborted();
+        const {done, value} = await reader.read();
+        if (done) break;
+        size += value.byteLength;
+        if (size > sizeLimit) throw Error("Video exceeds the size limit.");
+        parts.push(value);
+      }
+    } finally {
+      await reader.cancel().catch(() => {});
+      reader.releaseLock();
+    }
+    return new Blob(parts, {type});
+  }
+
   async function chooseLink(input) {
     if (run) return;
     sourceRequest?.abort();
     const id = ++loadID;
-    const entries = await catalogue;
-    if (id !== loadID || run) return;
     if (!input.trim()) {
       sourceStatus.textContent = "Paste or type a video link first.";
       link.focus();
@@ -129,28 +173,35 @@
         url = id && /^[a-zA-Z0-9_-]{11}$/.test(id) ? "https://www.youtube.com/watch?v=" + id : reference.origin + reference.pathname.replace(/\/$/, "");
       }
     } catch {}
-    if (!url || !Object.hasOwn(entries, url)) {
-      sourceStatus.textContent = "PT Plus can only analyze links in its video catalogue. Use Choose a video file for this clip.";
+    const direct = directVideo(url);
+    const entries = direct || !url ? {} : await catalogue;
+    if (id !== loadID || run) return;
+    const item = direct ?? (url && Object.hasOwn(entries, url) ? entries[url] : null);
+    if (!item) {
+      sourceStatus.textContent = publicReplay
+        ? "Use the Marine sample, a direct DVIDS or Wikimedia Commons video link, or choose a file."
+        : "PT Plus can only analyze links in its video catalogue. Use Choose a video file for this clip.";
       return;
     }
-    const item = entries[url];
-    sourceStatus.textContent = "Loading the approved video…";
+    sourceStatus.textContent = "Loading video from link…";
     const request = new AbortController();
     sourceRequest = request;
     try {
-      const response = await fetch(item.path, {cache: "no-store", signal: request.signal});
-      const length = Number(response.headers.get("Content-Length"));
-      if (!response.ok || response.headers.get("Content-Type") !== "video/mp4" || !(length > 0 && length <= sizeLimit)) {
-        throw Error("The approved video is unavailable.");
-      }
-      const blob = await response.blob();
+      const signal = AbortSignal.any([request.signal, AbortSignal.timeout(30000)]);
+      const options = {cache: "no-store", signal, redirect: "error"};
+      const response = direct ? await window.fetch(direct.source, {
+        ...options, mode: "cors", credentials: "omit", referrerPolicy: "no-referrer",
+      }) : await fetch(item.path, options);
+      const blob = await readLinkedVideo(response, signal);
+      if (!blob.size) throw Error("Empty video response.");
       if (id === loadID && !run) {
         clearSource();
         file.value = "";
         chooseVideo(blob, item.name, item.credit);
       }
     } catch {
-      if (id === loadID) sourceStatus.textContent = "The approved video is unavailable. Choose a local file.";
+      request.abort();
+      if (id === loadID) sourceStatus.textContent = "This video could not be loaded. Check the link or choose a file up to 64 MB.";
     }
   }
 

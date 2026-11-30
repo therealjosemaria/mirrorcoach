@@ -126,6 +126,11 @@ live video frames, short replies, and local-file replay. The public build
 ships without the private video catalogue assets. Do not turn on body or
 transcript collection in infrastructure logging.
 
+In public replay, use **Load Marine Stationary Squat** or paste a supported
+direct video file URL from DVIDS or Wikimedia Commons. The browser reads the
+file directly from its source and sends resized frames through the usual
+same-origin relay. YouTube watch links require an approved catalogue entry.
+
 Standard replay samples ten frames per second in small, ordered batches and
 starts normal-speed playback after preparing a short buffer. It displays and
 speaks counts when playback reaches their confirmed video timestamps. If

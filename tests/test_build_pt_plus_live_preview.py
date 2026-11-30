@@ -2,6 +2,7 @@
 
 import json
 from pathlib import Path
+import re
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
@@ -71,7 +72,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
         self.assertEqual(pi_origin(self.origin), self.origin)
         self.assertEqual(pi_origin(self.origin.split(":18471")[0]), self.origin.split(":18471")[0])
 
-    def test_public_bundle_uses_only_the_same_origin_gateway(self):
+    def test_public_bundle_limits_remote_media_to_replay_and_keeps_the_same_origin_gateway(self):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
             gateway = root / "gateway.mjs"
@@ -83,18 +84,27 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             config = json.loads((output / "vercel.json").read_text(encoding="utf-8"))
             self.assertEqual(config["regions"], ["syd1"])
             self.assertIn({"source": "/api/pt-plus/:route*", "destination": "/api/pt-plus-gateway?route=:route*"}, config["rewrites"])
-            headers = {item["key"]: item["value"] for item in config["headers"][0]["headers"]}
-            self.assertIn("connect-src 'self';", headers["Content-Security-Policy"])
+            def headers_for(path):
+                matches = [item for route in config["headers"] if re.fullmatch(route["source"], path)
+                           for item in route["headers"]]
+                self.assertEqual(len(matches), len({item["key"] for item in matches}))
+                return {item["key"]: item["value"] for item in matches}
+
+            for route in ("/", "/index.html", "/api/pt-plus/status"):
+                self.assertIn("connect-src 'self';", headers_for(route)["Content-Security-Policy"])
             for route in ("/replay", "/replay.html"):
-                self.assertIn({"source": route, "headers": [
-                    {"key": "Permissions-Policy", "value": "camera=(), microphone=()"},
-                ]}, config["headers"])
+                headers = headers_for(route)
+                self.assertEqual(headers["Permissions-Policy"], "camera=(), microphone=()")
+                self.assertIn("connect-src 'self' https://d34w7g4gy10iej.cloudfront.net/video/ "
+                              "https://upload.wikimedia.org/wikipedia/commons/;",
+                              headers["Content-Security-Policy"])
             self.assertIn(self.revision, (output / "preview-config.js").read_text(encoding="utf-8"))
             self.assertNotIn("piOrigin", (output / "preview-config.js").read_text(encoding="utf-8"))
             live = (output / "index.html").read_text(encoding="utf-8")
             self.assertIn("PT Plus streams camera frames and short voice replies", live)
             replay = (output / "replay.html").read_text(encoding="utf-8")
-            self.assertIn('id="public-replay-catalogue" hidden', replay)
+            self.assertIn('id="source-link"', replay)
+            self.assertIn('id="load-sample"', replay)
             self.assertIn('id="file" type="file"', replay)
             for html in (live, replay):
                 self.assertLess(html.index("/public-transport.js"), html.index("/preview-transport.js"))
