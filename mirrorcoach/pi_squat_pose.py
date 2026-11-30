@@ -363,9 +363,13 @@ class PiSquatPose:
             profile.calibrate_upper_leg(side, measurement)
             if profile.mode != "upper-leg":
                 return None
+        signal = profile.upper_leg_signal(measurement)
+        if signal is None:
+            quality["landmarks"] = check("unknown", "The visible thigh measurements are inconsistent.")
+            return Observation(None, False, quality=quality)
         quality["body"] = check("green", "Head, torso and the tracked knee are in view.")
         quality["landmarks"] = check("green", "Tracking the visible hip and thigh for squat counting.")
-        return Observation(profile.upper_leg_signal(measurement), True, quality=quality, confirm_upright=True,
+        return Observation(signal, True, quality=quality, confirm_upright=True,
                            replay_setup_pose=True, replay_view_changed=not locked)
 
     def observe_replay_ankle_view(self, points, geometry, quality, prior_view, turn):

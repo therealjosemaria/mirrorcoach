@@ -117,8 +117,11 @@ class ReplayViewProfile:
             self.upper_leg_standing.clear()
 
     def upper_leg_signal(self, measurement):
-        hip, tilt, _, flexion = measurement
+        hip, tilt, length, flexion = measurement
         height, standing_tilt, scale, standing_flexion = self.upper_leg_anchor
+        if not .45 * scale <= length <= 1.40 * scale:
+            self.upper_leg_upright = 0
+            return None
         drop = (hip - height) / scale
         upright = (abs(drop) <= .15 and abs(tilt - standing_tilt) <= 10
                    and abs(flexion - standing_flexion) <= 18)

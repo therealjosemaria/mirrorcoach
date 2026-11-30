@@ -72,6 +72,7 @@ class ReplayViewChangeTest(TestCase):
             with self.subTest(observation=observation):
                 self.assertGreater(profile.upper_leg_signal(observation), 125)
 
+        self.assertIsNone(profile.upper_leg_signal((.62, 90, .01, 90)))
         self.assertLess(profile.upper_leg_signal((.62, 62, .24, 72)), 100)
         self.assertLess(profile.upper_leg_signal(standing), 175)
         self.assertEqual(profile.upper_leg_signal(standing), 180)
