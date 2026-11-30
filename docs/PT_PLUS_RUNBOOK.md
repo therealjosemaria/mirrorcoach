@@ -136,13 +136,14 @@ direct DVIDS or Commons video link. The browser reads the file from its
 source and sends resized frames through the same-origin relay. YouTube watch
 links require an approved catalogue entry.
 
-Standard replay samples ten frames per second in small, ordered batches. For
-clips up to eight seconds, it checks all samples before starting uninterrupted
-1× playback. Longer clips start after preparing a short buffer and pause to
-refill it when processing falls behind. Counts appear below the video at their
-confirmed video timestamps. Spoken counts use the same timing and prepare the
-next numbers ahead of time. A clear side view can establish a squat from one
-visible hip, knee, and ankle. A short tracking gap can hold an already measured
+Standard replay samples ten frames per second in small, ordered batches. It
+checks the whole recording before playback and shows preparation progress.
+After those checks it releases the Pi and plays at 1×, with counts shown at
+their confirmed video timestamps. Optional spoken counts are prepared before
+playback. The video and on-screen counts can finish even if the network
+disconnects after playback starts.
+
+A clear side view can establish a squat from one visible hip, knee, and ankle. A short tracking gap can hold an already measured
 squat until a fresh, upright measurement confirms the return on the same leg.
 When the view ends above the ankle, a side-view replay can count from a clearly
 tracked torso, hip and knee after a stable standing setup. It measures lowering,
