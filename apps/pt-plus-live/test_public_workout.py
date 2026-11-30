@@ -2,6 +2,7 @@
 
 from http.client import HTTPResponse
 import json
+from time import monotonic
 from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
@@ -9,6 +10,7 @@ from urllib.parse import urlencode
 
 from mirrorcoach.pi_squat_guided import FRAME_CHECKS
 from mirrorcoach.pi_squat_session import Observation
+from phone_workout import PiRejected
 from public_workout import COOKIE, VOICE_OFFLINE, PublicPage, PublicSite, WorkoutResources
 from test_preview_access import HttpBytes, UnusedVoiceWorker
 
@@ -321,6 +323,45 @@ class PublicWorkoutTests(unittest.TestCase):
         self.assertEqual(self.request("POST", "/replay/voice-state", cookie=cookie, extra=lease)[0], 503)
         self.assertEqual(self.request("POST", "/replay/close", cookie=cookie, extra=lease)[0], 200)
         self.assertTrue(self.poses[0].closed)
+
+    def test_replay_rejects_source_time_past_three_minutes_before_pose(self):
+        self.start_site()
+        cookie, boot, _ = self.start()
+        replay = (("X-PT-Replay", boot["replay_session"]), ("X-PT-Reps", "2"))
+        opened = self.request("POST", "/replay/open", cookie=cookie, extra=replay)
+        lease = replay + (("X-PT-Capture", json.loads(opened[2])["capture"]),)
+        headers = lease + (("Content-Type", "image/jpeg"), ("X-PT-Sequence", "1"))
+
+        def send(seconds):
+            return self.request("POST", "/replay/frame", cookie=cookie, body=b"image-fixture",
+                                extra=headers + (("X-PT-Frame-Time", seconds),))[0]
+
+        self.assertEqual(send("180.001"), 409)
+        self.assertEqual(self.poses[0].frames, 0)
+        self.assertEqual(send("180.000"), 200)
+        self.assertEqual(self.poses[0].frames, 1)
+
+    def test_replay_wall_deadline_releases_its_pose_even_while_paused(self):
+        self.start_site()
+        cookie, boot, _ = self.start()
+        replay = (("X-PT-Replay", boot["replay_session"]), ("X-PT-Reps", "2"))
+        now = monotonic()
+        with patch("replay_workout.monotonic", return_value=now) as clock:
+            self.assertEqual(self.request("POST", "/replay/open", cookie=cookie, extra=replay)[0], 200)
+            token = cookie.split("=", 1)[1]
+            with self.site.registry.borrow(token, CLIENT_A) as context:
+                lane = context.replay
+                self.assertEqual(lane.deadline, now + 720)
+                self.assertFalse(lane.expired(now + 7.99))
+                self.assertTrue(lane.expired(now + 8))
+                lane.paused_at = now
+                context.tick_replay(lane.deadline - .01)
+                self.assertFalse(self.poses[0].closed)
+                clock.return_value = lane.deadline
+                with self.assertRaises(PiRejected):
+                    lane.authorize_frame()
+                context.tick_replay(now + 720)
+                self.assertTrue(self.poses[0].closed)
 
     def test_busy_voice_worker_is_not_reported_offline(self):
         self.start_site()

@@ -24,6 +24,7 @@
   const retryAudio = byId("retry-coach-audio");
   const replayKey = document.querySelector('meta[name="replay-session"]').content;
   const sizeLimit = 64 * 1024 * 1024;
+  const frameStep = 0.1;
   const canvas = document.createElement("canvas");
   const pixels = canvas.getContext("2d", {alpha: false});
   const sampleURL = "https://www.dvidshub.net/video/551837/stationary-squat";
@@ -198,19 +199,32 @@
   }
 
   const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
-  async function sampleFrame(ctx) {
-    if (typeof video.requestVideoFrameCallback === "function") {
-      return new Promise(resolve => {
-        ctx.wakeFrame = resolve;
-        ctx.frameHandle = video.requestVideoFrameCallback((_, frame) => {
-          ctx.wakeFrame = undefined;
-          ctx.frameHandle = undefined;
-          resolve(frame.mediaTime);
-        });
-      });
-    }
-    await wait(16);
-    return video.currentTime;
+  function seekFrame(seconds, signal) {
+    return new Promise((resolve, reject) => {
+      const settle = error => {
+        clearTimeout(timeout);
+        video.removeEventListener("seeked", ready);
+        video.removeEventListener("loadeddata", ready);
+        signal.removeEventListener("abort", abort);
+        if (error) reject(error);
+        else resolve();
+      };
+      const ready = () => {
+        if (!video.seeking && video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) settle();
+      };
+      const abort = () => settle(new DOMException("Replay stopped", "AbortError"));
+      const timeout = setTimeout(() => settle(Error("The browser could not decode a replay frame.")), 3000);
+      if (signal.aborted) return abort();
+      signal.addEventListener("abort", abort, {once: true});
+      video.addEventListener("seeked", ready);
+      video.addEventListener("loadeddata", ready);
+      try {
+        if (video.currentTime !== seconds) video.currentTime = seconds;
+        ready();
+      } catch (error) {
+        settle(error);
+      }
+    });
   }
 
   function render(data, mediaTime) {
@@ -266,38 +280,46 @@
     const scale = Math.min(1, 480 / Math.max(video.videoWidth, video.videoHeight));
     canvas.width = Math.round(video.videoWidth * scale);
     canvas.height = Math.round(video.videoHeight * scale);
-    let lastTime = -1, lastSent = -Infinity;
-    while (run === ctx && !video.ended) {
-      const instant = await sampleFrame(ctx);
-      if (run !== ctx || video.ended || ctx.eof) break;
-      if (ctx.paused || !Number.isFinite(instant) || instant <= lastTime || performance.now() - lastSent < 78) continue;
+    // For a recording, move on only when the current frame has been processed.
+    // Browser scheduling and network latency must not select the motion samples.
+    for (let slot = 0; run === ctx;) {
+      const instant = (slot + .5) * frameStep;
+      if (instant >= video.duration) return;
+      if (ctx.paused) {
+        await wait(80);
+        continue;
+      }
       const started = performance.now();
-      lastTime = instant;
-      lastSent = started;
+      await seekFrame(instant, ctx.playback.signal);
+      if (run !== ctx) return;
+      if (ctx.paused) continue;
       pixels.drawImage(video, 0, 0, canvas.width, canvas.height);
       const image = await new Promise(resolve => canvas.toBlob(resolve, "image/jpeg", .70));
       if (run !== ctx) break;
       if (ctx.paused) continue;
       if (!image || image.size > 140000) throw Error("One video frame was too large to process.");
-      const number = sequence++;
+      const number = sequence;
       const controller = new AbortController();
       ctx.pending = controller;
       const timeout = setTimeout(() => controller.abort(), 2000);
       try {
-        const reply = await request("frame", ctx, {body: image, signal: controller.signal, headers: {
+        ctx.frameInFlight = request("frame", ctx, {body: image, signal: controller.signal, headers: {
           "Content-Type": "image/jpeg", "X-PT-Sequence": String(number),
           "X-PT-Frame-Time": instant.toFixed(3),
-        }});
-        const data = await reply.json();
+        }}).then(reply => reply.json());
+        const data = await ctx.frameInFlight;
         if (run !== ctx) return;
         if (data.sequence !== number || !Number.isInteger(data.total_reps)) throw Error("Unexpected frame response.");
         render(data, instant);
-      } catch (error) {
-        if (!ctx.paused || error.http !== 409) throw error;
+        sequence++;
+        slot++;
       } finally {
         clearTimeout(timeout);
+        ctx.frameInFlight = undefined;
         if (ctx.pending === controller) ctx.pending = undefined;
       }
+      const delay = frameStep * 1000 - (performance.now() - started);
+      if (delay > 0) await wait(delay);
     }
   }
 
@@ -400,8 +422,7 @@
     if (run !== ctx) return;
     run = undefined;
     ctx.pending?.abort();
-    ctx.wakeFrame?.();
-    if (ctx.frameHandle !== undefined) video.cancelVideoFrameCallback?.(ctx.frameHandle);
+    ctx.playback.abort();
     const count = repCount;
     const frames = byId("frames").textContent;
     if (ctx.sound) {
@@ -433,7 +454,7 @@
       sets.focus();
       return;
     }
-    const ctx = {full: full.checked};
+    const ctx = {full: full.checked, playback: new AbortController()};
     for (const id of ["set-measure", "set-reps-measure", "timer-measure"]) byId(id).hidden = !ctx.full;
     run = ctx;
     sequence = repCount = 0;
@@ -455,10 +476,8 @@
         return;
       }
       if (audioReady) startCoachAudio(ctx, audioReady);
-      video.playbackRate = 1;
-      await video.play();
       await analyze(ctx);
-      if (ctx.eof && ctx.voiceStarted) await wait(ctx.full ? 4600 : 800);
+      if (run === ctx && ctx.voiceStarted) await wait(ctx.full ? 4600 : 800);
       await finish(ctx, ctx.everActive ? "Replay finished." : "Replay ended before the squat view was ready for counting.");
     } catch (error) {
       await finish(ctx, error.name === "AbortError" ? "The Pi stopped confirming frames." : error.message);
@@ -502,20 +521,19 @@
     try {
       if (!previous) {
         ctx.paused = true;
-        video.pause();
         window.ptCaptions?.clear();
         try { ctx.sound?.stop(); } catch {}
+        await ctx.frameInFlight;
+        if (run !== ctx) return;
       }
       const result = await (await request(previous ? "resume" : "pause", ctx)).json();
       if (run !== ctx) return;
       ctx.paused = result.paused;
       pause.textContent = ctx.paused ? "Resume" : "Pause";
       render(result, video.currentTime);
-      if (!ctx.paused) await video.play();
     } catch {
       if (run === ctx) {
         ctx.paused = previous;
-        if (!previous) video.play().catch(() => {});
         runStatus.textContent = "Could not change playback. Try again.";
       }
     } finally {
@@ -523,9 +541,6 @@
     }
   });
 
-  video.addEventListener("ended", () => {
-    if (run) { run.eof = true; run.wakeFrame?.(); }
-  });
   stop.addEventListener("click", () => { if (run) finish(run, "Replay stopped."); });
   window.addEventListener("pagehide", () => {
     if (run) finish(run, "Replay closed.");

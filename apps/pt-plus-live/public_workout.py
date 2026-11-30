@@ -190,7 +190,7 @@ class WorkoutContext:
 
     def tick_replay(self, now):
         lane = self.replay
-        if lane.lease and (now >= lane.deadline or (lane.paused_at is None and now - lane.last_frame >= LEASE_SECONDS)):
+        if lane.lease and lane.expired(now):
             lane.release()
 
     def close(self):

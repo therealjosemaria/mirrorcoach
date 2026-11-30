@@ -126,6 +126,11 @@ live video frames, short replies, and local-file replay. The public build
 ships without the private video catalogue assets. Do not turn on body or
 transcript collection in infrastructure logging.
 
+Replay samples ten frames per second of video and waits for each result
+before advancing. Playback can slow down when processing takes longer than
+the video interval. Rep timing follows the recording's timestamps. A
+stalled request ends the replay with an error and the count so far.
+
 For release, verify the exact signed-out HTTPS origin and matching Pi
 revision. Check anonymous access from two clean browser profiles, camera and
 mic permissions, counts and speech with captions, button-only operation

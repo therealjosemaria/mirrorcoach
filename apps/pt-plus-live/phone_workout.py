@@ -375,7 +375,7 @@ class PhonePage(ControlPage):
             permitted = {"This recording turn expired", "No fresh listening window", "Tap Reply before confirming"}
             self.json_response(409, {"message": detail + "." if detail in permitted else "Voice could not confirm this step."})
 
-    def handle_camera(self):
+    def handle_camera(self, *, maximum_frame_seconds=None):
         lengths = self.headers.get_all("Content-Length", [])
         if self.headers.get("Transfer-Encoding") or len(lengths) != 1 or re.fullmatch(r"\d{1,6}", lengths[0]) is None:
             raise ValueError()
@@ -398,11 +398,14 @@ class PhonePage(ControlPage):
         if (re.fullmatch(r"[0-9]{1,8}", sequence) is None or re.fullmatch(r"[0-9]{1,8}\.[0-9]{3}", clock) is None
                 or monotonic() - self.server.last_frame >= 8):
             raise ValueError()
+        seconds = float(clock)
+        if maximum_frame_seconds is not None and seconds > maximum_frame_seconds:
+            raise ValueError()
         image = self.rfile.read(length)
         if len(image) != length:
             raise ValueError()
         status = self.server.pi.request("/v1/frame", {"generation": lease[0], "sequence": int(sequence),
-                                                      "seconds": float(clock), "jpeg": b64encode(image).decode()})
+                                                      "seconds": seconds, "jpeg": b64encode(image).decode()})
         self.server.last_frame = monotonic()
         return {"sequence": status["sequence"], "workout": self.server.view(status), "events": status["events"]}
 

@@ -43,6 +43,7 @@ class Observation:
 class PiSquatSession:
     def __init__(self, *, phone_tracking=False, replay_tracking=False):
         self.phone_tracking = phone_tracking
+        self.replay_tracking = replay_tracking
         self.active_frame_gap = PHONE_MOTION_GAP if phone_tracking or replay_tracking else FRAME_GAP
         self.generation = None
         self.retired_generations = deque(maxlen=64)
@@ -151,12 +152,16 @@ class PiSquatSession:
             math.isfinite(angle) and 0 <= angle <= 180
         )
         limit = self.active_frame_gap if self.started else FRAME_GAP
-        gap = max(seconds - self.frame_time, now - self.arrival) if (
-            self.frame_time is not None and self.arrival is not None
-        ) else math.inf
+        # A replay may wait for transport without advancing the source video.
+        # Keep that wait out of motion continuity while retaining real arrival
+        # time for readiness and enforcing the replay's transport lease.
+        motion_time = (seconds,) if self.replay_tracking else (seconds, now)
+        gap = seconds - self.frame_time if self.frame_time is not None else math.inf
+        if not self.replay_tracking and self.arrival is not None:
+            gap = max(gap, now - self.arrival)
         disconnected = gap > limit
         fresh_motion = self.trusted_motion is not None and all(
-            0 <= current - prior <= limit for current, prior in zip((seconds, now), self.trusted_motion)
+            0 <= current - prior <= limit for current, prior in zip(motion_time, self.trusted_motion)
         )
         if self.started:
             if not framed:
@@ -177,8 +182,8 @@ class PiSquatSession:
                 self.replay_pose_gap_started = self.trusted_motion
             pose_limit = REPLAY_POSE_GAP_LIMIT if observation.replay_two_feet_seen else REPLAY_OBSERVED_HOLD_LIMIT
             if all(current - previous <= pose_limit
-                   for current, previous in zip((seconds, now), self.replay_pose_gap_started)):
-                self.trusted_motion = (seconds, now)
+                   for current, previous in zip(motion_time, self.replay_pose_gap_started)):
+                self.trusted_motion = motion_time
                 self.ready_frames = 0
                 self.framed = False
                 return []
@@ -196,7 +201,7 @@ class PiSquatSession:
             return []
         if observation.confirm_upright and not fresh_motion:
             self._reset_motion()
-        self.trusted_motion = (seconds, now)
+        self.trusted_motion = motion_time
         self.ready_frames = min(READY_FRAMES, self.ready_frames + 1)
         if not self.started:
             return []

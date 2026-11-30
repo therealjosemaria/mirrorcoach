@@ -13,13 +13,13 @@ class ReplayBottomHoldTest(TestCase):
         self.feed(179, 6)
         self.squat.begin(.6)
 
-    def feed(self, angle, frames, *, hold=False, delay=0):
+    def feed(self, angle, frames, *, hold=False, media_delay=0, wall_delay=0):
         for _ in range(frames):
             self.frame += 1
-            seconds = self.frame / 10 + delay
+            seconds = self.frame / 10 + media_delay
             observation = Observation(angle, angle is not None, confirm_upright=True,
                                       replay_pose_continuity=hold)
-            self.events.extend(self.squat.receive("fixture", self.frame, seconds, seconds, observation))
+            self.events.extend(self.squat.receive("fixture", self.frame, seconds, seconds + wall_delay, observation))
 
     def test_short_supported_hold_waits_for_measured_stand(self):
         self.feed(179, 8)
@@ -49,7 +49,7 @@ class ReplayBottomHoldTest(TestCase):
         self.feed(179, 16)
         self.assertEqual(self.squat.current, 0)
 
-    def test_active_replay_bridges_short_delivery_delay_only(self):
+    def test_active_replay_bridges_only_short_media_gap(self):
         for delay, expected in ((.23, 1), (.46, 0)):
             with self.subTest(delay=delay):
                 self.squat = PiSquatSession(replay_tracking=True)
@@ -59,5 +59,21 @@ class ReplayBottomHoldTest(TestCase):
                 self.squat.begin(.6)
                 self.feed(179, 8)
                 self.feed(65, 16)
-                self.feed(179, 16, delay=delay)
+                self.feed(179, 16, media_delay=delay)
+                self.assertEqual(self.squat.current, expected)
+
+    def test_delivery_stall_keeps_replay_motion_and_resets_live_motion(self):
+        for replay, expected in ((True, 1), (False, 0)):
+            with self.subTest(replay=replay):
+                self.squat = PiSquatSession(replay_tracking=replay, phone_tracking=not replay)
+                self.squat.preview("fixture")
+                self.frame = 0
+                self.events.clear()
+                self.feed(179, 6)
+                self.squat.begin(.6)
+                self.feed(179, 8)
+                self.feed(65, 16)
+                self.assertTrue(self.squat.pending_upright)
+                self.assertFalse(self.squat.ready(3.6))
+                self.feed(179, 16, wall_delay=.6)
                 self.assertEqual(self.squat.current, expected)

@@ -12,7 +12,8 @@ from phone_workout import CONTENT_TYPE, LocalWorkout, PhonePage, PhoneServer, Pi
 
 HERE = Path(__file__).resolve().parent
 LEASE_SECONDS = 8
-MAX_SECONDS = 180
+MAX_MEDIA_SECONDS = 180
+MAX_WALL_SECONDS = 12 * 60
 REPLAY_OPENING = "Replay started. I'll count the squats once I can track the movement."
 DVIDS = "https://www.dvidshub.net/video/551837/stationary-squat"
 EMILY = "https://www.youtube.com/watch?v=AjS8ibRzTiU"
@@ -85,11 +86,14 @@ class ReplayLane:
         self.pi.voice = self.voice = VoiceLane(self.pi, self.worker.transcribe,
                                              self.worker.interpret, self.worker.synthesize)
         self.lease, self.last_frame = capture, monotonic()
-        self.deadline = self.last_frame + MAX_SECONDS + LEASE_SECONDS
+        self.deadline = self.last_frame + MAX_WALL_SECONDS
         return {"capture": capture, "dialogue": self.dialogue}
 
+    def expired(self, now):
+        return now >= self.deadline or self.paused_at is None and now - self.last_frame >= LEASE_SECONDS
+
     def authorize_frame(self):
-        if not self.lease or self.deadline <= monotonic():
+        if not self.lease or self.expired(monotonic()):
             raise PiRejected()
 
     def progress(self, frame):
@@ -286,7 +290,7 @@ class ReplayPage(PhonePage):
                 replay_path = self.path
                 self.server, self.path = lane, "/camera/frame"
                 try:
-                    result = lane.progress(super().handle_camera())
+                    result = lane.progress(super().handle_camera(maximum_frame_seconds=MAX_MEDIA_SECONDS))
                 finally:
                     self.server, self.path = parent, replay_path
                 return self.json_response(200, result)
@@ -412,8 +416,7 @@ class ReplaySite(PhoneServer):
             if self.lease and monotonic() - self.last_frame >= LEASE_SECONDS:
                 self.close_camera()
         with self.replay.pi.lock:
-            if self.replay.lease and (monotonic() >= self.replay.deadline
-                    or self.replay.paused_at is None and monotonic() - self.replay.last_frame >= LEASE_SECONDS):
+            if self.replay.lease and self.replay.expired(monotonic()):
                 self.replay.release()
 
     def server_close(self):
