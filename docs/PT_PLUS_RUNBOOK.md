@@ -158,8 +158,8 @@ Idle browser sessions expire after two minutes. On expiry, Live Camera stops
 any capture and returns to **Begin squat workout**. Live Camera and Replay share
 one pose-processing slot. The app accepts
 live camera frames and linked-video replay. The public build
-ships without the private video catalogue assets. Do not turn on body or
-transcript collection in infrastructure logging.
+ships without the private video catalogue assets. The sampled pose diagnostics
+described above stay in the Pi journal. Do not log camera frames or transcripts.
 
 In public replay, paste a Wikimedia Commons video file page or a supported
 direct DVIDS or Commons video link. The browser reads the file from its
