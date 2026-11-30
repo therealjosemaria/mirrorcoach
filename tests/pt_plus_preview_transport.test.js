@@ -250,3 +250,19 @@ test("unknown outcome of a transport failure does not retry a workout action", a
   assert.match(env.noticeStatus.textContent, /could not connect/);
   assert.equal(env.media.stopped, 0);
 });
+
+test("a second network change during retry keeps the session available", async () => {
+  let settled = false;
+  const storage = new Map();
+  const env = setup(url => {
+    if (url.endsWith("/sessions")) return bootstrap(tickets);
+    return settled ? bootstrap({current_reps: 1}) : {ok: false, status: 401};
+  }, {publicMode: true, storage});
+  await env.client.ready;
+  await assert.rejects(env.client.fetch("/api/status"), /could not connect/);
+  assert.equal(env.media.stopped, 0);
+  assert.equal(env.app.inert, undefined);
+  assert.deepEqual([...storage.values()], [tickets.voice_session]);
+  settled = true;
+  assert.equal((await (await env.client.fetch("/api/status")).json()).current_reps, 1);
+});

@@ -104,6 +104,9 @@
         options.signal?.throwIfAborted();
         if (sent !== generation) throw new Error(ended);
         response = await send(path, options);
+        // The route can change again between rejoining and the retried
+        // request. Only a rejected proof means the saved session is gone.
+        if (response.status === 401) throw new Error(unavailable);
       }
     } catch (error) {
       if (!expired && !options.signal?.aborted) announce(unavailable);
