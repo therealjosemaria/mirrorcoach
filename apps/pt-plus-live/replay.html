@@ -18,18 +18,13 @@
 <nav class="source-tabs" aria-label="Video source"><a href="/">Live camera</a><strong aria-current="page">Upload video</strong></nav>
 <p class="muted replay-description">Run a private test from a video. PT Plus sends resized frames to your Pi and discards them after processing.</p>
 <section class="camera-panel" aria-label="Replay source">
-  <p id="video-source-help" class="muted">YouTube links work only for clips in the PT Plus catalogue. For other clips, choose a video file you have permission to use.</p>
   <label for="source-link">Paste a video link</label>
   <div class="source-link">
-    <textarea id="source-link" rows="3" inputmode="url" enterkeyhint="go" placeholder="https://…" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="2048" aria-describedby="link-help"></textarea>
-    <div class="link-actions">
-      <button id="paste-link" type="button">Paste link</button>
-      <button id="load-link" class="primary" type="button">Load video</button>
-    </div>
+    <textarea id="source-link" rows="3" inputmode="url" enterkeyhint="go" placeholder="https://…" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="2048"></textarea>
+    <button id="load-link" class="primary" type="button">Load video</button>
   </div>
-  <p id="link-help" class="muted">You can replay the approved Marine and Get Strong with Emily videos by link. For other videos you have permission to use, choose a file below.</p>
   <label for="file">Choose a video file</label>
-  <input id="file" type="file" accept="video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov" aria-describedby="video-source-help file-help">
+  <input id="file" type="file" accept="video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov" aria-describedby="file-help">
   <p id="file-help" class="muted">MP4, WebM or MOV supported by your browser. Up to 64 MB and 3 minutes.</p>
   <p id="source-status" role="status">Choose a video to begin.</p>
   <p id="credit" class="muted" hidden></p>

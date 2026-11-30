@@ -138,6 +138,12 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             replay = (output / "replay.html").read_text(encoding="utf-8")
             self.assertIn('id="source-link"', replay)
             self.assertNotIn('id="load-sample"', replay)
+            self.assertIn('id="load-link"', replay)
+            for removed in ('id="paste-link"', 'id="link-help"', 'id="video-source-help"', 'Use a Wikimedia'):
+                self.assertNotIn(removed, replay)
+            replay_script = (output / "replay.js").read_text(encoding="utf-8")
+            self.assertNotIn("navigator.clipboard", replay_script)
+            self.assertNotIn("Use a Wikimedia", replay_script)
             self.assertNotIn('id="file" type="file"', replay)
             self.assertIn('id="speech"', replay)
             self.assertIn("Speak rep counts", replay)

@@ -6,7 +6,6 @@
   const stop = byId("stop");
   const link = byId("source-link");
   const load = byId("load-link");
-  const paste = byId("paste-link");
   const target = byId("rep-target");
   const speech = byId("speech");
   const sourceStatus = byId("source-status");
@@ -203,9 +202,12 @@
     if (id !== loadID || run) return;
     const item = direct ?? (url && Object.hasOwn(entries, url) ? entries[url] : null);
     if (!item && !commons) {
-      sourceStatus.textContent = publicReplay
-        ? "Use a Wikimedia Commons video page or a supported direct video link."
-        : "PT Plus can only analyze links in its video catalogue. Use Choose a video file for this clip.";
+      if (url?.startsWith("https://www.youtube.com/watch?v=")) {
+        sourceStatus.textContent = "PT Plus can’t read video frames from this YouTube link.";
+      } else {
+        sourceStatus.textContent = publicReplay ? "PT Plus can’t load this video link."
+          : "PT Plus can’t load this link. Choose a video file instead.";
+      }
       return;
     }
     sourceStatus.textContent = "Loading video from link…";
@@ -237,19 +239,6 @@
   }
 
   load.addEventListener("click", () => chooseLink(link.value));
-  paste.addEventListener("click", async () => {
-    if (run) return;
-    link.focus();
-    try {
-      const value = (await navigator.clipboard.readText()).trim();
-      if (run) return;
-      if (!value) throw Error("Clipboard is empty");
-      link.value = value.slice(0, link.maxLength);
-      sourceStatus.textContent = "Link pasted. Tap Load video.";
-    } catch {
-      if (!run) sourceStatus.textContent = "Touch and hold inside the link box, then choose Paste.";
-    }
-  });
   link.addEventListener("keydown", event => {
     if (event.key !== "Enter" || event.shiftKey) return;
     event.preventDefault();
@@ -257,7 +246,7 @@
   });
 
   function toggleRunning(running) {
-    for (const control of [link, load, paste, target, speech]) control.disabled = running;
+    for (const control of [link, load, target, speech]) control.disabled = running;
     if (file) file.disabled = running;
     stop.disabled = !running;
     start.disabled = running || !selected;
