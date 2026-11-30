@@ -16,16 +16,22 @@
   const sampleRate = 24000;
   const status = document.getElementById("live-audio-status");
   const retry = document.getElementById("live-audio-retry");
+  const checks = document.getElementById("live-audio-checks");
   const speech = window.speechSynthesis;
   let audio, buffer, bytes, decoding, playing, pending, wakeup, prepared, lastCount = 0;
   let activated = false, cameraRunning = false;
+
+  function showAudioChecks(show) {
+    if (retry) retry.hidden = !show;
+    if (checks) checks.hidden = !show;
+  }
 
   function feedback(message) {
     if (status) {
       status.textContent = message;
       status.hidden = !message;
     }
-    if (retry) retry.hidden = !message && !(media && cameraRunning);
+    showAudioChecks(message || (media && cameraRunning));
   }
 
   function fetchClips() {
@@ -254,7 +260,7 @@
 
   function cameraReady() {
     cameraRunning = true;
-    if (media && retry) retry.hidden = false;
+    if (media) showAudioChecks(true);
     recoverAudio();
   }
 
@@ -281,6 +287,7 @@
     clearTimeout(wakeup);
     if (playing) stopCue(playing);
     feedback("");
+    if (checks) checks.open = false;
   }
 
   function reset(baseline = 0) {

@@ -35,6 +35,9 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertIn('name="replay-session" content=""', replay)
             self.assertIn('data-manual-camera', live)
             self.assertIn('>Begin squat workout</button>', live)
+            self.assertRegex(live, r'<details id="live-audio-checks" hidden><summary>Audio checks</summary>'
+                             r'<button[^>]+id="live-audio-retry"[^>]*>Enable count audio</button></details>')
+            self.assertLess(live.index('id="readiness-panel"'), live.index('id="live-audio-checks"'))
             self.assertNotIn('>Enable camera</button>', live)
             self.assertNotIn('id="plan-form"', live)
             self.assertLess(live.index('/live-count.js'), live.index('/camera.js'))

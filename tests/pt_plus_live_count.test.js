@@ -9,11 +9,12 @@ const script = fs.readFileSync(path.join(__dirname, "../apps/pt-plus-live/live-c
 function browser({webAudio = true, voices = [], failAudio = false, failSpeech = false, applePhone = false} = {}) {
   const status = {textContent: "", hidden: true};
   const retry = {hidden: true, addEventListener(_, callback) { this.click = callback; }};
+  const checks = {hidden: true, open: false};
   const calls = {assets: [], resumes: 0, sources: [], speech: [], cancelled: 0, media: [], revoked: []};
   let context;
   let media;
   const document = new EventTarget();
-  const elements = {"live-audio-status": status, "live-audio-retry": retry};
+  const elements = {"live-audio-status": status, "live-audio-retry": retry, "live-audio-checks": checks};
   document.getElementById = id => elements[id];
 
   class MockAudioContext extends EventTarget {
@@ -105,7 +106,7 @@ function browser({webAudio = true, voices = [], failAudio = false, failSpeech = 
       revokeObjectURL(url) { calls.revoked.push(url); urls.delete(url); },
     },
   });
-  return {player: window.ptLiveCount, calls, status, retry, document, context: () => context, media: () => media};
+  return {player: window.ptLiveCount, calls, status, retry, checks, document, context: () => context, media: () => media};
 }
 
 const settle = () => new Promise(resolve => setImmediate(resolve));
@@ -256,7 +257,7 @@ test("a foreground gesture can recover blocked speech without replaying interrup
 });
 
 test("iPhone primes one media element and plays separate WAVs from the existing sprite", async () => {
-  const {player, calls, retry, media} = browser({applePhone: true});
+  const {player, calls, retry, checks, media} = browser({applePhone: true});
   player.start();
   assert.equal(calls.media.length, 1, "play is invoked synchronously in the start gesture");
   assert.equal(calls.resumes, 0, "iPhone uses the media pipeline with offline decoding");
@@ -266,6 +267,8 @@ test("iPhone primes one media element and plays separate WAVs from the existing 
   player.cameraReady();
   await settle();
   assert.equal(retry.hidden, false);
+  assert.equal(checks.hidden, false);
+  assert.equal(checks.open, false);
 
   player.count(1);
   player.count(1);
@@ -281,10 +284,13 @@ test("iPhone primes one media element and plays separate WAVs from the existing 
     return wav.getInt16(44, true);
   }));
   assert.deepEqual(numbers, [8192, -16384]);
+  checks.open = true;
   player.pause();
   assert.equal(media().paused, true);
   assert.equal(calls.revoked.length, 3);
   assert.equal(retry.hidden, true);
+  assert.equal(checks.hidden, true);
+  assert.equal(checks.open, false);
   assert.deepEqual(calls.assets, ["/squat-counts.mp3"]);
 });
 
