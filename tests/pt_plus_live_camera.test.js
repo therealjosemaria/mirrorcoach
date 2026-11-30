@@ -26,7 +26,7 @@ function browser({manual = true, jpegBytes = 80} = {}) {
   let now = 1000;
   let id = 0;
   const timers = new Map();
-  const trace = {requests: [], encodes: [], views: [], sounds: [], tracks: [], paused: 0};
+  const trace = {requests: [], encodes: [], views: [], sounds: [], tracks: [], paused: 0, audioReady: 0};
   const elements = {
     "camera-view": target({videoWidth: 640, videoHeight: 480, readyState: 2,
       currentTime: .2, play: () => Promise.resolve()}),
@@ -41,6 +41,11 @@ function browser({manual = true, jpegBytes = 80} = {}) {
     isSecureContext: true,
     ptLiveCount: {
       start() {},
+      cameraReady() {
+        assert.equal(trace.encodes.length, 0, "recover output before capturing frames");
+        assert.equal(main.dataset.stage, "active");
+        trace.audioReady++;
+      },
       reset() {},
       count(number) { trace.sounds.push(number); },
       pause() { trace.paused++; },
@@ -157,6 +162,7 @@ function browser({manual = true, jpegBytes = 80} = {}) {
 test("slow acknowledgement leaves capture running and sends only the latest three waiting frames", async () => {
   const live = browser();
   await live.begin();
+  assert.equal(live.trace.audioReady, 1);
   assert.deepEqual(live.trace.requests.map(row => row.url), ["/camera/open", "/begin", "/camera/frame"]);
   assert.deepEqual(await live.packet(0), {first: 0, stamps: [0]});
   await live.advance(535);

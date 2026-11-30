@@ -10,13 +10,27 @@ function browser({webAudio = true, voices = [], failAudio = false, failSpeech = 
   const status = {textContent: "", hidden: true};
   const retry = {hidden: true, addEventListener(_, callback) { this.click = callback; }};
   const calls = {assets: [], resumes: 0, sources: [], speech: [], cancelled: 0};
+  let context;
+  const document = new EventTarget();
+  const elements = {"live-audio-status": status, "live-audio-retry": retry};
+  document.getElementById = id => elements[id];
 
-  class MockAudioContext {
+  class MockAudioContext extends EventTarget {
     state = "suspended";
+    canResume = true;
+    constructor() {
+      super();
+      context = this;
+    }
     resume() {
       calls.resumes++;
-      this.state = "running";
+      if (!this.canResume) return Promise.reject(Error("Gesture required"));
+      this.setState("running");
       return Promise.resolve();
+    }
+    setState(state) {
+      this.state = state;
+      this.dispatchEvent(new Event("statechange"));
     }
     decodeAudioData() { return Promise.resolve({duration: 125}); }
     createBufferSource() {
@@ -49,12 +63,11 @@ function browser({webAudio = true, voices = [], failAudio = false, failSpeech = 
     },
     SpeechSynthesisUtterance: class { constructor(text) { this.text = text; } },
   };
-  const elements = {"live-audio-status": status, "live-audio-retry": retry};
   vm.runInNewContext(script, {
-    window, document: {getElementById: id => elements[id]}, performance, AbortSignal,
+    window, document, performance, AbortSignal,
     setTimeout, clearTimeout,
   });
-  return {player: window.ptLiveCount, calls, status, retry};
+  return {player: window.ptLiveCount, calls, status, retry, document, context: () => context};
 }
 
 const settle = () => new Promise(resolve => setImmediate(resolve));
@@ -156,4 +169,50 @@ test("audio errors never propagate to live camera processing", async () => {
   assert.doesNotThrow(() => player.count(1));
   assert.match(status.textContent, /on-screen count can continue/);
   assert.equal(retry.hidden, false);
+});
+
+test("camera permission interruption is recovered before the first confirmed rep", async () => {
+  const {player, calls, context, retry} = browser();
+  player.start();
+  await settle();
+  context().setState("interrupted");
+  player.cameraReady();
+  await settle();
+
+  assert.equal(calls.resumes, 2);
+  assert.equal(retry.hidden, true);
+  player.count(1);
+  assert.deepEqual(calls.sources.map(source => source.args), [[0, 0, 1.25]]);
+  calls.sources[0].end();
+});
+
+test("a foreground gesture can recover blocked speech without replaying interrupted or stopped clips", async () => {
+  const {player, calls, context, retry, document} = browser();
+  player.start();
+  player.cameraReady();
+  await settle();
+  player.count(1);
+
+  context().canResume = false;
+  context().setState("interrupted");
+  assert.equal(calls.sources[0].stopped, true);
+  assert.equal(retry.hidden, false);
+  document.visibilityState = "visible";
+  document.dispatchEvent(new Event("visibilitychange"));
+  await settle();
+  assert.equal(calls.resumes, 2);
+  assert.equal(retry.hidden, false);
+
+  context().canResume = true;
+  retry.click();
+  await settle();
+  assert.equal(retry.hidden, true);
+  player.count(1);
+  player.count(2);
+  assert.deepEqual(calls.sources.map(source => source.args), [[0, 0, 1.25], [0, 1.25, 1.25]]);
+  player.pause();
+  assert.equal(calls.sources[1].stopped, true);
+  context().setState("interrupted");
+  document.dispatchEvent(new Event("visibilitychange"));
+  assert.equal(calls.resumes, 3);
 });

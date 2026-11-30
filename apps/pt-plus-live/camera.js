@@ -317,6 +317,7 @@
     facing.disabled = false;
     label.textContent = message;
     if (manualCamera) {
+      countAudio?.cameraReady();
       samplingStart = performance.now();
       void sampleLive(expected);
     } else {

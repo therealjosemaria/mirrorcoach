@@ -5,13 +5,13 @@
   const clipCount = 100;
   const waitForClipMs = 800;
   const maxPendingAgeMs = 1400;
-  const unavailable = "Spoken counts are unavailable. The on-screen count can continue.";
+  const unavailable = "Spoken counts are unavailable. Tap Enable count audio. The on-screen count can continue.";
   const AudioContext = window.AudioContext || window.webkitAudioContext;
   const status = document.getElementById("live-audio-status");
   const retry = document.getElementById("live-audio-retry");
   const speech = window.speechSynthesis;
   let audio, buffer, bytes, decoding, playing, pending, wakeup, lastCount = 0;
-  let activated = false;
+  let activated = false, cameraRunning = false;
 
   function feedback(message) {
     if (status) {
@@ -57,7 +57,7 @@
     const source = audio.createBufferSource();
     source.buffer = buffer;
     source.connect(audio.destination);
-    const cue = {stop: () => source.stop()};
+    const cue = {stop: () => source.stop(), webAudio: true};
     source.onended = () => finished(cue);
     try {
       source.start(0, (number - 1) * slotSeconds, slotSeconds);
@@ -128,22 +128,51 @@
     feedback(unavailable);
   }
 
+  function audioStateChanged() {
+    if (audio.state === "running") {
+      if (buffer) feedback("");
+      drain();
+    } else if (cameraRunning) {
+      feedback(unavailable);
+      if (playing?.webAudio) stopCue(playing);
+    }
+  }
+
+  function resumeAudio() {
+    if (!audio || audio.state === "closed") return;
+    try {
+      Promise.resolve(audio.resume()).then(audioStateChanged, audioStateChanged);
+    } catch {
+      audioStateChanged();
+    }
+  }
+
   function start() {
     activated = true;
-    if (AudioContext) {
-      try {
-        if (!audio || audio.state === "closed") audio = new AudioContext();
-        const resume = audio.resume();
-        loadClips();
-        Promise.resolve(resume).then(() => {
-          if (audio.state === "running" && buffer) feedback("");
-          drain();
-        }).catch(drain);
-      } catch {
-        // A supported, local system voice may still speak when Web Audio is unavailable.
+    if (!AudioContext) return;
+    try {
+      if (!audio || audio.state === "closed") {
+        audio = new AudioContext();
+        audio.addEventListener("statechange", audioStateChanged);
       }
+      resumeAudio();
+      loadClips();
+    } catch {
+      // A supported, local system voice may still speak when Web Audio is unavailable.
     }
     drain();
+  }
+
+  function recoverAudio() {
+    if (cameraRunning && audio && audio.state !== "running") {
+      audioStateChanged();
+      resumeAudio();
+    }
+  }
+
+  function cameraReady() {
+    cameraRunning = true;
+    recoverAudio();
   }
 
   function count(number) {
@@ -163,9 +192,11 @@
   }
 
   function pause() {
+    cameraRunning = false;
     pending = undefined;
     clearTimeout(wakeup);
     if (playing) stopCue(playing);
+    feedback("");
   }
 
   function reset(baseline = 0) {
@@ -175,5 +206,8 @@
 
   if (AudioContext) fetchClips();
   retry?.addEventListener("click", start);
-  window.ptLiveCount = Object.freeze({start, count, pause, reset});
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") recoverAudio();
+  });
+  window.ptLiveCount = Object.freeze({start, cameraReady, count, pause, reset});
 })();
