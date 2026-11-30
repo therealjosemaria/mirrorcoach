@@ -28,6 +28,14 @@ class ReplayViewChangeTest(TestCase):
         self.assertTrue(observed.replay_profile_ankle and observed.framed)
         self.assertEqual(observed.angle, 180)
 
+        points[27] = (.60, .80, 0., .95)
+        moved = pose.observe_replay_view(points, world, geometry, quality.copy(), "side")
+        self.assertFalse(moved.framed or moved.replay_pose_continuity or moved.replay_ankle_jitter)
+        points[27] = (.50, .77, 0., .95)
+        jitter = pose.observe_replay_view(points, world, geometry, quality.copy(), "side")
+        self.assertTrue(jitter.replay_ankle_jitter)
+        self.assertFalse(jitter.framed)
+
         points[27] = (.5, 1.01, 0., .95)
         cut_off = pose.observe_replay_view(points, world, geometry, quality.copy(), "side")
         self.assertFalse(cut_off.framed or cut_off.replay_pose_continuity)

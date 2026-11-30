@@ -199,7 +199,8 @@ class SquatDevelopment:
                                            replay_two_feet_seen=observed.replay_two_feet_seen,
                                            replay_view_changed=observed.replay_view_changed,
                                            replay_setup_pose=observed.replay_setup_pose,
-                                           replay_profile_ankle=observed.replay_profile_ankle)
+                                           replay_profile_ankle=observed.replay_profile_ankle,
+                                           replay_ankle_jitter=observed.replay_ankle_jitter)
                 now = self.clock()
                 events = self.session.receive(generation, sequence, seconds, now, observed)
                 if self.guided.enabled:

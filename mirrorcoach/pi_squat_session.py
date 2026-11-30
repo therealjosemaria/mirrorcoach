@@ -41,6 +41,7 @@ class Observation:
     confirmed_crop: bool = False
     replay_setup_pose: bool = False
     replay_profile_ankle: bool = False
+    replay_ankle_jitter: bool = False
 
 
 class PiSquatSession:
@@ -214,7 +215,8 @@ class PiSquatSession:
                                      and self.pending_upright and angle >= UPRIGHT_ANGLE)
         self.replay_pose_gap_started = None
         self.replay_profile_ankle_gap = False
-        retain = observation.confirm_upright and observation.edge_only and fresh_motion and not disconnected
+        retain = (observation.confirm_upright and fresh_motion and not disconnected
+                  and (observation.edge_only or observation.replay_ankle_jitter and not self.lowered))
         if disconnected or not framed and not retain:
             self._reset_motion()
         if disconnected or not framed:

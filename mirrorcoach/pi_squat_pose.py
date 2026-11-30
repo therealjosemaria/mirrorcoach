@@ -367,10 +367,16 @@ class PiSquatPose:
             x, y = points[27 + profile.side][:2]
             within_frame = .03 <= x <= .97 and .025 <= y <= .97
             return Observation(None, False, quality=quality, replay_pose_continuity=within_frame, replay_profile_ankle=True)
+        if not profile.side_ankle_planted(points):
+            quality["landmarks"] = check("red", "The tracked ankle moved from the standing position.")
+            # A small screen-vertical jump around standing is common when the
+            # ankle detector refines its estimate. Do not use it as a motion sample.
+            standing_jitter = angle >= 160 and profile.side_ankle_aligned(points)
+            return Observation(None, False, quality=quality, confirm_upright=True,
+                               replay_ankle_jitter=standing_jitter)
         quality["body"] = check("green", "Head and the tracked profile leg are in view through the ankle.")
         quality["landmarks"] = check("green", "Tracking one visible hip, knee and ankle in profile.")
-        return Observation(angle, True, quality=quality, confirm_upright=True, replay_setup_pose=True,
-                           replay_profile_ankle=profile.side_ankle_planted(points),
+        return Observation(angle, True, quality=quality, confirm_upright=True, replay_setup_pose=True, replay_profile_ankle=True,
                            replay_view_changed=prior_view != "side")
 
     def replay_continuity_support(self, points, width, height, quality):

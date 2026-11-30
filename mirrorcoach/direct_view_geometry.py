@@ -167,6 +167,9 @@ class ReplayViewProfile:
     def side_ankle_planted(self, points):
         return dist(points[27 + self.side][:2], self.side_ankle) <= .08 * self.side_span
 
+    def side_ankle_aligned(self, points):
+        return abs(points[27 + self.side][0] - self.side_ankle[0]) <= .08 * self.side_span
+
     @staticmethod
     def count_signal(change_from_standing, span):
         angle = 180 + 1.5 * change_from_standing
