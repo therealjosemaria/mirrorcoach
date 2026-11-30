@@ -135,6 +135,10 @@ class ReplayViewProfile:
         if self.mode != "frontal" or turn is None or turn < .70:
             self.side_standing.clear()
             return
+        self.calibrate_side(candidates, points)
+
+    def calibrate_side(self, candidates, points):
+        """Lock one stable standing leg for a measured profile view."""
         side = next((side for side in candidates if candidates[side] >= 160), None)
         if side is None:
             self.side_standing.clear()
@@ -151,6 +155,7 @@ class ReplayViewProfile:
             self.side = side
             self.side_span = median(spans)
             self.side_anchor = median(angles)
+            self.side_ankle = tuple(map(median, zip(*feet)))
             self.side_standing.clear()
 
     def side_angle(self, turn, candidates, points):
@@ -158,6 +163,9 @@ class ReplayViewProfile:
             return None
         span = self.leg_span(points, self.side) / self.side_span
         return self.count_signal(candidates[self.side] - self.side_anchor, span)
+
+    def side_ankle_planted(self, points):
+        return dist(points[27 + self.side][:2], self.side_ankle) <= .08 * self.side_span
 
     @staticmethod
     def count_signal(change_from_standing, span):

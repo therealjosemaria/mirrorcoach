@@ -13,6 +13,7 @@ UPRIGHT_ANGLE = 175.
 PHONE_MOTION_GAP = .45
 REPLAY_POSE_GAP_LIMIT = 1.25
 REPLAY_OBSERVED_HOLD_LIMIT = 1.75
+REPLAY_PROFILE_ANKLE_GAP = .55
 PAUSE_CANDIDATE = 2.5
 MAX_SETS = 64
 COUNTER_SETTINGS = dict(upper_threshold=175., lower_threshold=90., min_rep_duration=.6, max_rep_duration=30.)
@@ -39,6 +40,7 @@ class Observation:
     replay_view_changed: bool = False
     confirmed_crop: bool = False
     replay_setup_pose: bool = False
+    replay_profile_ankle: bool = False
 
 
 class PiSquatSession:
@@ -74,6 +76,7 @@ class PiSquatSession:
         self.frontal_descent_at = None
         self.trusted_motion = None
         self.replay_pose_gap_started = None
+        self.replay_profile_ankle_gap = False
         self.replay_setup_angles = deque(maxlen=READY_FRAMES)
 
     def preview(self, generation):
@@ -188,14 +191,29 @@ class PiSquatSession:
                 and fresh_motion and not disconnected):
             if self.replay_pose_gap_started is None:
                 self.replay_pose_gap_started = self.trusted_motion
+                self.replay_profile_ankle_gap = observation.replay_profile_ankle
             pose_limit = REPLAY_POSE_GAP_LIMIT if observation.replay_two_feet_seen else REPLAY_OBSERVED_HOLD_LIMIT
+            if self.replay_profile_ankle_gap:
+                pose_limit = REPLAY_PROFILE_ANKLE_GAP
             if all(current - previous <= pose_limit
                    for current, previous in zip(motion_time, self.replay_pose_gap_started)):
                 self.trusted_motion = motion_time
                 self.ready_frames = 0
                 self.framed = False
                 return []
+        # A confirmed return on the same planted ankle can finish an already
+        # measured rep. A missing frame can neither count nor qualify setup.
+        recovered_upright = False
+        if self.replay_profile_ankle_gap:
+            if (not observation.replay_profile_ankle
+                    or seconds - self.replay_pose_gap_started[0] > REPLAY_PROFILE_ANKLE_GAP):
+                self._reset_motion()
+                fresh_motion = False
+            else:
+                recovered_upright = (framed and fresh_motion and not disconnected
+                                     and self.pending_upright and angle >= UPRIGHT_ANGLE)
         self.replay_pose_gap_started = None
+        self.replay_profile_ankle_gap = False
         retain = observation.confirm_upright and observation.edge_only and fresh_motion and not disconnected
         if disconnected or not framed and not retain:
             self._reset_motion()
@@ -210,7 +228,7 @@ class PiSquatSession:
         if observation.confirm_upright and not fresh_motion:
             self._reset_motion()
         self.trusted_motion = motion_time
-        self.ready_frames = min(READY_FRAMES, self.ready_frames + 1)
+        self.ready_frames = READY_FRAMES if recovered_upright else min(READY_FRAMES, self.ready_frames + 1)
         if not self.started:
             if observation.replay_setup_pose:
                 self.replay_setup_angles.append(angle)

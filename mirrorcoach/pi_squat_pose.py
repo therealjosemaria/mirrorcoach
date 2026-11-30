@@ -177,6 +177,7 @@ class PiSquatPose:
         self.angle_profile = ReplayViewProfile() if self.replay_near_edge else DirectViewProfile()
         self.replay_full_frames = 0
         self.replay_full_body_seen = False
+        self.replay_ankle_view = False
         self.replay_upper_loss = 0
         self.replay_scene = None
 
@@ -309,8 +310,9 @@ class PiSquatPose:
         self.replay_upper_loss = 0
         self.replay_full_frames = self.replay_full_frames + 1 if all_count_landmarks_inside(points) else 0
         self.replay_full_body_seen |= self.replay_full_frames >= 3
-        if not self.replay_full_body_seen:
-            return None
+        turn = hip_turn(world) if world else None
+        if self.replay_ankle_view or not self.replay_full_body_seen:
+            return self.observe_replay_ankle_view(points, geometry, quality, prior_view, turn)
         candidates = {}
         for side, name in enumerate(("left", "right")):
             angle = geometry[f"{name}_knee_degrees"]
@@ -319,7 +321,6 @@ class PiSquatPose:
                 indices = (23, 25, 27, 29, 31)
                 candidates[side] = angle, min(points[i + side][3] for i in indices)
         visible = {side: value[0] for side, value in sorted(candidates.items(), key=lambda item: -item[1][1])}
-        turn = hip_turn(world) if world else None
         self.angle_profile.follow_turn(turn, visible, points, self.front_metrics)
         if self.angle_profile.mode != "side":
             return None
@@ -330,6 +331,47 @@ class PiSquatPose:
         quality["landmarks"] = check("green", "Tracking one visible hip, knee, ankle and shoe in profile.")
         return Observation(angle, True, quality=quality, confirm_upright=True,
                            replay_view_changed=prior_view != self.angle_profile.mode)
+
+    def observe_replay_ankle_view(self, points, geometry, quality, prior_view, turn):
+        profile = self.angle_profile
+        usable = all(quality[name]["state"] == "green" for name in ("center", "light", "blur"))
+        if not usable or turn is None:
+            profile.side_standing.clear()
+            return Observation(None, False, quality=quality) if self.replay_ankle_view else None
+        angles = {}
+        for side, name in enumerate(("left", "right")):
+            angle = geometry[f"{name}_knee_degrees"]
+            if angle is not None and all(inside_direct_view(points[i + side]) for i in (23, 25, 27)):
+                angles[side] = angle
+        if self.replay_ankle_view and turn < .55:
+            if self.replay_full_body_seen and all_count_landmarks_inside(points):
+                profile.follow_turn(turn, angles, points, self.front_metrics)
+                if profile.mode == "frontal":
+                    self.replay_ankle_view = False
+                    return None
+            else:
+                profile.standing.clear()
+            return Observation(None, False, quality=quality)
+        if not self.replay_ankle_view:
+            if turn < .70 or prior_view not in (None, "projected"):
+                profile.side_standing.clear()
+                return None
+            ordered = dict(sorted(angles.items(), key=lambda leg: -geometry[
+                ("left", "right")[leg[0]] + "_visibility"]))
+            profile.calibrate_side(ordered, points)
+            if profile.mode != "side":
+                return None
+            self.replay_ankle_view = True
+        angle = profile.side_angle(turn, angles, points)
+        if angle is None:
+            x, y = points[27 + profile.side][:2]
+            within_frame = .03 <= x <= .97 and .025 <= y <= .97
+            return Observation(None, False, quality=quality, replay_pose_continuity=within_frame, replay_profile_ankle=True)
+        quality["body"] = check("green", "Head and the tracked profile leg are in view through the ankle.")
+        quality["landmarks"] = check("green", "Tracking one visible hip, knee and ankle in profile.")
+        return Observation(angle, True, quality=quality, confirm_upright=True, replay_setup_pose=True,
+                           replay_profile_ankle=profile.side_ankle_planted(points),
+                           replay_view_changed=prior_view != "side")
 
     def replay_continuity_support(self, points, width, height, quality):
         if not self.replay_near_edge or self.angle_profile.mode != "frontal":

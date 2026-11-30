@@ -136,7 +136,9 @@ clips up to eight seconds, it checks all samples before starting uninterrupted
 1× playback. Longer clips start after preparing a short buffer and pause to
 refill it when processing falls behind. Counts appear below the video at their
 confirmed video timestamps. Spoken counts use the same timing and prepare the
-next numbers ahead of time. Counting needs a clear view from head to shoes.
+next numbers ahead of time. A clear side view can establish a squat from one
+visible hip, knee, and ankle. A short tracking gap can hold an already measured
+squat until a fresh, upright measurement confirms the return on the same leg.
 Interactive workout rehearsal processes each sample in turn to keep manual
 controls aligned.
 
