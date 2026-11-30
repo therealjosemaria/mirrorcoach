@@ -197,7 +197,8 @@ class SquatDevelopment:
                                            confirm_upright=observed.confirm_upright, edge_only=observed.edge_only,
                                            replay_pose_continuity=observed.replay_pose_continuity,
                                            replay_two_feet_seen=observed.replay_two_feet_seen,
-                                           replay_view_changed=observed.replay_view_changed)
+                                           replay_view_changed=observed.replay_view_changed,
+                                           replay_setup_pose=observed.replay_setup_pose)
                 now = self.clock()
                 events = self.session.receive(generation, sequence, seconds, now, observed)
                 if self.guided.enabled:

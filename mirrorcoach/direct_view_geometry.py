@@ -85,6 +85,44 @@ class ReplayViewProfile:
         self.standing = []
         self.side_frames = 0
         self.side_standing = []
+        self.oblique_standing = []
+        self.oblique_upright = 0
+
+    def calibrate_oblique(self, turn, knees, points):
+        if self.mode is not None:
+            return
+        spans = tuple(self.leg_span(points, side) for side in (0, 1))
+        if turn is None or not .28 <= turn <= .65 or None in knees or min(knees) < 168 or min(spans) < .15:
+            self.oblique_standing.clear()
+            return
+        feet = tuple(points[i][:2] for i in (27, 28))
+        self.oblique_standing = (self.oblique_standing + [(knees, spans, feet)])[-3:]
+        angles, heights, ankles = zip(*self.oblique_standing)
+        if (len(angles) == 3 and all(max(v) - min(v) <= 7 for v in zip(*angles))
+                and all(max(v) - min(v) <= .025 for v in zip(*heights))
+                and all(dist(earlier, later) <= .025 for earlier, later in zip(ankles[0], ankles[-1]))):
+            self.oblique_knees = tuple(map(median, zip(*angles)))
+            self.oblique_spans = tuple(map(median, zip(*heights)))
+            self.oblique_feet = ankles[1]
+            self.mode = "oblique"
+
+    def oblique_feet_planted(self, points):
+        return all(dist(points[27 + side][:2], self.oblique_feet[side]) <= .10 * self.oblique_spans[side]
+                   for side in (0, 1))
+
+    def oblique_angle(self, knees, points):
+        if None in knees:
+            return None
+        spans = tuple(self.leg_span(points, side) / self.oblique_spans[side] for side in (0, 1))
+        bends = tuple(reference - angle for reference, angle in zip(self.oblique_knees, knees))
+        near_standing = min(spans) >= .94 and max(bends) <= 5
+        self.oblique_upright = min(2, self.oblique_upright + 1) if near_standing else 0
+        if near_standing:
+            return 180. if self.oblique_upright == 2 else 174.
+        signal = 180 - 1.3 * max(bends)
+        if max(spans) > .79 or min(bends) < 25:
+            signal = max(125., signal)
+        return min(174., max(0., signal))
 
     def follow_turn(self, turn, candidates, points, signals):
         if self.mode in {"projected", "side"}:

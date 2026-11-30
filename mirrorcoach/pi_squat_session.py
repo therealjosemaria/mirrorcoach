@@ -38,6 +38,7 @@ class Observation:
     replay_two_feet_seen: bool = False
     replay_view_changed: bool = False
     confirmed_crop: bool = False
+    replay_setup_pose: bool = False
 
 
 class PiSquatSession:
@@ -73,6 +74,7 @@ class PiSquatSession:
         self.frontal_descent_at = None
         self.trusted_motion = None
         self.replay_pose_gap_started = None
+        self.replay_setup_angles = deque(maxlen=READY_FRAMES)
 
     def preview(self, generation):
         if generation == self.generation:
@@ -114,8 +116,14 @@ class PiSquatSession:
     def begin(self, now):
         if self.started or not self.ready(now):
             raise ValueError("Begin Squatting requires fresh framed observations and a ready Pi")
+        observed_stand = (self.replay_tracking and len(self.replay_setup_angles) == READY_FRAMES
+                          and min(self.replay_setup_angles) >= 174 and max(self.replay_setup_angles) >= UPRIGHT_ANGLE)
         self.started = True
         self._reset_motion()
+        if observed_stand:
+            self.armed = True
+            self.upright_since = self.frame_time
+            self.trusted_motion = (self.frame_time,)
 
     def event(self, kind, text):
         self.cue_id += 1
@@ -204,6 +212,10 @@ class PiSquatSession:
         self.trusted_motion = motion_time
         self.ready_frames = min(READY_FRAMES, self.ready_frames + 1)
         if not self.started:
+            if observation.replay_setup_pose:
+                self.replay_setup_angles.append(angle)
+            else:
+                self.replay_setup_angles.clear()
             return []
         if self.camera_reacquiring:
             self.camera_upright_frames = self.camera_upright_frames + 1 if angle >= UPRIGHT_ANGLE else 0

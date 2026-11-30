@@ -12,6 +12,7 @@ from .direct_view_geometry import DirectViewProfile, ReplayViewProfile, frontal_
 MODEL_SHA = "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1"
 MODEL_NAME = "MediaPipe Pose Landmarker Full Tasks 1.2.3"
 ANGLE_SETUP = "Stand upright and stay in one view while I check the squat angle."
+DIM_LIGHT = "Turn toward more light."
 MAX_SIDE = 640
 REQUIRED = (0, 11, 12, 23, 24, 25, 26, 27, 28, 31, 32)
 PARTS = {
@@ -33,7 +34,7 @@ def pixel_checks(rgb, np):
                 "light": check("unknown", "Frame is too small to check lighting.")}
     sample = rgb[height // 6:5 * height // 6, width // 6:5 * width // 6].astype(np.float32)
     gray = sample[:, :, 0] * .299 + sample[:, :, 1] * .587 + sample[:, :, 2] * .114
-    light = (check("red", "Turn toward more light.") if float(gray.mean()) < 48 else
+    light = (check("red", DIM_LIGHT) if float(gray.mean()) < 48 else
              check("red", "Move away from the glare.") if float((gray >= 247).mean()) >= .12 else
              check("green", "Enough light without a large clipped highlight."))
     detail = float(np.diff(gray, n=2, axis=0).var() + np.diff(gray, n=2, axis=1).var())
@@ -101,6 +102,39 @@ def all_count_landmarks_inside(points):
     return bool(points) and all(inside_frame(points[i]) for i in ALL_COUNT_POINTS)
 
 
+def replay_subject_checks(rgb, points, quality, np):
+    """Judge dim recorded scenes using the visible subject's pixels."""
+    if quality["light"]["reason"] != DIM_LIGHT or not points or not all(
+        inside_direct_view(points[i]) for i in ALL_COUNT_POINTS
+    ):
+        return quality
+    height, width = rgb.shape[:2]
+    positions = [points[i] for i in ALL_COUNT_POINTS]
+    left, right = (round(value * width) for value in (min(p[0] for p in positions), max(p[0] for p in positions)))
+    top, bottom = (round(value * height) for value in (min(p[1] for p in positions), max(p[1] for p in positions)))
+    if min(right - left, bottom - top) < 16:
+        return quality
+    subject = rgb[top:bottom, left:right].astype(np.float32)
+    gray = subject[:, :, 0] * .299 + subject[:, :, 1] * .587 + subject[:, :, 2] * .114
+    low, high = np.percentile(gray, (10, 90))
+    if float(gray.mean()) < 48 or high - low < 30 or float((gray >= 247).mean()) >= .12:
+        return quality
+    detail = float(np.diff(gray, n=2, axis=0).var() + np.diff(gray, n=2, axis=1).var())
+    if detail < 28:
+        return quality
+    return {
+        "light": check("green", "Enough light on the visible person in this recording."),
+        "blur": check("green", "Visible edge detail on the person in this recording."),
+    }
+
+
+def replay_scene_changed(previous, current, np):
+    if previous is None:
+        return False
+    difference = np.abs(current.astype(np.int16) - previous)
+    return float(difference.mean()) >= 24 and float((difference > 25).mean()) >= .38
+
+
 def confirmed_crop(points, bounds):
     if not points or bounds is None or sum(inside_frame(points[i]) for i in TORSO) < 2:
         return False
@@ -144,21 +178,35 @@ class PiSquatPose:
         self.replay_full_frames = 0
         self.replay_full_body_seen = False
         self.replay_upper_loss = 0
+        self.replay_scene = None
 
     def close(self):
         self.detector.close()
 
     def __call__(self, encoded, *, allow_upper_occlusion=False):
+        cut = False
         with self.image.open(BytesIO(encoded)) as image:
             width, height = image.size
             if image.format != "JPEG" or not 0 < min(width, height) <= max(width, height) <= MAX_SIDE:
                 raise ValueError("Expected an upright JPEG no larger than 640 pixels per side")
-            rgb = self.np.asarray(image.convert("RGB"))
+            rgb_image = image.convert("RGB")
+            rgb = self.np.asarray(rgb_image)
+            if self.replay_near_edge:
+                scene = self.np.asarray(rgb_image.convert("L").resize((24, 14), self.image.Resampling.BOX))
+                cut = replay_scene_changed(self.replay_scene, scene, self.np)
+                if cut:
+                    self.reset()
         quality = pixel_checks(rgb, self.np)
         result = self.detector.detect(self.mp.Image(image_format=self.mp.ImageFormat.SRGB, data=rgb))
         points = [(p.x, p.y, p.z, p.visibility) for p in result.pose_landmarks[0]] if len(result.pose_landmarks) == 1 else None
         world = [(p.x, p.y, p.z) for p in result.pose_world_landmarks[0]] if len(result.pose_world_landmarks) == 1 else None
+        if self.replay_near_edge:
+            quality = replay_subject_checks(rgb, points, quality, self.np)
         observed = self.observe_landmarks(points, world, width, height, quality, allow_upper_occlusion=allow_upper_occlusion)
+        if self.replay_near_edge:
+            self.replay_scene = scene
+            if cut:
+                observed = replace(observed, replay_view_changed=True, replay_pose_continuity=False)
         bounds = (0., 0., 1., 1.) if self.direct_view else self.mirror_bounds
         if quality["blur"]["state"] == quality["light"]["state"] == "green" and confirmed_crop(points, bounds):
             return replace(observed, confirmed_crop=True, replay_pose_continuity=False)
@@ -191,6 +239,25 @@ class PiSquatPose:
         prior_view = self.angle_profile.mode
         geometry = self.features(points, width, height)
         if self.replay_near_edge:
+            knees = tuple(geometry[f"{side}_knee_degrees"] for side in ("left", "right"))
+            turn = hip_turn(world) if world else None
+            usable = (turn is not None and all(points[i][3] >= .74 for i in ALL_COUNT_POINTS)
+                      and all(quality[name]["state"] == "green" for name in ("body", "center", "light", "blur")))
+            if usable and self.angle_profile.mode in (None, "oblique"):
+                self.angle_profile.calibrate_oblique(turn, knees, points)
+                if self.angle_profile.mode == "oblique":
+                    if turn > .80 or not self.angle_profile.oblique_feet_planted(points):
+                        self.reset()
+                        return Observation(None, False, quality=quality, replay_view_changed=True)
+                    angle = self.angle_profile.oblique_angle(knees, points)
+                    return Observation(angle, angle is not None, quality=quality, confirm_upright=True,
+                                       replay_setup_pose=True,
+                                       replay_view_changed=prior_view not in (None, "oblique"))
+            elif self.angle_profile.mode == "oblique":
+                self.reset()
+                return Observation(None, False, quality=quality, replay_view_changed=True)
+            if not usable:
+                self.angle_profile.oblique_standing.clear()
             side_observation = self.observe_replay_view(points, world, geometry, quality, prior_view)
             if side_observation is not None:
                 return side_observation

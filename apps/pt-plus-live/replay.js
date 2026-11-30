@@ -20,9 +20,10 @@
   const endWorkout = byId("finish-workout");
   const sourceStatus = byId("source-status");
   const runStatus = byId("run-status");
+  const countState = byId("count-state");
   const voiceStatus = byId("audio-status");
   const retryAudio = byId("retry-coach-audio");
-  const replayKey = document.querySelector('meta[name="replay-session"]').content;
+  const replaySession = document.querySelector('meta[name="replay-session"]');
   const sizeLimit = 64 * 1024 * 1024;
   const frameStep = 0.1;
   const batchLimit = 140000;
@@ -107,9 +108,8 @@
 
   async function chooseLink(input) {
     if (run) return;
-    clearSource();
-    file.value = "";
-    const id = loadID;
+    sourceRequest?.abort();
+    const id = ++loadID;
     const entries = await catalogue;
     if (id !== loadID || run) return;
     if (!input.trim()) {
@@ -130,7 +130,7 @@
       }
     } catch {}
     if (!url || !Object.hasOwn(entries, url)) {
-      sourceStatus.textContent = "This link is outside the approved video catalogue. Choose a local video file.";
+      sourceStatus.textContent = "PT Plus can only analyze links in its video catalogue. Use Choose a video file for this clip.";
       return;
     }
     const item = entries[url];
@@ -144,7 +144,11 @@
         throw Error("The approved video is unavailable.");
       }
       const blob = await response.blob();
-      if (id === loadID) chooseVideo(blob, item.name, item.credit);
+      if (id === loadID && !run) {
+        clearSource();
+        file.value = "";
+        chooseVideo(blob, item.name, item.credit);
+      }
     } catch {
       if (id === loadID) sourceStatus.textContent = "The approved video is unavailable. Choose a local file.";
     }
@@ -193,7 +197,7 @@
   }
 
   async function request(action, ctx, extra = {}) {
-    const headers = {"X-PT-Replay": replayKey, ...extra.headers};
+    const headers = {"X-PT-Replay": ctx.key, ...extra.headers};
     if (ctx.lease) headers["X-PT-Capture"] = ctx.lease;
     const response = await fetch("/replay/" + action, {
       method: "POST", body: extra.body ?? "", headers, signal: extra.signal,
@@ -238,6 +242,26 @@
     });
   }
 
+  function showStatus(element, text) {
+    if (element.textContent !== text) element.textContent = text;
+  }
+
+  function showReadiness(ctx, status) {
+    const reason = status.counting_status;
+    const note = status.vision_ready
+      ? (status.replay_view === "side" ? "Side view ready. Tracking the visible leg." : "Full body ready.")
+      : ({
+          "Turn toward more light.": "This section is too dark to track. If it stays blocked, try a brighter recording.",
+          "Move away from the glare.": "Glare makes this section hard to track. If it stays blocked, try another recording.",
+          "The replay needs a clear view so the person's head and shoes are visible.":
+            "The person’s head and shoes need to be visible. If they stay out of frame, choose a full-body recording.",
+          "Keep the phone on its stand so I can see you clearly.":
+            "This section is too blurry to track. If it stays blocked, try a steadier recording.",
+        }[reason] ?? reason ?? "Looking for a clear view of the squat.");
+    ctx.readinessNote = note;
+    showStatus(countState, note);
+  }
+
   function render(data, mediaTime) {
     const status = data.workout;
     if (run) {
@@ -248,13 +272,14 @@
     byId("count").textContent = String(repCount);
     if (Number.isInteger(data.sequence)) byId("frames").textContent = String(data.sequence + 1);
     byId("video-time").textContent = mediaTime.toFixed(1) + " s";
-    runStatus.textContent = status.stage === "complete" ? "Rep target reached." : status.stage === "active" ?
-      "Reviewing video…" : "Video playing. Checking when counting can start.";
-    const countingStatus = status.counting_status;
-    byId("count-state").textContent = status.vision_ready
-      ? (status.replay_view === "side" ? "Side view ready. Tracking the visible leg." : "Full body ready.")
-      : countingStatus;
+    const counting = status.stage === "active" && status.vision_ready && status.motion_ready !== false;
+    const message = status.stage === "complete" ? "Rep target reached."
+      : counting ? "Counting squats."
+      : status.stage === "active" ? "Counting paused while PT Plus checks the view."
+      : "Waiting for a clear squat view. Counting has not started.";
+    if (run) showReadiness(run, status);
     byId("guidance").textContent = status.cue ?? "";
+    let replayStatus = message;
     if (run?.full) {
       const setup = ["waiting_plan", "waiting_readiness"].includes(status.stage);
       const active = status.stage === "active";
@@ -265,7 +290,7 @@
       continuePanel.hidden = !setup;
       begin.disabled = false;
       byId("replay-start-state").textContent = data.start_requested
-        ? "Start confirmed. " + (status.vision_ready ? "Ready to count." : countingStatus)
+        ? "Start confirmed. " + (status.vision_ready ? "Ready to count." : status.counting_status)
         : "Confirm your plan here. The replay does not use your microphone.";
       pause.hidden = !usable;
       nextSet.hidden = !active || status.sets_done + 1 >= status.sets;
@@ -279,11 +304,12 @@
         [sets.value, target.value] = plan;
       }
       run.revision = status.revision;
-      if (data.paused) runStatus.textContent = "Replay paused.";
-      else if (status.stage === "rest") runStatus.textContent = "Resting. Start the next set when ready.";
-      else if (status.stage === "stopped") runStatus.textContent = "Workout ended.";
-      else if (setup && !data.start_requested) runStatus.textContent = status.message;
+      if (data.paused) replayStatus = "Replay paused.";
+      else if (status.stage === "rest") replayStatus = "Resting. Start the next set when ready.";
+      else if (status.stage === "stopped") replayStatus = "Workout ended.";
+      else if (setup && !data.start_requested) replayStatus = status.message;
     }
+    showStatus(runStatus, replayStatus);
     return status.stage;
   }
 
@@ -380,6 +406,7 @@
         throw Error("Unexpected replay batch response.");
       }
       ctx.buffer.push(...data.frames);
+      if (!ctx.firstDelivery) showReadiness(ctx, data.frames[0].workout);
       ctx.covered = batch.next * frameStep;
       ctx.lastDelivery = performance.now();
       ctx.firstDelivery ??= {at: ctx.lastDelivery, covered: ctx.covered};
@@ -399,7 +426,7 @@
     ctx.decoder.load();
     ctx.buffer = [];
     ctx.covered = 0;
-    runStatus.textContent = "Preparing the first few seconds…";
+    showStatus(runStatus, "Preparing replay. Checking the opening frames…");
     const processing = processAhead(ctx).catch(error => { ctx.scanError = error; });
     video.playbackRate = 1;
     while (run === ctx) {
@@ -595,7 +622,7 @@
     }
   }
 
-  async function finish(ctx, message) {
+  async function finish(ctx, message, {sessionExpired = false} = {}) {
     if (run !== ctx) return;
     run = undefined;
     ctx.pending?.abort();
@@ -613,13 +640,18 @@
     window.ptCaptions?.clear();
     ctx.audio?.close().catch(() => {});
     retryAudio.hidden = true;
-    clearSource();
-    file.value = "";
+    if (sessionExpired) {
+      video.pause();
+      video.currentTime = 0;
+    } else {
+      clearSource();
+      file.value = "";
+    }
     toggleRunning(false);
-    sourceStatus.textContent = "Choose a video to run another test.";
+    sourceStatus.textContent = sessionExpired ? selected.name + " is ready." : "Choose a video to run another test.";
     runStatus.textContent = message + " " + count + (count === 1 ? " rep" : " reps") + ", " + frames + " frames.";
-    byId("count-state").textContent = "";
-    if (ctx.lease) await request("close", ctx).catch(() => {});
+    showStatus(countState, !ctx.everActive && !sessionExpired ? (ctx.readinessNote ?? "") : "");
+    if (ctx.lease && !sessionExpired) await request("close", ctx).catch(() => {});
   }
 
   start.addEventListener("click", async () => {
@@ -636,7 +668,7 @@
       sets.focus();
       return;
     }
-    const ctx = {full: full.checked, playback: new AbortController(), countTarget: reps,
+    const ctx = {full: full.checked, key: replaySession.content, playback: new AbortController(), countTarget: reps,
       countBank: new Map(), preloadTail: Promise.resolve(), countPlayback: Promise.resolve()};
     for (const id of ["set-measure", "set-reps-measure", "timer-measure"]) byId(id).hidden = !ctx.full;
     run = ctx;
@@ -645,6 +677,7 @@
     byId("frames").textContent = "0";
     byId("video-time").textContent = "0.0 s";
     byId("guidance").textContent = "";
+    showStatus(countState, "");
     voiceStatus.textContent = "";
     retryAudio.hidden = true;
     toggleRunning(true);
@@ -735,6 +768,12 @@
   });
 
   stop.addEventListener("click", () => { if (run) finish(run, "Replay stopped."); });
+  window.ptPlusPublicConnection?.onReplayExpiry(() => {
+    if (run) finish(run, "Replay stopped when the session expired.", {sessionExpired: true});
+    sourceRequest?.abort();
+    sourceRequest = undefined;
+    loadID++;
+  });
   window.addEventListener("pagehide", () => {
     if (run) finish(run, "Replay closed.");
     else clearSource();
