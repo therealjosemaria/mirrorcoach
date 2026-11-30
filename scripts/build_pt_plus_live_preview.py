@@ -46,7 +46,6 @@ PUBLIC_COPY = {
         "The private replay request was rejected.": "The replay request was rejected.",
         "The Pi stopped confirming frames.": "PT Plus stopped confirming frames.",
     },
-    "voice-browser.js": {"The Pi did not respond.": "PT Plus did not respond."},
     "workout.js": {"The Pi did not confirm that action.": "PT Plus did not confirm that action."},
 }
 INITIAL_VIEW = {
@@ -72,11 +71,13 @@ def pi_origin(value):
     return canonical
 
 
-def hosted_page(markup, token, *, public=False):
-    if markup.count("<head>") != 1 or markup.count(token) != 1:
+def hosted_page(markup, token=None, *, public=False):
+    if markup.count("<head>") != 1 or (token is not None and markup.count(token) != 1):
         raise ValueError("The layout or placeholder changed in the source page.")
     scripts = CONFIG_SCRIPT + (PUBLIC_ADAPTER if public else "") + WORKOUT_TRANSPORT
-    markup = markup.replace("<head>", "<head>" + scripts).replace(token, "")
+    markup = markup.replace("<head>", "<head>" + scripts)
+    if token is not None:
+        markup = markup.replace(token, "")
     notice = PUBLIC_NOTICE + "\n" if public else ""
     markup, replaced = re.subn(r"<main(?=\s|>)", notice + "<main data-preview-app hidden", markup, count=1)
     if replaced != 1 or markup.count("</main>") != 1:
@@ -114,11 +115,11 @@ def build(destination, origin, revision, *, public=False):
     if any(destination.iterdir()):
         raise ValueError("Build to an empty directory to keep unrelated files out of the preview.")
 
-    live = page(INITIAL_VIEW, phone_camera=True, video_replay=True)
+    live = page(INITIAL_VIEW, phone_camera=True, video_replay=True, manual_camera=True)
     replay = (LIVE / "replay.html").read_text(encoding="utf-8")
     if public:
         live = live.replace('<button type="button" id="camera-on"',
-            '<p class="muted camera-privacy">PT Plus streams camera frames and short voice replies for workout processing during your session.</p>\n'
+            '<p class="muted camera-privacy">PT Plus streams camera frames to count reps during your session.</p>\n'
             '<button type="button" id="camera-on"', 1)
         live = live.replace(">Upload video</a>", ">Video replay</a>", 1)
         replay = replay.replace(">Upload video</strong>", ">Video replay</strong>", 1)
@@ -166,6 +167,8 @@ def build(destination, origin, revision, *, public=False):
             *([{"source": "/((?!replay(?:\\.html)?$).*)", "headers": [
                 {"key": "Content-Security-Policy", "value": csp},
             ]}] if public else []),
+            *({"source": path, "headers": [{"key": "Permissions-Policy", "value": "microphone=()"}]}
+              for path in ("/", "/index.html")),
             *(
                 {"source": path, "headers": replay_headers}
                 for path in ("/replay", "/replay.html")
@@ -181,18 +184,18 @@ def build(destination, origin, revision, *, public=False):
     else:
         config = {"piOrigin": origin, **config}
     files = {
-        "index.html": hosted_page(live, "{{VOICE_KEY}}", public=public),
+        "index.html": hosted_page(live, public=public),
         "replay.html": hosted_page(replay, "{{REPLAY_KEY}}", public=public),
         "preview-config.js": "window.ptPlusPreviewConfig = Object.freeze(" + json.dumps(
             config
         ) + ");\n",
         "vercel.json": json.dumps(vercel, indent=2) + "\n",
     }
-    for source in (ASSETS / "workout.js", *(LIVE / name for name in ("camera.js", "voice-browser.js", "replay.js"))):
+    for source in (ASSETS / "workout.js", *(LIVE / name for name in ("camera.js", "replay.js"))):
         files[source.name] = routed_javascript(source, public=public)
     for source in (
         ASSETS / "workout.css", PREVIEW / "preview-transport.js",
-        *(LIVE / name for name in ("captions.js", "voice-worklet.js", "replay.css")),
+        *(LIVE / name for name in ("captions.js", "replay.css")),
     ):
         files[source.name] = source.read_bytes()
     if public:

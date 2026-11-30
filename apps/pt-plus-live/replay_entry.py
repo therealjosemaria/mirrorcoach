@@ -26,7 +26,7 @@ def main():
     args = parser.parse_args()
     if args.browser_preview_origin and not args.revision:
         parser.error("--browser-preview-origin requires --revision")
-    voice = json.loads(sys.stdin.readline())
+    voice = json.loads(sys.stdin.readline() or "{}")
     tailnet = json.loads(subprocess.check_output(["tailscale", "status", "--json"], timeout=3))
     host = tailnet["Self"]["DNSName"].rstrip(".")
     owner = tailnet["User"][str(tailnet["Self"]["UserID"])]["LoginName"]
@@ -44,11 +44,11 @@ def main():
             movie = path.read_bytes()
             if sha256(movie).hexdigest() == expected:
                 assets["/replay/assets/" + name + ".mp4"] = movie
-    pose = PiSquatPose(args.model, direct_view=True, frontal_profile=True)
+    pose = PiSquatPose(args.model, direct_view=True, frontal_profile=True, phone_partial=True)
     try:
         app = SquatDevelopment(pose, reps=6, sets=4, split_voice=True, phone_tracking=True,
-                               auto_start_voice_plan=True)
-        worker = MacClient(voice["port"], voice["token"])
+                               manual_counting=True)
+        worker = MacClient(voice.get("port"), voice.get("token"))
         with ReplaySite(app, args.model, f"{host}:{args.port}", owner, args.duration, worker, assets,
                         fixture_voice=args.fixture_voice, browser_preview_origin=args.browser_preview_origin,
                         revision=args.revision) as server:

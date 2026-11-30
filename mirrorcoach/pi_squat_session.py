@@ -83,7 +83,7 @@ class PiSquatSession:
         self.replay_pose_gap_started = None
         self.replay_profile_ankle_gap = False
         self.replay_upper_leg_gap_started = None
-        self.replay_setup_angles = deque(maxlen=READY_FRAMES)
+        self.setup_angles = deque(maxlen=READY_FRAMES)
 
     def preview(self, generation):
         if generation == self.generation:
@@ -131,17 +131,19 @@ class PiSquatSession:
     def camera_reacquiring(self):
         return self.camera_upright_frames is not None
 
-    def begin(self, now):
-        if self.started or not self.ready(now):
+    def begin(self, now, *, require_ready=True):
+        ready = self.ready(now)
+        if self.started or require_ready and not ready:
             raise ValueError("Begin Squatting requires fresh framed observations and a ready Pi")
-        observed_stand = (self.replay_tracking and len(self.replay_setup_angles) == READY_FRAMES
-                          and min(self.replay_setup_angles) >= 174 and max(self.replay_setup_angles) >= UPRIGHT_ANGLE)
+        observed_stand = ((self.replay_tracking or self.phone_tracking and not require_ready) and ready
+                          and len(self.setup_angles) == READY_FRAMES
+                          and min(self.setup_angles) >= 174 and max(self.setup_angles) >= UPRIGHT_ANGLE)
         self.started = True
         self._reset_motion()
         if observed_stand:
             self.armed = True
             self.upright_since = self.frame_time
-            self.trusted_motion = (self.frame_time,)
+            self.trusted_motion = (self.frame_time,) if self.replay_tracking else (self.frame_time, self.arrival)
 
     def event(self, kind, text):
         self.cue_id += 1
@@ -266,9 +268,9 @@ class PiSquatSession:
         self.ready_frames = READY_FRAMES if recovered_upright else min(READY_FRAMES, self.ready_frames + 1)
         if not self.started:
             if observation.replay_setup_pose:
-                self.replay_setup_angles.append(angle)
+                self.setup_angles.append(angle)
             else:
-                self.replay_setup_angles.clear()
+                self.setup_angles.clear()
             return []
         if self.camera_reacquiring:
             if angle < UPRIGHT_ANGLE:

@@ -7,7 +7,8 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
-from scripts.build_pt_plus_live_preview import ASSETS, LIVE, build, pi_origin
+from mirrorcoach.pi_squat_browser import page
+from scripts.build_pt_plus_live_preview import ASSETS, INITIAL_VIEW, LIVE, build, pi_origin
 
 
 class PtPlusLivePreviewBuildTests(unittest.TestCase):
@@ -20,8 +21,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             build(output, self.origin, self.revision)
             self.assertEqual({path.name for path in output.iterdir()}, {
                 "index.html", "replay.html", "preview-config.js", "preview-transport.js", "vercel.json",
-                "workout.js", "camera.js", "voice-browser.js", "replay.js", "workout.css", "captions.js",
-                "voice-worklet.js", "replay.css",
+                "workout.js", "camera.js", "replay.js", "workout.css", "captions.js", "replay.css",
             })
             live = (output / "index.html").read_text(encoding="utf-8")
             replay = (output / "replay.html").read_text(encoding="utf-8")
@@ -31,34 +31,54 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
                 self.assertIn('<button id="preview-retry"', html)
                 self.assertLess(html.index('/preview-transport.js'), html.index(f'/{client}'))
                 self.assertNotIn("{{", html)
-            self.assertIn('name="voice-session" content=""', live)
             self.assertIn('name="replay-session" content=""', replay)
-            for control in ("camera-on", "mic-enable", "coach-caption", "begin", "finish-form"):
+            self.assertIn('data-manual-camera', live)
+            self.assertIn('>Enable camera</button>', live)
+            self.assertIn('action="/save-plan" id="plan-form"', live)
+            self.assertIn('>Save setup</button>', live)
+            for control in ("camera-on", "camera-off", "camera-facing", "next-form", "finish-form"):
                 self.assertIn(f'id="{control}"', live)
+            for control in ("select-form", "begin", "mic-enable", "coach-caption", "voice-panel", "listening-indicator"):
+                self.assertNotIn(f'id="{control}"', live)
+            self.assertNotIn('/voice-browser.js', live)
+            self.assertNotIn('name="voice-session"', live)
             self.assertIn('id="reps-done-label">Reps this set', live)
-            for control in ("source-link", "file", "full-workout", "start", "stop", "pause"):
+            for control in ("source-link", "file", "full-workout", "start", "stop", "pause", "coach-caption", "speech"):
                 self.assertIn(f'id="{control}"', replay)
             self.assertIn('href="/replay"', live)
             self.assertIn('href="/"', replay)
             for name, source in {
-                "workout.js": ASSETS / "workout.js", "camera.js": LIVE / "camera.js",
-                "voice-browser.js": LIVE / "voice-browser.js", "replay.js": LIVE / "replay.js",
+                "workout.js": ASSETS / "workout.js", "camera.js": LIVE / "camera.js", "replay.js": LIVE / "replay.js",
             }.items():
                 hosted = (output / name).read_text(encoding="utf-8")
                 self.assertIn(source.read_text(encoding="utf-8").rstrip(), hosted)
                 self.assertIn("ptPlusPreview.ready.then", hosted)
-            self.assertEqual((output / "voice-worklet.js").read_bytes(), (LIVE / "voice-worklet.js").read_bytes())
+            self.assertEqual((output / "captions.js").read_bytes(), (LIVE / "captions.js").read_bytes())
             self.assertIn(self.revision, (output / "preview-config.js").read_text(encoding="utf-8"))
             config = json.loads((output / "vercel.json").read_text(encoding="utf-8"))
             headers = {item["key"]: item["value"] for item in config["headers"][0]["headers"]}
             self.assertIn(f"connect-src {self.origin};", headers["Content-Security-Policy"])
             self.assertIn("frame-ancestors 'none'", headers["Content-Security-Policy"])
             self.assertNotIn("Permissions-Policy", headers)
+            for route in ("/", "/index.html"):
+                self.assertIn({"source": route, "headers": [{"key": "Permissions-Policy", "value": "microphone=()"}]},
+                              config["headers"])
             for route in ("/replay", "/replay.html"):
                 self.assertIn({"source": route, "headers": [
                     {"key": "Permissions-Policy", "value": "camera=(), microphone=()"},
                 ]}, config["headers"])
             self.assertEqual(config["rewrites"], [{"source": "/replay", "destination": "/replay.html"}])
+
+    def test_live_manual_controls_do_not_depend_on_perfect_framing(self):
+        view = {**INITIAL_VIEW, "connected": True, "vision_ready": False, "can_begin": False}
+        setup = page(view, phone_camera=True, manual_camera=True)
+        self.assertIn('<button type="submit">Save setup</button>', setup)
+        self.assertNotRegex(setup, r'id="plan-form"[^>]+ hidden')
+        rest = page({**view, "stage": "rest"}, phone_camera=True, manual_camera=True)
+        self.assertRegex(rest, r'id="next-form">[^<]*<input[^>]*><button class="primary" type="submit">Start next set</button>')
+        guided = page(view, phone_camera=True)
+        self.assertIn("Continue without voice", guided)
+        self.assertIn('/voice-browser.js', guided)
 
     def test_rejects_noncanonical_or_non_tailnet_origins(self):
         for origin in (
@@ -93,6 +113,8 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
 
             for route in ("/", "/index.html", "/api/pt-plus/status"):
                 self.assertIn("connect-src 'self';", headers_for(route)["Content-Security-Policy"])
+            for route in ("/", "/index.html"):
+                self.assertEqual(headers_for(route)["Permissions-Policy"], "microphone=()")
             for route in ("/replay", "/replay.html"):
                 headers = headers_for(route)
                 self.assertEqual(headers["Permissions-Policy"], "camera=(), microphone=()")
@@ -103,7 +125,8 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertIn(self.revision, (output / "preview-config.js").read_text(encoding="utf-8"))
             self.assertNotIn("piOrigin", (output / "preview-config.js").read_text(encoding="utf-8"))
             live = (output / "index.html").read_text(encoding="utf-8")
-            self.assertIn("PT Plus streams camera frames and short voice replies", live)
+            self.assertIn("PT Plus streams camera frames to count reps", live)
+            self.assertNotIn("short voice replies", live)
             replay = (output / "replay.html").read_text(encoding="utf-8")
             self.assertIn('id="source-link"', replay)
             self.assertNotIn('id="load-sample"', replay)

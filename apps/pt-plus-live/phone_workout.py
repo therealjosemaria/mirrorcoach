@@ -20,7 +20,6 @@ from mirrorcoach.pi_squat_browser import ACTIONS, ControlPage, PiRejected, displ
 from mirrorcoach.pi_squat_pose import PiSquatPose
 from mirrorcoach.pi_squat_service import MAX_JPEG, SquatDevelopment
 from browser_voice import VoiceLane
-from mac_worker import MacClient
 from split_workout_voice import MAX_PCM_BYTES
 
 
@@ -102,8 +101,10 @@ class PhoneServer(ThreadingHTTPServer):
         if self.browser_preview_origin and (not self.git_revision or self.browser_preview_origin == self.origin):
             raise ValueError("Preview access requires a distinct HTTPS origin and full Git SHA")
         self.pi = LocalWorkout(app)
-        self.voice = self.pi.voice = VoiceLane(self.pi, worker.transcribe, worker.interpret, worker.synthesize,
-                                              plan_asr=worker.transcribe_plan)
+        self.voice = None
+        if not app.manual_counting:
+            self.voice = self.pi.voice = VoiceLane(self.pi, worker.transcribe, worker.interpret, worker.synthesize,
+                                                  plan_asr=worker.transcribe_plan)
         self.slots = BoundedSemaphore(8)
         self.host = host
         self.owner = owner
@@ -142,7 +143,18 @@ class PhoneServer(ThreadingHTTPServer):
         data["ticket"] = self.token(status)
         if getattr(self, "git_revision", None):
             data["git_revision"] = self.git_revision
-        if not data["connected"]:
+        if self.pi.app.manual_counting:
+            data["counting_status"] = (
+                "Camera off" if not data["connected"]
+                else "Looking for visible squat movement." if not data["motion_ready"]
+                else "Counting squats." if data["stage"] == "active"
+                else "Squat tracking ready."
+            )
+            data["checks"] = data["checks"][:6]
+            for item in data["checks"]:
+                if item["label"] == "Full body in frame":
+                    item["label"] = "Person in view"
+        elif not data["connected"]:
             data["counting_status"] = "Camera off"
         elif data["camera_reacquiring"]:
             data["counting_status"] = "Stand upright with your head and shoes in view to resume counting."
@@ -184,7 +196,7 @@ class PhoneServer(ThreadingHTTPServer):
         self.last_frame = monotonic()
         self.pi.request("/v1/preview", {"generation": self.lease})
         self.pi.app.session.settle_after_lens_switch()
-        if self.voice.epoch:
+        if self.voice and self.voice.epoch:
             self.pi.call("phone-checks", "relay", checks={"audio": {
                 "state": "green", "reason": "Phone playback is enabled.",
             }})
@@ -277,7 +289,9 @@ class PhonePage(ControlPage):
 
     def end_headers(self):
         self.add_preview_cors()
-        self.send_header("Permissions-Policy", "camera=(self), microphone=(self)")
+        pi = getattr(self.server, "pi", None)
+        microphone = "()" if pi and pi.app.manual_counting and not getattr(self, "is_replay", False) else "(self)"
+        self.send_header("Permissions-Policy", f"camera=(self), microphone={microphone}")
         self.send_header("Referrer-Policy", "no-referrer")
         self.send_header("X-PT-Revision", "pt-plus-voice-setup-recovery-1")
         super().end_headers()
@@ -286,7 +300,8 @@ class PhonePage(ControlPage):
         if self.command == "POST":
             self.json_response(code, {"view": view, "message": message})
         else:
-            self.respond(code, page(view, message, draft, phone_camera=True).replace(
+            self.respond(code, page(view, message, draft, phone_camera=True,
+                                    manual_camera=self.server.pi.app.manual_counting).replace(
                 "{{VOICE_KEY}}", self.server.nonce.hex()).encode())
 
     def action_success(self):
@@ -301,6 +316,8 @@ class PhonePage(ControlPage):
         if self.path in {"/camera.js", "/voice-browser.js", "/voice-worklet.js", "/captions.js"}:
             return self.respond(200, Path(__file__).with_name(self.path[1:]).read_bytes(), "text/javascript; charset=utf-8")
         if self.path == "/voice/state":
+            if self.server.voice is None:
+                return self.json_response(404, {"message": "Live workouts use the on-screen controls."})
             return self.json_response(200, self.server.voice.state())
         return super().do_GET()
 
@@ -311,6 +328,10 @@ class PhonePage(ControlPage):
             return self.handle_voice()
         if self.path not in {"/camera/open", "/camera/frame", "/camera/close", "/camera/switch"}:
             with self.server.pi.lock:
+                if (self.path in {"/save-plan", "/begin"} and self.server.pi.app.manual_counting
+                        and self.server.lease is None):
+                    return self.json_response(409, {"view": self.server.view(self.server.pi.status()),
+                                                   "message": "Enable the camera first, then save setup."})
                 return super().do_POST()
         try:
             with self.server.pi.lock:
@@ -321,6 +342,8 @@ class PhonePage(ControlPage):
 
     def handle_voice(self):
         lane = self.server.voice
+        if lane is None:
+            return self.json_response(404, {"message": "Live workouts use the on-screen controls."})
         try:
             if (self.headers.get_all("X-Voice-Session") != [self.server.nonce.hex()]
                     or self.headers.get("Transfer-Encoding") is not None):
@@ -421,18 +444,16 @@ def main():
     parser.add_argument("--port", type=int, required=True)
     parser.add_argument("--duration", type=int, default=1200)
     args = parser.parse_args()
-    voice = json.loads(sys.stdin.readline())
     tailnet = json.loads(subprocess.check_output(["tailscale", "status", "--json"], timeout=3))
     host = tailnet["Self"]["DNSName"].rstrip(".")
     owner = tailnet["User"][str(tailnet["Self"]["UserID"])]["LoginName"]
     if host not in tailnet.get("CertDomains", []) or not owner:
         raise SystemExit("A private Pi certificate and owner identity are required")
-    model = PiSquatPose(args.model, direct_view=True, frontal_profile=True)
+    model = PiSquatPose(args.model, direct_view=True, frontal_profile=True, phone_partial=True)
     try:
         app = SquatDevelopment(model, reps=6, sets=4, split_voice=True, phone_tracking=True,
-                               auto_start_voice_plan=True)
-        worker = MacClient(voice["port"], voice["token"])
-        with PhoneServer(app, f"{host}:{args.port}", owner, args.duration, worker) as server:
+                               manual_counting=True)
+        with PhoneServer(app, f"{host}:{args.port}", owner, args.duration, worker=None) as server:
             print(json.dumps({"origin": server.origin, "loopback": server.server_port}), flush=True)
             while monotonic() < server.expires:
                 with server.pi.lock:

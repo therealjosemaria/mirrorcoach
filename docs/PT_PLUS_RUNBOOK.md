@@ -3,42 +3,30 @@
 ## Run the live browser app
 
 Use the private repository's `codex/pt-plus-live` branch for the live app.
-The browser sends camera frames to the Pi and accepts setup replies through
-short microphone windows. The Pi owns the workout state, and the Mac handles
-Whisper transcription, MiniCPM intent for open replies, and coach speech.
-Camera reconnects preserve completed reps and sets and reacquire a stable
-upright pose before reopening the counter. A lens switch discards partial motion
-and waits for at least half a second of clear upright frames from the replacement
-lens before counting a new descent.
+Enable the camera, enter sets and reps, then tap **Save setup**. The workout
+starts on that tap. The Pi counts observed squat movement as it gets usable
+frames. The live page uses manual controls and requests camera permission only.
 
-Run the app on the Mac from a clean, committed checkout. Supply your existing
-local configuration for the SSH alias, the Pi's pinned MediaPipe runtime and
-pose bundle, and the Mac's Whisper tiny.en checkpoint, local llama-server,
-and intent GGUF. The Mac requires the Whisper Python environment, FFmpeg,
-and the built-in Alex voice. The Pi requires its existing private Tailscale
-Serve setup. Set these shell variables locally and leave them out of Git.
+The Pi can count from one clearly tracked shoulder, hip and knee when the
+head or ankles are cropped. It measures a lowering and a return toward the
+starting position. A new lens or an interruption resets partial movement and
+preserves completed reps and sets. **Stop camera** preserves workout progress.
+
+To start a private route, use a clean committed checkout and supply the SSH
+alias, pinned Pi runtime, pose bundle and an unused private Tailscale port.
+Set these values locally and keep them out of Git.
 
 ```sh
 python3 apps/pt-plus-live/launch_joined.py \
   --pi "$PT_PI_ALIAS" --pi-python "$PT_PI_PYTHON" \
-  --pose-model "$PT_PI_POSE_MODEL" --port "$PT_HTTPS_PORT" \
-  --whisper-model "$PT_MAC_WHISPER" --llama-server "$PT_MAC_LLAMA_SERVER" \
-  --intent-model "$PT_MAC_INTENT_MODEL"
+  --pose-model "$PT_PI_POSE_MODEL" --port "$PT_HTTPS_PORT"
 ```
 
-The launcher prints the Git revision and the private HTTPS URL. It stages that
-revision on the Pi, reserves a separate route on the selected unused port,
-and uses an ephemeral token over SSH for the Mac voice worker. Keep the
-launcher running during the session. `--duration` bounds the session and
-defaults to two hours. `--media-dir` can point to locally held hash-pinned
-catalogue clips on the Pi. Upload replay in the browser also works with a
-local file. Recording data, keys and weights stay outside the archive.
-
-Open the private URL with Tailscale connected. Enable the camera and
-microphone, select Squats, and give the plan when **Listening — speak now**
-appears. A clear plan starts when framing is ready. **Try voice again**
-opens a fresh turn after a miss. **Continue without voice** starts with the
-typed plan when framing is ready. **Stop camera** preserves workout progress.
+The launcher prints the revision and private HTTPS URL. Keep it running for
+the session. `--duration` defaults to two hours. `--media-dir` points to local,
+hash-pinned replay videos. To enable optional speech for replay, add
+`--whisper-model`, `--llama-server` and `--intent-model` with local paths for
+the Mac worker. Live counting runs on the Pi with or without that worker.
 
 Check source changes from the repository root:
 
@@ -50,11 +38,10 @@ PYTHONPATH=. python3 scripts/build_pt_plus_preview.py --check
 ## Protected live preview candidate
 
 The candidate uses a static frontend on an authenticated HTTPS deployment. The
-owner's browser sends frames and short microphone replies directly to the Pi
-over Tailscale. The Pi accepts one configured browser origin, verifies the
-Tailscale Serve owner and expected Host, and retains the live camera, voice,
-and replay session checks. The Mac voice worker still uses the existing private
-connection to the Pi. The frontend bundle contains the Pi origin and Git revision.
+owner's browser sends camera frames to the Pi over Tailscale. The Pi accepts
+one configured browser origin, verifies the Tailscale Serve owner and expected
+Host, and retains live camera and replay session checks. The frontend bundle
+contains the Pi origin and Git revision.
 
 Use an isolated port and the same full Git revision for the bundle and Pi:
 
@@ -74,8 +61,8 @@ deployment.
 Before enabling media on the real iPhone, verify that the exact hosted URL
 denies a signed-out visit and, with Tailscale connected, that it reaches the Pi
 with the matching revision. Verify that other origins and tailnet identities
-cannot open the session. Then use Safari to test the camera, short voice reply,
-framing, counts, coach audio and Stop. A browser test across private HTTPS
+cannot open the session. Then use Safari to test the camera, Save setup,
+counts with usable framing, next set and Stop camera. A browser test across private HTTPS
 origins checks CORS and application behavior. The public-to-private request
 from the approved Vercel origin still needs its own Safari check. If that
 request is blocked, keep using the private workout origin until a protected
@@ -105,8 +92,8 @@ Git, command-line arguments and logs.
 | --- | --- |
 | Vercel Production Function | Exact public HTTPS origin in `PT_PLUS_PUBLIC_ORIGIN`, exact HTTPS Worker origin in `PT_PLUS_GATEWAY_ORIGIN`, secret in `PT_PLUS_FORWARD_KEY`. |
 | Cloudflare Worker | Deploy `preview/pt-plus-live/worker/relay.mjs`. Bind the dedicated VPC Service as `PT_PLUS_SERVICE`, set its canonical `http://127.0.0.1:<port>` in `PT_PLUS_INTERNAL_ORIGIN` and set the same `PT_PLUS_FORWARD_KEY` as a secret. |
-| Pi workout process | Run the independent loopback process below using the same release SHA. Supply `forward_key` and the dedicated Mac voice reverse-forward `port` and `token` via a private JSON input file. |
-| Mac voice process | Run `apps/pt-plus-live/mac_worker.py` in the local Whisper runtime. Its private JSON input uses `port`, `token`, `llama`, `checkpoint`, `whisper` and `log`. Forward only its listener port to Pi loopback over SSH. |
+| Pi workout process | Run the independent loopback process below using the same release SHA. Supply `forward_key` via a private JSON input file. The optional reverse-forward `port` and `token` enable replay speech. |
+| Optional Mac replay voice process | Run `apps/pt-plus-live/mac_worker.py` in the local Whisper runtime. Its private JSON input uses `port`, `token`, `llama`, `checkpoint`, `whisper` and `log`. Forward only its listener port to Pi loopback over SSH. |
 
 ```sh
 PYTHONPATH=. "$PT_PI_PYTHON" -uB apps/pt-plus-live/public_workout.py \
@@ -115,19 +102,16 @@ PYTHONPATH=. "$PT_PI_PYTHON" -uB apps/pt-plus-live/public_workout.py \
   --model "$PT_PI_POSE_MODEL" < "$PT_PI_PRIVATE_CONFIG"
 ```
 
-Run the Pi process independently of the Mac connection so counting, rest,
-and button controls continue when voice is unavailable. Voice readiness
-requires an authenticated health response from the configured Mac worker.
-Visitors enable camera and microphone from the workout page. In a degraded
-voice session they can continue with buttons and re-enable voice when the
-worker returns.
+Run the Pi process independently. Visitors enable the camera and use Save
+setup to start live counting. Manual setup, rest, next set and finish use the
+Pi. Replay speech is available when the optional worker responds.
 
 Sessions use a short-lived, in-memory workout with a secure, host-only cookie.
 The tab also keeps a session proof so it can reconnect to the same workout
 after moving between Wi-Fi and cellular. A successful reconnect preserves
 the plan and counts, and does not renew the workout's maximum lifetime.
 The Pi limits admission and active pose and voice workloads. The app accepts
-live video frames, short replies, and linked-video replay. The public build
+live camera frames and linked-video replay. The public build
 ships without the private video catalogue assets. Do not turn on body or
 transcript collection in infrastructure logging.
 
@@ -155,9 +139,9 @@ Interactive workout rehearsal processes each sample in turn to keep manual
 controls aligned.
 
 For release, verify the exact signed-out HTTPS origin and matching Pi
-revision. Check anonymous access from two clean browser profiles, camera and
-mic permissions, counts and speech with captions, button-only operation
-when the Mac worker disconnects, and rejection of untrusted gateway requests.
+revision. Check anonymous access from two clean browser profiles, camera
+permission, one-tap setup, clear cropped-view counts, lens switching,
+replay speech when enabled, and rejection of untrusted gateway requests.
 Exercise this on iPhone Safari before replacing the current public demo.
 
 ## Open the preview

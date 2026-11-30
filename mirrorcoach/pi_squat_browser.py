@@ -112,11 +112,13 @@ def elapsed(seconds):
     return f"{hours}:{minutes:02d}:{seconds:02d}" if hours else f"{minutes:02d}:{seconds:02d}"
 
 
-def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_replay=False):
+def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_replay=False, manual_camera=False):
     stage, connected = view["stage"], view["connected"]
     online = view.get("online", True)
     label, tone = display_label(view) if online else ("Connection lost", "waiting")
-    saved = f"Saved plan · {view['saved'][0]} × {view['saved'][1]}" if view["saved"] else "Set your targets, then tap Begin workout."
+    setup_hint = ("Save setup to start the workout." if connected else "Enable the camera, then save your setup.")
+    saved = f"Saved plan · {view['saved'][0]} × {view['saved'][1]}" if view["saved"] else (
+        setup_hint if manual_camera else "Set your targets, then tap Begin workout.")
     sets, reps = draft or (view["sets"], view["reps"])
     ticket = f'<input type="hidden" name="ticket" value="{escape(view.get("ticket", ""), quote=True)}">'
 
@@ -126,13 +128,17 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
     def disabled(enabled):
         return "" if enabled and online else " disabled"
 
+    select = "" if manual_camera else f"""<form method="post" action="/squats" id="select-form"{hidden(connected and stage == 'initialized')}>
+    {ticket}<button type="submit" class="primary"{disabled(connected)}>Select Squats</button></form>"""
     checks = "".join(f'<li><span class="check-dot" data-state="{escape(row["state"])}"></span>'
                      f'<div><strong>{escape(row["label"])}</strong><small>{escape(row["reason"])}</small></div></li>'
-                     for row in view["checks"])
+                     for row in (view["checks"][:6] if manual_camera else view["checks"]))
     pending = view.get("manual_start_pending") or view.get("voice_start_pending")
     live_start = ""
     plan_begin = f'<button id="begin" class="primary" type="submit" formaction="/begin"{disabled(view["can_begin"])}>Begin workout</button>'
-    if phone_camera:
+    if manual_camera:
+        plan_begin = ""
+    elif phone_camera:
         plan_begin = ""
         live_start = f"""<section id="manual-start" aria-label="Start workout"
             class="start-dock"{hidden(stage in SETUP)}>
@@ -150,13 +156,18 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
     framing = "Get your full body in the mirror to begin."
     connect = "Connect your glasses in the iPhone app, then return here."
     if phone_camera:
-        scripts += '<meta name="voice-session" content="{{VOICE_KEY}}"><script src="/camera.js" defer></script>'
-        scripts += '<script src="/captions.js" defer></script><script src="/voice-browser.js" defer></script>'
+        scripts += '<script src="/camera.js" defer></script>'
+        if not manual_camera:
+            scripts += ('<meta name="voice-session" content="{{VOICE_KEY}}">'
+                        '<script src="/captions.js" defer></script><script src="/voice-browser.js" defer></script>')
         framing = "Keep your whole body in the camera view to begin."
         connect = ""
         if not connected:
             label = "Camera off"
-        camera = """<section class="camera-panel" aria-label="Live camera">
+        camera_hint = ("Keep the camera steady with your squat movement visible." if manual_camera
+                       else "Position the camera so your head and shoes are in view.")
+        camera_button = "Enable camera" if manual_camera else "Enable camera and microphone"
+        camera = f"""<section class="camera-panel" aria-label="Live camera">
 <video id="camera-view" autoplay muted playsinline hidden></video>
 <label for="camera-facing">Camera</label>
 <select id="camera-facing">
@@ -164,11 +175,12 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
   <option value="user">Front camera</option>
   <option value="environment">Rear camera</option>
 </select>
-<p id="camera-status" role="status">Position the camera so your head and shoes are in view.</p>
+<p id="camera-status" role="status">{camera_hint}</p>
 <p id="camera-detail" role="status" class="muted"></p>
 <p id="counting-status" role="status" class="muted"></p>
-<button type="button" id="camera-on" class="primary">Enable camera and microphone</button>
+<button type="button" id="camera-on" class="primary">{camera_button}</button>
 <button type="button" id="camera-off" class="stop" hidden>Stop camera</button></section>"""
+    if phone_camera and not manual_camera:
         voice = """<details id="voice-panel"><summary>Coach audio and microphone</summary>
 <button type="button" id="enable">Enable coach audio</button>
 <button type="button" id="speaker-test">Test speaker</button>
@@ -180,7 +192,10 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
 <p id="voice-detail" role="status" class="muted"></p>
 <p id="voice-plan" hidden></p></details>"""
     voice_reply = ('<button id="retry-plan" type="button" hidden>Try voice again</button>'
-                   '<p id="plan-voice-help" class="muted" aria-live="polite" hidden></p>') if phone_camera else ""
+                   '<p id="plan-voice-help" class="muted" aria-live="polite" hidden></p>') if phone_camera and not manual_camera else ""
+    voice_note = '' if manual_camera else (
+        f'<p id="voice-note" class="muted"{hidden(online and connected and not view["audio_available"] and stage in SETUP | RUNNING)}>'
+        'Voice unavailable. Use the controls on this page.</p>')
     demo_notice = ('<p class="muted">Interactive demo. Reps and timing are simulated. '
                    'No camera or microphone needed.</p><noscript>Enable JavaScript to try the demo.</noscript>') if demo else ''
     refresh = '' if demo else '<a class="refresh" href="/">Refresh status</a>'
@@ -189,13 +204,14 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
                    'form-action \'none\'; base-uri \'none\'">') if demo else ''
     if demo:
         label, tone = "Demo", "waiting"
+    start_hint = "" if manual_camera else f'<p id="start-hint"{hidden(not view["can_begin"])}>{framing}</p>'
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 {preview_csp}<title>Squats · PT Plus</title><link rel="stylesheet" href="/workout.css">{scripts}</head>
-<body><main data-stage="{escape(stage)}"{' data-phone-camera' if phone_camera else ''}>
+<body><main data-stage="{escape(stage)}"{' data-phone-camera' if phone_camera else ''}{' data-manual-camera' if manual_camera else ''}>
 <header><span class="brand">PT PLUS</span><span id="status" data-tone="{tone}" role="status">{escape(label)}</span></header>
-{'<p id="listening-indicator" class="listening-indicator" role="status" aria-atomic="true" hidden>Listening — speak now</p>' if phone_camera else ''}
+{'<p id="listening-indicator" class="listening-indicator" role="status" aria-atomic="true" hidden>Listening — speak now</p>' if phone_camera and not manual_camera else ''}
 <h1>Squats</h1>
 {demo_notice}
 <p role="alert" id="feedback"{hidden(bool(message))}>{escape(message)}</p>
@@ -209,23 +225,22 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
   <div class="time"><span>Elapsed time</span><strong id="elapsed" role="timer">{elapsed(view['elapsed'])}</strong></div>
 </section>
 {camera}
-{'<div role="status" aria-label="Coach" id="coach-caption" class="cue" hidden></div>' if phone_camera else ''}
-{'<p id="voice-heard" class="muted" aria-live="polite" hidden></p>' if phone_camera else ''}
+{'<div role="status" aria-label="Coach" id="coach-caption" class="cue" hidden></div>' if phone_camera and not manual_camera else ''}
+{'<p id="voice-heard" class="muted" aria-live="polite" hidden></p>' if phone_camera and not manual_camera else ''}
 
 <section aria-label="Workout controls" class="controls">
-  <form method="post" action="/squats" id="select-form"{hidden(connected and stage == 'initialized')}>
-    {ticket}<button type="submit" class="primary"{disabled(connected)}>Select Squats</button></form>
-  <form method="post" action="/save-plan" id="plan-form" data-draft="{'true' if draft is not None else 'false'}"{hidden(stage in SETUP)}>
+  {select}
+  <form method="post" action="/save-plan" id="plan-form" data-draft="{'true' if draft is not None else 'false'}"{hidden(stage in SETUP or manual_camera and stage == 'initialized')}>
     {ticket}<div class="numbers"><label for="sets">Sets<input id="sets" name="sets" type="number" inputmode="numeric" min="1" max="8" step="1" required value="{escape(str(sets), quote=True)}"></label>
     <label for="reps">Reps per set<input id="reps" name="reps" type="number" inputmode="numeric" min="1" max="30" step="1" required value="{escape(str(reps), quote=True)}"></label></div>
     <p id="saved-plan">{escape(saved)}</p>
-    <p id="start-hint"{hidden(not view['can_begin'])}>{framing}</p>
+    {start_hint}
 {voice_reply}
-    <button type="submit"{disabled(True)}>Save plan</button>
+    <button type="submit"{disabled(not manual_camera or connected)}>{'Save setup' if manual_camera else 'Save plan'}</button>
     {plan_begin}
   </form>
   <div class="actions"{hidden(stage in SETUP | RUNNING | DONE)} id="workout-actions">
-    <form method="post" action="/next-set" id="next-form"{hidden(stage == 'rest')}>{ticket}<button class="primary" type="submit"{disabled(view['vision_ready'])}>Start next set</button></form>
+    <form method="post" action="/next-set" id="next-form"{hidden(stage == 'rest')}>{ticket}<button class="primary" type="submit"{disabled(manual_camera or view['vision_ready'])}>Start next set</button></form>
     <form method="post" action="/finish" id="finish-form"{hidden(stage in SETUP | RUNNING and not (phone_camera and pending))}>{ticket}<button class="stop" type="submit"{disabled(True)}>{'Finish workout' if stage in RUNNING else 'Cancel setup'}</button></form>
     <form method="post" action="/new-workout" id="new-form"{hidden(stage in DONE)}>{ticket}<button class="primary" type="submit"{disabled(True)}>New workout</button></form>
   </div>
@@ -235,8 +250,8 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
 {live_start}
 </div>
 <aside class="workout-side">
-<details id="readiness-panel"><summary>{'Demo status' if demo else 'Readiness checks'}</summary><ul id="checks">{checks}</ul></details>
-<p id="voice-note" class="muted"{hidden(online and connected and not view['audio_available'] and stage in SETUP | RUNNING)}>Voice unavailable. Use the controls on this page.</p>
+<details id="readiness-panel"><summary>{'Demo status' if demo else 'Camera checks' if manual_camera else 'Readiness checks'}</summary><ul id="checks">{checks}</ul></details>
+{voice_note}
 {refresh}
 </aside>
 </div>

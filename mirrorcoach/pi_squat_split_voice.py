@@ -56,8 +56,9 @@ def explicit_plan(text, current_reps):
 class SplitVoiceSquat(GuidedSquat):
     """Validate spoken plans and start only when the Pi has fresh framing."""
 
-    def __init__(self, sets=4, reps=6, *, auto_start_voice_plan=False):
+    def __init__(self, sets=4, reps=6, *, auto_start_voice_plan=False, manual_counting=False):
         self.auto_start_voice_plan = auto_start_voice_plan
+        self.manual_counting = manual_counting
         super().__init__(sets, reps)
 
     def reset(self):
@@ -96,6 +97,9 @@ class SplitVoiceSquat(GuidedSquat):
             raise ValueError("End the current workout before selecting another")
         self.stage = "waiting_plan"
         self.revision += 1
+        if self.manual_counting:
+            self.message = "Choose sets and reps, then save setup."
+            return []
         self.message = "Choose the recommended plan or say your target."
         return [self._prompt_cue(now, session, "offer")]
 
@@ -105,16 +109,24 @@ class SplitVoiceSquat(GuidedSquat):
 
     def browser_target(self, sets, reps, revision):
         self.check_revision(revision)
-        if self.stage not in SETUP_STAGES or type(sets) is not int or type(reps) is not int:
+        stages = SETUP_STAGES | {"initialized"} if self.manual_counting else SETUP_STAGES
+        if self.stage not in stages or type(sets) is not int or type(reps) is not int:
             raise ValueError("The workout plan cannot be changed now")
         if not 1 <= sets <= 8 or not 1 <= reps <= 30:
             raise ValueError("Choose 1–8 sets and 1–30 reps per set")
         return sets, reps
 
     def save_browser_plan(self, sets, reps, revision, now, session):
-        return self._commit_plan(self.browser_target(sets, reps, revision), now, session)
+        target = self.browser_target(sets, reps, revision)
+        if self.manual_counting:
+            self.sets, self.reps = self.accepted = target
+            self.revision += 1
+            return self._start(now, session)
+        return self._commit_plan(target, now, session)
 
     def begin_from_browser(self, sets, reps, revision, now, session, *, when_framed=False):
+        if self.manual_counting:
+            return self.save_browser_plan(sets, reps, revision, now, session)
         target = self.browser_target(sets, reps, revision)
         if self.start_pending:
             raise ValueError("A start is already queued")
@@ -145,7 +157,7 @@ class SplitVoiceSquat(GuidedSquat):
 
     def next_set_from_browser(self, revision, now, session):
         self.check_revision(revision)
-        if self.stage != "rest" or not self.checks.vision_qualified(now, session):
+        if self.stage != "rest" or not (self.manual_counting or self.checks.vision_qualified(now, session)):
             raise ValueError("Wait for a clear camera view before the next set")
         self.resume(session)
         return []
@@ -226,13 +238,15 @@ class SplitVoiceSquat(GuidedSquat):
 
 
     def _start(self, now, session):
-        session.begin(now)
+        session.begin(now, require_ready=not self.manual_counting)
         self.stage = "active"
         self.manual_start_until = None
         self.voice_start_pending = False
         self.started_at = now
         self.pending_playback = self.prompt_window = self.speech_due = self.reply_purpose = None
         self.message = "Begin squatting."
+        if self.manual_counting:
+            return []
         return [{**session.event("setup", self.message), "origin": "pi", "purpose": "start"}]
 
     def _prompt_cue(self, now, session, purpose):

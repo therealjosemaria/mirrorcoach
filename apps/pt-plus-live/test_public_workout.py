@@ -72,7 +72,7 @@ class Pose:
 
 
 class PublicWorkoutTests(unittest.TestCase):
-    def start_site(self, *, max_sessions=8, max_models=2, ttl=200, idle=30):
+    def start_site(self, *, max_sessions=8, max_models=2, ttl=200, idle=30, manual_live=False):
         self.time = 101.
         self.poses = []
         self.worker = Worker()
@@ -87,7 +87,7 @@ class PublicWorkoutTests(unittest.TestCase):
             self.site = PublicSite("test-model", self.worker, origin=ORIGIN, gateway_host=HOST,
                                    revision=REVISION, forward_key=FORWARD_KEY, max_sessions=max_sessions,
                                    max_models=max_models, idle_seconds=idle, ttl=ttl, clock=lambda: self.time,
-                                   pose_factory=pose_factory)
+                                   pose_factory=pose_factory, manual_live=manual_live)
         self.addCleanup(self.site.server_close)
 
     def request(self, method, path, *, client=CLIENT_A, cookie=None, extra=(), body=b"", override=None):
@@ -297,6 +297,68 @@ class PublicWorkoutTests(unittest.TestCase):
                 self.assertEqual(self.request("GET", path, cookie=cookie)[0], 404)
         self.assertEqual(json.loads(self.request("GET", "/replay/catalogue", cookie=cookie)[2]), {})
         self.assertEqual(self.request("GET", "/api/status", cookie=cookie, override={"Origin": "null"})[0], 403)
+
+    def test_manual_live_save_starts_without_frames_or_a_worker(self):
+        self.start_site(manual_live=True)
+        self.worker.online = False
+        cookie, boot, _ = self.start()
+        opened = self.capture_open(cookie)
+        camera = json.loads(opened[2])
+        lease = camera["capture"]
+        self.assertEqual(opened[1]["Permissions-Policy"], "camera=(self), microphone=()")
+        self.assertTrue(self.poses[0].configuration["phone_partial"])
+        self.assertEqual(camera["workout"]["stage"], "initialized")
+
+        form = (("Content-Type", "application/x-www-form-urlencoded"),)
+        save_data = urlencode({"ticket": camera["workout"]["ticket"], "sets": 2, "reps": 1}).encode()
+        saved = self.request("POST", "/save-plan", cookie=cookie, extra=form, body=save_data)
+        self.assertEqual(saved[0], 200)
+        view = json.loads(saved[2])["view"]
+        self.assertEqual((view["stage"], view["saved"]), ("active", [2, 1]))
+        self.assertTrue(view["running"])
+        self.assertFalse(view["motion_ready"] or view["manual_start_pending"] or view["voice_start_pending"])
+        self.assertEqual(view["counting_status"], "Looking for visible squat movement.")
+        self.assertEqual(self.request("POST", "/save-plan", cookie=cookie, extra=form, body=save_data)[0], 409)
+        voice = (("X-Voice-Session", boot["voice_session"]),)
+        self.assertEqual(self.request("POST", "/voice/enable", cookie=cookie, extra=voice)[0], 404)
+        self.assertEqual(self.request("GET", "/voice/state", cookie=cookie)[0], 404)
+        self.assertEqual(self.worker.health_checks, 0)
+
+        sequence = 0
+
+        def frames(image, amount):
+            nonlocal sequence, view
+            events = []
+            for _ in range(amount):
+                sequence += 1
+                headers = (("Content-Type", "image/jpeg"), ("X-PT-Sequence", str(sequence)),
+                           ("X-PT-Frame-Time", f"{sequence / 12:.3f}"), ("X-PT-Capture", lease))
+                response = self.request("POST", "/camera/frame", cookie=cookie, extra=headers, body=image)
+                self.assertEqual(response[0], 200)
+                state = json.loads(response[2])
+                events.extend(state["events"])
+                view = state["workout"]
+            return [event["text"] for event in events if event["kind"] == "count"]
+
+        self.assertEqual(frames(STANDING_JPEG, 12), [])
+        self.assertEqual(frames(BOTTOM_JPEG, 18), [])
+        self.assertEqual(frames(STANDING_JPEG, 12), ["1"])
+        self.assertEqual((view["stage"], view["sets_done"]), ("rest", 1))
+        switched = self.request("POST", "/camera/switch", cookie=cookie, extra=(("X-PT-Capture", lease),))
+        self.assertEqual(switched[0], 200)
+        camera = json.loads(switched[2])
+        lease = camera["capture"]
+        self.assertEqual((camera["workout"]["stage"], camera["workout"]["sets_done"]), ("rest", 1))
+        manual = self.request("POST", "/next-set", cookie=cookie, extra=form,
+                              body=urlencode({"ticket": camera["workout"]["ticket"]}).encode())
+        self.assertEqual(manual[0], 200)
+        self.assertEqual(json.loads(manual[2])["view"]["stage"], "active")
+        sequence = 0
+        self.assertEqual(frames(STANDING_JPEG, 14), [])
+        self.assertEqual(frames(BOTTOM_JPEG, 18), [])
+        self.assertEqual(frames(STANDING_JPEG, 12), ["1"])
+        self.assertEqual((view["stage"], view["sets_done"]), ("complete", 2))
+        self.assertEqual(self.worker.health_checks, 0)
 
     def test_unavailable_mac_and_recovery_leave_manual_plan_and_camera_intact(self):
         self.start_site()

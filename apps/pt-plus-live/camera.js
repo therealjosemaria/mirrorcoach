@@ -5,6 +5,7 @@
   const facing = document.getElementById("camera-facing");
   const label = document.getElementById("camera-status");
   const detail = document.getElementById("camera-detail");
+  const manualCamera = document.querySelector("main").hasAttribute("data-manual-camera");
   const canvas = document.createElement("canvas");
   const context = canvas.getContext("2d", {alpha: false});
   let stream, lease, sequence, timer, frameRequest, lastFrame, presented, pending, currentFacing, closing;
@@ -84,6 +85,9 @@
           if (status.sequence !== number) throw Error("Stale frame");
           const text = "Pi receiving camera frames · " + (number + 1);
           if (label.textContent !== text) label.textContent = text;
+          if (manualCamera && status.workout) {
+            window.dispatchEvent(new CustomEvent("pt-workout-view", {detail: status.workout}));
+          }
         } finally {
           clearTimeout(deadline);
           if (pending === request) pending = undefined;
@@ -170,13 +174,14 @@
     try {
       const ready = connectCamera(requested, expected)
         .then(connected => connected && prepareLease(null, expected));
-      window.ptVoice?.startWithCamera(ready);
+      if (!manualCamera) window.ptVoice?.startWithCamera(ready);
       if (!(await ready)) return;
       resume(requested, expected, "Camera on. Checking for fresh frames…");
     } catch (error) {
       if (expected !== epoch) return;
       const cameraErrors = {
-        NotAllowedError: "Allow camera access, then tap Enable camera and microphone again.",
+        NotAllowedError: manualCamera ? "Allow camera access, then tap Enable camera again."
+          : "Allow camera access, then tap Enable camera and microphone again.",
         OverconstrainedError: "The selected camera direction is unavailable. Try Default camera.",
         NotFoundError: "No matching camera was found. Choose Default camera and check that a camera is connected.",
         NotReadableError: "Your browser could not start the camera. Check whether another app is using it.",
@@ -200,7 +205,7 @@
       if (!(await prepareLease(previousLease, expected))) return;
       try {
         if (!(await connectCamera(requested, expected))) return;
-        resume(requested, expected, "Camera switched. Checking your framing…");
+        resume(requested, expected, "Camera switched. Checking for fresh frames…");
       } catch {
         if (expected !== epoch) return;
         stream?.getTracks().forEach(track => track.stop());

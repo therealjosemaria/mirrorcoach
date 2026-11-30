@@ -44,13 +44,15 @@ ROLE_ROUTES = {
 
 class SquatDevelopment:
     def __init__(self, pose=None, *, sets=4, reps=6, clock=None, split_voice=False, phone_tracking=False,
-                 replay_tracking=False, auto_start_voice_plan=False):
+                 replay_tracking=False, auto_start_voice_plan=False, manual_counting=False):
         self.pose = pose
         self.phone_tracking = phone_tracking
         self.replay_tracking = replay_tracking
         self.session = PiSquatSession(phone_tracking=phone_tracking, replay_tracking=replay_tracking)
         self.split_voice = split_voice
-        self.guided = (SplitVoiceSquat(sets, reps, auto_start_voice_plan=auto_start_voice_plan)
+        self.manual_counting = manual_counting
+        self.guided = (SplitVoiceSquat(sets, reps, auto_start_voice_plan=auto_start_voice_plan,
+                                       manual_counting=manual_counting)
                        if split_voice else GuidedSquat(sets, reps))
         self.clock = clock if clock is not None else time.monotonic
 
@@ -78,6 +80,8 @@ class SquatDevelopment:
             if not isinstance(nonce, str) or NONCE.fullmatch(nonce) is None:
                 raise ValueError("A 16-byte hexadecimal nonce is required")
             return {"nonce": nonce, "sha256": sha256(bytes.fromhex(nonce)).hexdigest()}
+        if self.manual_counting and path.startswith("/v1/voice-"):
+            raise ValueError("Live counting uses the on-screen controls")
         generation = str(UUID(body["generation"]))
         events = []
         if path == "/v1/preview":

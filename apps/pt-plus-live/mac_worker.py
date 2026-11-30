@@ -13,6 +13,8 @@ class MacClient:
         self.port, self.token = port, token
 
     def request(self, action, value, *, timeout=8):
+        if self.port is None:
+            raise OSError("Optional replay voice is disabled")
         connection = HTTPConnection("127.0.0.1", self.port, timeout=timeout)
         try:
             connection.request("POST", "/" + action, json.dumps(value),

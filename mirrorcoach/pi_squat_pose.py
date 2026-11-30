@@ -7,7 +7,7 @@ from pathlib import Path
 
 from .pi_squat_guided import check
 from .pi_squat_session import Observation
-from .direct_view_geometry import DirectViewProfile, ReplayViewProfile, frontal_evidence, hip_turn
+from .direct_view_geometry import DirectViewProfile, PartialSquatProfile, ReplayViewProfile, frontal_evidence, hip_turn
 
 MODEL_SHA = "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1"
 MODEL_NAME = "MediaPipe Pose Landmarker Full Tasks 1.2.3"
@@ -145,7 +145,10 @@ def confirmed_crop(points, bounds):
 
 
 class PiSquatPose:
-    def __init__(self, model_path, *, mirror_bounds=None, direct_view=False, frontal_profile=False, replay_near_edge=False):
+    phone_partial = False
+
+    def __init__(self, model_path, *, mirror_bounds=None, direct_view=False, frontal_profile=False,
+                 replay_near_edge=False, phone_partial=False):
         import mediapipe as mp
         import numpy as np
         from PIL import Image
@@ -162,6 +165,7 @@ class PiSquatPose:
         self.direct_view = direct_view
         self.replay_near_edge = replay_near_edge
         self.frontal_profile = frontal_profile
+        self.phone_partial = phone_partial and direct_view and frontal_profile and not replay_near_edge
         self.mp, self.np, self.image, self.features = mp, np, Image, features
         vision = mp.tasks.vision
         self.detector = vision.PoseLandmarker.create_from_options(vision.PoseLandmarkerOptions(
@@ -179,7 +183,8 @@ class PiSquatPose:
         self.replay_full_body_seen = False
         self.replay_ankle_view = False
         self.replay_upper_loss = 0
-        self.replay_scene = None
+        self.previous_frame_scene = None
+        self.partial_profile = PartialSquatProfile()
 
     def close(self):
         self.detector.close()
@@ -192,9 +197,10 @@ class PiSquatPose:
                 raise ValueError("Expected an upright JPEG no larger than 640 pixels per side")
             rgb_image = image.convert("RGB")
             rgb = self.np.asarray(rgb_image)
-            if self.replay_near_edge:
+            if self.replay_near_edge or self.phone_partial:
                 scene = self.np.asarray(rgb_image.convert("L").resize((24, 14), self.image.Resampling.BOX))
-                cut = replay_scene_changed(self.replay_scene, scene, self.np)
+                cut = ((self.replay_near_edge or self.partial_profile.anchor is not None)
+                       and replay_scene_changed(self.previous_frame_scene, scene, self.np))
                 if cut:
                     self.reset()
         quality = pixel_checks(rgb, self.np)
@@ -204,10 +210,12 @@ class PiSquatPose:
         if self.replay_near_edge:
             quality = replay_subject_checks(rgb, points, quality, self.np)
         observed = self.observe_landmarks(points, world, width, height, quality, allow_upper_occlusion=allow_upper_occlusion)
-        if self.replay_near_edge:
-            self.replay_scene = scene
+        if self.replay_near_edge or self.phone_partial:
+            self.previous_frame_scene = scene
             if cut:
                 observed = replace(observed, replay_view_changed=True, replay_pose_continuity=False)
+            if self.phone_partial and observed.quality["body"]["state"] == "green":
+                return observed
             if observed.replay_upper_leg and (observed.framed or observed.replay_pose_continuity):
                 # The profile checks the visible head, torso and tracked
                 # thigh. Cropped footwear does not invalidate that evidence.
@@ -222,9 +230,15 @@ class PiSquatPose:
         if not points:
             if self.replay_near_edge:
                 self.reset()
+            elif self.phone_partial:
+                self.partial_profile.miss()
             camera_check = pose_checks(None)
             if self.direct_view:
-                camera_check["body"]["reason"] = "Step into the camera view so your head and shoes are visible."
+                camera_check["body"]["reason"] = (
+                    "Step into camera view so a shoulder, hip and knee are visible."
+                    if self.phone_partial
+                    else "Step into the camera view so your head and shoes are visible."
+                )
             return Observation(None, False, quality={**quality, **camera_check})
         shoulders_optional = (
             allow_upper_occlusion and self.direct_view and self.angle_profile.mode is not None
@@ -242,6 +256,10 @@ class PiSquatPose:
             ):
                 quality[name]["reason"] = quality[name]["reason"].replace(old, new)
         prior_view = self.angle_profile.mode
+        if self.phone_partial and (self.partial_profile.anchor is not None or quality["body"]["state"] != "green"):
+            return self.observe_partial_phone(points, quality, width / height)
+        if self.phone_partial:
+            self.partial_profile.standing.clear()
         geometry = self.features(points, width, height)
         if self.replay_near_edge:
             knees = tuple(geometry[f"{side}_knee_degrees"] for side in ("left", "right"))
@@ -298,7 +316,37 @@ class PiSquatPose:
                            upper_body_occluded=shoulders_optional and angle is not None,
                            replay_pose_continuity=angle is None and self.replay_continuity_support(points, width, height, quality),
                            replay_two_feet_seen=self.replay_near_edge and whole_pose,
+                           replay_setup_pose=self.phone_partial and angle is not None,
                            replay_view_changed=self.replay_near_edge and prior_view is not None and prior_view != self.angle_profile.mode)
+
+    def observe_partial_phone(self, points, quality, aspect):
+        profile = self.partial_profile
+        sides = (profile.side,) if profile.anchor is not None else (0, 1)
+        candidates = {}
+        for side in sides:
+            chain = tuple(points[index + side] for index in (11, 23, 25))
+            if all(inside_frame(point) for point in chain):
+                candidates[side] = chain
+        if not candidates:
+            profile.miss()
+            quality["body"] = check("red", "Keep a shoulder, hip, and knee visible to count.")
+            quality["landmarks"] = check("red", "No reliable shoulder, hip, and knee in this frame.")
+            return Observation(None, False, quality=quality)
+        if any(quality[name]["state"] != "green" for name in ("blur", "light")):
+            profile.miss()
+            return Observation(None, False, quality=quality)
+
+        was_locked = profile.anchor is not None
+        side = profile.side if profile.side in candidates else max(
+            candidates, key=lambda candidate: min(point[3] for point in candidates[candidate]),
+        )
+        angle = profile.observe(side, tuple((x * aspect, y) for x, y, _, _ in candidates[side]))
+        quality["center"] = check("green", "The tracked joints are inside camera view.")
+        quality["body"] = check("green", "A visible shoulder, hip and knee are enough for counting.")
+        quality["landmarks"] = (check("green", "Tracking lowering and return on the same side.")
+                                if angle is not None else check("unknown", "Finding your standing position."))
+        return Observation(angle, angle is not None, quality=quality, confirm_upright=True,
+                           replay_setup_pose=True, replay_view_changed=not was_locked and angle is not None)
 
     def observe_replay_view(self, points, world, geometry, quality, prior_view, aspect=1.):
         upper_visible = all(inside_direct_view(points[i]) for i in (0, *TORSO))

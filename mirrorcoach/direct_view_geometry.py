@@ -77,6 +77,74 @@ class DirectViewProfile:
         return min(180., 180 + angle - self.anchor)
 
 
+class PartialSquatProfile:
+    """Track a visible shoulder, hip and knee from a short standing reference."""
+
+    def __init__(self):
+        self.side = None
+        self.standing = []
+        self.anchor = None
+        self.upright_frames = 0
+        self.missing = 0
+
+    def miss(self):
+        self.standing.clear()
+        self.upright_frames = 0
+        self.missing += 1
+        if self.missing >= 3:
+            self.side = self.anchor = None
+            self.missing = 0
+
+    def observe(self, side, points):
+        shoulder, hip, knee = points
+        if self.anchor is None:
+            if self.side != side:
+                self.standing.clear()
+                self.side = side
+            thigh = knee[1] - hip[1]
+            torso = hip[1] - shoulder[1]
+            if (torso < .06 or not max(.055, .45 * torso) <= thigh <= 1.8 * torso
+                    or abs(knee[0] - hip[0]) > .60 * thigh):
+                self.standing.clear()
+                return None
+            self.standing.append(points)
+            if len(self.standing) > 3:
+                self.standing.pop(0)
+            if len(self.standing) < 3:
+                return None
+            candidate = tuple(tuple(map(median, zip(*part))) for part in zip(*self.standing))
+            span = candidate[2][1] - candidate[0][1]
+            if any(max(dist(p, reference) for p in part) > .07 * span
+                   for part, reference in zip(zip(*self.standing), candidate)):
+                return None
+            self.anchor = candidate
+            self.standing.clear()
+            self.upright_frames = 1
+            self.missing = 0
+            return 174.
+
+        upper, pelvis, lower = self.anchor
+        span = lower[1] - upper[1]
+        standing_torso = dist(upper, pelvis)
+        if (abs(hip[0] - pelvis[0]) > .70 * span
+                or not .55 * standing_torso <= dist(shoulder, hip) <= 1.45 * standing_torso):
+            self.miss()
+            return None
+        self.missing = 0
+        hip_drop = (hip[1] - pelvis[1]) / span
+        shoulder_drop = (shoulder[1] - upper[1]) / span
+        thigh_compression = ((lower[1] - pelvis[1]) - (knee[1] - hip[1])) / span
+        upright = abs(hip_drop) <= .09 and abs(shoulder_drop) <= .12 and abs(thigh_compression) <= .09
+        self.upright_frames = min(2, self.upright_frames + 1) if upright else 0
+        if self.upright_frames == 2:
+            return 180.
+        # Both the torso lowering and the hip–knee separation corroborate a
+        # 20% hip drop. A pure camera pan or a head bob cannot supply depth.
+        if hip_drop >= .20 and shoulder_drop >= .10 and thigh_compression >= .08:
+            return 75.
+        return 174. if upright else 145.
+
+
 class ReplayViewProfile:
     """Calibrate a stable frontal or oblique replay from observed standing geometry."""
 

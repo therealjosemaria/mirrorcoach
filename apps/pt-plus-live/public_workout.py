@@ -134,7 +134,7 @@ class WorkoutContext:
     browser_preview_origin = None
     assets = {}
 
-    def __init__(self, origin, host, revision, model, resources):
+    def __init__(self, origin, host, revision, model, resources, *, manual_live=False):
         self.origin = origin
         self.host = host
         self.git_revision = revision
@@ -142,9 +142,11 @@ class WorkoutContext:
         self.resources = resources
         self.count_audio = resources.count_audio
         self.pi = LocalWorkout(SquatDevelopment(reps=6, sets=4, split_voice=True, phone_tracking=True,
-                                                 auto_start_voice_plan=True))
-        self.voice = self.pi.voice = VoiceLane(self.pi, resources.transcribe, resources.interpret,
-                                              resources.synthesize, plan_asr=resources.transcribe_plan)
+                                                 auto_start_voice_plan=not manual_live, manual_counting=manual_live))
+        self.voice = None
+        if not manual_live:
+            self.voice = self.pi.voice = VoiceLane(self.pi, resources.transcribe, resources.interpret,
+                                                  resources.synthesize, plan_asr=resources.transcribe_plan)
         self.replay = PublicReplayLane(model, host, None, resources, pose_factory=resources.pose)
         self.nonce = secrets.token_bytes(16)
         self.lease = self.last_frame = self.last_view = None
@@ -154,7 +156,8 @@ class WorkoutContext:
             if self.replay.lease:
                 self.replay.release()
             if self.pi.app.pose is None:
-                self.pi.app.pose = self.resources.pose(self.model_path, direct_view=True, frontal_profile=True)
+                options = {"phone_partial": True} if self.pi.app.manual_counting else {}
+                self.pi.app.pose = self.resources.pose(self.model_path, direct_view=True, frontal_profile=True, **options)
             prior_lease = self.lease
             try:
                 return PhoneServer.open_camera(self)
@@ -410,13 +413,13 @@ class PublicPage(ReplayPage):
 
     def workout_get(self):
         lane = self.server.voice
-        if self.path == "/voice/state" and lane.epoch and not self.server.resources.voice_available():
+        if self.path == "/voice/state" and lane and lane.epoch and not self.server.resources.voice_available():
             return self.voice_offline(lane)
         return super().do_GET()
 
     def handle_voice(self):
         lane = self.server.voice
-        if (self.path != "/voice/mute" and (self.path == "/voice/enable" or lane.epoch)
+        if (lane and self.path != "/voice/mute" and (self.path == "/voice/enable" or lane.epoch)
                 and self.headers.get_all("X-Voice-Session") == [self.server.nonce.hex()]
                 and not self.server.resources.voice_available()):
             return self.voice_offline(lane)
@@ -455,7 +458,8 @@ class PublicSite(ThreadingHTTPServer):
     browser_preview_origin = None
 
     def __init__(self, model, worker, *, origin, gateway_host, revision, forward_key, port=0, max_sessions=16,
-                 max_models=1, idle_seconds=120, ttl=2700, clock=monotonic, pose_factory=PiSquatPose):
+                 max_models=1, idle_seconds=120, ttl=2700, clock=monotonic, pose_factory=PiSquatPose,
+                 manual_live=False):
         self.origin = exact_https_origin(origin)
         parsed = urlsplit("https://" + gateway_host)
         if (not parsed.hostname or re.fullmatch(r"[a-z0-9.-]+", parsed.hostname) is None
@@ -470,8 +474,10 @@ class PublicSite(ThreadingHTTPServer):
         if not 1 <= max_models <= max_sessions <= 64 or not 0 < idle_seconds <= ttl <= 7200:
             raise ValueError("Invalid workout limits")
         resource = WorkoutResources(max_models, worker, pose_factory, clock)
-        self.registry = SessionRegistry(lambda: WorkoutContext(self.origin, self.host, self.git_revision, model, resource),
-                                        max_sessions, idle_seconds, ttl, clock)
+        self.registry = SessionRegistry(
+            lambda: WorkoutContext(self.origin, self.host, self.git_revision, model, resource, manual_live=manual_live),
+            max_sessions, idle_seconds, ttl, clock,
+        )
         self.slots = BoundedSemaphore(12)
         super().__init__(("127.0.0.1", port), PublicPage)
         self.timeout = .5
@@ -512,12 +518,16 @@ def main():
     parser.add_argument("--max-models", default=1, type=int)
     args = parser.parse_args()
     config = json.loads(sys.stdin.readline(4096))
-    mac_port, mac_token = config["port"], config["token"]
-    if type(mac_port) is not int or not 1 <= mac_port <= 65535 or not RELAY_KEY.fullmatch(mac_token):
-        raise SystemExit("Invalid Mac voice worker configuration")
+    mac_port, mac_token = config.get("port"), config.get("token")
+    if (mac_port is not None or mac_token is not None) and (
+        type(mac_port) is not int or not 1 <= mac_port <= 65535
+        or not isinstance(mac_token, str) or not RELAY_KEY.fullmatch(mac_token)
+    ):
+        raise SystemExit("Invalid optional replay voice worker configuration")
     worker = MacClient(mac_port, mac_token)
     with PublicSite(args.model, worker, origin=args.origin, gateway_host=args.gateway_host, revision=args.revision,
-                    forward_key=config["forward_key"], port=args.port, max_models=args.max_models) as site:
+                    forward_key=config["forward_key"], port=args.port, max_models=args.max_models,
+                    manual_live=True) as site:
         print(json.dumps({"loopback": site.server_port, "revision": site.git_revision}), flush=True)
         try:
             while True:
