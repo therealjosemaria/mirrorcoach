@@ -132,6 +132,13 @@ fallback. The [Kokoro-82M v1.0](https://huggingface.co/hexgrad/Kokoro-82M)
 Michael clips cover counts 1 to 100 in fixed 1.25-second slots. Replay speech
 is available when the optional worker responds.
 
+After an upright full-body setup, the public live counter can keep using
+the same visible shoulder, hip, and knee when other landmarks disappear.
+It needs a measured lowering and return. Losing that usable track or
+changing the lens invalidates unfinished motion and keeps completed reps.
+The offline stance-width, torso-inclination, and hip-back checks need their
+own view and landmark evidence. They do not drive live speech.
+
 Sessions use a short-lived, in-memory workout with a secure, host-only cookie.
 The tab also keeps a session proof so it can reconnect to the same workout
 after moving between Wi-Fi and cellular. A successful reconnect preserves

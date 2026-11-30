@@ -1,14 +1,17 @@
 """Exercise partial phone framing through the pose adapter and session counter."""
 
+from base64 import b64encode
 from io import BytesIO
 from types import SimpleNamespace
 from unittest import TestCase
+from uuid import uuid4
 
 import numpy as np
 from PIL import Image
 
 from mirrorcoach.pi_squat_guided import FRAME_CHECKS, check
 from mirrorcoach.pi_squat_pose import PiSquatPose
+from mirrorcoach.pi_squat_service import SquatDevelopment
 from mirrorcoach.pi_squat_session import PiSquatSession
 from scripts.audit_squat_motion import features
 
@@ -94,6 +97,74 @@ class PhonePartialSquatTest(TestCase):
         self.assertTrue(self.session.armed)
         self.squat()
         self.assertEqual(self.session.current, 1)
+
+    def test_live_full_view_keeps_counting_visible_motion_after_partial_occlusion(self):
+        self.pose.browser_counting = self.pose.replay_near_edge = self.pose.live_continuity = True
+        self.pose.features = features
+        self.pose.np, self.pose.image = np, Image
+        self.pose.mp = SimpleNamespace(Image=lambda **args: args, ImageFormat=SimpleNamespace(SRGB=1))
+        self.pose.detector = SimpleNamespace(detect=lambda _: SimpleNamespace(
+            pose_landmarks=[image_points], pose_world_landmarks=[world_points],
+        ))
+        workout = SquatDevelopment(self.pose, split_voice=True, phone_tracking=True, manual_counting=True,
+                                   continuous_counting=True, clock=lambda: self.now)
+        self.session = workout.session
+        self.generation = str(uuid4())
+        pixels = np.indices((480, 360)).sum(axis=0) % 2
+        image = BytesIO()
+        Image.fromarray((100 + pixels * 60).astype(np.uint8)).save(image, format="JPEG")
+        jpeg = b64encode(image.getvalue()).decode()
+        image_points, world_points = [], []
+        events = []
+
+        def post(path, **body):
+            result = workout.dispatch("/v1/" + path, {"generation": self.generation, **body})
+            events.extend(result["events"])
+            return result
+
+        def feed(phases, hidden=()):
+            for depth in phases:
+                image_points[:] = [SimpleNamespace(x=.5, y=.5, z=0., visibility=.95) for _ in range(33)]
+                world_points[:] = [SimpleNamespace(x=0., y=0., z=0.) for _ in range(33)]
+                image_points[0].y = .12 + .12 * depth
+                for side, x in enumerate((.37, .58)):
+                    image_points[11 + side].x, image_points[11 + side].y = x, .24 + .16 * depth
+                    image_points[23 + side].x, image_points[23 + side].y = x, .43 + .22 * depth
+                    image_points[25 + side].x, image_points[25 + side].y = x + .17 * depth, .66 + .02 * depth
+                    for index in (27, 29, 31):
+                        image_points[index + side].x, image_points[index + side].y = x, .87
+                    world_points[23 + side].x = -.13 if side == 0 else .13
+                    world_points[23 + side].z = -.06 if side == 0 else .06
+                for index in hidden:
+                    image_points[index].visibility = .2
+                self.sequence += 1
+                self.now += .1
+                result = post("frame", sequence=self.sequence, seconds=self.now, jpeg=jpeg)
+            return result
+
+        stand = (0.,) * 10
+        descent = (.25, .5, .75, 1., 1., 1.)
+        ascent = (.75, .5, .25)
+        occluded = (0, 12, 24, 26, 27, 28, 29, 30, 31, 32)
+        preview = post("preview")
+        post("control/begin", revision=preview["workout"]["revision"])
+        self.assertTrue(feed(stand)["count_armed"])
+        self.assertEqual(self.pose.counting_profile, "oblique")
+        feed(descent + ascent + stand)
+        self.assertEqual(self.session.current, 1)
+        self.assertTrue(self.pose.full_view_depth_observed)
+
+        feed(descent[:2])
+        feed(descent[2:] + ascent, occluded)
+        self.assertEqual(self.session.current, 1)
+        feed(stand, occluded)
+        self.assertEqual(self.session.current, 2)
+
+        feed(descent, occluded)
+        self.assertTrue(self.session.pending_upright)
+        feed((1.,) * 4, occluded + (11, 23, 25))
+        feed(ascent + stand)
+        self.assertEqual([event["text"] for event in events if event["kind"] == "count"], ["1", "2"])
 
     def test_losing_tracking_discards_partial_rep_and_does_not_count_a_pan_bow_or_knee_lift(self):
         self.session.begin(0, require_ready=False)

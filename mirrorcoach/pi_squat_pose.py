@@ -7,7 +7,7 @@ from io import BytesIO
 from pathlib import Path
 
 from .pi_squat_guided import check
-from .pi_squat_session import Observation
+from .pi_squat_session import Observation, UPRIGHT_ANGLE
 from .direct_view_geometry import DirectViewProfile, PartialSquatProfile, ReplayViewProfile, frontal_evidence, hip_turn
 
 MODEL_SHA = "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1"
@@ -160,9 +160,10 @@ def confirmed_crop(points, bounds):
 class PiSquatPose:
     phone_partial = False
     browser_counting = False
+    live_continuity = False
 
     def __init__(self, model_path, *, mirror_bounds=None, direct_view=False, frontal_profile=False,
-                 replay_near_edge=False, phone_partial=False, browser_counting=False):
+                 replay_near_edge=False, phone_partial=False, browser_counting=False, live_continuity=False):
         import mediapipe as mp
         import numpy as np
         from PIL import Image
@@ -178,6 +179,7 @@ class PiSquatPose:
         self.mirror_bounds = mirror_bounds
         self.direct_view = direct_view
         self.browser_counting = browser_counting and direct_view and frontal_profile
+        self.live_continuity = live_continuity and self.browser_counting
         self.replay_near_edge = replay_near_edge or self.browser_counting
         self.frontal_profile = frontal_profile
         self.phone_partial = self.browser_counting or (phone_partial and direct_view and frontal_profile and not replay_near_edge)
@@ -203,6 +205,8 @@ class PiSquatPose:
         self.partial_active = False
         self.full_view_depth_observed = False
         self.recent_body = deque(maxlen=6)
+        self.live_partial_profile = PartialSquatProfile()
+        self.live_partial_rep = False
 
     def close(self):
         self.detector.close()
@@ -249,6 +253,39 @@ class PiSquatPose:
         return observed
 
     def observe_landmarks(self, points, world, width, height, quality, *, allow_upper_occlusion=False):
+        if not self.live_continuity:
+            return self._observe_landmarks(points, world, width, height, quality,
+                                           allow_upper_occlusion=allow_upper_occlusion)
+
+        # Keep a separate standing reference for the same side in case the
+        # primary profile loses a landmark. Never establish it in mid-descent.
+        profile = self.live_partial_profile
+        partial = None
+        if profile.anchor is not None:
+            if points:
+                partial = self.observe_partial_squat(points, quality.copy(), width / height, profile=profile)
+            else:
+                profile.miss()
+            if (allow_upper_occlusion and partial is not None and partial.framed
+                    and (self.live_partial_rep or not all_count_landmarks_inside(points))):
+                # Use the same visible chain through the observed return, so
+                # a shoe reappearing mid-rep doesn't mix two return signals.
+                self.live_partial_rep = partial.angle < UPRIGHT_ANGLE
+                return partial
+            self.live_partial_rep = False
+
+        observed = self._observe_landmarks(points, world, width, height, quality,
+                                           allow_upper_occlusion=allow_upper_occlusion)
+        if self.live_partial_profile.anchor is None:
+            if (observed.framed and observed.angle is not None and observed.angle >= UPRIGHT_ANGLE
+                    and all_count_landmarks_inside(points)
+                    and not observed.replay_view_changed):
+                self.observe_partial_squat(points, quality.copy(), width / height, profile=self.live_partial_profile)
+            else:
+                self.live_partial_profile.miss()
+        return observed
+
+    def _observe_landmarks(self, points, world, width, height, quality, *, allow_upper_occlusion):
         self.front_metrics = None
         if not points:
             if self.replay_near_edge:
@@ -370,8 +407,9 @@ class PiSquatPose:
         self.partial_active = True
         return replace(partial, replay_view_changed=True)
 
-    def observe_partial_squat(self, points, quality, aspect):
-        profile = self.partial_profile
+    def observe_partial_squat(self, points, quality, aspect, *, profile=None):
+        if profile is None:
+            profile = self.partial_profile
         sides = (profile.side,) if profile.anchor is not None else (0, 1)
         candidates = {}
         for side in sides:
