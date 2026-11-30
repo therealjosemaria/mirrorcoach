@@ -1,21 +1,21 @@
 :root {
-  color-scheme: dark;
+  color-scheme: light;
   font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-  color: #f3f6fa;
-  background: #15191f;
-  --surface: #202731;
-  --surface-raised: #293341;
-  --field: #191f28;
-  --line: #384552;
-  --control-line: #6e7d90;
-  --muted: #aebcce;
-  --action: #70baff;
-  --action-hover: #92ccff;
-  --action-ink: #101823;
-  --action-surface: #223952;
-  --success: #68deb2;
-  --warning: #ffcc8b;
-  --danger: #ffb6b6;
+  color: #172231;
+  background: #fff;
+  --surface: #f7f9fc;
+  --surface-raised: #edf2f8;
+  --field: #fff;
+  --line: #d7dfe9;
+  --control-line: #7b8899;
+  --muted: #526175;
+  --action: #1655ba;
+  --action-hover: #114596;
+  --action-ink: #fff;
+  --action-surface: #e6efff;
+  --success: #126047;
+  --warning: #764819;
+  --danger: #a12732;
 }
 
 * { box-sizing: border-box; }
@@ -39,7 +39,7 @@ header {
   display: inline-flex;
   align-items: center;
   gap: 9px;
-  color: #dae9ff;
+  color: #172231;
   font-size: .82rem;
   font-weight: 800;
   letter-spacing: .12em;
@@ -61,7 +61,7 @@ header {
   align-items: center;
   gap: 7px;
   border-radius: 999px;
-  background: #352d27;
+  background: #fff2de;
   color: var(--warning);
   padding: 7px 11px;
   font-size: .78rem;
@@ -78,8 +78,8 @@ header {
   flex: none;
 }
 
-#status[data-tone="live"] { background: #1c3833; color: var(--success); }
-#status[data-tone="done"] { background: var(--action-surface); color: #a4d5ff; }
+#status[data-tone="live"] { background: #e5f6ee; color: var(--success); }
+#status[data-tone="done"] { background: var(--action-surface); color: var(--action); }
 
 h1 {
   margin: 20px 0 16px;
@@ -118,7 +118,7 @@ a { color: var(--action); text-underline-offset: .2em; }
   font-weight: 680;
 }
 
-.source-tabs [aria-current] { background: var(--action-surface); color: #b6ddff; }
+.source-tabs [aria-current] { background: var(--action-surface); color: var(--action); }
 
 .stats {
   display: grid;
@@ -147,7 +147,7 @@ a { color: var(--action); text-underline-offset: .2em; }
   letter-spacing: -.04em;
 }
 .stats em { color: var(--muted); font-size: .75em; font-style: normal; font-weight: 500; }
-.stats .rep-stat strong { color: #c6e4ff; }
+.stats .rep-stat strong { color: var(--action); }
 
 .camera-panel, .replay-panel, #plan-form, details {
   padding: clamp(14px, 4vw, 22px);
@@ -201,11 +201,11 @@ button {
 .primary { border-color: var(--action); background: var(--action); color: var(--action-ink); }
 .stop { color: var(--danger); }
 button:disabled { opacity: .5; cursor: default; }
-:focus-visible { outline: 2px solid #b7dcff; outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--action); outline-offset: 3px; }
 
 @media (hover: hover) {
-  .source-tabs a:hover { color: #e3efff; background: var(--surface-raised); }
-  button:not(:disabled):hover { filter: brightness(1.12); }
+  .source-tabs a:hover { color: var(--action); background: var(--surface-raised); }
+  button:not(:disabled):hover { filter: brightness(.96); }
   .primary:not(:disabled):hover { background: var(--action-hover); filter: none; }
 }
 
@@ -215,13 +215,13 @@ button:disabled { opacity: .5; cursor: default; }
 
 #feedback, .cue {
   padding: 11px 14px;
-  border: 1px solid #395572;
+  border: 1px solid #a9c3e6;
   border-radius: 11px;
-  background: #202f41;
-  color: #e0edff;
+  background: var(--action-surface);
+  color: #1e4272;
 }
 
-#feedback { border-color: #6a583e; background: #372e25; color: #ffe0b6; }
+#feedback { border-color: #d9b883; background: #fff2de; color: var(--warning); }
 
 .listening-indicator {
   position: sticky;
@@ -241,7 +241,7 @@ details[open] summary { margin-bottom: 9px; }
 ul { list-style: none; margin: 0; padding: 0; }
 li { display: flex; align-items: flex-start; gap: 9px; padding-top: 11px; }
 li small { display: block; margin-top: 2px; color: var(--muted); line-height: 1.4; }
-.check-dot { width: 8px; height: 8px; margin-top: 7px; border-radius: 50%; background: #8493a6; flex: none; }
+.check-dot { width: 8px; height: 8px; margin-top: 7px; border-radius: 50%; background: var(--control-line); flex: none; }
 .check-dot[data-state="green"] { background: var(--success); }
 .check-dot[data-state="red"] { background: var(--danger); }
 .refresh { display: inline-grid; align-items: center; min-height: 44px; font-size: .86rem; }
@@ -254,7 +254,7 @@ li small { display: block; margin-top: 2px; color: var(--muted); line-height: 1.
   margin: 0 0 14px;
   object-fit: contain;
   border-radius: 10px;
-  background: var(--field);
+  background: var(--surface-raised);
 }
 
 .start-dock {

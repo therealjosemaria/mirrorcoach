@@ -191,7 +191,7 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
         label, tone = "Demo", "waiting"
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#15191f">
+<meta name="theme-color" content="#ffffff">
 {preview_csp}<title>Squats · PT Plus</title><link rel="stylesheet" href="/workout.css">{scripts}</head>
 <body><main data-stage="{escape(stage)}"{' data-phone-camera' if phone_camera else ''}>
 <header><span class="brand">PT PLUS</span><span id="status" data-tone="{tone}" role="status">{escape(label)}</span></header>
