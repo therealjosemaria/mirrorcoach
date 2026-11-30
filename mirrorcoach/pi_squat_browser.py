@@ -128,6 +128,21 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
     def disabled(enabled):
         return "" if enabled and online else " disabled"
 
+    def plan_number(field, label, value, maximum):
+        readonly = " readonly" if manual_camera else ""
+        number = (f'<input id="{field}" name="{field}" type="number" inputmode="numeric"'
+                  f' min="1" max="{maximum}" step="1" required value="{escape(str(value), quote=True)}"{readonly}>')
+        if not manual_camera:
+            return f'<label for="{field}">{label}{number}</label>'
+        return f'''<div>
+      <label for="{field}">{label}</label>
+      <div class="plan-stepper">
+        <button type="button" data-plan-step="down" aria-controls="{field}" aria-label="Decrease {label.lower()}">−</button>
+        {number}
+        <button type="button" data-plan-step="up" aria-controls="{field}" aria-label="Increase {label.lower()}">+</button>
+      </div>
+    </div>'''
+
     select = "" if manual_camera else f"""<form method="post" action="/squats" id="select-form"{hidden(connected and stage == 'initialized')}>
     {ticket}<button type="submit" class="primary"{disabled(connected)}>Select Squats</button></form>"""
     checks = "".join(f'<li><span class="check-dot" data-state="{escape(row["state"])}"></span>'
@@ -231,8 +246,8 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
 <section aria-label="Workout controls" class="controls">
   {select}
   <form method="post" action="/save-plan" id="plan-form" data-draft="{'true' if draft is not None else 'false'}"{hidden(stage in SETUP or manual_camera and stage == 'initialized')}>
-    {ticket}<div class="numbers"><label for="sets">Sets<input id="sets" name="sets" type="number" inputmode="numeric" min="1" max="8" step="1" required value="{escape(str(sets), quote=True)}"></label>
-    <label for="reps">Reps per set<input id="reps" name="reps" type="number" inputmode="numeric" min="1" max="30" step="1" required value="{escape(str(reps), quote=True)}"></label></div>
+    {ticket}<div class="numbers">{plan_number("sets", "Sets", sets, 8)}
+    {plan_number("reps", "Reps per set", reps, 30)}</div>
     <p id="saved-plan">{escape(saved)}</p>
     {start_hint}
 {voice_reply}

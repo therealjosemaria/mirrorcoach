@@ -74,6 +74,10 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
         setup = page(view, phone_camera=True, manual_camera=True)
         self.assertIn('<button type="submit">Save setup</button>', setup)
         self.assertNotRegex(setup, r'id="plan-form"[^>]+ hidden')
+        for field, label, maximum in (("sets", "sets", 8), ("reps", "reps per set", 30)):
+            self.assertIn(f'type="button" data-plan-step="down" aria-controls="{field}" aria-label="Decrease {label}"', setup)
+            self.assertIn(f'type="button" data-plan-step="up" aria-controls="{field}" aria-label="Increase {label}"', setup)
+            self.assertRegex(setup, rf'id="{field}" name="{field}"[^>]+min="1" max="{maximum}"[^>]+ readonly')
         rest = page({**view, "stage": "rest"}, phone_camera=True, manual_camera=True)
         self.assertRegex(rest, r'id="next-form">[^<]*<input[^>]*><button class="primary" type="submit">Start next set</button>')
         guided = page(view, phone_camera=True)

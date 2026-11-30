@@ -13,6 +13,7 @@
   const phoneCamera = main.hasAttribute("data-phone-camera");
   const manualCamera = main.hasAttribute("data-manual-camera");
   const saveSetup = manualCamera ? plan.querySelector('button[type="submit"]') : null;
+  const planSteps = plan.querySelectorAll("[data-plan-step]");
   const setup = new Set(["waiting_plan", "waiting_readiness"]);
   const running = new Set(["active", "rest"]);
   const done = new Map([["complete", "Complete"], ["stopped", "Ended"], ["refused", "Canceled"]]);
@@ -56,6 +57,14 @@
     return view.can_begin ? ["Ready to begin", "live"] : [demo ? "Demo" : "Setup", "waiting"];
   }
 
+  function updatePlanSteps() {
+    for (const button of planSteps) {
+      const input = lookup(button.getAttribute("aria-controls"));
+      const limit = button.dataset.planStep === "down" ? input.min : input.max;
+      button.disabled = actionPending || input.value === limit;
+    }
+  }
+
   function applyFormState(view) {
     if (!draft) {
       sets.value = view.sets;
@@ -64,7 +73,7 @@
     const valid = sets.validity.valid && reps.validity.valid;
     if (manualCamera) {
       saveSetup.disabled = !online || actionPending || !view.connected || !valid;
-      sets.readOnly = reps.readOnly = actionPending;
+      updatePlanSteps();
       text(saveSetup, actionPending ? "Saving setup…" : "Save setup");
       return;
     }
@@ -151,7 +160,19 @@
   [sets, reps].forEach(input => input.addEventListener("input", () => {
     draft = true;
     if (latest) applyFormState(latest);
+    else updatePlanSteps();
   }));
+
+  for (const button of planSteps) {
+    button.addEventListener("click", () => {
+      if (actionPending) return;
+      const input = lookup(button.getAttribute("aria-controls"));
+      if (button.dataset.planStep === "down") input.stepDown();
+      else input.stepUp();
+      input.dispatchEvent(new Event("input", {bubbles: true}));
+    });
+  }
+  updatePlanSteps();
 
   async function poll() {
     const startedDuringAction = actionSequence;
@@ -213,7 +234,7 @@
         submitButtons.forEach(button => { button.disabled = true; });
         if (manualCamera && form === plan) {
           text(saveSetup, "Saving setup…");
-          sets.readOnly = reps.readOnly = true;
+          updatePlanSteps();
         }
         const signal = AbortSignal.timeout(5000);
         const action = event.submitter?.getAttribute("formaction") ?? form.getAttribute("action");

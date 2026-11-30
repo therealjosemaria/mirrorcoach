@@ -198,6 +198,21 @@ button {
   cursor: pointer;
 }
 
+.plan-stepper {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  gap: 4px;
+  margin-top: 7px;
+}
+
+.plan-stepper button, .plan-stepper input[type="number"] { margin: 0; padding: 0; }
+.plan-stepper button { font-size: 1.35rem; touch-action: manipulation; }
+.plan-stepper input[type="number"] { min-width: 0; appearance: textfield; text-align: center; }
+.plan-stepper input::-webkit-inner-spin-button, .plan-stepper input::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+
 .primary { border-color: var(--action); background: var(--action); color: var(--action-ink); }
 .stop { color: var(--danger); }
 button:disabled { opacity: .5; cursor: default; }
