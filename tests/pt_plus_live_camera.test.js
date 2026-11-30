@@ -1,0 +1,233 @@
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const test = require("node:test");
+const vm = require("node:vm");
+
+const source = fs.readFileSync(path.join(__dirname, "../apps/pt-plus-live/camera.js"), "utf8");
+const batchType = "application/vnd.ptplus.live-frames";
+const settled = () => new Promise(resolve => setImmediate(resolve));
+
+function target(properties = {}) {
+  const listeners = new Map();
+  return Object.assign({
+    addEventListener(type, callback) {
+      if (!listeners.has(type)) listeners.set(type, []);
+      listeners.get(type).push(callback);
+    },
+    dispatchEvent(event) {
+      const results = (listeners.get(event.type) || []).map(callback => callback(event));
+      return Promise.all(results);
+    },
+  }, properties);
+}
+
+function browser({manual = true, jpegBytes = 80} = {}) {
+  let now = 1000;
+  let id = 0;
+  const timers = new Map();
+  const trace = {requests: [], encodes: [], views: [], sounds: [], tracks: [], paused: 0};
+  const elements = {
+    "camera-view": target({videoWidth: 640, videoHeight: 480, readyState: 2,
+      currentTime: .2, play: () => Promise.resolve()}),
+    "camera-on": target(),
+    "camera-off": target(),
+    "camera-facing": target({value: "default"}),
+    "camera-status": target(),
+    "camera-detail": target(),
+  };
+  const main = {dataset: {stage: "setup"}, hasAttribute: () => manual};
+  const window = target({
+    isSecureContext: true,
+    ptLiveCount: {
+      start() {},
+      reset() {},
+      count(number) { trace.sounds.push(number); },
+      pause() { trace.paused++; },
+    },
+  });
+  window.addEventListener("pt-workout-view", event => {
+    trace.views.push(event.detail);
+    main.dataset.stage = event.detail.stage;
+  });
+  const document = target({
+    querySelector: () => main,
+    getElementById: key => elements[key],
+    createElement: () => ({
+      getContext: () => ({drawImage() {}}),
+      toBlob(callback) {
+        trace.encodes.push(now);
+        callback(new Blob([new Uint8Array(jpegBytes)], {type: "image/jpeg"}));
+      },
+    }),
+  });
+  const stream = () => {
+    const track = target({readyState: "live", getSettings: () => ({}),
+      stop() { this.readyState = "ended"; }});
+    trace.tracks.push(track);
+    return {getTracks: () => [track], getVideoTracks: () => [track]};
+  };
+  const json = data => ({ok: true, json: () => Promise.resolve(data)});
+  const workout = (count = 0, stage = "active") => ({
+    stage, current_reps: count, revision: 1, checks: [], ticket: "server-ticket",
+  });
+  vm.runInNewContext(source, {
+    window, document, performance: {now: () => now}, Blob, AbortController, AbortSignal,
+    Event, CustomEvent: class extends Event {
+      constructor(type, {detail}) { super(type); this.detail = detail; }
+    }, URLSearchParams,
+    navigator: {mediaDevices: {
+      getUserMedia(options) {
+        assert.equal(options.audio, false);
+        return Promise.resolve(stream());
+      },
+    }},
+    fetch(url, options) {
+      const call = {url, options};
+      trace.requests.push(call);
+      if (url === "/camera/open") {
+        return Promise.resolve(json({capture: "test-lease", workout: workout(0, "setup")}));
+      }
+      if (url === "/begin") return Promise.resolve(json({view: workout()}));
+      if (url === "/camera/close") return Promise.resolve(json({}));
+      assert.equal(url, "/camera/frame");
+      return new Promise(resolve => { call.reply = body => resolve(json(body)); });
+    },
+    setTimeout(callback, delay) {
+      timers.set(++id, {callback, when: now + delay});
+      return id;
+    },
+    clearTimeout(timerId) { timers.delete(timerId); },
+  });
+
+  async function advance(ms, fresh = true) {
+    const until = now + ms;
+    for (;;) {
+      const entry = Array.from(timers).sort((a, b) => a[1].when - b[1].when)[0];
+      if (!entry || entry[1].when > until) break;
+      const [timer, {when, callback}] = entry;
+      timers.delete(timer);
+      now = when;
+      if (fresh) elements["camera-view"].currentTime = now / 1000;
+      callback();
+      await settled();
+    }
+    now = until;
+  }
+
+  async function packet(index) {
+    const request = frames()[index];
+    assert.ok(request, "frame request present");
+    const {body, headers} = request.options;
+    assert.equal(headers["Content-Type"], batchType);
+    assert.equal(headers["X-PT-Capture"], "test-lease");
+    assert.equal(headers["X-PT-Frame-Time"], undefined);
+    assert.ok(body.size <= 140000);
+    const wire = Buffer.from(await body.arrayBuffer());
+    const stamps = [];
+    for (let offset = 0; offset < wire.length;) {
+      stamps.push(wire.readUInt32BE(offset));
+      const size = wire.readUInt32BE(offset + 4);
+      assert.equal(size, jpegBytes);
+      offset += 8 + size;
+      assert.ok(offset <= wire.length);
+    }
+    return {first: Number(headers["X-PT-Sequence"]), stamps};
+  }
+
+  const frames = () => trace.requests.filter(entry => entry.url === "/camera/frame");
+  const row = (sequence, count, event) => ({
+    sequence, workout: workout(count), events: event === undefined ? [] : [{kind: "count", text: String(event)}],
+  });
+  async function reply(index, rows) {
+    frames()[index].reply({frames: rows});
+    await settled();
+  }
+  async function begin() {
+    await elements["camera-on"].dispatchEvent(new Event("click"));
+    await settled();
+  }
+  async function finish() {
+    await window.dispatchEvent(new Event("pt-camera-stop-request"));
+    await settled();
+  }
+  return {advance, begin, finish, frames, packet, reply, row, trace, elements};
+}
+
+test("slow acknowledgement leaves capture running and sends only the latest three waiting frames", async () => {
+  const live = browser();
+  await live.begin();
+  assert.deepEqual(live.trace.requests.map(row => row.url), ["/camera/open", "/begin", "/camera/frame"]);
+  assert.deepEqual(await live.packet(0), {first: 0, stamps: [0]});
+  await live.advance(535);
+  assert.ok(live.trace.encodes.length >= 7, "the browser kept encoding while the first post waited");
+  assert.equal(live.frames().length, 1);
+  await live.reply(0, [live.row(0, 1, 1)]);
+  const burst = await live.packet(1);
+  assert.equal(burst.first, 1);
+  assert.deepEqual(burst.stamps, [333, 417, 500]);
+  await live.reply(1, [live.row(1, 1), live.row(2, 2, 2), live.row(3, 2, 3)]);
+  assert.deepEqual(live.trace.sounds, [1, 2], "only the Pi's confirmed count is spoken");
+  assert.match(live.elements["camera-status"].textContent, /frames · 4/);
+});
+
+test("wire size splits available captures and old captures expire before the next send", async () => {
+  const live = browser({jpegBytes: 65000});
+  await live.begin();
+  await live.advance(260);
+  await live.reply(0, [live.row(0, 0)]);
+  assert.deepEqual(await live.packet(1), {first: 1, stamps: [83, 167]});
+  await live.reply(1, [live.row(1, 0), live.row(2, 0)]);
+  assert.deepEqual(await live.packet(2), {first: 3, stamps: [250]});
+  await live.advance(300);
+  await live.advance(450, false);
+  await live.reply(2, [live.row(3, 0)]);
+  assert.equal(live.frames().length, 3, "no stale capture was sent");
+  await live.advance(100);
+  assert.equal((await live.packet(3)).first, 4, "discarded images did not consume sequence numbers");
+});
+
+test("a malformed suffix leaves every row unapplied and stops capture without retrying", async () => {
+  const live = browser();
+  await live.begin();
+  await live.advance(190);
+  await live.reply(0, [live.row(0, 0)]);
+  assert.equal((await live.packet(1)).stamps.length, 2);
+  const viewsBefore = live.trace.views.length;
+  await live.reply(1, [live.row(1, 1, 1), live.row(4, 2, 2)]);
+  assert.equal(live.trace.views.length, viewsBefore);
+  assert.deepEqual(live.trace.sounds, []);
+  assert.equal(live.trace.tracks[0].readyState, "ended");
+  assert.equal(live.trace.requests.at(-1).url, "/camera/close");
+  assert.match(live.elements["camera-status"].textContent, /Resume camera/);
+});
+
+test("Finish stops the track and discards pending and late frames before the Pi responds", async () => {
+  const live = browser();
+  await live.begin();
+  await live.advance(300);
+  const pending = live.frames()[0];
+  await live.finish();
+  assert.ok(pending.options.signal.aborted);
+  assert.equal(live.trace.tracks[0].readyState, "ended");
+  assert.equal(live.trace.requests.at(-1).url, "/camera/close");
+  assert.equal(live.trace.paused, 1);
+  await live.reply(0, [live.row(0, 1, 1)]);
+  await live.advance(600);
+  assert.equal(live.frames().length, 1);
+  assert.deepEqual(live.trace.sounds, []);
+});
+
+test("legacy guided mode retains its single JPEG and absolute frame-time header", async () => {
+  const live = browser({manual: false});
+  await live.begin();
+  assert.deepEqual(live.trace.requests.map(row => row.url), ["/camera/open", "/camera/frame"]);
+  const [frame] = live.frames();
+  assert.equal(frame.options.headers["Content-Type"], "image/jpeg");
+  assert.equal(frame.options.headers["X-PT-Frame-Time"], "1.000");
+  await live.advance(300);
+  assert.equal(live.trace.encodes.length, 1);
+  frame.reply(live.row(0, 1, 1));
+  await settled();
+  assert.deepEqual(live.trace.sounds, []);
+});

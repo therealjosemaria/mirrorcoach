@@ -140,7 +140,9 @@ use one visible hip, knee and ankle. Cropped or inconsistent foot coverage can
 use one visible shoulder, hip and knee and a measured standing reference.
 Each count requires an observed lowering and a return toward standing. A camera
 cut or lost tracking clears the partial movement. Replay uses timestamps from
-the recording and Live Camera also checks arrival freshness.
+the recording. Live Camera samples up to 12 fresh frames per second while
+the Pi answers, sends up to three per request, and drops stale queued frames.
+The Pi checks the original capture timestamps and frame arrival freshness.
 
 For release, verify the exact signed-out HTTPS origin and matching Pi
 revision. Check anonymous access from two clean browser profiles, camera

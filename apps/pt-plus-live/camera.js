@@ -9,10 +9,17 @@
   const manualCamera = main.hasAttribute("data-manual-camera");
   const countAudio = manualCamera ? window.ptLiveCount : null;
   const finished = new Set(["complete", "stopped", "refused"]);
+  const frameInterval = 1000 / 12;
+  const batchType = "application/vnd.ptplus.live-frames";
+  const maxWireBytes = 140000;
+  const maxQueuedFrames = 3;
+  const maxQueueAge = 400;
+  const cameraLost = "Camera disconnected. Workout progress is saved.";
   const canvas = document.createElement("canvas");
   const context = canvas.getContext("2d", {alpha: false});
   let stream, lease, sequence, timer, frameRequest, lastFrame, presented, pending, currentFacing, closing;
-  let epoch = 0;
+  let epoch = 0, samplingStart;
+  const liveQueue = [];
 
   function detach() {
     epoch += 1;
@@ -20,7 +27,9 @@
     clearTimeout(timer);
     if (frameRequest !== undefined) video.cancelVideoFrameCallback?.(frameRequest);
     frameRequest = presented = undefined;
-    if (pending) pending.abort();
+    liveQueue.length = 0;
+    pending?.abort();
+    pending = undefined;
     stream?.getTracks().forEach(track => track.stop());
     stream = undefined;
     video.srcObject = null;
@@ -63,25 +72,40 @@
     });
   }
 
-  async function capture(expected) {
-    if (expected !== epoch || !lease) return;
+  function liveTrack() {
     const track = stream?.getVideoTracks()[0];
-    if (!track || track.muted || track.readyState !== "live") {
-      stop("Camera disconnected. Workout progress is saved.");
+    return track && !track.muted && track.readyState === "live";
+  }
+
+  function encodePresentedFrame() {
+    const frame = video.requestVideoFrameCallback ? presented : video.currentTime;
+    if (frame === undefined || video.readyState < 2 || !video.videoWidth || frame === lastFrame) return;
+    lastFrame = frame;
+    const scale = Math.min(1, 480 / Math.max(video.videoWidth, video.videoHeight));
+    canvas.width = Math.round(video.videoWidth * scale);
+    canvas.height = Math.round(video.videoHeight * scale);
+    context.drawImage(video, 0, 0, canvas.width, canvas.height);
+    return new Promise(resolve => canvas.toBlob(resolve, "image/jpeg", .70));
+  }
+
+  function showFramesReceived(last) {
+    const text = "Pi receiving camera frames · " + (last + 1);
+    if (label.textContent !== text) label.textContent = text;
+  }
+
+  async function captureGuided(expected) {
+    if (expected !== epoch || !lease) return;
+    if (!liveTrack()) {
+      stop(cameraLost);
       return;
     }
     const started = performance.now();
     try {
-      const frame = video.requestVideoFrameCallback ? presented : video.currentTime;
-      if (frame !== undefined && video.readyState >= 2 && video.videoWidth && frame !== lastFrame) {
-        lastFrame = frame;
-        const scale = Math.min(1, 480 / Math.max(video.videoWidth, video.videoHeight));
-        canvas.width = Math.round(video.videoWidth * scale);
-        canvas.height = Math.round(video.videoHeight * scale);
-        context.drawImage(video, 0, 0, canvas.width, canvas.height);
-        const jpeg = await new Promise(resolve => canvas.toBlob(resolve, "image/jpeg", .70));
+      const encoding = encodePresentedFrame();
+      if (encoding) {
+        const jpeg = await encoding;
         if (expected !== epoch) return;
-        if (!jpeg || jpeg.size > 140000) throw Error("Image conversion failed");
+        if (!jpeg || jpeg.size > maxWireBytes) throw Error("Image conversion failed");
         const number = sequence++;
         const request = new AbortController();
         pending = request;
@@ -96,18 +120,7 @@
           const status = await response.json();
           if (expected !== epoch) return;
           if (status.sequence !== number) throw Error("Stale frame");
-          const text = "Pi receiving camera frames · " + (number + 1);
-          if (label.textContent !== text) label.textContent = text;
-          if (manualCamera && status.workout) {
-            window.dispatchEvent(new CustomEvent("pt-workout-view", {detail: status.workout}));
-            if (main.dataset.stage === "active" && status.workout.stage === "active") {
-              for (const event of status.events ?? []) {
-                if (event.kind !== "count" || !/^[1-9][0-9]*$/.test(event.text)) continue;
-                const number = Number(event.text);
-                if (number === status.workout.current_reps) countAudio?.count(number);
-              }
-            }
-          }
+          showFramesReceived(number);
         } finally {
           clearTimeout(deadline);
           if (pending === request) pending = undefined;
@@ -117,7 +130,109 @@
       if (expected === epoch) stop("The Pi stopped confirming frames. Enable the camera to reconnect.");
       return;
     }
-    if (expected === epoch) timer = setTimeout(() => capture(expected), Math.max(0, 83 - (performance.now() - started)));
+    if (expected === epoch) timer = setTimeout(() => captureGuided(expected), Math.max(0, 83 - (performance.now() - started)));
+  }
+
+  function discardStaleLiveFrames(now) {
+    while (liveQueue.length && now - liveQueue[0].captured > maxQueueAge) liveQueue.shift();
+  }
+
+  async function sampleLive(expected) {
+    if (expected !== epoch || !lease) return;
+    if (!liveTrack()) {
+      stop(cameraLost);
+      return;
+    }
+    const started = performance.now();
+    discardStaleLiveFrames(started);
+    try {
+      const encoding = encodePresentedFrame();
+      if (encoding) {
+        const jpeg = await encoding;
+        if (expected !== epoch) return;
+        if (!jpeg || !jpeg.size || jpeg.size + 8 > maxWireBytes) throw Error("Image conversion failed");
+        liveQueue.push({captured: started, jpeg});
+        if (liveQueue.length > maxQueuedFrames) liveQueue.shift();
+        void flushLive(expected);
+      }
+    } catch {
+      if (expected === epoch) stop("The browser could not read fresh camera frames. Tap Resume camera.");
+      return;
+    }
+    if (expected === epoch) {
+      timer = setTimeout(() => sampleLive(expected), Math.max(0, frameInterval - (performance.now() - started)));
+    }
+  }
+
+  function validLiveRow(row, expectedSequence) {
+    const view = row?.workout;
+    return row?.sequence === expectedSequence && typeof view?.stage === "string"
+      && Number.isInteger(view.revision) && Number.isSafeInteger(view.current_reps) && view.current_reps >= 0
+      && Array.isArray(view.checks) && Array.isArray(row.events)
+      && row.events.every(event => typeof event?.kind === "string" && typeof event.text === "string");
+  }
+
+  function publishLive(row, expected) {
+    const view = row.workout;
+    window.dispatchEvent(new CustomEvent("pt-workout-view", {detail: view}));
+    if (expected !== epoch || main.dataset.stage !== "active" || view.stage !== "active") return;
+    for (const event of row.events) {
+      if (event.kind !== "count" || !/^[1-9][0-9]*$/.test(event.text)) continue;
+      const number = Number(event.text);
+      if (number === view.current_reps) countAudio?.count(number);
+    }
+  }
+
+  async function flushLive(expected) {
+    if (expected !== epoch || pending || !lease) return;
+    discardStaleLiveFrames(performance.now());
+    if (!liveQueue.length) return;
+
+    const request = new AbortController();
+    pending = request;
+    const deadline = setTimeout(() => request.abort(), 1700);
+    try {
+      const parts = [];
+      let wireBytes = 0;
+      let frameCount = 0;
+      while (liveQueue.length) {
+        const {captured, jpeg} = liveQueue[0];
+        const nextBytes = wireBytes + jpeg.size + 8;
+        if (nextBytes > maxWireBytes) break;
+        liveQueue.shift();
+        const header = new DataView(new ArrayBuffer(8));
+        header.setUint32(0, Math.round(captured - samplingStart));
+        header.setUint32(4, jpeg.size);
+        parts.push(header.buffer, jpeg);
+        wireBytes = nextBytes;
+        frameCount += 1;
+      }
+      const first = sequence;
+      sequence += frameCount;
+      const response = await fetch("/camera/frame", {
+        method: "POST", body: new Blob(parts, {type: batchType}), signal: request.signal,
+        headers: {"Content-Type": batchType, "X-PT-Capture": lease, "X-PT-Sequence": String(first)},
+      });
+      if (!response.ok) throw Error("Frame batch rejected");
+      const {frames} = await response.json();
+      if (expected !== epoch) return;
+      if (!Array.isArray(frames) || frames.length !== frameCount
+          || !frames.every((row, index) => validLiveRow(row, first + index))) {
+        throw Error("Invalid camera frame receipt");
+      }
+      showFramesReceived(first + frameCount - 1);
+      for (const row of frames) {
+        if (expected !== epoch) return;
+        publishLive(row, expected);
+      }
+    } catch {
+      // A failed request may already have reached the Pi. The next lease resumes the confirmed count.
+      if (expected === epoch) stop("The camera connection was interrupted. Tap Resume camera.");
+    } finally {
+      clearTimeout(deadline);
+      if (pending === request) pending = undefined;
+      void flushLive(expected);
+    }
   }
 
   async function connectCamera(requested, expected) {
@@ -144,7 +259,7 @@
     }
     stream = candidate;
     const disconnect = () => {
-      if (expected === epoch) stop("Camera disconnected. Workout progress is saved.");
+      if (expected === epoch) stop(cameraLost);
     };
     track.addEventListener("ended", disconnect, {once: true});
     track.addEventListener("mute", disconnect, {once: true});
@@ -201,7 +316,12 @@
     if (off) off.hidden = false;
     facing.disabled = false;
     label.textContent = message;
-    capture(expected);
+    if (manualCamera) {
+      samplingStart = performance.now();
+      void sampleLive(expected);
+    } else {
+      void captureGuided(expected);
+    }
   }
 
   on.addEventListener("click", async () => {

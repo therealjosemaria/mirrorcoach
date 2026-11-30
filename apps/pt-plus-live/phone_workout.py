@@ -9,6 +9,7 @@ import hmac
 import json
 from pathlib import Path
 import re
+from struct import Struct
 import subprocess
 from threading import BoundedSemaphore, RLock
 import sys
@@ -23,6 +24,9 @@ from browser_voice import VoiceLane
 from split_workout_voice import MAX_PCM_BYTES
 
 
+LIVE_FRAMES_TYPE = "application/vnd.ptplus.live-frames"
+LIVE_MAX_FRAMES = 3
+LIVE_FRAME_HEADER = Struct(">II")
 CONTENT_TYPE = frozenset({"content-type"})
 LIVE_CAMERA_KEYS = CONTENT_TYPE | {"x-pt-capture"}
 LIVE_VOICE_KEYS = CONTENT_TYPE | {"x-voice-session"}
@@ -422,12 +426,17 @@ class PhonePage(ControlPage):
             self.server.close_camera()
             return {}
         if (self.path != "/camera/frame" or not 0 < length <= MAX_JPEG
-                or self.headers.get_all("Content-Type") != ["image/jpeg"]):
+                or monotonic() - self.server.last_frame >= 8):
+            raise ValueError()
+        content_type = self.headers.get_all("Content-Type")
+        if (content_type == [LIVE_FRAMES_TYPE] and maximum_frame_seconds is None
+                and self.server.pi.app.continuous_counting):
+            return self.handle_live_frames(length)
+        if content_type != ["image/jpeg"]:
             raise ValueError()
         sequence = self.headers.get("X-PT-Sequence", "")
         clock = self.headers.get("X-PT-Frame-Time", "")
-        if (re.fullmatch(r"[0-9]{1,8}", sequence) is None or re.fullmatch(r"[0-9]{1,8}\.[0-9]{3}", clock) is None
-                or monotonic() - self.server.last_frame >= 8):
+        if re.fullmatch(r"[0-9]{1,8}", sequence) is None or re.fullmatch(r"[0-9]{1,8}\.[0-9]{3}", clock) is None:
             raise ValueError()
         seconds = float(clock)
         if maximum_frame_seconds is not None and seconds > maximum_frame_seconds:
@@ -436,6 +445,44 @@ class PhonePage(ControlPage):
         if len(image) != length:
             raise ValueError()
         return self.process_jpeg_frame(self.server, int(sequence), seconds, image)
+
+    def handle_live_frames(self, length):
+        sequences = self.headers.get_all("X-PT-Sequence", [])
+        if (len(sequences) != 1 or re.fullmatch(r"[0-9]{1,8}", sequences[0]) is None
+                or self.headers.get_all("X-PT-Frame-Time") is not None
+                or self.headers.get_all("Content-Encoding") is not None):
+            raise ValueError()
+        first_sequence = int(sequences[0])
+        session = self.server.pi.app.session
+        if first_sequence != session.sequence + 1:
+            raise ValueError()
+        packet = self.rfile.read(length)
+        if len(packet) != length:
+            raise ValueError()
+
+        frames = []
+        offset = 0
+        last_seconds = session.frame_time
+        # Validate every boundary and timestamp before any image affects the workout.
+        while offset < length:
+            if len(frames) == LIVE_MAX_FRAMES or length - offset < LIVE_FRAME_HEADER.size:
+                raise ValueError()
+            capture_ms, size = LIVE_FRAME_HEADER.unpack_from(packet, offset)
+            offset += LIVE_FRAME_HEADER.size
+            seconds = capture_ms / 1000
+            end = offset + size
+            if size < 4 or end > length or last_seconds is not None and seconds <= last_seconds:
+                raise ValueError()
+            image = packet[offset:end]
+            if not image.startswith(b"\xff\xd8") or not image.endswith(b"\xff\xd9"):
+                raise ValueError()
+            frames.append((seconds, image))
+            offset, last_seconds = end, seconds
+        if first_sequence + len(frames) - 1 > 99_999_999:
+            raise ValueError()
+        session.check_frame(self.server.lease, first_sequence, frames[0][0])
+        return {"frames": [self.process_jpeg_frame(self.server, first_sequence + index, seconds, image)
+                           for index, (seconds, image) in enumerate(frames)]}
 
     @staticmethod
     def process_jpeg_frame(server, sequence, seconds, image):

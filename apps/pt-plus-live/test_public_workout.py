@@ -15,7 +15,7 @@ import wave
 
 from mirrorcoach.pi_squat_guided import FRAME_CHECKS
 from mirrorcoach.pi_squat_session import Observation
-from phone_workout import PiRejected
+from phone_workout import LIVE_FRAMES_TYPE, PiRejected
 from public_workout import COOKIE, SESSIONS_PER_NETWORK, VOICE_OFFLINE, PublicPage, PublicSite, WorkoutResources
 from replay_workout import TIMED_REPLAY_TYPE
 from test_preview_access import HttpBytes, UnusedVoiceWorker
@@ -33,6 +33,10 @@ BOTTOM_JPEG = b"\xff\xd8bottom-fixture\xff\xd9"
 
 def frame_packet(*images):
     return b"".join(pack(">I", len(image)) + image for image in images)
+
+
+def live_frame_packet(*frames):
+    return b"".join(pack(">II", timestamp, len(image)) + image for timestamp, image in frames)
 
 
 class Worker(UnusedVoiceWorker):
@@ -427,6 +431,96 @@ class PublicWorkoutTests(unittest.TestCase):
         reps(1)
         self.assertEqual((view["stage"], view["current_reps"]), ("active", 1))
         self.assertEqual(self.worker.health_checks, 0)
+
+    def test_live_batches_emit_ordered_counts_with_original_capture_timestamps(self):
+        self.start_site(manual_live=True, continuous_live=True, max_models=1)
+        cookie, _, _ = self.start()
+        camera = json.loads(self.capture_open(cookie)[2])
+        lease, ticket = camera["capture"], camera["workout"]["ticket"]
+        form = urlencode({"ticket": ticket}).encode()
+        response = self.request("POST", "/begin", cookie=cookie,
+                                extra=(("Content-Type", "application/x-www-form-urlencoded"),), body=form)
+        self.assertEqual(response[0], 200)
+        images = [STANDING_JPEG] * 13 + [BOTTOM_JPEG] * 12 + [STANDING_JPEG] * 12
+        images += [BOTTOM_JPEG] * 12 + [STANDING_JPEG] * 12
+        results = []
+        for first in range(0, len(images), 3):
+            packet = live_frame_packet(*((index * 83 + 1, image)
+                                       for index, image in enumerate(images[first:first + 3], start=first)))
+            headers = (("Content-Type", LIVE_FRAMES_TYPE), ("X-PT-Capture", lease), ("X-PT-Sequence", str(first)))
+            reply = self.request("POST", "/camera/frame", cookie=cookie, extra=headers, body=packet)
+            self.assertEqual(reply[0], 200)
+            self.assertNotIn(b"image-fixture", reply[2])
+            results.extend(json.loads(reply[2])["frames"])
+        self.assertEqual([frame["sequence"] for frame in results], list(range(len(images))))
+        self.assertTrue(all(set(frame) == {"sequence", "workout", "events"} for frame in results))
+        self.assertEqual([e["text"] for frame in results for e in frame["events"] if e["kind"] == "count"], ["1", "2"])
+        self.assertEqual(results[-1]["workout"]["current_reps"], 2)
+        self.assertEqual(self.poses[0].frames, len(images))
+        with self.site.registry.borrow(cookie.split("=", 1)[1], CLIENT_A) as ctx:
+            self.assertEqual(ctx.pi.app.session.frame_time, ((len(images) - 1) * 83 + 1) / 1_000)
+
+    def test_live_batch_rejects_invalid_packets_before_any_pose_update(self):
+        self.start_site(manual_live=True, continuous_live=True)
+        cookie, _, _ = self.start()
+        camera = json.loads(self.capture_open(cookie)[2])
+        lease = camera["capture"]
+        good = live_frame_packet((100, STANDING_JPEG), (183, BOTTOM_JPEG))
+
+        def send(body=good, *, seq="0", capture=lease, extra=(), override=None, client=CLIENT_A):
+            headers = (("Content-Type", LIVE_FRAMES_TYPE), ("X-PT-Capture", capture), ("X-PT-Sequence", seq))
+            return self.request("POST", "/camera/frame", cookie=cookie, client=client, extra=headers + extra,
+                                body=body, override=override)
+
+        malformed = (
+            b"", good[:7], good[:-1], good + b"x", b"x" * 140_001,
+            live_frame_packet(*((100 * index, STANDING_JPEG) for index in range(1, 5))),
+            live_frame_packet((100, STANDING_JPEG), (100, BOTTOM_JPEG)),
+            live_frame_packet((183, STANDING_JPEG), (100, BOTTOM_JPEG)),
+            live_frame_packet((100, STANDING_JPEG), (183, b"not a jpeg")),
+            live_frame_packet((100, STANDING_JPEG), (183, BOTTOM_JPEG[:-2])),
+            live_frame_packet((100, STANDING_JPEG)) + pack(">II", 183, 0xFFFFFFFF),
+        )
+        for packet in malformed:
+            self.assertEqual(send(packet)[0], 409)
+        self.assertEqual(send(seq="1")[0], 409)
+        self.assertEqual(send(capture="wrong-capture")[0], 409)
+        self.assertEqual(send(extra=(("X-PT-Sequence", "0"),))[0], 409)
+        self.assertEqual(send(extra=(("X-PT-Frame-Time", "0.100"),))[0], 409)
+        self.assertEqual(send(extra=(("Content-Encoding", "gzip"),))[0], 409)
+        self.assertEqual(send(override={"Origin": "https://bad.example.test"})[0], 403)
+        self.assertEqual(send(client=CLIENT_B)[0], 401)
+        self.assertEqual(self.poses[0].frames, 0)
+        self.assertEqual(send()[0], 200)
+        self.assertEqual(send()[0], 409)
+        self.assertEqual(send(live_frame_packet((183, STANDING_JPEG)), seq="2")[0], 409)
+        self.assertEqual(self.poses[0].frames, 2)
+        self.assertEqual(send(live_frame_packet((266, STANDING_JPEG)), seq="2")[0], 200)
+
+    def test_live_batch_does_not_change_legacy_camera_or_replay_ingest(self):
+        self.start_site(manual_live=True)
+        cookie, boot, _ = self.start()
+        camera = json.loads(self.capture_open(cookie)[2])
+        capture = (("X-PT-Capture", camera["capture"]),)
+        sequence = (("X-PT-Sequence", "0"),)
+        packet = live_frame_packet((100, STANDING_JPEG))
+        grouped = (("Content-Type", LIVE_FRAMES_TYPE),)
+        jpeg = (("Content-Type", "image/jpeg"), ("X-PT-Frame-Time", "0.100"))
+        self.assertEqual(self.request("POST", "/camera/frame", cookie=cookie, body=packet,
+                                      extra=capture + sequence + grouped)[0], 409)
+        self.assertEqual(self.poses[0].frames, 0)
+        self.assertEqual(self.request("POST", "/camera/frame", cookie=cookie, body=STANDING_JPEG,
+                                      extra=capture + sequence + jpeg)[0], 200)
+        self.assertEqual(self.request("POST", "/camera/close", cookie=cookie, extra=capture)[0], 200)
+        replay = (("X-PT-Replay", boot["replay_session"]), ("X-PT-Reps", "2"))
+        opened = self.request("POST", "/replay/open", cookie=cookie, extra=replay)
+        self.assertEqual(opened[0], 200)
+        capture = (("X-PT-Capture", json.loads(opened[2])["capture"]),)
+        self.assertEqual(self.request("POST", "/replay/frame", cookie=cookie, body=packet,
+                                      extra=replay + capture + sequence + grouped)[0], 409)
+        self.assertEqual(self.poses[1].frames, 0)
+        self.assertEqual(self.request("POST", "/replay/frame", cookie=cookie, body=STANDING_JPEG,
+                                      extra=replay + capture + sequence + jpeg)[0], 200)
 
     def test_manual_live_start_button_uses_current_targets_without_readiness(self):
         self.start_site(manual_live=True)
