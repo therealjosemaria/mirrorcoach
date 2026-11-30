@@ -52,7 +52,7 @@
       const signal = AbortSignal.timeout(6000);
       const response = await (connection ? connection.bootstrap(signal) : request("/api/preview-bootstrap", {signal}));
       if (!response.ok) {
-        status.textContent = connection?.unavailable(response.status) ?? privateUnavailable;
+        status.textContent = (await connection?.unavailable(response)) ?? privateUnavailable;
         return;
       }
       const session = await response.json();
@@ -73,7 +73,7 @@
       gate.hidden = true;
       open();
     } catch {
-      status.textContent = connection?.unavailable() ?? privateUnavailable;
+      status.textContent = (await connection?.unavailable()) ?? privateUnavailable;
     } finally {
       retry.hidden = gate.hidden;
     }

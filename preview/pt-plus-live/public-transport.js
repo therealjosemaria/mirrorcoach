@@ -125,6 +125,16 @@
     return response;
   }
 
+  async function sessionProblem(response) {
+    if (response?.status !== 429) return response?.status === 409 ? changed : unavailable;
+    const problem = await response.json().catch(() => null);
+    const retry = Number(response.headers.get("Retry-After"));
+    const message = typeof problem?.message === "string" ? problem.message : busy;
+    return Number.isInteger(retry) && retry > 0
+      ? message + ` Try again in about ${retry} seconds.`
+      : message;
+  }
+
   async function renewReplay() {
     if (!expired || reload.disabled) return;
     reload.disabled = true;
@@ -132,7 +142,7 @@
     try {
       const response = await bootstrap(AbortSignal.timeout(6000));
       if (!response.ok) {
-        announce((response.status === 429 ? busy : unavailable) + " Your selection is still in this tab.");
+        announce((await sessionProblem(response)) + " Your selection is still in this tab.");
         return;
       }
       const session = await response.json();
@@ -183,7 +193,7 @@
   window.ptPlusPublicConnection = Object.freeze({
     starting: "Connecting to PT Plus…",
     revisionMismatch: "PT Plus was updated. Reload this page to reconnect.",
-    unavailable: code => code === 429 ? busy : code === 409 ? changed : unavailable,
+    unavailable: sessionProblem,
     bootstrap,
     onReplayExpiry: onExpiry => { replayRecovery = onExpiry; },
     request,

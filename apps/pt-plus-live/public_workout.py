@@ -5,6 +5,7 @@ from contextlib import contextmanager
 from dataclasses import dataclass
 from http.server import ThreadingHTTPServer
 import json
+from math import ceil
 import re
 import secrets
 from threading import BoundedSemaphore, Lock
@@ -28,6 +29,7 @@ PUBLIC_GET = ReplayPage.preview_get_paths - ASSET_PATHS - {"/api/preview-bootstr
 PUBLIC_POST = frozenset(ReplayPage.preview_post_headers)
 VOICE_OFFLINE = "Voice is unavailable right now. Use the workout buttons."
 VOICE_RECHECK_SECONDS = 3.
+SESSIONS_PER_NETWORK = 6
 
 
 class PoseReservation:
@@ -222,6 +224,12 @@ class SessionNetworkChanged(Exception):
     pass
 
 
+class SessionCapacity(Exception):
+    def __init__(self, message, retry_after):
+        super().__init__(message)
+        self.retry_after = retry_after
+
+
 class SessionRegistry:
     def __init__(self, factory, max_sessions, idle_seconds, ttl, clock):
         self.factory = factory
@@ -258,17 +266,25 @@ class SessionRegistry:
                 if existing.bucket != bucket:
                     raise SessionNetworkChanged()
                 return token, existing.context
-            # Expired in-flight entries still occupy their slot until the worker exits.
-            # Cookie-free callers behind one shared address can have separate
-            # sessions. Entries are kept at least until idle expiry, bounding
-            # repeated allocations even if callers clear their cookies.
-            if len(self.sessions) >= self.max_sessions or sum(
-                row.admission_bucket == bucket for row in self.sessions.values()
-            ) >= 2:
-                return None, None
+            # Existing sessions retain their workout and consume no new slot.
+            # Expired in-flight requests retain their slot until they finish.
+            sessions = self.sessions.values()
+            same_network = [row for row in sessions if row.admission_bucket == bucket]
+            now = self.clock()
+            capacity_checks = []
+            if len(sessions) >= self.max_sessions:
+                capacity_checks.append(sessions)
+            network_full = len(same_network) >= SESSIONS_PER_NETWORK
+            if network_full:
+                capacity_checks.append(same_network)
+            if capacity_checks:
+                next_expiry = max(min(min(row.idle_at, row.expires) for row in group)
+                                  for group in capacity_checks)
+                message = ("This connection has too many PT Plus sessions open. You can return to an existing tab."
+                           if network_full else "All PT Plus session slots are currently in use.")
+                raise SessionCapacity(message, max(1, ceil(next_expiry - now)))
             token = secrets.token_urlsafe(32)
             context = self.factory()
-            now = self.clock()
             self.sessions[token] = Session(context, bucket, bucket, now + self.idle_seconds, now + self.ttl)
             return token, context
 
@@ -351,8 +367,8 @@ class PublicPage(ReplayPage):
     def end_headers(self):
         if getattr(self, "new_cookie", None) is not None:
             self.send_header("Set-Cookie", f"{COOKIE}={self.new_cookie}; Path=/; Secure; HttpOnly; SameSite=Strict")
-        if getattr(self, "rate_limited", False):
-            self.send_header("Retry-After", "10")
+        if getattr(self, "retry_after", None) is not None:
+            self.send_header("Retry-After", str(self.retry_after))
         super().end_headers()
 
     def do_OPTIONS(self):
@@ -404,9 +420,9 @@ class PublicPage(ReplayPage):
                 allocated, context = self.server.registry.open(token, bucket)
             except SessionNetworkChanged:
                 return self.json_response(409, {"message": "The network changed. Return to the tab where this workout started."})
-            if context is None:
-                self.rate_limited = True
-                return self.json_response(429, {"message": "PT Plus is busy. Please try again shortly."})
+            except SessionCapacity as error:
+                self.retry_after = error.retry_after
+                return self.json_response(429, {"message": str(error)})
             if allocated != token:
                 self.new_cookie = allocated
         return self.json_response(200, {"voice_session": context.nonce.hex(), "replay_session": context.replay.nonce.hex(),

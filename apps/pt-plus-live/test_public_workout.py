@@ -16,7 +16,7 @@ import wave
 from mirrorcoach.pi_squat_guided import FRAME_CHECKS
 from mirrorcoach.pi_squat_session import Observation
 from phone_workout import PiRejected
-from public_workout import COOKIE, VOICE_OFFLINE, PublicPage, PublicSite, WorkoutResources
+from public_workout import COOKIE, SESSIONS_PER_NETWORK, VOICE_OFFLINE, PublicPage, PublicSite, WorkoutResources
 from replay_workout import TIMED_REPLAY_TYPE
 from test_preview_access import HttpBytes, UnusedVoiceWorker
 
@@ -147,12 +147,24 @@ class PublicWorkoutTests(unittest.TestCase):
         self.assertNotEqual(cookie_a, cookie_b)
         self.assertNotEqual(boot_a["voice_session"], boot_b["voice_session"])
         self.assertNotEqual(boot_a["replay_session"], boot_b["replay_session"])
+        # Different browsers on a phone may share the network address and no cookie.
+        fresh_cookies = {cookie_a, cookie_b}
+        for _ in range(SESSIONS_PER_NETWORK - 2):
+            fresh_cookies.add(self.start()[0])
+        self.assertEqual(len(fresh_cookies), 6)
+        self.time += 12.5
         resumed, boot, headers = self.start(cookie=cookie_a)
         self.assertNotIn("Set-Cookie", headers)
         self.assertEqual((resumed, boot), (cookie_a, boot_a))
         limited = self.request("POST", "/sessions")
         self.assertEqual(limited[0], 429)
-        self.assertEqual(limited[1]["Retry-After"], "10")
+        self.assertEqual(limited[1]["Retry-After"], "18")
+        self.assertIn("This connection", json.loads(limited[2])["message"])
+        self.start(CLIENT_B)
+        self.start(CLIENT_B)
+        all_full = self.request("POST", "/sessions", client=CLIENT_B)
+        self.assertEqual(all_full[0], 429)
+        self.assertIn("All PT Plus session slots", json.loads(all_full[2])["message"])
         self.assertEqual(self.request("POST", "/sessions", cookie=f"{cookie_a}; {cookie_b}")[0], 400)
         self.assertEqual(self.request("GET", "/api/status", cookie=cookie_a, client=CLIENT_B)[0], 401)
         self.assertEqual(self.request("GET", "/api/status")[0], 401)
@@ -380,6 +392,10 @@ class PublicWorkoutTests(unittest.TestCase):
         paused = status()
         self.assertEqual((paused["stage"], paused["current_reps"]), ("active", 6))
         self.assertFalse(paused["connected"])
+        for _ in range(SESSIONS_PER_NETWORK - 1):
+            self.start()
+        self.assertEqual(self.request("POST", "/sessions")[0], 429)
+        self.assertEqual(status(), paused)
         camera = json.loads(self.capture_open(cookie)[2])
         lease, sequence = camera["capture"], 0
         frames(STANDING_JPEG, 12)
