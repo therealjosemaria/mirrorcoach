@@ -133,8 +133,6 @@ use one visible shoulder, hip and knee and a measured standing reference.
 Each count requires an observed lowering and a return toward standing. A camera
 cut or lost tracking clears the partial movement. Replay uses timestamps from
 the recording and Live Camera also checks arrival freshness.
-Interactive workout rehearsal processes each sample in turn to keep manual
-controls aligned.
 
 For release, verify the exact signed-out HTTPS origin and matching Pi
 revision. Check anonymous access from two clean browser profiles, camera

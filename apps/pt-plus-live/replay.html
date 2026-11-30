@@ -41,37 +41,22 @@
 </dl>
 <p id="run-status" role="status">Test session is idle.</p>
 <section class="replay-panel" aria-label="Replay controls">
-  <label><input type="checkbox" id="full-workout"> Rehearse a complete workout</label>
-  <label id="sets-label" for="sets-target" hidden>Sets</label>
-  <input id="sets-target" type="number" min="1" max="8" value="4" hidden>
-  <label for="rep-target" id="reps-label">Stop counting after this many reps</label>
+  <label for="rep-target">Stop counting after this many reps</label>
   <input id="rep-target" type="number" min="1" max="30" value="30">
   <label><input id="speech" type="checkbox"> Speak rep counts</label>
   <p id="replay-start-help" class="muted">PT Plus checks the video before playing it at normal speed.</p>
   <button id="start" class="primary" type="button" aria-describedby="replay-start-help" disabled>Start replay</button>
-  <button id="save-plan" type="button" hidden>Save plan</button>
-  <button id="pause" type="button" hidden>Pause</button>
-  <button id="next-set" type="button" hidden>Next Set</button>
-  <button id="finish-workout" type="button" hidden>End Workout</button>
   <button id="stop" class="stop" type="button" disabled>Stop replay</button>
 </section>
 <section class="replay-panel" aria-label="Test result">
   <dl class="replay-measures">
     <div><dt>Video time</dt><dd id="video-time">0.0 s</dd></div>
-    <div id="set-measure" hidden><dt>Sets completed</dt><dd id="sets">0</dd></div>
-    <div id="set-reps-measure" hidden><dt id="set-reps-label">Current set reps</dt><dd id="current-reps">0</dd></div>
-    <div id="timer-measure" hidden><dt>Elapsed workout time</dt><dd id="timer">0:00</dd></div>
     <div><dt>Frames processed</dt><dd id="frames">0</dd></div>
   </dl>
   <p id="guidance" role="status" class="muted"></p>
-  <div role="status" aria-label="Coach" id="coach-caption" class="cue" hidden></div>
+  <div role="status" aria-label="Spoken rep count" id="coach-caption" class="cue" hidden></div>
   <p id="audio-status" role="status" class="muted"></p>
-  <button id="retry-coach-audio" type="button" hidden>Enable coach audio</button>
-  <p class="muted">Form corrections are disabled pending validation.</p>
-</section>
-<section id="replay-continue" aria-label="Begin replay workout" class="start-dock" hidden>
-  <p id="replay-start-state" role="status"></p>
-  <button id="begin" class="primary" type="button">Continue without voice</button>
+  <button id="retry-coach-audio" type="button" hidden>Enable spoken counts</button>
 </section>
 </main>
 </body>

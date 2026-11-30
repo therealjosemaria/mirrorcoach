@@ -43,7 +43,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertNotIn('/voice-browser.js', live)
             self.assertNotIn('name="voice-session"', live)
             self.assertIn('id="reps-done-label">Reps this set', live)
-            for control in ("source-link", "file", "full-workout", "start", "stop", "pause", "coach-caption", "speech"):
+            for control in ("source-link", "file", "start", "stop", "coach-caption", "speech"):
                 self.assertIn(f'id="{control}"', replay)
             self.assertIn('href="/replay"', live)
             self.assertIn('href="/"', replay)
@@ -135,9 +135,11 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertIn('id="source-link"', replay)
             self.assertNotIn('id="load-sample"', replay)
             self.assertNotIn('id="file" type="file"', replay)
-            self.assertIn('id="full-workout"', replay)
+            self.assertIn('id="speech"', replay)
+            self.assertIn("Speak rep counts", replay)
+            for control in ("full-workout", "sets-target", "replay-continue", "pause", "next-set", "finish-workout"):
+                self.assertNotIn(f'id="{control}"', replay)
             self.assertRegex(replay, r'</section>\n<dl[^\n]*id="replay-count"[^\n]*\n  <dt>Reps counted</dt><dd id="count">0</dd>')
-            self.assertIn('id="set-reps-label">Current set reps', replay)
             for html in (live, replay):
                 self.assertLess(html.index("/public-transport.js"), html.index("/preview-transport.js"))
                 self.assertEqual(html.index('<main'), html.index('<main data-preview-app hidden'))

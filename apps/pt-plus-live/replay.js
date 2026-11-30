@@ -9,14 +9,6 @@
   const paste = byId("paste-link");
   const target = byId("rep-target");
   const speech = byId("speech");
-  const full = byId("full-workout");
-  const sets = byId("sets-target");
-  const save = byId("save-plan");
-  const begin = byId("begin");
-  const continuePanel = byId("replay-continue");
-  const pause = byId("pause");
-  const nextSet = byId("next-set");
-  const endWorkout = byId("finish-workout");
   const sourceStatus = byId("source-status");
   const runStatus = byId("run-status");
   const countState = byId("count-state");
@@ -36,7 +28,7 @@
   const publicReplay = Boolean(window.ptPlusPublicConnection);
   const catalogue = fetch("/replay/catalogue", {cache: "no-store"}).then(r => r.ok ? r.json() : {}).catch(() => ({}));
   let selected, objectURL, loadID = 0, sourceRequest, run;
-  let sequence = 0, repCount = 0;
+  let repCount = 0;
 
   function clearSource() {
     sourceRequest?.abort();
@@ -264,25 +256,10 @@
     chooseLink(link.value);
   });
 
-  full.addEventListener("change", () => {
-    byId("sets-label").hidden = sets.hidden = !full.checked;
-    byId("reps-label").textContent = full.checked ? "Reps per set" : "Stop counting after this many reps";
-    byId("replay-start-help").textContent = full.checked
-      ? "Start replay confirms your plan. Playback may slow down during the workout rehearsal."
-      : "PT Plus checks the video before playing it at normal speed.";
-    target.value = full.checked ? "6" : "30";
-  });
-
   function toggleRunning(running) {
-    for (const control of [link, load, paste, full, speech]) control.disabled = running;
+    for (const control of [link, load, paste, target, speech]) control.disabled = running;
     if (file) file.disabled = running;
     stop.disabled = !running;
-    target.disabled = running && !full.checked;
-    if (!running) {
-      for (const button of [save, pause, nextSet, endWorkout]) button.hidden = true;
-      continuePanel.hidden = true;
-      sets.disabled = false;
-    }
     start.disabled = running || !selected;
   }
 
@@ -362,10 +339,7 @@
 
   function render(data, mediaTime) {
     const status = data.workout;
-    if (run) {
-      run.workout = status;
-      if (["active", "rest", "complete"].includes(status.stage)) run.everActive = true;
-    }
+    if (run && ["active", "rest", "complete"].includes(status.stage)) run.everActive = true;
     repCount = data.total_reps;
     showStatus(byId("count"), String(repCount));
     if (Number.isInteger(data.sequence)) showStatus(byId("frames"), String(data.sequence + 1));
@@ -377,87 +351,7 @@
       : "Waiting for a clear squat view. Counting has not started.";
     if (run) showReadiness(run, status);
     showStatus(byId("guidance"), status.cue ?? "");
-    let replayStatus = message;
-    if (run?.full) {
-      const setup = ["waiting_plan", "waiting_readiness"].includes(status.stage);
-      const active = status.stage === "active";
-      const usable = active || status.stage === "rest";
-      const plan = status.saved;
-      sets.disabled = target.disabled = !setup;
-      save.hidden = !setup;
-      continuePanel.hidden = !setup;
-      begin.disabled = false;
-      byId("replay-start-state").textContent = data.start_requested
-        ? "Start confirmed. " + (status.vision_ready ? "Ready to count." : status.counting_status)
-        : "Confirm your plan here. The replay does not use your microphone.";
-      pause.hidden = !usable;
-      nextSet.hidden = !active || status.sets_done + 1 >= status.sets;
-      nextSet.disabled = data.paused || !status.vision_ready || !status.current_reps;
-      endWorkout.hidden = !setup && !usable;
-      endWorkout.disabled = data.paused;
-      const finishedSet = status.stage === "rest" || status.stage === "complete";
-      showStatus(byId("sets"), String(status.sets_done));
-      showStatus(byId("set-reps-label"), finishedSet ? "Last set reps" : "Current set reps");
-      showStatus(byId("current-reps"), String(finishedSet ? data.completed_sets.at(-1) ?? 0 : status.current_reps));
-      byId("timer").textContent = Math.floor(status.elapsed / 60) + ":" + String(status.elapsed % 60).padStart(2, "0");
-      if (plan && run.revision !== status.revision && setup) {
-        [sets.value, target.value] = plan;
-      }
-      run.revision = status.revision;
-      if (data.paused) replayStatus = "Replay paused.";
-      else if (status.stage === "rest") replayStatus = "Resting. Start the next set when ready.";
-      else if (status.stage === "stopped") replayStatus = "Workout ended.";
-      else if (setup && !data.start_requested) replayStatus = status.message;
-    }
-    showStatus(runStatus, replayStatus);
-    return status.stage;
-  }
-
-  async function analyze(ctx) {
-    const scale = Math.min(1, 480 / Math.max(video.videoWidth, video.videoHeight));
-    canvas.width = Math.round(video.videoWidth * scale);
-    canvas.height = Math.round(video.videoHeight * scale);
-    // For a recording, move on only when the current frame has been processed.
-    // Browser scheduling and network latency must not select the motion samples.
-    for (let slot = 0; run === ctx;) {
-      const instant = (slot + .5) * frameStep;
-      if (instant >= video.duration) return;
-      if (ctx.paused) {
-        await wait(80);
-        continue;
-      }
-      const started = performance.now();
-      await seekFrame(video, instant, ctx.playback.signal);
-      if (run !== ctx) return;
-      if (ctx.paused) continue;
-      pixels.drawImage(video, 0, 0, canvas.width, canvas.height);
-      const image = await new Promise(resolve => canvas.toBlob(resolve, "image/jpeg", .70));
-      if (run !== ctx) break;
-      if (ctx.paused) continue;
-      if (!image || image.size > 140000) throw Error("One video frame was too large to process.");
-      const number = sequence;
-      const controller = new AbortController();
-      ctx.pending = controller;
-      const timeout = setTimeout(() => controller.abort(), 2000);
-      try {
-        ctx.frameInFlight = request("frame", ctx, {body: image, signal: controller.signal, headers: {
-          "Content-Type": "image/jpeg", "X-PT-Sequence": String(number),
-          "X-PT-Frame-Time": instant.toFixed(3),
-        }}).then(reply => reply.json());
-        const data = await ctx.frameInFlight;
-        if (run !== ctx) return;
-        if (data.sequence !== number || !Number.isInteger(data.total_reps)) throw Error("Unexpected frame response.");
-        render(data, instant);
-        sequence++;
-        slot++;
-      } finally {
-        clearTimeout(timeout);
-        ctx.frameInFlight = undefined;
-        if (ctx.pending === controller) ctx.pending = undefined;
-      }
-      const delay = frameStep * 1000 - (performance.now() - started);
-      if (delay > 0) await wait(delay);
-    }
+    showStatus(runStatus, message);
   }
 
   async function encodeBatch(ctx, first) {
@@ -642,7 +536,7 @@
     }).catch(() => {});
   }
 
-  function prepareCoachAudio(ctx) {
+  function prepareCountAudio(ctx) {
     try {
       ctx.audio ??= new (window.AudioContext || window.webkitAudioContext)();
       return ctx.audio.resume().then(() => ctx.audio.state === "running").catch(() => false);
@@ -651,96 +545,9 @@
     }
   }
 
-  function startCoachAudio(ctx, ready) {
-    if (ctx.voiceStarted || !ctx.lease) return;
-    ctx.voiceStarted = true;
-    retryAudio.hidden = true;
-    voiceStatus.textContent = "Starting coach audio…";
-    Promise.race([ready, wait(2000).then(() => false)]).then(canPlay => {
-      if (run !== ctx) return;
-      if (!canPlay) throw Error("Browser playback requires a tap");
-      return speak(ctx);
-    }).catch(() => {
-      if (run !== ctx) return;
-      ctx.voiceStarted = false;
-      retryAudio.hidden = false;
-      voiceStatus.textContent = "Coach audio is unavailable. The video and counter can continue.";
-    });
-  }
-
-  async function speak(ctx) {
-    await request("voice-enable", ctx, {headers: {"X-PT-Spoken-Count": speech.checked ? "yes" : "no"}});
-    if (run !== ctx) return;
-    voiceStatus.textContent = ctx.full ? "Coach audio enabled." : "Spoken counts enabled.";
-    while (run === ctx) {
-      if (ctx.paused) { await wait(130); continue; }
-      const state = await (await request("voice-state", ctx)).json();
-      const id = state.cue?.cue_id;
-      if (run !== ctx) return;
-      if (id && id !== ctx.lastCue) {
-        ctx.lastCue = id;
-        try {
-          const wave = await request("voice-cue", ctx, {body: String(id)});
-          const decoded = await ctx.audio.decodeAudioData(await wave.arrayBuffer());
-          if (run !== ctx) return;
-          if (ctx.paused) {
-            await request("voice-cancel", ctx, {body: String(id)});
-            continue;
-          }
-          if (state.cue.framing) {
-            const latest = await (await request("voice-state", ctx)).json();
-            if (run !== ctx) return;
-            if (ctx.paused || latest.framing_playback !== id) {
-              await request("voice-cancel", ctx, {body: String(id)});
-              continue;
-            }
-          }
-          const source = ctx.audio.createBufferSource();
-          ctx.sound = source;
-          source.buffer = decoded;
-          source.connect(ctx.audio.destination);
-          let canceled = false;
-          let checking = false;
-          const monitor = setInterval(async () => {
-            if (checking || ctx.sound !== source) return;
-            checking = true;
-            try {
-              const latest = state.cue.framing && (await (await request("voice-state", ctx)).json());
-              if (run === ctx && ctx.sound === source && (ctx.paused ||
-                  state.cue.stage && ctx.workout?.stage !== state.cue.stage ||
-                  latest && latest.framing_playback !== id)) {
-                canceled = true;
-                try { source.stop(); } catch {}
-              }
-            } catch {} finally { checking = false; }
-          }, 200);
-          try {
-            await new Promise(resolve => {
-              source.onended = resolve;
-              source.start();
-              window.ptCaptions?.show(id, state.cue.text);
-            });
-          } finally {
-            clearInterval(monitor);
-            window.ptCaptions?.clear(id);
-          }
-          if (run !== ctx) return;
-          ctx.sound = undefined;
-          await request(canceled || ctx.paused ? "voice-cancel" : "voice-ended", ctx, {body: String(id)});
-        } catch (error) {
-          if (run !== ctx) return;
-          await request("voice-cancel", ctx, {body: String(id)}).catch(() => {});
-          if (error.http !== 409) throw error;
-        }
-      }
-      await wait(130);
-    }
-  }
-
   async function finish(ctx, message, {sessionExpired = false, keepSource = sessionExpired} = {}) {
     if (run !== ctx) return;
     run = undefined;
-    ctx.pending?.abort();
     ctx.playback.abort();
     removeReplayDecoder(ctx);
     const count = repCount;
@@ -774,24 +581,13 @@
       target.focus();
       return;
     }
-    const setsCount = full.checked ? Number(sets.value) : 1;
-    if (!Number.isInteger(setsCount) || setsCount < 1 || setsCount > 8) {
-      runStatus.textContent = "Choose a set target from 1 to 8.";
-      sets.focus();
-      return;
-    }
-    const ctx = {full: full.checked, key: replaySession.content, playback: new AbortController(), countTarget: reps,
+    const ctx = {key: replaySession.content, playback: new AbortController(), countTarget: reps,
       countBank: new Map(), preloadTail: Promise.resolve(), countPlayback: Promise.resolve()};
-    for (const id of ["set-measure", "set-reps-measure", "timer-measure"]) byId(id).hidden = !ctx.full;
     run = ctx;
-    sequence = repCount = 0;
+    repCount = 0;
     byId("replay-count").hidden = false;
     byId("count").textContent = "0";
     byId("frames").textContent = "0";
-    showStatus(byId("sets"), "0");
-    showStatus(byId("set-reps-label"), "Current set reps");
-    showStatus(byId("current-reps"), "0");
-    showStatus(byId("timer"), "0:00");
     byId("video-time").textContent = "0.0 s";
     byId("guidance").textContent = "";
     showStatus(countState, "");
@@ -799,29 +595,19 @@
     retryAudio.hidden = true;
     toggleRunning(true);
     runStatus.textContent = "Opening a private test session…";
-    const audioReady = speech.checked || ctx.full ? prepareCoachAudio(ctx) : null;
+    const audioReady = speech.checked ? prepareCountAudio(ctx) : null;
     try {
-      const opened = await (await request("open", ctx, {headers: {"X-PT-Reps": String(reps), "X-PT-Sets": String(setsCount),
-        "X-PT-Replay-Mode": ctx.full ? "workout" : "timed-count"}})).json();
+      const opened = await (await request("open", ctx, {headers: {"X-PT-Reps": String(reps), "X-PT-Sets": "1",
+        "X-PT-Replay-Mode": "timed-count"}})).json();
       ctx.lease = opened.capture;
       if (run !== ctx) {
         await closeReplay(ctx);
         return;
       }
-      if (ctx.full) {
-        if (audioReady) startCoachAudio(ctx, audioReady);
-        await analyze(ctx);
-        if (run === ctx && ctx.voiceStarted) await wait(4600);
-      } else {
-        if (audioReady) startCountAudio(ctx, audioReady);
-        await playTimedReplay(ctx);
-        if (run === ctx) await Promise.race([ctx.countPlayback, wait(1500)]);
-      }
-      const finalStage = ctx.workout?.stage;
-      const message = ctx.full && finalStage === "complete" ? "Workout complete."
-        : ctx.full && finalStage === "stopped" ? "Workout ended."
-        : !ctx.everActive ? "Counting never started. The recording needs a clear squat view."
-        : ctx.full ? "Video ended before the workout was complete." : "Replay finished.";
+      if (audioReady) startCountAudio(ctx, audioReady);
+      await playTimedReplay(ctx);
+      if (run === ctx) await Promise.race([ctx.countPlayback, wait(1500)]);
+      const message = ctx.everActive ? "Replay finished." : "Counting never started. The recording needs a clear squat view.";
       await finish(ctx, message);
     } catch (error) {
       const unavailable = !ctx.lease && error.http === 409;
@@ -834,67 +620,10 @@
   });
 
   retryAudio.addEventListener("click", () => {
-    const ctx = run;
-    if (!ctx) return;
-    if (!ctx.full) {
-      startCountAudio(ctx, prepareCoachAudio(ctx));
-      return;
-    }
-    ctx.lastCue = undefined;
-    startCoachAudio(ctx, prepareCoachAudio(ctx));
-  });
-  async function control(action, body) {
-    const ctx = run;
-    if (!ctx?.lease) return;
-    try {
-      const result = await (await request(action, ctx, {body})).json();
-      if (run === ctx) render(result, video.currentTime);
-    } catch {
-      if (run === ctx) runStatus.textContent = "That control is unavailable. Check the workout state and try again.";
-    }
-  }
-
-  save.addEventListener("click", () => {
-    if (run && sets.reportValidity() && target.reportValidity()) {
-      control("save-plan", [run.revision, sets.value, target.value].join(" "));
-    }
-  });
-  begin.addEventListener("click", () => {
-    if (run && sets.reportValidity() && target.reportValidity()) {
-      control("begin", [run.revision, sets.value, target.value].join(" "));
-    }
-  });
-  nextSet.addEventListener("click", () => { if (run) control("next-set", String(run.revision)); });
-  endWorkout.addEventListener("click", () => { if (run) control("finish", String(run.revision)); });
-  pause.addEventListener("click", async () => {
-    const ctx = run;
-    if (!ctx?.lease || pause.disabled) return;
-    pause.disabled = true;
-    const previous = Boolean(ctx.paused);
-    try {
-      if (!previous) {
-        ctx.paused = true;
-        window.ptCaptions?.clear();
-        try { ctx.sound?.stop(); } catch {}
-        await ctx.frameInFlight;
-        if (run !== ctx) return;
-      }
-      const result = await (await request(previous ? "resume" : "pause", ctx)).json();
-      if (run !== ctx) return;
-      ctx.paused = result.paused;
-      pause.textContent = ctx.paused ? "Resume" : "Pause";
-      render(result, video.currentTime);
-    } catch {
-      if (run === ctx) {
-        ctx.paused = previous;
-        runStatus.textContent = "Could not change playback. Try again.";
-      }
-    } finally {
-      pause.disabled = false;
-    }
+    if (run) startCountAudio(run, prepareCountAudio(run));
   });
 
-  stop.addEventListener("click", () => { if (run) finish(run, "Replay stopped.", {keepSource: !run.full}); });
+  stop.addEventListener("click", () => { if (run) finish(run, "Replay stopped.", {keepSource: true}); });
   window.ptPlusPublicConnection?.onReplayExpiry(() => {
     if (run) finish(run, "Replay stopped when the session expired.", {sessionExpired: true});
     sourceRequest?.abort();
