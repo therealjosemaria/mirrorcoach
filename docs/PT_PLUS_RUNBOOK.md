@@ -3,9 +3,9 @@
 ## Run the live browser app
 
 Use the private repository's `codex/pt-plus-live` branch for the live app.
-Enable the camera, then tap **Start workout**. The Pi counts completed
-squats as it gets usable frames. The running total stays in place while
-you pause. Tap **Finish workout** to end the workout and **New workout**
+Tap **Begin squat workout** to grant camera access and start counting.
+PT Plus plays confirmed rep counts through the device speaker. The running
+total stays in place while you pause. Tap **Finish workout** to end the workout and **New workout**
 to start again at zero. The live page requests camera permission only.
 
 The Pi can count from one clearly tracked shoulder, hip and knee when the
@@ -62,7 +62,7 @@ deployment.
 Before enabling media on the real iPhone, verify that the exact hosted URL
 denies a signed-out visit and, with Tailscale connected, that it reaches the Pi
 with the matching revision. Verify that other origins and tailnet identities
-cannot open the session. Then use Safari to test the camera, Start workout,
+cannot open the session. Then use Safari to test Begin squat workout,
 counts with usable framing, Finish workout and Stop camera. A browser test across private HTTPS
 origins checks CORS and application behavior. The public-to-private request
 from the approved Vercel origin still needs its own Safari check. If that
@@ -103,9 +103,13 @@ PYTHONPATH=. "$PT_PI_PYTHON" -uB apps/pt-plus-live/public_workout.py \
   --model "$PT_PI_POSE_MODEL" < "$PT_PI_PRIVATE_CONFIG"
 ```
 
-Run the Pi process independently. Visitors enable the camera and tap Start
-workout to begin live counting. The Pi keeps one running rep total until
-Finish workout. Replay speech is available when the optional worker responds.
+Run the Pi process independently. **Begin squat workout** turns on the camera
+and starts live counting. The Pi keeps one running rep total until
+**Finish workout**, which releases the camera. The browser plays live counts
+from a bundled Kokoro-82M Michael audio file, with local device speech as a
+fallback. The [Kokoro-82M v1.0](https://huggingface.co/hexgrad/Kokoro-82M)
+Michael clips cover counts 1 to 100 in fixed 1.25-second slots. Replay speech
+is available when the optional worker responds.
 
 Sessions use a short-lived, in-memory workout with a secure, host-only cookie.
 The tab also keeps a session proof so it can reconnect to the same workout

@@ -12,11 +12,10 @@
   const main = document.querySelector("main");
   const phoneCamera = main.hasAttribute("data-phone-camera");
   const manualCamera = main.hasAttribute("data-manual-camera");
-  const startWorkout = manualCamera ? plan.querySelector('button[type="submit"]') : null;
   const setup = new Set(["waiting_plan", "waiting_readiness"]);
   const running = new Set(["active", "rest"]);
   const done = new Map([["complete", "Complete"], ["stopped", "Ended"], ["refused", "Canceled"]]);
-  let draft = plan.dataset.draft === "true";
+  let draft = plan?.dataset.draft === "true";
   let latest;
   let online = true;
   let actionPending = false;
@@ -51,17 +50,11 @@
     }
     if (view.stage === "rest") return ["Resting", "waiting"];
     if (done.has(view.stage)) return [done.get(view.stage), "done"];
-    if (manualCamera) return ["Ready to start", "live"];
     if (view.manual_start_pending || view.voice_start_pending) return ["Start queued", "waiting"];
     return view.can_begin ? ["Ready to begin", "live"] : [demo ? "Demo" : "Setup", "waiting"];
   }
 
   function applyFormState(view) {
-    if (manualCamera) {
-      startWorkout.disabled = !online || actionPending || !view.connected;
-      text(startWorkout, actionPending ? "Starting workout…" : "Start workout");
-      return;
-    }
     if (!draft) [sets.value, reps.value] = [view.sets, view.reps];
     const valid = sets.validity.valid && reps.validity.valid;
     const pendingStart = view.manual_start_pending || view.voice_start_pending;
@@ -101,7 +94,6 @@
     submitButtons.forEach(button => { button.disabled = !online || actionPending; });
     if (manualCamera) {
       text(lookup("reps-done"), String(view.current_reps));
-      plan.hidden = !view.connected || running.has(stage) || done.has(stage);
       lookup("finish-form").hidden = !running.has(stage);
     } else {
       text(lookup("sets-done"), `${view.sets_done} / ${view.sets}`);
@@ -127,7 +119,11 @@
     }
     text(lookup("finish-form").querySelector("button"), running.has(stage) ? "Finish workout" : "Cancel setup");
     document.querySelectorAll("input[name=ticket]").forEach(input => { input.value = view.ticket; });
-    applyFormState(view);
+    if (!manualCamera) applyFormState(view);
+    if (manualCamera && main.dataset.stage !== stage) {
+      main.dataset.stage = stage;
+      window.dispatchEvent(new Event("pt-squat-stage"));
+    }
     const guidance = lookup("guidance");
     text(guidance, view.cue || "");
     guidance.hidden = !view.cue;
@@ -217,7 +213,6 @@
         actionPending = true;
         actionSequence += 1;
         submitButtons.forEach(button => { button.disabled = true; });
-        if (manualCamera && form === plan) text(startWorkout, "Starting workout…");
         const signal = AbortSignal.timeout(5000);
         const action = event.submitter?.getAttribute("formaction") ?? form.getAttribute("action");
         const feedback = lookup("feedback");

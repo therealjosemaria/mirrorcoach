@@ -127,7 +127,7 @@ def build(destination, origin, revision, *, public=False):
         replay = re.sub(r'  <label for="file">[^\n]*\n  <input id="file"[^\n]*\n  <p id="file-help"[^\n]*\n',
                         "", replay, count=1)
         replay = replay.replace("Choose a video to begin.", "Paste a video link to begin.")
-    connect_source = "'self'" if public else origin
+    connect_source = "'self'" if public else f"'self' {origin}"
     csp = (
         "default-src 'none'; script-src 'self'; style-src 'self'; "
         f"connect-src {connect_source}; media-src 'self' blob:; worker-src 'self' blob:; "
@@ -189,7 +189,7 @@ def build(destination, origin, revision, *, public=False):
         files[source.name] = routed_javascript(source, public=public)
     for source in (
         ASSETS / "workout.css", PREVIEW / "preview-transport.js",
-        *(LIVE / name for name in ("captions.js", "replay.css")),
+        *(LIVE / name for name in ("captions.js", "replay.css", "live-count.js", "squat-counts.mp3")),
     ):
         files[source.name] = source.read_bytes()
     if public:

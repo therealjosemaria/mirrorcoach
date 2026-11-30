@@ -156,6 +156,8 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
     framing = "Get your full body in the mirror to begin."
     connect = "Connect your glasses in the iPhone app, then return here."
     if phone_camera:
+        if manual_camera:
+            scripts += '<script src="/live-count.js" defer></script>'
         scripts += '<script src="/camera.js" defer></script>'
         if not manual_camera:
             scripts += ('<meta name="voice-session" content="{{VOICE_KEY}}">'
@@ -166,7 +168,12 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
             label = "Camera off"
         camera_hint = ("Keep the camera steady with your squat movement visible." if manual_camera
                        else "Position the camera so your head and shoes are in view.")
-        camera_button = "Enable camera" if manual_camera else "Enable camera and microphone"
+        camera_button = "Enable camera and microphone"
+        sound = ""
+        if manual_camera:
+            camera_button = "Resume camera" if stage == "active" else "Begin squat workout"
+            sound = ('<p id="live-audio-status" class="muted" role="status" hidden></p>'
+                     '<button type="button" id="live-audio-retry" hidden>Enable count audio</button>')
         camera = f"""<section class="camera-panel" aria-label="Live camera">
 <video id="camera-view" autoplay muted playsinline hidden></video>
 <label for="camera-facing">Camera</label>
@@ -178,8 +185,8 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
 <p id="camera-status" role="status">{camera_hint}</p>
 <p id="camera-detail" role="status" class="muted"></p>
 <p id="counting-status" role="status" class="muted"></p>
-<button type="button" id="camera-on" class="primary">{camera_button}</button>
-<button type="button" id="camera-off" class="stop" hidden>Stop camera</button></section>"""
+<button type="button" id="camera-on" class="primary"{hidden(not manual_camera or stage not in DONE)}>{camera_button}</button>
+<button type="button" id="camera-off" class="stop" hidden>Stop camera</button>{sound}</section>"""
     if phone_camera and not manual_camera:
         voice = """<details id="voice-panel"><summary>Coach audio and microphone</summary>
 <button type="button" id="enable">Enable coach audio</button>
@@ -205,12 +212,9 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
     if demo:
         label, tone = "Demo", "waiting"
     if manual_camera:
-        label = "Ready to start" if online and connected and stage not in RUNNING | DONE else label
         rep_progress = (f'<div class="rep-stat"><span id="reps-done-label">Reps counted</span>'
                         f'<strong id="reps-done">{view["current_reps"]}</strong></div>')
-        setup_form = f"""<form method="post" action="/begin" id="plan-form"{hidden(connected and stage not in RUNNING | DONE)}>
-    {ticket}<button class="primary" type="submit"{disabled(connected)}>Start workout</button>
-  </form>"""
+        setup_form = ""
         next_form = ""
         show_finish = stage in RUNNING
     else:
@@ -371,6 +375,7 @@ class ControlPage(BaseHTTPRequestHandler):
             self.respond(403, b"Use the workout controls on this page.")
             return
         draft = None
+        continuous_begin = False
         try:
             form = parse_qs(self.rfile.read(int(lengths[0])).decode("ascii"), strict_parsing=True, max_num_fields=3)
             app = getattr(self.server.pi, "app", None)
@@ -392,7 +397,9 @@ class ControlPage(BaseHTTPRequestHandler):
                 body["when_framed"] = True
             status = self.server.pi.status()
             if status["generation"] is None or not hmac.compare_digest(form["ticket"][0], self.server.token(status)):
-                self.html(409, self.server.view(status), "The plan or glasses changed. Review the current status and try again.", draft)
+                message = ("The camera or workout changed. Try again." if continuous_begin
+                           else "The plan or glasses changed. Review the current status and try again.")
+                self.html(409, self.server.view(status), message, draft)
                 return
             workout = status["workout"]
             if self.path == "/begin" and not self.allow_queued_start and not continuous_begin:
@@ -405,7 +412,9 @@ class ControlPage(BaseHTTPRequestHandler):
             self.server.pi.request(ACTIONS[self.path], body)
         except (ValueError, PiRejected):
             try:
-                self.html(409, self.server.view(self.server.pi.status()), FORM_ERROR[self.path], draft)
+                message = ("Could not start the squat workout. Try again." if continuous_begin
+                           else FORM_ERROR[self.path])
+                self.html(409, self.server.view(self.server.pi.status()), message, draft)
             except PiUnavailable:
                 self.unavailable(draft)
         except PiUnavailable:

@@ -5,7 +5,10 @@
   const facing = document.getElementById("camera-facing");
   const label = document.getElementById("camera-status");
   const detail = document.getElementById("camera-detail");
-  const manualCamera = document.querySelector("main").hasAttribute("data-manual-camera");
+  const main = document.querySelector("main");
+  const manualCamera = main.hasAttribute("data-manual-camera");
+  const countAudio = manualCamera ? window.ptLiveCount : null;
+  const finished = new Set(["complete", "stopped", "refused"]);
   const canvas = document.createElement("canvas");
   const context = canvas.getContext("2d", {alpha: false});
   let stream, lease, sequence, timer, frameRequest, lastFrame, presented, pending, currentFacing, closing;
@@ -13,6 +16,7 @@
 
   function detach() {
     epoch += 1;
+    countAudio?.pause();
     clearTimeout(timer);
     if (frameRequest !== undefined) video.cancelVideoFrameCallback?.(frameRequest);
     frameRequest = presented = undefined;
@@ -30,6 +34,13 @@
     }).catch(() => {});
   }
 
+  function updateStartButton() {
+    if (!manualCamera) return;
+    const stage = main.dataset.stage;
+    on.hidden = Boolean(currentFacing) || finished.has(stage);
+    on.textContent = stage === "active" ? "Resume camera" : "Begin squat workout";
+  }
+
   function stop(message) {
     detach();
     video.hidden = off.hidden = true;
@@ -39,6 +50,7 @@
     label.textContent = message;
     closeLease(lease);
     lease = currentFacing = undefined;
+    updateStartButton();
     window.dispatchEvent(new Event("pt-camera-stop"));
   }
 
@@ -87,6 +99,13 @@
           if (label.textContent !== text) label.textContent = text;
           if (manualCamera && status.workout) {
             window.dispatchEvent(new CustomEvent("pt-workout-view", {detail: status.workout}));
+            if (main.dataset.stage === "active" && status.workout.stage === "active") {
+              for (const event of status.events ?? []) {
+                if (event.kind !== "count" || !/^[1-9][0-9]*$/.test(event.text)) continue;
+                const number = Number(event.text);
+                if (number === status.workout.current_reps) countAudio?.count(number);
+              }
+            }
           }
         } finally {
           clearTimeout(deadline);
@@ -150,6 +169,25 @@
     }
     lease = result.capture;
     if (result.workout) window.dispatchEvent(new CustomEvent("pt-workout-view", {detail: result.workout}));
+    return result;
+  }
+
+  async function beginSquats(view, expected) {
+    if (view?.stage === "active") {
+      countAudio?.reset(view.current_reps);
+      return true;
+    }
+    const reply = await fetch("/begin", {
+      method: "POST", body: new URLSearchParams({ticket: view?.ticket ?? ""}).toString(),
+      headers: {"Content-Type": "application/x-www-form-urlencoded"}, signal: AbortSignal.timeout(5000),
+    });
+    const result = await reply.json();
+    if (expected !== epoch) return false;
+    if (!reply.ok || result.view?.stage !== "active") {
+      throw new Error("PT Plus could not begin the squat workout. Try again.");
+    }
+    window.dispatchEvent(new CustomEvent("pt-workout-view", {detail: result.view}));
+    countAudio?.reset(result.view.current_reps);
     return true;
   }
 
@@ -169,18 +207,24 @@
     const expected = ++epoch;
     const requested = facing.value;
     on.disabled = facing.disabled = true;
+    countAudio?.start();
     detail.textContent = "";
     label.textContent = "Waiting for camera permission…";
     try {
       const ready = connectCamera(requested, expected)
         .then(connected => connected && prepareLease(null, expected));
       if (!manualCamera) window.ptVoice?.startWithCamera(ready);
-      if (!(await ready)) return;
+      const opened = await ready;
+      if (!opened || expected !== epoch) return;
+      if (manualCamera) {
+        label.textContent = "Starting squat workout…";
+        if (!(await beginSquats(opened.workout, expected)) || expected !== epoch) return;
+      }
       resume(requested, expected, "Camera on. Checking for fresh frames…");
     } catch (error) {
       if (expected !== epoch) return;
       const cameraErrors = {
-        NotAllowedError: manualCamera ? "Allow camera access, then tap Enable camera again."
+        NotAllowedError: manualCamera ? `Allow camera access, then tap ${on.textContent} again.`
           : "Allow camera access, then tap Enable camera and microphone again.",
         OverconstrainedError: "The selected camera direction is unavailable. Try Default camera.",
         NotFoundError: "No matching camera was found. Choose Default camera and check that a camera is connected.",
@@ -218,9 +262,19 @@
     }
   });
 
+  if (manualCamera) {
+    window.addEventListener("pt-squat-stage", () => {
+      if (finished.has(main.dataset.stage) && (stream || lease)) stop("Workout finished. Camera off.");
+      updateStartButton();
+    });
+    updateStartButton();
+  }
   off.addEventListener("click", () => stop("Camera off. Counts stay on the Pi."));
   window.addEventListener("pagehide", () => stop("Camera off."));
   document.addEventListener("visibilitychange", () => {
-    if (document.hidden) stop("Camera off. Enable it again when you return.");
+    if (!document.hidden) return;
+    const instructions = manualCamera && main.dataset.stage === "active"
+      ? "Camera off. Tap Resume camera to continue." : "Camera off. Enable it again when you return.";
+    stop(instructions);
   });
 })();

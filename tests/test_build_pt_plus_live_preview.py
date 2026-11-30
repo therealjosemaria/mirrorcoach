@@ -22,6 +22,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertEqual({path.name for path in output.iterdir()}, {
                 "index.html", "replay.html", "preview-config.js", "preview-transport.js", "vercel.json",
                 "workout.js", "camera.js", "replay.js", "workout.css", "captions.js", "replay.css",
+                "live-count.js", "squat-counts.mp3",
             })
             live = (output / "index.html").read_text(encoding="utf-8")
             replay = (output / "replay.html").read_text(encoding="utf-8")
@@ -33,9 +34,12 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
                 self.assertNotIn("{{", html)
             self.assertIn('name="replay-session" content=""', replay)
             self.assertIn('data-manual-camera', live)
-            self.assertIn('>Enable camera</button>', live)
-            self.assertIn('action="/begin" id="plan-form"', live)
-            self.assertIn('>Start workout</button>', live)
+            self.assertIn('>Begin squat workout</button>', live)
+            self.assertNotIn('>Enable camera</button>', live)
+            self.assertNotIn('id="plan-form"', live)
+            self.assertLess(live.index('/live-count.js'), live.index('/camera.js'))
+            self.assertNotIn('/live-count.js', replay)
+            self.assertEqual((output / "squat-counts.mp3").read_bytes(), (LIVE / "squat-counts.mp3").read_bytes())
             for control in ("camera-on", "camera-off", "camera-facing", "finish-form", "new-form"):
                 self.assertIn(f'id="{control}"', live)
             for control in ("select-form", "sets", "reps", "sets-done", "next-form", "begin",
@@ -58,7 +62,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertIn(self.revision, (output / "preview-config.js").read_text(encoding="utf-8"))
             config = json.loads((output / "vercel.json").read_text(encoding="utf-8"))
             headers = {item["key"]: item["value"] for item in config["headers"][0]["headers"]}
-            self.assertIn(f"connect-src {self.origin};", headers["Content-Security-Policy"])
+            self.assertIn(f"connect-src 'self' {self.origin};", headers["Content-Security-Policy"])
             self.assertIn("frame-ancestors 'none'", headers["Content-Security-Policy"])
             self.assertNotIn("Permissions-Policy", headers)
             for route in ("/", "/index.html"):
@@ -73,16 +77,16 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
     def test_live_manual_controls_do_not_depend_on_perfect_framing(self):
         view = {**INITIAL_VIEW, "connected": True, "vision_ready": False, "can_begin": False}
         setup = page(view, phone_camera=True, manual_camera=True)
-        button = '<button class="primary" type="submit">Start workout</button>'
-        self.assertIn(button, setup)
-        self.assertNotRegex(setup, r'id="plan-form"[^>]+ hidden')
-        self.assertRegex(page({**view, "connected": False}, phone_camera=True, manual_camera=True),
-                         r'id="plan-form" hidden')
+        self.assertIn('id="camera-on" class="primary">Begin squat workout</button>', setup)
+        self.assertNotIn('id="plan-form"', setup)
+        self.assertIn('id="live-audio-retry" hidden', setup)
         active = page({**view, "stage": "active", "current_reps": 31}, phone_camera=True, manual_camera=True)
         self.assertIn('<strong id="reps-done">31</strong>', active)
         self.assertIn('>Finish workout</button>', active)
-        self.assertRegex(active, r'id="plan-form" hidden')
-        for control in ("sets", "reps", "sets-done", "next-form"):
+        self.assertIn('>Resume camera</button>', active)
+        complete = page({**view, "stage": "stopped"}, phone_camera=True, manual_camera=True)
+        self.assertIn('id="camera-on" class="primary" hidden', complete)
+        for control in ("sets", "reps", "sets-done", "next-form", "plan-form"):
             self.assertNotIn(f'id="{control}"', active)
         guided = page(view, phone_camera=True)
         self.assertIn("Continue without voice", guided)
