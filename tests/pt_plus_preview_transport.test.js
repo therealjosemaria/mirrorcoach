@@ -140,7 +140,9 @@ test("public session can retry capacity without a sign-in or private route", asy
 test("public app forwards only listed routes on the same origin", async () => {
   const env = setup(() => bootstrap(tickets), {publicMode: true});
   await env.client.ready;
-  await env.client.fetch("/camera/frame", {method: "POST", credentials: "omit", mode: "cors", redirect: "follow"});
+  await env.client.fetch("/camera/frame", {
+    method: "POST", credentials: "omit", mode: "cors", redirect: "follow", referrerPolicy: "no-referrer",
+  });
   await env.client.fetch("/replay/frame", {method: "POST"});
   await env.client.fetch("/voice/capture", {method: "POST"});
   await env.client.fetch("/api/status");
@@ -152,6 +154,7 @@ test("public app forwards only listed routes on the same origin", async () => {
     assert.equal(options.credentials, "same-origin");
     assert.equal(options.redirect, "error");
     assert.equal(options.cache, "no-store");
+    assert.equal(options.referrerPolicy, "same-origin");
   }
   for (const route of ["/api/preview-bootstrap", "/camera/frame?next=bad", "https://foreign.example/api/status"]) {
     await assert.rejects(env.client.fetch(route), {name: "TypeError"});

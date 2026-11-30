@@ -14,9 +14,10 @@
   let interruptedPath;
 
   function send(path, options = {}) {
+    // WebKit can omit the workout origin on POST when the policy is no-referrer.
     return window.fetch(prefix + path, {
       ...options, mode: "same-origin", credentials: "same-origin", redirect: "error",
-      cache: "no-store", referrerPolicy: "no-referrer",
+      cache: "no-store", referrerPolicy: "same-origin",
     });
   }
 
