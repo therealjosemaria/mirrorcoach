@@ -265,6 +265,18 @@ li small { display: block; margin-top: 2px; color: var(--muted); line-height: 1.
   box-shadow: 0 0 0 5px var(--camera-outline-backing, transparent);
 }
 
+.camera-frame { position: relative; }
+.camera-frame:has(#camera-view:not([hidden])) { margin-bottom: 14px; }
+.camera-frame #camera-view { margin-bottom: 0; }
+#pose-landmarks {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  pointer-events: none;
+}
+
 [data-manual-camera] .camera-panel:has(#camera-status[data-readiness="amber"]) {
   --camera-outline: #ffcc29;
   --camera-outline-style: dashed;

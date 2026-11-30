@@ -55,6 +55,18 @@ def inside_direct_view(point):
     return inside_frame(point) and .03 <= x <= .97 and .025 <= y <= .97
 
 
+def overlay_landmarks(points):
+    """Return display-only coordinates in MediaPipe Pose Landmarker index order."""
+    if points is None or len(points) != 33:
+        return None
+    visible = tuple(
+        (round(x, 4), round(y, 4))
+        if confidence is not None and .6 <= confidence <= 1 and 0 <= x <= 1 and 0 <= y <= 1 else None
+        for x, y, _, confidence in points
+    )
+    return visible if any(point is not None for point in visible) else None
+
+
 def pose_checks(points, mirror_bounds=None, *, direct_view=False, shoulders_optional=False):
     if not points:
         return {"body": check("red", "Step into the mirror so I can see your whole body."),
@@ -195,7 +207,7 @@ class PiSquatPose:
     def close(self):
         self.detector.close()
 
-    def __call__(self, encoded, *, allow_upper_occlusion=False):
+    def __call__(self, encoded, *, allow_upper_occlusion=False, include_landmarks=False):
         cut = False
         with self.image.open(BytesIO(encoded)) as image:
             width, height = image.size
@@ -216,6 +228,8 @@ class PiSquatPose:
         if self.replay_near_edge:
             quality = replay_subject_checks(rgb, points, quality, self.np)
         observed = self.observe_landmarks(points, world, width, height, quality, allow_upper_occlusion=allow_upper_occlusion)
+        if include_landmarks:
+            observed = replace(observed, landmarks=overlay_landmarks(points))
         if (self.browser_counting and not self.partial_active and observed.framed
                 and observed.angle is not None and observed.angle <= 90):
             self.full_view_depth_observed = True

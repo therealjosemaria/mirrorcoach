@@ -22,20 +22,27 @@ function target(properties = {}) {
   }, properties);
 }
 
-function browser({manual = true, jpegBytes = 80} = {}) {
+function browser({manual = true, jpegBytes = 80, overlay = false} = {}) {
   let now = 1000;
   let id = 0;
   const timers = new Map();
-  const trace = {requests: [], encodes: [], views: [], sounds: [], tracks: [], paused: 0, audioReady: 0};
+  const trace = {requests: [], encodes: [], views: [], sounds: [], tracks: [], lines: [], paused: 0, audioReady: 0};
   const elements = {
     "camera-view": target({videoWidth: 640, videoHeight: 480, readyState: 2,
-      currentTime: .2, play: () => Promise.resolve()}),
+      clientWidth: 300, clientHeight: 300, currentTime: .2, play: () => Promise.resolve()}),
     "camera-on": target(),
     "camera-off": target(),
     "camera-facing": target({value: "default"}),
     "camera-status": target({dataset: {}}),
     "camera-detail": target(),
   };
+  if (overlay) {
+    elements["show-pose-landmarks"] = target({checked: true});
+    elements["pose-landmarks"] = target({hidden: true, getContext: () => ({
+      clearRect() {}, beginPath() {}, moveTo(...point) { trace.lines.push(point); },
+      lineTo(...point) { trace.lines.push(point); }, stroke() {},
+    })});
+  }
   const main = {dataset: {stage: "setup"}, hasAttribute: () => manual};
   const window = target({
     isSecureContext: true,
@@ -263,6 +270,50 @@ test("Finish stops the track and discards pending and late frames before the Pi 
   await live.advance(600);
   assert.equal(live.frames().length, 1);
   assert.deepEqual(live.trace.sounds, []);
+});
+
+test("the optional overlay maps fresh points to the contained video and never gates rep events", async () => {
+  const live = browser({overlay: true});
+  const toggle = live.elements["show-pose-landmarks"];
+  const overlay = live.elements["pose-landmarks"];
+  await live.begin();
+  assert.equal(toggle.checked, false, "a browser-restored check is cleared at page load");
+  assert.equal(live.frames()[0].options.headers["X-PT-Landmarks"], undefined);
+  assert.equal(overlay.hidden, true);
+  await live.reply(0, [live.row(0, 0)]);
+
+  toggle.checked = true;
+  await toggle.dispatchEvent(new Event("change"));
+  await live.advance(90);
+  assert.equal(live.frames()[1].options.headers["X-PT-Landmarks"], "1");
+  const points = Array(33).fill(null);
+  points[11] = [.25, .25];
+  points[12] = [.75, .25];
+  points[13] = [2, .4];
+  await live.reply(1, [{...live.row(1, 1, 1), landmarks: points}]);
+  assert.deepEqual(live.trace.sounds, [1]);
+  assert.deepEqual(live.trace.lines, [[75, 93.75], [225, 93.75]]);
+  assert.equal(overlay.hidden, false);
+
+  await live.advance(850, false);
+  assert.equal(overlay.hidden, true, "the lines cannot outlive their capture time");
+  await live.advance(90);
+  await live.reply(2, [{...live.row(2, 2, 2), landmarks: points}]);
+  assert.equal(overlay.hidden, false);
+  await live.advance(90);
+  await live.reply(3, [{...live.row(3, 2), landmarks: null}]);
+  assert.equal(overlay.hidden, true, "an absent pose clears the overlay");
+
+  await live.advance(90);
+  assert.equal(live.frames()[4].options.headers["X-PT-Landmarks"], "1");
+  toggle.checked = false;
+  await toggle.dispatchEvent(new Event("change"));
+  await live.reply(4, [{...live.row(4, 3, 3), landmarks: points}]);
+  assert.equal(overlay.hidden, true, "a reply in flight cannot turn it back on");
+  assert.deepEqual(live.trace.sounds, [1, 2, 3]);
+  await live.advance(90);
+  assert.equal(live.frames()[5].options.headers["X-PT-Landmarks"], undefined);
+  await live.finish();
 });
 
 test("legacy guided mode retains its single JPEG and absolute frame-time header", async () => {

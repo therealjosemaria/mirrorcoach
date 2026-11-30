@@ -152,6 +152,7 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
                    '<strong aria-current="page">Live camera</strong><a href="/replay">Upload video</a></nav>'
                    if video_replay else '')
     camera = ""
+    pose_check = ""
     audio_checks = ""
     voice = ""
     framing = "Get your full body in the mirror to begin."
@@ -172,14 +173,19 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
         camera_button = "Enable camera and microphone"
         camera_status = f'<p id="camera-status" role="status">{camera_hint}</p>'
         stop_camera = '<button type="button" id="camera-off" class="stop" hidden>Stop camera</button>'
+        camera_view = '<video id="camera-view" autoplay muted playsinline hidden></video>'
         if manual_camera:
             stop_camera = ""
             camera_button = "Resume camera" if stage == "active" else "Begin squat workout"
+            camera_view = ('<div class="camera-frame">' + camera_view
+                           + '<canvas id="pose-landmarks" aria-hidden="true" hidden></canvas></div>')
+            pose_check = ('<label><input type="checkbox" id="show-pose-landmarks" autocomplete="off"> '
+                          'Show pose landmarks</label>')
             audio_checks = ('<details id="live-audio-checks" hidden><summary>Audio checks</summary>'
                             '<button type="button" id="live-audio-retry" hidden>Enable count audio</button></details>'
                             '<p id="live-audio-status" class="muted" role="status" hidden></p>')
         camera = f"""<section class="camera-panel" aria-label="Live camera">
-<video id="camera-view" autoplay muted playsinline hidden></video>
+{camera_view}
 {camera_status if manual_camera else ''}
 <label for="camera-facing">Camera</label>
 <select id="camera-facing">
@@ -283,7 +289,7 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
 {live_start}
 </div>
 <aside class="workout-side">
-<details id="readiness-panel"><summary>{'Demo status' if demo else 'Camera checks' if manual_camera else 'Readiness checks'}</summary><ul id="checks">{checks}</ul></details>
+<details id="readiness-panel"><summary>{'Demo status' if demo else 'Camera checks' if manual_camera else 'Readiness checks'}</summary>{pose_check}<ul id="checks">{checks}</ul></details>
 {audio_checks}
 {voice_note}
 {refresh}

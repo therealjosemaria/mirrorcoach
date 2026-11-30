@@ -1,5 +1,6 @@
 """Test the phone pose adapter with known good legs and controlled occlusion."""
 
+from dataclasses import replace
 from io import BytesIO
 from types import SimpleNamespace
 from unittest import TestCase
@@ -58,6 +59,31 @@ class UpperOcclusionTest(TestCase):
         out = BytesIO()
         raw.save(out, format="JPEG")
         return model, out.getvalue()
+
+    def test_requested_overlay_uses_the_same_detection_and_filters_each_point(self):
+        points, world = landmarks()
+        points[5] = -0.1, .25, 0., .95
+        points[6] = float("nan"), .25, 0., .95
+        points[7] = .54123456, .1234567, 0., .6
+        hide(points, 11, 16)
+        model, jpeg = self.adapter(points, world)
+        model.detector.detect = Mock(wraps=model.detector.detect)
+
+        plain = model(jpeg, allow_upper_occlusion=True)
+        self.assertIsNone(plain.landmarks)
+        self.assertEqual(model.detector.detect.call_count, 1)
+        offered = model(jpeg, allow_upper_occlusion=True, include_landmarks=True)
+        self.assertEqual(model.detector.detect.call_count, 2)
+        self.assertEqual(replace(offered, landmarks=None), plain)
+        self.assertEqual(len(offered.landmarks), 33)
+        self.assertEqual(offered.landmarks[0], (.5, .15))
+        self.assertEqual(offered.landmarks[7], (.5412, .1235))
+        self.assertTrue(all(offered.landmarks[index] is None for index in (5, 6, 11, 16)))
+
+        model.detector.detect.side_effect = None
+        model.detector.detect.return_value = SimpleNamespace(pose_landmarks=[], pose_world_landmarks=[])
+        self.assertIsNone(model(jpeg, include_landmarks=True).landmarks)
+        self.assertEqual(model.detector.detect.call_count, 3)
 
     def test_elbows_and_hands_are_optional_even_in_setup(self):
         points, _ = landmarks()

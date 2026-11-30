@@ -128,6 +128,13 @@ export async function gateway(request, env = process.env, forward = fetch) {
     "x-pt-client": createHmac("sha256", key).update("pt-plus-client\0" + address).digest("hex"),
   });
   if (cookie) headers.set("cookie", cookie);
+  const landmarks = request.headers.get("x-pt-landmarks");
+  if (landmarks !== null) {
+    if (!post || path !== "/camera/frame" || landmarks !== "1") {
+      return problem(400, "Invalid live camera landmark request.");
+    }
+    headers.set("x-pt-landmarks", landmarks);
+  }
   for (const name of CONTROL_HEADERS) {
     const value = request.headers.get(name);
     if (value !== null) {

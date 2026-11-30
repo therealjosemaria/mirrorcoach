@@ -38,6 +38,10 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertRegex(live, r'<details id="live-audio-checks" hidden><summary>Audio checks</summary>'
                              r'<button[^>]+id="live-audio-retry"[^>]*>Enable count audio</button></details>')
             self.assertLess(live.index('id="readiness-panel"'), live.index('id="live-audio-checks"'))
+            self.assertRegex(live, r'id="readiness-panel"[^>]*><summary>Camera checks</summary>'
+                             r'<label><input type="checkbox" id="show-pose-landmarks" autocomplete="off">')
+            self.assertIn('<canvas id="pose-landmarks" aria-hidden="true" hidden>', live)
+            self.assertNotIn('id="show-pose-landmarks"', replay)
             self.assertNotIn('>Enable camera</button>', live)
             self.assertNotIn('id="plan-form"', live)
             self.assertLess(live.index('/live-count.js'), live.index('/camera.js'))

@@ -34,7 +34,7 @@ LIVE_PREVIEW_POST_HEADERS = {
     **dict.fromkeys(ACTIONS, CONTENT_TYPE),
     **dict.fromkeys(("/camera/switch", "/camera/close"), LIVE_CAMERA_KEYS),
     "/camera/open": CONTENT_TYPE,
-    "/camera/frame": LIVE_CAMERA_KEYS | {"x-pt-sequence", "x-pt-frame-time"},
+    "/camera/frame": LIVE_CAMERA_KEYS | {"x-pt-sequence", "x-pt-frame-time", "x-pt-landmarks"},
     **dict.fromkeys(("/voice/" + action for action in (
         "enable", "mic", "mute", "count", "request", "retry-plan", "cue", "ended", "cancel",
     )), LIVE_VOICE_KEYS),
@@ -440,7 +440,7 @@ class PhonePage(ControlPage):
         if (content_type == [LIVE_FRAMES_TYPE] and maximum_frame_seconds is None
                 and self.server.pi.app.continuous_counting):
             return self.handle_live_frames(length)
-        if content_type != ["image/jpeg"]:
+        if content_type != ["image/jpeg"] or self.headers.get_all("X-PT-Landmarks") is not None:
             raise ValueError()
         sequence = self.headers.get("X-PT-Sequence", "")
         clock = self.headers.get("X-PT-Frame-Time", "")
@@ -456,7 +456,9 @@ class PhonePage(ControlPage):
 
     def handle_live_frames(self, length):
         sequences = self.headers.get_all("X-PT-Sequence", [])
-        if (len(sequences) != 1 or re.fullmatch(r"[0-9]{1,8}", sequences[0]) is None
+        landmarks = self.headers.get_all("X-PT-Landmarks")
+        if (landmarks not in (None, ["1"])
+                or len(sequences) != 1 or re.fullmatch(r"[0-9]{1,8}", sequences[0]) is None
                 or self.headers.get_all("X-PT-Frame-Time") is not None
                 or self.headers.get_all("Content-Encoding") is not None):
             raise ValueError()
@@ -489,15 +491,22 @@ class PhonePage(ControlPage):
         if first_sequence + len(frames) - 1 > 99_999_999:
             raise ValueError()
         session.check_frame(self.server.lease, first_sequence, frames[0][0])
-        return {"frames": [self.process_jpeg_frame(self.server, first_sequence + index, seconds, image)
+        return {"frames": [self.process_jpeg_frame(self.server, first_sequence + index, seconds, image,
+                                                  include_landmarks=landmarks is not None)
                            for index, (seconds, image) in enumerate(frames)]}
 
     @staticmethod
-    def process_jpeg_frame(server, sequence, seconds, image):
-        status = server.pi.request("/v1/frame", {"generation": server.lease, "sequence": sequence,
-                                                "seconds": seconds, "jpeg": b64encode(image).decode()})
+    def process_jpeg_frame(server, sequence, seconds, image, *, include_landmarks=False):
+        payload = {"generation": server.lease, "sequence": sequence,
+                   "seconds": seconds, "jpeg": b64encode(image).decode()}
+        if include_landmarks:
+            payload["include_landmarks"] = True
+        status = server.pi.request("/v1/frame", payload)
         server.last_frame = monotonic()
-        return {"sequence": status["sequence"], "workout": server.view(status), "events": status["events"]}
+        row = {"sequence": status["sequence"], "workout": server.view(status), "events": status["events"]}
+        if include_landmarks:
+            row["landmarks"] = status["landmarks"]
+        return row
 
 
 def main():

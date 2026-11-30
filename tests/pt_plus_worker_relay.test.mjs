@@ -134,6 +134,20 @@ test("JPEG and PCM request sizes are capped in the relay, including streamed bod
   assert.equal(check.requests.length, specs.length);
 });
 
+test("relays the opt-in landmark header only for live camera frames", async () => {
+  const check = fixture();
+  const request = {method:"POST", body:new Uint8Array([3,4]), headers:{
+    "Content-Type":"application/vnd.ptplus.live-frames", "X-PT-Landmarks":"1",
+  }};
+  assert.equal((await check.dispatch("/camera/frame", request)).status, 200);
+  assert.equal(check.requests[0].headers.get("X-PT-Landmarks"), "1");
+  assert.equal((await check.dispatch("/replay/frame", request)).status, 400);
+  assert.equal((await check.dispatch("/camera/open", request)).status, 400);
+  assert.equal((await check.dispatch("/camera/frame", {...request,
+    headers:{...request.headers, "X-PT-Landmarks":"0"}})).status, 400);
+  assert.equal(check.requests.length, 1);
+});
+
 test("forwards bounded WAV bytes and retry status, and rejects redirects and invalid MIME", async () => {
   const wave = new Uint8Array([82, 73, 70, 70, 36, 0, 0, 0, 87, 65, 86, 69]);
   const check = fixture(request => {

@@ -73,6 +73,25 @@ test("bounds media and forwards only the valid workout cookie, type and app head
   assert.deepEqual(await resp.json(), {sequence:3});
 });
 
+test("forwards only an explicit live-frame landmarks opt-in", async () => {
+  const live = "/api/pt-plus/camera/frame";
+  const request = {method:"POST", body:new Uint8Array([3,4]), headers:{origin, cookie:token,
+    "content-type":"application/vnd.ptplus.live-frames", "x-pt-landmarks":"1"}};
+  const response = await invoke(live, request, async (url, init) => {
+    assert.equal(url, upstream + "/camera/frame");
+    assert.equal(init.headers.get("x-pt-landmarks"), "1");
+    return Response.json({frames:[{sequence:0, landmarks:[[.5, .2]]}]});
+  });
+  assert.deepEqual(await response.json(), {frames:[{sequence:0, landmarks:[[.5, .2]]}]});
+  assert.match(response.headers.get("cache-control"), /no-store/);
+  for (const path of ["/api/pt-plus/replay/frame", "/api/pt-plus/camera/open"]) {
+    assert.equal((await invoke(path, request)).status, 400);
+  }
+  for (const flag of ["0", "1, 1", "yes"]) {
+    assert.equal((await invoke(live, {...request, headers:{...request.headers, "x-pt-landmarks":flag}})).status, 400);
+  }
+});
+
 test("retains retry advice and rejects redirects or untrusted session response headers", async () => {
   const path = "/api/pt-plus/sessions";
   const options = {method:"POST", body:"", headers:{origin}};

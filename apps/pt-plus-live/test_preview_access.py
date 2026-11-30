@@ -129,6 +129,14 @@ class PreviewAccessTest(unittest.TestCase):
                              "content-type, x-pt-capture, x-pt-frame-time, x-pt-sequence")
             self.assertEqual(preflight[1].get("Access-Control-Allow-Private-Network"),
                              "true" if private_network else None)
+        overlay_request = [request_headers[0], ("Access-Control-Request-Headers",
+                           "X-PT-Capture,Content-Type,X-PT-Sequence,X-PT-Landmarks")]
+        preflight = self.request("OPTIONS", "/camera/frame", PREVIEW_HEADERS + overlay_request)
+        self.assertEqual(preflight[0], 204)
+        self.assertEqual(preflight[1]["Access-Control-Allow-Headers"],
+                         "content-type, x-pt-capture, x-pt-landmarks, x-pt-sequence")
+        self.assertEqual(self.request("OPTIONS", "/replay/frame", PREVIEW_HEADERS + overlay_request)[0], 403)
+        self.assertEqual(self.request("OPTIONS", "/camera/open", PREVIEW_HEADERS + overlay_request)[0], 403)
         rejected_method = [("Access-Control-Request-Method", "DELETE")]
         rejected_private = [("Access-Control-Request-Private-Network", "false")]
         forbidden_header = [("Access-Control-Request-Headers", "authorization")]

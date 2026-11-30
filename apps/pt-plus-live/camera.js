@@ -5,6 +5,9 @@
   const facing = document.getElementById("camera-facing");
   const label = document.getElementById("camera-status");
   const detail = document.getElementById("camera-detail");
+  const poseToggle = document.getElementById("show-pose-landmarks");
+  const poseCanvas = document.getElementById("pose-landmarks");
+  const poseContext = poseCanvas?.getContext("2d");
   const main = document.querySelector("main");
   const manualCamera = main.hasAttribute("data-manual-camera");
   const countAudio = manualCamera ? window.ptLiveCount : null;
@@ -15,19 +18,77 @@
   const maxQueuedFrames = 3;
   const maxQueueAge = 400;
   const previewFreshnessMs = 1000;
+  const poseFreshnessMs = 850;
+  // MediaPipe indices for shoulders, arms, torso, legs and feet.
+  const poseEdges = [[11, 12], [11, 13], [13, 15], [12, 14], [14, 16], [11, 23], [12, 24], [23, 24],
+    [23, 25], [25, 27], [27, 29], [29, 31], [24, 26], [26, 28], [28, 30], [30, 32]];
   const cameraLost = "Camera disconnected. Workout progress is saved.";
   const canvas = document.createElement("canvas");
   const context = canvas.getContext("2d", {alpha: false});
   let stream, lease, sequence, timer, frameRequest, lastFrame, presented, pending, currentFacing, closing;
   let epoch = 0, samplingStart;
   let readinessTimer;
+  let poseTimer, poseVersion = 0;
   const liveQueue = [];
+
+  function clearPose() {
+    clearTimeout(poseTimer);
+    if (poseCanvas) poseCanvas.hidden = true;
+  }
+
+  function showPose(landmarks, capturedAt) {
+    const remaining = poseFreshnessMs - (performance.now() - capturedAt);
+    if (!poseContext || !Array.isArray(landmarks) || landmarks.length !== 33 || remaining <= 0 || video.hidden) {
+      clearPose();
+      return;
+    }
+    const ratio = Math.min(2, window.devicePixelRatio || 1);
+    const width = Math.round(video.clientWidth * ratio);
+    const height = Math.round(video.clientHeight * ratio);
+    if (!width || !height || !video.videoWidth || !video.videoHeight) {
+      clearPose();
+      return;
+    }
+    // The video uses object-fit: contain. Map normalized points to its picture, excluding the letterbox.
+    const scale = Math.min(width / video.videoWidth, height / video.videoHeight);
+    const imageWidth = video.videoWidth * scale;
+    const imageHeight = video.videoHeight * scale;
+    const left = (width - imageWidth) / 2;
+    const top = (height - imageHeight) / 2;
+    const points = landmarks.map(point => Array.isArray(point) && point.length === 2
+      && point.every(value => Number.isFinite(value) && value >= 0 && value <= 1)
+      ? [left + point[0] * imageWidth, top + point[1] * imageHeight] : null);
+    const edges = poseEdges.filter(([from, to]) => points[from] && points[to]);
+    if (!edges.length) {
+      clearPose();
+      return;
+    }
+    if (poseCanvas.width !== width) poseCanvas.width = width;
+    if (poseCanvas.height !== height) poseCanvas.height = height;
+    poseContext.clearRect(0, 0, width, height);
+    poseContext.beginPath();
+    for (const [from, to] of edges) {
+      poseContext.moveTo(...points[from]);
+      poseContext.lineTo(...points[to]);
+    }
+    poseContext.lineCap = "round";
+    poseContext.lineWidth = 5 * ratio;
+    poseContext.strokeStyle = "#102331";
+    poseContext.stroke();
+    poseContext.lineWidth = 2 * ratio;
+    poseContext.strokeStyle = "#73ecff";
+    poseContext.stroke();
+    poseCanvas.hidden = false;
+    clearTimeout(poseTimer);
+    poseTimer = setTimeout(clearPose, remaining);
+  }
 
   function detach() {
     epoch += 1;
     countAudio?.pause();
     clearTimeout(timer);
     clearTimeout(readinessTimer);
+    clearPose();
     if (frameRequest !== undefined) video.cancelVideoFrameCallback?.(frameRequest);
     frameRequest = presented = undefined;
     liveQueue.length = 0;
@@ -215,6 +276,7 @@
       const parts = [];
       let wireBytes = 0;
       let frameCount = 0;
+      let latestCapture;
       while (liveQueue.length) {
         const {captured, jpeg} = liveQueue[0];
         const nextBytes = wireBytes + jpeg.size + 8;
@@ -226,12 +288,16 @@
         parts.push(header.buffer, jpeg);
         wireBytes = nextBytes;
         frameCount += 1;
+        latestCapture = captured;
       }
       const first = sequence;
       sequence += frameCount;
+      const requestedPoseVersion = poseToggle?.checked && poseContext ? poseVersion : null;
+      const headers = {"Content-Type": batchType, "X-PT-Capture": lease, "X-PT-Sequence": String(first)};
+      if (requestedPoseVersion !== null) headers["X-PT-Landmarks"] = "1";
       const response = await fetch("/camera/frame", {
         method: "POST", body: new Blob(parts, {type: batchType}), signal: request.signal,
-        headers: {"Content-Type": batchType, "X-PT-Capture": lease, "X-PT-Sequence": String(first)},
+        headers,
       });
       if (!response.ok) throw Error("Frame batch rejected");
       const {frames} = await response.json();
@@ -244,6 +310,9 @@
       for (const row of frames) {
         if (expected !== epoch) return;
         publishLive(row, expected);
+      }
+      if (expected === epoch && poseToggle?.checked && requestedPoseVersion === poseVersion) {
+        try { showPose(frames.at(-1).landmarks, latestCapture); } catch { clearPose(); }
       }
     } catch {
       // A failed request may already have reached the Pi. The next lease resumes the confirmed count.
@@ -407,6 +476,14 @@
   });
 
   if (manualCamera) {
+    if (poseToggle) {
+      poseToggle.checked = false;
+      poseToggle.addEventListener("change", () => {
+        poseVersion += 1;
+        clearPose();
+      });
+      window.addEventListener("resize", clearPose);
+    }
     window.addEventListener("pt-squat-stage", () => {
       if (finished.has(main.dataset.stage) && (stream || lease)) stop("Workout finished. Camera off.");
       updateStartButton();

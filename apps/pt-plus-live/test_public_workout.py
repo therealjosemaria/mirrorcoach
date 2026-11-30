@@ -1,6 +1,7 @@
 """Exercise the public HTTP handlers and independent workout lifetimes."""
 
 from concurrent.futures import ThreadPoolExecutor
+from dataclasses import replace
 from http.client import HTTPResponse
 from io import BytesIO
 import json
@@ -459,6 +460,56 @@ class PublicWorkoutTests(unittest.TestCase):
         self.assertEqual(self.poses[0].frames, len(images))
         with self.site.registry.borrow(cookie.split("=", 1)[1], CLIENT_A) as ctx:
             self.assertEqual(ctx.pi.app.session.frame_time, ((len(images) - 1) * 83 + 1) / 1_000)
+
+    def test_landmarks_are_optional_on_live_frame_receipts_and_never_session_state(self):
+        self.start_site(manual_live=True, continuous_live=True)
+        cookie, _, _ = self.start()
+        camera = json.loads(self.capture_open(cookie)[2])
+        capture, ticket = camera["capture"], camera["workout"]["ticket"]
+        configured = (("Content-Type", "application/x-www-form-urlencoded"),)
+        self.assertEqual(self.request("POST", "/begin", cookie=cookie, extra=configured,
+                                      body=urlencode({"ticket": ticket}).encode())[0], 200)
+        points = ((.5, .2),) + (None,) * 32
+        original_pose = Pose.__call__
+        requested = []
+
+        def pose(model, image, **options):
+            observation = original_pose(model, image, **options)
+            if options.get("include_landmarks"):
+                requested.append(image)
+                return replace(observation, landmarks=points if image == STANDING_JPEG else None)
+            return observation
+
+        def send(first, *images, extra=(), client=CLIENT_A):
+            headers = (("Content-Type", LIVE_FRAMES_TYPE), ("X-PT-Capture", capture), ("X-PT-Sequence", str(first)))
+            packet = live_frame_packet(*((i * 83 + 1, image) for i, image in enumerate(images, start=first)))
+            return self.request("POST", "/camera/frame", cookie=cookie, client=client, extra=headers + extra, body=packet)
+
+        asked = (("X-PT-Landmarks", "1"),)
+        with patch.object(Pose, "__call__", pose):
+            self.assertEqual(send(0, STANDING_JPEG, extra=(("X-PT-Landmarks", "0"),))[0], 409)
+            self.assertEqual(send(0, STANDING_JPEG, extra=asked * 2)[0], 409)
+            self.assertEqual(send(0, STANDING_JPEG, extra=asked, client=CLIENT_B)[0], 401)
+            self.assertEqual(self.poses[0].frames, 0)
+            reply = send(0, STANDING_JPEG, BOTTOM_JPEG, extra=asked)
+            self.assertEqual(reply[0], 200)
+            enabled = json.loads(reply[2])["frames"]
+            self.assertEqual([(row["sequence"], row["landmarks"]) for row in enabled],
+                             [(0, [[.5, .2]] + [None] * 32), (1, None)])
+            self.assertEqual(send(0, STANDING_JPEG, extra=asked)[0], 409)
+            plain = send(2, STANDING_JPEG, BOTTOM_JPEG)
+            self.assertEqual(plain[0], 200)
+            self.assertEqual([row["sequence"] for row in json.loads(plain[2])["frames"]], [2, 3])
+            for row in json.loads(plain[2])["frames"]:
+                self.assertEqual(set(row), {"sequence", "workout", "events"})
+        self.assertEqual(self.poses[0].frames, 4)
+        self.assertEqual(requested, [STANDING_JPEG, BOTTOM_JPEG])
+        for row in enabled:
+            self.assertNotIn("landmarks", row["workout"])
+        status = json.loads(self.request("GET", "/api/status", cookie=cookie)[2])
+        self.assertNotIn("landmarks", status)
+        with self.site.registry.borrow(cookie.split("=", 1)[1], CLIENT_A) as ctx:
+            self.assertNotIn("landmarks", ctx.pi.status())
 
     def test_live_batch_rejects_invalid_packets_before_any_pose_update(self):
         self.start_site(manual_live=True, continuous_live=True)

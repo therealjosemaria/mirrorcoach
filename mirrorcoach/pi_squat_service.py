@@ -89,6 +89,7 @@ class SquatDevelopment:
             raise ValueError("Live counting uses the on-screen controls")
         generation = str(UUID(body["generation"]))
         events = []
+        include_landmarks = False
         if path == "/v1/preview":
             replaced = generation != self.session.generation
             self.session.preview(generation)
@@ -183,16 +184,20 @@ class SquatDevelopment:
                     quality = self.measurements(body.get("quality", {}), FRAME_CHECKS)
                     observed = Observation(body.get("angle"), body["framed"], body.get("rest_confirmed", False), cue, quality)
                 else:
-                    if set(body) != {"generation", "sequence", "seconds", "jpeg"}:
-                        raise ValueError("Pi model accepts only frame metadata and a JPEG")
+                    fields = {"generation", "sequence", "seconds", "jpeg"}
+                    include_landmarks = self.continuous_counting and body.get("include_landmarks") is True
+                    if include_landmarks:
+                        fields.add("include_landmarks")
+                    if set(body) != fields:
+                        raise ValueError("Unexpected camera frame metadata")
                     image = b64decode(body["jpeg"], validate=True)
                     if not 0 < len(image) <= MAX_JPEG:
                         raise ValueError("JPEG exceeded the transport budget")
+                    options = {"include_landmarks": True} if include_landmarks else {}
                     if ((self.phone_tracking or browser_counting) and self.guided.stage in {"active", "rest"}
                             and not self.session.camera_reacquiring):
-                        observed = self.pose(image, allow_upper_occlusion=True)
-                    else:
-                        observed = self.pose(image)
+                        options["allow_upper_occlusion"] = True
+                    observed = self.pose(image, **options)
                 if self.guided.enabled:
                     self.guided.checks.update_frame(observed.quality or {}, confirmed_crop=observed.confirmed_crop)
                     # A detected pose can retain measured motion near the frame edge.
@@ -216,7 +221,10 @@ class SquatDevelopment:
                 raise ValueError("Unknown route")
         if self.split_voice:
             self.guided.record_guidance(now, events)
-        return self.snapshot(now, events)
+        result = self.snapshot(now, events)
+        if include_landmarks:
+            result["landmarks"] = observed.landmarks
+        return result
 
 
 class Handler(BaseHTTPRequestHandler):

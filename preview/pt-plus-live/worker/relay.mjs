@@ -123,6 +123,11 @@ async function relay(request, env) {
   if (url.search || (!get && !post)) return deny(404);
   if (request.headers.has("Content-Encoding") || request.headers.has("Transfer-Encoding")) return deny(400);
   const headers = new Headers();
+  const landmarks = request.headers.get("x-pt-landmarks");
+  if (landmarks !== null) {
+    if (!post || path !== "/camera/frame" || landmarks !== "1") return deny(400);
+    headers.set("x-pt-landmarks", landmarks);
+  }
   for (const name of APP_HEADERS) {
     const value = request.headers.get(name);
     if (value === null) continue;

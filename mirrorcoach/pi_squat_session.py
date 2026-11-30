@@ -44,6 +44,7 @@ class Observation:
     replay_profile_ankle: bool = False
     replay_ankle_jitter: bool = False
     replay_upper_leg: bool = False
+    landmarks: tuple[tuple[float, float] | None, ...] | None = None
 
 
 class PiSquatSession:
