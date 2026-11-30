@@ -80,6 +80,25 @@ PYTHONPATH=. python3 -B scripts/build_pt_plus_live_preview.py \
   --public --revision "$(git rev-parse HEAD)" --output "$PT_PUBLIC_OUT"
 ```
 
+### Release notes and Web Analytics
+
+- Write a Git commit body explaining the change, why it was made, and what
+  was verified. After pushing, read the remote branch back and add a GitHub
+  commit comment with the branch, verified SHA, and the check results.
+- Stage the Vercel release with `--meta "releaseSha=$PT_REVISION"` and
+  `--meta "releaseNote=$PT_RELEASE_NOTE"`. Set the note to a brief summary of
+  the change and checks. Verify both metadata fields on the exact deployment.
+  After checking the public URL, link the deployment and record the production
+  result in the GitHub commit comment.
+- [PT Plus Analytics](https://vercel.com/josemosciaros-projects/pt-plus/analytics)
+  is for public page views and visitors. The public HTML loads Vercel's
+  same-origin tracking script. After changing the integration, open the
+  deployed page without starting a workout and verify a successful page-view
+  request and a recorded view. Keep camera frames, audio, transcripts,
+  landmarks, and workout results out of Analytics.
+
+### Workout gateway
+
 The browser uses the Vercel origin for all requests. Its gateway sends only
 workout routes to a single Cloudflare Worker. The Worker binds one Cloudflare
 Workers VPC Service on the existing Pi tunnel. The VPC Service targets only

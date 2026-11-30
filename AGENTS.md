@@ -4,6 +4,9 @@ Use GitHub's `codex/pt-plus-live` as the starting branch for live app work.
 Start from the current remote revision, use a clean checkout for the change,
 run the focused checks in `docs/PT_PLUS_RUNBOOK.md`, and commit and push the
 verified changes to that branch. Send the verified GitHub commit link.
+For every commit and push, write a commit body with the change and checks,
+then post the push result on the GitHub commit. Attach and verify release notes
+on any associated Vercel deployment. Follow the release notes runbook.
 Keep temporary rehearsals, media, model weights, credentials, and local
 device settings out of commits. A source push and starting a private
 workout are separate operations.

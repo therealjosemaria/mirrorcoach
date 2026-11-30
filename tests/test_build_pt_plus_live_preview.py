@@ -27,6 +27,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             live = (output / "index.html").read_text(encoding="utf-8")
             replay = (output / "replay.html").read_text(encoding="utf-8")
             for html, client in ((live, "camera.js"), (replay, "replay.js")):
+                self.assertNotIn("/_vercel/insights/", html)
                 self.assertIn('<main data-preview-app hidden', html)
                 self.assertEqual(html.index('<main'), html.index('<main data-preview-app hidden'))
                 self.assertIn('<button id="preview-retry"', html)
@@ -153,6 +154,8 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertNotIn("piOrigin", (output / "preview-config.js").read_text(encoding="utf-8"))
             live = (output / "index.html").read_text(encoding="utf-8")
             self.assertIn("PT Plus streams camera frames to count reps", live)
+            self.assertEqual(live.count('<script src="/_vercel/insights/script.js" defer></script>'), 1)
+            self.assertIn("script-src 'self';", headers_for("/")["Content-Security-Policy"])
             self.assertNotIn("short voice replies", live)
             self.assertNotIn('id="public-session-reload"', live)
             self.assertIn('>Begin squat workout</button>', live)

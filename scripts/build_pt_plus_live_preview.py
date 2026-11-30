@@ -25,6 +25,7 @@ GATE = """<main id="preview-connect">
 CONFIG_SCRIPT = '<script src="/preview-config.js" defer></script>'
 WORKOUT_TRANSPORT = '<script src="/preview-transport.js" defer></script>'
 PUBLIC_ADAPTER = '<script src="/public-transport.js" defer></script>'
+WEB_ANALYTICS_SCRIPT = '<script src="/_vercel/insights/script.js" defer></script>'
 PUBLIC_NOTICE = """<aside id="public-connection-notice" aria-label="Workout service" hidden>
   <p id="public-connection-status" role="status" class="cue"></p>
 </aside>"""
@@ -68,6 +69,8 @@ def hosted_page(markup, token=None, *, public=False):
     if markup.count("<head>") != 1 or (token is not None and markup.count(token) != 1):
         raise ValueError("The layout or placeholder changed in the source page.")
     scripts = CONFIG_SCRIPT + (PUBLIC_ADAPTER if public else "") + WORKOUT_TRANSPORT
+    if public:
+        scripts += WEB_ANALYTICS_SCRIPT
     markup = markup.replace("<head>", "<head>" + scripts)
     if token is not None:
         markup = markup.replace(token, "")
