@@ -1,5 +1,6 @@
 """Opt-in Pi development adapter. Media never leaves this process or touches disk."""
 
+from collections import deque
 from dataclasses import replace
 from hashlib import sha256
 from io import BytesIO
@@ -146,9 +147,10 @@ def confirmed_crop(points, bounds):
 
 class PiSquatPose:
     phone_partial = False
+    browser_counting = False
 
     def __init__(self, model_path, *, mirror_bounds=None, direct_view=False, frontal_profile=False,
-                 replay_near_edge=False, phone_partial=False):
+                 replay_near_edge=False, phone_partial=False, browser_counting=False):
         import mediapipe as mp
         import numpy as np
         from PIL import Image
@@ -163,9 +165,10 @@ class PiSquatPose:
                 raise ValueError("Measured mirror bounds must be normalized and ordered")
         self.mirror_bounds = mirror_bounds
         self.direct_view = direct_view
-        self.replay_near_edge = replay_near_edge
+        self.browser_counting = browser_counting and direct_view and frontal_profile
+        self.replay_near_edge = replay_near_edge or self.browser_counting
         self.frontal_profile = frontal_profile
-        self.phone_partial = phone_partial and direct_view and frontal_profile and not replay_near_edge
+        self.phone_partial = self.browser_counting or (phone_partial and direct_view and frontal_profile and not replay_near_edge)
         self.mp, self.np, self.image, self.features = mp, np, Image, features
         vision = mp.tasks.vision
         self.detector = vision.PoseLandmarker.create_from_options(vision.PoseLandmarkerOptions(
@@ -185,6 +188,9 @@ class PiSquatPose:
         self.replay_upper_loss = 0
         self.previous_frame_scene = None
         self.partial_profile = PartialSquatProfile()
+        self.partial_active = False
+        self.full_view_depth_observed = False
+        self.recent_body = deque(maxlen=6)
 
     def close(self):
         self.detector.close()
@@ -210,6 +216,9 @@ class PiSquatPose:
         if self.replay_near_edge:
             quality = replay_subject_checks(rgb, points, quality, self.np)
         observed = self.observe_landmarks(points, world, width, height, quality, allow_upper_occlusion=allow_upper_occlusion)
+        if (self.browser_counting and not self.partial_active and observed.framed
+                and observed.angle is not None and observed.angle <= 90):
+            self.full_view_depth_observed = True
         if self.replay_near_edge or self.phone_partial:
             self.previous_frame_scene = scene
             if cut:
@@ -256,9 +265,13 @@ class PiSquatPose:
             ):
                 quality[name]["reason"] = quality[name]["reason"].replace(old, new)
         prior_view = self.angle_profile.mode
-        if self.phone_partial and (self.partial_profile.anchor is not None or quality["body"]["state"] != "green"):
-            return self.observe_partial_phone(points, quality, width / height)
-        if self.phone_partial:
+        if self.browser_counting:
+            partial = self.observe_browser_partial(points, quality, width / height)
+            if partial is not None:
+                return partial
+        elif self.phone_partial:
+            if self.partial_profile.anchor is not None or quality["body"]["state"] != "green":
+                return self.observe_partial_squat(points, quality, width / height)
             self.partial_profile.standing.clear()
         geometry = self.features(points, width, height)
         if self.replay_near_edge:
@@ -319,7 +332,31 @@ class PiSquatPose:
                            replay_setup_pose=self.phone_partial and angle is not None,
                            replay_view_changed=self.replay_near_edge and prior_view is not None and prior_view != self.angle_profile.mode)
 
-    def observe_partial_phone(self, points, quality, aspect):
+    @property
+    def counting_profile(self):
+        return "partial" if self.partial_active else self.angle_profile.mode
+
+    def observe_browser_partial(self, points, quality, aspect):
+        if self.partial_active:
+            return self.observe_partial_squat(points, quality, aspect)
+        if self.full_view_depth_observed:
+            return None
+        # Build a standing reference before a foot disappears mid-squat.
+        body_green = quality["body"]["state"] == "green"
+        self.recent_body.append(body_green)
+        partial = self.observe_partial_squat(points, quality.copy(), aspect)
+        if body_green or not partial.framed or partial.angle < 174:
+            return None
+        has_ankle = any(all(inside_direct_view(points[i + side]) for i in (23, 25, 27)) for side in (0, 1))
+        inconsistent = self.recent_body.count(True) >= 2 and self.recent_body.count(False) >= 2
+        nose_x, nose_y = points[0][:2]
+        head_cropped = not (.01 <= nose_x <= .99 and .01 <= nose_y <= .99)
+        if not inconsistent and (self.angle_profile.mode is not None or has_ankle and not head_cropped):
+            return None
+        self.partial_active = True
+        return replace(partial, replay_view_changed=True)
+
+    def observe_partial_squat(self, points, quality, aspect):
         profile = self.partial_profile
         sides = (profile.side,) if profile.anchor is not None else (0, 1)
         candidates = {}

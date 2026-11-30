@@ -112,7 +112,7 @@ class ReplayLane:
         self.release()
         if self.model is None:
             factory = self.pose_factory or PiSquatPose
-            self.model = factory(self.source_model, direct_view=True, frontal_profile=True, replay_near_edge=True)
+            self.model = factory(self.source_model, direct_view=True, frontal_profile=True, browser_counting=True)
         self.full, self.paused_at, self.pause_elapsed = full, None, 0.0
         self.timed_count = timed_count
         self.dialogue = full and self.fixture_voice
@@ -156,7 +156,10 @@ class ReplayLane:
 
     def view(self, status):
         data = PhoneServer.view(self, status)
-        data["replay_view"] = self.model.angle_profile.mode if self.model and hasattr(self.model, "angle_profile") else None
+        if self.model and hasattr(self.model, "angle_profile"):
+            data["replay_view"] = getattr(self.model, "counting_profile", self.model.angle_profile.mode)
+        else:
+            data["replay_view"] = None
         if data["connected"] and not data["vision_ready"]:
             checks = status["workout"]["checks"]
             for name in ("video", "body", "center", "light", "blur", "landmarks"):

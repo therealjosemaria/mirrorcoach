@@ -10,6 +10,7 @@ from PIL import Image
 from mirrorcoach.pi_squat_guided import FRAME_CHECKS, check
 from mirrorcoach.pi_squat_pose import PiSquatPose
 from mirrorcoach.pi_squat_session import PiSquatSession
+from scripts.audit_squat_motion import features
 
 
 class PhonePartialSquatTest(TestCase):
@@ -70,6 +71,22 @@ class PhonePartialSquatTest(TestCase):
         self.squat()
         self.squat()
         self.assertEqual(self.session.current, 2)
+
+    def test_browser_sources_use_the_same_partial_body_profile(self):
+        for replay in (False, True):
+            with self.subTest(replay=replay):
+                self.setUp()
+                self.pose.browser_counting = self.pose.replay_near_edge = True
+                self.pose.features = features
+                self.pose.reset()
+                self.session = PiSquatSession(phone_tracking=not replay, replay_tracking=replay)
+                self.session.preview(self.generation)
+                self.session.begin(0, require_ready=False)
+                self.feed(8)
+                self.assertEqual(self.pose.counting_profile, "partial")
+                self.squat()
+                self.squat()
+                self.assertEqual(self.session.current, 2)
 
     def test_manual_start_keeps_fresh_standing_reference_when_user_descends_immediately(self):
         self.feed(6)

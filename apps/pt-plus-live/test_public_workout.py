@@ -236,7 +236,7 @@ class PublicWorkoutTests(unittest.TestCase):
         self.assertNotEqual(boot_a["voice_session"], boot_b["voice_session"])
 
     def test_capacity_preserves_source_until_owner_stops_and_replay_has_own_pose(self):
-        self.start_site(max_models=1)
+        self.start_site(max_models=1, manual_live=True)
         a, _, _ = self.start()
         b, boot_b, _ = self.start(CLIENT_B)
         active = self.capture_open(a)
@@ -248,7 +248,8 @@ class PublicWorkoutTests(unittest.TestCase):
         self.assertEqual(self.request("POST", "/camera/close", cookie=a, extra=(("X-PT-Capture", capture),))[0], 200)
         opened = self.request("POST", "/replay/open", cookie=b, client=CLIENT_B, extra=replay)
         self.assertEqual(opened[0], 200)
-        self.assertTrue(self.poses[1].configuration["replay_near_edge"])
+        self.assertTrue(self.poses[1].configuration["browser_counting"])
+        self.assertEqual(self.poses[1].configuration, self.poses[0].configuration)
         self.assertTrue(self.poses[0].closed)
         current = json.loads(opened[2])["capture"]
         self.assertEqual(self.request("POST", "/replay/close", cookie=b, client=CLIENT_B,
@@ -320,7 +321,7 @@ class PublicWorkoutTests(unittest.TestCase):
         camera = json.loads(opened[2])
         lease = camera["capture"]
         self.assertEqual(opened[1]["Permissions-Policy"], "camera=(self), microphone=()")
-        self.assertTrue(self.poses[0].configuration["phone_partial"])
+        self.assertTrue(self.poses[0].configuration["browser_counting"])
         self.assertEqual(camera["workout"]["stage"], "initialized")
 
         form = (("Content-Type", "application/x-www-form-urlencoded"),)

@@ -44,7 +44,7 @@ def main():
             movie = path.read_bytes()
             if sha256(movie).hexdigest() == expected:
                 assets["/replay/assets/" + name + ".mp4"] = movie
-    pose = PiSquatPose(args.model, direct_view=True, frontal_profile=True, phone_partial=True)
+    pose = PiSquatPose(args.model, direct_view=True, frontal_profile=True, browser_counting=True)
     try:
         app = SquatDevelopment(pose, reps=6, sets=4, split_voice=True, phone_tracking=True,
                                manual_counting=True)

@@ -449,7 +449,7 @@ def main():
     owner = tailnet["User"][str(tailnet["Self"]["UserID"])]["LoginName"]
     if host not in tailnet.get("CertDomains", []) or not owner:
         raise SystemExit("A private Pi certificate and owner identity are required")
-    model = PiSquatPose(args.model, direct_view=True, frontal_profile=True, phone_partial=True)
+    model = PiSquatPose(args.model, direct_view=True, frontal_profile=True, browser_counting=True)
     try:
         app = SquatDevelopment(model, reps=6, sets=4, split_voice=True, phone_tracking=True,
                                manual_counting=True)

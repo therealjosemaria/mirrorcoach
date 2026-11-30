@@ -342,16 +342,17 @@
       ? ({
         "side": "Side view ready. Tracking the visible leg.",
         "upper-leg": "Side view ready. Tracking the hip and knee for counts.",
+        "partial": "Tracking visible shoulder, hip and knee movement.",
       }[status.replay_view] ?? "Full body ready.")
       : ({
           "Turn toward more light.": "This section is too dark to track. If it stays blocked, try a brighter recording.",
           "Move away from the glare.": "Glare makes this section hard to track. If it stays blocked, try another recording.",
           "The replay needs a clear view so the person's head and shoes are visible.":
-            "The person’s head and shoes need to be visible. If they stay out of frame, choose a full-body recording.",
+            "This section needs a clear view of the person’s shoulder, hip and knee.",
           "Step back until I can see your head and both feet.":
-            "Counting needs a clear view of the person’s head and both feet. Try a head-to-shoes recording.",
+            "The shoulder, hip and knee need to stay visible enough to track the squat.",
           "Keep your whole body in view, with space above your head and below your shoes.":
-            "The recording needs space above the head and below the shoes for counting.",
+            "The person is near the edge. Counting can continue when the tracked joints are clear.",
           "Keep the phone on its stand so I can see you clearly.":
             "This section is too blurry to track. If it stays blocked, try a steadier recording.",
         }[reason] ?? reason ?? "Looking for a clear view of the squat.");

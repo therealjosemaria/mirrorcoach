@@ -2,6 +2,7 @@
 
 import argparse
 from base64 import b64decode
+from dataclasses import replace
 from getpass import getpass
 from hashlib import sha256
 import hmac
@@ -164,6 +165,7 @@ class SquatDevelopment:
             elif path == "/v1/frame":
                 sequence, seconds = body["sequence"], body["seconds"]
                 self.session.check_frame(generation, sequence, seconds)
+                browser_counting = getattr(self.pose, "browser_counting", False) is True
                 if self.pose is None:
                     if "jpeg" in body or type(body["framed"]) is not bool or type(body.get("rest_confirmed", False)) is not bool:
                         raise ValueError("Expected a synthetic observation")
@@ -178,17 +180,17 @@ class SquatDevelopment:
                     image = b64decode(body["jpeg"], validate=True)
                     if not 0 < len(image) <= MAX_JPEG:
                         raise ValueError("JPEG exceeded the transport budget")
-                    if (self.phone_tracking and self.guided.stage in {"active", "rest"}
+                    if ((self.phone_tracking or browser_counting) and self.guided.stage in {"active", "rest"}
                             and not self.session.camera_reacquiring):
                         observed = self.pose(image, allow_upper_occlusion=True)
                     else:
                         observed = self.pose(image)
                 if self.guided.enabled:
                     self.guided.checks.update_frame(observed.quality or {}, confirmed_crop=observed.confirmed_crop)
-                    # Only a replay pose can opt in, and only after strict readiness.
+                    # A detected pose can retain measured motion near the frame edge.
                     # A framing warning remains visible; missing landmarks still fail closed.
                     near_edge = (self.guided.stage == "active" and observed.replay_clear_landmarks_near_edge)
-                    center_is_advice = (self.phone_tracking and self.guided.stage in {"active", "rest"}
+                    center_is_advice = ((self.phone_tracking or browser_counting) and self.guided.stage in {"active", "rest"}
                                         and (observed.full_body_landmarks_inside or observed.upper_body_occluded))
                     allowed = self.guided.checks.motion_allowed(
                         replay_clear_landmarks_near_edge=near_edge, center_is_advice=center_is_advice,
@@ -197,14 +199,7 @@ class SquatDevelopment:
                         self.session.tracking["center_only_frames"] += 1
                     if self.phone_tracking and allowed and observed.upper_body_occluded:
                         self.session.tracking["upper_body_occluded_frames"] += 1
-                    observed = Observation(observed.angle, observed.framed and allowed, False, observed.cue,
-                                           confirm_upright=observed.confirm_upright, edge_only=observed.edge_only,
-                                           replay_pose_continuity=observed.replay_pose_continuity,
-                                           replay_two_feet_seen=observed.replay_two_feet_seen,
-                                           replay_view_changed=observed.replay_view_changed,
-                                           replay_setup_pose=observed.replay_setup_pose,
-                                           replay_profile_ankle=observed.replay_profile_ankle,
-                                           replay_ankle_jitter=observed.replay_ankle_jitter)
+                    observed = replace(observed, framed=observed.framed and allowed, rest_confirmed=False)
                 now = self.clock()
                 events = self.session.receive(generation, sequence, seconds, now, observed)
                 if self.guided.enabled:

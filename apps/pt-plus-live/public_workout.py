@@ -156,7 +156,7 @@ class WorkoutContext:
             if self.replay.lease:
                 self.replay.release()
             if self.pi.app.pose is None:
-                options = {"phone_partial": True} if self.pi.app.manual_counting else {}
+                options = {"browser_counting": True} if self.pi.app.manual_counting else {}
                 self.pi.app.pose = self.resources.pose(self.model_path, direct_view=True, frontal_profile=True, **options)
             prior_lease = self.lease
             try:
