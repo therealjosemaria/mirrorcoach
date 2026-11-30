@@ -150,6 +150,7 @@ class PhoneServer(ThreadingHTTPServer):
         data["continuous_counting"] = self.pi.app.continuous_counting
         if data["continuous_counting"]:
             data["can_begin"] = data["can_begin"] and data["connected"]
+            data["count_ready"] = data["connected"] and status["count_armed"]
         if self.pi.app.manual_counting:
             data["counting_status"] = (
                 "Camera off" if not data["connected"]
@@ -157,6 +158,8 @@ class PhoneServer(ThreadingHTTPServer):
                 else "Counting squats." if data["stage"] == "active"
                 else "Squat tracking ready."
             )
+            if data["continuous_counting"] and data["connected"] and data["stage"] == "active":
+                data["counting_status"] = "" if data["count_ready"] else "Stand upright in view to start counting."
             data["checks"] = data["checks"][:6]
             for item in data["checks"]:
                 if item["label"] == "Full body in frame":

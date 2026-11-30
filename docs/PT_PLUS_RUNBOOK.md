@@ -3,7 +3,8 @@
 ## Run the live browser app
 
 Use the private repository's `codex/pt-plus-live` branch for the live app.
-Tap **Begin squat workout** to grant camera access and start counting.
+Tap **Begin squat workout** to grant camera access. Stand upright in view
+until the app shows **Ready to squat**.
 PT Plus plays confirmed rep counts through the device speaker. The running
 total stays in place while you pause. Tap **Finish workout** to end the workout and **New workout**
 to start again at zero. The live page requests camera permission only.

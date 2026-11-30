@@ -216,6 +216,11 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
     if manual_camera:
         if online and stage in DONE:
             label, tone = ("Canceled" if stage == "refused" else "Workout complete"), "done"
+        elif online and connected and stage == "active":
+            if view.get("count_ready"):
+                label, tone = ("Counting reps" if view["current_reps"] else "Ready to squat"), "live"
+            else:
+                label, tone = "Getting ready", "waiting"
         rep_progress = (f'<div class="rep-stat"><span id="reps-done-label">Reps counted</span>'
                         f'<strong id="reps-done">{view["current_reps"]}</strong></div>')
         setup_form = ""

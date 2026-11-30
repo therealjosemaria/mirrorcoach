@@ -47,7 +47,10 @@
     if (!view.connected) return [phoneCamera ? "Camera off" : "Waiting for glasses", "waiting"];
     if (view.stage === "active") {
       if (demo) return ["Demo in progress", "live"];
-      if (manualCamera) return view.motion_ready ? ["Counting reps", "live"] : ["Workout active", "live"];
+      if (manualCamera) {
+        if (!view.count_ready) return ["Getting ready", "waiting"];
+        return [view.current_reps ? "Counting reps" : "Ready to squat", "live"];
+      }
       if (view.camera_reacquiring) return ["Waiting to resume", "waiting"];
       return (phoneCamera ? view.motion_ready : view.vision_ready) ? ["Live", "live"] : ["Waiting for a clear view", "waiting"];
     }

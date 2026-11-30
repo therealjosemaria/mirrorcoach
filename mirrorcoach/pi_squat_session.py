@@ -331,6 +331,7 @@ class PiSquatSession:
             "generation": self.generation,
             "sequence": self.sequence,
             "ready": ready,
+            "count_armed": self.started and self.armed and not self.camera_reacquiring,
             "camera_reacquiring": self.camera_reacquiring,
             "started": self.started,
             "resting": self.resting,

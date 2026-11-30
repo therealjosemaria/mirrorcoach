@@ -522,6 +522,48 @@ class PublicWorkoutTests(unittest.TestCase):
         self.assertEqual(self.request("POST", "/replay/frame", cookie=cookie, body=STANDING_JPEG,
                                       extra=replay + capture + sequence + jpeg)[0], 200)
 
+    def test_live_readiness_distinguishes_a_bent_pose_from_a_standing_start(self):
+        self.start_site(manual_live=True, continuous_live=True)
+        cookie, _, _ = self.start()
+        opened = json.loads(self.capture_open(cookie)[2])
+        start = self.request("POST", "/begin", cookie=cookie,
+                             extra=(("Content-Type", "application/x-www-form-urlencoded"),),
+                             body=urlencode({"ticket": opened["workout"]["ticket"]}).encode())
+        self.assertEqual(start[0], 200)
+        view = json.loads(start[2])["view"]
+        self.assertEqual(view["stage"], "active")
+        self.assertFalse(view["count_ready"])
+        self.assertIn("Stand upright", view["counting_status"])
+
+        sequence = 0
+        events = []
+
+        def feed(image, frames):
+            nonlocal sequence
+            for _ in range(frames):
+                headers = (("Content-Type", "image/jpeg"), ("X-PT-Capture", opened["capture"]),
+                           ("X-PT-Sequence", str(sequence)), ("X-PT-Frame-Time", f"{sequence / 12:.3f}"))
+                status, _, body = self.request("POST", "/camera/frame", cookie=cookie, extra=headers, body=image)
+                self.assertEqual(status, 200)
+                result = json.loads(body)
+                events.extend(row["text"] for row in result["events"] if row["kind"] == "count")
+                sequence += 1
+            return result["workout"]
+
+        bent = feed(BOTTOM_JPEG, 12)
+        self.assertTrue(bent["motion_ready"])
+        self.assertFalse(bent["count_ready"])
+        self.assertEqual(events, [])
+        standing = feed(STANDING_JPEG, 12)
+        self.assertTrue(standing["count_ready"])
+        self.assertEqual(standing["counting_status"], "")
+        self.assertEqual(events, [])
+        feed(BOTTOM_JPEG, 12)
+        after = feed(STANDING_JPEG, 12)
+        self.assertEqual(after["current_reps"], 1)
+        self.assertTrue(after["count_ready"])
+        self.assertEqual(events, ["1"])
+
     def test_manual_live_start_button_uses_current_targets_without_readiness(self):
         self.start_site(manual_live=True)
         self.worker.online = False
