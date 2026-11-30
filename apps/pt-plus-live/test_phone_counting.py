@@ -135,6 +135,33 @@ class PhonePolicyTest(unittest.TestCase):
         self.assertEqual([e["text"] for e in self.events if e["kind"] == "count"], ["1", "2"])
         self.assertEqual(self.app.pose.call_args.kwargs, {"allow_upper_occlusion": True})
 
+    def test_lens_switch_ignores_transition_before_sustained_upright(self):
+        self.start()
+        self.frames(179, 8)
+        self.frames(70, 18)
+        self.frames(179, 18)
+        self.frames(70, 18)
+        self.assertTrue(self.app.session.pending_upright)
+        self.assertEqual(self.app.session.current, 1)
+
+        self.generation = str(uuid4())
+        self.dispatch("preview")
+        self.app.session.settle_after_lens_switch()
+        self.frames(179, 3)
+        self.assertTrue(self.app.status()["camera_reacquiring"])
+        self.frames(70, 14)
+        self.frames(179, 4)
+        self.assertTrue(self.app.status()["camera_reacquiring"])
+        self.assertEqual(self.app.session.current, 1)
+
+        self.frames(179, 4)
+        self.assertFalse(self.app.status()["camera_reacquiring"])
+        self.frames(70, 18)
+        self.frames(179, 18)
+        self.assertEqual(self.app.session.current, 2)
+        self.assertEqual([event["text"] for event in self.events if event["kind"] == "count"], ["1", "2"])
+        self.assertEqual(self.app.status()["workout"]["accepted_plan"], (2, 6))
+
     def test_camera_loss_does_not_end_rest_or_change_set_results(self):
         self.frames(179, 8)
         self.dispatch("control/begin", sets=2, reps=1, revision=1)

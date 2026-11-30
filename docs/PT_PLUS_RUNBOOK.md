@@ -7,7 +7,9 @@ The browser sends camera frames to the Pi and accepts setup replies through
 short microphone windows. The Pi owns the workout state, and the Mac handles
 Whisper transcription, MiniCPM intent for open replies, and coach speech.
 Camera reconnects preserve completed reps and sets and reacquire a stable
-upright pose before reopening the counter.
+upright pose before reopening the counter. A lens switch discards partial motion
+and waits for at least half a second of clear upright frames from the replacement
+lens before counting a new descent.
 
 Run the app on the Mac from a clean, committed checkout. Supply your existing
 local configuration for the SSH alias, the Pi's pinned MediaPipe runtime and

@@ -183,6 +183,7 @@ class PhoneServer(ThreadingHTTPServer):
         self.lease = str(uuid4())
         self.last_frame = monotonic()
         self.pi.request("/v1/preview", {"generation": self.lease})
+        self.pi.app.session.settle_after_lens_switch()
         if self.voice.epoch:
             self.pi.call("phone-checks", "relay", checks={"audio": {
                 "state": "green", "reason": "Phone playback is enabled.",

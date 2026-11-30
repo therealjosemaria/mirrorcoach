@@ -14,6 +14,7 @@
     epoch += 1;
     clearTimeout(timer);
     if (frameRequest !== undefined) video.cancelVideoFrameCallback?.(frameRequest);
+    frameRequest = presented = undefined;
     if (pending) pending.abort();
     stream?.getTracks().forEach(track => track.stop());
     stream = undefined;
@@ -40,9 +41,12 @@
     window.dispatchEvent(new Event("pt-camera-stop"));
   }
 
-  function observeFrame(_, metadata) {
-    presented = metadata.presentedFrames;
-    frameRequest = video.requestVideoFrameCallback(observeFrame);
+  function observeFrame(expected) {
+    frameRequest = video.requestVideoFrameCallback((_, metadata) => {
+      if (expected !== epoch) return;
+      presented = metadata.presentedFrames;
+      observeFrame(expected);
+    });
   }
 
   async function capture(expected) {
@@ -54,8 +58,8 @@
     }
     const started = performance.now();
     try {
-      const frame = presented ?? video.currentTime;
-      if (video.readyState >= 2 && video.videoWidth && frame !== lastFrame) {
+      const frame = video.requestVideoFrameCallback ? presented : video.currentTime;
+      if (frame !== undefined && video.readyState >= 2 && video.videoWidth && frame !== lastFrame) {
         lastFrame = frame;
         const scale = Math.min(1, 480 / Math.max(video.videoWidth, video.videoHeight));
         canvas.width = Math.round(video.videoWidth * scale);
@@ -149,7 +153,7 @@
     currentFacing = facing.value = requested;
     sequence = 0;
     lastFrame = presented = undefined;
-    if (video.requestVideoFrameCallback) frameRequest = video.requestVideoFrameCallback(observeFrame);
+    if (video.requestVideoFrameCallback) observeFrame(expected);
     on.hidden = true;
     off.hidden = false;
     facing.disabled = false;

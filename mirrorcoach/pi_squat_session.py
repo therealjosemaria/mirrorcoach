@@ -11,6 +11,7 @@ FRAME_GAP = .25
 READY_FRAMES = 3
 UPRIGHT_ANGLE = 175.
 PHONE_MOTION_GAP = .45
+LENS_SWITCH_UPRIGHT_SECONDS = .5
 REPLAY_POSE_GAP_LIMIT = 1.25
 REPLAY_OBSERVED_HOLD_LIMIT = 1.75
 REPLAY_PROFILE_ANKLE_GAP = .55
@@ -64,6 +65,8 @@ class PiSquatSession:
         self.last_cue = None
         self.cue_id = 0
         self.camera_upright_frames = None
+        self.lens_switch_settling = False
+        self.lens_upright_since = None
         self.tracking = dict(center_only_frames=0, bridged_gaps=0, lost_motion_gaps=0,
                              rejected_active_frames=0, upper_body_occluded_frames=0)
         self._reset_motion()
@@ -98,7 +101,14 @@ class PiSquatSession:
         self.ready_frames = 0
         self.last_cue = None
         self.camera_upright_frames = 0 if self.phone_tracking and self.started else None
+        self.lens_switch_settling = False
+        self.lens_upright_since = None
         self._reset_motion()
+
+    def settle_after_lens_switch(self):
+        if self.camera_reacquiring:
+            self.lens_switch_settling = True
+            self.lens_upright_since = None
 
     def ready(self, now):
         return self.ready_frames >= READY_FRAMES and self.framed and self.arrival is not None and now - self.arrival <= FRAME_GAP
@@ -111,6 +121,8 @@ class PiSquatSession:
         self.ready_frames = 0
         self.last_cue = None
         self.camera_upright_frames = None
+        self.lens_switch_settling = False
+        self.lens_upright_since = None
         self._reset_motion()
 
     @property
@@ -224,6 +236,7 @@ class PiSquatSession:
             self.last_cue = None
             if self.camera_reacquiring:
                 self.camera_upright_frames = 0
+                self.lens_upright_since = None
         self.framed = framed
         if not framed:
             return []
@@ -238,10 +251,21 @@ class PiSquatSession:
                 self.replay_setup_angles.clear()
             return []
         if self.camera_reacquiring:
-            self.camera_upright_frames = self.camera_upright_frames + 1 if angle >= UPRIGHT_ANGLE else 0
+            if angle < UPRIGHT_ANGLE:
+                self.camera_upright_frames = 0
+                self.lens_upright_since = None
+                return []
+            self.camera_upright_frames += 1
+            if self.lens_switch_settling:
+                if self.lens_upright_since is None:
+                    self.lens_upright_since = seconds
+                if seconds - self.lens_upright_since < LENS_SWITCH_UPRIGHT_SECONDS:
+                    return []
             if self.camera_upright_frames < READY_FRAMES:
                 return []
             self.camera_upright_frames = None
+            self.lens_switch_settling = False
+            self.lens_upright_since = None
         if observation.rest_confirmed and angle >= UPRIGHT_ANGLE and self.current and not self.resting and self.ready(now):
             return [self.finish_set(now)]
         if angle >= UPRIGHT_ANGLE:
