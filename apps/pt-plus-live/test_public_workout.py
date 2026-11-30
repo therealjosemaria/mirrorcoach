@@ -1,17 +1,23 @@
 """Exercise the public HTTP handlers and independent workout lifetimes."""
 
+from concurrent.futures import ThreadPoolExecutor
 from http.client import HTTPResponse
+from io import BytesIO
 import json
+from struct import pack
+from threading import Event
 from time import monotonic
 from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 from urllib.parse import urlencode
+import wave
 
 from mirrorcoach.pi_squat_guided import FRAME_CHECKS
 from mirrorcoach.pi_squat_session import Observation
 from phone_workout import PiRejected
 from public_workout import COOKIE, VOICE_OFFLINE, PublicPage, PublicSite, WorkoutResources
+from replay_workout import TIMED_REPLAY_TYPE
 from test_preview_access import HttpBytes, UnusedVoiceWorker
 
 
@@ -21,6 +27,12 @@ REVISION = "01" * 20
 FORWARD_KEY = "relay_example-" * 3
 CLIENT_A = "a" * 64
 CLIENT_B = "b" * 64
+STANDING_JPEG = b"\xff\xd8image-fixture\xff\xd9"
+BOTTOM_JPEG = b"\xff\xd8bottom-fixture\xff\xd9"
+
+
+def frame_packet(*images):
+    return b"".join(pack(">I", len(image)) + image for image in images)
 
 
 class Worker(UnusedVoiceWorker):
@@ -46,6 +58,8 @@ class Pose:
 
     def __call__(self, encoded, **_):
         assert not self.closed
+        if encoded in {STANDING_JPEG, BOTTOM_JPEG}:
+            encoded = encoded[2:-2]
         assert encoded in {b"image-fixture", b"bottom-fixture"}
         self.frames += 1
         checks = {part: {"state": "green", "reason": "Fixture detected."} for part in FRAME_CHECKS}
@@ -341,6 +355,72 @@ class PublicWorkoutTests(unittest.TestCase):
         self.assertEqual(send("180.000"), 200)
         self.assertEqual(self.poses[0].frames, 1)
 
+    def test_timed_replay_returns_each_result_and_preserves_ordered_count_events(self):
+        self.start_site()
+        cookie, boot, _ = self.start()
+        replay = (("X-PT-Replay", boot["replay_session"]), ("X-PT-Reps", "2"))
+        opened = self.request("POST", "/replay/open", cookie=cookie,
+                              extra=replay + (("X-PT-Replay-Mode", "timed-count"),))
+        self.assertEqual(opened[0], 200)
+        capture = json.loads(opened[2])["capture"]
+        frames = (("X-PT-Replay", boot["replay_session"]), ("X-PT-Capture", capture),
+                  ("Content-Type", TIMED_REPLAY_TYPE))
+        trajectory = (STANDING_JPEG,) * 15 + ((BOTTOM_JPEG,) * 16 + (STANDING_JPEG,) * 15) * 2
+        results = []
+        for first in range(0, len(trajectory), 6):
+            headers = frames + (("X-PT-Sequence", str(first)), ("X-PT-Frame-Time", f"{(first + .5) / 10:.3f}"))
+            response = self.request("POST", "/replay/frame", cookie=cookie, extra=headers,
+                                    body=frame_packet(*trajectory[first:first + 6]))
+            self.assertEqual(response[0], 200)
+            results.extend(json.loads(response[2])["frames"])
+        events = [(row["sequence"], event["text"]) for row in results for event in row["events"]
+                  if event["kind"] == "count"]
+        self.assertEqual([row["sequence"] for row in results], list(range(len(trajectory))))
+        self.assertEqual([text for _, text in events], ["1", "2"])
+        self.assertGreaterEqual(events[0][0], 31)
+        self.assertGreaterEqual(events[1][0], 62)
+        self.assertEqual(results[-1]["total_reps"], 2)
+        self.assertEqual(results[-1]["workout"]["stage"], "complete")
+        self.assertEqual(self.poses[0].frames, len(trajectory))
+
+    def test_timed_replay_validates_entire_packet_and_requires_its_own_mode(self):
+        self.start_site()
+        cookie, boot, _ = self.start()
+        replay = (("X-PT-Replay", boot["replay_session"]), ("X-PT-Reps", "2"))
+
+        def open_mode(mode):
+            opened = self.request("POST", "/replay/open", cookie=cookie,
+                                  extra=replay + (("X-PT-Replay-Mode", mode),))
+            self.assertEqual(opened[0], 200)
+            return replay + (("X-PT-Capture", json.loads(opened[2])["capture"]),)
+
+        def send(lease, packet, *, seq="0", timestamp="0.050", content_type=TIMED_REPLAY_TYPE, extra=()):
+            return self.request("POST", "/replay/frame", cookie=cookie, body=packet,
+                                extra=lease + (("Content-Type", content_type), ("X-PT-Sequence", seq),
+                                               ("X-PT-Frame-Time", timestamp)) + extra)[0]
+
+        good = frame_packet(STANDING_JPEG, BOTTOM_JPEG)
+        legacy = open_mode("count")
+        self.assertEqual(send(legacy, good), 409)
+        self.assertEqual(self.poses[0].frames, 0)
+        self.assertEqual(self.request("POST", "/replay/close", cookie=cookie, extra=legacy)[0], 200)
+        timed = open_mode("timed-count")
+        for bad_body in (b"", good[:-1], good + b"x", frame_packet(*((STANDING_JPEG,) * 7)),
+                         frame_packet(STANDING_JPEG, b"invalid"), b"x" * 140001):
+            with self.subTest(length=len(bad_body), tail=bad_body[-4:]):
+                self.assertEqual(send(timed, bad_body), 409)
+        self.assertEqual(send(timed, good, seq="1"), 409)
+        self.assertEqual(send(timed, good, timestamp="179.950"), 409)
+        self.assertEqual(send(timed, good, extra=(("X-PT-Sequence", "0"),)), 409)
+        self.assertEqual(send(timed, STANDING_JPEG, content_type="image/jpeg"), 409)
+        self.assertEqual(self.poses[1].frames, 0)
+        self.assertEqual(send(timed, good), 200)
+        self.assertEqual(send(timed, good, seq="2", timestamp="0.350"), 409)
+        self.assertEqual(send(timed, good), 409)
+        self.assertEqual(self.poses[1].frames, 2)
+        self.assertEqual(send(timed, good, seq="2", timestamp="0.250"), 200)
+        self.assertEqual(self.poses[1].frames, 4)
+
     def test_replay_wall_deadline_releases_its_pose_even_while_paused(self):
         self.start_site()
         cookie, boot, _ = self.start()
@@ -362,6 +442,98 @@ class PublicWorkoutTests(unittest.TestCase):
                     lane.authorize_frame()
                 context.tick_replay(now + 720)
                 self.assertTrue(self.poses[0].closed)
+
+    @staticmethod
+    def synthetic_count_clip():
+        output = BytesIO()
+        with wave.open(output, "wb") as audio:
+            audio.setparams((1, 2, 16_000, 0, "NONE", "not compressed"))
+            audio.writeframes(b"\x01\x02\x00\x00" * 20)
+        return output.getvalue()
+
+    def test_count_audio_requires_timed_lease_and_exact_plan_scope(self):
+        self.start_site()
+        cookie, boot, _ = self.start()
+        replay = (("X-PT-Replay", boot["replay_session"]), ("X-PT-Reps", "2"))
+        audio = self.synthetic_count_clip()
+
+        def open_mode(mode):
+            response = self.request("POST", "/replay/open", cookie=cookie,
+                                    extra=replay + (("X-PT-Replay-Mode", mode),))
+            self.assertEqual(response[0], 200)
+            return replay + (("X-PT-Capture", json.loads(response[2])["capture"]),)
+
+        def preload(body, lease):
+            return self.request("POST", "/replay/voice-cue", cookie=cookie, extra=lease, body=body)
+
+        with patch.object(self.worker, "synthesize", return_value=(audio, .0025)) as synthesize:
+            legacy = open_mode("count")
+            self.assertEqual(preload(b"count:1", legacy)[0], 409)
+            self.assertEqual(self.request("POST", "/replay/close", cookie=cookie, extra=legacy)[0], 200)
+            lease = open_mode("timed-count")
+            self.assertEqual(preload(b"count:1", legacy)[0], 409)
+            self.assertEqual(preload(b"count:1", lease[1:])[0], 403)
+            self.assertEqual(preload(b"count:1", lease[:-1])[0], 409)
+            for body in (b"count:0", b"count:01", b"count:3", b"count:31", b"count:-1", b"count:1\n", b"1"):
+                self.assertEqual(preload(body, lease)[0], 409, body)
+            self.assertEqual(self.request("POST", "/replay/voice-ended", cookie=cookie, extra=lease,
+                                          body=b"count:1")[0], 409)
+            synthesize.assert_not_called()
+            status, headers, samples = preload(b"count:1", lease)
+            self.assertEqual((status, headers["Content-Type"], samples), (200, "audio/wav", audio))
+            self.assertEqual(headers["Cache-Control"], "no-store")
+            synthesize.assert_called_once_with("1")
+            self.assertEqual(self.worker.health_checks, 1)  # The legacy numeric cue checked health.
+            token = cookie.split("=", 1)[1]
+            with self.site.registry.borrow(token, CLIENT_A) as context:
+                lane = context.replay
+                self.assertIsNone(lane.voice.epoch)
+                self.assertIsNone(lane.voice.played)
+                self.assertFalse(lane.voice.comments)
+                self.assertEqual(lane.summary()["total_reps"], 0)
+                self.assertEqual(self.poses[-1].frames, 0)
+            self.assertEqual(self.request("POST", "/replay/close", cookie=cookie, extra=lease)[0], 200)
+            self.worker.online = False
+            synthesize.side_effect = OSError("Voice offline")
+            lease = open_mode("timed-count")
+            self.assertEqual(preload(b"count:1", lease)[2], audio)
+            self.assertEqual(preload(b"count:2", lease)[0], 503)
+            self.assertEqual([row.args for row in synthesize.call_args_list], [("1",), ("2",)])
+            self.assertEqual(self.worker.health_checks, 1)
+
+    def test_count_audio_preloads_without_locking_replay_or_repeating_synthesis(self):
+        self.start_site()
+        cookie, boot, _ = self.start()
+        replay = (("X-PT-Replay", boot["replay_session"]), ("X-PT-Reps", "2"), ("X-PT-Replay-Mode", "timed-count"))
+        opened = self.request("POST", "/replay/open", cookie=cookie, extra=replay)
+        self.assertEqual(opened[0], 200)
+        lease = replay + (("X-PT-Capture", json.loads(opened[2])["capture"]),)
+        start, release = Event(), Event()
+
+        def synthesize_count(text):
+            if text == "2":
+                start.set()
+                if not release.wait(3):
+                    raise TimeoutError("Count audio fixture was never released")
+            return self.synthetic_count_clip(), .0025
+
+        def preload(number):
+            return self.request("POST", "/replay/voice-cue", cookie=cookie, extra=lease, body=b"count:" + number)
+
+        with patch.object(self.worker, "synthesize", side_effect=synthesize_count) as synthesize, ThreadPoolExecutor() as pool:
+            self.assertEqual(preload(b"1")[0], 200)
+            pending = pool.submit(preload, b"2")
+            try:
+                self.assertTrue(start.wait(1))
+                self.assertEqual(preload(b"1")[0], 200)
+                self.assertEqual(preload(b"2")[0], 503)
+                closed = self.request("POST", "/replay/close", cookie=cookie, extra=lease)
+                self.assertEqual(closed[0], 200)
+                self.assertEqual(json.loads(closed[2])["total_reps"], 0)
+            finally:
+                release.set()
+            self.assertEqual(pending.result(timeout=1)[0], 409)
+            self.assertEqual([row.args for row in synthesize.call_args_list], [("1",), ("2",)])
 
     def test_busy_voice_worker_is_not_reported_offline(self):
         self.start_site()

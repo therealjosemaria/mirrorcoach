@@ -17,7 +17,7 @@ from mac_worker import MacClient
 from mirrorcoach.pi_squat_pose import PiSquatPose
 from mirrorcoach.pi_squat_service import SquatDevelopment
 from phone_workout import LocalWorkout, PhoneServer, PiRejected, exact_https_origin, git_sha
-from replay_workout import ASSET_PATHS, LEASE_SECONDS, ReplayLane, ReplayPage
+from replay_workout import ASSET_PATHS, LEASE_SECONDS, ReplayCountAudio, ReplayLane, ReplayPage
 
 
 COOKIE = "__Host-pt-workout"
@@ -53,6 +53,7 @@ class WorkoutResources:
         self._pose_slots = BoundedSemaphore(max_models)
         self._voice_slot = Lock()
         self._voice_probe_lock = Lock()
+        self.count_audio = ReplayCountAudio()
         self._worker = worker
         self._pose_factory = pose_factory
         self._clock = clock
@@ -139,6 +140,7 @@ class WorkoutContext:
         self.git_revision = revision
         self.model_path = model
         self.resources = resources
+        self.count_audio = resources.count_audio
         self.pi = LocalWorkout(SquatDevelopment(reps=6, sets=4, split_voice=True, phone_tracking=True,
                                                  auto_start_voice_plan=True))
         self.voice = self.pi.voice = VoiceLane(self.pi, resources.transcribe, resources.interpret,
@@ -386,7 +388,7 @@ class PublicPage(ReplayPage):
         return super().handle_voice()
 
     def replay_voice(self, lane, action):
-        if action in {"voice-enable", "voice-state", "voice-cue"}:
+        if action in {"voice-enable", "voice-state"}:
             with lane.pi.lock:
                 lane.authorize_frame()
                 if self.headers.get_all("X-PT-Capture") != [lane.lease]:
@@ -395,6 +397,11 @@ class PublicPage(ReplayPage):
             if not self.server.resources.voice_available():
                 return self.voice_offline(voice)
         return super().replay_voice(lane, action)
+
+    def replay_queued_audio(self, lane, voice, cue):
+        if not self.server.resources.voice_available():
+            return self.voice_offline(voice)
+        return super().replay_queued_audio(lane, voice, cue)
 
     def voice_offline(self, voice):
         if voice.epoch:

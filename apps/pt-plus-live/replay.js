@@ -25,6 +25,10 @@
   const replayKey = document.querySelector('meta[name="replay-session"]').content;
   const sizeLimit = 64 * 1024 * 1024;
   const frameStep = 0.1;
+  const batchLimit = 140000;
+  const frameBatchType = "application/vnd.ptplus.replay-frames";
+  const startingBuffer = 2.4;
+  const maximumLookahead = 4;
   const canvas = document.createElement("canvas");
   const pixels = canvas.getContext("2d", {alpha: false});
   const sampleURL = "https://www.dvidshub.net/video/551837/stationary-squat";
@@ -169,6 +173,9 @@
   full.addEventListener("change", () => {
     byId("sets-label").hidden = sets.hidden = !full.checked;
     byId("reps-label").textContent = full.checked ? "Reps per set" : "Stop counting after this many reps";
+    byId("replay-start-help").textContent = full.checked
+      ? "Start replay confirms your plan. Playback may slow down during the workout rehearsal."
+      : "PT Plus prepares a few seconds, then plays the video at normal speed.";
     target.value = full.checked ? "6" : "30";
   });
 
@@ -199,31 +206,34 @@
   }
 
   const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
-  function seekFrame(seconds, signal) {
+  function seekFrame(media, seconds, signal) {
     return new Promise((resolve, reject) => {
+      let requested = false;
       const settle = error => {
         clearTimeout(timeout);
-        video.removeEventListener("seeked", ready);
-        video.removeEventListener("loadeddata", ready);
+        for (const event of ["loadedmetadata", "loadeddata", "seeked"]) media.removeEventListener(event, ready);
         signal.removeEventListener("abort", abort);
         if (error) reject(error);
         else resolve();
       };
       const ready = () => {
-        if (!video.seeking && video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) settle();
+        if (media.readyState < HTMLMediaElement.HAVE_METADATA) return;
+        try {
+          if (!requested) {
+            requested = true;
+            if (media.currentTime !== seconds) media.currentTime = seconds;
+          }
+          if (!media.seeking && media.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) settle();
+        } catch (error) {
+          settle(error);
+        }
       };
       const abort = () => settle(new DOMException("Replay stopped", "AbortError"));
       const timeout = setTimeout(() => settle(Error("The browser could not decode a replay frame.")), 3000);
       if (signal.aborted) return abort();
       signal.addEventListener("abort", abort, {once: true});
-      video.addEventListener("seeked", ready);
-      video.addEventListener("loadeddata", ready);
-      try {
-        if (video.currentTime !== seconds) video.currentTime = seconds;
-        ready();
-      } catch (error) {
-        settle(error);
-      }
+      for (const event of ["loadedmetadata", "loadeddata", "seeked"]) media.addEventListener(event, ready);
+      ready();
     });
   }
 
@@ -290,7 +300,7 @@
         continue;
       }
       const started = performance.now();
-      await seekFrame(instant, ctx.playback.signal);
+      await seekFrame(video, instant, ctx.playback.signal);
       if (run !== ctx) return;
       if (ctx.paused) continue;
       pixels.drawImage(video, 0, 0, canvas.width, canvas.height);
@@ -321,6 +331,159 @@
       const delay = frameStep * 1000 - (performance.now() - started);
       if (delay > 0) await wait(delay);
     }
+  }
+
+  async function encodeBatch(ctx, first) {
+    const parts = [];
+    let size = 0;
+    let next = first;
+    while (next - first < 6 && (next + .5) * frameStep < video.duration) {
+      ctx.playback.signal.throwIfAborted();
+      if (!ctx.spareFrame) {
+        await seekFrame(ctx.decoder, (next + .5) * frameStep, ctx.playback.signal);
+        pixels.drawImage(ctx.decoder, 0, 0, canvas.width, canvas.height);
+        ctx.spareFrame = await new Promise(resolve => canvas.toBlob(resolve, "image/jpeg", .70));
+      }
+      const jpeg = ctx.spareFrame;
+      if (!jpeg || jpeg.size + 4 > batchLimit) throw Error("One video frame was too large to process.");
+      if (size + jpeg.size + 4 > batchLimit) break;
+      const header = new DataView(new ArrayBuffer(4));
+      header.setUint32(0, jpeg.size);
+      parts.push(header.buffer, jpeg);
+      size += jpeg.size + 4;
+      ctx.spareFrame = undefined;
+      next++;
+    }
+    return {first, next, body: new Blob(parts, {type: frameBatchType})};
+  }
+
+  async function processAhead(ctx) {
+    let batch = await encodeBatch(ctx, 0);
+    while (run === ctx && batch.next > batch.first) {
+      if (ctx.covered - video.currentTime >= maximumLookahead) {
+        await wait(40);
+        continue;
+      }
+      const signal = AbortSignal.any([ctx.playback.signal, AbortSignal.timeout(4200)]);
+      const [data, following] = await Promise.all([
+        request("frame", ctx, {body: batch.body, signal, headers: {
+          "Content-Type": frameBatchType, "X-PT-Sequence": String(batch.first),
+          "X-PT-Frame-Time": ((batch.first + .5) * frameStep).toFixed(3),
+        }}).then(reply => reply.json()),
+        encodeBatch(ctx, batch.next),
+      ]);
+      if (run !== ctx) return;
+      if (data.frames?.length !== batch.next - batch.first || !data.frames.every((row, i) =>
+          row.sequence === i + batch.first && Number.isInteger(row.total_reps))) {
+        throw Error("Unexpected replay batch response.");
+      }
+      ctx.buffer.push(...data.frames);
+      ctx.covered = batch.next * frameStep;
+      batch = following;
+    }
+    ctx.scanned = true;
+  }
+
+  async function playTimedReplay(ctx) {
+    const scale = Math.min(1, 480 / Math.max(video.videoWidth, video.videoHeight));
+    canvas.width = Math.round(video.videoWidth * scale);
+    canvas.height = Math.round(video.videoHeight * scale);
+    ctx.decoder = document.createElement("video");
+    Object.assign(ctx.decoder, {hidden: true, muted: true, playsInline: true, preload: "auto", src: objectURL});
+    document.body.append(ctx.decoder);
+    ctx.buffer = [];
+    ctx.covered = 0;
+    runStatus.textContent = "Preparing the first few seconds…";
+    const processing = processAhead(ctx).catch(error => { ctx.scanError = error; });
+    video.playbackRate = 1;
+    while (run === ctx) {
+      if (ctx.scanError) throw ctx.scanError;
+      const instant = video.currentTime;
+      while (ctx.buffer.length && (video.ended || (ctx.buffer[0].sequence + .5) * frameStep <= instant)) {
+        const row = ctx.buffer.shift();
+        render(row, instant);
+        for (const event of row.events ?? []) {
+          if (event.kind === "count") queueCount(ctx, event);
+        }
+      }
+      if (video.ended) break;
+      const runway = ctx.covered - instant;
+      if (!video.paused && !ctx.scanned && runway <= .12) {
+        video.pause();
+        runStatus.textContent = "Waiting for the next pose checks…";
+      } else if (video.paused && (ctx.scanned || runway >= startingBuffer)) {
+        await video.play();
+      }
+      await wait(16);
+    }
+    if (run === ctx) await processing;
+  }
+
+  function preloadCount(ctx, number) {
+    if (number > ctx.countTarget) return Promise.resolve();
+    const previous = ctx.countBank.get(number);
+    if (previous) return previous;
+    const loaded = ctx.preloadTail.then(async () => {
+      if (run !== ctx) return;
+      const signal = AbortSignal.any([ctx.playback.signal, AbortSignal.timeout(4200)]);
+      const response = await request("voice-cue", ctx, {body: "count:" + number, signal});
+      const raw = await response.arrayBuffer();
+      const buffer = await ctx.audio.decodeAudioData(raw);
+      if (run === ctx) {
+        retryAudio.hidden = true;
+        voiceStatus.textContent = "Spoken counts are ready.";
+      }
+      return buffer;
+    }).catch(() => {
+      ctx.countBank.delete(number);
+      if (run === ctx) {
+        retryAudio.hidden = false;
+        voiceStatus.textContent = "Spoken counts are unavailable. The on-screen count can continue.";
+      }
+    });
+    ctx.countBank.set(number, loaded);
+    ctx.preloadTail = loaded;
+    return loaded;
+  }
+
+  function startCountAudio(ctx, ready) {
+    Promise.race([ready, wait(2000).then(() => false)]).then(canPlay => {
+      if (run !== ctx) return;
+      if (!canPlay) {
+        retryAudio.hidden = false;
+        voiceStatus.textContent = "Tap to enable spoken counts.";
+        return;
+      }
+      ctx.countAudio = true;
+      preloadCount(ctx, repCount + 1);
+      preloadCount(ctx, repCount + 2);
+    }).catch(() => {});
+  }
+
+  function queueCount(ctx, event) {
+    const number = Number(event.text);
+    if (!ctx.countAudio || !Number.isInteger(number) || number < 1 || number > ctx.countTarget) return;
+    const sound = preloadCount(ctx, number);
+    preloadCount(ctx, number + 2);
+    ctx.countPlayback = ctx.countPlayback.then(async () => {
+      if (run !== ctx) return;
+      const buffer = await Promise.race([sound, wait(650).then(() => undefined)]);
+      if (!buffer || run !== ctx) return;
+      const source = ctx.audio.createBufferSource();
+      ctx.sound = source;
+      source.buffer = buffer;
+      source.connect(ctx.audio.destination);
+      try {
+        await new Promise(resolve => {
+          source.onended = resolve;
+          source.start();
+          window.ptCaptions?.show(event.id, event.text);
+        });
+      } finally {
+        if (ctx.sound === source) ctx.sound = undefined;
+        window.ptCaptions?.clear(event.id);
+      }
+    }).catch(() => {});
   }
 
   function prepareCoachAudio(ctx) {
@@ -423,6 +586,11 @@
     run = undefined;
     ctx.pending?.abort();
     ctx.playback.abort();
+    if (ctx.decoder) {
+      ctx.decoder.removeAttribute("src");
+      ctx.decoder.load();
+      ctx.decoder.remove();
+    }
     const count = repCount;
     const frames = byId("frames").textContent;
     if (ctx.sound) {
@@ -454,7 +622,8 @@
       sets.focus();
       return;
     }
-    const ctx = {full: full.checked, playback: new AbortController()};
+    const ctx = {full: full.checked, playback: new AbortController(), countTarget: reps,
+      countBank: new Map(), preloadTail: Promise.resolve(), countPlayback: Promise.resolve()};
     for (const id of ["set-measure", "set-reps-measure", "timer-measure"]) byId(id).hidden = !ctx.full;
     run = ctx;
     sequence = repCount = 0;
@@ -469,15 +638,21 @@
     const audioReady = speech.checked || ctx.full ? prepareCoachAudio(ctx) : null;
     try {
       const opened = await (await request("open", ctx, {headers: {"X-PT-Reps": String(reps), "X-PT-Sets": String(setsCount),
-        "X-PT-Replay-Mode": ctx.full ? "workout" : "count"}})).json();
+        "X-PT-Replay-Mode": ctx.full ? "workout" : "timed-count"}})).json();
       ctx.lease = opened.capture;
       if (run !== ctx) {
         await request("close", ctx).catch(() => {});
         return;
       }
-      if (audioReady) startCoachAudio(ctx, audioReady);
-      await analyze(ctx);
-      if (run === ctx && ctx.voiceStarted) await wait(ctx.full ? 4600 : 800);
+      if (ctx.full) {
+        if (audioReady) startCoachAudio(ctx, audioReady);
+        await analyze(ctx);
+        if (run === ctx && ctx.voiceStarted) await wait(4600);
+      } else {
+        if (audioReady) startCountAudio(ctx, audioReady);
+        await playTimedReplay(ctx);
+        if (run === ctx) await Promise.race([ctx.countPlayback, wait(1500)]);
+      }
       await finish(ctx, ctx.everActive ? "Replay finished." : "Replay ended before the squat view was ready for counting.");
     } catch (error) {
       await finish(ctx, error.name === "AbortError" ? "The Pi stopped confirming frames." : error.message);
@@ -487,6 +662,10 @@
   retryAudio.addEventListener("click", () => {
     const ctx = run;
     if (!ctx) return;
+    if (!ctx.full) {
+      startCountAudio(ctx, prepareCoachAudio(ctx));
+      return;
+    }
     ctx.lastCue = undefined;
     startCoachAudio(ctx, prepareCoachAudio(ctx));
   });

@@ -1,12 +1,16 @@
 """Private test-only replay mounted alongside the existing PT Plus camera."""
+from http.client import HTTPException
+from io import BytesIO
 from pathlib import Path
 import re
+from threading import Lock
 from time import monotonic
 from uuid import uuid4
+import wave
 
 from browser_voice import VoiceLane
 from mirrorcoach.pi_squat_pose import ANGLE_SETUP, PiSquatPose
-from mirrorcoach.pi_squat_service import SquatDevelopment
+from mirrorcoach.pi_squat_service import MAX_JPEG, SquatDevelopment
 from split_workout_voice import MAX_PCM_BYTES
 from phone_workout import CONTENT_TYPE, LocalWorkout, PhonePage, PhoneServer, PiRejected
 
@@ -14,7 +18,12 @@ HERE = Path(__file__).resolve().parent
 LEASE_SECONDS = 8
 MAX_MEDIA_SECONDS = 180
 MAX_WALL_SECONDS = 12 * 60
+TIMED_REPLAY_TYPE = "application/vnd.ptplus.replay-frames"
+TIMED_REPLAY_STEP_MS = 100
+TIMED_REPLAY_MAX_FRAMES = 6
 REPLAY_OPENING = "Replay started. I'll count the squats once I can track the movement."
+COUNT_AUDIO_REQUEST = re.compile(rb"count:([1-9]|[12][0-9]|30)")
+MAX_COUNT_WAV_BYTES = 80_000
 DVIDS = "https://www.dvidshub.net/video/551837/stationary-squat"
 EMILY = "https://www.youtube.com/watch?v=AjS8ibRzTiU"
 CATALOGUE = {
@@ -45,6 +54,37 @@ REPLAY_PREVIEW_POST_HEADERS = {
 }
 
 
+class ReplayCountAudio:
+    def __init__(self):
+        self._clips = {}
+        self._lock = Lock()
+        self._preparing = False
+
+    def get(self, number, synthesize):
+        if type(number) is not int or not 1 <= number <= 30:
+            raise ValueError("Invalid spoken count")
+        with self._lock:
+            if number in self._clips:
+                return self._clips[number]
+            if self._preparing:
+                raise OSError("Count audio is already being prepared")
+            self._preparing = True
+        try:
+            audio, _ = synthesize(str(number))
+            if not isinstance(audio, bytes) or not 44 < len(audio) <= MAX_COUNT_WAV_BYTES:
+                raise ValueError("Invalid count audio size")
+            with wave.open(BytesIO(audio)) as clip:
+                frames = clip.getnframes()
+                if clip.getparams()[:3] != (1, 2, 16_000) or not frames or len(clip.readframes(frames)) != frames * 2:
+                    raise ValueError("Invalid count audio samples")
+            with self._lock:
+                self._clips[number] = audio
+            return audio
+        finally:
+            with self._lock:
+                self._preparing = False
+
+
 class ReplayLane:
     token = PhoneServer.token
 
@@ -58,13 +98,15 @@ class ReplayLane:
         self.nonce = uuid4().bytes
         self.pi = LocalWorkout(SquatDevelopment(reps=30, sets=1, split_voice=True))
         self.model = None
-        self.start_requested = self.dialogue = False
+        self.start_requested = self.dialogue = self.timed_count = False
         self.lease = self.last_frame = self.deadline = None
 
     def clock(self):
         return (self.paused_at if self.paused_at is not None else monotonic()) - self.pause_elapsed
 
-    def open(self, reps, full=False, *, sets=4):
+    def open(self, reps, full=False, *, sets=4, timed_count=False):
+        if full and timed_count:
+            raise PiRejected()
         if self.lease and monotonic() - self.last_frame < LEASE_SECONDS:
             raise PiRejected()
         self.release()
@@ -72,6 +114,7 @@ class ReplayLane:
             factory = self.pose_factory or PiSquatPose
             self.model = factory(self.source_model, direct_view=True, frontal_profile=True, replay_near_edge=True)
         self.full, self.paused_at, self.pause_elapsed = full, None, 0.0
+        self.timed_count = timed_count
         self.dialogue = full and self.fixture_voice
         self.start_requested = not self.dialogue
         sets = sets if full else 1
@@ -176,7 +219,7 @@ class ReplayLane:
             status = self.pi.status()
             count = sum(status["completed_sets"]) + status["current_reps"]
         self.lease = self.last_frame = self.deadline = self.paused_at = None
-        self.start_requested = self.dialogue = False
+        self.start_requested = self.dialogue = self.timed_count = False
         self.pi.app = SquatDevelopment(reps=30, sets=1, split_voice=True)
         self.pi.voice = self.voice = None
         if self.model:
@@ -287,6 +330,8 @@ class ReplayPage(PhonePage):
                     return self.replay_control(lane, action)
                 if lane.paused_at is not None:
                     raise PiRejected()
+                if lane.timed_count:
+                    return self.json_response(200, {"frames": self.timed_frames(lane)})
                 replay_path = self.path
                 self.server, self.path = lane, "/camera/frame"
                 try:
@@ -297,19 +342,65 @@ class ReplayPage(PhonePage):
         except (OSError, PiRejected, ValueError):
             return self.json_response(409, {"message": "The test capture ended or the Pi rejected the frame. Start a new replay."})
 
+    def timed_frames(self, lane):
+        lengths = self.headers.get_all("Content-Length", [])
+        sequences = self.headers.get_all("X-PT-Sequence", [])
+        clocks = self.headers.get_all("X-PT-Frame-Time", [])
+        if (self.headers.get_all("Content-Type") != [TIMED_REPLAY_TYPE] or self.headers.get("Transfer-Encoding")
+                or self.headers.get("Content-Encoding") or len(lengths) != 1
+                or re.fullmatch(r"[0-9]{1,6}", lengths[0]) is None or len(sequences) != 1
+                or re.fullmatch(r"[0-9]{1,8}", sequences[0]) is None or len(clocks) != 1
+                or re.fullmatch(r"[0-9]{1,8}\.[0-9]{3}", clocks[0]) is None):
+            raise PiRejected()
+        length, sequence = int(lengths[0]), int(sequences[0])
+        timestamp_ms = int(clocks[0].replace(".", ""))
+        counter = lane.pi.app.session
+        if (not 0 < length <= MAX_JPEG or sequence != counter.sequence + 1
+                or timestamp_ms > MAX_MEDIA_SECONDS * 1000
+                or counter.frame_time is not None
+                and timestamp_ms != round(counter.frame_time * 1000) + TIMED_REPLAY_STEP_MS):
+            raise PiRejected()
+        packet = self.rfile.read(length)
+        if len(packet) != length:
+            raise PiRejected()
+        images = []
+        offset = 0
+        # Check the complete packet before it can advance the pose or counter.
+        while offset < length:
+            if offset + 4 > length or len(images) == TIMED_REPLAY_MAX_FRAMES:
+                raise PiRejected()
+            size = int.from_bytes(packet[offset:offset + 4], "big")
+            offset += 4
+            end = offset + size
+            image = packet[offset:end]
+            if (size < 4 or end > length or not image.startswith(b"\xff\xd8")
+                    or not image.endswith(b"\xff\xd9")):
+                raise PiRejected()
+            images.append(image)
+            offset = end
+        if timestamp_ms + (len(images) - 1) * TIMED_REPLAY_STEP_MS > MAX_MEDIA_SECONDS * 1000:
+            raise PiRejected()
+        lane.authorize_frame()
+        return [
+            lane.progress(self.process_jpeg_frame(lane, sequence + index,
+                          (timestamp_ms + index * TIMED_REPLAY_STEP_MS) / 1000, image))
+            for index, image in enumerate(images)
+        ]
+
     def open_replay(self, parent, lane):
         reps = self.headers.get_all("X-PT-Reps")
         mode = self.headers.get_all("X-PT-Replay-Mode", ["count"])
         sets = self.headers.get_all("X-PT-Sets", ["4" if mode == ["workout"] else "1"])
         if (self.headers.get_all("Content-Length") != ["0"] or self.headers.get("Transfer-Encoding")
-                or mode not in (["count"], ["workout"]) or len(sets) != 1 or re.fullmatch(r"[1-8]", sets[0]) is None
+                or mode not in (["count"], ["workout"], ["timed-count"]) or len(sets) != 1 or re.fullmatch(r"[1-8]", sets[0]) is None
                 or len(reps) != 1 or re.fullmatch(r"(?:[1-9]|[12][0-9]|30)", reps[0]) is None):
             return self.json_response(400, {"message": "Choose 1–8 sets and 1–30 reps per set."})
         try:
             with parent.pi.lock, lane.pi.lock:
                 if parent.lease:
                     raise PiRejected()
-                result = lane.open(int(reps[0]), full=mode == ["workout"], sets=int(sets[0]))
+                result = lane.open(int(reps[0]), full=mode == ["workout"], sets=int(sets[0]),
+                                   timed_count=mode == ["timed-count"])
             return self.json_response(200, result)
         except (OSError, PiRejected, ValueError):
             return self.json_response(409, {"message": "A source is already running or the Pi is unavailable."})
@@ -382,24 +473,50 @@ class ReplayPage(PhonePage):
         if not 1 <= length <= 12:
             raise PiRejected()
         raw = self.rfile.read(length)
-        if len(raw) != length or not raw.isdigit():
+        if len(raw) != length:
+            raise PiRejected()
+        preload = COUNT_AUDIO_REQUEST.fullmatch(raw) if action == "voice-cue" else None
+        if preload:
+            return self.replay_count_audio(lane, voice, int(preload[1]))
+        if not raw.isdigit():
             raise PiRejected()
         cue = int(raw)
         if action == "voice-cue":
-            audio = voice.fetch_cue(cue)
-            with lane.pi.lock:
-                if voice is not lane.voice:
-                    raise PiRejected()
-            return self.respond(200, audio, "audio/wav")
+            return self.replay_queued_audio(lane, voice, cue)
         if action == "voice-ended":
             return self.json_response(200, voice.ended(cue))
         return self.json_response(200, voice.cancel(cue))
+
+    def replay_count_audio(self, lane, voice, number):
+        with lane.pi.lock:
+            lane.authorize_frame()
+            plan = lane.pi.status()["workout"]["accepted_plan"]
+            if voice is not lane.voice or not lane.timed_count or not plan or number > plan[1]:
+                raise PiRejected()
+        # Preparing a reusable sound must never hold the frame processing lock.
+        try:
+            audio = self.server.count_audio.get(number, voice.synth)
+        except (OSError, HTTPException, EOFError, wave.Error, ValueError, KeyError, TypeError):
+            return self.json_response(503, {"message": "Count audio is unavailable. On-screen counting can continue."})
+        with lane.pi.lock:
+            lane.authorize_frame()
+            if voice is not lane.voice:
+                raise PiRejected()
+        return self.respond(200, audio, "audio/wav")
+
+    def replay_queued_audio(self, lane, voice, cue):
+        audio = voice.fetch_cue(cue)
+        with lane.pi.lock:
+            if voice is not lane.voice:
+                raise PiRejected()
+        return self.respond(200, audio, "audio/wav")
 
 
 class ReplaySite(PhoneServer):
     def __init__(self, app, model, host, owner, lifetime, worker, assets, *, fixture_voice=False,
                  browser_preview_origin=None, revision=None):
         self.replay = ReplayLane(model, host, owner, worker, fixture_voice=fixture_voice)
+        self.count_audio = ReplayCountAudio()
         super().__init__(app, host, owner, lifetime, worker, browser_preview_origin=browser_preview_origin,
                          revision=revision)
         self.RequestHandlerClass = ReplayPage

@@ -404,10 +404,14 @@ class PhonePage(ControlPage):
         image = self.rfile.read(length)
         if len(image) != length:
             raise ValueError()
-        status = self.server.pi.request("/v1/frame", {"generation": lease[0], "sequence": int(sequence),
-                                                      "seconds": seconds, "jpeg": b64encode(image).decode()})
-        self.server.last_frame = monotonic()
-        return {"sequence": status["sequence"], "workout": self.server.view(status), "events": status["events"]}
+        return self.process_jpeg_frame(self.server, int(sequence), seconds, image)
+
+    @staticmethod
+    def process_jpeg_frame(server, sequence, seconds, image):
+        status = server.pi.request("/v1/frame", {"generation": server.lease, "sequence": sequence,
+                                                "seconds": seconds, "jpeg": b64encode(image).decode()})
+        server.last_frame = monotonic()
+        return {"sequence": status["sequence"], "workout": server.view(status), "events": status["events"]}
 
 
 def main():
