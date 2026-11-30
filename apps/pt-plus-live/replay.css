@@ -35,6 +35,26 @@
 
 #replay-view { margin: 12px 0 0; }
 
+.replay-count:not([hidden]) {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--field);
+}
+
+.replay-count dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  font-size: 1.35rem;
+  font-weight: 730;
+}
+
+#count-state:empty { display: none; }
+
 .replay-measures {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

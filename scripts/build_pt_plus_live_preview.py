@@ -125,10 +125,13 @@ def build(destination, origin, revision, *, public=False):
         replay = replay.replace(REPLAY_DESCRIPTION, "Replay a workout from a video. PT Plus sends resized frames for squat counting.")
         replay = replay.replace(
             "YouTube links work only for clips in the PT Plus catalogue. For other clips, choose a video file you have permission to use.",
-            "Load the Marine sample or paste a supported link to test a video without choosing a file.",
+            "Paste a supported link to test a video.",
         )
         replay = replay.replace("You can replay the approved Marine and Get Strong with Emily videos by link. For other videos you have permission to use, choose a file below.",
                                 "Use a Wikimedia Commons video file page or a direct DVIDS or Commons video link. YouTube watch links require a clip in the PT Plus catalogue.")
+        replay = re.sub(r'  <label for="file">[^\n]*\n  <input id="file"[^\n]*\n  <p id="file-help"[^\n]*\n',
+                        "", replay, count=1)
+        replay = replay.replace("Choose a video to begin.", "Paste a video link to begin.")
     connect_source = "'self'" if public else origin
     csp = (
         "default-src 'none'; script-src 'self'; style-src 'self'; "

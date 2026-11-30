@@ -35,7 +35,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertIn('name="replay-session" content=""', replay)
             for control in ("camera-on", "mic-enable", "coach-caption", "begin", "finish-form"):
                 self.assertIn(f'id="{control}"', live)
-            for control in ("source-link", "file", "start", "stop", "pause"):
+            for control in ("source-link", "file", "full-workout", "start", "stop", "pause"):
                 self.assertIn(f'id="{control}"', replay)
             self.assertIn('href="/replay"', live)
             self.assertIn('href="/"', replay)
@@ -105,8 +105,10 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertIn("PT Plus streams camera frames and short voice replies", live)
             replay = (output / "replay.html").read_text(encoding="utf-8")
             self.assertIn('id="source-link"', replay)
-            self.assertIn('id="load-sample"', replay)
-            self.assertIn('id="file" type="file"', replay)
+            self.assertNotIn('id="load-sample"', replay)
+            self.assertNotIn('id="file" type="file"', replay)
+            self.assertIn('id="full-workout"', replay)
+            self.assertRegex(replay, r'id="replay-view"[^\n]*\n  <dl[^\n]*id="replay-count"')
             for html in (live, replay):
                 self.assertLess(html.index("/public-transport.js"), html.index("/preview-transport.js"))
                 self.assertEqual(html.index('<main'), html.index('<main data-preview-app hidden'))

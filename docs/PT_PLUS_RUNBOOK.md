@@ -122,21 +122,23 @@ worker returns.
 
 Sessions use a short-lived, in-memory workout with a secure, host-only cookie.
 The Pi limits admission and active pose and voice workloads. The app accepts
-live video frames, short replies, and local-file replay. The public build
+live video frames, short replies, and linked-video replay. The public build
 ships without the private video catalogue assets. Do not turn on body or
 transcript collection in infrastructure logging.
 
-In public replay, use **Load Marine Stationary Squat** or paste a Wikimedia
-Commons video file page or a supported direct DVIDS or Commons video link.
-The browser reads the file from its source and sends resized frames through the usual
-same-origin relay. YouTube watch links require an approved catalogue entry.
+In public replay, paste a Wikimedia Commons video file page or a supported
+direct DVIDS or Commons video link. The browser reads the file from its
+source and sends resized frames through the same-origin relay. YouTube watch
+links require an approved catalogue entry.
 
-Standard replay samples ten frames per second in small, ordered batches and
-starts normal-speed playback after preparing a short buffer. It displays and
-speaks counts when playback reaches their confirmed video timestamps. If
-spoken counts are enabled, it prepares the next numbers ahead of time.
-When processing cannot keep up, replay pauses to refill its buffer. Interactive
-workout rehearsal processes each sample in turn to keep manual controls aligned.
+Standard replay samples ten frames per second in small, ordered batches. For
+clips up to eight seconds, it checks all samples before starting uninterrupted
+1× playback. Longer clips start after preparing a short buffer and pause to
+refill it when processing falls behind. Counts appear below the video at their
+confirmed video timestamps. Spoken counts use the same timing and prepare the
+next numbers ahead of time. Counting needs a clear view from head to shoes.
+Interactive workout rehearsal processes each sample in turn to keep manual
+controls aligned.
 
 For release, verify the exact signed-out HTTPS origin and matching Pi
 revision. Check anonymous access from two clean browser profiles, camera and

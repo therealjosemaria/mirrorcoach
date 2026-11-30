@@ -73,7 +73,7 @@
       const session = await response.json();
       const key = document.querySelector('meta[name="replay-session"]');
       if (session.revision !== window.ptPlusPreviewConfig.revision) {
-        announce("PT Plus was updated. Reload this page to reconnect, then choose the video again.");
+        announce("PT Plus was updated. Reload this page to reconnect, then paste the video link again.");
         return;
       }
       if (typeof session.replay_session !== "string" || !/^[a-f0-9]{32}$/.test(session.replay_session) ||
@@ -89,8 +89,8 @@
         announce("Ready. Select Start replay to begin again.");
         document.getElementById("start").focus();
       } else {
-        announce("Ready. Choose a video to start replay.");
-        document.getElementById("file").focus();
+        announce("Ready. Paste a video link to start replay.");
+        document.getElementById("source-link").focus();
       }
     } catch {
       announce(unavailable + " Your selection is still in this tab.");

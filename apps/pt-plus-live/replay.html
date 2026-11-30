@@ -28,13 +28,17 @@
     </div>
   </div>
   <p id="link-help" class="muted">You can replay the approved Marine and Get Strong with Emily videos by link. For other videos you have permission to use, choose a file below.</p>
-  <button id="load-sample" type="button" hidden>Load Marine Stationary Squat</button>
   <label for="file">Choose a video file</label>
   <input id="file" type="file" accept="video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov" aria-describedby="video-source-help file-help">
   <p id="file-help" class="muted">MP4, WebM or MOV supported by your browser. Up to 64 MB and 3 minutes.</p>
   <p id="source-status" role="status">Choose a video to begin.</p>
   <p id="credit" class="muted" hidden></p>
   <video id="replay-view" preload="auto" muted playsinline hidden></video>
+  <dl class="replay-count" id="replay-count" hidden>
+    <dt>Reps counted</dt><dd id="count">0</dd>
+  </dl>
+  <p id="run-status" role="status">Test session is idle.</p>
+  <p id="count-state" role="status" class="muted"></p>
 </section>
 <section class="replay-panel" aria-label="Replay controls">
   <label><input type="checkbox" id="full-workout"> Rehearse a complete workout</label>
@@ -43,7 +47,7 @@
   <label for="rep-target" id="reps-label">Stop counting after this many reps</label>
   <input id="rep-target" type="number" min="1" max="30" value="30">
   <label><input id="speech" type="checkbox"> Speak rep counts</label>
-  <p id="replay-start-help" class="muted">PT Plus prepares a few seconds, then plays the video at normal speed.</p>
+  <p id="replay-start-help" class="muted">PT Plus checks the video before playing it at normal speed.</p>
   <button id="start" class="primary" type="button" aria-describedby="replay-start-help" disabled>Start replay</button>
   <button id="save-plan" type="button" hidden>Save plan</button>
   <button id="pause" type="button" hidden>Pause</button>
@@ -52,16 +56,13 @@
   <button id="stop" class="stop" type="button" disabled>Stop replay</button>
 </section>
 <section class="replay-panel" aria-label="Test result">
-  <p id="run-status" role="status">Test session is idle.</p>
   <dl class="replay-measures">
     <div><dt>Video time</dt><dd id="video-time">0.0 s</dd></div>
     <div id="set-measure" hidden><dt>Sets completed</dt><dd id="sets">0</dd></div>
     <div id="set-reps-measure" hidden><dt>Current set reps</dt><dd id="current-reps">0</dd></div>
     <div id="timer-measure" hidden><dt>Elapsed workout time</dt><dd id="timer">0:00</dd></div>
-    <div><dt>Reps counted</dt><dd id="count">0</dd></div>
     <div><dt>Frames processed</dt><dd id="frames">0</dd></div>
   </dl>
-  <p id="count-state" role="status" class="muted"></p>
   <p id="guidance" role="status" class="muted"></p>
   <div role="status" aria-label="Coach" id="coach-caption" class="cue" hidden></div>
   <p id="audio-status" role="status" class="muted"></p>
