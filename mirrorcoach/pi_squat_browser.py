@@ -112,7 +112,8 @@ def elapsed(seconds):
     return f"{hours}:{minutes:02d}:{seconds:02d}" if hours else f"{minutes:02d}:{seconds:02d}"
 
 
-def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_replay=False, manual_camera=False):
+def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_replay=False, manual_camera=False,
+         live_layout=False):
     stage, connected = view["stage"], view["connected"]
     online = view.get("online", True)
     label, tone = display_label(view) if online else ("Connection lost", "waiting")
@@ -177,27 +178,14 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
         if manual_camera:
             stop_camera = ""
             camera_button = "Resume camera" if stage == "active" else "Begin squat workout"
-            camera_view = ('<div class="camera-frame">' + camera_view
-                           + '<canvas id="pose-landmarks" aria-hidden="true" hidden></canvas></div>')
-            pose_check = ('<label><input type="checkbox" id="show-pose-landmarks" autocomplete="off"> '
-                          'Show pose landmarks</label>')
+            if not live_layout:
+                camera_view += '<canvas id="pose-landmarks" aria-hidden="true" hidden></canvas>'
+                pose_check = ('<label><input type="checkbox" id="show-pose-landmarks" autocomplete="off"> '
+                              'Show pose landmarks</label>')
+            camera_view = f'<div class="camera-frame">{camera_view}</div>'
             audio_checks = ('<details id="live-audio-checks" hidden><summary>Audio checks</summary>'
                             '<button type="button" id="live-audio-retry" hidden>Enable count audio</button></details>'
                             '<p id="live-audio-status" class="muted" role="status" hidden></p>')
-        camera = f"""<section class="camera-panel" aria-label="Live camera">
-{camera_view}
-{camera_status if manual_camera else ''}
-<label for="camera-facing">Camera</label>
-<select id="camera-facing">
-  <option value="default" selected>Default camera</option>
-  <option value="user">Front camera</option>
-  <option value="environment">Rear camera</option>
-</select>
-{'' if manual_camera else camera_status}
-<p id="camera-detail" role="status" class="muted"></p>
-{'' if manual_camera else '<p id="counting-status" role="status" class="muted"></p>'}
-<button type="button" id="camera-on" class="primary"{hidden(not manual_camera or stage not in DONE)}>{camera_button}</button>
-{stop_camera}</section>"""
     if phone_camera and not manual_camera:
         voice = """<details id="voice-panel"><summary>Coach audio and microphone</summary>
 <button type="button" id="enable">Enable coach audio</button>
@@ -253,24 +241,46 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
         next_form = (f'<form method="post" action="/next-set" id="next-form"{hidden(stage == "rest")}>{ticket}'
                      f'<button class="primary" type="submit"{disabled(view["vision_ready"])}>Start next set</button></form>')
         show_finish = stage in SETUP | RUNNING and not (phone_camera and pending)
+    progress = f"""<section id="workout-progress" aria-label="Workout progress" class="stats"{hidden(stage in RUNNING | {"complete", "stopped"})}>
+  {rep_progress}
+  <div class="time"><span>Elapsed time</span><strong id="elapsed" role="timer">{elapsed(view['elapsed'])}</strong></div>
+</section>"""
+    if phone_camera:
+        camera = f"""<section class="camera-panel" aria-label="Live camera">
+{camera_view}
+{progress if live_layout else ''}
+{camera_status if manual_camera else ''}
+<label for="camera-facing">Camera</label>
+<select id="camera-facing">
+  <option value="default" selected>Default camera</option>
+  <option value="user">Front camera</option>
+  <option value="environment">Rear camera</option>
+</select>
+{'' if manual_camera else camera_status}
+<p id="camera-detail" role="status" class="muted"></p>
+{'' if manual_camera else '<p id="counting-status" role="status" class="muted"></p>'}
+<button type="button" id="camera-on" class="primary"{hidden(not manual_camera or stage not in DONE)}>{camera_button}</button>
+{stop_camera}</section>"""
+    brand = '<span class="brand">PT PLUS</span>'
+    heading = '<h1>Squats</h1>'
+    if live_layout:
+        brand = f'<div class="live-heading">{brand}{heading}</div>'
+        heading = ''
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 {preview_csp}<title>Squats · PT Plus</title><link rel="stylesheet" href="/workout.css">{scripts}</head>
-<body><main data-stage="{escape(stage)}"{' data-phone-camera' if phone_camera else ''}{' data-manual-camera' if manual_camera else ''}>
-<header><span class="brand">PT PLUS</span><span id="status" data-tone="{tone}" role="status">{escape(label)}</span></header>
+<body><main data-stage="{escape(stage)}"{' data-phone-camera' if phone_camera else ''}{' data-manual-camera' if manual_camera else ''}{' data-live-layout' if live_layout else ''}>
+<header>{brand}<span id="status" data-tone="{tone}" role="status">{escape(label)}</span></header>
 {'<p id="listening-indicator" class="listening-indicator" role="status" aria-atomic="true" hidden>Listening — speak now</p>' if phone_camera and not manual_camera else ''}
-<h1>Squats</h1>
+{heading}
 {demo_notice}
 <p role="alert" id="feedback"{hidden(bool(message))}>{escape(message)}</p>
 <p id="connect-note"{hidden(bool(connect) and not connected)}>{connect}</p>
 {source_tabs}
 <div class="workout-layout">
 <div class="workout-main">
-<section id="workout-progress" aria-label="Workout progress" class="stats"{hidden(stage in RUNNING | {"complete", "stopped"})}>
-  {rep_progress}
-  <div class="time"><span>Elapsed time</span><strong id="elapsed" role="timer">{elapsed(view['elapsed'])}</strong></div>
-</section>
+{'' if live_layout else progress}
 {camera}
 {'<div role="status" aria-label="Coach" id="coach-caption" class="cue" hidden></div>' if phone_camera and not manual_camera else ''}
 {'<p id="voice-heard" class="muted" aria-live="polite" hidden></p>' if phone_camera and not manual_camera else ''}

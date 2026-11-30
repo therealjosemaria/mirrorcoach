@@ -55,6 +55,22 @@ test("refuses unauthorized origin, non-allowlisted paths, unloaded environment a
   }
 });
 
+test("refuses former replay routes and direct function access before forwarding", async () => {
+  const headers = {origin, cookie: token, "sec-fetch-site": "same-origin", "x-pt-replay": "a".repeat(32)};
+  const post = {method: "POST", headers, body: ""};
+  const cases = [
+    ["/api/pt-plus/replay/catalogue", {headers}],
+    ["/api/pt-plus-gateway?route=replay%2Fcatalogue", {headers}],
+    ["/api/pt-plus/replay/open", post],
+    ["/api/pt-plus/replay/frame", post],
+    ["/api/pt-plus/replay/close", post],
+    ["/api/pt-plus-gateway?route=replay%2Fframe", post],
+  ];
+  for (const [path, options] of cases) {
+    assert.equal((await invoke(path, options)).status, 404, path);
+  }
+});
+
 test("bounds media and forwards only the valid workout cookie, type and app headers", async () => {
   const consistent = {origin, cookie: "unrelated=1; " + token, "content-type":"image/jpeg",
     "x-pt-sequence":"3", "x-pt-capture":"lease", "x-unrelated":"omit"};
@@ -84,9 +100,7 @@ test("forwards only an explicit live-frame landmarks opt-in", async () => {
   });
   assert.deepEqual(await response.json(), {frames:[{sequence:0, landmarks:[[.5, .2]]}]});
   assert.match(response.headers.get("cache-control"), /no-store/);
-  for (const path of ["/api/pt-plus/replay/frame", "/api/pt-plus/camera/open"]) {
-    assert.equal((await invoke(path, request)).status, 400);
-  }
+  assert.equal((await invoke("/api/pt-plus/camera/open", request)).status, 400);
   for (const flag of ["0", "1, 1", "yes"]) {
     assert.equal((await invoke(live, {...request, headers:{...request.headers, "x-pt-landmarks":flag}})).status, 400);
   }

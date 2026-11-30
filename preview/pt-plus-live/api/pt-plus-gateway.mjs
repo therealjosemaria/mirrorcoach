@@ -1,17 +1,13 @@
 import { createHmac } from "node:crypto";
 import { isIP } from "node:net";
 
-export const GET_ROUTES = new Set(["/api/status", "/voice/state", "/replay/catalogue"]);
+export const GET_ROUTES = new Set(["/api/status", "/voice/state"]);
 export const POST_ROUTES = new Set([
   "/sessions", "/squats", "/save-plan", "/begin", "/next-set", "/finish", "/new-workout",
   ...["open", "switch", "frame", "close"].map(action => "/camera/" + action),
   ...[
     "enable", "mic", "mute", "count", "request", "retry-plan", "cue", "ended", "cancel", "arm", "capture",
   ].map(action => "/voice/" + action),
-  ...[
-    "open", "frame", "close", "voice-enable", "voice-state", "voice-cue", "voice-ended", "voice-cancel",
-    "voice-request", "voice-arm", "voice-capture", "pause", "resume", "next-set", "save-plan", "begin", "finish",
-  ].map(action => "/replay/" + action),
 ]);
 
 const CONTROL_HEADERS = [

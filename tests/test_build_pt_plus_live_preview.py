@@ -80,6 +80,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
                     {"key": "Permissions-Policy", "value": "camera=(), microphone=()"},
                 ]}, config["headers"])
             self.assertEqual(config["rewrites"], [{"source": "/replay", "destination": "/replay.html"}])
+            self.assertNotIn("redirects", config)
 
     def test_live_manual_controls_do_not_depend_on_perfect_framing(self):
         view = {**INITIAL_VIEW, "connected": True, "vision_ready": False, "can_begin": False}
@@ -114,7 +115,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
         self.assertEqual(pi_origin(self.origin), self.origin)
         self.assertEqual(pi_origin(self.origin.split(":18471")[0]), self.origin.split(":18471")[0])
 
-    def test_public_bundle_limits_remote_media_to_replay_and_keeps_the_same_origin_gateway(self):
+    def test_public_bundle_exposes_only_live_camera_and_the_same_origin_gateway(self):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
             gateway = root / "gateway.mjs"
@@ -125,7 +126,16 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertEqual((output / "api/pt-plus-gateway.mjs").read_bytes(), gateway.read_bytes())
             config = json.loads((output / "vercel.json").read_text(encoding="utf-8"))
             self.assertEqual(config["regions"], ["syd1"])
-            self.assertIn({"source": "/api/pt-plus/:route*", "destination": "/api/pt-plus-gateway?route=:route*"}, config["rewrites"])
+            self.assertEqual(config["rewrites"], [{
+                "source": "/api/pt-plus/:route*", "destination": "/api/pt-plus-gateway?route=:route*",
+            }])
+            self.assertEqual(config["redirects"], [{"source": "/replay", "destination": "/", "permanent": False}])
+            self.assertEqual({path.name for path in output.iterdir()}, {
+                "api", "index.html", "preview-config.js", "preview-transport.js",
+                "public-transport.js", "vercel.json", "workout.js", "camera.js", "workout.css",
+                "live-count.js", "squat-counts.mp3",
+            })
+
             def headers_for(path):
                 matches = [item for route in config["headers"] if re.fullmatch(route["source"], path)
                            for item in route["headers"]]
@@ -138,13 +148,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
                 headers = headers_for(route)
                 self.assertEqual(headers["Permissions-Policy"], "microphone=()")
                 self.assertIn("media-src 'self' blob:;", headers["Content-Security-Policy"])
-            for route in ("/replay", "/replay.html"):
-                headers = headers_for(route)
-                self.assertEqual(headers["Permissions-Policy"], "camera=(), microphone=()")
-                self.assertIn("connect-src 'self' https://d34w7g4gy10iej.cloudfront.net/video/ "
-                              "https://commons.wikimedia.org/w/api.php "
-                              "https://upload.wikimedia.org/wikipedia/commons/;",
-                              headers["Content-Security-Policy"])
+            self.assertNotIn("upload.wikimedia.org", json.dumps(config))
             self.assertIn(self.revision, (output / "preview-config.js").read_text(encoding="utf-8"))
             self.assertNotIn("piOrigin", (output / "preview-config.js").read_text(encoding="utf-8"))
             live = (output / "index.html").read_text(encoding="utf-8")
@@ -152,27 +156,15 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertNotIn("short voice replies", live)
             self.assertNotIn('id="public-session-reload"', live)
             self.assertIn('>Begin squat workout</button>', live)
-            replay = (output / "replay.html").read_text(encoding="utf-8")
-            self.assertIn('id="source-link"', replay)
-            self.assertNotIn('id="load-sample"', replay)
-            self.assertIn('id="load-link"', replay)
-            self.assertIn('id="public-session-reload"', replay)
-            for removed in ('id="paste-link"', 'id="link-help"', 'id="video-source-help"', 'Use a Wikimedia'):
-                self.assertNotIn(removed, replay)
-            replay_script = (output / "replay.js").read_text(encoding="utf-8")
-            self.assertNotIn("navigator.clipboard", replay_script)
-            self.assertNotIn("Use a Wikimedia", replay_script)
-            self.assertNotIn('id="file" type="file"', replay)
-            self.assertIn('id="speech"', replay)
-            self.assertIn("Speak rep counts", replay)
-            for control in ("full-workout", "sets-target", "replay-continue", "pause", "next-set", "finish-workout"):
-                self.assertNotIn(f'id="{control}"', replay)
-            self.assertRegex(replay, r'</section>\n<dl[^\n]*id="replay-count"[^\n]*\n  <dt>Reps counted</dt><dd id="count">0</dd>')
-            for html in (live, replay):
-                self.assertLess(html.index("/public-transport.js"), html.index("/preview-transport.js"))
-                self.assertEqual(html.index('<main'), html.index('<main data-preview-app hidden'))
-                self.assertNotIn("Tailscale", html)
-                self.assertNotIn("{{", html)
+            self.assertNotIn('href="/replay"', live)
+            self.assertIn("data-live-layout", live)
+            self.assertNotIn('id="show-pose-landmarks"', live)
+            self.assertLess(live.index('id="camera-view"'), live.index('id="workout-progress"'))
+            self.assertLess(live.index('id="workout-progress"'), live.index('id="camera-facing"'))
+            self.assertLess(live.index("/public-transport.js"), live.index("/preview-transport.js"))
+            self.assertEqual(live.index('<main'), live.index('<main data-preview-app hidden'))
+            self.assertNotIn("Tailscale", live)
+            self.assertNotIn("{{", live)
 
     def test_public_rejects_a_tailnet_destination(self):
         with TemporaryDirectory() as tmp, self.assertRaisesRegex(ValueError, "same-origin"):

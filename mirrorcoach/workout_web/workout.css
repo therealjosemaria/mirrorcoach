@@ -331,3 +331,51 @@ body:has(.start-dock:not([hidden])) main { padding-bottom: 190px; }
   :root:has(main[data-phone-camera] .start-dock:not([hidden])) { scroll-padding-bottom: 0; }
   body:has(.start-dock:not([hidden])) main[data-phone-camera] { padding-bottom: 44px; }
 }
+
+main[data-live-layout] {
+  max-width: 1140px;
+  padding: 10px clamp(12px, 3vw, 32px) 28px;
+}
+
+[data-live-layout] .live-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+[data-live-layout] .live-heading h1 {
+  margin: 0;
+  font-size: 1.125rem;
+  letter-spacing: -.03em;
+}
+
+main[data-live-layout] .workout-layout { display: block; margin-top: 10px; }
+main[data-live-layout] .workout-side { position: static; }
+main[data-live-layout] .workout-side details { margin-top: 12px; }
+
+[data-live-layout] .camera-panel:has(#camera-view:not([hidden])) {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+[data-live-layout] .camera-panel #camera-view {
+  height: 70vh;
+  height: min(70dvh, calc(100dvh - 125px));
+  max-height: none;
+  background: #172231;
+}
+
+[data-live-layout] .camera-panel:has(#camera-view:not([hidden])) .camera-privacy { display: none; }
+
+[data-live-layout] .stats {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 8px;
+}
+
+[data-live-layout] .stats > div { padding: 8px clamp(12px, 3vw, 24px); }
+[data-live-layout] .stats strong {
+  margin-top: 3px;
+  font-size: clamp(2.25rem, 10.5vw, 4rem);
+  line-height: 1.04;
+}

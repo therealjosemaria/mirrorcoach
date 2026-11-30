@@ -27,11 +27,7 @@ WORKOUT_TRANSPORT = '<script src="/preview-transport.js" defer></script>'
 PUBLIC_ADAPTER = '<script src="/public-transport.js" defer></script>'
 PUBLIC_NOTICE = """<aside id="public-connection-notice" aria-label="Workout service" hidden>
   <p id="public-connection-status" role="status" class="cue"></p>
-{replay_recovery}</aside>"""
-REPLAY_SESSION_RECOVERY = (
-    '  <button id="public-session-reload" type="button" class="primary" hidden>Start a new session</button>\n'
-)
-REPLAY_DESCRIPTION = "Run a private test from a video. PT Plus sends resized frames to your Pi and discards them after processing."
+</aside>"""
 PUBLIC_COPY = {
     "camera.js": {
         "The Pi stopped confirming frames.": "PT Plus stopped confirming frames.",
@@ -42,11 +38,6 @@ PUBLIC_COPY = {
             "Could not connect the camera to PT Plus. Try again when the service is available.",
         "Camera off. Counts stay on the Pi.": "Camera off. Counts stay with this workout.",
         "Pi could not begin a camera capture": "PT Plus could not start the camera",
-    },
-    "replay.js": {
-        "Opening a private test session…": "Opening your replay…",
-        "The private replay request was rejected.": "The replay request was rejected.",
-        "The Pi stopped confirming frames.": "PT Plus stopped confirming frames.",
     },
     "workout.js": {"The Pi did not confirm that action.": "PT Plus did not confirm that action."},
 }
@@ -80,8 +71,7 @@ def hosted_page(markup, token=None, *, public=False):
     markup = markup.replace("<head>", "<head>" + scripts)
     if token is not None:
         markup = markup.replace(token, "")
-    recovery = REPLAY_SESSION_RECOVERY if token is not None else ""
-    notice = PUBLIC_NOTICE.format(replay_recovery=recovery) + "\n" if public else ""
+    notice = PUBLIC_NOTICE + "\n" if public else ""
     markup, replaced = re.subn(r"<main(?=\s|>)", notice + "<main data-preview-app hidden", markup, count=1)
     if replaced != 1 or markup.count("</main>") != 1:
         raise ValueError("The workout controls could not be gated.")
@@ -118,18 +108,12 @@ def build(destination, origin, revision, *, public=False):
     if any(destination.iterdir()):
         raise ValueError("Build to an empty directory to keep unrelated files out of the preview.")
 
-    live = page(INITIAL_VIEW, phone_camera=True, video_replay=True, manual_camera=True)
-    replay = (LIVE / "replay.html").read_text(encoding="utf-8")
+    live = page(INITIAL_VIEW, phone_camera=True, video_replay=not public,
+                manual_camera=True, live_layout=public)
     if public:
         live = live.replace('<button type="button" id="camera-on"',
             '<p class="muted camera-privacy">PT Plus streams camera frames to count reps during your session.</p>\n'
             '<button type="button" id="camera-on"', 1)
-        live = live.replace(">Upload video</a>", ">Video replay</a>", 1)
-        replay = replay.replace(">Upload video</strong>", ">Video replay</strong>", 1)
-        replay = replay.replace(REPLAY_DESCRIPTION, "Replay a workout from a video. PT Plus sends resized frames for squat counting.")
-        replay = re.sub(r'  <label for="file">[^\n]*\n  <input id="file"[^\n]*\n  <p id="file-help"[^\n]*\n',
-                        "", replay, count=1)
-        replay = replay.replace("Choose a video to begin.", "Paste a video link to begin.")
     connect_source = "'self'" if public else f"'self' {origin}"
     csp = (
         "default-src 'none'; script-src 'self'; style-src 'self'; "
@@ -143,17 +127,6 @@ def build(destination, origin, revision, *, public=False):
         "Referrer-Policy": "no-referrer",
         "X-Content-Type-Options": "nosniff",
     }
-    replay_headers = [{"key": "Permissions-Policy", "value": "camera=(), microphone=()"}]
-    if public:
-        # Only replay can look up Commons files or fetch from the approved media hosts.
-        del headers["Content-Security-Policy"]
-        replay_csp = csp.replace(
-            "connect-src 'self';",
-            "connect-src 'self' https://d34w7g4gy10iej.cloudfront.net/video/ "
-            "https://commons.wikimedia.org/w/api.php "
-            "https://upload.wikimedia.org/wikipedia/commons/;",
-        )
-        replay_headers.append({"key": "Content-Security-Policy", "value": replay_csp})
     vercel = {
         "$schema": "https://openapi.vercel.sh/vercel.json",
         "framework": None,
@@ -161,38 +134,34 @@ def build(destination, origin, revision, *, public=False):
         "buildCommand": "",
         "headers": [
             {"source": "/(.*)", "headers": [{"key": key, "value": value} for key, value in headers.items()]},
-            *([{"source": "/((?!replay(?:\\.html)?$).*)", "headers": [
-                {"key": "Content-Security-Policy", "value": csp},
-            ]}] if public else []),
             *({"source": path, "headers": [{"key": "Permissions-Policy", "value": "microphone=()"}]}
               for path in ("/", "/index.html")),
-            *(
-                {"source": path, "headers": replay_headers}
-                for path in ("/replay", "/replay.html")
-            ),
         ],
-        "rewrites": [{"source": "/replay", "destination": "/replay.html"}],
     }
     config = {"revision": revision}
     if public:
         vercel["regions"] = ["syd1"]
-        vercel["rewrites"].append({"source": "/api/pt-plus/:route*",
-                                   "destination": "/api/pt-plus-gateway?route=:route*"})
+        vercel["redirects"] = [{"source": "/replay", "destination": "/", "permanent": False}]
+        vercel["rewrites"] = [{"source": "/api/pt-plus/:route*",
+                              "destination": "/api/pt-plus-gateway?route=:route*"}]
     else:
         config = {"piOrigin": origin, **config}
+        replay_headers = [{"key": "Permissions-Policy", "value": "camera=(), microphone=()"}]
+        vercel["headers"].extend({"source": path, "headers": replay_headers}
+                                 for path in ("/replay", "/replay.html"))
+        vercel["rewrites"] = [{"source": "/replay", "destination": "/replay.html"}]
     files = {
         "index.html": hosted_page(live, public=public),
-        "replay.html": hosted_page(replay, "{{REPLAY_KEY}}", public=public),
         "preview-config.js": "window.ptPlusPreviewConfig = Object.freeze(" + json.dumps(
             config
         ) + ");\n",
         "vercel.json": json.dumps(vercel, indent=2) + "\n",
     }
-    for source in (ASSETS / "workout.js", *(LIVE / name for name in ("camera.js", "replay.js"))):
+    for source in (ASSETS / "workout.js", LIVE / "camera.js"):
         files[source.name] = routed_javascript(source, public=public)
     for source in (
         ASSETS / "workout.css", PREVIEW / "preview-transport.js",
-        *(LIVE / name for name in ("captions.js", "replay.css", "live-count.js", "squat-counts.mp3")),
+        LIVE / "live-count.js", LIVE / "squat-counts.mp3",
     ):
         files[source.name] = source.read_bytes()
     if public:
@@ -200,6 +169,12 @@ def build(destination, origin, revision, *, public=False):
         files["workout.css"] += b"\n#public-connection-notice { max-width: 620px; margin: 10px auto; padding-inline: 16px; }\n"
         files["api/pt-plus-gateway.mjs"] = gateway_source
         (destination / "api").mkdir()
+    else:
+        replay = (LIVE / "replay.html").read_text(encoding="utf-8")
+        files["replay.html"] = hosted_page(replay, "{{REPLAY_KEY}}")
+        files["replay.js"] = routed_javascript(LIVE / "replay.js")
+        for name in ("captions.js", "replay.css"):
+            files[name] = (LIVE / name).read_bytes()
     for name, value in files.items():
         (destination / name).write_bytes(value.encode() if isinstance(value, str) else value)
 
