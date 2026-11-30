@@ -11,7 +11,8 @@ to start again at zero. The live page requests camera permission only.
 The Pi can count from one clearly tracked shoulder, hip and knee when the
 head or ankles are cropped. It measures a lowering and a return toward the
 starting position. A new lens or an interruption resets partial movement and
-preserves completed reps. **Stop camera** preserves workout progress.
+preserves completed reps. **Finish workout** immediately turns off the
+camera. The final count stays visible after the Pi confirms the workout ended.
 
 To start a private route, use a clean committed checkout and supply the SSH
 alias, pinned Pi runtime, pose bundle and an unused private Tailscale port.
@@ -63,7 +64,7 @@ Before enabling media on the real iPhone, verify that the exact hosted URL
 denies a signed-out visit and, with Tailscale connected, that it reaches the Pi
 with the matching revision. Verify that other origins and tailnet identities
 cannot open the session. Then use Safari to test Begin squat workout,
-counts with usable framing, Finish workout and Stop camera. A browser test across private HTTPS
+counts with usable framing, and camera shutdown on Finish workout. A browser test across private HTTPS
 origins checks CORS and application behavior. The public-to-private request
 from the approved Vercel origin still needs its own Safari check. If that
 request is blocked, keep using the private workout origin until a protected

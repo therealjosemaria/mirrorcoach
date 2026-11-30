@@ -22,14 +22,12 @@ function setup(respond, {publicMode = false, replayActive = false, storage = new
   const noticeStatus = {textContent: ""};
   const reload = {hidden: true, addEventListener(_type, fn) { this.click = fn; }};
   const media = {stopped: 0, reloaded: 0};
-  const cameraStop = {click() { media.stopped++; }};
   const replayStop = {disabled: false, click() { media.stopped++; }};
   const document = {
     getElementById(id) {
       return {
         "preview-connect": gate, "preview-connection": status, "preview-retry": retry,
         "public-connection-notice": notice, "public-connection-status": noticeStatus, "public-session-reload": reload,
-        "camera-off": replayActive ? undefined : cameraStop,
         stop: replayActive ? replayStop : undefined,
       }[id];
     },
@@ -40,6 +38,7 @@ function setup(respond, {publicMode = false, replayActive = false, storage = new
   const window = {
     ptPlusPreviewConfig: publicMode ? {revision} : {piOrigin: origin, revision},
     location: {reload() { media.reloaded++; }},
+    dispatchEvent(event) { if (!replayActive && event.type === "pt-camera-stop-request") media.stopped++; },
     sessionStorage: {
       getItem: key => storage.get(key),
       setItem: (key, value) => storage.set(key, value),
@@ -50,7 +49,7 @@ function setup(respond, {publicMode = false, replayActive = false, storage = new
       return respond(url, options);
     },
   };
-  const context = vm.createContext({window, document, AbortSignal, setTimeout});
+  const context = vm.createContext({window, document, AbortSignal, Event, setTimeout});
   if (publicMode) vm.runInContext(publicSource, context);
   vm.runInContext(source, context);
   return {client: window.ptPlusPreview, calls, gate, status, retry, app, voice, replay,
@@ -123,12 +122,16 @@ test("transport keeps media and workout actions on fixed Pi routes and omits bro
 });
 
 test("public session can retry capacity without a sign-in or private route", async () => {
-  let response = {ok: false, status: 429};
+  let response = {
+    ok: false, status: 429,
+    json: async () => ({message: "This connection has too many PT Plus sessions open."}),
+    headers: new Map([["Retry-After", "18"]]),
+  };
   const env = setup(() => response, {publicMode: true});
   await settle();
   assert.equal(env.app.hidden, true);
   assert.equal(env.retry.hidden, false);
-  assert.match(env.status.textContent, /busy/);
+  assert.match(env.status.textContent, /too many PT Plus sessions.*18 seconds/);
   assert.deepEqual(env.media, {stopped: 0, reloaded: 0});
   response = {...bootstrap(tickets), status: 201};
   await env.retry.click();

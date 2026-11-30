@@ -43,7 +43,8 @@
 
   function stop(message) {
     detach();
-    video.hidden = off.hidden = true;
+    video.hidden = true;
+    if (off) off.hidden = true;
     on.disabled = false;
     on.hidden = false;
     facing.disabled = false;
@@ -197,7 +198,7 @@
     lastFrame = presented = undefined;
     if (video.requestVideoFrameCallback) observeFrame(expected);
     on.hidden = true;
-    off.hidden = false;
+    if (off) off.hidden = false;
     facing.disabled = false;
     label.textContent = message;
     capture(expected);
@@ -269,7 +270,8 @@
     });
     updateStartButton();
   }
-  off.addEventListener("click", () => stop("Camera off. Counts stay on the Pi."));
+  off?.addEventListener("click", () => stop("Camera off. Counts stay on the Pi."));
+  window.addEventListener("pt-camera-stop-request", () => stop("Camera off."));
   window.addEventListener("pagehide", () => stop("Camera off."));
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden) return;

@@ -41,6 +41,9 @@
   }
 
   function label(view) {
+    if (manualCamera && done.has(view.stage)) {
+      return [view.stage === "refused" ? "Canceled" : "Workout complete", "done"];
+    }
     if (!view.connected) return [phoneCamera ? "Camera off" : "Waiting for glasses", "waiting"];
     if (view.stage === "active") {
       if (demo) return ["Demo in progress", "live"];
@@ -215,11 +218,17 @@
         submitButtons.forEach(button => { button.disabled = true; });
         const signal = AbortSignal.timeout(5000);
         const action = event.submitter?.getAttribute("formaction") ?? form.getAttribute("action");
+        const body = new URLSearchParams(new FormData(form)).toString();
+        const camera = manualCamera && action === "/finish" ? lookup("camera-on") : null;
+        if (camera) {
+          window.dispatchEvent(new Event("pt-camera-stop-request"));
+          camera.disabled = true;
+        }
         const feedback = lookup("feedback");
         try {
           const response = await fetch(action, {
             method: "POST", signal, headers: {"Content-Type": "application/x-www-form-urlencoded"},
-            body: new URLSearchParams(new FormData(form)).toString(),
+            body,
           });
           const result = await response.json();
           text(feedback, result.message || "");
@@ -237,6 +246,7 @@
           feedback.hidden = false;
         } finally {
           actionPending = false;
+          if (camera) camera.disabled = false;
           if (latest) render(latest);
         }
       }));

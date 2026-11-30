@@ -403,19 +403,26 @@ class PublicWorkoutTests(unittest.TestCase):
         self.assertEqual((view["stage"], view["current_reps"], view["sets_done"]), ("active", 33, 0))
         self.assertEqual(count_lines, [str(i) for i in range(1, 34)])
         active_ticket = view["ticket"]
+        closing = (("X-PT-Capture", lease),)
+        self.assertEqual(self.request("POST", "/camera/close", cookie=cookie, extra=closing)[0], 200)
+        self.assertEqual(status()["ticket"], active_ticket)
         completed = control("/finish", active_ticket)
         self.assertEqual(completed[0], 200)
         view = json.loads(completed[2])["view"]
         self.assertEqual((view["stage"], view["current_reps"], view["message"]), ("stopped", 33, "Workout complete."))
-        self.assertFalse(view["running"])
-        reps(1)
-        self.assertEqual(view["current_reps"], 33)
+        self.assertFalse(view["running"] or view["connected"])
+        stale_frame = (*closing, ("Content-Type", "image/jpeg"), ("X-PT-Sequence", str(sequence + 1)),
+                       ("X-PT-Frame-Time", f"{media_time + 1 / 12:.3f}"))
+        self.assertEqual(self.request("POST", "/camera/frame", cookie=cookie, extra=stale_frame, body=STANDING_JPEG)[0], 409)
+        self.assertEqual(status()["current_reps"], 33)
         self.assertEqual(control("/new-workout", active_ticket)[0], 409)
         new = control("/new-workout", view["ticket"])
         self.assertEqual(new[0], 200)
         view = json.loads(new[2])["view"]
         self.assertEqual((view["stage"], view["current_reps"], view["sets_done"]), ("initialized", 0, 0))
-        self.assertEqual(control("/begin", view["ticket"])[0], 200)
+        camera = json.loads(self.capture_open(cookie)[2])
+        lease, sequence = camera["capture"], 0
+        self.assertEqual(control("/begin", camera["workout"]["ticket"])[0], 200)
         frames(STANDING_JPEG, 12)
         reps(1)
         self.assertEqual((view["stage"], view["current_reps"]), ("active", 1))

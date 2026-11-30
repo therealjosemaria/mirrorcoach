@@ -40,9 +40,9 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertLess(live.index('/live-count.js'), live.index('/camera.js'))
             self.assertNotIn('/live-count.js', replay)
             self.assertEqual((output / "squat-counts.mp3").read_bytes(), (LIVE / "squat-counts.mp3").read_bytes())
-            for control in ("camera-on", "camera-off", "camera-facing", "finish-form", "new-form"):
+            for control in ("camera-on", "camera-facing", "finish-form", "new-form"):
                 self.assertIn(f'id="{control}"', live)
-            for control in ("select-form", "sets", "reps", "sets-done", "next-form", "begin",
+            for control in ("select-form", "sets", "reps", "sets-done", "next-form", "begin", "camera-off",
                             "mic-enable", "coach-caption", "voice-panel", "listening-indicator"):
                 self.assertNotIn(f'id="{control}"', live)
             self.assertNotIn('/voice-browser.js', live)
@@ -89,6 +89,8 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
         for control in ("sets", "reps", "sets-done", "next-form", "plan-form"):
             self.assertNotIn(f'id="{control}"', active)
         guided = page(view, phone_camera=True)
+        self.assertNotIn("Stop camera", active)
+        self.assertIn("Stop camera", guided)
         self.assertIn("Continue without voice", guided)
         self.assertIn('/voice-browser.js', guided)
 

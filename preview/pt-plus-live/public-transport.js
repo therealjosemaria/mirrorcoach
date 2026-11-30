@@ -50,7 +50,7 @@
     generation++;
     remember(undefined);
     // Stop local media using the workout's normal controls before leaving its last view visible.
-    document.getElementById("camera-off")?.click();
+    window.dispatchEvent(new Event("pt-camera-stop-request"));
     const replay = document.getElementById("stop");
     if (replayRecovery) replayRecovery();
     else if (replay && !replay.disabled) replay.click();

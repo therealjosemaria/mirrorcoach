@@ -170,7 +170,9 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
                        else "Position the camera so your head and shoes are in view.")
         camera_button = "Enable camera and microphone"
         sound = ""
+        stop_camera = '<button type="button" id="camera-off" class="stop" hidden>Stop camera</button>'
         if manual_camera:
+            stop_camera = ""
             camera_button = "Resume camera" if stage == "active" else "Begin squat workout"
             sound = ('<p id="live-audio-status" class="muted" role="status" hidden></p>'
                      '<button type="button" id="live-audio-retry" hidden>Enable count audio</button>')
@@ -186,7 +188,7 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
 <p id="camera-detail" role="status" class="muted"></p>
 <p id="counting-status" role="status" class="muted"></p>
 <button type="button" id="camera-on" class="primary"{hidden(not manual_camera or stage not in DONE)}>{camera_button}</button>
-<button type="button" id="camera-off" class="stop" hidden>Stop camera</button>{sound}</section>"""
+{stop_camera}{sound}</section>"""
     if phone_camera and not manual_camera:
         voice = """<details id="voice-panel"><summary>Coach audio and microphone</summary>
 <button type="button" id="enable">Enable coach audio</button>
@@ -212,6 +214,8 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
     if demo:
         label, tone = "Demo", "waiting"
     if manual_camera:
+        if online and stage in DONE:
+            label, tone = ("Canceled" if stage == "refused" else "Workout complete"), "done"
         rep_progress = (f'<div class="rep-stat"><span id="reps-done-label">Reps counted</span>'
                         f'<strong id="reps-done">{view["current_reps"]}</strong></div>')
         setup_form = ""
