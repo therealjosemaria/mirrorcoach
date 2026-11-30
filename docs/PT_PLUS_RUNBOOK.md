@@ -139,6 +139,16 @@ changing the lens invalidates unfinished motion and keeps completed reps.
 The offline stance-width, torso-inclination, and hip-back checks need their
 own view and landmark evidence. They do not drive live speech.
 
+The public live service records sampled MediaPipe landmark coordinates and
+visibility, approximate head and torso brightness, tracking state and rep
+count in the Pi service journal. Samples are taken approximately every
+300 milliseconds while camera frames arrive, including before a workout
+starts. They contain no images, audio, names, or session credentials. Each
+workout has a randomly generated diagnostic ID. Head and torso brightness
+are estimates around detected landmarks, including nearby background. An
+unobserved region has no brightness estimate. Journal retention follows the
+Pi's system configuration and may end on reboot or rotation.
+
 Sessions use a short-lived, in-memory workout with a secure, host-only cookie.
 The tab also keeps a session proof so it can reconnect to the same workout
 after moving between Wi-Fi and cellular. A successful reconnect preserves

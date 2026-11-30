@@ -211,7 +211,7 @@ class PiSquatPose:
     def close(self):
         self.detector.close()
 
-    def __call__(self, encoded, *, allow_upper_occlusion=False, include_landmarks=False):
+    def __call__(self, encoded, *, allow_upper_occlusion=False, include_landmarks=False, diagnostic_sample=False):
         cut = False
         with self.image.open(BytesIO(encoded)) as image:
             width, height = image.size
@@ -232,6 +232,31 @@ class PiSquatPose:
         if self.replay_near_edge:
             quality = replay_subject_checks(rgb, points, quality, self.np)
         observed = self.observe_landmarks(points, world, width, height, quality, allow_upper_occlusion=allow_upper_occlusion)
+        if diagnostic_sample:
+            sample = {"landmarks": None, "head_luma": None, "body_luma": None}
+            if points:
+                sample["landmarks"] = [
+                    [round(x, 4), round(y, 4), round(confidence, 3)] if confidence is not None else None
+                    for x, y, _, confidence in points
+                ]
+                for name, indices in (("head_luma", (0, 7, 8, 9, 10)),
+                                      ("body_luma", (11, 12, 23, 24))):
+                    visible = [points[i] for i in indices if inside_frame(points[i])]
+                    if visible:
+                        xs = [point[0] * width for point in visible]
+                        ys = [point[1] * height for point in visible]
+                        pad = max(4, round(min(width, height) * .04))
+                        left, right = max(0, int(min(xs)) - pad), min(width, int(max(xs)) + pad + 1)
+                        top, bottom = max(0, int(min(ys)) - pad), min(height, int(max(ys)) + pad + 1)
+                        region = rgb[top:bottom, left:right]
+                        if region.size:
+                            sample[name] = round(float((region[:, :, 0] * .299 + region[:, :, 1] * .587
+                                                        + region[:, :, 2] * .114).mean()), 1)
+            observed = replace(observed, diagnostic_sample=sample)
+        if self.live_continuity:
+            missing = tuple(PARTS.get(i, f"landmark {i}") for i in ALL_COUNT_POINTS
+                            if points is None or not inside_frame(points[i]))
+            observed = replace(observed, missing_count_landmarks=missing)
         if include_landmarks:
             observed = replace(observed, landmarks=overlay_landmarks(points))
         if (self.browser_counting and not self.partial_active and observed.framed

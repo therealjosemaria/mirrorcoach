@@ -2,6 +2,9 @@
 
 from base64 import b64encode
 from io import BytesIO
+from io import StringIO
+from contextlib import redirect_stdout
+import json
 from types import SimpleNamespace
 from unittest import TestCase
 from uuid import uuid4
@@ -156,7 +159,15 @@ class PhonePartialSquatTest(TestCase):
         self.assertTrue(self.pose.full_view_depth_observed)
 
         feed(descent[:2])
-        feed(descent[2:] + ascent, occluded)
+        diagnostic_output = StringIO()
+        with redirect_stdout(diagnostic_output):
+            feed(descent[2:] + ascent, occluded)
+        diagnostics = [json.loads(line) for line in diagnostic_output.getvalue().splitlines()]
+        self.assertTrue(any("left ankle" in item["missing_landmarks"] for item in diagnostics))
+        self.assertTrue(all(len(item["sample"]["landmarks"]) == 33 for item in diagnostics))
+        self.assertTrue(all(item["sample"]["head_luma"] is not None for item in diagnostics))
+        self.assertTrue(all(item["sample"]["body_luma"] is not None for item in diagnostics))
+        self.assertTrue(all("jpeg" not in item and "landmarks" not in item for item in diagnostics))
         # Hip height alone can look upright while the visible thigh is
         # still forward. Keep the rep open until that thigh has returned.
         feed((0.,) * 3, occluded, knee_forward=.075)

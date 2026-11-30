@@ -115,7 +115,8 @@ def build(destination, origin, revision, *, public=False):
                 manual_camera=True, live_layout=public)
     if public:
         live = live.replace('<button type="button" id="camera-on"',
-            '<p class="muted camera-privacy">PT Plus streams camera frames to count reps during your session.</p>\n'
+            '<p class="muted camera-privacy">PT Plus streams camera frames to count reps. '
+            'Pose measurements and lighting diagnostics are recorded on the workout server.</p>\n'
             '<button type="button" id="camera-on"', 1)
     connect_source = "'self'" if public else f"'self' {origin}"
     csp = (

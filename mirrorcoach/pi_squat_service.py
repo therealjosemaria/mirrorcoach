@@ -10,7 +10,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 import json
 import re
 import time
-from uuid import UUID
+from uuid import UUID, uuid4
 
 from .pi_squat_guided import FRAME_CHECKS, GuidedSquat
 from .pi_squat_session import CUES, Observation, PiSquatSession
@@ -60,6 +60,8 @@ class SquatDevelopment:
                                        manual_counting=manual_counting, continuous_counting=continuous_counting)
                        if split_voice else GuidedSquat(sets, reps))
         self.clock = clock if clock is not None else time.monotonic
+        self.diagnostic_id = uuid4().hex[:12]
+        self.diagnostic_last_time = float("-inf")
 
     def status(self):
         return self.snapshot(self.clock())
@@ -194,6 +196,9 @@ class SquatDevelopment:
                     if not 0 < len(image) <= MAX_JPEG:
                         raise ValueError("JPEG exceeded the transport budget")
                     options = {"include_landmarks": True} if include_landmarks else {}
+                    if (self.continuous_counting and getattr(self.pose, "live_continuity", False)
+                            and now - self.diagnostic_last_time >= .3):
+                        options["diagnostic_sample"] = True
                     if ((self.phone_tracking or browser_counting) and self.guided.stage in {"active", "rest"}
                             and not self.session.camera_reacquiring):
                         options["allow_upper_occlusion"] = True
@@ -215,6 +220,20 @@ class SquatDevelopment:
                     observed = replace(observed, framed=observed.framed and allowed, rest_confirmed=False)
                 now = self.clock()
                 events = self.session.receive(generation, sequence, seconds, now, observed)
+                if self.continuous_counting and observed.diagnostic_sample is not None:
+                    checks = observed.quality or {}
+                    issues = {name: checks[name]["reason"] for name in FRAME_CHECKS
+                              if name in checks and checks[name]["state"] != "green"}
+                    print(json.dumps({"event": "squat_tracking", "id": self.diagnostic_id,
+                                          "frame_time": round(seconds, 2), "count": self.session.current,
+                                          "started": self.session.started,
+                                          "usable": observed.framed, "has_angle": observed.angle is not None,
+                                          "armed": self.session.armed, "lowered": self.session.lowered,
+                                          "profile": getattr(self.pose, "counting_profile", None),
+                                          "missing_landmarks": observed.missing_count_landmarks,
+                                          "issues": issues, "sample": observed.diagnostic_sample},
+                                         separators=(",", ":")), flush=True)
+                    self.diagnostic_last_time = now
                 if self.guided.enabled:
                     events = self.guided.process(now, self.session, events)
             else:
