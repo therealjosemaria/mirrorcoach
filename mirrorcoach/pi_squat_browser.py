@@ -317,6 +317,7 @@ class WorkoutBrowser(HTTPServer):
 
 class ControlPage(BaseHTTPRequestHandler):
     allow_queued_start = False
+    media_policy = ""
 
     def log_message(self, *_):
         pass
@@ -326,7 +327,8 @@ class ControlPage(BaseHTTPRequestHandler):
         self.send_header("Content-Type", media)
         self.send_header("Content-Length", str(len(body)))
         self.send_header("Cache-Control", "no-store")
-        self.send_header("Content-Security-Policy", "default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'")
+        self.send_header("Content-Security-Policy", "default-src 'none'; script-src 'self'; style-src 'self'; "
+                         f"connect-src 'self'; {self.media_policy}form-action 'self'; frame-ancestors 'none'")
         self.send_header("X-Content-Type-Options", "nosniff")
         self.send_header("Cross-Origin-Resource-Policy", "same-origin")
         self.end_headers()

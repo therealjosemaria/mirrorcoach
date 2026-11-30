@@ -227,6 +227,11 @@ class PhonePage(ControlPage):
     allow_queued_start = True
     protocol_version = "HTTP/1.0"
 
+    @property
+    def media_policy(self):
+        pi = getattr(self.server, "pi", None)
+        return "media-src 'self' blob:; " if pi and pi.app.manual_counting else ""
+
     def setup(self):
         super().setup()
         self.close_connection = True

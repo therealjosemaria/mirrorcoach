@@ -128,7 +128,9 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             for route in ("/", "/index.html", "/api/pt-plus/status"):
                 self.assertIn("connect-src 'self';", headers_for(route)["Content-Security-Policy"])
             for route in ("/", "/index.html"):
-                self.assertEqual(headers_for(route)["Permissions-Policy"], "microphone=()")
+                headers = headers_for(route)
+                self.assertEqual(headers["Permissions-Policy"], "microphone=()")
+                self.assertIn("media-src 'self' blob:;", headers["Content-Security-Policy"])
             for route in ("/replay", "/replay.html"):
                 headers = headers_for(route)
                 self.assertEqual(headers["Permissions-Policy"], "camera=(), microphone=()")

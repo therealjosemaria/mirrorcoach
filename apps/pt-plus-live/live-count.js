@@ -6,11 +6,18 @@
   const waitForClipMs = 800;
   const maxPendingAgeMs = 1400;
   const unavailable = "Spoken counts are unavailable. Tap Enable count audio. The on-screen count can continue.";
+  const mediaUnavailable = "Spoken counts could not play. Tap Test count audio. The on-screen count can continue.";
   const AudioContext = window.AudioContext || window.webkitAudioContext;
+  const OfflineAudioContext = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+  const device = window.navigator;
+  const agent = device?.userAgent ?? "";
+  const appleMobile = /iPhone|iPad|iPod/.test(agent) || (/Macintosh/.test(agent) && device.maxTouchPoints > 1);
+  const media = appleMobile && OfflineAudioContext && window.Audio ? new window.Audio() : null;
+  const sampleRate = 24000;
   const status = document.getElementById("live-audio-status");
   const retry = document.getElementById("live-audio-retry");
   const speech = window.speechSynthesis;
-  let audio, buffer, bytes, decoding, playing, pending, wakeup, lastCount = 0;
+  let audio, buffer, bytes, decoding, playing, pending, wakeup, prepared, lastCount = 0;
   let activated = false, cameraRunning = false;
 
   function feedback(message) {
@@ -18,7 +25,7 @@
       status.textContent = message;
       status.hidden = !message;
     }
-    if (retry) retry.hidden = !message;
+    if (retry) retry.hidden = !message && !(media && cameraRunning);
   }
 
   function fetchClips() {
@@ -35,10 +42,13 @@
 
   function loadClips() {
     if (buffer || decoding) return;
+    const decoder = media ? new OfflineAudioContext(1, 1, sampleRate) : audio;
     if (!bytes) fetchClips();
-    decoding = bytes.then(raw => raw && audio.decodeAudioData(raw))
+    decoding = bytes.then(raw => raw && decoder.decodeAudioData(raw))
       .then(decoded => {
-        if (decoded?.duration >= clipCount * slotSeconds - .01) buffer = decoded;
+        if (!decoded || decoded.duration < clipCount * slotSeconds - .01) return;
+        buffer = decoded;
+        if (media) prepareClip(pending?.number ?? lastCount + 1);
       }).catch(() => {})
       .finally(() => {
         bytes = decoding = undefined;
@@ -50,10 +60,76 @@
     if (playing !== cue) return;
     clearTimeout(cue.deadline);
     playing = undefined;
+    cue.release?.();
     drain();
   }
 
+  function wave(length, sample) {
+    const view = new DataView(new ArrayBuffer(44 + length * 2));
+    view.setUint32(0, 0x52494646); // RIFF
+    view.setUint32(4, view.byteLength - 8, true);
+    view.setUint32(8, 0x57415645); // WAVE
+    view.setUint32(12, 0x666d7420); // fmt
+    view.setUint32(16, 16, true);
+    view.setUint16(20, 1, true); // PCM
+    view.setUint16(22, 1, true); // Mono
+    view.setUint32(24, sampleRate, true);
+    view.setUint32(28, sampleRate * 2, true);
+    view.setUint16(32, 2, true);
+    view.setUint16(34, 16, true);
+    view.setUint32(36, 0x64617461); // data
+    view.setUint32(40, length * 2, true);
+    for (let i = 0; i < length; i++) {
+      const value = Math.max(-1, Math.min(1, sample(i)));
+      view.setInt16(44 + i * 2, Math.round(value * (value < 0 ? 32768 : 32767)), true);
+    }
+    return new Blob([view.buffer], {type: "audio/wav"});
+  }
+
+  function prepareClip(number) {
+    if (prepared?.number === number || number > clipCount) return;
+    const length = sampleRate * slotSeconds;
+    const start = (number - 1) * length;
+    const channel = buffer.getChannelData(0);
+    prepared = {number, blob: wave(length, i => channel[start + i] ?? 0)};
+  }
+
+  function playMedia(blob, message = "") {
+    const url = URL.createObjectURL(blob);
+    const cue = {
+      stop: () => media.pause(),
+      release() {
+        media.onended = media.onerror = null;
+        URL.revokeObjectURL(url);
+      },
+    };
+    playing = cue;
+    const fail = () => {
+      if (playing !== cue) return;
+      feedback(mediaUnavailable);
+      stopCue(cue);
+    };
+    media.onended = () => { if (media.ended) finished(cue); };
+    media.onerror = fail;
+    cue.deadline = setTimeout(fail, 1900);
+    try {
+      media.src = url;
+      media.play().then(() => {
+        if (playing === cue) feedback(message);
+      }, fail);
+    } catch {
+      fail();
+    }
+    return true;
+  }
+
   function playClip(number) {
+    if (media) {
+      prepareClip(number);
+      const playingClip = playMedia(prepared.blob);
+      prepareClip(number + 1);
+      return playingClip;
+    }
     const source = audio.createBufferSource();
     source.buffer = buffer;
     source.connect(audio.destination);
@@ -113,8 +189,8 @@
       pending = undefined;
       return;
     }
-    const useClip = number <= clipCount && buffer && audio?.state === "running";
-    if (number <= clipCount && !useClip && age < waitForClipMs && audio) {
+    const useClip = number <= clipCount && buffer && (media || audio?.state === "running");
+    if (number <= clipCount && !useClip && age < waitForClipMs && (media || audio)) {
       wakeup = setTimeout(drain, waitForClipMs - age);
       return;
     }
@@ -125,7 +201,7 @@
     try {
       if (playLocalSpeech(number)) return;
     } catch {}
-    feedback(unavailable);
+    feedback(media ? mediaUnavailable : unavailable);
   }
 
   function audioStateChanged() {
@@ -149,6 +225,12 @@
 
   function start() {
     activated = true;
+    if (media) {
+      // Safari grants playback to the element started in the tap. Reuse it for every rep.
+      if (!playing) playMedia(wave(sampleRate / 20, () => 0));
+      try { loadClips(); } catch {}
+      return;
+    }
     if (!AudioContext) return;
     try {
       if (!audio || audio.state === "closed") {
@@ -172,6 +254,7 @@
 
   function cameraReady() {
     cameraRunning = true;
+    if (media && retry) retry.hidden = false;
     recoverAudio();
   }
 
@@ -188,6 +271,7 @@
     playing = undefined;
     clearTimeout(cue.deadline);
     try { cue.stop(); } catch {}
+    cue.release?.();
     drain();
   }
 
@@ -204,8 +288,16 @@
     lastCount = Number.isSafeInteger(baseline) && baseline >= 0 ? baseline : 0;
   }
 
-  if (AudioContext) fetchClips();
-  retry?.addEventListener("click", start);
+  if (AudioContext || media) fetchClips();
+  if (retry && media) retry.textContent = "Test count audio";
+  retry?.addEventListener("click", () => {
+    if (!media) return start();
+    if (playing) return;
+    const length = sampleRate * .18;
+    const tone = wave(length, i => .32 * Math.sin(Math.PI * i / length) * Math.sin(2 * Math.PI * 523 * i / sampleRate));
+    playMedia(tone, "Sound test started. If it was silent, check your iPhone media volume and playback output.");
+    try { loadClips(); } catch {}
+  });
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible") recoverAudio();
   });

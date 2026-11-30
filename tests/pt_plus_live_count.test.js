@@ -6,11 +6,12 @@ const vm = require("node:vm");
 
 const script = fs.readFileSync(path.join(__dirname, "../apps/pt-plus-live/live-count.js"), "utf8");
 
-function browser({webAudio = true, voices = [], failAudio = false, failSpeech = false} = {}) {
+function browser({webAudio = true, voices = [], failAudio = false, failSpeech = false, applePhone = false} = {}) {
   const status = {textContent: "", hidden: true};
   const retry = {hidden: true, addEventListener(_, callback) { this.click = callback; }};
-  const calls = {assets: [], resumes: 0, sources: [], speech: [], cancelled: 0};
+  const calls = {assets: [], resumes: 0, sources: [], speech: [], cancelled: 0, media: [], revoked: []};
   let context;
+  let media;
   const document = new EventTarget();
   const elements = {"live-audio-status": status, "live-audio-retry": retry};
   document.getElementById = id => elements[id];
@@ -47,8 +48,38 @@ function browser({webAudio = true, voices = [], failAudio = false, failSpeech = 
     }
   }
 
+  const urls = new Map();
+  let nextURL = 0;
+  class MockMedia {
+    constructor() { media = this; }
+    play() {
+      this.ended = false;
+      calls.media.push(urls.get(this.src));
+      return this.blocked ? Promise.reject(Error("Gesture required")) : Promise.resolve();
+    }
+    pause() { this.paused = true; }
+    end() {
+      this.ended = true;
+      this.onended?.();
+    }
+  }
+
   const window = {
     AudioContext: webAudio ? MockAudioContext : undefined,
+    navigator: {userAgent: applePhone ? "Mozilla/5.0 (iPhone)" : "Chromium"},
+    Audio: MockMedia,
+    OfflineAudioContext: class {
+      constructor(channels, _, rate) {
+        assert.equal(channels, 1);
+        assert.equal(rate, 24000);
+      }
+      decodeAudioData() {
+        const pcm = new Float32Array(125 * 24000);
+        pcm[0] = .25;
+        pcm[30000] = -.5;
+        return Promise.resolve({duration: 125, getChannelData: () => pcm});
+      }
+    },
     fetch(url) {
       calls.assets.push(url);
       return Promise.resolve({ok: true, arrayBuffer: () => new ArrayBuffer(16)});
@@ -65,9 +96,16 @@ function browser({webAudio = true, voices = [], failAudio = false, failSpeech = 
   };
   vm.runInNewContext(script, {
     window, document, performance, AbortSignal,
-    setTimeout, clearTimeout,
+    setTimeout, clearTimeout, Blob, URL: {
+      createObjectURL(blob) {
+        const url = "blob:test/" + nextURL++;
+        urls.set(url, blob);
+        return url;
+      },
+      revokeObjectURL(url) { calls.revoked.push(url); urls.delete(url); },
+    },
   });
-  return {player: window.ptLiveCount, calls, status, retry, document, context: () => context};
+  return {player: window.ptLiveCount, calls, status, retry, document, context: () => context, media: () => media};
 }
 
 const settle = () => new Promise(resolve => setImmediate(resolve));
@@ -215,4 +253,60 @@ test("a foreground gesture can recover blocked speech without replaying interrup
   context().setState("interrupted");
   document.dispatchEvent(new Event("visibilitychange"));
   assert.equal(calls.resumes, 3);
+});
+
+test("iPhone primes one media element and plays separate WAVs from the existing sprite", async () => {
+  const {player, calls, retry, media} = browser({applePhone: true});
+  player.start();
+  assert.equal(calls.media.length, 1, "play is invoked synchronously in the start gesture");
+  assert.equal(calls.resumes, 0, "iPhone uses the media pipeline with offline decoding");
+  const warmup = new Uint8Array(await calls.media[0].arrayBuffer());
+  assert.ok(warmup.subarray(44).every(value => value === 0));
+  media().end();
+  player.cameraReady();
+  await settle();
+  assert.equal(retry.hidden, false);
+
+  player.count(1);
+  player.count(1);
+  media().end();
+  player.count(2);
+  assert.equal(calls.media.length, 3);
+  const numbers = await Promise.all(calls.media.slice(1).map(async blob => {
+    assert.equal(blob.type, "audio/wav");
+    const wav = new DataView(await blob.arrayBuffer());
+    assert.equal(wav.getUint32(0), 0x52494646);
+    assert.equal(wav.getUint32(24, true), 24000);
+    assert.equal(wav.getUint32(40, true), 60000);
+    return wav.getInt16(44, true);
+  }));
+  assert.deepEqual(numbers, [8192, -16384]);
+  player.pause();
+  assert.equal(media().paused, true);
+  assert.equal(calls.revoked.length, 3);
+  assert.equal(retry.hidden, true);
+  assert.deepEqual(calls.assets, ["/squat-counts.mp3"]);
+});
+
+test("iPhone autoplay failure leaves an optional sound test without repeating a count", async () => {
+  const {player, calls, status, retry, media} = browser({applePhone: true});
+  player.start();
+  await settle();
+  media().end();
+  player.cameraReady();
+  media().blocked = true;
+  player.count(1);
+  await settle();
+  assert.match(status.textContent, /Tap Test count audio/);
+
+  media().blocked = false;
+  retry.click();
+  await settle();
+  assert.match(status.textContent, /Sound test started/);
+  media().end();
+  player.count(1);
+  assert.equal(calls.media.length, 3, "the sound test does not replay count one");
+  player.count(2);
+  assert.equal(calls.media.length, 4);
+  media().end();
 });
