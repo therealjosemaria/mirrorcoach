@@ -80,7 +80,8 @@ class DirectViewProfile:
 class PartialSquatProfile:
     """Track a visible shoulder, hip and knee from a short standing reference."""
 
-    def __init__(self):
+    def __init__(self, *, require_thigh_return=False):
+        self.require_thigh_return = require_thigh_return
         self.side = None
         self.standing = []
         self.anchor = None
@@ -135,6 +136,12 @@ class PartialSquatProfile:
         shoulder_drop = (shoulder[1] - upper[1]) / span
         thigh_compression = ((lower[1] - pelvis[1]) - (knee[1] - hip[1])) / span
         upright = abs(hip_drop) <= .09 and abs(shoulder_drop) <= .12 and abs(thigh_compression) <= .09
+        if upright and self.require_thigh_return:
+            # The hip can return to its starting height before the thigh is
+            # back under it. Match the standing thigh's direction as well.
+            current_thigh = (knee[0] - hip[0], knee[1] - hip[1])
+            standing_thigh = (lower[0] - pelvis[0], lower[1] - pelvis[1])
+            upright = dist(current_thigh, standing_thigh) <= .07 * span
         self.upright_frames = min(2, self.upright_frames + 1) if upright else 0
         if self.upright_frames == 2:
             return 180.

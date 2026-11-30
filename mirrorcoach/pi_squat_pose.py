@@ -205,7 +205,7 @@ class PiSquatPose:
         self.partial_active = False
         self.full_view_depth_observed = False
         self.recent_body = deque(maxlen=6)
-        self.live_partial_profile = PartialSquatProfile()
+        self.live_partial_profile = PartialSquatProfile(require_thigh_return=True)
         self.live_partial_rep = False
 
     def close(self):
@@ -261,6 +261,7 @@ class PiSquatPose:
         # primary profile loses a landmark. Never establish it in mid-descent.
         profile = self.live_partial_profile
         partial = None
+        observed = None
         if profile.anchor is not None:
             if points:
                 partial = self.observe_partial_squat(points, quality.copy(), width / height, profile=profile)
@@ -268,14 +269,24 @@ class PiSquatPose:
                 profile.miss()
             if (allow_upper_occlusion and partial is not None and partial.framed
                     and (self.live_partial_rep or not all_count_landmarks_inside(points))):
-                # Use the same visible chain through the observed return, so
-                # a shoe reappearing mid-rep doesn't mix two return signals.
-                self.live_partial_rep = partial.angle < UPRIGHT_ANGLE
-                return partial
+                if (not self.live_partial_rep and self.angle_profile.mode == "side"
+                        and all(inside_direct_view(points[i]) for i in (0, *TORSO))):
+                    # A calibrated profile can use one leg even when the
+                    # opposite landmarks are hidden. Prefer that measured angle.
+                    observed = self._observe_landmarks(points, world, width, height, quality,
+                                                       allow_upper_occlusion=allow_upper_occlusion)
+                    if observed.framed and observed.angle is not None:
+                        return observed
+                # A reappearing shoe doesn't switch the measurement while
+                # the fallback is verifying its own return to standing.
+                if observed is None or not observed.replay_view_changed:
+                    self.live_partial_rep = partial.angle < UPRIGHT_ANGLE
+                    return partial
             self.live_partial_rep = False
 
-        observed = self._observe_landmarks(points, world, width, height, quality,
-                                           allow_upper_occlusion=allow_upper_occlusion)
+        if observed is None:
+            observed = self._observe_landmarks(points, world, width, height, quality,
+                                               allow_upper_occlusion=allow_upper_occlusion)
         if self.live_partial_profile.anchor is None:
             if (observed.framed and observed.angle is not None and observed.angle >= UPRIGHT_ANGLE
                     and all_count_landmarks_inside(points)

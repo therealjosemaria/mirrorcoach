@@ -122,7 +122,7 @@ class PhonePartialSquatTest(TestCase):
             events.extend(result["events"])
             return result
 
-        def feed(phases, hidden=()):
+        def feed(phases, hidden=(), *, knee_forward=0.):
             for depth in phases:
                 image_points[:] = [SimpleNamespace(x=.5, y=.5, z=0., visibility=.95) for _ in range(33)]
                 world_points[:] = [SimpleNamespace(x=0., y=0., z=0.) for _ in range(33)]
@@ -130,7 +130,8 @@ class PhonePartialSquatTest(TestCase):
                 for side, x in enumerate((.37, .58)):
                     image_points[11 + side].x, image_points[11 + side].y = x, .24 + .16 * depth
                     image_points[23 + side].x, image_points[23 + side].y = x, .43 + .22 * depth
-                    image_points[25 + side].x, image_points[25 + side].y = x + .17 * depth, .66 + .02 * depth
+                    image_points[25 + side].x = x + .17 * depth + knee_forward
+                    image_points[25 + side].y = .66 + .02 * depth
                     for index in (27, 29, 31):
                         image_points[index + side].x, image_points[index + side].y = x, .87
                     world_points[23 + side].x = -.13 if side == 0 else .13
@@ -156,6 +157,9 @@ class PhonePartialSquatTest(TestCase):
 
         feed(descent[:2])
         feed(descent[2:] + ascent, occluded)
+        # Hip height alone can look upright while the visible thigh is
+        # still forward. Keep the rep open until that thigh has returned.
+        feed((0.,) * 3, occluded, knee_forward=.075)
         self.assertEqual(self.session.current, 1)
         feed(stand, occluded)
         self.assertEqual(self.session.current, 2)
