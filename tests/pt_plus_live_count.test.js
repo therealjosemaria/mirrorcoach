@@ -185,31 +185,37 @@ test("blocked iPhone playback does not start the three-rep reminder gap", async 
   media().end(); player.pause();
 });
 
-test("a correction resolved within three reps stays quiet until newly warranted", async () => {
+test("a resolved issue can be corrected immediately if it recurs; persistent recurrence waits", async () => {
   for (const [component, cue] of Object.entries({
     stance: "Place your feet about shoulder-width apart.",
     hips: "As you lower, move your hips back.",
     torso: "As you squat, lift your chest and keep it facing forward.",
   })) {
-    const {player, calls} = browser();
+    const time = fakeTime();
+    const {player, calls} = browser(time);
     player.start(); player.cameraReady(); await settle();
     player.observeReps(1);
     player.observeCorrectionEvidence({[component]: "warranted"});
     player.correction(cue);
     assert.equal(calls.sources.length, 1, `${component}: initial cue plays`);
     calls.sources[0].end();
+    time.advance(5001);
     player.observeReps(2);
     player.observeCorrectionEvidence({[component]: "cleared"});
-    player.observeCorrectionEvidence({[component]: "warranted"});
-    player.correction(cue);
-    assert.equal(calls.sources.length, 1, `${component}: early recurrence waits`);
     player.observeCorrectionEvidence({[component]: "cleared"});
-    player.observeReps(4);
     player.correction(cue);
     assert.equal(calls.sources.length, 1, `${component}: resolved correction stays quiet`);
     player.observeCorrectionEvidence({[component]: "warranted"});
     player.correction(cue);
-    assert.equal(calls.sources.length, 2, `${component}: a fresh warranted correction is eligible`);
+    assert.equal(calls.sources.length, 2, `${component}: recurrence plays without waiting three reps`);
+    calls.sources[1].end();
+    time.advance(5001);
+    player.observeReps(4);
+    player.correction(cue);
+    assert.equal(calls.sources.length, 2, `${component}: persistent issue waits three reps`);
+    player.observeReps(5);
+    player.correction(cue);
+    assert.equal(calls.sources.length, 3, `${component}: persistent reminder at three reps`);
     player.pause();
   }
 });
@@ -824,6 +830,63 @@ function testStorage() {
     removeItem: key => values.delete(key),
   };
 }
+
+test("resolution clears only its own reminder history and survives a same-workout reload", async () => {
+  const storage = testStorage();
+  const id = "11111111-1111-4111-8111-111111111111";
+  const key = "pt-plus-correction-history-v1";
+  storage.setItem(key, JSON.stringify({workoutId: id, components: {stance: 1, hips: 1, torso: 1}}));
+  const first = browser({storage});
+  first.player.reset(2, false, 2, id);
+  first.player.start(); first.player.cameraReady(); await settle();
+  first.player.observeCorrectionEvidence({stance: "cleared"});
+  first.player.observeCorrectionEvidence({stance: "cleared"});
+  assert.deepEqual(JSON.parse(storage.getItem(key)), {workoutId: id, components: {hips: 1, torso: 1}});
+  first.player.observeCorrectionEvidence({stance: "unknown"});
+  first.player.correction("Place your feet about shoulder-width apart.");
+  assert.equal(first.calls.sources.length, 0, "unknown cannot resurrect a cleared candidate");
+  first.player.pause();
+
+  const resumed = browser({storage});
+  resumed.player.reset(2, false, 2, id);
+  resumed.player.start(); resumed.player.cameraReady(); await settle();
+  resumed.player.observeCorrectionEvidence({stance: "warranted", hips: "unknown"});
+  resumed.player.correction("Place your feet about shoulder-width apart.");
+  assert.equal(resumed.calls.sources.length, 1, "a fresh recurrence is immediately eligible after reload");
+  resumed.calls.sources[0].end();
+  resumed.player.observeCorrectionEvidence({stance: "unknown", hips: "unknown"});
+  resumed.player.correction("As you lower, move your hips back.");
+  resumed.player.correction("Place your feet about shoulder-width apart.");
+  assert.equal(resumed.calls.sources.length, 1, "unknown does not clear either cooldown");
+  assert.deepEqual(JSON.parse(storage.getItem(key)), {workoutId: id, components: {stance: 2, hips: 1, torso: 1}});
+  resumed.player.pause();
+});
+
+test("cleared evidence cancels an unstarted iPhone recurrence without reviving its history", async () => {
+  const storage = testStorage(), time = fakeTime();
+  const id = "11111111-1111-4111-8111-111111111111";
+  const key = "pt-plus-correction-history-v1";
+  const cue = "As you squat, lift your chest and keep it facing forward.";
+  const {player, media, calls, caption} = browser({...time, storage, applePhone: true});
+  player.reset(0, true, 0, id);
+  player.start(); media().end(); player.cameraReady(); await settle();
+  player.observeReps(1); player.observeCorrectionEvidence({torso: "warranted"});
+  player.correction(cue); await settle(); media().end(); time.advance(5001);
+  player.observeReps(2); player.observeCorrectionEvidence({torso: "cleared"});
+  assert.deepEqual(JSON.parse(storage.getItem(key)), {workoutId: id, components: {}});
+  player.observeCorrectionEvidence({torso: "warranted"});
+  media().deferred = true; player.correction(cue);
+  const resolveOld = media().resolvePlay;
+  player.observeCorrectionEvidence({torso: "cleared"});
+  resolveOld(); await settle();
+  assert.equal(caption.hidden, true);
+  assert.deepEqual(JSON.parse(storage.getItem(key)), {workoutId: id, components: {}});
+  player.observeCorrectionEvidence({torso: "warranted"});
+  media().deferred = false; player.correction(cue); await settle();
+  assert.equal(calls.media.length, 4, "fresh warranted cue can still play");
+  assert.deepEqual(JSON.parse(storage.getItem(key)), {workoutId: id, components: {torso: 2}});
+  media().end(); player.pause();
+});
 
 test("a fresh browser instance restores only the matching workout's played correction history", async () => {
   const storage = testStorage();

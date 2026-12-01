@@ -37,7 +37,7 @@
   const speech = window.speechSynthesis;
   let audio, buffer, bytes, decoding, playing, pending, wakeup, prepared, lastCount = 0;
   let totalReps = 0, workoutId = null, activeCorrection, seriesCount = 0, nextCorrectionAt = 0, seriesKeepUntil = 0, currentEvidence = {};
-  const pendingCorrections = new Map(), lastPlayedRep = new Map();
+  const pendingCorrections = new Map(), lastPlayedRep = new Map(), lastKnownEvidence = new Map();
 
   function clearStoredHistory() {
     try { window.sessionStorage?.removeItem(historyKey); } catch {}
@@ -54,7 +54,7 @@
 
   function resumeHistory(id, total) {
     if (typeof id !== "string" || !workoutIdPattern.test(id)) {
-      if (workoutId !== null) { lastPlayedRep.clear(); totalReps = 0; }
+      if (workoutId !== null) { lastPlayedRep.clear(); lastKnownEvidence.clear(); totalReps = 0; }
       workoutId = null;
       clearStoredHistory();
       return;
@@ -62,6 +62,7 @@
     if (id === workoutId) return;
     workoutId = id;
     lastPlayedRep.clear();
+    lastKnownEvidence.clear();
     totalReps = 0;
     try {
       const record = JSON.parse(window.sessionStorage?.getItem(historyKey) || "null");
@@ -350,6 +351,7 @@
       const started = playCorrectionClip(item.text, () => {
         if (activeCorrection !== item || item.cancelled || !cameraRunning) return;
         lastPlayedRep.set(item.component, totalReps);
+        lastKnownEvidence.set(item.component, "warranted");
         persistHistory();
         seriesCount++;
       });
@@ -481,7 +483,8 @@
     if (!clean || clean.length > 140) return;
     const component = correctionComponents[clean];
     if (!component) { showUnspokenCorrection(clean); return; }
-    if (currentEvidence[component] === "cleared") return;
+    if (currentEvidence[component] === "cleared"
+        || (lastKnownEvidence.get(component) === "cleared" && currentEvidence[component] !== "warranted")) return;
     const item = {text: clean, component, at: performance.now()};
     if (!eligibleCorrection(item) || activeCorrection?.component === component) return;
     const existing = pendingCorrections.get(component);
@@ -503,12 +506,21 @@
     let stopPending = false;
     for (const component of ["stance", "hips", "torso"]) {
       if (evidence[component] === "cleared") {
+        // A clearly resolved issue starts a new episode if it recurs. Missing
+        // observations never reset history, and repeated clear frames are
+        // idempotent. Persist the removal for a same-workout page reload.
+        if (lastKnownEvidence.get(component) !== "cleared" && lastPlayedRep.delete(component)) {
+          persistHistory();
+        }
+        lastKnownEvidence.set(component, "cleared");
         pendingCorrections.delete(component);
         if (activeCorrection?.component === component && playing?.correction
             && (playing.continueWith || !playing.started)) {
           activeCorrection.cancelled = true;
           stopPending = true;
         }
+      } else if (evidence[component] === "warranted") {
+        lastKnownEvidence.set(component, "warranted");
       }
     }
     if (stopPending && playing) stopCue(playing);
@@ -546,7 +558,7 @@
     lastCount = Number.isSafeInteger(baseline) && baseline >= 0 ? baseline : 0;
     const safeTotal = Number.isSafeInteger(total) && total >= 0 ? total : 0;
     if (newWorkout) {
-      lastPlayedRep.clear(); totalReps = 0; clearStoredHistory();
+      lastPlayedRep.clear(); lastKnownEvidence.clear(); totalReps = 0; clearStoredHistory();
       workoutId = typeof id === "string" && workoutIdPattern.test(id) ? id : null;
     } else {
       resumeHistory(id, safeTotal);
@@ -569,7 +581,7 @@
   });
   window.addEventListener?.("pt-session-expired", () => {
     pause();
-    lastPlayedRep.clear(); totalReps = 0; workoutId = null; clearStoredHistory();
+    lastPlayedRep.clear(); lastKnownEvidence.clear(); totalReps = 0; workoutId = null; clearStoredHistory();
   });
   window.ptLiveCount = Object.freeze({start, cameraReady, count, correction, observeReps,
     observeCorrectionEvidence, pause, reset});
