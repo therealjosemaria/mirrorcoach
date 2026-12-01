@@ -9,8 +9,6 @@ from pathlib import Path
 from .pi_squat_guided import check
 from .pi_squat_session import Observation, UPRIGHT_ANGLE
 from .direct_view_geometry import DirectViewProfile, PartialSquatProfile, ReplayViewProfile, frontal_evidence, hip_turn
-from .person_selection import CoveragePersonSelector
-from .person_detection import FocusedPoseDetector
 
 MODEL_SHA = "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1"
 MODEL_NAME = "MediaPipe Pose Landmarker Full Tasks 1.2.3"
@@ -185,35 +183,16 @@ class PiSquatPose:
         self.replay_near_edge = replay_near_edge or self.browser_counting
         self.frontal_profile = frontal_profile
         self.phone_partial = self.browser_counting or (phone_partial and direct_view and frontal_profile and not replay_near_edge)
-        # The live path can compare two detected people. Existing offline and
-        # non-continuity paths keep their original single-pose behavior.
-        self.person_selector = CoveragePersonSelector() if self.live_continuity else None
         self.mp, self.np, self.image, self.features = mp, np, Image, features
         vision = mp.tasks.vision
-        multi = vision.PoseLandmarker.create_from_options(vision.PoseLandmarkerOptions(
+        self.detector = vision.PoseLandmarker.create_from_options(vision.PoseLandmarkerOptions(
             base_options=mp.tasks.BaseOptions(model_asset_path=str(path)),
-            running_mode=vision.RunningMode.IMAGE, num_poses=2 if self.live_continuity else 1, min_pose_detection_confidence=.5,
+            running_mode=vision.RunningMode.IMAGE, num_poses=1, min_pose_detection_confidence=.5,
             min_pose_presence_confidence=.5, output_segmentation_masks=False,
         ))
-        if self.live_continuity:
-            try:
-                single = vision.PoseLandmarker.create_from_options(vision.PoseLandmarkerOptions(
-                    base_options=mp.tasks.BaseOptions(model_asset_path=str(path)),
-                    running_mode=vision.RunningMode.IMAGE, num_poses=1, min_pose_detection_confidence=.5,
-                    min_pose_presence_confidence=.5, output_segmentation_masks=False,
-                ))
-            except BaseException:
-                multi.close()
-                raise
-            self.detector = FocusedPoseDetector(multi, single, mp, np)
-        else:
-            self.detector = multi
         self.reset()
 
-    def reset(self, *, keep_person=False):
-        if not keep_person and getattr(self, "person_selector", None) is not None:
-            self.person_selector.reset()
-            self.detector.reset()
+    def reset(self):
         self.side = None
         self.front_metrics = None
         self.angle_profile = ReplayViewProfile() if self.replay_near_edge else DirectViewProfile()
@@ -246,24 +225,14 @@ class PiSquatPose:
                 cut = ((self.replay_near_edge or self.partial_profile.anchor is not None)
                        and replay_scene_changed(self.previous_frame_scene, scene, self.np))
                 if cut:
-                    # A scene cut already invalidates the current rep. Start
-                    # person acquisition afresh as well; a lock from the old
-                    # scene must not reject the clearly visible new subject.
                     self.reset()
         quality = pixel_checks(rgb, self.np)
         result = self.detector.detect(self.mp.Image(image_format=self.mp.ImageFormat.SRGB, data=rgb))
-        points, world, person_uncertain = self._select_pose(result)
+        points = [(p.x, p.y, p.z, p.visibility) for p in result.pose_landmarks[0]] if len(result.pose_landmarks) == 1 else None
+        world = [(p.x, p.y, p.z) for p in result.pose_world_landmarks[0]] if len(result.pose_world_landmarks) == 1 else None
         if self.replay_near_edge:
             quality = replay_subject_checks(rgb, points, quality, self.np)
-        if person_uncertain:
-            # Do not feed any candidate's geometry through the motion model.
-            # The session may briefly hold an existing partial rep only until
-            # this same geometric track is uniquely matched again.
-            quality.update({name: check("unknown", "Waiting to identify the same person.")
-                            for name in ("body", "center", "landmarks")})
-            observed = Observation(None, False, quality=quality, person_uncertain=True)
-        else:
-            observed = self.observe_landmarks(points, world, width, height, quality, allow_upper_occlusion=allow_upper_occlusion)
+        observed = self.observe_landmarks(points, world, width, height, quality, allow_upper_occlusion=allow_upper_occlusion)
         if coaching_sample:
             observed = replace(observed, coaching_input=(points, world, (width, height), quality.copy()))
         if diagnostic_sample:
@@ -310,33 +279,6 @@ class PiSquatPose:
         if quality["blur"]["state"] == quality["light"]["state"] == "green" and confirmed_crop(points, bounds):
             return replace(observed, confirmed_crop=True, replay_pose_continuity=False)
         return observed
-
-    def _select_pose(self, result):
-        """Return aligned 2-D/world poses, or no observation on uncertain identity."""
-        image_poses = result.pose_landmarks
-        world_poses = result.pose_world_landmarks
-        if getattr(self, "person_selector", None) is None:
-            # Preserve the original independent image/world availability for
-            # all non-live callers and their existing partial-pose behavior.
-            points = ([(p.x, p.y, p.z, p.visibility) for p in image_poses[0]]
-                      if len(image_poses) == 1 else None)
-            world = ([(p.x, p.y, p.z) for p in world_poses[0]]
-                     if len(world_poses) == 1 else None)
-            return points, world, False
-        else:
-            if len(image_poses) != len(world_poses):
-                self.detector.note_selection(None)
-                return None, None, True
-            images = [[(p.x, p.y, p.z, p.visibility) for p in pose] for pose in image_poses]
-            choice = self.person_selector.choose(images)
-            if choice.index is None:
-                self.detector.note_selection(None)
-                return None, None, True
-            index = choice.index
-        points = [(p.x, p.y, p.z, p.visibility) for p in image_poses[index]]
-        world = [(p.x, p.y, p.z) for p in world_poses[index]]
-        self.detector.note_selection(points)
-        return points, world, False
 
     def observe_landmarks(self, points, world, width, height, quality, *, allow_upper_occlusion=False):
         if not self.live_continuity:
@@ -386,7 +328,7 @@ class PiSquatPose:
         self.front_metrics = None
         if not points:
             if self.replay_near_edge:
-                self.reset(keep_person=True)
+                self.reset()
             elif self.phone_partial:
                 self.partial_profile.miss()
             camera_check = pose_checks(None)
@@ -431,14 +373,14 @@ class PiSquatPose:
                 self.angle_profile.calibrate_oblique(turn, knees, points)
                 if self.angle_profile.mode == "oblique":
                     if turn > .80 or not self.angle_profile.oblique_feet_planted(points):
-                        self.reset(keep_person=True)
+                        self.reset()
                         return Observation(None, False, quality=quality, replay_view_changed=True)
                     angle = self.angle_profile.oblique_angle(knees, points)
                     return Observation(angle, angle is not None, quality=quality, confirm_upright=True,
                                        replay_setup_pose=True,
                                        replay_view_changed=prior_view not in (None, "oblique"))
             elif self.angle_profile.mode == "oblique":
-                self.reset(keep_person=True)
+                self.reset()
                 return Observation(None, False, quality=quality, replay_view_changed=True)
             if not usable:
                 self.angle_profile.oblique_standing.clear()
@@ -585,7 +527,7 @@ class PiSquatPose:
             self.angle_profile.upper_leg_standing.clear()
             self.angle_profile.upper_leg_upright = 0
             if self.replay_upper_loss >= 4:
-                self.reset(keep_person=True)
+                self.reset()
             if prior_view in ("side", "upper-leg"):
                 return Observation(None, False, quality=quality)
             return None

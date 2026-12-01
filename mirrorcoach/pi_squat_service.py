@@ -74,10 +74,6 @@ class SquatDevelopment:
     def reset_live_workout(self):
         """Clear the component state only at a genuinely new workout."""
         self.workout_id = str(uuid4())
-        # A newly selected workout is a new person-selection boundary. Do not
-        # reset that selection for ordinary missing frames or view changes.
-        if getattr(self.pose, "live_continuity", False) and hasattr(self.pose, "reset"):
-            self.pose.reset()
         for coach in (self.live_stance_hip, self.live_torso_coach):
             if coach is not None:
                 getattr(coach, "reset_workout", coach.reset)()
