@@ -91,7 +91,11 @@ class LiveStanceHip:
             self.stance_clear_run = self.stance_clear_run + 1 if result["relationship"] in ("matches", "wider") else 0
             if self.stance_run >= 3:
                 self.last_evidence["stance"] = "warranted"
-                if self.last_stance_offer is None or timestamp - self.last_stance_offer >= CANDIDATE_INTERVAL - 1e-9:
+                # Wait for the first completed squat in this workout; camera
+                # tracking resets must not reset the workout's rep history.
+                completed = getattr(session, "current", 0) + sum(getattr(session, "previous_sets", ()))
+                if (completed >= 1 and (self.last_stance_offer is None
+                        or timestamp - self.last_stance_offer >= CANDIDATE_INTERVAL - 1e-9)):
                     output.append({"component": "stance", "text": STANCE_LIVE_CUE})
                     self.last_stance_offer = timestamp
             elif self.stance_clear_run >= 3:

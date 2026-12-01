@@ -1,4 +1,7 @@
 import base64
+import copy
+import json
+from pathlib import Path
 import unittest
 from unittest.mock import Mock
 from uuid import UUID, uuid4
@@ -6,9 +9,51 @@ from uuid import UUID, uuid4
 from mirrorcoach.pi_squat_guided import FRAME_CHECKS
 from mirrorcoach.pi_squat_service import SquatDevelopment
 from mirrorcoach.pi_squat_session import Observation
+from mirrorcoach.live_stance_hip import LiveStanceHip
 
 
 class LiveCoachingPipelineTest(unittest.TestCase):
+    def test_real_stance_coach_waits_for_counted_first_rep(self):
+        source = Path(__file__).resolve().parents[1] / "benchmarks/training-runs/2026-11-04/stance-transfer-v1/reference.json"
+        data = json.loads(source.read_text())
+        points = copy.deepcopy(data["points"])
+        midpoint = (points[27][0] + points[28][0]) / 2
+        for index in (27, 28):
+            points[index][0] = midpoint + (points[index][0] - midpoint) * .5
+        world = [[0., 0., 0.] for _ in range(33)]
+        world[23], world[24] = [-.1, 0., 0.], [.1, 0., 0.]
+        checks = {name: {"state": "green", "reason": "visible"} for name in FRAME_CHECKS}
+
+        class Pose:
+            live_continuity = True
+            browser_counting = True
+            angle = 180.
+            def reset(self):
+                pass
+            def __call__(self, image, **options):
+                return Observation(self.angle, True, quality=checks, full_body_landmarks_inside=True,
+                                   coaching_input=(points, world, data["image_size"], checks))
+
+        now, pose = [1.], Pose()
+        app = SquatDevelopment(pose, clock=lambda: now[0], split_voice=True,
+                               phone_tracking=True, manual_counting=True, continuous_counting=True)
+        app.live_stance_hip = LiveStanceHip()
+        generation = str(uuid4())
+        app.dispatch("/v1/preview", {"generation": generation})
+        app.dispatch("/v1/control/begin", {"generation": generation,
+                                             "revision": app.status()["workout"]["revision"]})
+        packets = []
+        for sequence, angle in enumerate([180.] * 8 + [80.] * 10 + [180.] * 12):
+            pose.angle = angle
+            now[0] = 1. + sequence * .1
+            packets.append(app.dispatch("/v1/frame", {"generation": generation, "sequence": sequence,
+                               "seconds": sequence * .1, "jpeg": base64.b64encode(b"frame").decode()}))
+        self.assertEqual(packets[-1]["current_reps"], 1)
+        stance = [(row["current_reps"], e["text"]) for row in packets for e in row["events"]
+                  if e["kind"] == "correction" and e["text"] == "Place your feet about shoulder-width apart."]
+        self.assertTrue(stance)
+        self.assertTrue(all(rep >= 1 for rep, _ in stance))
+
     def test_new_workout_clears_component_reminder_state(self):
         app = SquatDevelopment(None, clock=lambda: 1., split_voice=True,
                                phone_tracking=True, manual_counting=True, continuous_counting=True)

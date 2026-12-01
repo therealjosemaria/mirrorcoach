@@ -10,7 +10,7 @@ from mirrorcoach.live_stance_hip import LiveStanceHip
 REPO = Path(__file__).resolve().parents[1]
 REFERENCE = REPO / "benchmarks/training-runs/2026-11-04/stance-transfer-v1/reference.json"
 QUALITY = {"light": {"state": "green"}, "blur": {"state": "green"}}
-SESSION = SimpleNamespace(started=True, current=0)
+SESSION = SimpleNamespace(started=True, current=1, previous_sets=())
 
 
 class LiveStanceHipTests(unittest.TestCase):
@@ -44,6 +44,46 @@ class LiveStanceHipTests(unittest.TestCase):
         self.assertEqual(len(events), 1)
         self.assertEqual(events[0]["component"], "stance")
         self.assertEqual(events[0]["text"], "Place your feet about shoulder-width apart.")
+
+    def test_narrow_stance_waits_until_first_completed_rep(self):
+        points = copy.deepcopy(self.points)
+        midpoint = (points[27][0] + points[28][0]) / 2
+        for index in (27, 28):
+            points[index][0] = midpoint + (points[index][0] - midpoint) * .5
+        session = SimpleNamespace(started=True, current=0, previous_sets=(), lowered=False)
+        data = (points, self.world, self.size, QUALITY)
+        for i in range(8):
+            self.assertEqual(self.coach.observe(i * .1, data, session), [])
+        self.assertEqual(self.coach.last_evidence["stance"], "warranted")
+        self.assertIsNone(self.coach.last_stance_offer)
+        session.current = 1
+        self.assertEqual(self.coach.observe(.8, data, session), [
+            {"component": "stance", "text": "Place your feet about shoulder-width apart."}])
+
+        # A camera reset or a new set retains completed workout history.
+        self.coach.reset()
+        session.current, session.previous_sets = 0, (1,)
+        events = [item for i in range(3) for item in self.coach.observe(1 + i * .1, data, session)]
+        self.assertEqual(len(events), 1)
+
+        # A new workout has no completed reps, even with the same camera.
+        self.coach.reset_workout()
+        session.previous_sets = ()
+        for i in range(4):
+            self.assertEqual(self.coach.observe(2 + i * .1, data, session), [])
+
+    def test_pre_rep_narrow_stance_does_not_survive_a_visible_correction(self):
+        narrow = copy.deepcopy(self.points)
+        midpoint = (narrow[27][0] + narrow[28][0]) / 2
+        for index in (27, 28):
+            narrow[index][0] = midpoint + (narrow[index][0] - midpoint) * .5
+        session = SimpleNamespace(started=True, current=0, previous_sets=(), lowered=False)
+        for i in range(3):
+            self.assertEqual(self.coach.observe(i * .1, (narrow, self.world, self.size, QUALITY), session), [])
+        session.current = 1
+        for i in range(3, 7):
+            self.assertEqual(self.coach.observe(i * .1, (self.points, self.world, self.size, QUALITY), session), [])
+        self.assertEqual(self.coach.last_evidence["stance"], "cleared")
 
     def test_narrow_stance_offers_fresh_evidence_at_most_once_per_second(self):
         points = copy.deepcopy(self.points)
@@ -118,6 +158,20 @@ class LiveStanceHipTests(unittest.TestCase):
         bent[23][1] = .50
         bent[25][0] = .42
         events = [event for i in range(1, 6) for event in self.call(i * .1, bent)]
+        self.assertEqual([event["component"] for event in events], ["hips"])
+
+    def test_first_rep_gate_does_not_suppress_hip_correction(self):
+        self.world[23], self.world[24] = [0., 0., -.1], [0., 0., .1]
+        points = copy.deepcopy(self.points)
+        for index, xy in {23: (.35, .43), 25: (.35, .65), 27: (.35, .87),
+                          29: (.34, .88), 31: (.39, .88)}.items():
+            points[index][:2] = xy
+            points[index][3] = .99
+        session = SimpleNamespace(started=True, current=0, previous_sets=(), lowered=False)
+        self.assertEqual(self.coach.observe(0., (points, self.world, self.size, QUALITY), session), [])
+        bent = copy.deepcopy(points)
+        bent[23][1], bent[25][0] = .50, .42
+        events = self.coach.observe(.1, (bent, self.world, self.size, QUALITY), session)
         self.assertEqual([event["component"] for event in events], ["hips"])
 
     def test_real_healthfx_front_samples_have_the_expected_setup_correction(self):
