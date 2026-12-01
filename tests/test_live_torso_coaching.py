@@ -35,7 +35,99 @@ class LiveTorsoTests(unittest.TestCase):
         self.assertIsNone(observe(pose(depth=True), .8, 1)["correction"])
         self.assertIsNone(observe(None, 1., 1)["correction"])
         self.assertIsNone(observe(pose(depth=True), 1.2, 1)["correction"])
-        self.assertEqual(observe(pose(depth=True), 1.4, 1)["correction"], "Lift your chest a little.")
+        self.assertIsNone(observe(pose(), 1.4, 1)["correction"])
+        self.assertIsNone(observe(pose(depth=True), 1.6, 1)["correction"])
+        self.assertEqual(observe(pose(depth=True), 1.8, 1)["correction"], "Lift your chest a little.")
+
+    def test_known_facing_survives_missing_feet_when_required_points_remain_visible(self):
+        c = LiveTorsoCoach(Bank())
+        q = {name: {"state": "green"} for name in ("light", "blur")}
+        c.observe(pose(), None, (640, 480), q, 0., "one", 0)
+        self.assertEqual(c.selected, ("left", "image_right"))
+        partial = pose(depth=True)
+        for index in (29, 30, 31, 32):
+            partial[index][3] = 0.
+        self.assertIsNone(c.observe(partial, None, (640, 480), q, .2, "one", 0)["correction"])
+        self.assertEqual(c.observe(partial, None, (640, 480), q, .4, "one", 0)["correction"],
+                         "Lift your chest a little.")
+        expected = projected_features(pose(depth=True), (640, 480), "image_right", "left")
+        actual = projected_features(partial, (640, 480), "image_right", "left", require_foot=False)
+        self.assertEqual(actual["features"], expected["features"])
+        self.assertEqual(actual["torso_degrees"], expected["torso_degrees"])
+
+    def test_missing_measured_joint_never_creates_a_correction(self):
+        q = {name: {"state": "green"} for name in ("light", "blur")}
+        for index in (11, 12, 23, 24, 25, 27):
+            with self.subTest(index=index):
+                c = LiveTorsoCoach(Bank())
+                c.observe(pose(), None, (640, 480), q, 0., "one", 0)
+                partial = pose(depth=True)
+                partial[index][3] = 0.
+                self.assertIsNone(c.observe(partial, None, (640, 480), q, .2, "one", 0)["correction"])
+                self.assertIsNone(c.observe(partial, None, (640, 480), q, .4, "one", 0)["correction"])
+
+    def test_brief_unknown_or_bad_quality_preserves_side_but_clears_cue_evidence(self):
+        q = {name: {"state": "green"} for name in ("light", "blur")}
+        for mode in ("missing_pose", "missing_shoulder", "bad_light"):
+            with self.subTest(mode=mode):
+                c = LiveTorsoCoach(Bank())
+                c.observe(pose(), None, (640, 480), q, 0., "one", 0)
+                self.assertIsNone(c.observe(pose(depth=True), None, (640, 480), q, .2, "one", 0)["correction"])
+                bad = pose(depth=True)
+                bad_quality = {k: dict(v) for k, v in q.items()}
+                if mode == "missing_pose":
+                    bad = None
+                elif mode == "missing_shoulder":
+                    bad[11][3] = 0.
+                else:
+                    bad_quality["light"]["state"] = "red"
+                self.assertIsNone(c.observe(bad, None, (640, 480), bad_quality, .4, "one", 0)["correction"])
+                self.assertEqual(c.selected, ("left", "image_right"))
+                partial = pose(depth=True)
+                for index in (29, 30, 31, 32):
+                    partial[index][3] = 0.
+                self.assertIsNone(c.observe(partial, None, (640, 480), q, .6, "one", 0)["correction"])
+                self.assertEqual(c.observe(partial, None, (640, 480), q, .8, "one", 0)["correction"],
+                                 "Lift your chest a little.")
+
+    def test_prolonged_view_uncertainty_requires_a_fresh_standing_selection(self):
+        q = {name: {"state": "green"} for name in ("light", "blur")}
+        c = LiveTorsoCoach(Bank())
+        c.observe(pose(), None, (640, 480), q, 0., "one", 0)
+        for t in (.2, .4, .6, .8):
+            self.assertIsNone(c.observe(None, None, (640, 480), q, t, "one", 0)["correction"])
+        self.assertIsNone(c.selected)
+        self.assertIsNone(c.observe(pose(depth=True), None, (640, 480), q, 1., "one", 0)["correction"])
+        self.assertIsNone(c.observe(pose(depth=True), None, (640, 480), q, 1.2, "one", 0)["correction"])
+
+    def test_lost_view_generation_gap_or_visible_reversal_requires_standing_again(self):
+        q = {name: {"state": "green"} for name in ("light", "blur")}
+        for mode in ("gap", "generation", "frontal", "reverse", "resize"):
+            with self.subTest(mode=mode):
+                c = LiveTorsoCoach(Bank())
+                c.observe(pose(), None, (640, 480), q, 0., "one", 0)
+                if mode == "gap":
+                    c.observe(pose(depth=True), None, (640, 480), q, 1., "one", 0)
+                    t, generation = 1.2, "one"
+                elif mode == "generation":
+                    c.observe(pose(depth=True), None, (640, 480), q, .2, "two", 0)
+                    t, generation = .4, "two"
+                else:
+                    changed = pose(depth=True)
+                    size = (640, 480)
+                    if mode == "frontal":
+                        changed[11][0], changed[12][0] = .2, .8
+                    elif mode == "reverse":
+                        changed[31][0], changed[32][0] = .44, .46
+                    else:
+                        size = (480, 640)
+                    c.observe(changed, None, size, q, .2, "one", 0)
+                    t, generation = .4, "one"
+                partial = pose(depth=True)
+                for index in (29, 30, 31, 32):
+                    partial[index][3] = 0.
+                self.assertIsNone(c.observe(partial, None, (640, 480), q, t, generation, 0)["correction"])
+                self.assertIsNone(c.observe(partial, None, (640, 480), q, t + .2, generation, 0)["correction"])
 
     def test_projected_features_equal_the_frozen_reference_implementation(self):
         path = Path(__file__).resolve().parents[1] / "benchmarks/training-runs/2026-11-06/reference-posture-run-v1/features.py"

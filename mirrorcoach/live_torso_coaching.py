@@ -9,13 +9,15 @@ CHAIN = {"left": (23, 25, 27, 29, 31), "right": (24, 26, 28, 30, 32)}
 TORSO = (11, 12, 23, 24)
 
 
-def projected_features(points, size, facing, side):
+def projected_features(points, size, facing, side, *, require_foot=True):
     """Calculate the frozen reference model's four features and torso angle."""
     if facing not in ("image_left", "image_right") or side not in CHAIN:
         raise ValueError("Visible side and facing are required")
     if points is None or len(points) != 33 or len(size) != 2 or min(size) <= 0:
         raise ValueError("Complete landmark array and image size required")
-    required = set(CHAIN[side]) | set(TORSO)
+    # Feet establish facing, but heel/toe coordinates are not used by any of
+    # the four frozen reference features or the torso inclination itself.
+    required = set(CHAIN[side] if require_foot else CHAIN[side][:3]) | set(TORSO)
     for index in required:
         point = points[index]
         if (len(point) != 4 or not all(math.isfinite(value) for value in point)
@@ -49,21 +51,32 @@ def projected_features(points, size, facing, side):
             "minimum_visibility": min(points[i][3] for i in required)}
 
 
-def side_view(points, size):
-    """Apply the previously reviewed shoulder and hip projection screen."""
+def view_status(points, size):
+    """Return True for side, False for a visible non-side view, None if unknown."""
     if not points or len(points) != 33:
-        return False
+        return None
     try:
-        if any(points[i][3] < .8 or not all(math.isfinite(v) for v in points[i]) for i in TORSO):
-            return False
+        if (len(size) != 2 or min(size) <= 0 or any(
+                len(points[i]) != 4 or points[i][3] < .8
+                or not all(math.isfinite(v) for v in points[i])
+                or any(not 2 <= points[i][axis] * size[axis] <= size[axis] - 2 for axis in (0, 1))
+                for i in TORSO)):
+            return None
         coords = [tuple(points[i][j] * size[j] for j in (0, 1)) for i in TORSO]
         shoulder = tuple(mean(point[j] for point in coords[:2]) for j in (0, 1))
         hip = tuple(mean(point[j] for point in coords[2:]) for j in (0, 1))
         length = math.dist(shoulder, hip)
-        return (length >= 10 and math.dist(coords[0], coords[1]) / length <= .27
+        if length < 10:
+            return None
+        return (math.dist(coords[0], coords[1]) / length <= .27
                 and math.dist(coords[2], coords[3]) / length <= .30)
     except (IndexError, TypeError, ValueError):
-        return False
+        return None
+
+
+def side_view(points, size):
+    """Apply the previously reviewed shoulder and hip projection screen."""
+    return view_status(points, size) is True
 
 
 class LiveTorsoCoach:
@@ -76,8 +89,10 @@ class LiveTorsoCoach:
 
     def reset(self):
         self.selected = None
+        self.selected_size = None
         self.previous = None
         self.last_timestamp = None
+        self.last_view_time = None
         self.last_cued_rep = None
 
     def observe(self, points, world, size, quality, timestamp, generation, rep, *, active=True):
@@ -86,13 +101,37 @@ class LiveTorsoCoach:
             self.generation = generation
         empty = {"correction": None, "reason": "no comparable torso evidence"}
         if not active or not math.isfinite(timestamp) or type(rep) is not int or rep < 0:
+            self.selected = None
+            self.selected_size = None
+            self.last_view_time = None
             self.previous = None
             return empty
         if self.last_timestamp is not None and (timestamp <= self.last_timestamp or timestamp - self.last_timestamp > .75):
             self.selected = None
+            self.selected_size = None
+            self.last_view_time = None
             self.previous = None
         self.last_timestamp = timestamp
-        if (not side_view(points, size) or any(quality.get(k, {}).get("state") != "green" for k in ("light", "blur"))):
+        if self.last_view_time is not None and timestamp - self.last_view_time > .75:
+            self.selected = None
+            self.selected_size = None
+            self.last_view_time = None
+        if any(quality.get(k, {}).get("state") != "green" for k in ("light", "blur")):
+            self.previous = None
+            return empty
+        view = view_status(points, size)
+        if view is not True:
+            if view is False:
+                self.selected = None
+                self.selected_size = None
+                self.last_view_time = None
+            self.previous = None
+            return empty
+        self.last_view_time = timestamp
+        if self.selected is not None and tuple(size) != self.selected_size:
+            self.selected = None
+            self.selected_size = None
+            self.last_view_time = None
             self.previous = None
             return empty
         candidates = {}
@@ -112,10 +151,40 @@ class LiveTorsoCoach:
             if standing:
                 side = max(standing, key=lambda name: candidates[name][1]["minimum_visibility"])
                 self.selected = (side, candidates[side][0])
-        if not self.selected or self.selected[0] not in candidates or directions != {self.selected[1]}:
+                self.selected_size = tuple(size)
+        if not self.selected:
             self.previous = None
             return empty
-        measured = candidates[self.selected[0]][1]
+        side, facing = self.selected
+        # A visible conflicting foot orientation is evidence that the selected
+        # view may have changed, so require a fresh standing selection.
+        if directions and directions != {facing}:
+            self.selected = None
+            self.selected_size = None
+            self.last_view_time = None
+            self.previous = None
+            return empty
+        if side in candidates:
+            measured = candidates[side][1]
+        else:
+            # Preserve facing only through a continuous compatible side view.
+            # A visible reversed selected foot must not be treated as missing.
+            heel, toe = (points[index] for index in CHAIN[side][-2:])
+            try:
+                visible_foot = all(len(p) == 4 and all(math.isfinite(v) for v in p)
+                                   and p[3] >= .8 and all(2 <= p[axis] * size[axis] <= size[axis] - 2
+                                                          for axis in (0, 1)) for p in (heel, toe))
+                delta = toe[0] - heel[0]
+                if visible_foot and (abs(delta) < .005 or ("image_right" if delta > 0 else "image_left") != facing):
+                    self.selected = None
+                    self.selected_size = None
+                    self.last_view_time = None
+                    self.previous = None
+                    return empty
+                measured = projected_features(points, size, facing, side, require_foot=False)
+            except (ValueError, TypeError, IndexError):
+                self.previous = None
+                return empty
         if measured["features"][0] > 124:
             self.previous = None
             return empty
