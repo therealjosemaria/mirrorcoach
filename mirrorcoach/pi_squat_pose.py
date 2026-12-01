@@ -449,26 +449,68 @@ class PiSquatPose:
     def observe_partial_squat(self, points, quality, aspect, *, profile=None):
         if profile is None:
             profile = self.partial_profile
-        sides = (profile.side,) if profile.anchor is not None else (0, 1)
+        # Independently calibrate the other side while both sides are visible.
+        # It may take over a disappearing knee only after matching the locked
+        # side in consecutive frames; never construct a baseline mid-squat.
+        peers_enabled = getattr(self, "live_continuity", False)
+        if peers_enabled and not hasattr(profile, "parallel_peer"):
+            profile.parallel_peer = PartialSquatProfile(require_thigh_return=profile.require_thigh_return)
+            profile.parallel_agreement = 0
         candidates = {}
-        for side in sides:
+        for side in (0, 1):
             chain = tuple(points[index + side] for index in (11, 23, 25))
             if all(inside_frame(point) for point in chain):
                 candidates[side] = chain
-        if not candidates:
+        if any(quality[name]["state"] != "green" for name in ("blur", "light")):
             profile.miss()
+            if peers_enabled:
+                profile.parallel_peer.miss()
+                profile.parallel_agreement = 0
+            return Observation(None, False, quality=quality)
+        if (peers_enabled and profile.anchor is not None and profile.side not in candidates
+                and profile.parallel_agreement >= 2):
+            peer = profile.parallel_peer
+            if peer.anchor is not None and peer.side in candidates:
+                chain = tuple((x * aspect, y) for x, y, _, _ in candidates[peer.side])
+                angle = peer.observe(peer.side, chain)
+                if angle is not None and peer.anchor is not None:
+                    profile.side, profile.anchor = peer.side, peer.anchor
+                    profile.upright_frames, profile.missing = peer.upright_frames, peer.missing
+                    profile.standing = []
+                    profile.parallel_peer = PartialSquatProfile(require_thigh_return=profile.require_thigh_return)
+                    profile.parallel_agreement = 0
+                    quality["center"] = check("green", "The tracked joints are inside camera view.")
+                    quality["body"] = check("green", "A visible shoulder, hip and knee are enough for counting.")
+                    quality["landmarks"] = check("green", "Tracking the previously observed opposite side.")
+                    return Observation(angle, True, quality=quality, confirm_upright=True,
+                                       replay_setup_pose=True)
+        sides = (profile.side,) if profile.anchor is not None else (0, 1)
+        selected_candidates = {side: candidates[side] for side in sides if side in candidates}
+        if not selected_candidates:
+            profile.miss()
+            if peers_enabled:
+                profile.parallel_agreement = 0
             quality["body"] = check("red", "Keep a shoulder, hip, and knee visible to count.")
             quality["landmarks"] = check("red", "No reliable shoulder, hip, and knee in this frame.")
             return Observation(None, False, quality=quality)
-        if any(quality[name]["state"] != "green" for name in ("blur", "light")):
-            profile.miss()
-            return Observation(None, False, quality=quality)
 
         was_locked = profile.anchor is not None
-        side = profile.side if profile.side in candidates else max(
-            candidates, key=lambda candidate: min(point[3] for point in candidates[candidate]),
+        side = profile.side if profile.side in selected_candidates else max(
+            selected_candidates, key=lambda candidate: min(point[3] for point in selected_candidates[candidate]),
         )
         angle = profile.observe(side, tuple((x * aspect, y) for x, y, _, _ in candidates[side]))
+        if peers_enabled:
+            peer = profile.parallel_peer
+            other = 1 - side
+            if angle is not None and other in candidates and (peer.anchor is not None or angle >= 174):
+                peer_angle = peer.observe(other, tuple((x * aspect, y) for x, y, _, _ in candidates[other]))
+                if peer_angle is not None and peer.anchor is not None:
+                    agrees = ((angle >= 174) == (peer_angle >= 174)
+                              and (angle <= 90) == (peer_angle <= 90))
+                    profile.parallel_agreement = min(2, profile.parallel_agreement + 1) if agrees else 0
+            else:
+                peer.miss()
+                profile.parallel_agreement = 0
         quality["center"] = check("green", "The tracked joints are inside camera view.")
         quality["body"] = check("green", "A visible shoulder, hip and knee are enough for counting.")
         quality["landmarks"] = (check("green", "Tracking lowering and return on the same side.")
