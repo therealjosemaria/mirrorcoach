@@ -152,7 +152,7 @@ test("failed audio source displays the unsaid correction as text", async () => {
   player.pause();
 });
 
-test("a confirmed count interrupts Michael's correction and repeated cues are suppressed", async () => {
+test("Michael's correction continues when a count arrives and repeated cues are suppressed", async () => {
   const {player, calls, caption} = browser();
   player.start();
   player.cameraReady();
@@ -164,12 +164,49 @@ test("a confirmed count interrupts Michael's correction and repeated cues are su
   player.correction("Lift your chest a little.");
   assert.equal(calls.sources.length, 1);
   player.count(1);
-  assert.equal(calls.sources[0].stopped, true);
+  assert.equal(calls.sources[0].stopped, undefined);
+  assert.equal(caption.hidden, false);
+  assert.equal(calls.sources.length, 1);
+  calls.sources[0].end();
   assert.equal(caption.hidden, true);
-  assert.equal(caption.textContent, "");
   assert.equal(calls.sources.length, 2);
   assert.equal(calls.sources[1].args[1], 0);
   calls.sources[1].end();
+  player.pause();
+});
+
+test("a fresh correction interrupts a spoken count immediately", async () => {
+  const {player, calls, caption} = browser();
+  player.start();
+  player.cameraReady();
+  await settle();
+  player.count(1);
+  assert.equal(calls.sources.length, 1);
+  player.correction("Lift your chest a little.");
+  assert.equal(calls.sources[0].stopped, true);
+  assert.equal(calls.sources.length, 2);
+  assert.equal(caption.textContent, "Lift your chest a little.");
+  calls.sources[0].end(); // Late onended callback must not stop the correction.
+  assert.equal(caption.hidden, false);
+  calls.sources[1].end();
+  assert.equal(calls.sources.length, 2, "the interrupted count is not replayed late");
+  player.pause();
+});
+
+test("a count that becomes stale during a correction is not spoken later", async () => {
+  let now = 0;
+  const {player, calls} = browser({clock: {now: () => now}});
+  player.start();
+  player.cameraReady();
+  await settle();
+  player.correction("Lift your chest a little.");
+  player.count(1);
+  now = 1501;
+  calls.sources[0].end();
+  assert.equal(calls.sources.length, 1);
+  player.count(2);
+  assert.equal(calls.sources.length, 2);
+  assert.equal(calls.sources[1].args[1], 1.25);
   player.pause();
 });
 
@@ -179,7 +216,7 @@ test("a stopped camera discards a queued correction and later sessions can speak
   player.cameraReady();
   await settle();
   player.count(1);
-  player.correction("Move your feet a little farther apart to match this stance.");
+  player.correction("Place your feet about shoulder-width apart.");
   assert.equal(calls.speech.length, 0);
   player.pause();
   assert.equal(calls.speech.length, 0);
@@ -187,12 +224,12 @@ test("a stopped camera discards a queued correction and later sessions can speak
   player.start();
   player.cameraReady();
   await settle();
-  player.correction("Move your feet a little farther apart to match this stance.");
-  assert.equal(calls.sources.length, 2);
+  player.correction("Place your feet about shoulder-width apart.");
+  assert.equal(calls.sources.length, 3);
   player.pause();
 });
 
-test("a correction waiting behind a count expires without speech or caption", async () => {
+test("a correction waiting behind another correction expires without speech or caption", async () => {
   let now = 0;
   const {player, calls, caption} = browser({
     voices: [{localService: true, lang: "en-US"}], clock: {now: () => now},
@@ -200,12 +237,13 @@ test("a correction waiting behind a count expires without speech or caption", as
   player.start();
   player.cameraReady();
   await settle();
-  player.count(1);
   player.correction("Lift your chest a little.");
+  player.correction("As you lower, move your hips back.");
   now = 1500;
   calls.sources[0].end();
   assert.equal(calls.speech.length, 0);
   assert.equal(caption.hidden, true);
+  assert.equal(calls.sources.length, 1);
   player.pause();
 });
 
@@ -417,7 +455,7 @@ test("iPhone autoplay failure leaves an optional sound test without repeating a 
 
 test("iPhone plays each Michael correction through the primed element with matching captions", async () => {
   const {player, calls, caption, media} = browser({applePhone: true});
-  const phrases = ["Move your feet a little farther apart to match this stance.",
+  const phrases = ["Place your feet about shoulder-width apart.",
     "As you lower, move your hips back.", "Lift your chest a little."];
   player.start();
   media().end();
@@ -437,7 +475,7 @@ test("iPhone plays each Michael correction through the primed element with match
   player.pause();
 });
 
-test("iPhone count interrupts correction, clears its caption and releases its audio URL", async () => {
+test("iPhone count waits for correction, preserving its caption and audio URL", async () => {
   const {player, calls, caption, media} = browser({applePhone: true});
   player.start();
   media().end();
@@ -447,10 +485,32 @@ test("iPhone count interrupts correction, clears its caption and releases its au
   await settle();
   assert.equal(caption.hidden, false);
   player.count(1);
+  assert.equal(caption.hidden, false);
+  assert.equal(calls.media.at(-1).type, "audio/mpeg");
+  assert.equal(calls.revoked.length, 1);
+  media().end();
   assert.equal(caption.hidden, true);
   assert.equal(calls.media.at(-1).type, "audio/wav");
   assert.equal(calls.revoked.length, 2);
   media().end();
+  player.pause();
+});
+
+test("iPhone correction preempts a count without overlapping audio", async () => {
+  const {player, calls, caption, media} = browser({applePhone: true});
+  player.start();
+  media().end();
+  player.cameraReady();
+  await settle();
+  player.count(1);
+  assert.equal(calls.media.at(-1).type, "audio/wav");
+  player.correction("Lift your chest a little.");
+  await settle();
+  assert.equal(calls.media.at(-1).type, "audio/mpeg");
+  assert.equal(calls.revoked.length, 2, "priming and interrupted count URLs released");
+  assert.equal(caption.textContent, "Lift your chest a little.");
+  media().end();
+  assert.equal(calls.media.length, 3, "interrupted count does not replay");
   player.pause();
 });
 

@@ -15,7 +15,7 @@
   const media = appleMobile && OfflineAudioContext && window.Audio ? new window.Audio() : null;
   const sampleRate = 24000;
   const correctionURLs = {
-    "Move your feet a little farther apart to match this stance.": "/coach-correction-stance.mp3",
+    "Place your feet about shoulder-width apart.": "/coach-correction-stance.mp3",
     "As you lower, move your hips back.": "/coach-correction-hip.mp3",
     "Lift your chest a little.": "/coach-correction-torso.mp3",
   };
@@ -264,17 +264,19 @@
   function drain() {
     clearTimeout(wakeup);
     if (!activated || playing) return;
-    if (!pending) {
-      if (!pendingCorrection) return;
+    if (pendingCorrection) {
       const correction = pendingCorrection;
       pendingCorrection = undefined;
       if (performance.now() - correction.at <= maxPendingAgeMs) {
         let started = false;
         try { started = playCorrection(correction.text); } catch {}
-        if (!started) showUnspokenCorrection(correction.text);
+        if (!started) { showUnspokenCorrection(correction.text); drain(); }
+      } else {
+        drain();
       }
       return;
     }
+    if (!pending) return;
     const {number, at} = pending;
     const age = performance.now() - at;
     if (age > maxPendingAgeMs) {
@@ -355,10 +357,8 @@
     if (!Number.isSafeInteger(number) || number <= lastCount) return;
     lastCount = number;
     if (!activated) return;
-    clearCaption();
+    if (!playing?.correction) clearCaption();
     pending = {number, at: performance.now()};
-    pendingCorrection = undefined;
-    if (playing?.correction) stopCue(playing);
     drain();
   }
 
@@ -371,6 +371,9 @@
     lastCorrection = clean;
     lastCorrectionAt = now;
     pendingCorrection = {text: clean, at: now};
+    // Correction speech takes precedence. Keep the visible count independent,
+    // and discard an interrupted spoken count rather than replaying it late.
+    if (playing && !playing.correction) stopCue(playing);
     drain();
   }
 

@@ -14,6 +14,7 @@ STANCE_RULES = {"minimum_visibility": .6, "minimum_shoulder_span_pixels": 10,
 HIP_RULES = {"minimum_visibility": .8, "image_margin_pixels": 2,
              "minimum_segment_pixels": 10}
 FACING_MIN_PIXELS = 8
+STANCE_LIVE_CUE = "Place your feet about shoulder-width apart."
 
 
 class LiveStanceHip:
@@ -67,7 +68,7 @@ class LiveStanceHip:
                 result = {"relationship": "unobservable"}
             self.stance_run = self.stance_run + 1 if result["relationship"] == "narrower" else 0
             if self.stance_run >= 3:
-                output.append({"component": "stance", "text": result["cue"]})
+                output.append({"component": "stance", "text": STANCE_LIVE_CUE})
                 self.stance_said = True
         else:
             self.stance_run = 0

@@ -43,6 +43,7 @@ class LiveStanceHipTests(unittest.TestCase):
         events = [event for i in range(9) for event in self.call(i * .1, points)]
         self.assertEqual(len(events), 1)
         self.assertEqual(events[0]["component"], "stance")
+        self.assertEqual(events[0]["text"], "Place your feet about shoulder-width apart.")
 
     def test_different_components_do_not_run_when_view_or_light_is_unknown(self):
         self.assertEqual(self.coach.observe(0, None, SESSION), [])
