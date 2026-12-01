@@ -11,6 +11,7 @@ FRAME_GAP = .25
 READY_FRAMES = 3
 UPRIGHT_ANGLE = 175.
 PHONE_MOTION_GAP = .45
+PERSON_MATCH_GAP = .25
 LENS_SWITCH_UPRIGHT_SECONDS = .5
 REPLAY_POSE_GAP_LIMIT = 1.25
 REPLAY_OBSERVED_HOLD_LIMIT = 1.75
@@ -48,6 +49,7 @@ class Observation:
     missing_count_landmarks: tuple[str, ...] | None = None
     diagnostic_sample: dict | None = None
     coaching_input: tuple | None = None
+    person_uncertain: bool = False
 
 
 class PiSquatSession:
@@ -203,6 +205,19 @@ class PiSquatSession:
             if disconnected and self.lowered:
                 self.tracking["lost_motion_gaps"] += 1
         self.sequence, self.frame_time, self.arrival = sequence, seconds, now
+        if observation.person_uncertain and not observation.replay_view_changed:
+            # Do not process another person's landmarks. Hold the prior rep for
+            # a very short gap only; a uniquely re-associated person must
+            # return before it can be completed. This is geometric tracking,
+            # not a biometric identity guarantee.
+            self.ready_frames = 0
+            self.framed = False
+            self.last_cue = None
+            if (not self.started or self.resting or self.trusted_motion is None
+                    or not all(0 <= current - prior <= PERSON_MATCH_GAP
+                               for current, prior in zip(motion_time, self.trusted_motion))):
+                self._reset_motion()
+            return []
         if observation.replay_view_changed:
             self._reset_motion()
             self.ready_frames = 0
