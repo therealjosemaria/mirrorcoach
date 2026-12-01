@@ -253,11 +253,15 @@
       && row.events.every(event => typeof event?.kind === "string" && typeof event.text === "string");
   }
 
-  function publishLive(row, expected) {
+  function publishLive(row, expected, correctionFresh) {
     const view = row.workout;
     window.dispatchEvent(new CustomEvent("pt-workout-view", {detail: view}));
     if (expected !== epoch || main.dataset.stage !== "active" || view.stage !== "active") return;
     for (const event of row.events) {
+      if (event.kind === "correction") {
+        if (correctionFresh) countAudio?.correction?.(event.text);
+        continue;
+      }
       if (event.kind !== "count" || !/^[1-9][0-9]*$/.test(event.text)) continue;
       const number = Number(event.text);
       if (number === view.current_reps) countAudio?.count(number);
@@ -307,9 +311,11 @@
         throw Error("Invalid camera frame receipt");
       }
       showLiveReadiness(frames.at(-1).workout);
-      for (const row of frames) {
+      for (const [index, row] of frames.entries()) {
         if (expected !== epoch) return;
-        publishLive(row, expected);
+        const correctionFresh = index === frames.length - 1
+          && performance.now() - latestCapture <= 1000;
+        publishLive(row, expected, correctionFresh);
       }
       if (expected === epoch && poseToggle?.checked && requestedPoseVersion === poseVersion) {
         try { showPose(frames.at(-1).landmarks, latestCapture); } catch { clearPose(); }

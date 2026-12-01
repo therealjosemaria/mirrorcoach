@@ -136,8 +136,15 @@ After an upright full-body setup, the public live counter can keep using
 the same visible shoulder, hip, and knee when other landmarks disappear.
 It needs a measured lowering and return. Losing that usable track or
 changing the lens invalidates unfinished motion and keeps completed reps.
-The offline stance-width, torso-inclination, and hip-back checks need their
-own view and landmark evidence. They do not drive live speech.
+Live stance-width, torso-inclination, and hip-back checks use their own view
+and landmark evidence. Torso uses the fitted private reference bank at
+`reference-posture.json` next to the Pi pose model. Verify its SHA-256
+`6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74`.
+Corrections use the phone's available English system voice and give counting
+priority. Stance uses one selected demonstration reference and hip corrective
+precision is unverified on real trainees. The torso check has a real
+reference-match demonstration and synthetic correction checks; directional
+live correction transfer remains unverified.
 
 The public live service records sampled MediaPipe landmark coordinates and
 visibility, approximate head and torso brightness, tracking state and rep

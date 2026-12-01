@@ -1,0 +1,72 @@
+import importlib.util
+import math
+import unittest
+from pathlib import Path
+
+from mirrorcoach.live_torso_coaching import LiveTorsoCoach, projected_features, side_view
+
+
+class Bank:
+    def assess_bottom(self, query):
+        return {"outcome": "adjustment", "message": "Lift your chest a little.", "reason": "test"}
+
+
+def pose(depth=False):
+    points = [[.5, .1, 0., 1.] for _ in range(33)]
+    for index, xy in {11:(.48,.15),12:(.50,.15),23:(.50,.45),24:(.52,.45),
+                      25:(.62 if depth else .51,.52 if depth else .65),
+                      26:(.64 if depth else .53,.52 if depth else .65),
+                      27:(.52,.84),28:(.54,.84),29:(.50,.84),30:(.52,.84),
+                      31:(.56,.84),32:(.58,.84)}.items():
+        points[index][:2] = xy
+    return points
+
+
+class LiveTorsoTests(unittest.TestCase):
+    def test_two_compatible_frames_cue_once_per_rep_and_loss_clears_pending(self):
+        c = LiveTorsoCoach(Bank())
+        quality = {x: {"state": "green"} for x in ("light", "blur")}
+        def observe(points, timestamp, rep=0):
+            return c.observe(points, None, (640, 480), quality, timestamp, "one", rep)
+        self.assertIsNone(observe(pose(), 0.)["correction"])
+        self.assertIsNone(observe(pose(depth=True), .2)["correction"])
+        self.assertEqual(observe(pose(depth=True), .4)["correction"], "Lift your chest a little.")
+        self.assertIsNone(observe(pose(depth=True), .6)["correction"])
+        self.assertIsNone(observe(pose(depth=True), .8, 1)["correction"])
+        self.assertIsNone(observe(None, 1., 1)["correction"])
+        self.assertIsNone(observe(pose(depth=True), 1.2, 1)["correction"])
+        self.assertEqual(observe(pose(depth=True), 1.4, 1)["correction"], "Lift your chest a little.")
+
+    def test_projected_features_equal_the_frozen_reference_implementation(self):
+        path = Path(__file__).resolve().parents[1] / "benchmarks/training-runs/2026-11-06/reference-posture-run-v1/features.py"
+        spec = importlib.util.spec_from_file_location("frozen_reference_features", path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        points = pose(depth=True)
+        actual = projected_features(points, (640, 480), "image_right", "left")
+        expected = module.extract(points, (640, 480), facing="image_right", side="left")
+        self.assertEqual(actual["features"], expected["features"])
+        self.assertEqual(actual["torso_degrees"], expected["torso_degrees"])
+        self.assertEqual(actual["sensitivity_degrees"], expected["sensitivity_degrees"])
+
+    def test_missing_or_frontal_view_is_silent_and_resets_evidence(self):
+        c = LiveTorsoCoach(Bank())
+        quality = {x: {"state": "green"} for x in ("light", "blur")}
+        self.assertTrue(side_view(pose(), (640, 480)))
+        self.assertIsNone(c.observe(pose(), None, (640, 480), quality, 0., "one", 0)["correction"])
+        self.assertIsNone(c.observe(None, None, (640, 480), quality, .2, "one", 0)["correction"])
+        self.assertIsNone(c.previous)
+        wide = pose()
+        wide[11][0], wide[12][0] = .2, .8
+        self.assertFalse(side_view(wide, (640, 480)))
+        self.assertIsNone(c.observe(wide, None, (640, 480), quality, .4, "one", 0)["correction"])
+
+    def test_nonfinite_values_are_rejected(self):
+        points = pose()
+        points[25][0] = math.nan
+        with self.assertRaises(ValueError):
+            projected_features(points, (640, 480), "image_right", "left")
+
+
+if __name__ == "__main__":
+    unittest.main()

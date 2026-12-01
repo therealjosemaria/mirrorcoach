@@ -211,7 +211,8 @@ class PiSquatPose:
     def close(self):
         self.detector.close()
 
-    def __call__(self, encoded, *, allow_upper_occlusion=False, include_landmarks=False, diagnostic_sample=False):
+    def __call__(self, encoded, *, allow_upper_occlusion=False, include_landmarks=False, diagnostic_sample=False,
+                 coaching_sample=False):
         cut = False
         with self.image.open(BytesIO(encoded)) as image:
             width, height = image.size
@@ -232,6 +233,8 @@ class PiSquatPose:
         if self.replay_near_edge:
             quality = replay_subject_checks(rgb, points, quality, self.np)
         observed = self.observe_landmarks(points, world, width, height, quality, allow_upper_occlusion=allow_upper_occlusion)
+        if coaching_sample:
+            observed = replace(observed, coaching_input=(points, world, (width, height), quality.copy()))
         if diagnostic_sample:
             sample = {"landmarks": None, "head_luma": None, "body_luma": None}
             if points:

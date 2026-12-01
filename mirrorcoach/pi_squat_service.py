@@ -62,6 +62,8 @@ class SquatDevelopment:
         self.clock = clock if clock is not None else time.monotonic
         self.diagnostic_id = uuid4().hex[:12]
         self.diagnostic_last_time = float("-inf")
+        self.live_torso_coach = None
+        self.live_stance_hip = None
 
     def status(self):
         return self.snapshot(self.clock())
@@ -97,6 +99,11 @@ class SquatDevelopment:
             self.session.preview(generation)
             if replaced and self.pose is not None:
                 self.pose.reset()
+            if replaced:
+                if self.live_torso_coach is not None:
+                    self.live_torso_coach.reset()
+                if self.live_stance_hip is not None:
+                    self.live_stance_hip.reset()
             if replaced:
                 self.guided.checks.reset_camera()
                 if self.split_voice:
@@ -196,6 +203,8 @@ class SquatDevelopment:
                     if not 0 < len(image) <= MAX_JPEG:
                         raise ValueError("JPEG exceeded the transport budget")
                     options = {"include_landmarks": True} if include_landmarks else {}
+                    if self.live_torso_coach is not None or self.live_stance_hip is not None:
+                        options["coaching_sample"] = True
                     if (self.continuous_counting and getattr(self.pose, "live_continuity", False)
                             and now - self.diagnostic_last_time >= .3):
                         options["diagnostic_sample"] = True
@@ -220,6 +229,31 @@ class SquatDevelopment:
                     observed = replace(observed, framed=observed.framed and allowed, rest_confirmed=False)
                 now = self.clock()
                 events = self.session.receive(generation, sequence, seconds, now, observed)
+                if observed.replay_view_changed:
+                    if self.live_torso_coach is not None:
+                        self.live_torso_coach.reset()
+                    if self.live_stance_hip is not None:
+                        self.live_stance_hip.reset()
+                if self.session.started and self.guided.stage == "active" and observed.coaching_input is not None:
+                    data = observed.coaching_input
+                    cues = []
+                    if self.live_stance_hip is not None:
+                        try:
+                            cues.extend(self.live_stance_hip.observe(seconds, data, self.session))
+                        except (ValueError, TypeError, IndexError, ArithmeticError):
+                            self.live_stance_hip.reset()
+                    if self.live_torso_coach is not None:
+                        points, world, size, quality = data
+                        try:
+                            torso = self.live_torso_coach.observe(points, world, size, quality, seconds,
+                                                                  generation, self.session.current)
+                        except (ValueError, TypeError, IndexError, ArithmeticError):
+                            self.live_torso_coach.reset()
+                            torso = {}
+                        if torso.get("correction"):
+                            cues.append({"component": "torso", "text": torso["correction"]})
+                    for cue in cues:
+                        events.append(self.session.event("correction", cue["text"]))
                 if self.continuous_counting and observed.diagnostic_sample is not None:
                     checks = observed.quality or {}
                     issues = {name: checks[name]["reason"] for name in FRAME_CHECKS

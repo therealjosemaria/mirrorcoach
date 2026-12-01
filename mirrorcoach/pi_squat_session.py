@@ -47,6 +47,7 @@ class Observation:
     landmarks: tuple[tuple[float, float] | None, ...] | None = None
     missing_count_landmarks: tuple[str, ...] | None = None
     diagnostic_sample: dict | None = None
+    coaching_input: tuple | None = None
 
 
 class PiSquatSession:

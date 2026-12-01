@@ -296,6 +296,7 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
 </section>
 {voice}
 <p class="cue" role="status" id="guidance"{hidden(bool(view['cue']))}>{escape(view['cue'] or '')}</p>
+{'<p id="live-coach-caption" role="status" class="cue" hidden></p>' if phone_camera and manual_camera else ''}
 {live_start}
 </div>
 <aside class="workout-side">

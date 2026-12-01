@@ -5,7 +5,9 @@ from contextlib import contextmanager
 from dataclasses import dataclass
 from http.server import ThreadingHTTPServer
 import json
+import os
 from math import ceil
+from pathlib import Path
 import re
 import secrets
 from threading import BoundedSemaphore, Lock
@@ -17,6 +19,9 @@ from browser_voice import VoiceLane
 from mac_worker import MacClient
 from mirrorcoach.pi_squat_pose import PiSquatPose
 from mirrorcoach.pi_squat_service import SquatDevelopment
+from mirrorcoach.live_stance_hip import LiveStanceHip
+from mirrorcoach.live_torso_coaching import LiveTorsoCoach
+from mirrorcoach.reference_posture import ReferencePostureModel
 from phone_workout import LocalWorkout, PhoneServer, PiRejected, exact_https_origin, git_sha
 from replay_workout import ASSET_PATHS, LEASE_SECONDS, ReplayCountAudio, ReplayLane, ReplayPage
 
@@ -146,6 +151,14 @@ class WorkoutContext:
         self.pi = LocalWorkout(SquatDevelopment(reps=6, sets=4, split_voice=True, phone_tracking=True,
                                                  auto_start_voice_plan=not manual_live, manual_counting=manual_live,
                                                  continuous_counting=continuous_live))
+        if continuous_live:
+            self.pi.app.live_stance_hip = LiveStanceHip()
+            bank_path = Path(os.environ.get("PT_PLUS_REFERENCE_BANK") or
+                             Path(model).with_name("reference-posture.json"))
+            if bank_path.is_file():
+                bank = ReferencePostureModel.load(
+                    bank_path, expected_sha256="6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74")
+                self.pi.app.live_torso_coach = LiveTorsoCoach(bank)
         self.voice = None
         if not manual_live:
             self.voice = self.pi.voice = VoiceLane(self.pi, resources.transcribe, resources.interpret,

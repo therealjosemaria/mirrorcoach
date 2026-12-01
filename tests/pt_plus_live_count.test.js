@@ -6,15 +6,18 @@ const vm = require("node:vm");
 
 const script = fs.readFileSync(path.join(__dirname, "../apps/pt-plus-live/live-count.js"), "utf8");
 
-function browser({webAudio = true, voices = [], failAudio = false, failSpeech = false, applePhone = false} = {}) {
+function browser({webAudio = true, voices = [], failAudio = false, failSpeech = false, applePhone = false,
+                  clock = performance} = {}) {
   const status = {textContent: "", hidden: true};
+  const caption = {textContent: "", hidden: true};
   const retry = {hidden: true, addEventListener(_, callback) { this.click = callback; }};
   const checks = {hidden: true, open: false};
   const calls = {assets: [], resumes: 0, sources: [], speech: [], cancelled: 0, media: [], revoked: []};
   let context;
   let media;
   const document = new EventTarget();
-  const elements = {"live-audio-status": status, "live-audio-retry": retry, "live-audio-checks": checks};
+  const elements = {"live-audio-status": status, "live-audio-retry": retry, "live-audio-checks": checks,
+    "live-coach-caption": caption};
   document.getElementById = id => elements[id];
 
   class MockAudioContext extends EventTarget {
@@ -96,7 +99,7 @@ function browser({webAudio = true, voices = [], failAudio = false, failSpeech = 
     SpeechSynthesisUtterance: class { constructor(text) { this.text = text; } },
   };
   vm.runInNewContext(script, {
-    window, document, performance, AbortSignal,
+    window, document, performance: clock, AbortSignal,
     setTimeout, clearTimeout, Blob, URL: {
       createObjectURL(blob) {
         const url = "blob:test/" + nextURL++;
@@ -106,10 +109,106 @@ function browser({webAudio = true, voices = [], failAudio = false, failSpeech = 
       revokeObjectURL(url) { calls.revoked.push(url); urls.delete(url); },
     },
   });
-  return {player: window.ptLiveCount, calls, status, retry, checks, document, context: () => context, media: () => media};
+  return {player: window.ptLiveCount, calls, status, caption, retry, checks, document, context: () => context, media: () => media};
 }
 
 const settle = () => new Promise(resolve => setImmediate(resolve));
+
+test("missing local voice shows an unspoken correction and clears it on stop", async () => {
+  const {player, calls, caption, status} = browser({voices: []});
+  player.start();
+  player.cameraReady();
+  await settle();
+  player.correction("Lift your chest a little.");
+  assert.equal(calls.speech.length, 0);
+  assert.equal(caption.textContent, "Lift your chest a little.");
+  assert.equal(caption.hidden, false);
+  assert.match(status.textContent, /voice unavailable/i);
+  player.pause();
+  assert.equal(caption.hidden, true);
+});
+
+test("a thrown voice lookup retains a visible correction", async () => {
+  const {player, caption, status} = browser({failSpeech: true});
+  player.start();
+  player.cameraReady();
+  await settle();
+  player.correction("Move your hips back.");
+  assert.equal(caption.textContent, "Move your hips back.");
+  assert.match(status.textContent, /voice unavailable/i);
+  player.pause();
+});
+
+test("speech failure displays the unsaid correction as text", async () => {
+  const {player, calls, caption, status} = browser({voices: [{localService: true, lang: "en-US"}]});
+  player.start();
+  player.cameraReady();
+  await settle();
+  player.correction("Lift your chest a little.");
+  calls.speech[0].onerror();
+  assert.equal(caption.textContent, "Lift your chest a little.");
+  assert.equal(caption.hidden, false);
+  assert.match(status.textContent, /voice unavailable/i);
+  player.pause();
+});
+
+test("a confirmed count interrupts a correction and repeated cues are suppressed", async () => {
+  const {player, calls, caption} = browser({voices: [{localService: true, lang: "en-US"}]});
+  player.start();
+  player.cameraReady();
+  await settle();
+  player.correction("Lift your chest a little.");
+  assert.equal(calls.speech.length, 1);
+  assert.equal(calls.speech[0].text, "Lift your chest a little.");
+  assert.equal(caption.textContent, calls.speech[0].text);
+  assert.equal(caption.hidden, false);
+  player.correction("Lift your chest a little.");
+  assert.equal(calls.speech.length, 1);
+  player.count(1);
+  assert.equal(calls.cancelled, 1);
+  assert.equal(caption.hidden, true);
+  assert.equal(caption.textContent, "");
+  assert.equal(calls.sources.length, 1);
+  assert.equal(calls.sources[0].args[1], 0);
+  calls.sources[0].end();
+  player.pause();
+});
+
+test("a stopped camera discards a queued correction and later sessions can speak", async () => {
+  const {player, calls} = browser({voices: [{localService: true, lang: "en-US"}]});
+  player.start();
+  player.cameraReady();
+  await settle();
+  player.count(1);
+  player.correction("Move your feet a little farther apart.");
+  assert.equal(calls.speech.length, 0);
+  player.pause();
+  assert.equal(calls.speech.length, 0);
+  player.reset();
+  player.start();
+  player.cameraReady();
+  await settle();
+  player.correction("Move your feet a little farther apart.");
+  assert.equal(calls.speech.length, 1);
+  player.pause();
+});
+
+test("a correction waiting behind a count expires without speech or caption", async () => {
+  let now = 0;
+  const {player, calls, caption} = browser({
+    voices: [{localService: true, lang: "en-US"}], clock: {now: () => now},
+  });
+  player.start();
+  player.cameraReady();
+  await settle();
+  player.count(1);
+  player.correction("Lift your chest a little.");
+  now = 1500;
+  calls.sources[0].end();
+  assert.equal(calls.speech.length, 0);
+  assert.equal(caption.hidden, true);
+  player.pause();
+});
 
 test("mocked Web Audio activates on the gesture and plays confirmed sprite slots only once", async () => {
   const {player, calls} = browser();

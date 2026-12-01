@@ -26,7 +26,7 @@ function browser({manual = true, jpegBytes = 80, overlay = false} = {}) {
   let now = 1000;
   let id = 0;
   const timers = new Map();
-  const trace = {requests: [], encodes: [], views: [], sounds: [], tracks: [], lines: [], paused: 0, audioReady: 0};
+  const trace = {requests: [], encodes: [], views: [], sounds: [], corrections: [], tracks: [], lines: [], paused: 0, audioReady: 0};
   const elements = {
     "camera-view": target({videoWidth: 640, videoHeight: 480, readyState: 2,
       clientWidth: 300, clientHeight: 300, currentTime: .2, play: () => Promise.resolve()}),
@@ -55,6 +55,7 @@ function browser({manual = true, jpegBytes = 80, overlay = false} = {}) {
       },
       reset() {},
       count(number) { trace.sounds.push(number); },
+      correction(text) { trace.corrections.push(text); },
       pause() { trace.paused++; },
     },
   });
@@ -166,6 +167,41 @@ function browser({manual = true, jpegBytes = 80, overlay = false} = {}) {
   }
   return {advance, begin, finish, frames, packet, reply, row, trace, elements};
 }
+
+test("live frame replies deliver correction and confirmed count events", async () => {
+  const live = browser();
+  await live.begin();
+  const result = live.row(0, 1, 1);
+  result.events.unshift({kind: "correction", text: "Lift your chest a little."});
+  await live.reply(0, [result]);
+  assert.deepEqual(live.trace.corrections, ["Lift your chest a little."]);
+  assert.deepEqual(live.trace.sounds, [1]);
+});
+
+test("a stale frame cannot speak a correction but its confirmed count still arrives", async () => {
+  const live = browser();
+  await live.begin();
+  await live.advance(1100);
+  const result = live.row(0, 1, 1);
+  result.events.unshift({kind: "correction", text: "Lift your chest a little."});
+  await live.reply(0, [result]);
+  assert.deepEqual(live.trace.corrections, []);
+  assert.deepEqual(live.trace.sounds, [1]);
+});
+
+test("a superseded frame in a batch does not speak its correction", async () => {
+  const live = browser();
+  await live.begin();
+  await live.advance(200);
+  await live.reply(0, [live.row(0, 0)]);
+  await live.advance(200);
+  const batch = await live.packet(1);
+  assert.ok(batch.stamps.length > 1);
+  const rows = batch.stamps.map((_, index) => live.row(batch.first + index, 0));
+  rows[0].events.push({kind: "correction", text: "Lift your chest a little."});
+  await live.reply(1, rows);
+  assert.deepEqual(live.trace.corrections, []);
+});
 
 test("slow acknowledgement leaves capture running and sends only the latest three waiting frames", async () => {
   const live = browser();
