@@ -6,7 +6,7 @@
   const waitForClipMs = 800;
   const maxPendingAgeMs = 1400;
   const correctionQueueAgeMs = 15000;
-  const correctionGapReps = 10;
+  const correctionGapReps = 3;
   const historyKey = "pt-plus-correction-history-v1";
   const workoutIdPattern = /^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/;
   const unavailable = "Spoken counts are unavailable. Tap Enable count audio. The on-screen count can continue.";

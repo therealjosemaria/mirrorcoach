@@ -139,7 +139,7 @@ function fakeTime() {
   };
 }
 
-test("each correction repeats only after ten more confirmed reps, independently", async () => {
+test("each correction repeats only after three more confirmed reps, independently", async () => {
   const {player, calls} = browser();
   player.start(); player.cameraReady(); await settle();
   const stance = "Place your feet about shoulder-width apart.";
@@ -147,12 +147,12 @@ test("each correction repeats only after ten more confirmed reps, independently"
   player.correction(stance);
   assert.equal(calls.sources.length, 1);
   calls.sources[0].end();
-  player.observeReps(9); player.correction(stance);
+  player.observeReps(2); player.correction(stance);
   assert.equal(calls.sources.length, 1);
   player.correction(hip);
   assert.equal(calls.sources.length, 2, "another component remains eligible");
   calls.sources[1].end();
-  player.observeReps(10); player.correction(stance);
+  player.observeReps(3); player.correction(stance);
   assert.equal(calls.sources.length, 3);
   calls.sources[2].end();
   player.pause();
@@ -164,9 +164,9 @@ test("camera reconnect retains cue history; a new workout clears it", async () =
   player.start(); player.cameraReady(); await settle();
   player.observeReps(3); player.correction(cue); calls.sources[0].end();
   player.pause(); player.reset(3, false, 3); player.start(); player.cameraReady(); await settle();
-  player.observeReps(12); player.correction(cue);
+  player.observeReps(5); player.correction(cue);
   assert.equal(calls.sources.length, 1);
-  player.observeReps(13); player.correction(cue);
+  player.observeReps(6); player.correction(cue);
   assert.equal(calls.sources.length, 2);
   calls.sources[1].end();
   player.reset(0, true, 0); player.start(); player.cameraReady(); await settle();
@@ -175,7 +175,7 @@ test("camera reconnect retains cue history; a new workout clears it", async () =
   player.pause();
 });
 
-test("blocked iPhone playback does not start the ten-rep reminder gap", async () => {
+test("blocked iPhone playback does not start the three-rep reminder gap", async () => {
   const {player, calls, media} = browser({applePhone: true});
   const cue = "As you lower, move your hips back.";
   player.start(); media().end(); player.cameraReady(); await settle();
@@ -183,6 +183,51 @@ test("blocked iPhone playback does not start the ten-rep reminder gap", async ()
   media().blocked = false; player.correction(cue); await settle();
   assert.equal(calls.media.length, 3, "the correction is retried at the same rep");
   media().end(); player.pause();
+});
+
+test("a correction resolved within three reps stays quiet until newly warranted", async () => {
+  for (const [component, cue] of Object.entries({
+    stance: "Place your feet about shoulder-width apart.",
+    hips: "As you lower, move your hips back.",
+    torso: "As you squat, lift your chest and keep it facing forward.",
+  })) {
+    const {player, calls} = browser();
+    player.start(); player.cameraReady(); await settle();
+    player.observeReps(1);
+    player.observeCorrectionEvidence({[component]: "warranted"});
+    player.correction(cue);
+    assert.equal(calls.sources.length, 1, `${component}: initial cue plays`);
+    calls.sources[0].end();
+    player.observeReps(2);
+    player.observeCorrectionEvidence({[component]: "cleared"});
+    player.observeCorrectionEvidence({[component]: "warranted"});
+    player.correction(cue);
+    assert.equal(calls.sources.length, 1, `${component}: early recurrence waits`);
+    player.observeCorrectionEvidence({[component]: "cleared"});
+    player.observeReps(4);
+    player.correction(cue);
+    assert.equal(calls.sources.length, 1, `${component}: resolved correction stays quiet`);
+    player.observeCorrectionEvidence({[component]: "warranted"});
+    player.correction(cue);
+    assert.equal(calls.sources.length, 2, `${component}: a fresh warranted correction is eligible`);
+    player.pause();
+  }
+});
+
+test("third queued correction is cancelled when its evidence clears during the five-second wait", async () => {
+  const time = fakeTime();
+  const {player, calls} = browser(time);
+  player.start(); player.cameraReady(); await settle();
+  player.correction("Place your feet about shoulder-width apart.");
+  player.correction("As you lower, move your hips back.");
+  player.correction("As you squat, lift your chest and keep it facing forward.");
+  calls.sources[0].end();
+  calls.sources[1].end();
+  calls.sources[2].end();
+  player.observeCorrectionEvidence({torso: "cleared"});
+  time.advance(5001);
+  assert.equal(calls.sources.length, 3, "resolved third correction and its transition stay silent");
+  player.pause();
 });
 
 test("three supported corrections play in order with Also and a five-second third-cue gap", async () => {
@@ -793,14 +838,14 @@ test("a fresh browser instance restores only the matching workout's played corre
   first.player.pause();
 
   const resumed = browser({storage});
-  resumed.player.reset(8, false, 8, id);
+  resumed.player.reset(4, false, 4, id);
   resumed.player.start(); resumed.player.cameraReady(); await settle();
   resumed.player.correction(cue);
-  resumed.player.observeReps(12); resumed.player.correction(cue);
+  resumed.player.observeReps(5); resumed.player.correction(cue);
   assert.equal(resumed.calls.sources.length, 0);
-  resumed.player.observeReps(13); resumed.player.correction(cue);
+  resumed.player.observeReps(6); resumed.player.correction(cue);
   assert.equal(resumed.calls.sources.length, 1);
-  assert.deepEqual(JSON.parse(storage.getItem(key)), {workoutId: id, components: {torso: 13}});
+  assert.deepEqual(JSON.parse(storage.getItem(key)), {workoutId: id, components: {torso: 6}});
   resumed.player.pause();
 });
 
@@ -860,15 +905,15 @@ test("failed audio never persists a reminder and reload retains each component i
   assert.equal(storage.getItem(key), null);
   storage.setItem(key, JSON.stringify({workoutId: id, components: {stance: 1, hips: 2, torso: 3}}));
   const resumed = browser({storage});
-  resumed.player.reset(10, false, 10, id);
+  resumed.player.reset(3, false, 3, id);
   resumed.player.start(); resumed.player.cameraReady(); await settle();
   for (const text of ["Place your feet about shoulder-width apart.", "As you lower, move your hips back.", "As you squat, lift your chest and keep it facing forward."]) {
     resumed.player.correction(text);
   }
   assert.equal(resumed.calls.sources.length, 0);
-  resumed.player.observeReps(11);
+  resumed.player.observeReps(4);
   resumed.player.correction("Place your feet about shoulder-width apart.");
   assert.equal(resumed.calls.sources.length, 1);
-  assert.deepEqual(JSON.parse(storage.getItem(key)), {workoutId: id, components: {stance: 11, hips: 2, torso: 3}});
+  assert.deepEqual(JSON.parse(storage.getItem(key)), {workoutId: id, components: {stance: 4, hips: 2, torso: 3}});
   resumed.player.pause();
 });
