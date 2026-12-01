@@ -6,7 +6,7 @@ const vm = require("node:vm");
 
 const script = fs.readFileSync(path.join(__dirname, "../apps/pt-plus-live/live-count.js"), "utf8");
 
-function browser({webAudio = true, voices = [], failAudio = false, failSpeech = false, applePhone = false,
+function browser({webAudio = true, voices = [], failAudio = false, failSpeech = false, failCorrections = false, applePhone = false,
                   clock = performance} = {}) {
   const status = {textContent: "", hidden: true};
   const caption = {textContent: "", hidden: true};
@@ -86,7 +86,7 @@ function browser({webAudio = true, voices = [], failAudio = false, failSpeech = 
     },
     fetch(url) {
       calls.assets.push(url);
-      return Promise.resolve({ok: true, arrayBuffer: () => new ArrayBuffer(16)});
+      return Promise.resolve({ok: !(failCorrections && url.includes("coach-correction")), arrayBuffer: () => new ArrayBuffer(16)});
     },
     speechSynthesis: {
       getVoices() {
@@ -114,8 +114,8 @@ function browser({webAudio = true, voices = [], failAudio = false, failSpeech = 
 
 const settle = () => new Promise(resolve => setImmediate(resolve));
 
-test("missing local voice shows an unspoken correction and clears it on stop", async () => {
-  const {player, calls, caption, status} = browser({voices: []});
+test("missing Michael clips show an unspoken correction and clear it on stop", async () => {
+  const {player, calls, caption, status} = browser({failCorrections: true});
   player.start();
   player.cameraReady();
   await settle();
@@ -128,59 +128,58 @@ test("missing local voice shows an unspoken correction and clears it on stop", a
   assert.equal(caption.hidden, true);
 });
 
-test("a thrown voice lookup retains a visible correction", async () => {
-  const {player, caption, status} = browser({failSpeech: true});
+test("an unsupported correction stays visible without inventing different speech", async () => {
+  const {player, calls, caption, status} = browser({failSpeech: true});
   player.start();
   player.cameraReady();
   await settle();
   player.correction("Move your hips back.");
   assert.equal(caption.textContent, "Move your hips back.");
+  assert.equal(calls.speech.length, 0);
   assert.match(status.textContent, /voice unavailable/i);
   player.pause();
 });
 
-test("speech failure displays the unsaid correction as text", async () => {
-  const {player, calls, caption, status} = browser({voices: [{localService: true, lang: "en-US"}]});
+test("failed audio source displays the unsaid correction as text", async () => {
+  const {player, caption, status} = browser({failAudio: true});
   player.start();
   player.cameraReady();
   await settle();
   player.correction("Lift your chest a little.");
-  calls.speech[0].onerror();
   assert.equal(caption.textContent, "Lift your chest a little.");
   assert.equal(caption.hidden, false);
   assert.match(status.textContent, /voice unavailable/i);
   player.pause();
 });
 
-test("a confirmed count interrupts a correction and repeated cues are suppressed", async () => {
-  const {player, calls, caption} = browser({voices: [{localService: true, lang: "en-US"}]});
+test("a confirmed count interrupts Michael's correction and repeated cues are suppressed", async () => {
+  const {player, calls, caption} = browser();
   player.start();
   player.cameraReady();
   await settle();
   player.correction("Lift your chest a little.");
-  assert.equal(calls.speech.length, 1);
-  assert.equal(calls.speech[0].text, "Lift your chest a little.");
-  assert.equal(caption.textContent, calls.speech[0].text);
+  assert.equal(calls.sources.length, 1);
+  assert.equal(caption.textContent, "Lift your chest a little.");
   assert.equal(caption.hidden, false);
   player.correction("Lift your chest a little.");
-  assert.equal(calls.speech.length, 1);
+  assert.equal(calls.sources.length, 1);
   player.count(1);
-  assert.equal(calls.cancelled, 1);
+  assert.equal(calls.sources[0].stopped, true);
   assert.equal(caption.hidden, true);
   assert.equal(caption.textContent, "");
-  assert.equal(calls.sources.length, 1);
-  assert.equal(calls.sources[0].args[1], 0);
-  calls.sources[0].end();
+  assert.equal(calls.sources.length, 2);
+  assert.equal(calls.sources[1].args[1], 0);
+  calls.sources[1].end();
   player.pause();
 });
 
 test("a stopped camera discards a queued correction and later sessions can speak", async () => {
-  const {player, calls} = browser({voices: [{localService: true, lang: "en-US"}]});
+  const {player, calls} = browser();
   player.start();
   player.cameraReady();
   await settle();
   player.count(1);
-  player.correction("Move your feet a little farther apart.");
+  player.correction("Move your feet a little farther apart to match this stance.");
   assert.equal(calls.speech.length, 0);
   player.pause();
   assert.equal(calls.speech.length, 0);
@@ -188,8 +187,8 @@ test("a stopped camera discards a queued correction and later sessions can speak
   player.start();
   player.cameraReady();
   await settle();
-  player.correction("Move your feet a little farther apart.");
-  assert.equal(calls.speech.length, 1);
+  player.correction("Move your feet a little farther apart to match this stance.");
+  assert.equal(calls.sources.length, 2);
   player.pause();
 });
 
@@ -212,7 +211,7 @@ test("a correction waiting behind a count expires without speech or caption", as
 
 test("mocked Web Audio activates on the gesture and plays confirmed sprite slots only once", async () => {
   const {player, calls} = browser();
-  assert.deepEqual(calls.assets, ["/squat-counts.mp3"]);
+  assert.deepEqual(calls.assets, ["/squat-counts.mp3", "/coach-correction-stance.mp3", "/coach-correction-hip.mp3", "/coach-correction-torso.mp3"]);
   player.count(0);
   player.start();
   assert.equal(calls.resumes, 1);
@@ -229,7 +228,7 @@ test("mocked Web Audio activates on the gesture and plays confirmed sprite slots
 
   player.count(2);
   assert.equal(calls.sources.length, 2);
-  assert.deepEqual(calls.assets, ["/squat-counts.mp3"], "no per-count requests");
+  assert.equal(calls.assets.length, 4, "no per-count requests");
   assert.equal(calls.speech.length, 0);
 });
 
@@ -390,7 +389,7 @@ test("iPhone primes one media element and plays separate WAVs from the existing 
   assert.equal(retry.hidden, true);
   assert.equal(checks.hidden, true);
   assert.equal(checks.open, false);
-  assert.deepEqual(calls.assets, ["/squat-counts.mp3"]);
+  assert.equal(calls.assets.length, 4);
 });
 
 test("iPhone autoplay failure leaves an optional sound test without repeating a count", async () => {
@@ -414,4 +413,59 @@ test("iPhone autoplay failure leaves an optional sound test without repeating a 
   player.count(2);
   assert.equal(calls.media.length, 4);
   media().end();
+});
+
+test("iPhone plays each Michael correction through the primed element with matching captions", async () => {
+  const {player, calls, caption, media} = browser({applePhone: true});
+  const phrases = ["Move your feet a little farther apart to match this stance.",
+    "As you lower, move your hips back.", "Lift your chest a little."];
+  player.start();
+  media().end();
+  player.cameraReady();
+  await settle();
+  for (const text of phrases) {
+    player.correction(text);
+    await settle();
+    assert.equal(calls.media.at(-1).type, "audio/mpeg");
+    assert.equal(caption.textContent, text);
+    assert.equal(caption.hidden, false);
+    media().end();
+    assert.equal(caption.hidden, true);
+  }
+  assert.equal(calls.speech.length, 0);
+  assert.equal(calls.revoked.length, 4);
+  player.pause();
+});
+
+test("iPhone count interrupts correction, clears its caption and releases its audio URL", async () => {
+  const {player, calls, caption, media} = browser({applePhone: true});
+  player.start();
+  media().end();
+  player.cameraReady();
+  await settle();
+  player.correction("Lift your chest a little.");
+  await settle();
+  assert.equal(caption.hidden, false);
+  player.count(1);
+  assert.equal(caption.hidden, true);
+  assert.equal(calls.media.at(-1).type, "audio/wav");
+  assert.equal(calls.revoked.length, 2);
+  media().end();
+  player.pause();
+});
+
+test("iPhone denied correction audio shows text and no system voice", async () => {
+  const {player, calls, caption, status, media} = browser({applePhone: true});
+  player.start();
+  media().end();
+  player.cameraReady();
+  await settle();
+  media().blocked = true;
+  player.correction("As you lower, move your hips back.");
+  await settle();
+  assert.equal(caption.textContent, "As you lower, move your hips back.");
+  assert.equal(caption.hidden, false);
+  assert.match(status.textContent, /voice unavailable/i);
+  assert.equal(calls.speech.length, 0);
+  player.pause();
 });

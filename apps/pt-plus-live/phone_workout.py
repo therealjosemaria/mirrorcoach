@@ -330,8 +330,9 @@ class PhonePage(ControlPage):
             return self.json_response(403, {"message": "Open the private link while connected to your Tailscale account."})
         if self.path in {"/camera.js", "/voice-browser.js", "/voice-worklet.js", "/captions.js", "/live-count.js"}:
             return self.respond(200, Path(__file__).with_name(self.path[1:]).read_bytes(), "text/javascript; charset=utf-8")
-        if self.path == "/squat-counts.mp3":
-            return self.respond(200, Path(__file__).with_name("squat-counts.mp3").read_bytes(), "audio/mpeg")
+        if self.path in {"/squat-counts.mp3", "/coach-correction-stance.mp3",
+                         "/coach-correction-hip.mp3", "/coach-correction-torso.mp3"}:
+            return self.respond(200, Path(__file__).with_name(self.path[1:]).read_bytes(), "audio/mpeg")
         if self.path == "/voice/state":
             if self.server.voice is None:
                 return self.json_response(404, {"message": "Live workouts use the on-screen controls."})

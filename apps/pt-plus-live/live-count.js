@@ -14,6 +14,12 @@
   const appleMobile = /iPhone|iPad|iPod/.test(agent) || (/Macintosh/.test(agent) && device.maxTouchPoints > 1);
   const media = appleMobile && OfflineAudioContext && window.Audio ? new window.Audio() : null;
   const sampleRate = 24000;
+  const correctionURLs = {
+    "Move your feet a little farther apart to match this stance.": "/coach-correction-stance.mp3",
+    "As you lower, move your hips back.": "/coach-correction-hip.mp3",
+    "Lift your chest a little.": "/coach-correction-torso.mp3",
+  };
+  const correctionClips = Object.create(null);
   const status = document.getElementById("live-audio-status");
   const caption = document.getElementById("live-coach-caption");
   const retry = document.getElementById("live-audio-retry");
@@ -64,6 +70,29 @@
         return null;
       });
     bytes = download;
+  }
+
+  // Fixed coaching phrases are generated in Michael's voice ahead of time.
+  // Failure to prepare a clip produces a readable caption, never a different voice.
+  function fetchCorrections() {
+    for (const [text, url] of Object.entries(correctionURLs)) {
+      const clip = correctionClips[text] = {};
+      window.fetch(url, {signal: AbortSignal.timeout(10000)})
+        .then(response => response.ok ? response.arrayBuffer() : Promise.reject(Error("Coach audio unavailable")))
+        .then(raw => {
+          clip.raw = raw;
+          if (media) clip.blob = new Blob([raw], {type: "audio/mpeg"});
+          else decodeCorrection(clip);
+        }).catch(() => {});
+    }
+  }
+
+  function decodeCorrection(clip) {
+    if (!audio || !clip.raw || clip.buffer || clip.decoding) return;
+    clip.decoding = true;
+    audio.decodeAudioData(clip.raw.slice(0)).then(decoded => {
+      if (decoded && decoded.duration > 0) clip.buffer = decoded;
+    }).catch(() => {}).finally(() => { clip.decoding = false; });
   }
 
   function loadClips() {
@@ -121,10 +150,11 @@
     prepared = {number, blob: wave(length, i => channel[start + i] ?? 0)};
   }
 
-  function playMedia(blob, message = "") {
+  function playMedia(blob, message = "", correctionText = "") {
     const url = URL.createObjectURL(blob);
     const cue = {
       stop: () => media.pause(),
+      correction: !!correctionText,
       release() {
         media.onended = media.onerror = null;
         URL.revokeObjectURL(url);
@@ -133,16 +163,23 @@
     playing = cue;
     const fail = () => {
       if (playing !== cue) return;
-      feedback(mediaUnavailable);
+      if (!correctionText) feedback(mediaUnavailable);
       stopCue(cue);
+      if (correctionText && !playing && cameraRunning) showUnspokenCorrection(correctionText);
     };
     media.onended = () => { if (media.ended) finished(cue); };
     media.onerror = fail;
-    cue.deadline = setTimeout(fail, 1900);
+    cue.deadline = setTimeout(fail, correctionText ? 8000 : 1900);
     try {
       media.src = url;
       media.play().then(() => {
-        if (playing === cue) feedback(message);
+        if (playing === cue) {
+          feedback(message);
+          if (correctionText && caption) {
+            caption.textContent = correctionText;
+            caption.hidden = false;
+          }
+        }
       }, fail);
     } catch {
       fail();
@@ -208,32 +245,19 @@
   }
 
   function playCorrection(text) {
-    if (!speech || !window.SpeechSynthesisUtterance) return false;
-    const voice = speech.getVoices().find(candidate => candidate.localService && /^en(?:-|$)/i.test(candidate.lang));
-    if (!voice) return false;
-    const utterance = new window.SpeechSynthesisUtterance(text);
-    utterance.voice = voice;
-    const cue = {correction: true, stop: () => speech.cancel()};
-    utterance.onstart = () => {
-      if (playing === cue && caption) {
-        caption.textContent = text;
-        caption.hidden = false;
-      }
-    };
-    utterance.onend = () => finished(cue);
-    utterance.onerror = () => {
-      if (playing !== cue) return;
-      finished(cue);
-      if (!playing) showUnspokenCorrection(text);
-    };
-    cue.deadline = setTimeout(() => stopCue(cue), 6000);
+    const clip = correctionClips[text];
+    if (!clip) return false;
+    if (media) return clip.blob ? playMedia(clip.blob, "", text) : false;
+    if (!clip.buffer || audio?.state !== "running") return false;
+    const source = audio.createBufferSource();
+    source.buffer = clip.buffer;
+    source.connect(audio.destination);
+    const cue = {correction: true, webAudio: true, stop: () => source.stop()};
+    source.onended = () => finished(cue);
     playing = cue;
-    try {
-      speech.speak(utterance);
-    } catch {
-      stopCue(cue);
-      return false;
-    }
+    try { source.start(0); } catch { playing = undefined; return false; }
+    if (caption) { caption.textContent = text; caption.hidden = false; }
+    cue.deadline = setTimeout(() => stopCue(cue), (clip.buffer.duration + .5) * 1000);
     return true;
   }
 
@@ -307,6 +331,7 @@
       }
       resumeAudio();
       loadClips();
+      Object.values(correctionClips).forEach(decodeCorrection);
     } catch {
       // A supported, local system voice may still speak when Web Audio is unavailable.
     }
@@ -377,7 +402,7 @@
     lastCorrectionAt = -Infinity;
   }
 
-  if (AudioContext || media) fetchClips();
+  if (AudioContext || media) { fetchClips(); fetchCorrections(); }
   if (retry && media) retry.textContent = "Test count audio";
   retry?.addEventListener("click", () => {
     if (!media) return start();
