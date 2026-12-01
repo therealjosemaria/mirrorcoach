@@ -163,3 +163,12 @@ Gemini3.8FlashHigh reviewed initial/revised timelines and timestamped source
 frames. Adopted/rejected findings are recorded in the cycle's review/ADJUDICATION.md.
 Paraphrase approval does not expand accepted posture measurements. Unsupported
 reverse hips/torso directions stay an explicit internal coverage gap.
+
+### Live torso correction
+
+The live coach says: “As you squat, lift your chest and keep it facing forward.”
+This is a directional paraphrase of the existing Emily and chest-up instruction
+sources. It applies only to the established forward-inclination comparison, not a
+measurement of spinal curvature. It does not prescribe a fixed upright angle; a
+normal squat can have a forward-inclined torso. The historical reference model,
+prior review videos, and their original wording remain unchanged.

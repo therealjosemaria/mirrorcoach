@@ -60,7 +60,7 @@ function browser({manual = true, jpegBytes = 80, overlay = false, resuming = fal
       observeCorrectionEvidence(value) { currentEvidence = value || {}; trace.evidence.push(currentEvidence); },
       count(number) { trace.sounds.push(number); },
       correction(text) {
-        const component = {"Lift your chest a little.": "torso", "As you lower, move your hips back.": "hips",
+        const component = {"As you squat, lift your chest and keep it facing forward.": "torso", "As you lower, move your hips back.": "hips",
           "Place your feet about shoulder-width apart.": "stance"}[text];
         if (currentEvidence[component] !== "cleared") trace.corrections.push(text);
       },
@@ -180,9 +180,9 @@ test("live frame replies deliver correction and confirmed count events", async (
   const live = browser();
   await live.begin();
   const result = live.row(0, 1, 1);
-  result.events.unshift({kind: "correction", text: "Lift your chest a little."});
+  result.events.unshift({kind: "correction", text: "As you squat, lift your chest and keep it facing forward."});
   await live.reply(0, [result]);
-  assert.deepEqual(live.trace.corrections, ["Lift your chest a little."]);
+  assert.deepEqual(live.trace.corrections, ["As you squat, lift your chest and keep it facing forward."]);
   assert.deepEqual(live.trace.sounds, [1]);
 });
 
@@ -202,7 +202,7 @@ test("a stale frame cannot speak a correction but its confirmed count still arri
   await live.begin();
   await live.advance(1100);
   const result = live.row(0, 1, 1);
-  result.events.unshift({kind: "correction", text: "Lift your chest a little."});
+  result.events.unshift({kind: "correction", text: "As you squat, lift your chest and keep it facing forward."});
   await live.reply(0, [result]);
   assert.deepEqual(live.trace.corrections, []);
   assert.deepEqual(live.trace.sounds, [1]);
@@ -217,9 +217,9 @@ test("a fresh earlier frame in a batch is delivered when latest evidence is unkn
   const batch = await live.packet(1);
   assert.ok(batch.stamps.length > 1);
   const rows = batch.stamps.map((_, index) => live.row(batch.first + index, 0));
-  rows[0].events.push({kind: "correction", text: "Lift your chest a little."});
+  rows[0].events.push({kind: "correction", text: "As you squat, lift your chest and keep it facing forward."});
   await live.reply(1, rows);
-  assert.deepEqual(live.trace.corrections, ["Lift your chest a little."]);
+  assert.deepEqual(live.trace.corrections, ["As you squat, lift your chest and keep it facing forward."]);
 });
 
 test("the latest frame can clear a still-fresh earlier correction", async () => {
@@ -230,7 +230,7 @@ test("the latest frame can clear a still-fresh earlier correction", async () => 
   await live.advance(200);
   const batch = await live.packet(1);
   const rows = batch.stamps.map((_, index) => live.row(batch.first + index, 0));
-  rows[0].events.push({kind: "correction", text: "Lift your chest a little."});
+  rows[0].events.push({kind: "correction", text: "As you squat, lift your chest and keep it facing forward."});
   rows.at(-1).correction_evidence = {torso: "cleared"};
   rows.at(-1).workout.total_reps = 12;
   await live.reply(1, rows);
@@ -240,7 +240,7 @@ test("the latest frame can clear a still-fresh earlier correction", async () => 
 
 test("a later clearance invalidates an older batch cue even if the latest view is unknown", async () => {
   for (const [component, text] of Object.entries({stance: "Place your feet about shoulder-width apart.",
-    hips: "As you lower, move your hips back.", torso: "Lift your chest a little."})) {
+    hips: "As you lower, move your hips back.", torso: "As you squat, lift your chest and keep it facing forward."})) {
     const live = browser();
     await live.begin(); await live.advance(300); await live.reply(0, [live.row(0, 0)]);
     await live.advance(200);
@@ -262,12 +262,12 @@ test("fresh re-warranted evidence after a batch clearance can issue a new cue", 
   await live.advance(200);
   const batch = await live.packet(1);
   const rows = batch.stamps.map((_, index) => live.row(batch.first + index, 0));
-  rows[0].events.push({kind: "correction", text: "Lift your chest a little."});
+  rows[0].events.push({kind: "correction", text: "As you squat, lift your chest and keep it facing forward."});
   rows[1].correction_evidence = {torso: "cleared"};
   rows[2].correction_evidence = {torso: "warranted"};
-  rows[2].events.push({kind: "correction", text: "Lift your chest a little."});
+  rows[2].events.push({kind: "correction", text: "As you squat, lift your chest and keep it facing forward."});
   await live.reply(1, rows);
-  assert.deepEqual(live.trace.corrections, ["Lift your chest a little."]);
+  assert.deepEqual(live.trace.corrections, ["As you squat, lift your chest and keep it facing forward."]);
   await live.finish();
 });
 

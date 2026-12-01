@@ -30,14 +30,14 @@ class LiveTorsoTests(unittest.TestCase):
             return c.observe(points, None, (640, 480), quality, timestamp, "one", rep)
         self.assertIsNone(observe(pose(), 0.)["correction"])
         self.assertIsNone(observe(pose(depth=True), .2)["correction"])
-        self.assertEqual(observe(pose(depth=True), .4)["correction"], "Lift your chest a little.")
+        self.assertEqual(observe(pose(depth=True), .4)["correction"], "As you squat, lift your chest and keep it facing forward.")
         self.assertIsNone(observe(pose(depth=True), .6)["correction"])
         self.assertIsNone(observe(pose(depth=True), .8, 1)["correction"])
         self.assertIsNone(observe(None, 1., 1)["correction"])
         self.assertIsNone(observe(pose(depth=True), 1.2, 1)["correction"])
         self.assertIsNone(observe(pose(), 1.4, 1)["correction"])
         self.assertIsNone(observe(pose(depth=True), 1.6, 1)["correction"])
-        self.assertEqual(observe(pose(depth=True), 1.8, 1)["correction"], "Lift your chest a little.")
+        self.assertEqual(observe(pose(depth=True), 1.8, 1)["correction"], "As you squat, lift your chest and keep it facing forward.")
 
     def test_fresh_candidate_is_reoffered_at_most_once_per_second(self):
         c = LiveTorsoCoach(Bank())
@@ -46,14 +46,14 @@ class LiveTorsoTests(unittest.TestCase):
             return c.observe(points, None, (640, 480), q, t, generation, rep)["correction"]
         observe(pose(), 0., 0)
         observe(pose(depth=True), .2, 0)
-        self.assertEqual(observe(pose(depth=True), .4, 0), "Lift your chest a little.")
+        self.assertEqual(observe(pose(depth=True), .4, 0), "As you squat, lift your chest and keep it facing forward.")
         for t in (.6, .8, 1.0, 1.2):
             self.assertIsNone(observe(pose(depth=True), t, 0))
-        self.assertEqual(observe(pose(depth=True), 1.41, 0), "Lift your chest a little.")
+        self.assertEqual(observe(pose(depth=True), 1.41, 0), "As you squat, lift your chest and keep it facing forward.")
         self.assertIsNone(observe(pose(depth=True), 1.6, 1))
         self.assertIsNone(observe(None, 1.8, 1))
         self.assertIsNone(observe(pose(depth=True), 2., 1))
-        self.assertEqual(observe(pose(depth=True), 2.42, 1), "Lift your chest a little.")
+        self.assertEqual(observe(pose(depth=True), 2.42, 1), "As you squat, lift your chest and keep it facing forward.")
 
     def test_corrected_or_unobservable_posture_has_no_candidate_and_new_workout_resets(self):
         class ConditionalBank:
@@ -69,7 +69,7 @@ class LiveTorsoTests(unittest.TestCase):
             return c.observe(points, None, (640, 480), q, t, "one", rep)["correction"]
         observe(pose(), 0., 0)
         observe(pose(depth=True), .2, 0)
-        self.assertEqual(observe(pose(depth=True), .4, 0), "Lift your chest a little.")
+        self.assertEqual(observe(pose(depth=True), .4, 0), "As you squat, lift your chest and keep it facing forward.")
         bank.needs_lift = False
         self.assertIsNone(observe(pose(depth=True), .6, 10))
         self.assertIsNone(observe(pose(depth=True), .8, 10))
@@ -79,7 +79,7 @@ class LiveTorsoTests(unittest.TestCase):
         c.reset_workout()
         observe(pose(), 1.2, 0)
         observe(pose(depth=True), 1.4, 0)
-        self.assertEqual(observe(pose(depth=True), 1.6, 0), "Lift your chest a little.")
+        self.assertEqual(observe(pose(depth=True), 1.6, 0), "As you squat, lift your chest and keep it facing forward.")
 
     def test_fresh_status_separates_warranted_cleared_and_unknown(self):
         class ConditionalBank:
@@ -113,7 +113,7 @@ class LiveTorsoTests(unittest.TestCase):
             partial[index][3] = 0.
         self.assertIsNone(c.observe(partial, None, (640, 480), q, .2, "one", 0)["correction"])
         self.assertEqual(c.observe(partial, None, (640, 480), q, .4, "one", 0)["correction"],
-                         "Lift your chest a little.")
+                         "As you squat, lift your chest and keep it facing forward.")
         expected = projected_features(pose(depth=True), (640, 480), "image_right", "left")
         actual = projected_features(partial, (640, 480), "image_right", "left", require_foot=False)
         self.assertEqual(actual["features"], expected["features"])
@@ -152,7 +152,7 @@ class LiveTorsoTests(unittest.TestCase):
                     partial[index][3] = 0.
                 self.assertIsNone(c.observe(partial, None, (640, 480), q, .6, "one", 0)["correction"])
                 self.assertEqual(c.observe(partial, None, (640, 480), q, .8, "one", 0)["correction"],
-                                 "Lift your chest a little.")
+                                 "As you squat, lift your chest and keep it facing forward.")
 
     def test_prolonged_view_uncertainty_requires_a_fresh_standing_selection(self):
         q = {name: {"state": "green"} for name in ("light", "blur")}

@@ -8,6 +8,8 @@ CONTEXT = "unloaded-bodyweight-nearside-bottom-v1"
 CHAIN = {"left": (23, 25, 27, 29, 31), "right": (24, 26, 28, 30, 32)}
 TORSO = (11, 12, 23, 24)
 OFFER_INTERVAL_SECONDS = 1.0
+LIVE_CHEST_CORRECTION = "As you squat, lift your chest and keep it facing forward."
+REFERENCE_CHEST_CORRECTION = "Lift your chest a little."
 
 
 def projected_features(points, size, facing, side, *, require_foot=True):
@@ -201,6 +203,10 @@ class LiveTorsoCoach:
             self.previous = None
             return empty
         message = result.get("message") if result.get("outcome") == "adjustment" else None
+        # Keep the fitted reference model's historical result unchanged while
+        # giving the live coach a clearer instruction for this same direction.
+        if message == REFERENCE_CHEST_CORRECTION:
+            message = LIVE_CHEST_CORRECTION
         key = (rep, message)
         previous, self.previous = self.previous, (timestamp, key) if message else None
         stable = previous and previous[1] == key and 0 < timestamp - previous[0] <= .75

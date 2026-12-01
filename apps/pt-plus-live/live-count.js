@@ -21,12 +21,12 @@
   const correctionURLs = {
     "Place your feet about shoulder-width apart.": "/coach-correction-stance.mp3",
     "As you lower, move your hips back.": "/coach-correction-hip.mp3",
-    "Lift your chest a little.": "/coach-correction-torso.mp3",
+    "As you squat, lift your chest and keep it facing forward.": "/coach-correction-torso.mp3",
   };
   const correctionComponents = {
     "Place your feet about shoulder-width apart.": "stance",
     "As you lower, move your hips back.": "hips",
-    "Lift your chest a little.": "torso",
+    "As you squat, lift your chest and keep it facing forward.": "torso",
   };
   const transitionURL = "/coach-transition-also.mp3";
   const correctionClips = Object.create(null);

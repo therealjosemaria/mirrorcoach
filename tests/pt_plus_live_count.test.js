@@ -160,7 +160,7 @@ test("each correction repeats only after ten more confirmed reps, independently"
 
 test("camera reconnect retains cue history; a new workout clears it", async () => {
   const {player, calls} = browser();
-  const cue = "Lift your chest a little.";
+  const cue = "As you squat, lift your chest and keep it facing forward.";
   player.start(); player.cameraReady(); await settle();
   player.observeReps(3); player.correction(cue); calls.sources[0].end();
   player.pause(); player.reset(3, false, 3); player.start(); player.cameraReady(); await settle();
@@ -191,7 +191,7 @@ test("three supported corrections play in order with Also and a five-second thir
   player.start(); player.cameraReady(); await settle();
   player.correction("Place your feet about shoulder-width apart.");
   player.correction("As you lower, move your hips back.");
-  player.correction("Lift your chest a little.");
+  player.correction("As you squat, lift your chest and keep it facing forward.");
   assert.equal(calls.sources.length, 1);
   calls.sources[0].end();
   assert.equal(caption.textContent, "Also…");
@@ -205,7 +205,7 @@ test("three supported corrections play in order with Also and a five-second thir
   assert.equal(calls.sources.length, 4);
   assert.equal(caption.textContent, "Also…");
   calls.sources[3].end();
-  assert.equal(caption.textContent, "Lift your chest a little.");
+  assert.equal(caption.textContent, "As you squat, lift your chest and keep it facing forward.");
   calls.sources[4].end();
   player.pause();
 });
@@ -242,7 +242,7 @@ test("the iPhone queue plays Also before follow-ups and preserves the delayed th
   player.start(); media().end(); player.cameraReady(); await settle();
   player.correction("Place your feet about shoulder-width apart."); await settle();
   player.correction("As you lower, move your hips back.");
-  player.correction("Lift your chest a little.");
+  player.correction("As you squat, lift your chest and keep it facing forward.");
   media().end(); await settle();
   assert.equal(caption.textContent, "Also…");
   media().end(); await settle();
@@ -253,13 +253,13 @@ test("the iPhone queue plays Also before follow-ups and preserves the delayed th
   time.advance(1); await settle();
   assert.equal(caption.textContent, "Also…");
   media().end(); await settle();
-  assert.equal(caption.textContent, "Lift your chest a little.");
+  assert.equal(caption.textContent, "As you squat, lift your chest and keep it facing forward.");
   media().end(); player.pause();
 });
 
 test("a late iPhone playback resolution after pause cannot record a reminder", async () => {
   const {player, calls, media} = browser({applePhone: true});
-  const cue = "Lift your chest a little.";
+  const cue = "As you squat, lift your chest and keep it facing forward.";
   player.start(); media().end(); player.cameraReady(); await settle();
   media().deferred = true;
   player.correction(cue);
@@ -275,7 +275,7 @@ test("a late iPhone playback resolution after pause cannot record a reminder", a
 
 test("clearing a correction before iPhone playback resolves stops it and permits a fresh cue", async () => {
   const {player, calls, caption, media} = browser({applePhone: true});
-  const cue = "Lift your chest a little.";
+  const cue = "As you squat, lift your chest and keep it facing forward.";
   player.start(); media().end(); player.cameraReady(); await settle();
   media().deferred = true;
   player.correction(cue);
@@ -300,7 +300,7 @@ test("a third correction arriving after the second ends still waits five seconds
   player.correction("As you lower, move your hips back.");
   calls.sources[0].end(); calls.sources[1].end(); calls.sources[2].end();
   time.advance(100);
-  player.correction("Lift your chest a little.");
+  player.correction("As you squat, lift your chest and keep it facing forward.");
   assert.equal(calls.sources.length, 3);
   time.advance(4899);
   assert.equal(calls.sources.length, 3);
@@ -346,9 +346,9 @@ test("expired sequence resets when a new cue interrupts a count", async () => {
   calls.sources[0].end(); calls.sources[1].end(); calls.sources[2].end();
   time.advance(15001);
   player.count(1);
-  player.correction("Lift your chest a little.");
+  player.correction("As you squat, lift your chest and keep it facing forward.");
   assert.equal(calls.sources[3].stopped, true);
-  assert.equal(caption.textContent, "Lift your chest a little.");
+  assert.equal(caption.textContent, "As you squat, lift your chest and keep it facing forward.");
   assert.equal(calls.sources.length, 5, "expired sequence does not add Also");
   calls.sources[4].end(); player.pause();
 });
@@ -358,9 +358,9 @@ test("missing Michael clips show an unspoken correction and clear it on stop", a
   player.start();
   player.cameraReady();
   await settle();
-  player.correction("Lift your chest a little.");
+  player.correction("As you squat, lift your chest and keep it facing forward.");
   assert.equal(calls.speech.length, 0);
-  assert.equal(caption.textContent, "Lift your chest a little.");
+  assert.equal(caption.textContent, "As you squat, lift your chest and keep it facing forward.");
   assert.equal(caption.hidden, false);
   assert.match(status.textContent, /voice unavailable/i);
   player.pause();
@@ -384,8 +384,8 @@ test("failed audio source displays the unsaid correction as text", async () => {
   player.start();
   player.cameraReady();
   await settle();
-  player.correction("Lift your chest a little.");
-  assert.equal(caption.textContent, "Lift your chest a little.");
+  player.correction("As you squat, lift your chest and keep it facing forward.");
+  assert.equal(caption.textContent, "As you squat, lift your chest and keep it facing forward.");
   assert.equal(caption.hidden, false);
   assert.match(status.textContent, /voice unavailable/i);
   player.pause();
@@ -396,11 +396,11 @@ test("Michael's correction continues when a count arrives and repeated cues are 
   player.start();
   player.cameraReady();
   await settle();
-  player.correction("Lift your chest a little.");
+  player.correction("As you squat, lift your chest and keep it facing forward.");
   assert.equal(calls.sources.length, 1);
-  assert.equal(caption.textContent, "Lift your chest a little.");
+  assert.equal(caption.textContent, "As you squat, lift your chest and keep it facing forward.");
   assert.equal(caption.hidden, false);
-  player.correction("Lift your chest a little.");
+  player.correction("As you squat, lift your chest and keep it facing forward.");
   assert.equal(calls.sources.length, 1);
   player.count(1);
   assert.equal(calls.sources[0].stopped, undefined);
@@ -421,10 +421,10 @@ test("a fresh correction interrupts a spoken count immediately", async () => {
   await settle();
   player.count(1);
   assert.equal(calls.sources.length, 1);
-  player.correction("Lift your chest a little.");
+  player.correction("As you squat, lift your chest and keep it facing forward.");
   assert.equal(calls.sources[0].stopped, true);
   assert.equal(calls.sources.length, 2);
-  assert.equal(caption.textContent, "Lift your chest a little.");
+  assert.equal(caption.textContent, "As you squat, lift your chest and keep it facing forward.");
   calls.sources[0].end(); // Late onended callback must not stop the correction.
   assert.equal(caption.hidden, false);
   calls.sources[1].end();
@@ -438,7 +438,7 @@ test("a count that becomes stale during a correction is not spoken later", async
   player.start();
   player.cameraReady();
   await settle();
-  player.correction("Lift your chest a little.");
+  player.correction("As you squat, lift your chest and keep it facing forward.");
   player.count(1);
   now = 1501;
   calls.sources[0].end();
@@ -476,7 +476,7 @@ test("a correction waiting behind another correction expires without speech or c
   player.start();
   player.cameraReady();
   await settle();
-  player.correction("Lift your chest a little.");
+  player.correction("As you squat, lift your chest and keep it facing forward.");
   player.correction("As you lower, move your hips back.");
   now = 15001;
   calls.sources[0].end();
@@ -696,7 +696,7 @@ test("iPhone plays each Michael correction through the primed element with match
   const time = fakeTime();
   const {player, calls, caption, media} = browser({...time, applePhone: true});
   const phrases = ["Place your feet about shoulder-width apart.",
-    "As you lower, move your hips back.", "Lift your chest a little."];
+    "As you lower, move your hips back.", "As you squat, lift your chest and keep it facing forward."];
   player.start();
   media().end();
   player.cameraReady();
@@ -722,7 +722,7 @@ test("iPhone count waits for correction, preserving its caption and audio URL", 
   media().end();
   player.cameraReady();
   await settle();
-  player.correction("Lift your chest a little.");
+  player.correction("As you squat, lift your chest and keep it facing forward.");
   await settle();
   assert.equal(caption.hidden, false);
   player.count(1);
@@ -745,11 +745,11 @@ test("iPhone correction preempts a count without overlapping audio", async () =>
   await settle();
   player.count(1);
   assert.equal(calls.media.at(-1).type, "audio/wav");
-  player.correction("Lift your chest a little.");
+  player.correction("As you squat, lift your chest and keep it facing forward.");
   await settle();
   assert.equal(calls.media.at(-1).type, "audio/mpeg");
   assert.equal(calls.revoked.length, 2, "priming and interrupted count URLs released");
-  assert.equal(caption.textContent, "Lift your chest a little.");
+  assert.equal(caption.textContent, "As you squat, lift your chest and keep it facing forward.");
   media().end();
   assert.equal(calls.media.length, 3, "interrupted count does not replay");
   player.pause();
@@ -784,7 +784,7 @@ test("a fresh browser instance restores only the matching workout's played corre
   const storage = testStorage();
   const id = "11111111-1111-4111-8111-111111111111";
   const key = "pt-plus-correction-history-v1";
-  const cue = "Lift your chest a little.";
+  const cue = "As you squat, lift your chest and keep it facing forward.";
   const first = browser({storage});
   first.player.reset(0, true, 0, id);
   first.player.start(); first.player.cameraReady(); await settle();
@@ -862,7 +862,7 @@ test("failed audio never persists a reminder and reload retains each component i
   const resumed = browser({storage});
   resumed.player.reset(10, false, 10, id);
   resumed.player.start(); resumed.player.cameraReady(); await settle();
-  for (const text of ["Place your feet about shoulder-width apart.", "As you lower, move your hips back.", "Lift your chest a little."]) {
+  for (const text of ["Place your feet about shoulder-width apart.", "As you lower, move your hips back.", "As you squat, lift your chest and keep it facing forward."]) {
     resumed.player.correction(text);
   }
   assert.equal(resumed.calls.sources.length, 0);

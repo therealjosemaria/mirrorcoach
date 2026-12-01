@@ -14,7 +14,7 @@
   const correctionComponents = {
     "Place your feet about shoulder-width apart.": "stance",
     "As you lower, move your hips back.": "hips",
-    "Lift your chest a little.": "torso",
+    "As you squat, lift your chest and keep it facing forward.": "torso",
   };
   const finished = new Set(["complete", "stopped", "refused"]);
   const frameInterval = 1000 / 12;

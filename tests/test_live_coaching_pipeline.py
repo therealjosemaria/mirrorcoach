@@ -99,7 +99,7 @@ class LiveCoachingPipelineTest(unittest.TestCase):
             def reset(self):
                 pass
             def observe(self, points, world, size, quality, timestamp, generation, rep):
-                return {"correction": "Lift your chest a little.", "status": "warranted"}
+                return {"correction": "As you squat, lift your chest and keep it facing forward.", "status": "warranted"}
 
         now = [1.]
         app = SquatDevelopment(Pose(), clock=lambda: now[0], split_voice=True,
@@ -115,7 +115,7 @@ class LiveCoachingPipelineTest(unittest.TestCase):
         self.assertEqual(result["correction_evidence"], {"stance": "warranted", "hips": "unknown", "torso": "warranted"})
         self.assertEqual([(event["kind"], event["text"]) for event in result["events"]],
                          [("correction", "Move your feet a little farther apart."),
-                          ("correction", "Lift your chest a little.")])
+                          ("correction", "As you squat, lift your chest and keep it facing forward.")])
 
 
 if __name__ == "__main__":
