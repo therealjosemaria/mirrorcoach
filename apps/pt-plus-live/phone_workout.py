@@ -143,6 +143,8 @@ class PhoneServer(ThreadingHTTPServer):
 
     def view(self, status):
         data = display_state(status)
+        data["workout_id"] = status["workout"]["workout_id"]
+        data["total_reps"] = sum(status["completed_sets"]) + status["current_reps"]
         data["connected"] = self.lease is not None
         data["ticket"] = self.token(status)
         if getattr(self, "git_revision", None):
@@ -330,7 +332,7 @@ class PhonePage(ControlPage):
             return self.json_response(403, {"message": "Open the private link while connected to your Tailscale account."})
         if self.path in {"/camera.js", "/voice-browser.js", "/voice-worklet.js", "/captions.js", "/live-count.js"}:
             return self.respond(200, Path(__file__).with_name(self.path[1:]).read_bytes(), "text/javascript; charset=utf-8")
-        if self.path in {"/squat-counts.mp3", "/coach-correction-stance.mp3",
+        if self.path in {"/squat-counts.mp3", "/coach-transition-also.mp3", "/coach-correction-stance.mp3",
                          "/coach-correction-hip.mp3", "/coach-correction-torso.mp3"}:
             return self.respond(200, Path(__file__).with_name(self.path[1:]).read_bytes(), "audio/mpeg")
         if self.path == "/voice/state":
@@ -505,6 +507,8 @@ class PhonePage(ControlPage):
         status = server.pi.request("/v1/frame", payload)
         server.last_frame = monotonic()
         row = {"sequence": status["sequence"], "workout": server.view(status), "events": status["events"]}
+        if "correction_evidence" in status:
+            row["correction_evidence"] = status["correction_evidence"]
         if include_landmarks:
             row["landmarks"] = status["landmarks"]
         return row

@@ -3,10 +3,12 @@
 import unittest
 from uuid import uuid4
 from unittest.mock import Mock
+from types import SimpleNamespace
 
 from mirrorcoach.pi_squat_guided import FRAME_CHECKS, check
 from mirrorcoach.pi_squat_service import SquatDevelopment
 from mirrorcoach.pi_squat_session import Observation, PiSquatSession
+from phone_workout import PhoneServer
 
 
 class PhonePolicyTest(unittest.TestCase):
@@ -191,6 +193,18 @@ class PhonePolicyTest(unittest.TestCase):
 
     def test_legacy_counter_keeps_previous_gap_limit(self):
         self.assertEqual(PiSquatSession().active_frame_gap, .25)
+
+    def test_workout_view_reports_cumulative_reps_across_sets(self):
+        self.app.session.previous_sets.extend([4, 6])
+        self.app.session.current = 3
+        server = object.__new__(PhoneServer)
+        server.lease = self.generation
+        server.pi = SimpleNamespace(app=self.app)
+        server.token = Mock(return_value="fixture")
+        view = server.view(self.app.status())
+        self.assertEqual(view["current_reps"], 3)
+        self.assertEqual(view["total_reps"], 13)
+        self.assertEqual(view["workout_id"], self.app.status()["workout"]["workout_id"])
 
 
 if __name__ == "__main__":

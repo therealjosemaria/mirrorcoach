@@ -45,6 +45,60 @@ class LiveStanceHipTests(unittest.TestCase):
         self.assertEqual(events[0]["component"], "stance")
         self.assertEqual(events[0]["text"], "Place your feet about shoulder-width apart.")
 
+    def test_narrow_stance_offers_fresh_evidence_at_most_once_per_second(self):
+        points = copy.deepcopy(self.points)
+        midpoint = (points[27][0] + points[28][0]) / 2
+        for i in (27, 28):
+            points[i][0] = midpoint + (points[i][0] - midpoint) * .5
+        offers = []
+        for i in range(32):
+            t = i / 10
+            if self.call(t, points):
+                offers.append(t)
+            if i >= 2:
+                self.assertEqual(self.coach.last_evidence["stance"], "warranted")
+        self.assertEqual(offers, [.2, 1.2, 2.2])
+
+        # Missing or unsuitable evidence is unknown rather than cleared.
+        missing = copy.deepcopy(points)
+        missing[31][3] = .1
+        self.call(3.2, missing)
+        self.assertEqual(self.coach.last_evidence["stance"], "unknown")
+        # An observed matching stance clears the queued suggestion only after
+        # three independent consecutive observations.
+        for i in range(3):
+            self.call(3.3 + .1 * i, self.points)
+        self.assertEqual(self.coach.last_evidence["stance"], "cleared")
+
+    def test_observed_wide_stance_clears_widen_advice_without_new_correction(self):
+        wide = copy.deepcopy(self.points)
+        midpoint = (wide[27][0] + wide[28][0]) / 2
+        for i in (27, 28):
+            wide[i][0] = midpoint + (wide[i][0] - midpoint) * 1.2
+        for i in range(3):
+            self.assertEqual(self.call(i / 10, wide), [])
+        self.assertEqual(self.coach.last_evidence["stance"], "cleared")
+
+    def test_hip_offer_is_refreshed_only_while_supported_not_on_ascent(self):
+        self.world[23] = [0., 0., -.1]
+        self.world[24] = [0., 0., .1]
+        points = copy.deepcopy(self.points)
+        for index, xy in {23: (.35, .43), 25: (.35, .65), 27: (.35, .87),
+                          29: (.34, .88), 31: (.39, .88)}.items():
+            points[index][:2] = xy
+            points[index][3] = .99
+        self.call(0., points)
+        bent = copy.deepcopy(points)
+        bent[23][1], bent[25][0] = .50, .42
+        self.assertEqual(len(self.call(.1, bent)), 1)
+        self.assertEqual(self.coach.last_evidence["hips"], "warranted")
+        self.assertEqual(self.call(.6, bent), [])
+        self.assertEqual(self.coach.last_evidence["hips"], "warranted")
+        self.assertEqual(len(self.call(1.1, bent)), 1)
+        self.assertEqual(self.coach.last_evidence["hips"], "warranted")
+        self.assertEqual(self.call(1.2, points), [])
+        self.assertEqual(self.coach.last_evidence["hips"], "unknown")
+
     def test_different_components_do_not_run_when_view_or_light_is_unknown(self):
         self.assertEqual(self.coach.observe(0, None, SESSION), [])
         dark = {"light": {"state": "red"}, "blur": {"state": "unknown"}}
@@ -74,9 +128,11 @@ class LiveStanceHipTests(unittest.TestCase):
         events = []
         for row in sorted((r for r in rows if r["view"] == "front" and r["dense_rate_sample"]),
                           key=lambda r: r["source_pts_seconds"]):
-            events.extend(self.coach.observe(row["source_pts_seconds"],
-                          (row["image_points"], row["world_points"], row["image_size"], QUALITY), SESSION))
-        self.assertEqual([item["component"] for item in events], ["stance"])
+            events.extend((row["source_pts_seconds"], item) for item in self.coach.observe(
+                row["source_pts_seconds"], (row["image_points"], row["world_points"], row["image_size"], QUALITY), SESSION))
+        self.assertTrue(events)
+        self.assertTrue(all(item["component"] == "stance" for _, item in events))
+        self.assertTrue(all(b[0] - a[0] >= 1.0 - 1e-9 for a, b in zip(events, events[1:])))
 
 
 if __name__ == "__main__":

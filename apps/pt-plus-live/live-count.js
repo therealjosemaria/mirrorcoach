@@ -5,6 +5,10 @@
   const clipCount = 100;
   const waitForClipMs = 800;
   const maxPendingAgeMs = 1400;
+  const correctionQueueAgeMs = 15000;
+  const correctionGapReps = 10;
+  const historyKey = "pt-plus-correction-history-v1";
+  const workoutIdPattern = /^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/;
   const unavailable = "Spoken counts are unavailable. Tap Enable count audio. The on-screen count can continue.";
   const mediaUnavailable = "Spoken counts could not play. Tap Test count audio. The on-screen count can continue.";
   const AudioContext = window.AudioContext || window.webkitAudioContext;
@@ -19,14 +23,58 @@
     "As you lower, move your hips back.": "/coach-correction-hip.mp3",
     "Lift your chest a little.": "/coach-correction-torso.mp3",
   };
+  const correctionComponents = {
+    "Place your feet about shoulder-width apart.": "stance",
+    "As you lower, move your hips back.": "hips",
+    "Lift your chest a little.": "torso",
+  };
+  const transitionURL = "/coach-transition-also.mp3";
   const correctionClips = Object.create(null);
   const status = document.getElementById("live-audio-status");
   const caption = document.getElementById("live-coach-caption");
   const retry = document.getElementById("live-audio-retry");
   const checks = document.getElementById("live-audio-checks");
   const speech = window.speechSynthesis;
-  let audio, buffer, bytes, decoding, playing, pending, pendingCorrection, wakeup, prepared, lastCount = 0;
-  let lastCorrection = "", lastCorrectionAt = -Infinity;
+  let audio, buffer, bytes, decoding, playing, pending, wakeup, prepared, lastCount = 0;
+  let totalReps = 0, workoutId = null, activeCorrection, seriesCount = 0, nextCorrectionAt = 0, seriesKeepUntil = 0, currentEvidence = {};
+  const pendingCorrections = new Map(), lastPlayedRep = new Map();
+
+  function clearStoredHistory() {
+    try { window.sessionStorage?.removeItem(historyKey); } catch {}
+  }
+
+  function persistHistory() {
+    if (!workoutId) return;
+    const components = {};
+    for (const component of ["stance", "hips", "torso"]) {
+      if (lastPlayedRep.has(component)) components[component] = lastPlayedRep.get(component);
+    }
+    try { window.sessionStorage?.setItem(historyKey, JSON.stringify({workoutId, components})); } catch {}
+  }
+
+  function resumeHistory(id, total) {
+    if (typeof id !== "string" || !workoutIdPattern.test(id)) {
+      if (workoutId !== null) { lastPlayedRep.clear(); totalReps = 0; }
+      workoutId = null;
+      clearStoredHistory();
+      return;
+    }
+    if (id === workoutId) return;
+    workoutId = id;
+    lastPlayedRep.clear();
+    totalReps = 0;
+    try {
+      const record = JSON.parse(window.sessionStorage?.getItem(historyKey) || "null");
+      if (!record || record.workoutId !== id || !record.components || typeof record.components !== "object"
+          || Array.isArray(record.components) || Object.keys(record).some(key => !["workoutId", "components"].includes(key))
+          || Object.entries(record.components).some(([key, value]) => !["stance", "hips", "torso"].includes(key)
+              || !Number.isSafeInteger(value) || value < 0 || value > total)) {
+        clearStoredHistory();
+        return;
+      }
+      for (const [component, value] of Object.entries(record.components)) lastPlayedRep.set(component, value);
+    } catch { clearStoredHistory(); }
+  }
   let captionTimer;
   let activated = false, cameraRunning = false;
 
@@ -75,7 +123,7 @@
   // Fixed coaching phrases are generated in Michael's voice ahead of time.
   // Failure to prepare a clip produces a readable caption, never a different voice.
   function fetchCorrections() {
-    for (const [text, url] of Object.entries(correctionURLs)) {
+    for (const [text, url] of [...Object.entries(correctionURLs), ["__also__", transitionURL]]) {
       const clip = correctionClips[text] = {};
       window.fetch(url, {signal: AbortSignal.timeout(10000)})
         .then(response => response.ok ? response.arrayBuffer() : Promise.reject(Error("Coach audio unavailable")))
@@ -117,6 +165,22 @@
     playing = undefined;
     if (cue.correction) clearCaption();
     cue.release?.();
+    if (cue.continueWith) {
+      cue.continueWith();
+      return;
+    }
+    if (cue.correction) {
+      activeCorrection = undefined;
+      if (seriesCount >= 2) {
+        nextCorrectionAt = performance.now() + 5000;
+        seriesKeepUntil = performance.now() + correctionQueueAgeMs;
+      } else if (seriesCount === 1) {
+        // A follow-up arriving shortly after the first cue remains part of
+        // the same conversational sequence even if the queue was momentarily empty.
+        nextCorrectionAt = 0;
+        seriesKeepUntil = performance.now() + 5000;
+      }
+    }
     drain();
   }
 
@@ -150,11 +214,13 @@
     prepared = {number, blob: wave(length, i => channel[start + i] ?? 0)};
   }
 
-  function playMedia(blob, message = "", correctionText = "") {
+  function playMedia(blob, message = "", correctionText = "", onStarted, continueWith) {
     const url = URL.createObjectURL(blob);
     const cue = {
       stop: () => media.pause(),
       correction: !!correctionText,
+      started: false,
+      continueWith,
       release() {
         media.onended = media.onerror = null;
         URL.revokeObjectURL(url);
@@ -164,7 +230,9 @@
     const fail = () => {
       if (playing !== cue) return;
       if (!correctionText) feedback(mediaUnavailable);
-      stopCue(cue);
+      if (correctionText && !continueWith) activeCorrection = undefined;
+      stopCue(cue, !continueWith);
+      if (continueWith) { continueWith(); return; }
       if (correctionText && !playing && cameraRunning) showUnspokenCorrection(correctionText);
     };
     media.onended = () => { if (media.ended) finished(cue); };
@@ -174,7 +242,9 @@
       media.src = url;
       media.play().then(() => {
         if (playing === cue) {
+          cue.started = true;
           feedback(message);
+          onStarted?.();
           if (correctionText && caption) {
             caption.textContent = correctionText;
             caption.hidden = false;
@@ -244,37 +314,79 @@
     return true;
   }
 
-  function playCorrection(text) {
+  function playCorrectionClip(text, onStarted, continueWith) {
     const clip = correctionClips[text];
     if (!clip) return false;
-    if (media) return clip.blob ? playMedia(clip.blob, "", text) : false;
+    const captionText = text === "__also__" ? "Also…" : text;
+    if (media) return clip.blob ? playMedia(clip.blob, "", captionText, onStarted, continueWith) : false;
     if (!clip.buffer || audio?.state !== "running") return false;
     const source = audio.createBufferSource();
     source.buffer = clip.buffer;
     source.connect(audio.destination);
-    const cue = {correction: true, webAudio: true, stop: () => source.stop()};
+    const cue = {correction: true, webAudio: true, started: false, stop: () => source.stop(), continueWith};
     source.onended = () => finished(cue);
     playing = cue;
     try { source.start(0); } catch { playing = undefined; return false; }
-    if (caption) { caption.textContent = text; caption.hidden = false; }
+    cue.started = true;
+    onStarted?.();
+    if (caption) { caption.textContent = captionText; caption.hidden = false; }
     cue.deadline = setTimeout(() => stopCue(cue), (clip.buffer.duration + .5) * 1000);
     return true;
+  }
+
+  function eligibleCorrection(item) {
+    const last = lastPlayedRep.get(item.component);
+    return last === undefined || totalReps - last >= correctionGapReps;
+  }
+
+  function playCorrection(item) {
+    activeCorrection = item;
+    const startMain = () => {
+      if (!activated || !cameraRunning || activeCorrection !== item || item.cancelled) {
+        activeCorrection = undefined;
+        drain();
+        return;
+      }
+      const started = playCorrectionClip(item.text, () => {
+        if (activeCorrection !== item || item.cancelled || !cameraRunning) return;
+        lastPlayedRep.set(item.component, totalReps);
+        persistHistory();
+        seriesCount++;
+      });
+      if (!started) {
+        activeCorrection = undefined;
+        showUnspokenCorrection(item.text);
+        drain();
+      }
+    };
+    if (seriesCount > 0 && playCorrectionClip("__also__", undefined, startMain)) return true;
+    startMain();
+    return !!playing;
   }
 
   function drain() {
     clearTimeout(wakeup);
     if (!activated || playing) return;
-    if (pendingCorrection) {
-      const correction = pendingCorrection;
-      pendingCorrection = undefined;
-      if (performance.now() - correction.at <= maxPendingAgeMs) {
-        let started = false;
-        try { started = playCorrection(correction.text); } catch {}
-        if (!started) { showUnspokenCorrection(correction.text); drain(); }
-      } else {
-        drain();
-      }
+    const now = performance.now();
+    // Expiry is checked here, not only when a cue is enqueued: a candidate
+    // can arrive while a count is still playing and drain only afterwards.
+    if (seriesCount > 0 && now > seriesKeepUntil) {
+      seriesCount = 0; nextCorrectionAt = 0; seriesKeepUntil = 0;
+    }
+    for (const [key, item] of pendingCorrections) {
+      if (now - item.at > correctionQueueAgeMs || !eligibleCorrection(item)) pendingCorrections.delete(key);
+    }
+    if (pendingCorrections.size && now >= nextCorrectionAt) {
+      const item = pendingCorrections.values().next().value;
+      pendingCorrections.delete(item.component);
+      try { playCorrection(item); } catch { activeCorrection = undefined; showUnspokenCorrection(item.text); drain(); }
       return;
+    }
+    if (pendingCorrections.size) {
+      wakeup = setTimeout(() => {
+        if (playing && !playing.correction) stopCue(playing);
+        drain();
+      }, Math.max(0, nextCorrectionAt - now));
     }
     if (!pending) return;
     const {number, at} = pending;
@@ -356,6 +468,7 @@
   function count(number) {
     if (!Number.isSafeInteger(number) || number <= lastCount) return;
     lastCount = number;
+    totalReps = Math.max(totalReps, number);
     if (!activated) return;
     if (!playing?.correction) clearCaption();
     pending = {number, at: performance.now()};
@@ -366,31 +479,61 @@
     if (!activated || !cameraRunning || typeof text !== "string") return;
     const clean = text.trim();
     if (!clean || clean.length > 140) return;
-    const now = performance.now();
-    if (clean === lastCorrection && now - lastCorrectionAt < 10000) return;
-    lastCorrection = clean;
-    lastCorrectionAt = now;
-    pendingCorrection = {text: clean, at: now};
+    const component = correctionComponents[clean];
+    if (!component) { showUnspokenCorrection(clean); return; }
+    if (currentEvidence[component] === "cleared") return;
+    const item = {text: clean, component, at: performance.now()};
+    if (!eligibleCorrection(item) || activeCorrection?.component === component) return;
+    const existing = pendingCorrections.get(component);
+    if (existing) existing.at = item.at;
+    else if (pendingCorrections.size < 3) pendingCorrections.set(component, item);
     // Correction speech takes precedence. Keep the visible count independent,
     // and discard an interrupted spoken count rather than replaying it late.
-    if (playing && !playing.correction) stopCue(playing);
+    if (playing && !playing.correction && performance.now() >= nextCorrectionAt) stopCue(playing);
     drain();
   }
 
-  function stopCue(cue) {
+  function observeReps(total) {
+    if (Number.isSafeInteger(total) && total >= 0) totalReps = Math.max(totalReps, total);
+  }
+
+  function observeCorrectionEvidence(evidence) {
+    if (!evidence || typeof evidence !== "object") return;
+    currentEvidence = evidence;
+    let stopPending = false;
+    for (const component of ["stance", "hips", "torso"]) {
+      if (evidence[component] === "cleared") {
+        pendingCorrections.delete(component);
+        if (activeCorrection?.component === component && playing?.correction
+            && (playing.continueWith || !playing.started)) {
+          activeCorrection.cancelled = true;
+          stopPending = true;
+        }
+      }
+    }
+    if (stopPending && playing) stopCue(playing);
+  }
+
+  function stopCue(cue, shouldDrain = true) {
     if (playing !== cue) return;
     playing = undefined;
     clearTimeout(cue.deadline);
     if (cue.correction) clearCaption();
+    if (cue.correction && shouldDrain) activeCorrection = undefined;
     try { cue.stop(); } catch {}
     cue.release?.();
-    drain();
+    if (shouldDrain) drain();
   }
 
   function pause() {
     cameraRunning = false;
     pending = undefined;
-    pendingCorrection = undefined;
+    pendingCorrections.clear();
+    activeCorrection = undefined;
+    currentEvidence = {};
+    seriesCount = 0;
+    nextCorrectionAt = 0;
+    seriesKeepUntil = 0;
     clearTimeout(wakeup);
     clearCaption();
     if (playing) stopCue(playing);
@@ -398,11 +541,17 @@
     if (checks) checks.open = false;
   }
 
-  function reset(baseline = 0) {
+  function reset(baseline = 0, newWorkout = true, total = baseline, id = null) {
     pause();
     lastCount = Number.isSafeInteger(baseline) && baseline >= 0 ? baseline : 0;
-    lastCorrection = "";
-    lastCorrectionAt = -Infinity;
+    const safeTotal = Number.isSafeInteger(total) && total >= 0 ? total : 0;
+    if (newWorkout) {
+      lastPlayedRep.clear(); totalReps = 0; clearStoredHistory();
+      workoutId = typeof id === "string" && workoutIdPattern.test(id) ? id : null;
+    } else {
+      resumeHistory(id, safeTotal);
+    }
+    observeReps(total);
   }
 
   if (AudioContext || media) { fetchClips(); fetchCorrections(); }
@@ -418,5 +567,10 @@
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible") recoverAudio();
   });
-  window.ptLiveCount = Object.freeze({start, cameraReady, count, correction, pause, reset});
+  window.addEventListener?.("pt-session-expired", () => {
+    pause();
+    lastPlayedRep.clear(); totalReps = 0; workoutId = null; clearStoredHistory();
+  });
+  window.ptLiveCount = Object.freeze({start, cameraReady, count, correction, observeReps,
+    observeCorrectionEvidence, pause, reset});
 })();

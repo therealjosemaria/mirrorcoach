@@ -7,6 +7,7 @@ from statistics import mean
 CONTEXT = "unloaded-bodyweight-nearside-bottom-v1"
 CHAIN = {"left": (23, 25, 27, 29, 31), "right": (24, 26, 28, 30, 32)}
 TORSO = (11, 12, 23, 24)
+OFFER_INTERVAL_SECONDS = 1.0
 
 
 def projected_features(points, size, facing, side, *, require_foot=True):
@@ -93,13 +94,17 @@ class LiveTorsoCoach:
         self.previous = None
         self.last_timestamp = None
         self.last_view_time = None
-        self.last_cued_rep = None
+        self.last_offer_time = None
+
+    def reset_workout(self):
+        """Start a new workout with fresh tracking and offer state."""
+        self.reset()
 
     def observe(self, points, world, size, quality, timestamp, generation, rep, *, active=True):
         if generation != self.generation:
             self.reset()
             self.generation = generation
-        empty = {"correction": None, "reason": "no comparable torso evidence"}
+        empty = {"correction": None, "status": "unknown", "reason": "no comparable torso evidence"}
         if not active or not math.isfinite(timestamp) or type(rep) is not int or rep < 0:
             self.selected = None
             self.selected_size = None
@@ -107,6 +112,8 @@ class LiveTorsoCoach:
             self.previous = None
             return empty
         if self.last_timestamp is not None and (timestamp <= self.last_timestamp or timestamp - self.last_timestamp > .75):
+            if timestamp <= self.last_timestamp:
+                self.last_offer_time = None
             self.selected = None
             self.selected_size = None
             self.last_view_time = None
@@ -197,9 +204,11 @@ class LiveTorsoCoach:
         key = (rep, message)
         previous, self.previous = self.previous, (timestamp, key) if message else None
         stable = previous and previous[1] == key and 0 < timestamp - previous[0] <= .75
-        correction = message if stable and self.last_cued_rep != rep else None
+        eligible = self.last_offer_time is None or timestamp - self.last_offer_time >= OFFER_INTERVAL_SECONDS
+        correction = message if stable and eligible else None
         if correction:
-            self.last_cued_rep = rep
-        return {"correction": correction, "reason": result["reason"],
+            self.last_offer_time = timestamp
+        status = "warranted" if message and stable else "cleared" if result.get("outcome") == "affirmation" else "unknown"
+        return {"correction": correction, "status": status, "reason": result["reason"],
                 "torso_degrees": measured["torso_degrees"], "side": self.selected[0],
                 "facing": self.selected[1]}

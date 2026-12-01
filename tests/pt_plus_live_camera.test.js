@@ -5,6 +5,7 @@ const test = require("node:test");
 const vm = require("node:vm");
 
 const source = fs.readFileSync(path.join(__dirname, "../apps/pt-plus-live/camera.js"), "utf8");
+const workoutId = "11111111-1111-4111-8111-111111111111";
 const batchType = "application/vnd.ptplus.live-frames";
 const settled = () => new Promise(resolve => setImmediate(resolve));
 
@@ -22,11 +23,12 @@ function target(properties = {}) {
   }, properties);
 }
 
-function browser({manual = true, jpegBytes = 80, overlay = false} = {}) {
+function browser({manual = true, jpegBytes = 80, overlay = false, resuming = false} = {}) {
   let now = 1000;
   let id = 0;
   const timers = new Map();
-  const trace = {requests: [], encodes: [], views: [], sounds: [], corrections: [], tracks: [], lines: [], paused: 0, audioReady: 0};
+  const trace = {requests: [], encodes: [], views: [], sounds: [], corrections: [], evidence: [], totals: [], resets: [], tracks: [], lines: [], paused: 0, audioReady: 0};
+  let currentEvidence = {};
   const elements = {
     "camera-view": target({videoWidth: 640, videoHeight: 480, readyState: 2,
       clientWidth: 300, clientHeight: 300, currentTime: .2, play: () => Promise.resolve()}),
@@ -53,9 +55,15 @@ function browser({manual = true, jpegBytes = 80, overlay = false} = {}) {
         assert.equal(main.dataset.stage, "active");
         trace.audioReady++;
       },
-      reset() {},
+      reset(...args) { trace.resets.push(args); },
+      observeReps(total) { trace.totals.push(total); },
+      observeCorrectionEvidence(value) { currentEvidence = value || {}; trace.evidence.push(currentEvidence); },
       count(number) { trace.sounds.push(number); },
-      correction(text) { trace.corrections.push(text); },
+      correction(text) {
+        const component = {"Lift your chest a little.": "torso", "As you lower, move your hips back.": "hips",
+          "Place your feet about shoulder-width apart.": "stance"}[text];
+        if (currentEvidence[component] !== "cleared") trace.corrections.push(text);
+      },
       pause() { trace.paused++; },
     },
   });
@@ -82,7 +90,7 @@ function browser({manual = true, jpegBytes = 80, overlay = false} = {}) {
   };
   const json = data => ({ok: true, json: () => Promise.resolve(data)});
   const workout = (count = 0, stage = "active") => ({
-    stage, current_reps: count, revision: 1, checks: [], ticket: "server-ticket",
+    stage, current_reps: count, workout_id: workoutId, revision: 1, checks: [], ticket: "server-ticket",
   });
   vm.runInNewContext(source, {
     window, document, performance: {now: () => now}, Blob, AbortController, AbortSignal,
@@ -99,7 +107,7 @@ function browser({manual = true, jpegBytes = 80, overlay = false} = {}) {
       const call = {url, options};
       trace.requests.push(call);
       if (url === "/camera/open") {
-        return Promise.resolve(json({capture: "test-lease", workout: workout(0, "setup")}));
+        return Promise.resolve(json({capture: "test-lease", workout: workout(resuming ? 7 : 0, resuming ? "active" : "setup")}));
       }
       if (url === "/begin") return Promise.resolve(json({view: workout()}));
       if (url === "/camera/close") return Promise.resolve(json({}));
@@ -178,6 +186,17 @@ test("live frame replies deliver correction and confirmed count events", async (
   assert.deepEqual(live.trace.sounds, [1]);
 });
 
+test("new workout clears cue history but camera reconnection preserves it", async () => {
+  const fresh = browser();
+  await fresh.begin();
+  assert.deepEqual(fresh.trace.resets, [[0, true, 0, workoutId]]);
+  await fresh.finish();
+  const resumed = browser({resuming: true});
+  await resumed.begin();
+  assert.deepEqual(resumed.trace.resets, [[7, false, 7, workoutId]]);
+  await resumed.finish();
+});
+
 test("a stale frame cannot speak a correction but its confirmed count still arrives", async () => {
   const live = browser();
   await live.begin();
@@ -189,7 +208,7 @@ test("a stale frame cannot speak a correction but its confirmed count still arri
   assert.deepEqual(live.trace.sounds, [1]);
 });
 
-test("a superseded frame in a batch does not speak its correction", async () => {
+test("a fresh earlier frame in a batch is delivered when latest evidence is unknown", async () => {
   const live = browser();
   await live.begin();
   await live.advance(200);
@@ -200,7 +219,56 @@ test("a superseded frame in a batch does not speak its correction", async () => 
   const rows = batch.stamps.map((_, index) => live.row(batch.first + index, 0));
   rows[0].events.push({kind: "correction", text: "Lift your chest a little."});
   await live.reply(1, rows);
+  assert.deepEqual(live.trace.corrections, ["Lift your chest a little."]);
+});
+
+test("the latest frame can clear a still-fresh earlier correction", async () => {
+  const live = browser();
+  await live.begin();
+  await live.advance(200);
+  await live.reply(0, [live.row(0, 0)]);
+  await live.advance(200);
+  const batch = await live.packet(1);
+  const rows = batch.stamps.map((_, index) => live.row(batch.first + index, 0));
+  rows[0].events.push({kind: "correction", text: "Lift your chest a little."});
+  rows.at(-1).correction_evidence = {torso: "cleared"};
+  rows.at(-1).workout.total_reps = 12;
+  await live.reply(1, rows);
   assert.deepEqual(live.trace.corrections, []);
+  assert.equal(live.trace.totals.at(-1), 12);
+});
+
+test("a later clearance invalidates an older batch cue even if the latest view is unknown", async () => {
+  for (const [component, text] of Object.entries({stance: "Place your feet about shoulder-width apart.",
+    hips: "As you lower, move your hips back.", torso: "Lift your chest a little."})) {
+    const live = browser();
+    await live.begin(); await live.advance(300); await live.reply(0, [live.row(0, 0)]);
+    await live.advance(200);
+    const batch = await live.packet(1);
+    assert.ok(batch.stamps.length >= 3);
+    const rows = batch.stamps.map((_, index) => live.row(batch.first + index, 0));
+    rows[0].events.push({kind: "correction", text});
+    rows[1].correction_evidence = {[component]: "cleared"};
+    rows[2].correction_evidence = {[component]: "unknown"};
+    await live.reply(1, rows);
+    assert.deepEqual(live.trace.corrections, [], component);
+    await live.finish();
+  }
+});
+
+test("fresh re-warranted evidence after a batch clearance can issue a new cue", async () => {
+  const live = browser();
+  await live.begin(); await live.advance(300); await live.reply(0, [live.row(0, 0)]);
+  await live.advance(200);
+  const batch = await live.packet(1);
+  const rows = batch.stamps.map((_, index) => live.row(batch.first + index, 0));
+  rows[0].events.push({kind: "correction", text: "Lift your chest a little."});
+  rows[1].correction_evidence = {torso: "cleared"};
+  rows[2].correction_evidence = {torso: "warranted"};
+  rows[2].events.push({kind: "correction", text: "Lift your chest a little."});
+  await live.reply(1, rows);
+  assert.deepEqual(live.trace.corrections, ["Lift your chest a little."]);
+  await live.finish();
 });
 
 test("slow acknowledgement leaves capture running and sends only the latest three waiting frames", async () => {

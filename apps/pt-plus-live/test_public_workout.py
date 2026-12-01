@@ -454,9 +454,11 @@ class PublicWorkoutTests(unittest.TestCase):
             self.assertNotIn(b"image-fixture", reply[2])
             results.extend(json.loads(reply[2])["frames"])
         self.assertEqual([frame["sequence"] for frame in results], list(range(len(images))))
-        self.assertTrue(all(set(frame) == {"sequence", "workout", "events"} for frame in results))
+        self.assertTrue(all(set(frame) == {"sequence", "workout", "events", "correction_evidence"} for frame in results))
+        self.assertTrue(all(frame["correction_evidence"] == {"stance": "unknown", "hips": "unknown", "torso": "unknown"} for frame in results))
         self.assertEqual([e["text"] for frame in results for e in frame["events"] if e["kind"] == "count"], ["1", "2"])
         self.assertEqual(results[-1]["workout"]["current_reps"], 2)
+        self.assertEqual(results[-1]["workout"]["total_reps"], 2)
         self.assertEqual(self.poses[0].frames, len(images))
         with self.site.registry.borrow(cookie.split("=", 1)[1], CLIENT_A) as ctx:
             self.assertEqual(ctx.pi.app.session.frame_time, ((len(images) - 1) * 83 + 1) / 1_000)
@@ -501,7 +503,7 @@ class PublicWorkoutTests(unittest.TestCase):
             self.assertEqual(plain[0], 200)
             self.assertEqual([row["sequence"] for row in json.loads(plain[2])["frames"]], [2, 3])
             for row in json.loads(plain[2])["frames"]:
-                self.assertEqual(set(row), {"sequence", "workout", "events"})
+                self.assertEqual(set(row), {"sequence", "workout", "events", "correction_evidence"})
         self.assertEqual(self.poses[0].frames, 4)
         self.assertEqual(requested, [STANDING_JPEG, BOTTOM_JPEG])
         for row in enabled:

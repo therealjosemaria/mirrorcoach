@@ -39,6 +39,70 @@ class LiveTorsoTests(unittest.TestCase):
         self.assertIsNone(observe(pose(depth=True), 1.6, 1)["correction"])
         self.assertEqual(observe(pose(depth=True), 1.8, 1)["correction"], "Lift your chest a little.")
 
+    def test_fresh_candidate_is_reoffered_at_most_once_per_second(self):
+        c = LiveTorsoCoach(Bank())
+        q = {name: {"state": "green"} for name in ("light", "blur")}
+        def observe(points, t, rep, generation="one"):
+            return c.observe(points, None, (640, 480), q, t, generation, rep)["correction"]
+        observe(pose(), 0., 0)
+        observe(pose(depth=True), .2, 0)
+        self.assertEqual(observe(pose(depth=True), .4, 0), "Lift your chest a little.")
+        for t in (.6, .8, 1.0, 1.2):
+            self.assertIsNone(observe(pose(depth=True), t, 0))
+        self.assertEqual(observe(pose(depth=True), 1.41, 0), "Lift your chest a little.")
+        self.assertIsNone(observe(pose(depth=True), 1.6, 1))
+        self.assertIsNone(observe(None, 1.8, 1))
+        self.assertIsNone(observe(pose(depth=True), 2., 1))
+        self.assertEqual(observe(pose(depth=True), 2.42, 1), "Lift your chest a little.")
+
+    def test_corrected_or_unobservable_posture_has_no_candidate_and_new_workout_resets(self):
+        class ConditionalBank:
+            def __init__(self):
+                self.needs_lift = True
+            def assess_bottom(self, query):
+                return {"outcome": "adjustment" if self.needs_lift else "affirmation",
+                        "message": "Lift your chest a little.", "reason": "test"}
+        bank = ConditionalBank()
+        c = LiveTorsoCoach(bank)
+        q = {name: {"state": "green"} for name in ("light", "blur")}
+        def observe(points, t, rep):
+            return c.observe(points, None, (640, 480), q, t, "one", rep)["correction"]
+        observe(pose(), 0., 0)
+        observe(pose(depth=True), .2, 0)
+        self.assertEqual(observe(pose(depth=True), .4, 0), "Lift your chest a little.")
+        bank.needs_lift = False
+        self.assertIsNone(observe(pose(depth=True), .6, 10))
+        self.assertIsNone(observe(pose(depth=True), .8, 10))
+        self.assertIsNone(observe(None, 1., 10))
+        self.assertEqual(c.last_offer_time, .4)
+        bank.needs_lift = True
+        c.reset_workout()
+        observe(pose(), 1.2, 0)
+        observe(pose(depth=True), 1.4, 0)
+        self.assertEqual(observe(pose(depth=True), 1.6, 0), "Lift your chest a little.")
+
+    def test_fresh_status_separates_warranted_cleared_and_unknown(self):
+        class ConditionalBank:
+            outcome = "adjustment"
+            def assess_bottom(self, query):
+                return {"outcome": self.outcome, "message": "Lift your chest a little.", "reason": "test"}
+        bank = ConditionalBank()
+        c = LiveTorsoCoach(bank)
+        q = {name: {"state": "green"} for name in ("light", "blur")}
+        def status(points, t):
+            return c.observe(points, None, (640, 480), q, t, "one", 0)
+        self.assertEqual(status(pose(), 0.)["status"], "unknown")
+        self.assertEqual(status(pose(depth=True), .2)["status"], "unknown")
+        self.assertEqual(status(pose(depth=True), .4)["status"], "warranted")
+        throttled = status(pose(depth=True), .6)
+        self.assertEqual(throttled["status"], "warranted")
+        self.assertIsNone(throttled["correction"])
+        bank.outcome = "affirmation"
+        cleared = status(pose(depth=True), .8)
+        self.assertEqual(cleared["status"], "cleared")
+        self.assertIsNone(cleared["correction"])
+        self.assertEqual(status(None, 1.)["status"], "unknown")
+
     def test_known_facing_survives_missing_feet_when_required_points_remain_visible(self):
         c = LiveTorsoCoach(Bank())
         q = {name: {"state": "green"} for name in ("light", "blur")}

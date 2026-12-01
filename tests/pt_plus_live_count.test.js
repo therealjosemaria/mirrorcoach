@@ -7,7 +7,7 @@ const vm = require("node:vm");
 const script = fs.readFileSync(path.join(__dirname, "../apps/pt-plus-live/live-count.js"), "utf8");
 
 function browser({webAudio = true, voices = [], failAudio = false, failSpeech = false, failCorrections = false, applePhone = false,
-                  clock = performance} = {}) {
+                  clock = performance, timer = {setTimeout, clearTimeout}, storage = undefined} = {}) {
   const status = {textContent: "", hidden: true};
   const caption = {textContent: "", hidden: true};
   const retry = {hidden: true, addEventListener(_, callback) { this.click = callback; }};
@@ -59,6 +59,7 @@ function browser({webAudio = true, voices = [], failAudio = false, failSpeech = 
     play() {
       this.ended = false;
       calls.media.push(urls.get(this.src));
+      if (this.deferred) return new Promise(resolve => { this.resolvePlay = resolve; });
       return this.blocked ? Promise.reject(Error("Gesture required")) : Promise.resolve();
     }
     pause() { this.paused = true; }
@@ -68,7 +69,8 @@ function browser({webAudio = true, voices = [], failAudio = false, failSpeech = 
     }
   }
 
-  const window = {
+  const window = Object.assign(new EventTarget(), {
+    sessionStorage: storage,
     AudioContext: webAudio ? MockAudioContext : undefined,
     navigator: {userAgent: applePhone ? "Mozilla/5.0 (iPhone)" : "Chromium"},
     Audio: MockMedia,
@@ -97,10 +99,10 @@ function browser({webAudio = true, voices = [], failAudio = false, failSpeech = 
       cancel() { calls.cancelled++; },
     },
     SpeechSynthesisUtterance: class { constructor(text) { this.text = text; } },
-  };
+  });
   vm.runInNewContext(script, {
     window, document, performance: clock, AbortSignal,
-    setTimeout, clearTimeout, Blob, URL: {
+    setTimeout: timer.setTimeout, clearTimeout: timer.clearTimeout, Blob, URL: {
       createObjectURL(blob) {
         const url = "blob:test/" + nextURL++;
         urls.set(url, blob);
@@ -109,10 +111,247 @@ function browser({webAudio = true, voices = [], failAudio = false, failSpeech = 
       revokeObjectURL(url) { calls.revoked.push(url); urls.delete(url); },
     },
   });
-  return {player: window.ptLiveCount, calls, status, caption, retry, checks, document, context: () => context, media: () => media};
+  return {player: window.ptLiveCount, calls, status, caption, retry, checks, document, window, context: () => context, media: () => media};
 }
 
 const settle = () => new Promise(resolve => setImmediate(resolve));
+
+function fakeTime() {
+  let now = 0, id = 0;
+  const timers = new Map();
+  return {
+    clock: {now: () => now},
+    timer: {
+      setTimeout(fn, delay) { const token = ++id; timers.set(token, {fn, at: now + delay}); return token; },
+      clearTimeout(token) { timers.delete(token); },
+    },
+    advance(ms) {
+      const end = now + ms;
+      for (;;) {
+        const first = [...timers].sort((a, b) => a[1].at - b[1].at)[0];
+        if (!first || first[1].at > end) break;
+        timers.delete(first[0]);
+        now = first[1].at;
+        first[1].fn();
+      }
+      now = end;
+    },
+  };
+}
+
+test("each correction repeats only after ten more confirmed reps, independently", async () => {
+  const {player, calls} = browser();
+  player.start(); player.cameraReady(); await settle();
+  const stance = "Place your feet about shoulder-width apart.";
+  const hip = "As you lower, move your hips back.";
+  player.correction(stance);
+  assert.equal(calls.sources.length, 1);
+  calls.sources[0].end();
+  player.observeReps(9); player.correction(stance);
+  assert.equal(calls.sources.length, 1);
+  player.correction(hip);
+  assert.equal(calls.sources.length, 2, "another component remains eligible");
+  calls.sources[1].end();
+  player.observeReps(10); player.correction(stance);
+  assert.equal(calls.sources.length, 3);
+  calls.sources[2].end();
+  player.pause();
+});
+
+test("camera reconnect retains cue history; a new workout clears it", async () => {
+  const {player, calls} = browser();
+  const cue = "Lift your chest a little.";
+  player.start(); player.cameraReady(); await settle();
+  player.observeReps(3); player.correction(cue); calls.sources[0].end();
+  player.pause(); player.reset(3, false, 3); player.start(); player.cameraReady(); await settle();
+  player.observeReps(12); player.correction(cue);
+  assert.equal(calls.sources.length, 1);
+  player.observeReps(13); player.correction(cue);
+  assert.equal(calls.sources.length, 2);
+  calls.sources[1].end();
+  player.reset(0, true, 0); player.start(); player.cameraReady(); await settle();
+  player.correction(cue);
+  assert.equal(calls.sources.length, 3);
+  player.pause();
+});
+
+test("blocked iPhone playback does not start the ten-rep reminder gap", async () => {
+  const {player, calls, media} = browser({applePhone: true});
+  const cue = "As you lower, move your hips back.";
+  player.start(); media().end(); player.cameraReady(); await settle();
+  media().blocked = true; player.correction(cue); await settle();
+  media().blocked = false; player.correction(cue); await settle();
+  assert.equal(calls.media.length, 3, "the correction is retried at the same rep");
+  media().end(); player.pause();
+});
+
+test("three supported corrections play in order with Also and a five-second third-cue gap", async () => {
+  const time = fakeTime();
+  const {player, calls, caption} = browser(time);
+  player.start(); player.cameraReady(); await settle();
+  player.correction("Place your feet about shoulder-width apart.");
+  player.correction("As you lower, move your hips back.");
+  player.correction("Lift your chest a little.");
+  assert.equal(calls.sources.length, 1);
+  calls.sources[0].end();
+  assert.equal(caption.textContent, "Also…");
+  assert.equal(calls.sources.length, 2, "second cue begins with Also");
+  calls.sources[1].end();
+  assert.equal(caption.textContent, "As you lower, move your hips back.");
+  calls.sources[2].end();
+  time.advance(4999);
+  assert.equal(calls.sources.length, 3, "third cue waits");
+  time.advance(1);
+  assert.equal(calls.sources.length, 4);
+  assert.equal(caption.textContent, "Also…");
+  calls.sources[3].end();
+  assert.equal(caption.textContent, "Lift your chest a little.");
+  calls.sources[4].end();
+  player.pause();
+});
+
+test("unknown view keeps a queued cue; explicit clearance cancels it", async () => {
+  const {player, calls} = browser();
+  player.start(); player.cameraReady(); await settle();
+  player.correction("Place your feet about shoulder-width apart.");
+  player.correction("As you lower, move your hips back.");
+  player.observeCorrectionEvidence({hips: "unknown"});
+  assert.equal(calls.sources.length, 1);
+  player.observeCorrectionEvidence({hips: "cleared"});
+  calls.sources[0].end();
+  assert.equal(calls.sources.length, 1, "cleared hip cue is not played");
+  player.pause();
+});
+
+test("an issue cleared during Also does not speak the no-longer-needed cue", async () => {
+  const {player, calls} = browser();
+  player.start(); player.cameraReady(); await settle();
+  player.correction("Place your feet about shoulder-width apart.");
+  player.correction("As you lower, move your hips back.");
+  calls.sources[0].end();
+  assert.equal(calls.sources.length, 2, "Also started");
+  player.observeCorrectionEvidence({hips: "cleared"});
+  calls.sources[1].end();
+  assert.equal(calls.sources.length, 2, "the cleared correction never starts");
+  player.pause();
+});
+
+test("the iPhone queue plays Also before follow-ups and preserves the delayed third", async () => {
+  const time = fakeTime();
+  const {player, calls, caption, media} = browser({...time, applePhone: true});
+  player.start(); media().end(); player.cameraReady(); await settle();
+  player.correction("Place your feet about shoulder-width apart."); await settle();
+  player.correction("As you lower, move your hips back.");
+  player.correction("Lift your chest a little.");
+  media().end(); await settle();
+  assert.equal(caption.textContent, "Also…");
+  media().end(); await settle();
+  assert.equal(caption.textContent, "As you lower, move your hips back.");
+  media().end();
+  time.advance(4999);
+  assert.equal(calls.media.length, 4, "third waits after second correction");
+  time.advance(1); await settle();
+  assert.equal(caption.textContent, "Also…");
+  media().end(); await settle();
+  assert.equal(caption.textContent, "Lift your chest a little.");
+  media().end(); player.pause();
+});
+
+test("a late iPhone playback resolution after pause cannot record a reminder", async () => {
+  const {player, calls, media} = browser({applePhone: true});
+  const cue = "Lift your chest a little.";
+  player.start(); media().end(); player.cameraReady(); await settle();
+  media().deferred = true;
+  player.correction(cue);
+  const resolveOld = media().resolvePlay;
+  player.pause();
+  media().deferred = false;
+  resolveOld(); await settle();
+  player.reset(0, false, 0); player.start(); media().end(); player.cameraReady(); await settle();
+  player.correction(cue); await settle();
+  assert.equal(calls.media.length, 4, "stale callback did not suppress a fresh cue");
+  media().end(); player.pause();
+});
+
+test("clearing a correction before iPhone playback resolves stops it and permits a fresh cue", async () => {
+  const {player, calls, caption, media} = browser({applePhone: true});
+  const cue = "Lift your chest a little.";
+  player.start(); media().end(); player.cameraReady(); await settle();
+  media().deferred = true;
+  player.correction(cue);
+  const resolveOld = media().resolvePlay;
+  player.observeCorrectionEvidence({torso: "cleared"});
+  assert.equal(media().paused, true);
+  resolveOld(); await settle();
+  assert.equal(caption.hidden, true, "late audio promise cannot revive the cleared cue");
+  player.observeCorrectionEvidence({torso: "warranted"});
+  media().deferred = false;
+  player.correction(cue); await settle();
+  assert.equal(calls.media.length, 3, "cleared unplayed cue did not start cooldown");
+  assert.equal(caption.textContent, cue);
+  media().end(); player.pause();
+});
+
+test("a third correction arriving after the second ends still waits five seconds", async () => {
+  const time = fakeTime();
+  const {player, calls, caption} = browser(time);
+  player.start(); player.cameraReady(); await settle();
+  player.correction("Place your feet about shoulder-width apart.");
+  player.correction("As you lower, move your hips back.");
+  calls.sources[0].end(); calls.sources[1].end(); calls.sources[2].end();
+  time.advance(100);
+  player.correction("Lift your chest a little.");
+  assert.equal(calls.sources.length, 3);
+  time.advance(4899);
+  assert.equal(calls.sources.length, 3);
+  time.advance(1);
+  assert.equal(calls.sources.length, 4);
+  assert.equal(caption.textContent, "Also…");
+  calls.sources[3].end(); calls.sources[4].end(); player.pause();
+});
+
+test("a follow-up arriving shortly after the first ends begins with Also", async () => {
+  const time = fakeTime();
+  const {player, calls, caption} = browser(time);
+  player.start(); player.cameraReady(); await settle();
+  player.correction("Place your feet about shoulder-width apart.");
+  calls.sources[0].end();
+  time.advance(100);
+  player.correction("As you lower, move your hips back.");
+  assert.equal(caption.textContent, "Also…");
+  calls.sources[1].end();
+  assert.equal(caption.textContent, "As you lower, move your hips back.");
+  calls.sources[2].end(); player.pause();
+});
+
+test("a follow-up well after the first cue starts a separate sequence", async () => {
+  const time = fakeTime();
+  const {player, calls, caption} = browser(time);
+  player.start(); player.cameraReady(); await settle();
+  player.correction("Place your feet about shoulder-width apart.");
+  calls.sources[0].end();
+  time.advance(5001);
+  player.correction("As you lower, move your hips back.");
+  assert.equal(caption.textContent, "As you lower, move your hips back.");
+  assert.equal(calls.sources.length, 2, "no unnecessary Also prefix");
+  calls.sources[1].end(); player.pause();
+});
+
+test("expired sequence resets when a new cue interrupts a count", async () => {
+  const time = fakeTime();
+  const {player, calls, caption} = browser(time);
+  player.start(); player.cameraReady(); await settle();
+  player.correction("Place your feet about shoulder-width apart.");
+  player.correction("As you lower, move your hips back.");
+  calls.sources[0].end(); calls.sources[1].end(); calls.sources[2].end();
+  time.advance(15001);
+  player.count(1);
+  player.correction("Lift your chest a little.");
+  assert.equal(calls.sources[3].stopped, true);
+  assert.equal(caption.textContent, "Lift your chest a little.");
+  assert.equal(calls.sources.length, 5, "expired sequence does not add Also");
+  calls.sources[4].end(); player.pause();
+});
 
 test("missing Michael clips show an unspoken correction and clear it on stop", async () => {
   const {player, calls, caption, status} = browser({failCorrections: true});
@@ -239,7 +478,7 @@ test("a correction waiting behind another correction expires without speech or c
   await settle();
   player.correction("Lift your chest a little.");
   player.correction("As you lower, move your hips back.");
-  now = 1500;
+  now = 15001;
   calls.sources[0].end();
   assert.equal(calls.speech.length, 0);
   assert.equal(caption.hidden, true);
@@ -249,7 +488,7 @@ test("a correction waiting behind another correction expires without speech or c
 
 test("mocked Web Audio activates on the gesture and plays confirmed sprite slots only once", async () => {
   const {player, calls} = browser();
-  assert.deepEqual(calls.assets, ["/squat-counts.mp3", "/coach-correction-stance.mp3", "/coach-correction-hip.mp3", "/coach-correction-torso.mp3"]);
+  assert.deepEqual(calls.assets, ["/squat-counts.mp3", "/coach-correction-stance.mp3", "/coach-correction-hip.mp3", "/coach-correction-torso.mp3", "/coach-transition-also.mp3"]);
   player.count(0);
   player.start();
   assert.equal(calls.resumes, 1);
@@ -266,7 +505,7 @@ test("mocked Web Audio activates on the gesture and plays confirmed sprite slots
 
   player.count(2);
   assert.equal(calls.sources.length, 2);
-  assert.equal(calls.assets.length, 4, "no per-count requests");
+  assert.equal(calls.assets.length, 5, "no per-count requests");
   assert.equal(calls.speech.length, 0);
 });
 
@@ -427,7 +666,7 @@ test("iPhone primes one media element and plays separate WAVs from the existing 
   assert.equal(retry.hidden, true);
   assert.equal(checks.hidden, true);
   assert.equal(checks.open, false);
-  assert.equal(calls.assets.length, 4);
+  assert.equal(calls.assets.length, 5);
 });
 
 test("iPhone autoplay failure leaves an optional sound test without repeating a count", async () => {
@@ -454,7 +693,8 @@ test("iPhone autoplay failure leaves an optional sound test without repeating a 
 });
 
 test("iPhone plays each Michael correction through the primed element with matching captions", async () => {
-  const {player, calls, caption, media} = browser({applePhone: true});
+  const time = fakeTime();
+  const {player, calls, caption, media} = browser({...time, applePhone: true});
   const phrases = ["Place your feet about shoulder-width apart.",
     "As you lower, move your hips back.", "Lift your chest a little."];
   player.start();
@@ -469,6 +709,7 @@ test("iPhone plays each Michael correction through the primed element with match
     assert.equal(caption.hidden, false);
     media().end();
     assert.equal(caption.hidden, true);
+    time.advance(15001); // Treat the next cue as a separate conversation.
   }
   assert.equal(calls.speech.length, 0);
   assert.equal(calls.revoked.length, 4);
@@ -528,4 +769,106 @@ test("iPhone denied correction audio shows text and no system voice", async () =
   assert.match(status.textContent, /voice unavailable/i);
   assert.equal(calls.speech.length, 0);
   player.pause();
+});
+
+function testStorage() {
+  const values = new Map();
+  return {
+    getItem: key => values.get(key) ?? null,
+    setItem: (key, value) => values.set(key, String(value)),
+    removeItem: key => values.delete(key),
+  };
+}
+
+test("a fresh browser instance restores only the matching workout's played correction history", async () => {
+  const storage = testStorage();
+  const id = "11111111-1111-4111-8111-111111111111";
+  const key = "pt-plus-correction-history-v1";
+  const cue = "Lift your chest a little.";
+  const first = browser({storage});
+  first.player.reset(0, true, 0, id);
+  first.player.start(); first.player.cameraReady(); await settle();
+  first.player.observeReps(3); first.player.correction(cue);
+  assert.deepEqual(JSON.parse(storage.getItem(key)), {workoutId: id, components: {torso: 3}});
+  first.player.pause();
+
+  const resumed = browser({storage});
+  resumed.player.reset(8, false, 8, id);
+  resumed.player.start(); resumed.player.cameraReady(); await settle();
+  resumed.player.correction(cue);
+  resumed.player.observeReps(12); resumed.player.correction(cue);
+  assert.equal(resumed.calls.sources.length, 0);
+  resumed.player.observeReps(13); resumed.player.correction(cue);
+  assert.equal(resumed.calls.sources.length, 1);
+  assert.deepEqual(JSON.parse(storage.getItem(key)), {workoutId: id, components: {torso: 13}});
+  resumed.player.pause();
+});
+
+test("a different workout, malformed history, and expiry cannot retain an old cooldown", async () => {
+  const storage = testStorage();
+  const key = "pt-plus-correction-history-v1";
+  const firstId = "11111111-1111-4111-8111-111111111111";
+  const secondId = "22222222-2222-4222-8222-222222222222";
+  const cue = "Place your feet about shoulder-width apart.";
+  storage.setItem(key, JSON.stringify({workoutId: firstId, components: {stance: 1}}));
+  const other = browser({storage});
+  other.player.reset(1, false, 1, secondId);
+  assert.equal(storage.getItem(key), null);
+  other.player.start(); other.player.cameraReady(); await settle();
+  other.player.correction(cue);
+  assert.equal(other.calls.sources.length, 1);
+  other.window.dispatchEvent(new Event("pt-session-expired"));
+  assert.equal(storage.getItem(key), null);
+  other.player.reset(0, true, 0, firstId);
+  other.player.start(); other.player.cameraReady(); await settle();
+  other.player.correction(cue);
+  assert.equal(other.calls.sources.length, 2);
+  other.player.pause();
+
+  storage.setItem(key, JSON.stringify({workoutId: firstId, components: {stance: 999, token: "secret"}}));
+  const invalid = browser({storage});
+  invalid.player.reset(1, false, 1, firstId);
+  assert.equal(storage.getItem(key), null);
+  invalid.player.start(); invalid.player.cameraReady(); await settle();
+  invalid.player.correction(cue);
+  assert.equal(invalid.calls.sources.length, 1);
+  invalid.player.pause();
+});
+
+test("blocked browser storage does not block coaching or leave delayed expiry playback alive", async () => {
+  const storage = {getItem() { throw Error("blocked"); }, setItem() { throw Error("blocked"); },
+    removeItem() { throw Error("blocked"); }};
+  const env = browser({storage, applePhone: true});
+  env.player.reset(0, true, 0, "11111111-1111-4111-8111-111111111111");
+  env.player.start(); env.player.cameraReady(); await settle();
+  env.media().deferred = true;
+  env.player.correction("As you lower, move your hips back.");
+  env.window.dispatchEvent(new Event("pt-session-expired"));
+  env.media().resolvePlay(); await settle();
+  assert.equal(env.caption.hidden, true);
+  env.player.pause();
+});
+
+test("failed audio never persists a reminder and reload retains each component independently", async () => {
+  const storage = testStorage();
+  const id = "11111111-1111-4111-8111-111111111111";
+  const key = "pt-plus-correction-history-v1";
+  const failed = browser({storage, failAudio: true});
+  failed.player.reset(0, true, 0, id);
+  failed.player.start(); failed.player.cameraReady(); await settle();
+  failed.player.correction("As you lower, move your hips back.");
+  assert.equal(storage.getItem(key), null);
+  storage.setItem(key, JSON.stringify({workoutId: id, components: {stance: 1, hips: 2, torso: 3}}));
+  const resumed = browser({storage});
+  resumed.player.reset(10, false, 10, id);
+  resumed.player.start(); resumed.player.cameraReady(); await settle();
+  for (const text of ["Place your feet about shoulder-width apart.", "As you lower, move your hips back.", "Lift your chest a little."]) {
+    resumed.player.correction(text);
+  }
+  assert.equal(resumed.calls.sources.length, 0);
+  resumed.player.observeReps(11);
+  resumed.player.correction("Place your feet about shoulder-width apart.");
+  assert.equal(resumed.calls.sources.length, 1);
+  assert.deepEqual(JSON.parse(storage.getItem(key)), {workoutId: id, components: {stance: 11, hips: 2, torso: 3}});
+  resumed.player.pause();
 });

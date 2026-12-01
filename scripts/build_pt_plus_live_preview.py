@@ -167,6 +167,7 @@ def build(destination, origin, revision, *, public=False):
     for source in (
         ASSETS / "workout.css", PREVIEW / "preview-transport.js",
         LIVE / "live-count.js", LIVE / "squat-counts.mp3",
+        LIVE / "coach-transition-also.mp3",
         *(LIVE / f"coach-correction-{component}.mp3" for component in ("stance", "hip", "torso")),
     ):
         files[source.name] = source.read_bytes()

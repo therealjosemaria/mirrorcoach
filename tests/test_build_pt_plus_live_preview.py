@@ -22,7 +22,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertEqual({path.name for path in output.iterdir()}, {
                 "index.html", "replay.html", "preview-config.js", "preview-transport.js", "vercel.json",
                 "workout.js", "camera.js", "replay.js", "workout.css", "captions.js", "replay.css",
-                "live-count.js", "squat-counts.mp3", "coach-correction-stance.mp3",
+                "live-count.js", "squat-counts.mp3", "coach-transition-also.mp3", "coach-correction-stance.mp3",
                 "coach-correction-hip.mp3", "coach-correction-torso.mp3",
             })
             live = (output / "index.html").read_text(encoding="utf-8")
@@ -49,6 +49,8 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertLess(live.index('/live-count.js'), live.index('/camera.js'))
             self.assertNotIn('/live-count.js', replay)
             self.assertEqual((output / "squat-counts.mp3").read_bytes(), (LIVE / "squat-counts.mp3").read_bytes())
+            self.assertEqual((output / "coach-transition-also.mp3").read_bytes(),
+                             (LIVE / "coach-transition-also.mp3").read_bytes())
             for component in ("stance", "hip", "torso"):
                 name = f"coach-correction-{component}.mp3"
                 self.assertEqual((output / name).read_bytes(), (LIVE / name).read_bytes())
@@ -138,7 +140,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertEqual({path.name for path in output.iterdir()}, {
                 "api", "index.html", "preview-config.js", "preview-transport.js",
                 "public-transport.js", "vercel.json", "workout.js", "camera.js", "workout.css",
-                "live-count.js", "squat-counts.mp3", "coach-correction-stance.mp3",
+                "live-count.js", "squat-counts.mp3", "coach-transition-also.mp3", "coach-correction-stance.mp3",
                 "coach-correction-hip.mp3", "coach-correction-torso.mp3",
             })
 

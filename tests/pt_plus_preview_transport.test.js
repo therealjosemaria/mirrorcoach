@@ -12,6 +12,7 @@ const settle = () => new Promise(resolve => setImmediate(resolve));
 
 function setup(respond, {publicMode = false, replayActive = false, storage = new Map()} = {}) {
   const calls = [];
+  const events = [];
   const gate = {hidden: false};
   const status = {textContent: ""};
   const retry = {hidden: true, addEventListener(_type, fn) { this.click = fn; }};
@@ -40,7 +41,7 @@ function setup(respond, {publicMode = false, replayActive = false, storage = new
   const window = {
     ptPlusPreviewConfig: publicMode ? {revision} : {piOrigin: origin, revision},
     location: {reload() { media.reloaded++; }},
-    dispatchEvent(event) { if (!replayActive && event.type === "pt-camera-stop-request") media.stopped++; },
+    dispatchEvent(event) { events.push(event.type); if (!replayActive && event.type === "pt-camera-stop-request") media.stopped++; },
     sessionStorage: {
       getItem: key => storage.get(key),
       setItem: (key, value) => storage.set(key, value),
@@ -54,7 +55,7 @@ function setup(respond, {publicMode = false, replayActive = false, storage = new
   const context = vm.createContext({window, document, AbortSignal, Event, setTimeout});
   if (publicMode) vm.runInContext(publicSource, context);
   vm.runInContext(source, context);
-  return {client: window.ptPlusPreview, calls, gate, status, retry, app, voice, replay,
+  return {client: window.ptPlusPreview, calls, events, gate, status, retry, app, voice, replay,
           notice, noticeStatus, reload, media, publicConnection: window.ptPlusPublicConnection};
 }
 
@@ -203,6 +204,7 @@ test("temporary failures leave Live open and confirmed expiry automatically relo
     ]);
     assert.ok(results.every(result => result.status === "rejected" && /session expired/.test(result.reason.message)));
     assert.equal(env.app.inert, true);
+    assert.equal(env.events.filter(type => type === "pt-session-expired").length, 1);
     assert.equal(env.notice.hidden, true);
     assert.equal(storage.size, 0);
     await assert.rejects(env.client.fetch("/camera/open", {method: "POST"}), /session expired/);
@@ -292,4 +294,17 @@ test("a second network change during retry keeps the session available", async (
   assert.deepEqual([...storage.values()], [tickets.voice_session]);
   settled = true;
   assert.equal((await (await env.client.fetch("/api/status")).json()).current_reps, 1);
+});
+
+
+test("a rejected stored session informs the workout history before creating a new session", async () => {
+  const storage = new Map();
+  const first = setup(() => bootstrap(tickets), {publicMode: true, storage});
+  await first.client.ready;
+  let requests = 0;
+  const next = setup(() => ++requests === 1 ? {ok: false, status: 401} : bootstrap(tickets),
+    {publicMode: true, storage});
+  await next.client.ready;
+  assert.equal(requests, 2);
+  assert.equal(next.events.filter(type => type === "pt-session-expired").length, 1);
 });

@@ -11,6 +11,11 @@
   const main = document.querySelector("main");
   const manualCamera = main.hasAttribute("data-manual-camera");
   const countAudio = manualCamera ? window.ptLiveCount : null;
+  const correctionComponents = {
+    "Place your feet about shoulder-width apart.": "stance",
+    "As you lower, move your hips back.": "hips",
+    "Lift your chest a little.": "torso",
+  };
   const finished = new Set(["complete", "stopped", "refused"]);
   const frameInterval = 1000 / 12;
   const batchType = "application/vnd.ptplus.live-frames";
@@ -253,19 +258,46 @@
       && row.events.every(event => typeof event?.kind === "string" && typeof event.text === "string");
   }
 
-  function publishLive(row, expected, correctionFresh) {
+  function publishLive(row, expected) {
     const view = row.workout;
     window.dispatchEvent(new CustomEvent("pt-workout-view", {detail: view}));
     if (expected !== epoch || main.dataset.stage !== "active" || view.stage !== "active") return;
+    countAudio?.observeReps?.(Number.isSafeInteger(view.total_reps) ? view.total_reps : view.current_reps);
     for (const event of row.events) {
       if (event.kind === "correction") {
-        if (correctionFresh) countAudio?.correction?.(event.text);
         continue;
       }
       if (event.kind !== "count" || !/^[1-9][0-9]*$/.test(event.text)) continue;
       const number = Number(event.text);
       if (number === view.current_reps) countAudio?.count(number);
     }
+  }
+
+  // Evaluate the whole batch before offering speech: a later explicit
+  // clearance invalidates older cues even if visibility then becomes unknown.
+  function batchCorrections(frames, captureTimes, now) {
+    const cleared = {}, effective = {}, candidates = new Map();
+    for (const [index, row] of frames.entries()) {
+      if (row.workout.stage !== "active" || now - captureTimes[index] > 1000) continue;
+      const evidence = row.correction_evidence || {};
+      for (const component of ["stance", "hips", "torso"]) {
+        if (evidence[component] === "cleared") {
+          cleared[component] = "cleared";
+          effective[component] = "cleared";
+          candidates.delete(component);
+        } else if (evidence[component] === "warranted") {
+          effective[component] = "warranted";
+        }
+      }
+      for (const event of row.events) {
+        if (event.kind !== "correction") continue;
+        const component = correctionComponents[event.text];
+        if (!component || evidence[component] === "cleared") continue;
+        effective[component] = "warranted";
+        candidates.set(component, event.text);
+      }
+    }
+    return {cleared, effective, candidates};
   }
 
   async function flushLive(expected) {
@@ -281,6 +313,7 @@
       let wireBytes = 0;
       let frameCount = 0;
       let latestCapture;
+      const captureTimes = [];
       while (liveQueue.length) {
         const {captured, jpeg} = liveQueue[0];
         const nextBytes = wireBytes + jpeg.size + 8;
@@ -293,6 +326,7 @@
         wireBytes = nextBytes;
         frameCount += 1;
         latestCapture = captured;
+        captureTimes.push(captured);
       }
       const first = sequence;
       sequence += frameCount;
@@ -311,11 +345,20 @@
         throw Error("Invalid camera frame receipt");
       }
       showLiveReadiness(frames.at(-1).workout);
-      for (const [index, row] of frames.entries()) {
+      let corrections;
+      if (performance.now() - latestCapture <= 1000) {
+        countAudio?.observeReps?.(Number.isSafeInteger(frames.at(-1).workout.total_reps)
+          ? frames.at(-1).workout.total_reps : frames.at(-1).workout.current_reps);
+        corrections = batchCorrections(frames, captureTimes, performance.now());
+        countAudio?.observeCorrectionEvidence?.(corrections.cleared);
+        countAudio?.observeCorrectionEvidence?.(corrections.effective);
+      }
+      for (const row of frames) {
         if (expected !== epoch) return;
-        const correctionFresh = index === frames.length - 1
-          && performance.now() - latestCapture <= 1000;
-        publishLive(row, expected, correctionFresh);
+        publishLive(row, expected);
+      }
+      if (expected === epoch && main.dataset.stage === "active" && frames.at(-1).workout.stage === "active") {
+        for (const text of corrections?.candidates.values() || []) countAudio?.correction?.(text);
       }
       if (expected === epoch && poseToggle?.checked && requestedPoseVersion === poseVersion) {
         try { showPose(frames.at(-1).landmarks, latestCapture); } catch { clearPose(); }
@@ -385,7 +428,7 @@
 
   async function beginSquats(view, expected) {
     if (view?.stage === "active") {
-      countAudio?.reset(view.current_reps);
+      countAudio?.reset(view.current_reps, false, view.total_reps ?? view.current_reps, view.workout_id);
       return true;
     }
     const reply = await fetch("/begin", {
@@ -398,7 +441,8 @@
       throw new Error("PT Plus could not begin the squat workout. Try again.");
     }
     window.dispatchEvent(new CustomEvent("pt-workout-view", {detail: result.view}));
-    countAudio?.reset(result.view.current_reps);
+    countAudio?.reset(result.view.current_reps, true, result.view.total_reps ?? result.view.current_reps,
+      result.view.workout_id);
     return true;
   }
 

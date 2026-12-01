@@ -49,6 +49,7 @@
     expired = true;
     generation++;
     remember(undefined);
+    window.dispatchEvent(new Event("pt-session-expired"));
     window.dispatchEvent(new Event("pt-camera-stop-request"));
     app.inert = true;
     if (app.hasAttribute("data-manual-camera")) {
@@ -181,6 +182,7 @@
     let response = await (proof ? resumeRequest(signal, proof) : sessionRequest(signal));
     if (proof && response.status === 401) {
       remember(undefined);
+      window.dispatchEvent(new Event("pt-session-expired"));
       response = await sessionRequest(signal);
     }
     if (response.ok) {

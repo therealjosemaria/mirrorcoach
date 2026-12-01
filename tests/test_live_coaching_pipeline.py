@@ -1,6 +1,7 @@
 import base64
 import unittest
-from uuid import uuid4
+from unittest.mock import Mock
+from uuid import UUID, uuid4
 
 from mirrorcoach.pi_squat_guided import FRAME_CHECKS
 from mirrorcoach.pi_squat_service import SquatDevelopment
@@ -8,6 +9,46 @@ from mirrorcoach.pi_squat_session import Observation
 
 
 class LiveCoachingPipelineTest(unittest.TestCase):
+    def test_new_workout_clears_component_reminder_state(self):
+        app = SquatDevelopment(None, clock=lambda: 1., split_voice=True,
+                               phone_tracking=True, manual_counting=True, continuous_counting=True)
+        stance, torso = Mock(), Mock()
+        app.live_stance_hip, app.live_torso_coach = stance, torso
+        generation = str(uuid4())
+        app.dispatch("/v1/preview", {"generation": generation})
+        workout_id = app.status()["workout"]["workout_id"]
+        self.assertEqual(UUID(workout_id).version, 4)
+        self.assertNotEqual(workout_id, generation)
+        # A camera/view reset is a tracking reset, not a new workout.
+        stance.reset.assert_called_once()
+        stance.reset_workout.assert_not_called()
+        app.dispatch("/v1/control/begin", {"generation": generation,
+                                           "revision": app.status()["workout"]["revision"]})
+        # A replacement camera, reload or resume retains this workout's ID.
+        generation = str(uuid4())
+        preview = app.dispatch("/v1/preview", {"generation": generation})
+        self.assertEqual(preview["workout"]["workout_id"], workout_id)
+        self.assertEqual(app.status()["workout"]["workout_id"], workout_id)
+        app.dispatch("/v1/control/finish", {"generation": generation,
+                                            "revision": app.status()["workout"]["revision"]})
+        app.dispatch("/v1/control/new-workout", {"generation": generation,
+                                                 "revision": app.status()["workout"]["revision"]})
+        self.assertNotEqual(app.status()["workout"]["workout_id"], workout_id)
+        stance.reset_workout.assert_called_once()
+        torso.reset_workout.assert_called_once()
+
+    def test_end_rotates_workout_id_without_reusing_camera_generation(self):
+        app = SquatDevelopment(None, clock=lambda: 1., split_voice=True,
+                               phone_tracking=True, manual_counting=True, continuous_counting=True)
+        generation = str(uuid4())
+        app.dispatch("/v1/preview", {"generation": generation})
+        old_id = app.status()["workout"]["workout_id"]
+        app.dispatch("/v1/end", {"generation": generation})
+        new_id = app.status()["workout"]["workout_id"]
+        self.assertNotEqual(old_id, new_id)
+        self.assertNotEqual(generation, new_id)
+        self.assertEqual(UUID(new_id).version, 4)
+
     def test_bad_coaching_evidence_does_not_block_counting(self):
         checks = {name: {"state": "green", "reason": "visible"} for name in FRAME_CHECKS}
         class Pose:
@@ -48,6 +89,7 @@ class LiveCoachingPipelineTest(unittest.TestCase):
                                    coaching_input=([None] * 33, None, (640, 480), checks))
 
         class StanceHip:
+            last_evidence = {"stance": "warranted", "hips": "unknown"}
             def reset(self):
                 pass
             def observe(self, timestamp, data, session):
@@ -57,7 +99,7 @@ class LiveCoachingPipelineTest(unittest.TestCase):
             def reset(self):
                 pass
             def observe(self, points, world, size, quality, timestamp, generation, rep):
-                return {"correction": "Lift your chest a little."}
+                return {"correction": "Lift your chest a little.", "status": "warranted"}
 
         now = [1.]
         app = SquatDevelopment(Pose(), clock=lambda: now[0], split_voice=True,
@@ -70,6 +112,7 @@ class LiveCoachingPipelineTest(unittest.TestCase):
         result = app.dispatch("/v1/frame", {"generation": generation, "sequence": 0,
                                            "seconds": .1, "jpeg": base64.b64encode(b"frame").decode()})
         self.assertEqual(result["current_reps"], 0)
+        self.assertEqual(result["correction_evidence"], {"stance": "warranted", "hips": "unknown", "torso": "warranted"})
         self.assertEqual([(event["kind"], event["text"]) for event in result["events"]],
                          [("correction", "Move your feet a little farther apart."),
                           ("correction", "Lift your chest a little.")])

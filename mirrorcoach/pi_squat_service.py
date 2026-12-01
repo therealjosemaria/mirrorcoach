@@ -56,6 +56,9 @@ class SquatDevelopment:
         self.split_voice = split_voice
         self.manual_counting = manual_counting
         self.continuous_counting = continuous_counting
+        # Browser-side reminder history is scoped to a workout, not to a
+        # camera generation, cookie, authorization token, or person identity.
+        self.workout_id = str(uuid4())
         self.guided = (SplitVoiceSquat(sets, reps, auto_start_voice_plan=auto_start_voice_plan,
                                        manual_counting=manual_counting, continuous_counting=continuous_counting)
                        if split_voice else GuidedSquat(sets, reps))
@@ -68,8 +71,16 @@ class SquatDevelopment:
     def status(self):
         return self.snapshot(self.clock())
 
+    def reset_live_workout(self):
+        """Clear the component state only at a genuinely new workout."""
+        self.workout_id = str(uuid4())
+        for coach in (self.live_stance_hip, self.live_torso_coach):
+            if coach is not None:
+                getattr(coach, "reset_workout", coach.reset)()
+
     def snapshot(self, now, events=()):
-        return {**self.session.status(now, events), "workout": self.guided.status(now, self.session)}
+        return {**self.session.status(now, events),
+                "workout": {**self.guided.status(now, self.session), "workout_id": self.workout_id}}
 
     @staticmethod
     def measurements(raw, allowed):
@@ -94,6 +105,7 @@ class SquatDevelopment:
         generation = str(UUID(body["generation"]))
         events = []
         include_landmarks = False
+        correction_evidence = {"stance": "unknown", "hips": "unknown", "torso": "unknown"}
         if path == "/v1/preview":
             replaced = generation != self.session.generation
             self.session.preview(generation)
@@ -123,6 +135,7 @@ class SquatDevelopment:
             elif path == "/v1/end":
                 self.session = PiSquatSession(phone_tracking=self.phone_tracking, replay_tracking=self.replay_tracking)
                 self.guided.reset()
+                self.reset_live_workout()
             elif path == "/v1/squatting":
                 if self.session.started:
                     raise ValueError("End the open session")
@@ -178,6 +191,7 @@ class SquatDevelopment:
             elif self.split_voice and path == "/v1/control/new-workout":
                 self.guided.check_revision(body["revision"])
                 self.guided.reset_workout(self.session)
+                self.reset_live_workout()
             elif path == "/v1/tick":
                 events = self.guided.tick(now, self.session)
             elif path == "/v1/frame":
@@ -240,18 +254,24 @@ class SquatDevelopment:
                     if self.live_stance_hip is not None:
                         try:
                             cues.extend(self.live_stance_hip.observe(seconds, data, self.session))
+                            for component in ("stance", "hips"):
+                                evidence = getattr(self.live_stance_hip, "last_evidence", {}).get(component)
+                                if evidence in ("warranted", "cleared", "unknown"):
+                                    correction_evidence[component] = evidence
                         except (ValueError, TypeError, IndexError, ArithmeticError):
                             self.live_stance_hip.reset()
                     if self.live_torso_coach is not None:
                         points, world, size, quality = data
                         try:
                             torso = self.live_torso_coach.observe(points, world, size, quality, seconds,
-                                                                  generation, self.session.current)
+                                                                  generation, self.session.current + sum(self.session.previous_sets))
                         except (ValueError, TypeError, IndexError, ArithmeticError):
                             self.live_torso_coach.reset()
                             torso = {}
                         if torso.get("correction"):
                             cues.append({"component": "torso", "text": torso["correction"]})
+                        if torso.get("status") in ("warranted", "cleared", "unknown"):
+                            correction_evidence["torso"] = torso["status"]
                     for cue in cues:
                         events.append(self.session.event("correction", cue["text"]))
                 if self.continuous_counting and observed.diagnostic_sample is not None:
@@ -275,6 +295,8 @@ class SquatDevelopment:
         if self.split_voice:
             self.guided.record_guidance(now, events)
         result = self.snapshot(now, events)
+        if path == "/v1/frame" and self.continuous_counting:
+            result["correction_evidence"] = correction_evidence
         if include_landmarks:
             result["landmarks"] = observed.landmarks
         return result
