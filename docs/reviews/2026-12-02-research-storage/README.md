@@ -10,7 +10,7 @@ Recorded 2 December 2026. This documents prior development investigations so the
 
 **Outcome:** full BioCoach on real squat video did not run. Compatible matched body/reference inputs remained unavailable; integration, access and licensing also needed work. A component forward is not a coaching-quality or live-speed result. The bio-augmented fusion weights had been listed as forthcoming in the pinned source. Keep the original fusion and checkpoints privately until recoverability and permissions are verified; do not treat related compressed, original and quantized representations as byte-identical duplicates.
 
-**Source:** VILab-Drexel/Biocoach pinned at `5ff175d9eb615637450867c849dfc101fd41ecba`. Local research records: `research/reuse-assessment-2026-11-10/RESULTS.md`, `research/biocoach-full-preparation-2026-11-11/RESULTS.md`, `research/biocoach-mac-loader-2026-11-11/RESULTS.md`. These record paths identify the original local evidence and are not necessarily tracked in this revision.
+**Source:** VILab-Drexel/Biocoach pinned at `5ff175d9eb615637450867c849dfc101fd41ecba`. Local research records: `research/reuse-assessment-2026-11-10/RESULTS.md`, `research/biocoach-full-preparation-2026-11-11/RESULTS.md`, `research/biocoach-mac-loader-2026-11-11/RESULTS.md`. The named reports are retained in this private repository; some referenced raw artifacts and model assets remain outside Git.
 
 ## VideoChat3-4B
 
