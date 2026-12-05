@@ -34,10 +34,13 @@ class MotionDiagnosticsTest(unittest.TestCase):
     def test_explains_capture_and_arrival_gap(self):
         self.feed(179);self.s.take_motion_diagnostics()
         self.feed(100,step=.6)
+        self.assertEqual([e for e in self.reset_reasons() if e['reason']=='frame_gap'],[])
+        self.assertEqual(self.s.delivery_gaps,(.6,.6))
+        self.feed(100,step=1.)
         event=next(e for e in self.reset_reasons() if e['reason']=='frame_gap')
-        self.assertAlmostEqual(event['timing']['capture_gap_s'],.6)
-        self.assertAlmostEqual(event['timing']['arrival_gap_s'],.6)
-        self.assertEqual(event['timing']['limit_s'],.45)
+        self.assertAlmostEqual(event['timing']['capture_gap_s'],1.)
+        self.assertAlmostEqual(event['timing']['arrival_gap_s'],1.)
+        self.assertEqual(event['timing']['limit_s'],.9)
 
     def test_explains_unframed_and_view_change(self):
         self.feed(179);self.s.take_motion_diagnostics()
@@ -81,6 +84,7 @@ class MotionDiagnosticsTest(unittest.TestCase):
         row=json.loads(sink.getvalue().strip())
         self.assertTrue(result['started'])
         self.assertIn('motion_diagnostics',row)
+        self.assertEqual(row['gaps_s'],[None,None],'the first frame has no prior delivery')
         self.assertTrue(any(e['type']=='state_change' for e in row['motion_diagnostics']['events']))
         self.assertEqual(row['motion_diagnostics']['dropped'],0)
         self.assertEqual(app.session.take_motion_diagnostics(),{'events':[], 'dropped':0})

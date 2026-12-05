@@ -68,7 +68,7 @@ class PhonePolicyTest(unittest.TestCase):
         self.assertTrue(self.app.session.started)
 
     def test_one_short_gap_preserves_observed_descent_and_longer_gap_discards_it(self):
-        for gap, expected in ((.34, 1), (.65, 0)):
+        for gap, expected in ((.34, 1), (.85, 1), (1., 0)):
             with self.subTest(gap=gap):
                 self.setUp()
                 self.start()
@@ -78,6 +78,33 @@ class PhonePolicyTest(unittest.TestCase):
                 self.frames(179, 1, gap=gap)
                 self.frames(179, 9)
                 self.assertEqual(self.app.session.current, expected)
+
+    def test_batched_delivery_at_observed_relay_intervals_keeps_each_rep(self):
+        # The browser sends up to three 12 fps frames per request. Between
+        # requests both capture and arrival gaps approach the round trip.
+        self.start()
+        angles = [179] * 9 + [150, 120, 95, 75, 70, 70, 70, 75, 95, 120, 150] + [179] * 10
+        for repetition in range(2):
+            for burst in range(0, len(angles), 3):
+                capture = self.now + .62
+                for index, angle in enumerate(angles[burst:burst + 3]):
+                    self.observation = Observation(angle, True, quality={
+                        name: check("green", "Visible") for name in FRAME_CHECKS},
+                        confirm_upright=True, full_body_landmarks_inside=True)
+                    self.seq += 1
+                    self.now = capture + index / 12
+                    self.dispatch("frame", sequence=self.seq, seconds=self.now, jpeg="AA==")
+        self.assertEqual(self.app.session.current, 2)
+        self.assertEqual(self.app.session.tracking["lost_motion_gaps"], 0)
+
+    def test_a_stall_longer_than_the_live_gap_discards_unfinished_motion(self):
+        self.start()
+        self.frames(179, 8)
+        self.frames(70, 16)
+        self.frames(70, 1, gap=1.2)
+        self.frames(179, 12)
+        self.assertEqual(self.app.session.current, 0)
+        self.assertEqual(self.app.session.tracking["lost_motion_gaps"], 1)
 
     def test_real_visibility_loss_cannot_bridge_a_rep(self):
         self.start()
@@ -193,6 +220,8 @@ class PhonePolicyTest(unittest.TestCase):
 
     def test_legacy_counter_keeps_previous_gap_limit(self):
         self.assertEqual(PiSquatSession().active_frame_gap, .25)
+        self.assertEqual(PiSquatSession(replay_tracking=True).active_frame_gap, .45)
+        self.assertEqual(PiSquatSession(phone_tracking=True).active_frame_gap, .9)
 
     def test_workout_view_reports_cumulative_reps_across_sets(self):
         self.app.session.previous_sets.extend([4, 6])

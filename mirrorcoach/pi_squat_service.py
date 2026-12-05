@@ -286,6 +286,8 @@ class SquatDevelopment:
                                           "profile": getattr(self.pose, "counting_profile", None),
                                           "missing_landmarks": observed.missing_count_landmarks,
                                           "issues": issues, "sample": observed.diagnostic_sample,
+                                          "gaps_s": [None if value is None else round(value, 3)
+                                                     for value in self.session.delivery_gaps],
                                           "motion_diagnostics": self.session.take_motion_diagnostics()},
                                          separators=(",", ":")), flush=True)
                     self.diagnostic_last_time = now

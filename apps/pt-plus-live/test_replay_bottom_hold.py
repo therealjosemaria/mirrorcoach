@@ -75,5 +75,6 @@ class ReplayBottomHoldTest(TestCase):
                 self.feed(65, 16)
                 self.assertTrue(self.squat.pending_upright)
                 self.assertFalse(self.squat.ready(3.6))
-                self.feed(179, 16, wall_delay=.6)
+                # Exceeds the 0.9 s live delivery allowance.
+                self.feed(179, 16, wall_delay=1.)
                 self.assertEqual(self.squat.current, expected)

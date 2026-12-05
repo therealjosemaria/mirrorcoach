@@ -10,7 +10,13 @@ from .vendor.rep_counter import HysteresisRepCounter
 FRAME_GAP = .25
 READY_FRAMES = 3
 UPRIGHT_ANGLE = 175.
-PHONE_MOTION_GAP = .45
+REPLAY_MOTION_GAP = .45
+# Live phone frames reach the Pi in batches, one request per network round
+# trip, so the gap between batches includes that round trip. Journal samples
+# from live sessions on 1-2 December (about one per request) were up to 0.59 s
+# apart at the 90th percentile and 0.72-0.87 s at the 99th. Replaying recorded
+# video at those intervals, a 0.45 s limit discarded measured descents.
+PHONE_MOTION_GAP = .9
 LENS_SWITCH_UPRIGHT_SECONDS = .5
 REPLAY_POSE_GAP_LIMIT = 1.25
 REPLAY_OBSERVED_HOLD_LIMIT = 1.75
@@ -54,7 +60,9 @@ class PiSquatSession:
     def __init__(self, *, phone_tracking=False, replay_tracking=False):
         self.phone_tracking = phone_tracking
         self.replay_tracking = replay_tracking
-        self.active_frame_gap = PHONE_MOTION_GAP if phone_tracking or replay_tracking else FRAME_GAP
+        self.active_frame_gap = (REPLAY_MOTION_GAP if replay_tracking else
+                                 PHONE_MOTION_GAP if phone_tracking else FRAME_GAP)
+        self.delivery_gaps = (None, None)
         self.generation = None
         self.retired_generations = deque(maxlen=64)
         self.sequence = -1
@@ -223,6 +231,7 @@ class PiSquatSession:
         motion_time = (seconds,) if self.replay_tracking else (seconds, now)
         capture_gap = seconds - self.frame_time if self.frame_time is not None else None
         arrival_gap = now - self.arrival if self.arrival is not None else None
+        self.delivery_gaps = (capture_gap, arrival_gap)
         gap = capture_gap if capture_gap is not None else math.inf
         if not self.replay_tracking and self.arrival is not None:
             gap = max(gap, now - self.arrival)
