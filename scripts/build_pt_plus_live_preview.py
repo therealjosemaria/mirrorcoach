@@ -98,13 +98,14 @@ def routed_javascript(path, *, public=False):
     )
 
 
-def build(destination, origin, revision, *, public=False):
+def build(destination, origin, revision, *, public=False, static_only=False):
     if not GIT_REVISION.fullmatch(revision):
         raise ValueError("Use a full lowercase Git commit SHA for the Pi revision.")
+    if static_only and not public:
+        raise ValueError("Only the public build supports static-only output.")
     if public:
         if origin is not None:
             raise ValueError("A public build uses only the same-origin PT Plus gateway.")
-        gateway_source = PUBLIC_GATEWAY.read_bytes()
     else:
         origin = pi_origin(origin)
     destination.mkdir(parents=True, exist_ok=True)
@@ -145,10 +146,12 @@ def build(destination, origin, revision, *, public=False):
     }
     config = {"revision": revision}
     if public:
-        vercel["regions"] = ["syd1"]
-        vercel["redirects"] = [{"source": "/replay", "destination": "/", "permanent": False}]
-        vercel["rewrites"] = [{"source": "/api/pt-plus/:route*",
-                              "destination": "/api/pt-plus-gateway?route=:route*"}]
+        if not static_only:
+            # Standalone CLI releases use the same routes and headers as Git builds.
+            vercel = json.loads((ROOT / "vercel.json").read_text(encoding="utf-8"))
+            vercel.pop("git", None)
+            vercel.pop("outputDirectory", None)
+            vercel["buildCommand"] = ""
     else:
         config = {"piOrigin": origin, **config}
         replay_headers = [{"key": "Permissions-Policy", "value": "camera=(), microphone=()"}]
@@ -160,8 +163,9 @@ def build(destination, origin, revision, *, public=False):
         "preview-config.js": "window.ptPlusPreviewConfig = Object.freeze(" + json.dumps(
             config
         ) + ");\n",
-        "vercel.json": json.dumps(vercel, indent=2) + "\n",
     }
+    if not static_only:
+        files["vercel.json"] = json.dumps(vercel, indent=2) + "\n"
     for source in (ASSETS / "workout.js", LIVE / "camera.js"):
         files[source.name] = routed_javascript(source, public=public)
     for source in (
@@ -175,8 +179,9 @@ def build(destination, origin, revision, *, public=False):
         files["coaching-log.js"] = (LIVE / "coaching-log.js").read_bytes()
         files["public-transport.js"] = (PREVIEW / "public-transport.js").read_bytes()
         files["workout.css"] += b"\n#public-connection-notice { max-width: 620px; margin: 10px auto; padding-inline: 16px; }\n"
-        files["api/pt-plus-gateway.mjs"] = gateway_source
-        (destination / "api").mkdir()
+        if not static_only:
+            files["api/pt-plus-gateway.mjs"] = PUBLIC_GATEWAY.read_bytes()
+            (destination / "api").mkdir()
     else:
         replay = (LIVE / "replay.html").read_text(encoding="utf-8")
         files["replay.html"] = hosted_page(replay, "{{REPLAY_KEY}}")
@@ -192,11 +197,12 @@ def main():
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--pi-origin")
     mode.add_argument("--public", action="store_true", help="Use the same-origin anonymous workout gateway")
+    parser.add_argument("--static-only", action="store_true", help="Write only public browser assets for Vercel's output directory")
     parser.add_argument("--revision", required=True)
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
     try:
-        build(args.output, args.pi_origin, args.revision, public=args.public)
+        build(args.output, args.pi_origin, args.revision, public=args.public, static_only=args.static_only)
     except ValueError as error:
         parser.error(str(error))
     print(f"PT Plus assets written to {args.output}")
