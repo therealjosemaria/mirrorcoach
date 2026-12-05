@@ -2,7 +2,9 @@
 
 ## Run the live browser app
 
-Use the private repository's `codex/pt-plus-live` branch for the live app.
+Develop on the private repository's `main` branch, on the Pi. `main` contains
+the live line plus any changes not yet released; the public
+`/preview-config.js` and the Pi service unit name the revision that is live.
 Tap **Begin squat workout** to grant camera access. Stand upright in view
 until the app shows **Ready to squat**.
 PT Plus plays confirmed rep counts through the device speaker. The running
@@ -14,6 +16,15 @@ head or ankles are cropped. It measures a lowering and a return toward the
 starting position. A new lens or an interruption resets partial movement and
 preserves completed reps. **Finish workout** immediately turns off the
 camera. The final count stays visible after the Pi confirms the workout ended.
+
+During an active workout on a phone, the first screen shows the camera
+preview, a scrollable **Coach activity** log, reps and elapsed time. Camera
+selection, Finish and camera checks follow below. The log lists each
+supported coaching detection once per completed-rep interval, with the
+completed-rep total as a time reference, and marks whether its cue was
+spoken. Framing and landmark changes appear once they persist for two
+seconds. If coach audio cannot play, the correction appears as a caption in
+the log area for five seconds.
 
 To start a private route, use a clean committed checkout and supply the SSH
 alias, pinned Pi runtime, pose bundle and an unused private Tailscale port.
@@ -150,11 +161,19 @@ The public live service records sampled MediaPipe landmark coordinates and
 visibility, approximate head and torso brightness, tracking state and rep
 count in the Pi service journal. Samples are taken approximately every
 300 milliseconds while camera frames arrive, including before a workout
-starts. They contain no images, audio, names, or session credentials. Each
+starts. Each sample also lists the capture and arrival gaps before that frame,
+plus the counter's state changes and resets since the previous sample, each
+reset with its reason (for example `frame_gap`, `not_framed` or
+`view_changed`). They contain no images,
+audio, names, or session credentials. Each
 workout has a randomly generated diagnostic ID. Head and torso brightness
 are estimates around detected landmarks, including nearby background. An
 unobserved region has no brightness estimate. Journal retention follows the
-Pi's system configuration and may end on reboot or rotation.
+Pi's system configuration and may end on reboot or rotation. As audited on
+5 December 2026, journald on this Pi uses volatile storage under
+`/run/log/journal` (cleared at reboot, about 59 MB in use), readable by root
+and the `adm` and `systemd-journal` groups. journald's syslog forwarding is
+enabled but no syslog daemon is installed, so no `/var/log` copy is written.
 
 Sessions use a short-lived, in-memory workout with a secure, host-only cookie.
 The tab also keeps a session proof so it can reconnect to the same workout
@@ -188,12 +207,45 @@ cut or lost tracking clears the partial movement. Replay uses timestamps from
 the recording. Live Camera samples up to 12 fresh frames per second while
 the Pi answers, sends up to three per request, and drops stale queued frames.
 The Pi checks the original capture timestamps and frame arrival freshness.
+Because frames arrive once per network round trip, Live Camera keeps an
+unfinished movement across a capture or arrival gap of up to 0.9 seconds.
+A longer gap discards it and keeps completed reps. Recorded replay keeps its
+0.45-second limit on recording time.
 
 For release, verify the exact signed-out HTTPS origin and matching Pi
 revision. Check anonymous access from two clean browser profiles, camera
 permission, one-tap setup, clear cropped-view counts, lens switching,
 replay speech when enabled, and rejection of untrusted gateway requests.
 Exercise this on iPhone Safari before replacing the current public demo.
+
+### Pi replay checks
+
+Two development checks run on the Pi with a local recorded squat video,
+the pinned pose bundle and simulated network delay. Neither is an iPhone,
+Safari, speaker or real-network test. Keep videos, screenshots and traces
+out of Git; the browser check writes them to a private temporary directory.
+
+`scripts/replay_pt_plus_live.py` sends 12 fps frames through the live Pi
+session in `camera.js` batches and reports counts, offered corrections,
+delivery gaps and every discarded movement with its reason:
+
+```sh
+"$PT_PI_PYTHON" -B scripts/replay_pt_plus_live.py --video "$PT_VIDEO" \
+  --start 140 --duration 60 --rtt-ms 290 --jitter-ms 60
+```
+
+`scripts/replay_pt_plus_browser.py` builds the public bundle, starts the Pi
+workout process on loopback, serves the bundle through the real gateway
+Function and Worker relay in `scripts/pt_plus_local_site.mjs`, and drives a
+390×844 Chromium page with the video as its camera. It reports the visible
+count, captions and activity log, then checks that **Finish workout** turns
+the camera off. It needs Playwright for Python with Chromium, node, ffmpeg
+and openssl:
+
+```sh
+~/playwright-agent/venv/bin/python scripts/replay_pt_plus_browser.py \
+  --video "$PT_VIDEO" --start 140 --seconds 60 --one-way-ms 145 --jitter-ms 60
+```
 
 ## Open the preview
 

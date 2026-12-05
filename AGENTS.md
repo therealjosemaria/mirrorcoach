@@ -1,15 +1,33 @@
 ## PT Plus live app
 
-Use GitHub's `codex/pt-plus-live` as the starting branch for live app work.
-Start from the current remote revision, use a clean checkout for the change,
-run the focused checks in `docs/PT_PLUS_RUNBOOK.md`, and commit and push the
-verified changes to that branch. Send the verified GitHub commit link.
+Develop on GitHub `main` from the Pi (`/home/jmos0905/meta_pt` or a clean
+worktree of it); the Mac is not required. On 5 December 2026 `main` was
+fast-forwarded to the live line (`f9fd2c4`). The earlier `main` is preserved
+as `backup/main-before-live-2026-12-05` (`c537e54`), and `codex/pt-plus-live`
+stays at `f9fd2c4` as the record of that line. Start from the current remote
+revision, keep unrelated work intact, run the focused checks in
+`docs/PT_PLUS_RUNBOOK.md`, and commit and push verified changes to `main`
+without force. Send the verified GitHub commit link.
 For every commit and push, write a commit body with the change and checks,
 then post the push result on the GitHub commit. Attach and verify release notes
 on any associated Vercel deployment. Follow the release notes runbook.
 Keep temporary rehearsals, media, model weights, credentials, and local
 device settings out of commits. A source push and starting a private
 workout are separate operations.
+
+Pushing `main` is not a release. No Git-triggered Vercel deployment was found
+on 5 December (no GitHub deployments or statuses, and pushing `main` left the
+public bundle unchanged). A release builds the public bundle and the Pi
+service from one tested revision and switches both together. The Pi service
+(`pt-plus-public.service`) runs an extracted release directory under
+`~/.local/share/pt-plus/public/releases/<sha>`, not a Git checkout; never edit
+it in place. Live at 5 December: `9ce099a` on both Vercel and the Pi. `main`
+then carried undeployed changes: the coaching activity log and phone-first
+layout, same-rep speech deduplication, motion-reset diagnostics, a 0.9 s live
+delivery-gap allowance and Pi replay tools. Physical iPhone review of those
+changes is still required; they do not establish that the missed-first-rep
+report is fixed. Check `git log 9ce099a..origin/main` and the public
+`/preview-config.js` revision before describing what is live.
 
 Latest local reuse assessment10November2026: read
 research/reuse-assessment-2026-11-10/RESULTS.md before selecting another model.
