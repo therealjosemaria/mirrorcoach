@@ -84,7 +84,14 @@ same-origin gateway is separately approved and tested.
 
 ## Public workout without sign-in
 
-Build the public site and Function together from the release revision:
+Vercel's `pt-plus` project builds GitHub pushes to `main` and stages them
+without assigning the public domain. The browser bundle identifies its
+GitHub commit in `/preview-config.js`. Confirm the staged deployment's
+source SHA matches the Pi release SHA before promoting it. Schedule the
+Pi service switch and Vercel promotion together when no workout is active.
+
+For a manual release, build the public site and Function together from the
+release revision:
 
 ```sh
 PYTHONPATH=. python3 -B scripts/build_pt_plus_live_preview.py \
