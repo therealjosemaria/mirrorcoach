@@ -394,8 +394,9 @@ main[data-live-layout] .workout-side details { margin-top: 12px; }
 [data-live-layout] .coaching-log ol { display: grid; align-content: start; gap: 8px; min-height: 0; flex: 1; overflow-y: auto; overscroll-behavior: contain; margin: 8px 0 0; padding: 0; list-style: none; }
 [data-live-layout] .coaching-log ol:empty { margin: 0; }
 [data-live-layout] .coaching-log li { font-size: .875rem; line-height: 1.35; overflow-wrap: anywhere; }
+[data-live-layout] .coaching-log li > span { flex: 1 1 auto; min-width: 0; }
 [data-live-layout] .coaching-log li + li { border-top: 1px solid #e4e9f0; }
-[data-live-layout] .coaching-log li strong { display: block; color: #465967; font-size: .75rem; }
+[data-live-layout] .coaching-log li strong { display: block; flex: 0 0 auto; white-space: nowrap; color: #465967; font-size: .75rem; }
 @media (min-width: 680px) {
   [data-live-layout] .camera-coaching { grid-template-columns: minmax(0, 1fr) minmax(190px, 28%); align-items: start; }
   [data-live-layout] .coaching-log { height: 45vh; height: 45dvh; }

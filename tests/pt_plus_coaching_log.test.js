@@ -14,17 +14,19 @@ function harness() {
     replaceChildren() { this.children = []; }
   }
   const list = new Element();
+  let now = 0;
   const window = {addEventListener(type, fn) { listeners.set(type, fn); }};
   const document = {getElementById: id => id === 'coaching-log' ? list : null,
     createElement: () => new Element()};
-  vm.runInNewContext(source, {window, document, Number, Object, Map, Set});
-  const observe = (evidence, elapsed = 24, events = [], id = 'workout-a', checks = []) =>
-    window.ptCoachingLog.observe({workout: {stage:'active', workout_id:id, elapsed, current_reps:3, checks},
-      correction_evidence:evidence, events});
-  return {window, list, observe, listeners};
+  vm.runInNewContext(source, {window, document, Number, Object, Map, Set, performance: {now: () => now}});
+  const observe = (evidence, elapsed = 24, events = [], id = 'workout-a', checks = [], reps = 3) =>
+    window.ptCoachingLog.observe({workout: {stage:'active', workout_id:id, elapsed, current_reps:reps,
+      total_reps:reps, checks}, correction_evidence:evidence, events});
+  const advance = ms => { now += ms; };
+  return {window, list, observe, listeners, advance};
 }
 
-test('warranted detection appears before speech, with no invented rep and no per-frame duplicates', () => {
+test('warranted detection appears before speech, with rep context and no per-frame duplicates', () => {
   const {window, list, observe} = harness();
   assert.equal(list.children.length, 0);
   observe({stance:'warranted'});
@@ -32,7 +34,7 @@ test('warranted detection appears before speech, with no invented rep and no per
   observe({stance:'unknown'});
   observe({stance:'warranted'});
   assert.equal(list.children.length, 1);
-  assert.equal(list.children[0].children[0].textContent, '00:24 · Rep unknown · Stance narrower than reference');
+  assert.equal(list.children[0].children[0].textContent, '00:24 · After rep 3 · Stance narrower than reference');
   assert.equal(list.children[0].children[1].textContent, 'Not spoken');
   const id = window.ptCoachingLog.latest('stance');
   window.ptCoachingLog.playback(id, 'playing');
@@ -41,12 +43,17 @@ test('warranted detection appears before speech, with no invented rep and no per
   assert.equal(list.children[0].children[1].textContent, 'Spoken');
 });
 
-test('cleared starts a new detection episode; delayed audio updates the original episode', () => {
+test('clearance flicker within a rep continues its row; a later rep starts a new one', () => {
   const {window, list, observe} = harness();
   observe({hips:'warranted'}, 5); const old = window.ptCoachingLog.latest('hips');
   observe({hips:'cleared'}, 6);
-  observe({hips:'warranted'}, 7); const next = window.ptCoachingLog.latest('hips');
+  observe({hips:'warranted'}, 6);
+  assert.equal(window.ptCoachingLog.latest('hips'), old, 'same completed-rep interval');
+  assert.equal(list.children.length, 1);
+  observe({hips:'cleared'}, 7, [], 'workout-a', [], 4);
+  observe({hips:'warranted'}, 8, [], 'workout-a', [], 4); const next = window.ptCoachingLog.latest('hips');
   assert.notEqual(old, next); assert.equal(list.children.length, 2);
+  assert.equal(list.children[0].children[0].textContent, '00:08 · After rep 4 · Hip movement differs from reference');
   window.ptCoachingLog.playback(old, 'spoken');
   assert.equal(list.children[0].children[1].textContent, 'Not spoken');
   assert.equal(list.children[1].children[1].textContent, 'Spoken');
@@ -71,16 +78,19 @@ test('explicit affirmation events only, distinct workout clears prior data and l
 
 
 test('framing and position transitions each create separate rows without claiming unseen conditions', () => {
-  const {list, observe} = harness();
+  const {list, observe, advance} = harness();
   const state = (label, value, reason = '') => ({label, state:value, reason});
   const checks = [state('Fresh video','unknown'),state('Person in view','unknown'),
     state('Centered in frame','unknown'),state('Squat tracking landmarks','unknown')];
+  const settle = (elapsed, evidence = {}) => {
+    observe(evidence,elapsed,[],'workout-a',checks); advance(2000); observe(evidence,elapsed,[],'workout-a',checks);
+  };
   observe({},0,[],'workout-a',checks);
   assert.equal(list.children.length,0,'initial unknown does not invent detections');
   checks[0]=state('Fresh video','green'); checks[1]=state('Person in view','green');
   checks[2]=state('Centered in frame','green'); checks[3]=state('Squat tracking landmarks','green');
-  observe({stance:'warranted'},1,[],'workout-a',checks);
-  observe({stance:'warranted'},2,[],'workout-a',checks);
+  settle(1,{stance:'warranted'});
+  observe({stance:'warranted'},3,[],'workout-a',checks);
   assert.equal(list.children.length,5,'each check and the stance issue has its own row');
   const text = () => list.children.map(row => row.children[0].textContent);
   assert.ok(text().some(t => t.includes('Person in view')));
@@ -88,19 +98,44 @@ test('framing and position transitions each create separate rows without claimin
   assert.ok(text().some(t => t.includes('Stance narrower than reference')));
   checks[1]=state('Person in view','red','A foot is not visible');
   checks[2]=state('Centered in frame','red');
-  observe({},3,[],'workout-a',checks);
-  observe({},4,[],'workout-a',checks);
+  settle(4);
+  observe({},6,[],'workout-a',checks);
   assert.equal(list.children.length,7,'repeated frames do not create repeated rows');
-  assert.ok(text().some(t => t.includes('Person view needs attention')));
+  assert.ok(text().some(t => t.startsWith('00:04') && t.includes('Person view needs attention')),
+    'the row keeps the time the state was first seen');
   assert.ok(text().some(t => t.includes('Position check needs attention')));
   assert.ok(!text().some(t => /person is out of frame/i.test(t)),'partial crop is not asserted to be absence');
   checks[1]=state('Person in view','unknown');
-  observe({},5,[],'workout-a',checks);
+  settle(7);
   assert.ok(text().some(t => t.includes('Person view unverified')));
   checks[1]=state('Person in view','green');
-  observe({},6,[],'workout-a',checks);
+  settle(9);
   assert.equal(text().filter(t => t.includes('Person in view')).length,2,'recovery appears as a new observed transition');
   assert.equal(list.children[0].children[1].textContent,'Observed');
+});
+
+test('check flicker shorter than two seconds is not logged', () => {
+  const {list, observe, advance} = harness();
+  const checks = state => [{label:'Person in view', state, reason:''}];
+  observe({},0,[],'workout-a',checks('green')); advance(2000); observe({},2,[],'workout-a',checks('green'));
+  assert.equal(list.children.length,1);
+  for (let flip = 0; flip < 6; flip++) {
+    advance(400); observe({},3,[],'workout-a',checks(flip % 2 ? 'green' : 'red'));
+  }
+  advance(400); observe({},4,[],'workout-a',checks('green'));
+  assert.equal(list.children.length,1,'no row for alternating states');
+  observe({},5,[],'workout-a',checks('red')); advance(1900); observe({},6,[],'workout-a',checks('red'));
+  assert.equal(list.children.length,1);
+  advance(200); observe({},7,[],'workout-a',checks('red'));
+  assert.equal(list.children.length,2);
+  assert.equal(list.children[0].children[0].textContent,'00:05 · After rep 3 · Person view needs attention');
+});
+
+test('rep context reads before the first rep and never names the rep an observation belongs to', () => {
+  const {list, observe} = harness();
+  observe({torso:'warranted'}, 2, [], 'workout-a', [], 0);
+  assert.equal(list.children[0].children[0].textContent, '00:02 · Before rep 1 · Torso inclination differs from reference');
+  assert.ok(!/Rep unknown|Rep [0-9]/.test(list.children[0].children[0].textContent));
 });
 
 test('stance, hips, and torso each receive a separate not-spoken row', () => {
