@@ -172,6 +172,7 @@ def build(destination, origin, revision, *, public=False):
     ):
         files[source.name] = source.read_bytes()
     if public:
+        files["coaching-log.js"] = (LIVE / "coaching-log.js").read_bytes()
         files["public-transport.js"] = (PREVIEW / "public-transport.js").read_bytes()
         files["workout.css"] += b"\n#public-connection-notice { max-width: 620px; margin: 10px auto; padding-inline: 16px; }\n"
         files["api/pt-plus-gateway.mjs"] = gateway_source

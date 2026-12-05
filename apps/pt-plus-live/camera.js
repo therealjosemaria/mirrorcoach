@@ -262,6 +262,8 @@
     const view = row.workout;
     window.dispatchEvent(new CustomEvent("pt-workout-view", {detail: view}));
     if (expected !== epoch || main.dataset.stage !== "active" || view.stage !== "active") return;
+    // Logging is observational only: it never changes cue eligibility or audio.
+    try { window.ptCoachingLog?.observe(row); } catch {}
     countAudio?.observeReps?.(Number.isSafeInteger(view.total_reps) ? view.total_reps : view.current_reps);
     for (const event of row.events) {
       if (event.kind === "correction") {
@@ -276,28 +278,33 @@
   // Evaluate the whole batch before offering speech: a later explicit
   // clearance invalidates older cues even if visibility then becomes unknown.
   function batchCorrections(frames, captureTimes, now) {
-    const cleared = {}, effective = {}, candidates = new Map();
+    const cleared = {}, clearedAt = {}, effective = {}, candidates = new Map();
+    const total = row => Number.isSafeInteger(row.workout.total_reps)
+      ? row.workout.total_reps : row.workout.current_reps;
+    const latestTotal = total(frames.at(-1));
     for (const [index, row] of frames.entries()) {
       if (row.workout.stage !== "active" || now - captureTimes[index] > 1000) continue;
+      const currentRep = total(row) === latestTotal;
       const evidence = row.correction_evidence || {};
       for (const component of ["stance", "hips", "torso"]) {
         if (evidence[component] === "cleared") {
           cleared[component] = "cleared";
+          clearedAt[component] = total(row);
           effective[component] = "cleared";
           candidates.delete(component);
-        } else if (evidence[component] === "warranted") {
+        } else if (currentRep && evidence[component] === "warranted") {
           effective[component] = "warranted";
         }
       }
       for (const event of row.events) {
-        if (event.kind !== "correction") continue;
+        if (event.kind !== "correction" || !currentRep) continue;
         const component = correctionComponents[event.text];
         if (!component || evidence[component] === "cleared") continue;
         effective[component] = "warranted";
         candidates.set(component, event.text);
       }
     }
-    return {cleared, effective, candidates};
+    return {cleared, clearedAt, effective, candidates};
   }
 
   async function flushLive(expected) {
@@ -350,7 +357,7 @@
         countAudio?.observeReps?.(Number.isSafeInteger(frames.at(-1).workout.total_reps)
           ? frames.at(-1).workout.total_reps : frames.at(-1).workout.current_reps);
         corrections = batchCorrections(frames, captureTimes, performance.now());
-        countAudio?.observeCorrectionEvidence?.(corrections.cleared);
+        countAudio?.observeCorrectionEvidence?.(corrections.cleared, corrections.clearedAt);
         countAudio?.observeCorrectionEvidence?.(corrections.effective);
       }
       for (const row of frames) {

@@ -173,7 +173,7 @@ function browser({manual = true, jpegBytes = 80, overlay = false, resuming = fal
     await window.dispatchEvent(new Event("pt-camera-stop-request"));
     await settled();
   }
-  return {advance, begin, finish, frames, packet, reply, row, trace, elements};
+  return {advance, begin, finish, frames, packet, reply, row, trace, elements, window};
 }
 
 test("live frame replies deliver correction and confirmed count events", async () => {
@@ -432,4 +432,36 @@ test("legacy guided mode retains its single JPEG and absolute frame-time header"
   frame.reply(live.row(0, 1, 1));
   await settled();
   assert.deepEqual(live.trace.sounds, []);
+});
+
+test('a correction captured before a completed rep is not attributed to the next rep in a batch', async () => {
+  const live = browser();
+  await live.begin();
+  await live.advance(200);
+  await live.reply(0, [live.row(0, 2)]);
+  await live.advance(200);
+  const packet = await live.packet(1);
+  assert.ok(packet.stamps.length >= 2);
+  const rows = packet.stamps.map((_,i) => live.row(packet.first+i, i ? 3 : 2));
+  rows[0].correction_evidence = {stance:'warranted'};
+  rows[0].events.push({kind:'correction',text:'Place your feet about shoulder-width apart.'});
+  await live.reply(1, rows);
+  assert.deepEqual(live.trace.corrections, []);
+  await live.finish();
+});
+
+
+test("camera reports warranted evidence to the coaching log even when no speech is offered", async () => {
+  const live = browser();
+  const observed = [];
+  live.window.ptCoachingLog = {observe: row => observed.push(row.correction_evidence)};
+  await live.begin();
+  const result = live.row(0, 0);
+  result.correction_evidence = {stance: "warranted"};
+  await live.reply(0, [result]);
+  assert.equal(observed.length, 1);
+  assert.equal(observed[0].stance, "warranted");
+  assert.deepEqual(live.trace.corrections, []);
+  assert.deepEqual(live.trace.sounds, []);
+  await live.finish();
 });

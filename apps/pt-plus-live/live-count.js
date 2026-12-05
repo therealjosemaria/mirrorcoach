@@ -38,6 +38,7 @@
   let audio, buffer, bytes, decoding, playing, pending, wakeup, prepared, lastCount = 0;
   let totalReps = 0, workoutId = null, activeCorrection, seriesCount = 0, nextCorrectionAt = 0, seriesKeepUntil = 0, currentEvidence = {};
   const pendingCorrections = new Map(), lastPlayedRep = new Map(), lastKnownEvidence = new Map();
+  const resolvedAtRep = new Map(), warrantedAtRep = new Map();
 
   function clearStoredHistory() {
     try { window.sessionStorage?.removeItem(historyKey); } catch {}
@@ -49,12 +50,16 @@
     for (const component of ["stance", "hips", "torso"]) {
       if (lastPlayedRep.has(component)) components[component] = lastPlayedRep.get(component);
     }
-    try { window.sessionStorage?.setItem(historyKey, JSON.stringify({workoutId, components})); } catch {}
+    const resolved = {};
+    for (const [component, rep] of resolvedAtRep) resolved[component] = rep;
+    const record = {workoutId, components};
+    if (Object.keys(resolved).length) record.resolved = resolved;
+    try { window.sessionStorage?.setItem(historyKey, JSON.stringify(record)); } catch {}
   }
 
   function resumeHistory(id, total) {
     if (typeof id !== "string" || !workoutIdPattern.test(id)) {
-      if (workoutId !== null) { lastPlayedRep.clear(); lastKnownEvidence.clear(); totalReps = 0; }
+      if (workoutId !== null) { lastPlayedRep.clear(); lastKnownEvidence.clear(); resolvedAtRep.clear(); warrantedAtRep.clear(); totalReps = 0; }
       workoutId = null;
       clearStoredHistory();
       return;
@@ -63,17 +68,27 @@
     workoutId = id;
     lastPlayedRep.clear();
     lastKnownEvidence.clear();
+    resolvedAtRep.clear();
+    warrantedAtRep.clear();
     totalReps = 0;
     try {
       const record = JSON.parse(window.sessionStorage?.getItem(historyKey) || "null");
       if (!record || record.workoutId !== id || !record.components || typeof record.components !== "object"
-          || Array.isArray(record.components) || Object.keys(record).some(key => !["workoutId", "components"].includes(key))
+          || Array.isArray(record.components) || Object.keys(record).some(key => !["workoutId", "components", "resolved"].includes(key))
           || Object.entries(record.components).some(([key, value]) => !["stance", "hips", "torso"].includes(key)
-              || !Number.isSafeInteger(value) || value < 0 || value > total)) {
+              || !Number.isSafeInteger(value) || value < 0 || value > total)
+          || (record.resolved !== undefined && (!record.resolved || typeof record.resolved !== "object"
+              || Array.isArray(record.resolved) || Object.entries(record.resolved).some(([key, value]) =>
+                !Object.hasOwn(record.components, key) || !Number.isSafeInteger(value)
+                || value < record.components[key] || value > total)))) {
         clearStoredHistory();
         return;
       }
       for (const [component, value] of Object.entries(record.components)) lastPlayedRep.set(component, value);
+      for (const [component, value] of Object.entries(record.resolved ?? {})) {
+        resolvedAtRep.set(component, value);
+        lastKnownEvidence.set(component, "cleared");
+      }
     } catch { clearStoredHistory(); }
   }
   let captionTimer;
@@ -165,6 +180,9 @@
     clearTimeout(cue.deadline);
     playing = undefined;
     if (cue.correction) clearCaption();
+    if (cue.component && cue.started) {
+      try { window.ptCoachingLog?.playback(cue.logId, "spoken"); } catch {}
+    }
     cue.release?.();
     if (cue.continueWith) {
       cue.continueWith();
@@ -220,6 +238,8 @@
     const cue = {
       stop: () => media.pause(),
       correction: !!correctionText,
+      component: correctionText && !continueWith ? activeCorrection?.component : undefined,
+      logId: correctionText && !continueWith ? activeCorrection?.logId : undefined,
       started: false,
       continueWith,
       release() {
@@ -324,7 +344,8 @@
     const source = audio.createBufferSource();
     source.buffer = clip.buffer;
     source.connect(audio.destination);
-    const cue = {correction: true, webAudio: true, started: false, stop: () => source.stop(), continueWith};
+    const cue = {correction: true, component: !continueWith ? activeCorrection?.component : undefined,
+      logId: !continueWith ? activeCorrection?.logId : undefined, webAudio: true, started: false, stop: () => source.stop(), continueWith};
     source.onended = () => finished(cue);
     playing = cue;
     try { source.start(0); } catch { playing = undefined; return false; }
@@ -336,22 +357,34 @@
   }
 
   function eligibleCorrection(item) {
+    if (item.rep !== totalReps) return false;
     const last = lastPlayedRep.get(item.component);
-    return last === undefined || totalReps - last >= correctionGapReps;
+    if (last === undefined) return true;
+    const resolved = resolvedAtRep.get(item.component);
+    if (resolved !== undefined) {
+      // A clearance can start a new episode only after another completed rep
+      // and fresh evidence in that later rep. A flickering landmark in the
+      // same standing interval cannot create repeated speech.
+      return totalReps > resolved && warrantedAtRep.get(item.component) === totalReps;
+    }
+    return totalReps - last >= correctionGapReps;
   }
 
   function playCorrection(item) {
     activeCorrection = item;
     const startMain = () => {
-      if (!activated || !cameraRunning || activeCorrection !== item || item.cancelled) {
+      if (!activated || !cameraRunning || activeCorrection !== item || item.cancelled || !eligibleCorrection(item)) {
         activeCorrection = undefined;
         drain();
         return;
       }
       const started = playCorrectionClip(item.text, () => {
         if (activeCorrection !== item || item.cancelled || !cameraRunning) return;
+        try { window.ptCoachingLog?.playback(item.logId, "playing"); } catch {}
         lastPlayedRep.set(item.component, totalReps);
         lastKnownEvidence.set(item.component, "warranted");
+        resolvedAtRep.delete(item.component);
+        warrantedAtRep.delete(item.component);
         persistHistory();
         seriesCount++;
       });
@@ -470,7 +503,7 @@
   function count(number) {
     if (!Number.isSafeInteger(number) || number <= lastCount) return;
     lastCount = number;
-    totalReps = Math.max(totalReps, number);
+    observeReps(number);
     if (!activated) return;
     if (!playing?.correction) clearCaption();
     pending = {number, at: performance.now()};
@@ -485,10 +518,12 @@
     if (!component) { showUnspokenCorrection(clean); return; }
     if (currentEvidence[component] === "cleared"
         || (lastKnownEvidence.get(component) === "cleared" && currentEvidence[component] !== "warranted")) return;
-    const item = {text: clean, component, at: performance.now()};
+    let logId;
+    try { logId = window.ptCoachingLog?.latest(component); } catch {}
+    const item = {text: clean, component, logId, at: performance.now(), rep: totalReps};
     if (!eligibleCorrection(item) || activeCorrection?.component === component) return;
     const existing = pendingCorrections.get(component);
-    if (existing) existing.at = item.at;
+    if (existing) { existing.at = item.at; existing.rep = item.rep; }
     else if (pendingCorrections.size < 3) pendingCorrections.set(component, item);
     // Correction speech takes precedence. Keep the visible count independent,
     // and discard an interrupted spoken count rather than replaying it late.
@@ -497,19 +532,31 @@
   }
 
   function observeReps(total) {
-    if (Number.isSafeInteger(total) && total >= 0) totalReps = Math.max(totalReps, total);
+    if (!Number.isSafeInteger(total) || total < 0) return;
+    totalReps = Math.max(totalReps, total);
+    if (activeCorrection && activeCorrection.rep !== totalReps && playing?.correction
+        && (!playing.started || playing.continueWith)) {
+      activeCorrection.cancelled = true;
+      stopCue(playing);
+    }
   }
 
-  function observeCorrectionEvidence(evidence) {
+  function observeCorrectionEvidence(evidence, evidenceRep = {}) {
     if (!evidence || typeof evidence !== "object") return;
     currentEvidence = evidence;
     let stopPending = false;
     for (const component of ["stance", "hips", "torso"]) {
       if (evidence[component] === "cleared") {
-        // A clearly resolved issue starts a new episode if it recurs. Missing
-        // observations never reset history, and repeated clear frames are
-        // idempotent. Persist the removal for a same-workout page reload.
-        if (lastKnownEvidence.get(component) !== "cleared" && lastPlayedRep.delete(component)) {
+        const supplied = evidenceRep?.[component];
+        const atRep = Number.isSafeInteger(supplied) && supplied >= 0 && supplied <= totalReps
+          ? supplied : totalReps;
+        if (lastPlayedRep.has(component) && atRep < lastPlayedRep.get(component)) continue;
+        // Keep the previous spoken rep even when an issue clears. Otherwise
+        // a clear/warranted flicker replays the same cue in the same rep.
+        if (lastKnownEvidence.get(component) !== "cleared" && lastPlayedRep.has(component)
+            && atRep >= lastPlayedRep.get(component)) {
+          resolvedAtRep.set(component, atRep);
+          warrantedAtRep.delete(component);
           persistHistory();
         }
         lastKnownEvidence.set(component, "cleared");
@@ -521,6 +568,7 @@
         }
       } else if (evidence[component] === "warranted") {
         lastKnownEvidence.set(component, "warranted");
+        warrantedAtRep.set(component, totalReps);
       }
     }
     if (stopPending && playing) stopCue(playing);
@@ -531,6 +579,9 @@
     playing = undefined;
     clearTimeout(cue.deadline);
     if (cue.correction) clearCaption();
+    if (cue.component && cue.started) {
+      try { window.ptCoachingLog?.playback(cue.logId, "interrupted"); } catch {}
+    }
     if (cue.correction && shouldDrain) activeCorrection = undefined;
     try { cue.stop(); } catch {}
     cue.release?.();
@@ -558,7 +609,7 @@
     lastCount = Number.isSafeInteger(baseline) && baseline >= 0 ? baseline : 0;
     const safeTotal = Number.isSafeInteger(total) && total >= 0 ? total : 0;
     if (newWorkout) {
-      lastPlayedRep.clear(); lastKnownEvidence.clear(); totalReps = 0; clearStoredHistory();
+      lastPlayedRep.clear(); lastKnownEvidence.clear(); resolvedAtRep.clear(); warrantedAtRep.clear(); totalReps = 0; clearStoredHistory();
       workoutId = typeof id === "string" && workoutIdPattern.test(id) ? id : null;
     } else {
       resumeHistory(id, safeTotal);
@@ -581,7 +632,7 @@
   });
   window.addEventListener?.("pt-session-expired", () => {
     pause();
-    lastPlayedRep.clear(); lastKnownEvidence.clear(); totalReps = 0; workoutId = null; clearStoredHistory();
+    lastPlayedRep.clear(); lastKnownEvidence.clear(); resolvedAtRep.clear(); warrantedAtRep.clear(); totalReps = 0; workoutId = null; clearStoredHistory();
   });
   window.ptLiveCount = Object.freeze({start, cameraReady, count, correction, observeReps,
     observeCorrectionEvidence, pause, reset});

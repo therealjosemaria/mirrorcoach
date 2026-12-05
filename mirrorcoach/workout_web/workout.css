@@ -360,8 +360,8 @@ main[data-live-layout] .workout-side details { margin-top: 12px; }
 }
 
 [data-live-layout] .camera-panel #camera-view {
-  height: 70vh;
-  height: min(70dvh, calc(100dvh - 125px));
+  height: 45vh;
+  height: 45dvh;
   max-height: none;
   background: #172231;
 }
@@ -385,4 +385,83 @@ main[data-live-layout] .workout-side details { margin-top: 12px; }
   [data-live-layout] .camera-frame:has(#camera-view:not([hidden])) { margin-bottom: 8px; }
   [data-live-layout] .stats > div { padding-block: 6px; }
   [data-live-layout] .stats strong { font-size: 2rem; }
+}
+
+/* Coaching observations share the camera area without cropping the preview. */
+[data-live-layout] .camera-coaching { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+[data-live-layout] .coaching-log { border: 1px solid #d9e1e8; border-radius: 10px; padding: 10px 12px; min-width: 0; height: clamp(160px, 25dvh, 260px); display: flex; flex-direction: column; background: #fff; }
+[data-live-layout] .coaching-log h2 { margin: 0; font-size: 1rem; }
+[data-live-layout] .coaching-log ol { display: grid; align-content: start; gap: 8px; min-height: 0; flex: 1; overflow-y: auto; overscroll-behavior: contain; margin: 8px 0 0; padding: 0; list-style: none; }
+[data-live-layout] .coaching-log ol:empty { margin: 0; }
+[data-live-layout] .coaching-log li { font-size: .875rem; line-height: 1.35; overflow-wrap: anywhere; }
+[data-live-layout] .coaching-log li + li { border-top: 1px solid #e4e9f0; }
+[data-live-layout] .coaching-log li strong { display: block; color: #465967; font-size: .75rem; }
+@media (min-width: 680px) {
+  [data-live-layout] .camera-coaching { grid-template-columns: minmax(0, 1fr) minmax(190px, 28%); align-items: start; }
+  [data-live-layout] .coaching-log { height: 45vh; height: 45dvh; }
+}
+
+/* During an active session the essentials fill the first dynamic viewport.
+   Camera and workout controls stay in document order immediately below it. */
+main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) .camera-workout-focus {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 76px);
+  height: calc(100dvh - 76px);
+  min-height: 0;
+}
+main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) .camera-coaching {
+  flex: 1 1 0;
+  min-height: 0;
+  grid-template-rows: minmax(0, 1fr) clamp(120px, 20vh, 200px);
+  grid-template-rows: minmax(0, 1fr) clamp(120px, 20dvh, 200px);
+}
+main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) .camera-frame {
+  height: 100%;
+  min-height: 0;
+  margin-bottom: 0;
+}
+main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) #camera-view {
+  height: 100%;
+}
+main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) .coaching-log {
+  height: 100%;
+  min-height: 0;
+}
+main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) .stats {
+  flex: 0 0 auto;
+  margin: 8px 0 0;
+}
+@media (min-width: 680px) {
+  main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) .camera-coaching {
+    grid-template-rows: minmax(0, 1fr);
+  }
+}
+
+main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) #camera-status {
+  margin-top: 28px;
+}
+/* With no live preview, surface start/recovery controls without wasting space. */
+main[data-live-layout] .camera-panel:has(#camera-view[hidden]) .camera-coaching { display: none; }
+
+/* Important errors stay visible without pushing the active counters below the screen. */
+main[data-live-layout][data-stage="active"]:has(#camera-view:not([hidden])) #feedback:not([hidden]) {
+  position: fixed;
+  z-index: 5;
+  top: max(8px, env(safe-area-inset-top));
+  left: 16px;
+  right: 16px;
+  max-height: 25vh;
+  overflow: auto;
+  padding: 10px 12px;
+  border: 2px solid var(--danger);
+  border-radius: 10px;
+  background: var(--field);
+  color: var(--danger);
+}
+[data-live-layout] .coaching-log #live-coach-caption {
+  margin: 4px 0;
+  padding: 4px 6px;
+  font-size: .875rem;
+  line-height: 1.25;
 }

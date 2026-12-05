@@ -139,7 +139,7 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertEqual(config["redirects"], [{"source": "/replay", "destination": "/", "permanent": False}])
             self.assertEqual({path.name for path in output.iterdir()}, {
                 "api", "index.html", "preview-config.js", "preview-transport.js",
-                "public-transport.js", "vercel.json", "workout.js", "camera.js", "workout.css",
+                "public-transport.js", "vercel.json", "workout.js", "camera.js", "coaching-log.js", "workout.css",
                 "live-count.js", "squat-counts.mp3", "coach-transition-also.mp3", "coach-correction-stance.mp3",
                 "coach-correction-hip.mp3", "coach-correction-torso.mp3",
             })
@@ -169,6 +169,9 @@ class PtPlusLivePreviewBuildTests(unittest.TestCase):
             self.assertNotIn('href="/replay"', live)
             self.assertIn("data-live-layout", live)
             self.assertNotIn('id="show-pose-landmarks"', live)
+            self.assertEqual(live.count('id="live-coach-caption"'), 1)
+            self.assertLess(live.index('aria-label="Coach activity"'), live.index('id="live-coach-caption"'))
+            self.assertLess(live.index('id="live-coach-caption"'), live.index('id="coaching-log"'))
             self.assertLess(live.index('id="camera-view"'), live.index('id="workout-progress"'))
             self.assertLess(live.index('id="workout-progress"'), live.index('id="camera-facing"'))
             self.assertLess(live.index("/public-transport.js"), live.index("/preview-transport.js"))

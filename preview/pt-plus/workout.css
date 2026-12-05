@@ -131,6 +131,8 @@ a { color: var(--action); text-underline-offset: .2em; }
   background: var(--line);
 }
 
+[data-manual-camera] .stats { grid-template-columns: 1.12fr 1fr; }
+
 .stats > div {
   min-width: 0;
   background: var(--surface);
@@ -158,7 +160,7 @@ a { color: var(--action); text-underline-offset: .2em; }
 
 .controls:not(:has(form:not([hidden]))) { display: none; }
 .controls, .camera-panel { margin-bottom: 14px; }
-.numbers, .link-actions {
+.numbers {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
@@ -257,6 +259,40 @@ li small { display: block; margin-top: 2px; color: var(--muted); line-height: 1.
   background: var(--surface-raised);
 }
 
+[data-manual-camera] #camera-view {
+  outline: 5px var(--camera-outline-style, solid) var(--camera-outline, transparent);
+  outline-offset: 0;
+  box-shadow: 0 0 0 5px var(--camera-outline-backing, transparent);
+}
+
+.camera-frame { position: relative; }
+.camera-frame:has(#camera-view:not([hidden])) { margin-bottom: 14px; }
+.camera-frame #camera-view { margin-bottom: 0; }
+#pose-landmarks {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  pointer-events: none;
+}
+
+[data-manual-camera] .camera-panel:has(#camera-status[data-readiness="amber"]) {
+  --camera-outline: #ffcc29;
+  --camera-outline-style: dashed;
+  --camera-outline-backing: #352700;
+}
+
+[data-manual-camera] .camera-panel:has(#camera-status[data-readiness="green"]) {
+  --camera-outline: var(--success);
+}
+[data-manual-camera] #camera-status[data-readiness="red"] {
+  border: 2px solid var(--danger);
+  border-radius: 10px;
+  padding: 10px 12px;
+  color: var(--danger);
+}
+
 .start-dock {
   position: fixed;
   z-index: 2;
@@ -294,4 +330,138 @@ body:has(.start-dock:not([hidden])) main { padding-bottom: 190px; }
   }
   :root:has(main[data-phone-camera] .start-dock:not([hidden])) { scroll-padding-bottom: 0; }
   body:has(.start-dock:not([hidden])) main[data-phone-camera] { padding-bottom: 44px; }
+}
+
+main[data-live-layout] {
+  max-width: 1140px;
+  padding: 10px clamp(12px, 3vw, 32px) 28px;
+}
+
+[data-live-layout] .live-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+[data-live-layout] .live-heading h1 {
+  margin: 0;
+  font-size: 1.125rem;
+  letter-spacing: -.03em;
+}
+
+main[data-live-layout] .workout-layout { display: block; margin-top: 10px; }
+main[data-live-layout] .workout-side { position: static; }
+main[data-live-layout] .workout-side details { margin-top: 12px; }
+
+[data-live-layout] .camera-panel:has(#camera-view:not([hidden])) {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+[data-live-layout] .camera-panel #camera-view {
+  height: 45vh;
+  height: 45dvh;
+  max-height: none;
+  background: #172231;
+}
+
+[data-live-layout] .camera-panel:has(#camera-view:not([hidden])) .camera-privacy { display: none; }
+
+[data-live-layout] .stats {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 8px;
+}
+
+[data-live-layout] .stats > div { padding: 8px clamp(12px, 3vw, 24px); }
+[data-live-layout] .stats strong {
+  margin-top: 3px;
+  font-size: clamp(2.25rem, 10.5vw, 4rem);
+  line-height: 1.04;
+}
+
+@media (max-height: 460px) {
+  main[data-live-layout] .workout-layout { margin-top: 6px; }
+  [data-live-layout] .camera-frame:has(#camera-view:not([hidden])) { margin-bottom: 8px; }
+  [data-live-layout] .stats > div { padding-block: 6px; }
+  [data-live-layout] .stats strong { font-size: 2rem; }
+}
+
+/* Coaching observations share the camera area without cropping the preview. */
+[data-live-layout] .camera-coaching { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+[data-live-layout] .coaching-log { border: 1px solid #d9e1e8; border-radius: 10px; padding: 10px 12px; min-width: 0; height: clamp(160px, 25dvh, 260px); display: flex; flex-direction: column; background: #fff; }
+[data-live-layout] .coaching-log h2 { margin: 0; font-size: 1rem; }
+[data-live-layout] .coaching-log ol { display: grid; align-content: start; gap: 8px; min-height: 0; flex: 1; overflow-y: auto; overscroll-behavior: contain; margin: 8px 0 0; padding: 0; list-style: none; }
+[data-live-layout] .coaching-log ol:empty { margin: 0; }
+[data-live-layout] .coaching-log li { font-size: .875rem; line-height: 1.35; overflow-wrap: anywhere; }
+[data-live-layout] .coaching-log li + li { border-top: 1px solid #e4e9f0; }
+[data-live-layout] .coaching-log li strong { display: block; color: #465967; font-size: .75rem; }
+@media (min-width: 680px) {
+  [data-live-layout] .camera-coaching { grid-template-columns: minmax(0, 1fr) minmax(190px, 28%); align-items: start; }
+  [data-live-layout] .coaching-log { height: 45vh; height: 45dvh; }
+}
+
+/* During an active session the essentials fill the first dynamic viewport.
+   Camera and workout controls stay in document order immediately below it. */
+main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) .camera-workout-focus {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 76px);
+  height: calc(100dvh - 76px);
+  min-height: 0;
+}
+main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) .camera-coaching {
+  flex: 1 1 0;
+  min-height: 0;
+  grid-template-rows: minmax(0, 1fr) clamp(120px, 20vh, 200px);
+  grid-template-rows: minmax(0, 1fr) clamp(120px, 20dvh, 200px);
+}
+main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) .camera-frame {
+  height: 100%;
+  min-height: 0;
+  margin-bottom: 0;
+}
+main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) #camera-view {
+  height: 100%;
+}
+main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) .coaching-log {
+  height: 100%;
+  min-height: 0;
+}
+main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) .stats {
+  flex: 0 0 auto;
+  margin: 8px 0 0;
+}
+@media (min-width: 680px) {
+  main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) .camera-coaching {
+    grid-template-rows: minmax(0, 1fr);
+  }
+}
+
+main[data-live-layout][data-stage="active"] .camera-panel:has(#camera-view:not([hidden])) #camera-status {
+  margin-top: 28px;
+}
+/* With no live preview, surface start/recovery controls without wasting space. */
+main[data-live-layout] .camera-panel:has(#camera-view[hidden]) .camera-coaching { display: none; }
+
+/* Important errors stay visible without pushing the active counters below the screen. */
+main[data-live-layout][data-stage="active"]:has(#camera-view:not([hidden])) #feedback:not([hidden]) {
+  position: fixed;
+  z-index: 5;
+  top: max(8px, env(safe-area-inset-top));
+  left: 16px;
+  right: 16px;
+  max-height: 25vh;
+  overflow: auto;
+  padding: 10px 12px;
+  border: 2px solid var(--danger);
+  border-radius: 10px;
+  background: var(--field);
+  color: var(--danger);
+}
+[data-live-layout] .coaching-log #live-coach-caption {
+  margin: 4px 0;
+  padding: 4px 6px;
+  font-size: .875rem;
+  line-height: 1.25;
 }

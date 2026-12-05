@@ -74,9 +74,29 @@ class PiSquatSession:
         self.lens_upright_since = None
         self.tracking = dict(center_only_frames=0, bridged_gaps=0, lost_motion_gaps=0,
                              rejected_active_frames=0, upper_body_occluded_frames=0)
+        self._diagnostic_events = deque(maxlen=128)
+        self._diagnostic_dropped = 0
+        self._diagnostic_enabled = False
         self._reset_motion()
+        self._diagnostic_enabled = True
 
-    def _reset_motion(self):
+    def _diagnostic_record(self, item):
+        if len(self._diagnostic_events) == self._diagnostic_events.maxlen:
+            self._diagnostic_dropped += 1
+        self._diagnostic_events.append(item)
+
+    def take_motion_diagnostics(self):
+        result = {"events": list(self._diagnostic_events), "dropped": self._diagnostic_dropped}
+        self._diagnostic_events.clear()
+        self._diagnostic_dropped = 0
+        return result
+
+    def _reset_motion(self, reason="unspecified", *, timing=None):
+        if self._diagnostic_enabled:
+            event = {"type": "motion_reset", "time_s": self.frame_time, "reason": reason}
+            if timing is not None:
+                event["timing"] = timing
+            self._diagnostic_record(event)
         self.counter = HysteresisRepCounter(**COUNTER_SETTINGS)
         self.upright_since = None
         self.armed = False
@@ -109,7 +129,7 @@ class PiSquatSession:
         self.camera_upright_frames = 0 if self.phone_tracking and self.started else None
         self.lens_switch_settling = False
         self.lens_upright_since = None
-        self._reset_motion()
+        self._reset_motion("camera_suspended")
 
     def settle_after_lens_switch(self):
         if self.camera_reacquiring:
@@ -129,7 +149,7 @@ class PiSquatSession:
         self.camera_upright_frames = None
         self.lens_switch_settling = False
         self.lens_upright_since = None
-        self._reset_motion()
+        self._reset_motion("workout_cleared")
 
     @property
     def camera_reacquiring(self):
@@ -143,7 +163,7 @@ class PiSquatSession:
                           and len(self.setup_angles) == READY_FRAMES
                           and min(self.setup_angles) >= 174 and max(self.setup_angles) >= UPRIGHT_ANGLE)
         self.started = True
-        self._reset_motion()
+        self._reset_motion("workout_begun")
         if observed_stand:
             self.armed = True
             self.upright_since = self.frame_time
@@ -161,12 +181,12 @@ class PiSquatSession:
         self.current = 0
         self.resting = True
         self.last_cue = None
-        self._reset_motion()
+        self._reset_motion("set_finished")
         return self.event("rest", "Take about 30 seconds.") if suggest_rest else None
 
     def resume_set(self):
         self.resting = False
-        self._reset_motion()
+        self._reset_motion("set_resumed")
 
     def check_frame(self, generation, sequence, seconds):
         if (isinstance(seconds, bool) or not isinstance(seconds, Real) or not math.isfinite(seconds)
@@ -178,6 +198,19 @@ class PiSquatSession:
             raise ValueError("Frame is stale or belongs to an old stream")
 
     def receive(self, generation, sequence, seconds, now, observation):
+        before = self._diagnostic_state(now)
+        result = self._receive(generation, sequence, seconds, now, observation)
+        after = self._diagnostic_state(now)
+        changes = {key: value for key, value in after.items() if before[key] != value}
+        if changes:
+            self._diagnostic_record({"type": "state_change", "time_s": seconds, "changes": changes})
+        return result
+
+    def _diagnostic_state(self, now):
+        return {"ready": self.ready(now), "framed": self.framed, "armed": self.armed,
+                "lowered": self.lowered, "count": self.current}
+
+    def _receive(self, generation, sequence, seconds, now, observation):
         self.check_frame(generation, sequence, seconds)
         angle = observation.angle
         framed = observation.framed and not isinstance(angle, bool) and isinstance(angle, Real) and (
@@ -188,7 +221,9 @@ class PiSquatSession:
         # Keep that wait out of motion continuity while retaining real arrival
         # time for readiness and enforcing the replay's transport lease.
         motion_time = (seconds,) if self.replay_tracking else (seconds, now)
-        gap = seconds - self.frame_time if self.frame_time is not None else math.inf
+        capture_gap = seconds - self.frame_time if self.frame_time is not None else None
+        arrival_gap = now - self.arrival if self.arrival is not None else None
+        gap = capture_gap if capture_gap is not None else math.inf
         if not self.replay_tracking and self.arrival is not None:
             gap = max(gap, now - self.arrival)
         disconnected = gap > limit
@@ -204,7 +239,7 @@ class PiSquatSession:
                 self.tracking["lost_motion_gaps"] += 1
         self.sequence, self.frame_time, self.arrival = sequence, seconds, now
         if observation.replay_view_changed:
-            self._reset_motion()
+            self._reset_motion("view_changed")
             self.ready_frames = 0
             fresh_motion = False
         # Keep a measured squat bottom through one brief, implausible thigh
@@ -223,7 +258,7 @@ class PiSquatSession:
         if upper_gap is not None:
             self.replay_upper_leg_gap_started = None
             if not (upper_leg and framed and seconds - upper_gap <= FRAME_GAP):
-                self._reset_motion()
+                self._reset_motion("upper_leg_gap")
                 fresh_motion = False
         if (not upper_leg and not framed and observation.replay_pose_continuity and self.started and not self.resting
                 and (self.pending_upright or self.armed and observation.replay_two_feet_seen)
@@ -246,7 +281,7 @@ class PiSquatSession:
         if self.replay_profile_ankle_gap:
             if (not observation.replay_profile_ankle
                     or seconds - self.replay_pose_gap_started[0] > REPLAY_PROFILE_ANKLE_GAP):
-                self._reset_motion()
+                self._reset_motion("ankle_gap")
                 fresh_motion = False
             else:
                 recovered_upright = (framed and fresh_motion and not disconnected
@@ -256,7 +291,10 @@ class PiSquatSession:
         retain = (observation.confirm_upright and fresh_motion and not disconnected
                   and (observation.edge_only or observation.replay_ankle_jitter and not self.lowered))
         if disconnected or not framed and not retain:
-            self._reset_motion()
+            timing = {"capture_gap_s": round(capture_gap, 3) if capture_gap is not None else None,
+                      "arrival_gap_s": round(arrival_gap, 3) if arrival_gap is not None else None,
+                      "limit_s": limit}
+            self._reset_motion("frame_gap" if disconnected else "not_framed", timing=timing)
         if disconnected or not framed:
             self.ready_frames = 0
             self.last_cue = None
@@ -267,7 +305,7 @@ class PiSquatSession:
         if not framed:
             return []
         if observation.confirm_upright and not fresh_motion:
-            self._reset_motion()
+            self._reset_motion("upright_not_fresh")
         self.trusted_motion = motion_time
         self.ready_frames = READY_FRAMES if recovered_upright else min(READY_FRAMES, self.ready_frames + 1)
         if not self.started:

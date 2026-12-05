@@ -13,7 +13,8 @@
 <div class="workout-layout">
 <div class="workout-main">
 <section id="workout-progress" aria-label="Workout progress" class="stats" hidden>
-  <div class="rep-stat"><span>Reps this set</span><strong id="reps-done">0 <em>/ 6</em></strong></div>
+  <div class="rep-stat"><span id="reps-done-label">Reps this set</span>
+    <strong id="reps-done">0 <em>/ 6</em></strong></div>
   <div><span>Sets done</span><strong id="sets-done">0 <em>/ 4</em></strong></div>
   <div class="time"><span>Elapsed time</span><strong id="elapsed" role="timer">00:00</strong></div>
 </section>
@@ -42,9 +43,11 @@
 
 <p class="cue" role="status" id="guidance" hidden></p>
 
+
 </div>
 <aside class="workout-side">
 <details id="readiness-panel"><summary>Demo status</summary><ul id="checks"><li><span class="check-dot" data-state="unknown"></span><div><strong>Simulated input</strong><small>This demo generates counts on a timer.</small></div></li></ul></details>
+
 <p id="voice-note" class="muted" hidden>Voice unavailable. Use the controls on this page.</p>
 
 </aside>

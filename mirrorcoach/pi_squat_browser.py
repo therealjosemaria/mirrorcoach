@@ -160,6 +160,8 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
     connect = "Connect your glasses in the iPhone app, then return here."
     if phone_camera:
         if manual_camera:
+            if live_layout:
+                scripts += '<script src="/coaching-log.js" defer></script>'
             scripts += '<script src="/live-count.js" defer></script>'
         scripts += '<script src="/camera.js" defer></script>'
         if not manual_camera:
@@ -183,6 +185,12 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
                 pose_check = ('<label><input type="checkbox" id="show-pose-landmarks" autocomplete="off"> '
                               'Show pose landmarks</label>')
             camera_view = f'<div class="camera-frame">{camera_view}</div>'
+            if live_layout:
+                camera_view = (f'<div class="camera-coaching">{camera_view}'
+                               '<section class="coaching-log" aria-label="Coach activity">'
+                               '<h2>Coach activity</h2><p id="live-coach-caption" role="status" class="cue" hidden></p>'
+                               '<ol id="coaching-log" tabindex="0" aria-live="polite" '
+                               'aria-label="Coaching detections"></ol></section></div>')
             audio_checks = ('<details id="live-audio-checks" hidden><summary>Audio checks</summary>'
                             '<button type="button" id="live-audio-retry" hidden>Enable count audio</button></details>'
                             '<p id="live-audio-status" class="muted" role="status" hidden></p>')
@@ -246,9 +254,9 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
   <div class="time"><span>Elapsed time</span><strong id="elapsed" role="timer">{elapsed(view['elapsed'])}</strong></div>
 </section>"""
     if phone_camera:
+        camera_display = f'<div class="camera-workout-focus">{camera_view}{progress}</div>' if live_layout else camera_view
         camera = f"""<section class="camera-panel" aria-label="Live camera">
-{camera_view}
-{progress if live_layout else ''}
+{camera_display}
 {camera_status if manual_camera else ''}
 <label for="camera-facing">Camera</label>
 <select id="camera-facing">
@@ -296,7 +304,7 @@ def page(view, message="", draft=None, *, demo=False, phone_camera=False, video_
 </section>
 {voice}
 <p class="cue" role="status" id="guidance"{hidden(bool(view['cue']))}>{escape(view['cue'] or '')}</p>
-{'<p id="live-coach-caption" role="status" class="cue" hidden></p>' if phone_camera and manual_camera else ''}
+{'<p id="live-coach-caption" role="status" class="cue" hidden></p>' if phone_camera and manual_camera and not live_layout else ''}
 {live_start}
 </div>
 <aside class="workout-side">
