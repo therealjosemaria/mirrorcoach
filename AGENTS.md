@@ -15,22 +15,20 @@ Keep temporary rehearsals, media, model weights, credentials, and local
 device settings out of commits. A source push and starting a private
 workout are separate operations.
 
-Pushing `main` is not a release. No Git-triggered Vercel deployment was found
-on 5 December (no GitHub deployments or statuses, and pushing `main` left the
-public bundle unchanged). A release builds the public bundle and the Pi
-service from one tested revision and switches both together. The Pi service
+Pushing `main` is not a release. Since 6 December, Vercel's `pt-plus` project
+builds each push to `main` as a staged deployment without assigning the
+public domain (see the runbook's "Public workout without sign-in"). A release
+promotes the staged build whose `/preview-config.js` revision matches the Pi
+release and switches the Pi service to that revision at the same time. The Pi service
 (`pt-plus-public.service`) runs an extracted release directory under
 `~/.local/share/pt-plus/public/releases/<sha>`, not a Git checkout; never edit
-it in place. Live at 5 December: `9ce099a` on both Vercel and the Pi. `main`
-then carried undeployed changes: the coaching activity log and phone-first
-layout, same-rep speech deduplication, motion-reset diagnostics, a 0.9 s live
-delivery-gap allowance and Pi replay tools. On 6 December `main` added
-counting through forward-lean squats (torso foreshortening and a hidden knee
-after a measured bottom) and an experimental front-view forward-lean cue;
-see `docs/COACHING_LANGUAGE.md`. Physical iPhone review of those
-changes is still required; they do not establish that the missed-first-rep
-report is fixed. Check `git log 9ce099a..origin/main` and the public
-`/preview-config.js` revision before describing what is live.
+it in place. Live from 6 December 17:34: `65773c4` on both Vercel and the Pi
+(forward-lean counting and the experimental front-view lean cue; see
+`docs/COACHING_LANGUAGE.md`). The rollback release directory is `9ce099a`.
+Later `main` commits (cropped-view arming and counting, the oblique-turn lean
+guard) are staged, not live, until released together. Physical iPhone review
+of each change is still required. Check `git log <live>..origin/main` and the
+public `/preview-config.js` revision before describing what is live.
 
 Latest local reuse assessment10November2026: read
 research/reuse-assessment-2026-11-10/RESULTS.md before selecting another model.
