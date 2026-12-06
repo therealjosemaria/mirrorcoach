@@ -190,6 +190,11 @@ with the same person's standing height in that camera view. Two frames below
 0.45 of standing give the chest-lift cue. A rep that stays at 0.60 or more at
 depth, with no lean frame, clears it when the person stands again. A sideways
 lean, a turn, a blurred frame or missing shoulders or hips give no judgement.
+The turn check also applies at depth: a person who faced the camera while
+standing and then turns toward an oblique view at depth narrows their shoulders
+on screen, and the torso height in that turned view is not comparable with the
+front-facing standing height. Shoulders narrower than 0.45 of the standing
+torso height give no judgement and restart the two-frame lean count.
 The limits come from one live session and one recorded video. In the 6 December
 2026 session, the two reps with the most pronounced lean fell to about 0.3 of
 standing height or below, three other reps stayed at 0.57 or more and one

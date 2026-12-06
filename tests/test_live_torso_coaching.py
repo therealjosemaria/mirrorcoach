@@ -225,10 +225,6 @@ class LiveTorsoTests(unittest.TestCase):
             projected_features(points, (640, 480), "image_right", "left")
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 def front(hip_drop=0., torso=.20, lateral=0., width=.20):
     """A person facing a 360x480 camera; torso is the shoulder-to-hip screen height."""
     points = [[.5, .9, 0., 1.] for _ in range(33)]
@@ -315,3 +311,26 @@ class FrontLeanTests(unittest.TestCase):
         observe(pose(), .6, True)
         self.assertEqual(len(coach.front.standing), 0)
         self.assertEqual(observe(front(hip_drop=.12, torso=.06), .7, False)["status"], "unknown")
+
+    def test_turning_oblique_at_depth_after_front_calibration_does_not_cue(self):
+        coach = LiveTorsoCoach(Bank())
+
+        def observe(points, t, standing=False):
+            return coach.observe(points, None, self.size, self.quality, t, "front", 0, standing=standing)
+
+        for step in range(3):
+            observe(front(), .1 * step, standing=True)
+        lean = front(hip_drop=.12, torso=.06)
+        oblique = front(hip_drop=.12, torso=.06, width=.08)
+        self.assertEqual(observe(lean, .4)["status"], "unknown")
+        # Shoulders narrowed by a turn: the shorter torso is not lean evidence,
+        # and the two-frame lean streak starts again afterwards.
+        for timestamp in (.5, .6):
+            result = observe(oblique, timestamp)
+            self.assertEqual((result["status"], result["correction"]), ("unknown", None))
+        self.assertEqual(observe(lean, .7)["status"], "unknown")
+        self.assertEqual(observe(lean, .8)["correction"], LIVE_CHEST_CORRECTION)
+
+
+if __name__ == "__main__":
+    unittest.main()

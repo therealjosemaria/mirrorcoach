@@ -165,6 +165,13 @@ class FrontTorsoLean:
         hip_y = median(row["hip"][1] for row in self.standing)
         if height < 10 or span <= height or width / height < FRONT_FACING_MIN:
             return empty
+        # Check that the person still faces the camera, against the standing
+        # torso height: after a turn toward an oblique view at depth, the
+        # on-screen torso height is no longer comparable with the front-facing
+        # standing height and must not be read as a forward lean.
+        if current["width"] / height < FRONT_FACING_MIN:
+            self.previous = None
+            return empty
         if (current["hip"][1] - hip_y) / span < FRONT_DEPTH:
             self.previous = None
             return empty
