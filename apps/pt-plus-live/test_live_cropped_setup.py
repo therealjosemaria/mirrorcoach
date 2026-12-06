@@ -1,0 +1,236 @@
+"""Live cold-start framing: cropped feet in front and side views through the Pi service.
+
+Frames pass through the same pose adapter, readiness checks and counter as the
+public live camera. The amber camera border clears only when the service
+reports both `count_armed` and fresh motion readiness (see camera.js).
+"""
+
+from base64 import b64encode
+from io import BytesIO
+from math import cos, radians, sin
+from types import SimpleNamespace
+from unittest import TestCase
+from uuid import uuid4
+
+import numpy as np
+from PIL import Image
+
+from mirrorcoach.pi_squat_browser import display_state
+from mirrorcoach.pi_squat_pose import SETUP_CROP_WAIT, PiSquatPose
+from mirrorcoach.pi_squat_service import SquatDevelopment
+from scripts.audit_squat_motion import features
+
+HIDDEN = (.5, 1.06, 0., .1)
+
+
+def front(depth=0., *, crop="full", bow=0., knee_raise=0., chain_hidden=False, world_landmarks=True):
+    """A person facing a portrait camera; depth 1 is a counted squat bottom."""
+    image = [list(HIDDEN) for _ in range(33)]
+    world = [[0., 0., 0.] for _ in range(33)]
+    image[0] = [.48, .12 + .12 * depth, 0., .95]
+    thigh, shin = radians(80 * depth), radians(40 * depth)
+    for side, x in enumerate((.38, .58)):
+        visibility = .1 if chain_hidden else .95
+        image[11 + side] = [x, .24 + .12 * depth + bow, 0., visibility]
+        image[23 + side] = [x, .44 + .103 * depth, 0., visibility]
+        image[25 + side] = [x + (.025 if side else -.025) * depth,
+                            .66 + .027 * depth - (knee_raise if side == 0 else 0.), 0., visibility]
+        image[27 + side] = [x, .86, 0., .95]
+        image[29 + side] = [x - .005, .88, 0., .95]
+        image[31 + side] = [x + .005, .93, 0., .95]
+        # World landmarks around the hips: the thigh swings toward the camera.
+        wx = -.13 if side == 0 else .13
+        world[11 + side] = [wx, -.5, -.2 * depth]
+        world[23 + side] = [wx, 0., 0.]
+        world[25 + side] = [wx, .42 * cos(thigh), -.42 * sin(thigh)]
+        world[27 + side] = [wx, .42 * cos(thigh) + .42 * cos(shin), -.42 * sin(thigh) + .42 * sin(shin)]
+    if crop == "ankles":
+        for index in range(27, 33):
+            image[index] = list(HIDDEN)
+    elif crop == "toe":
+        image[31] = [.385, 1.02, 0., .9]
+    elif crop == "edge_toe":
+        image[31] = [.385, .985, 0., .9]
+    elif crop == "foot":
+        for index in (28, 30, 32):
+            image[index][3] = .1
+    return image, world if world_landmarks else None
+
+
+def side(depth=0., *, crop="ankles", bow=0., knee_raise=0., chain_hidden=False):
+    """A person in profile facing image right, with the far side less visible."""
+    image = [list(HIDDEN) for _ in range(33)]
+    image[0] = [.57 + .06 * depth, .12 + .10 * depth, 0., .95]
+    for index, offset in enumerate((0., .02)):
+        visibility = .1 if chain_hidden else (.95 if index == 0 else .7)
+        image[11 + index] = [.50 + offset + .05 * depth, .24 + .10 * depth + bow, 0., visibility]
+        image[23 + index] = [.48 + offset - .08 * depth, .44 + .12 * depth, 0., visibility]
+        image[25 + index] = [.50 + offset + .12 * depth, .66 - (knee_raise if index == 0 else 0.), 0., visibility]
+    if crop == "toe":
+        image[27] = [.49, .86, 0., .95]
+        image[29] = [.47, .88, 0., .95]
+        image[31] = [.55, 1.02, 0., .9]
+    return image, None
+
+
+class LiveCroppedSetupTest(TestCase):
+    def setUp(self):
+        self.now = 0.
+        self.sequence = -1
+        self.frame = None
+        pose = PiSquatPose.__new__(PiSquatPose)
+        pose.direct_view = pose.frontal_profile = pose.browser_counting = True
+        pose.replay_near_edge = pose.live_continuity = pose.phone_partial = True
+        pose.mirror_bounds = None
+        pose.features = features
+        pose.np, pose.image = np, Image
+        pose.mp = SimpleNamespace(Image=lambda **values: values, ImageFormat=SimpleNamespace(SRGB=1))
+
+        def detect(_):
+            if self.frame is None:
+                return SimpleNamespace(pose_landmarks=[], pose_world_landmarks=[])
+            image, world = self.frame
+            points = [SimpleNamespace(x=x, y=y, z=z, visibility=v) for x, y, z, v in image]
+            worlds = [] if world is None else [[SimpleNamespace(x=x, y=y, z=z) for x, y, z in world]]
+            return SimpleNamespace(pose_landmarks=[points], pose_world_landmarks=worlds)
+
+        pose.detector = SimpleNamespace(detect=detect)
+        pose.reset()
+        self.pose = pose
+        self.app = SquatDevelopment(pose, split_voice=True, phone_tracking=True, manual_counting=True,
+                                    continuous_counting=True, clock=lambda: self.now)
+        self.generation = str(uuid4())
+        pixels = np.indices((480, 360)).sum(axis=0) % 2
+        output = BytesIO()
+        Image.fromarray((100 + pixels * 60).astype(np.uint8)).save(output, format="JPEG")
+        self.jpeg = b64encode(output.getvalue()).decode()
+        preview = self.post("preview")
+        self.post("control/begin", revision=preview["workout"]["revision"])
+
+    def post(self, path, **body):
+        return self.app.dispatch("/v1/" + path, {"generation": self.generation, **body})
+
+    def feed(self, view, frames=1, *, no_pose=False, **pose):
+        for _ in range(frames):
+            self.frame = None if no_pose else view(**pose)
+            self.sequence += 1
+            self.now += .1
+            self.result = self.post("frame", sequence=self.sequence, seconds=self.now, jpeg=self.jpeg)
+        return self.result
+
+    def border(self):
+        """camera.js: green needs an active stage, an armed counter and fresh motion readiness."""
+        view = display_state(self.result)
+        return "green" if (view["stage"] == "active" and self.result["count_armed"]
+                           and view["motion_ready"]) else "amber"
+
+    def squat(self, view, **pose):
+        for depth in (.25, .5, .8, 1., 1., 1., .8, .5, .25):
+            self.feed(view, depth=depth, **pose)
+        self.feed(view, 6, **pose)
+
+    @staticmethod
+    def setups():
+        """Name -> (view, pose options, standing frames before the counter should be ready)."""
+        return {
+            "front full view": (front, {"crop": "full"}, 12),
+            "front ankles hidden": (front, {"crop": "ankles"}, 12),
+            # Ankles and world landmarks stay reliable, so the calibrated full
+            # view keeps priority for SETUP_CROP_WAIT before the partial view.
+            "front clipped toe": (front, {"crop": "toe"}, 12 + round(SETUP_CROP_WAIT * 10)),
+            "front missing foot": (front, {"crop": "foot"}, 12),
+            "front toe at the border": (front, {"crop": "edge_toe"}, 12),
+            # Inside the frame but within the body check's border margin,
+            # without world landmarks, so no frontal calibration is possible.
+            "front toe at the border, uncalibrated": (front, {"crop": "edge_toe", "world_landmarks": False}, 12),
+            "side feet cropped": (side, {"crop": "ankles"}, 12),
+            "side clipped toe": (side, {"crop": "toe"}, 12),
+        }
+
+    def test_useful_cropped_view_clears_the_border_and_counts_the_first_rep_once(self):
+        for name, (view, setup, frames) in self.setups().items():
+            with self.subTest(name):
+                self.setUp()
+                self.feed(view, frames, **setup)
+                self.assertEqual(self.border(), "green", "standing in a usable view must arm the counter")
+                self.assertIsNotNone(self.pose.counting_profile)
+                self.squat(view, **setup)
+                self.assertEqual(self.result["current_reps"], 1)
+                self.feed(view, 8, **setup)
+                self.assertEqual(self.result["current_reps"], 1, "standing still adds nothing")
+
+    def test_brief_dropout_or_hidden_knee_after_readiness_recovers(self):
+        for name, (view, setup, frames) in self.setups().items():
+            with self.subTest(name):
+                self.setUp()
+                self.feed(view, frames, **setup)
+                self.assertEqual(self.border(), "green")
+                # A brief dropout in the same view: no fresh setup wait.
+                self.feed(view, no_pose=True)
+                self.assertEqual(self.border(), "amber")
+                self.feed(view, 2, chain_hidden=True, **setup)
+                self.feed(view, 12, **setup)
+                self.assertEqual(self.border(), "green", "1.2 s of recovered standing is enough")
+                self.assertEqual(self.result["current_reps"], 0)
+                self.squat(view, **setup)
+                self.assertEqual(self.result["current_reps"], 1)
+
+    def test_long_loss_or_a_new_camera_repeats_the_setup(self):
+        for long_loss in (True, False):
+            with self.subTest(long_loss=long_loss):
+                self.setUp()
+                self.feed(front, 12 + round(SETUP_CROP_WAIT * 10), crop="toe")
+                self.assertEqual(self.border(), "green")
+                if long_loss:
+                    self.feed(front, 12, no_pose=True)
+                else:
+                    self.generation = str(uuid4())
+                    self.sequence = -1
+                    self.post("preview")
+                self.feed(front, 12, crop="toe")
+                self.assertEqual(self.border(), "amber", "the full view gets priority again")
+                self.feed(front, round(SETUP_CROP_WAIT * 10), crop="toe")
+                self.assertEqual(self.border(), "green")
+                self.squat(front, crop="toe")
+                self.assertEqual(self.result["current_reps"], 1)
+
+    def test_missing_evidence_a_shallow_bow_or_a_knee_raise_never_count(self):
+        for name, (view, setup, frames) in self.setups().items():
+            with self.subTest(name):
+                self.setUp()
+                self.feed(view, frames, **setup)
+                for depth in (.25, .5, .8, 1., 1., 1., .8, .5, .25):
+                    self.feed(view, depth=depth, chain_hidden=True, **setup)
+                self.feed(view, 10, **setup)
+                for motion in ({"bow": .13}, {"knee_raise": .14}):
+                    self.feed(view, 8, **motion, **setup)
+                    self.feed(view, 8, **setup)
+                self.assertEqual(self.result["current_reps"], 0)
+                self.squat(view, **setup)
+                self.assertEqual(self.result["current_reps"], 1)
+
+    def test_transient_toe_crop_keeps_the_calibrated_full_view(self):
+        # The toe is beyond the frame for 1.5 s, then the whole body is in view:
+        # the full view calibrates instead of switching to the partial profile.
+        self.feed(front, 15, crop="toe")
+        self.assertIsNone(self.pose.counting_profile)
+        self.feed(front, 12)
+        self.assertEqual(self.pose.counting_profile, "frontal")
+        self.assertEqual(self.border(), "green")
+        self.squat(front)
+        self.assertEqual(self.result["current_reps"], 1)
+        self.assertEqual(self.pose.counting_profile, "frontal")
+
+    def test_sustained_toe_crop_reaches_counting_within_the_setup_bound(self):
+        # Three frames set the standing reference, the full view keeps
+        # priority for SETUP_CROP_WAIT, and three framed frames make it ready.
+        ready_by = self.now + .3 + SETUP_CROP_WAIT + .3 + 1e-6
+        while self.now + .1 < ready_by - .3:
+            self.feed(front, crop="toe")
+            self.assertEqual(self.border(), "amber", "the full view keeps priority during the bound")
+        while self.now + 1e-6 < ready_by:
+            self.feed(front, crop="toe")
+        self.assertEqual(self.border(), "green")
+        self.assertEqual(self.pose.counting_profile, "partial")
+        self.squat(front, crop="toe")
+        self.assertEqual(self.result["current_reps"], 1)

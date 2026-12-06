@@ -7,7 +7,7 @@ from io import BytesIO
 from pathlib import Path
 
 from .pi_squat_guided import check
-from .pi_squat_session import Observation, UPRIGHT_ANGLE
+from .pi_squat_session import Observation, PHONE_MOTION_GAP, UPRIGHT_ANGLE
 from .direct_view_geometry import DirectViewProfile, PartialSquatProfile, ReplayViewProfile, frontal_evidence, hip_turn
 
 MODEL_SHA = "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1"
@@ -15,6 +15,15 @@ MODEL_NAME = "MediaPipe Pose Landmarker Full Tasks 1.2.3"
 ANGLE_SETUP = "Stand upright and stay in one view while I check the squat angle."
 DIM_LIGHT = "Turn toward more light."
 MAX_SIDE = 640
+# Live setup with a cropped or border-margin foot: while both legs still give
+# reliable ankle and world-landmark evidence, the calibrated full view keeps
+# priority for a short time. In a matched front-view replay a toe crop cleared
+# after about 1.5 seconds and the full view calibrated 4.6 seconds after
+# setup; starting the shoulder-hip-knee profile at once lost reps that the
+# full view counted. A toe crop lasting SETUP_CROP_WAIT seconds, or a view
+# that has not calibrated within SETUP_CALIBRATION_WAIT, starts it instead.
+SETUP_CROP_WAIT = 2.5
+SETUP_CALIBRATION_WAIT = 8.
 REQUIRED = (0, 11, 12, 23, 24, 25, 26, 27, 28, 31, 32)
 PARTS = {
     0: "head", 11: "left shoulder", 12: "right shoulder", 13: "left elbow", 14: "right elbow",
@@ -25,7 +34,9 @@ SHOULDERS = (11, 12)
 HIPS = (23, 24)
 TORSO = SHOULDERS + HIPS
 PHONE_SQUAT_POINTS = (0, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32)
-ALL_COUNT_POINTS = (*REQUIRED, 29, 30)
+HEELS = (29, 30)
+HEEL_NAMES = {29: "left heel", 30: "right heel"}
+ALL_COUNT_POINTS = (*REQUIRED, *HEELS)
 
 
 def pixel_checks(rgb, np):
@@ -55,6 +66,22 @@ def inside_direct_view(point):
     return inside_frame(point) and .03 <= x <= .97 and .025 <= y <= .97
 
 
+def count_point_inside(points, index, *, direct=False):
+    """Whether one counting landmark is in view.
+
+    Facing the camera, each heel is behind its own shoe. In a live session on
+    5 December 2026 heel visibility fell to 0.27-0.59 for many frames while the
+    heel position, ankles and toes were well inside the frame; that alone
+    turned the body check red and discarded squats. A heel therefore needs an
+    in-view position, not a visibility score. Ankles and toes still need both.
+    """
+    point = points[index]
+    if index not in HEELS:
+        return inside_direct_view(point) if direct else inside_frame(point)
+    x, y = point[:2]
+    return (.03 <= x <= .97 and .025 <= y <= .97) if direct else (.01 <= x <= .99 and .01 <= y <= .99)
+
+
 def overlay_landmarks(points):
     """Return display-only coordinates in MediaPipe Pose Landmarker index order."""
     if points is None or len(points) != 33:
@@ -74,7 +101,7 @@ def pose_checks(points, mirror_bounds=None, *, direct_view=False, shoulders_opti
                 "landmarks": check("unknown", "No reliable body landmarks in this frame.")}
 
     def visible(index):
-        return inside_frame(points[index])
+        return count_point_inside(points, index)
 
     required = PHONE_SQUAT_POINTS if direct_view and shoulders_optional else REQUIRED
     if not all(visible(i) for i in required):
@@ -83,7 +110,7 @@ def pose_checks(points, mirror_bounds=None, *, direct_view=False, shoulders_opti
         direct_points = PHONE_SQUAT_POINTS if shoulders_optional else ALL_COUNT_POINTS
         reason = ("Head and both leg chains have in-frame squat landmarks." if shoulders_optional
                   else "Head and both feet have in-frame landmark evidence.")
-        body = (check("green", reason) if all(inside_direct_view(points[i]) for i in direct_points)
+        body = (check("green", reason) if all(count_point_inside(points, i, direct=True) for i in direct_points)
                 else check("red", "Keep your whole body in view, with space above your head and below your shoes."))
     elif mirror_bounds is None:
         body = check("unknown", "Body landmarks are detected. Head and feet inside the mirror are unverified.")
@@ -102,7 +129,7 @@ def pose_checks(points, mirror_bounds=None, *, direct_view=False, shoulders_opti
     else:
         center = check("unknown", "Need visible shoulders and hips to check center.")
     inspected = required if direct_view else PARTS
-    missing = [PARTS[i] for i in inspected if not visible(i)]
+    missing = [PARTS.get(i, HEEL_NAMES.get(i)) for i in inspected if not visible(i)]
     landmarks = (check("red", "Bring these into view: " + ", ".join(missing[:4]) + ".") if missing else
                  check("green", "Shoulder view is partial. Both leg chains are visible for counting."
                        if direct_view and shoulders_optional
@@ -112,13 +139,13 @@ def pose_checks(points, mirror_bounds=None, *, direct_view=False, shoulders_opti
 
 
 def all_count_landmarks_inside(points):
-    return bool(points) and all(inside_frame(points[i]) for i in ALL_COUNT_POINTS)
+    return bool(points) and all(count_point_inside(points, i) for i in ALL_COUNT_POINTS)
 
 
 def replay_subject_checks(rgb, points, quality, np):
     """Judge dim recorded scenes using the visible subject's pixels."""
     if quality["light"]["reason"] != DIM_LIGHT or not points or not all(
-        inside_direct_view(points[i]) for i in ALL_COUNT_POINTS
+        count_point_inside(points, i, direct=True) for i in ALL_COUNT_POINTS
     ):
         return quality
     height, width = rgb.shape[:2]
@@ -203,18 +230,24 @@ class PiSquatPose:
         self.previous_frame_scene = None
         # The live camera keeps a measured bottom through brief tracking loss.
         hold = getattr(self, "live_continuity", False)
-        self.partial_profile = PartialSquatProfile(hold_after_bottom=hold)
+        self.partial_profile = PartialSquatProfile(hold_after_bottom=hold, recover_setup_anchor=hold)
         self.partial_active = False
+        # Frame time of the latest standing measurement from the selected
+        # live partial profile, so a short dropout keeps that framing choice.
+        self.partial_ready_at = None
         self.full_view_depth_observed = False
         self.recent_body = deque(maxlen=6)
         self.live_partial_profile = PartialSquatProfile(require_thigh_return=True, hold_after_bottom=hold)
         self.live_partial_rep = False
+        self.full_view_wait = None
 
     def close(self):
         self.detector.close()
 
     def __call__(self, encoded, *, allow_upper_occlusion=False, include_landmarks=False, diagnostic_sample=False,
-                 coaching_sample=False):
+                 coaching_sample=False, frame_time=None):
+        # Capture time of this frame, used only to bound the live setup wait.
+        self.frame_time = frame_time
         cut = False
         with self.image.open(BytesIO(encoded)) as image:
             width, height = image.size
@@ -257,10 +290,11 @@ class PiSquatPose:
                         if region.size:
                             sample[name] = round(float((region[:, :, 0] * .299 + region[:, :, 1] * .587
                                                         + region[:, :, 2] * .114).mean()), 1)
+            sample["view"] = self.view_diagnostics(points, world)
             observed = replace(observed, diagnostic_sample=sample)
         if self.live_continuity:
-            missing = tuple(PARTS.get(i, f"landmark {i}") for i in ALL_COUNT_POINTS
-                            if points is None or not inside_frame(points[i]))
+            missing = tuple(PARTS.get(i, HEEL_NAMES.get(i, f"landmark {i}")) for i in ALL_COUNT_POINTS
+                            if points is None or not count_point_inside(points, i))
             observed = replace(observed, missing_count_landmarks=missing)
         if include_landmarks:
             observed = replace(observed, landmarks=overlay_landmarks(points))
@@ -341,6 +375,11 @@ class PiSquatPose:
                 if getattr(self, "partial_active", False):
                     self.partial_profile.miss()
                 holding = self._holding_bottom()
+            elif self.recent_partial_setup():
+                # A short detector dropout in the same camera view keeps the
+                # partial framing already chosen, so setup is not repeated.
+                # The frame is still unframed and resets unfinished motion.
+                self.partial_profile.miss()
             elif self.replay_near_edge:
                 self.reset()
             elif self.phone_partial:
@@ -357,7 +396,7 @@ class PiSquatPose:
         shoulders_optional = (
             allow_upper_occlusion and self.direct_view and self.angle_profile.mode is not None
             and not all(inside_frame(points[i]) for i in SHOULDERS)
-            and all(inside_direct_view(points[i]) for i in PHONE_SQUAT_POINTS)
+            and all(count_point_inside(points, i, direct=True) for i in PHONE_SQUAT_POINTS)
         )
         if self.direct_view and world:
             self.front_metrics = frontal_evidence(points, world, shoulders_optional=shoulders_optional)
@@ -373,6 +412,8 @@ class PiSquatPose:
         if self.browser_counting:
             partial = self.observe_browser_partial(points, quality, width / height)
             if partial is not None:
+                if partial.framed and partial.angle >= UPRIGHT_ANGLE:
+                    self.partial_ready_at = getattr(self, "frame_time", None)
                 return partial
         elif self.phone_partial:
             if self.partial_profile.anchor is not None or quality["body"]["state"] != "green":
@@ -441,6 +482,26 @@ class PiSquatPose:
     def counting_profile(self):
         return "partial" if self.partial_active else self.angle_profile.mode
 
+    def view_diagnostics(self, points, world):
+        """Measurement state for the Pi journal: no image data, rounded numbers only."""
+        profile = self.angle_profile
+        view = {"mode": profile.mode, "partial": bool(getattr(self, "partial_active", False))}
+        fallback = getattr(self, "live_partial_profile", None)
+        if fallback is not None:
+            view["fallback"] = {"anchored": fallback.anchor is not None,
+                                "rep": bool(getattr(self, "live_partial_rep", False))}
+        evidence = frontal_evidence(points, world) if points and world else None
+        if evidence:
+            view.update(knee=round(sum(evidence["angles"]) / 2, 1), turn=round(evidence["turn"], 2),
+                        agreement=round(evidence["agreement"], 1))
+        if profile.mode == "frontal" and getattr(profile, "anchor", None) is not None:
+            view["anchor"] = round(profile.anchor, 1)
+            standing_span = getattr(profile, "span", None)
+            if points and standing_span:
+                span = (points[27][1] - points[23][1] + points[28][1] - points[24][1]) / 2
+                view["span_ratio"] = round(span / standing_span, 3)
+        return view
+
     def _holding_bottom(self):
         """A live partial reference measured a bottom and awaits the return."""
         primary = getattr(self, "partial_profile", None)
@@ -448,6 +509,13 @@ class PiSquatPose:
         return bool((getattr(self, "partial_active", False) and primary is not None
                      and getattr(primary, "holding_bottom", False))
                     or (fallback is not None and getattr(fallback, "holding_bottom", False)))
+
+    def recent_partial_setup(self):
+        """The selected live partial profile measured standing within the live motion gap."""
+        now = getattr(self, "frame_time", None)
+        ready_at = getattr(self, "partial_ready_at", None)
+        return bool(getattr(self, "live_continuity", False) and getattr(self, "partial_active", False)
+                    and ready_at is not None and now is not None and 0 <= now - ready_at <= PHONE_MOTION_GAP)
 
     def observe_browser_partial(self, points, quality, aspect):
         if self.partial_active:
@@ -459,15 +527,50 @@ class PiSquatPose:
         self.recent_body.append(body_green)
         partial = self.observe_partial_squat(points, quality.copy(), aspect)
         if body_green or not partial.framed or partial.angle < 174:
+            self.full_view_wait = None
             return None
         has_ankle = any(all(inside_direct_view(points[i + side]) for i in (23, 25, 27)) for side in (0, 1))
         inconsistent = self.recent_body.count(True) >= 2 and self.recent_body.count(False) >= 2
         nose_x, nose_y = points[0][:2]
         head_cropped = not (.01 <= nose_x <= .99 and .01 <= nose_y <= .99)
+        # A clipped or near-edge toe, or one missing foot, keeps the full-view
+        # body check red and blocks calibration even when one ankle is
+        # visible. With the head and one shoulder-hip-knee chain clearly in
+        # view, start the partial profile rather than leave a live view with
+        # no counting profile.
+        full_view_blocked = (getattr(self, "live_continuity", False)
+                             and not all(count_point_inside(points, i, direct=True) for i in ALL_COUNT_POINTS)
+                             and inside_direct_view(points[0])
+                             and any(all(inside_direct_view(points[i + side]) for i in (11, 23, 25))
+                                     for side in (0, 1)))
+        setup_fallback = (self.angle_profile.mode is None and has_ankle and not head_cropped and full_view_blocked)
+        if not setup_fallback:
+            self.full_view_wait = None
         if not inconsistent and (self.angle_profile.mode is not None or has_ankle and not head_cropped):
-            return None
+            if not setup_fallback or not self.full_view_wait_over(points):
+                return None
         self.partial_active = True
+        self.full_view_wait = None
         return replace(partial, replay_view_changed=True)
+
+    def full_view_wait_over(self, points):
+        """Whether a live setup blocked by a foot crop or border margin may use the partial profile.
+
+        Without reliable ankle and world-landmark evidence the full view cannot
+        calibrate, so the partial profile starts at once. With that evidence the
+        full view keeps priority until a toe crop has lasted SETUP_CROP_WAIT or
+        the view has waited SETUP_CALIBRATION_WAIT without calibrating.
+        """
+        now = getattr(self, "frame_time", None)
+        if self.front_metrics is None or now is None:
+            self.full_view_wait = None
+            return True
+        cropped = not all(inside_frame(points[i]) for i in REQUIRED)
+        since, crop_since = self.full_view_wait or (now, None)
+        crop_since = (now if crop_since is None else crop_since) if cropped else None
+        self.full_view_wait = since, crop_since
+        return ((crop_since is not None and now - crop_since >= SETUP_CROP_WAIT)
+                or now - since >= SETUP_CALIBRATION_WAIT)
 
     def observe_partial_squat(self, points, quality, aspect, *, profile=None):
         if profile is None:
@@ -502,7 +605,7 @@ class PiSquatPose:
                     profile.side, profile.anchor = peer.side, peer.anchor
                     profile.upright_frames, profile.missing = peer.upright_frames, peer.missing
                     profile.bottom_seen = profile.bottom_seen or peer.bottom_seen
-                    profile.standing = []
+                    profile.standing, profile.setup_adjustments = [], []
                     profile.parallel_peer = PartialSquatProfile(require_thigh_return=profile.require_thigh_return,
                                                                 hold_after_bottom=profile.hold_after_bottom)
                     profile.parallel_agreement = 0

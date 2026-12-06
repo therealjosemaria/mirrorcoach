@@ -103,6 +103,62 @@ class PhonePartialSquatTest(TestCase):
         self.feed(8)
         self.assertEqual(self.pose.counting_profile, "partial")
 
+    def live_setup(self):
+        """Start live counting with exactly three standing frames: a tentative reference."""
+        self.pose.browser_counting = self.pose.replay_near_edge = self.pose.live_continuity = True
+        self.pose.features = features
+        self.pose.reset()
+        self.session.begin(0, require_ready=False)
+        observed = self.feed(3)
+        self.assertEqual(self.pose.counting_profile, "partial")
+        self.assertEqual(observed.angle, 174.)
+        self.assertFalse(self.session.armed)
+
+    def full_squat(self, **position):
+        for phase in (.25, .5, .8, 1., 1., 1., .8, .5, .25):
+            self.feed(descent=phase, **position)
+        self.feed(6, **position)
+
+    def test_live_setup_reference_follows_a_steady_shifted_standing_view(self):
+        # 6 December live session: a valid cropped view stood still for about
+        # 18 s with the border amber, never armed, and the first squat stayed
+        # at 0. A tentative reference taken before the person settled
+        # reproduces it with no delivery gaps.
+        for pan in (0., .08):
+            with self.subTest(pan=pan):
+                self.setUp()
+                self.live_setup()
+                for _ in range(200):
+                    observed = self.feed(pan=pan)
+                    self.assertTrue(observed.framed)
+                self.assertTrue(self.session.ready(self.now))
+                self.assertTrue(self.session.armed, "a steady standing view must reach counting")
+                self.assertTrue(self.session.status(self.now)["count_armed"])
+                self.full_squat(pan=pan)
+                self.assertEqual(self.session.current, 1)
+
+    def test_live_setup_does_not_take_a_held_half_squat_or_a_bottom_as_standing(self):
+        standing_hip = self.points()[23][1]
+        for hold in (.5, 1.):
+            with self.subTest(hold=hold):
+                self.setUp()
+                self.live_setup()
+                self.feed(200, descent=hold)
+                self.assertAlmostEqual(self.pose.partial_profile.anchor[1][1], standing_hip, places=3)
+                self.assertFalse(self.session.armed)
+                self.feed(6)
+                self.assertTrue(self.session.armed)
+                self.assertEqual(self.session.current, 0, "no rep was armed before the hold")
+                self.full_squat()
+                self.assertEqual(self.session.current, 1)
+
+    def test_live_confirmed_reference_is_not_moved_by_a_shifted_standing_view(self):
+        self.live()
+        anchor = self.pose.partial_profile.anchor
+        self.feed(200, pan=.08)
+        self.assertEqual(self.pose.partial_profile.anchor, anchor)
+        self.assertEqual(self.session.current, 0)
+
     def test_live_forward_lean_squat_counts_while_the_torso_looks_short(self):
         self.live()
         bottom = self.points(descent=1, lean=.1)
@@ -152,6 +208,35 @@ class PhonePartialSquatTest(TestCase):
         self.assertEqual(self.session.current, 0, "a 2.5 s hold exceeds the 1.75 s limit")
         self.squat()
         self.assertEqual(self.session.current, 1)
+
+    def test_live_return_counts_after_the_phone_image_shifts_during_the_rep(self):
+        # 6 December live session: the phone tilted during a squat, so after
+        # the return every landmark sat lower on screen than the standing
+        # reference and the rep never finished.
+        self.live()
+        for phase in (.25, .5, .8, 1., 1., 1., .8, .5, .25):
+            self.feed(descent=phase)
+        self.feed(3, pan=.06)
+        self.assertEqual(self.session.current, 1)
+        # The next squat in the shifted image needs its own measured bottom
+        # and return.
+        self.feed(6, pan=.06)
+        self.assertEqual(self.session.current, 1)
+        for phase in (.25, .5, .8, 1., 1., 1., .8, .5, .25):
+            self.feed(descent=phase, pan=.06)
+        self.feed(3, pan=.06)
+        self.assertEqual(self.session.current, 2)
+
+    def test_live_shifted_standing_before_a_measured_bottom_is_not_standing(self):
+        # Body shape alone finishes only a measured squat. Before a bottom
+        # the absolute standing reference decides, so a stale reference that
+        # the image has moved away from cannot pass for standing.
+        self.live()
+        observed = self.feed(4, pan=.06)
+        self.assertLess(observed.angle, 175)
+        self.feed(8, pan=.13)
+        self.feed(8)
+        self.assertEqual(self.session.current, 0)
 
     def test_manual_start_keeps_fresh_standing_reference_when_user_descends_immediately(self):
         self.feed(6)
@@ -227,6 +312,10 @@ class PhonePartialSquatTest(TestCase):
         self.assertTrue(all(item["sample"]["head_luma"] is not None for item in diagnostics))
         self.assertTrue(all(item["sample"]["body_luma"] is not None for item in diagnostics))
         self.assertTrue(all("jpeg" not in item and "landmarks" not in item for item in diagnostics))
+        views = [item["sample"]["view"] for item in diagnostics]
+        self.assertTrue(all(view["mode"] == "oblique" and view["fallback"]["anchored"] for view in views))
+        self.assertTrue(all(set(view) <= {"mode", "partial", "fallback", "knee", "turn", "agreement",
+                                          "anchor", "span_ratio"} for view in views))
         # Hip height alone can look upright while the visible thigh is
         # still forward. Keep the rep open until that thigh has returned.
         feed((0.,) * 3, occluded, knee_forward=.075)

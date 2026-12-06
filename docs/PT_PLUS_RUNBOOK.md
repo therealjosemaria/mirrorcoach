@@ -154,6 +154,33 @@ After an upright full-body setup, the public live counter can keep using
 the same visible shoulder, hip, and knee when other landmarks disappear.
 It needs a measured lowering and return. Losing that usable track or
 changing the lens invalidates unfinished motion and keeps completed reps.
+Facing the camera, each heel is hidden behind its own shoe, so the framing
+check and the counter need an in-frame heel position, not a heel visibility
+score; ankles and toes still need both. After a measured bottom on that
+shoulder, hip and knee, the return to standing also counts by body shape: the
+thigh back under the hip near its standing length and the torso at 0.75 or
+more of its standing length. That holds when a tilted phone or a step
+closer moves every landmark on screen. Before a measured bottom only the
+standing reference positions count as standing.
+The camera border turns green only when the counter is armed by a measured
+standing position and frames are fresh; a usable view that never measures
+standing stays amber ("Stand upright to start counting."). Until a partial-view
+reference has measured standing once, a steady standing posture elsewhere in
+the image (the person stepped back, or the phone shifted, after its first
+frames) replaces it when the thigh-to-torso length ratio stays within 10% and
+both segment tilts within 8 degrees for three frames. A held half squat or a
+measured bottom never becomes the reference, and a reference that has
+measured standing does not move.
+A live setup with a clipped or border-margin toe, or one missing foot, starts
+the shoulder-hip-knee profile when the head and one shoulder-hip-knee chain
+are clearly in view. If both legs still give reliable ankle and world-landmark
+evidence, the calibrated full view keeps priority first: a toe crop lasting
+2.5 seconds, or 8 seconds without calibration, starts the partial profile.
+A crop that clears sooner keeps the full view. Without that evidence the
+partial profile starts at once. After the partial profile has measured
+standing, a frame without a detected pose within the 0.9-second live gap keeps
+that choice for the same camera view (the frame still resets unfinished
+motion); a longer loss, a scene cut or a new camera repeats the setup.
 A rep with poor form still counts when the measured lowering and return
 happen. Leaning the torso toward the camera makes it look shorter; the
 shoulder-hip segment may shrink to 0.30 of its standing length. After a
@@ -169,7 +196,8 @@ That side-view comparison is the supported torso check; trainers assess
 excessive forward lean from the side. Facing the camera, an experimental
 check compares the torso's on-screen height at squat depth with the same
 person's standing height. It gives the chest-lift cue only when that height
-stays below 0.45 of standing for two frames; see `docs/COACHING_LANGUAGE.md`.
+stays below 0.45 of standing for two frames while the shoulders still face the
+camera; see `docs/COACHING_LANGUAGE.md`.
 Corrections use the phone's available English system voice and give counting
 priority. Stance uses one selected demonstration reference and hip corrective
 precision is unverified on real trainees. The torso check has a real
@@ -183,7 +211,13 @@ count in the Pi service journal. Samples are taken approximately every
 starts. Each sample also lists the capture and arrival gaps before that frame,
 plus the counter's state changes and resets since the previous sample, each
 reset with its reason (for example `frame_gap`, `not_framed` or
-`view_changed`). They contain no images,
+`view_changed`). The sample's `view` field records the counting view
+(`mode`), whether the partial-view profile is active and whether the
+shoulder-hip-knee fallback has a standing reference or an open rep. When the
+frontal world landmarks are reliable it adds their mean knee angle, hip turn
+and left-right agreement; a calibrated frontal view also gives its standing
+knee angle (`anchor`) and the hip-to-ankle height as a fraction of standing
+(`span_ratio`). They contain no images,
 audio, names, or session credentials. Each
 workout has a randomly generated diagnostic ID. Head and torso brightness
 are estimates around detected landmarks, including nearby background. An

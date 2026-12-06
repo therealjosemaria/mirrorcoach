@@ -225,6 +225,8 @@ class SquatDevelopment:
                     if ((self.phone_tracking or browser_counting) and self.guided.stage in {"active", "rest"}
                             and not self.session.camera_reacquiring):
                         options["allow_upper_occlusion"] = True
+                    if browser_counting:
+                        options["frame_time"] = seconds
                     observed = self.pose(image, **options)
                 if self.guided.enabled:
                     self.guided.checks.update_frame(observed.quality or {}, confirmed_crop=observed.confirmed_crop)

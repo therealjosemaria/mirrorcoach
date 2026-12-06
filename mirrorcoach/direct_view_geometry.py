@@ -13,6 +13,16 @@ MAX_TORSO_RATIO = 1.45
 # loss, such as a knee hidden behind the torso or a frame without a pose. The
 # session's time limit decides whether the unfinished rep survives the gap.
 BOTTOM_HOLD_MISSES = 24
+# Finishing a measured squat by body shape rather than image position. In a
+# 6 December 2026 live session, after one squat every landmark, including the
+# planted ankles, sat about 5% of the image height lower than before it. Back
+# at standing, the tracked hip and shoulder stayed 0.11-0.26 of the
+# shoulder-to-knee span below the standing reference, so the rep never
+# finished. The thigh vector was 0.07-0.09 of the span from its standing
+# vector and the torso 0.76-0.81 of its standing length; in the squat's two
+# deepest logged frames they were 0.21-0.24 and 0.47-0.49.
+STANDING_THIGH_CHANGE = .10
+STANDING_TORSO_RATIO = .75
 
 
 def hip_turn(world):
@@ -90,24 +100,68 @@ class DirectViewProfile:
 class PartialSquatProfile:
     """Track a visible shoulder, hip and knee from a short standing reference."""
 
-    def __init__(self, *, require_thigh_return=False, hold_after_bottom=False):
+    def __init__(self, *, require_thigh_return=False, hold_after_bottom=False, recover_setup_anchor=False):
         self.require_thigh_return = require_thigh_return
         self.hold_after_bottom = hold_after_bottom
+        self.recover_setup_anchor = recover_setup_anchor
         self.side = None
         self.standing = []
         self.anchor = None
+        # A reference is confirmed once it measures standing (returns 180).
+        self.anchor_confirmed = False
+        self.setup_adjustments = []
         self.upright_frames = 0
         self.missing = 0
         self.bottom_seen = False
 
     def miss(self):
         self.standing.clear()
+        self.setup_adjustments.clear()
         self.upright_frames = 0
         self.missing += 1
         if self.missing >= (BOTTOM_HOLD_MISSES if self.hold_after_bottom and self.bottom_seen else 3):
             self.side = self.anchor = None
             self.missing = 0
             self.bottom_seen = False
+            self.anchor_confirmed = False
+
+    def adjust_unconfirmed_anchor(self, points, span):
+        """Move a tentative reference to a steady standing posture during setup.
+
+        Before a reference has ever measured standing, the person may step
+        back or the phone may shift after its first three frames. Such a
+        stale reference matches a 6 December 2026 live session in which a
+        valid cropped view stayed unarmed for about 18 seconds. Only the same
+        standing shape is accepted: the thigh-to-torso length ratio within 10%
+        and both segment tilts within 8 degrees of the tentative reference,
+        steady for three frames. A held half squat changes that shape, and a
+        measured bottom never moves the reference.
+        """
+        shoulder, hip, knee = points
+        upper, pelvis, lower = self.anchor
+
+        def tilt(a, b):
+            return degrees(atan2(b[0] - a[0], b[1] - a[1]))
+
+        torso, thigh = dist(shoulder, hip), dist(hip, knee)
+        standing_ratio = dist(pelvis, lower) / dist(upper, pelvis)
+        if (hip[1] <= shoulder[1] or knee[1] <= hip[1] or torso <= 0
+                or not .90 <= (thigh / torso) / standing_ratio <= 1.10
+                or abs(tilt(shoulder, hip) - tilt(upper, pelvis)) > 8
+                or abs(tilt(hip, knee) - tilt(pelvis, lower)) > 8):
+            self.setup_adjustments.clear()
+            return False
+        self.setup_adjustments = (self.setup_adjustments + [points])[-3:]
+        if len(self.setup_adjustments) < 3:
+            return False
+        adjusted = tuple(tuple(map(median, zip(*part))) for part in zip(*self.setup_adjustments))
+        if any(max(dist(p, reference) for p in group) > .07 * span
+               for group, reference in zip(zip(*self.setup_adjustments), adjusted)):
+            return False
+        self.anchor = adjusted
+        self.setup_adjustments.clear()
+        self.upright_frames = 1
+        return True
 
     @property
     def holding_bottom(self):
@@ -137,7 +191,9 @@ class PartialSquatProfile:
                    for part, reference in zip(zip(*self.standing), candidate)):
                 return None
             self.anchor = candidate
+            self.anchor_confirmed = False
             self.standing.clear()
+            self.setup_adjustments.clear()
             self.upright_frames = 1
             self.missing = 0
             return 174.
@@ -153,15 +209,32 @@ class PartialSquatProfile:
         hip_drop = (hip[1] - pelvis[1]) / span
         shoulder_drop = (shoulder[1] - upper[1]) / span
         thigh_compression = ((lower[1] - pelvis[1]) - (knee[1] - hip[1])) / span
+        current_thigh = (knee[0] - hip[0], knee[1] - hip[1])
+        standing_thigh = (lower[0] - pelvis[0], lower[1] - pelvis[1])
+        thigh_change = dist(current_thigh, standing_thigh) / span
         upright = abs(hip_drop) <= .09 and abs(shoulder_drop) <= .12 and abs(thigh_compression) <= .09
         if upright and self.require_thigh_return:
             # The hip can return to its starting height before the thigh is
             # back under it. Match the standing thigh's direction as well.
-            current_thigh = (knee[0] - hip[0], knee[1] - hip[1])
-            standing_thigh = (lower[0] - pelvis[0], lower[1] - pelvis[1])
-            upright = dist(current_thigh, standing_thigh) <= .07 * span
+            upright = thigh_change <= .07
+        if not upright and self.bottom_seen:
+            # Finishing a measured squat: the thigh is back under the hip near
+            # its standing length and the torso near its standing length.
+            # These hold when a tilting phone, or a person settling closer,
+            # moves every landmark together. Before a measured bottom the
+            # absolute reference still decides, so a stale reference cannot
+            # pass for standing.
+            limit = .07 if self.require_thigh_return else STANDING_THIGH_CHANGE
+            upright = (thigh_change <= limit and abs(thigh_compression) <= .09
+                       and dist(shoulder, hip) >= STANDING_TORSO_RATIO * standing_torso)
+        if upright:
+            self.setup_adjustments.clear()
+        elif (self.recover_setup_anchor and not self.anchor_confirmed and not self.bottom_seen
+              and self.adjust_unconfirmed_anchor(points, span)):
+            return 174.
         self.upright_frames = min(2, self.upright_frames + 1) if upright else 0
         if self.upright_frames == 2:
+            self.anchor_confirmed = True
             self.bottom_seen = False
             return 180.
         # Both the torso lowering and the hip–knee separation corroborate a

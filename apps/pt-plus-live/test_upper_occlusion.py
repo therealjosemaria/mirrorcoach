@@ -108,6 +108,9 @@ class UpperOcclusionTest(TestCase):
         for bad in (25, 27, 29, 31):
             points, world = landmarks()
             hide(points, 11, bad)
+            if bad == 29:
+                # A heel behind its shoe is not missing; a heel out of frame is.
+                points[29] = points[29][0], 1.02, 0., .2
             model, jpeg = self.adapter(points, world)
             measured = model(jpeg, allow_upper_occlusion=True)
             self.assertFalse(measured.upper_body_occluded)
@@ -116,6 +119,14 @@ class UpperOcclusionTest(TestCase):
         hide(points, 11)
         model, jpeg = self.adapter(points, world, mode=None)
         self.assertFalse(model(jpeg, allow_upper_occlusion=True).upper_body_occluded)
+
+    def test_heel_hidden_behind_its_shoe_keeps_shoulder_occlusion_tolerance(self):
+        points, world = landmarks()
+        hide(points, 11, 29, 30)
+        model, jpeg = self.adapter(points, world)
+        measured = model(jpeg, allow_upper_occlusion=True)
+        self.assertTrue(measured.framed and measured.upper_body_occluded)
+        self.assertEqual(measured.quality["body"]["state"], "green")
 
     def test_hips_still_have_to_support_a_frontal_angle(self):
         points, world = landmarks()
