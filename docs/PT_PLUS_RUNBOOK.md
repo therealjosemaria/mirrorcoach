@@ -159,6 +159,18 @@ setup, it keeps measuring against its own standing reference, including
 after a turn to the side mid-set. The full-body reference then covers only
 frames in which that profile has no measurement. Its return check also
 compares the thigh's on-screen direction, which a turn changes.
+A turn also moves a standing person's tracked landmarks against a reference
+set in the other view. In recorded turns replayed on the Pi, side-view
+standing placed the shoulder up to 0.17 and the hip up to 0.14 of the
+shoulder-to-knee height above a front-view reference, so the first side-view
+squat after a turn could go uncounted. Each shoulder-hip-knee reference
+records whether the person faced the camera (projected shoulder width at
+least 0.25 of that height) or stood side-on (at most 0.18). After a turn
+between those views, a reference that is counting and has measured standing
+accepts a hip or shoulder up to 0.25 of that height above it as standing, and
+the full-body reference no longer compares the thigh's direction. A lowered
+hip or shoulder, the same view, or a reference that is only being prepared
+during setup keeps the original limits.
 Facing the camera, each heel is hidden behind its own shoe, so the framing
 check and the counter need an in-frame heel position, not a heel visibility
 score; ankles and toes still need both. After a measured bottom on that

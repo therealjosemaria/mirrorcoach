@@ -23,6 +23,30 @@ BOTTOM_HOLD_MISSES = 24
 # deepest logged frames they were 0.21-0.24 and 0.47-0.49.
 STANDING_THIGH_CHANGE = .10
 STANDING_TORSO_RATIO = .75
+# Whether a shoulder-hip-knee reference and the current frame face the camera
+# or show a side view: the projected shoulder width as a fraction of the
+# reference's shoulder-to-knee height. In recorded squat videos replayed on
+# the Pi in December 2026 it was 0.35-0.39 facing the camera and at most 0.15
+# for 90% of side-view frames.
+FRONT_FACING = .25
+SIDE_FACING = .18
+# After a turn between those views, the 2D landmarks of a standing person
+# shift against the earlier reference. In the same replays, side-view standing
+# placed the tracked shoulder 0.12-0.17 and the hip up to 0.14 of the
+# shoulder-to-knee height above a front-view reference while frame review
+# showed the person standing, and the session could not arm for the first
+# side-view squat. After such a turn a reference that is counting and has
+# measured standing accepts a hip or shoulder raised by up to
+# TURNED_STANDING_RAISE as standing. A lowered hip or shoulder keeps the
+# original limits, and without a turn both directions keep them.
+TURNED_STANDING_RAISE = .25
+
+
+def facing_view(width):
+    """'front', 'side' or None (in between, or unmeasured) for a relative shoulder width."""
+    if width is None:
+        return None
+    return "front" if width >= FRONT_FACING else "side" if width <= SIDE_FACING else None
 
 
 def hip_turn(world):
@@ -106,7 +130,10 @@ class PartialSquatProfile:
         self.recover_setup_anchor = recover_setup_anchor
         self.side = None
         self.standing = []
+        self.standing_widths = []
         self.anchor = None
+        # 'front' or 'side' when the reference was set, or None if unknown.
+        self.facing = None
         # A reference is confirmed once it measures standing (returns 180).
         self.anchor_confirmed = False
         self.setup_adjustments = []
@@ -116,6 +143,7 @@ class PartialSquatProfile:
 
     def miss(self):
         self.standing.clear()
+        self.standing_widths.clear()
         self.setup_adjustments.clear()
         self.upright_frames = 0
         self.missing += 1
@@ -168,21 +196,33 @@ class PartialSquatProfile:
         """A measured bottom is waiting for its return on the same reference."""
         return self.hold_after_bottom and self.bottom_seen and self.anchor is not None
 
-    def observe(self, side, points):
+    def observe(self, side, points, shoulder_width=None, follow_turns=False):
+        """Count signal for one shoulder-hip-knee chain.
+
+        shoulder_width is the projected distance between both shoulders in
+        the chain's units, when both are in the image; it shows whether the
+        person faces the camera or stands side-on. follow_turns applies the
+        turned-view standing limits; callers set it only for a reference that
+        is counting, so setup observations keep the original limits.
+        """
         shoulder, hip, knee = points
         if self.anchor is None:
             if self.side != side:
                 self.standing.clear()
+                self.standing_widths.clear()
                 self.side = side
             thigh = knee[1] - hip[1]
             torso = hip[1] - shoulder[1]
             if (torso < .06 or not max(.055, .45 * torso) <= thigh <= 1.8 * torso
                     or abs(knee[0] - hip[0]) > .60 * thigh):
                 self.standing.clear()
+                self.standing_widths.clear()
                 return None
             self.standing.append(points)
+            self.standing_widths.append(shoulder_width)
             if len(self.standing) > 3:
                 self.standing.pop(0)
+                self.standing_widths.pop(0)
             if len(self.standing) < 3:
                 return None
             candidate = tuple(tuple(map(median, zip(*part))) for part in zip(*self.standing))
@@ -192,7 +232,10 @@ class PartialSquatProfile:
                 return None
             self.anchor = candidate
             self.anchor_confirmed = False
+            widths = [width for width in self.standing_widths if width is not None]
+            self.facing = facing_view(median(widths) / span) if len(widths) == 3 else None
             self.standing.clear()
+            self.standing_widths.clear()
             self.setup_adjustments.clear()
             self.upright_frames = 1
             self.missing = 0
@@ -212,10 +255,17 @@ class PartialSquatProfile:
         current_thigh = (knee[0] - hip[0], knee[1] - hip[1])
         standing_thigh = (lower[0] - pelvis[0], lower[1] - pelvis[1])
         thigh_change = dist(current_thigh, standing_thigh) / span
-        upright = abs(hip_drop) <= .09 and abs(shoulder_drop) <= .12 and abs(thigh_compression) <= .09
-        if upright and self.require_thigh_return:
+        view = facing_view(None if shoulder_width is None else shoulder_width / span)
+        turned = (follow_turns and self.anchor_confirmed and None not in (self.facing, view)
+                  and view != self.facing)
+        hip_raise, shoulder_raise = (TURNED_STANDING_RAISE,) * 2 if turned else (.09, .12)
+        upright = (-hip_raise <= hip_drop <= .09 and -shoulder_raise <= shoulder_drop <= .12
+                   and abs(thigh_compression) <= .09)
+        if upright and self.require_thigh_return and not turned:
             # The hip can return to its starting height before the thigh is
             # back under it. Match the standing thigh's direction as well.
+            # After a turn the thigh direction measured in the other view no
+            # longer applies; the hip, shoulder and thigh-length limits do.
             upright = thigh_change <= .07
         if not upright and self.bottom_seen:
             # Finishing a measured squat: the thigh is back under the hip near
@@ -231,6 +281,7 @@ class PartialSquatProfile:
             self.setup_adjustments.clear()
         elif (self.recover_setup_anchor and not self.anchor_confirmed and not self.bottom_seen
               and self.adjust_unconfirmed_anchor(points, span)):
+            self.facing = view
             return 174.
         self.upright_frames = min(2, self.upright_frames + 1) if upright else 0
         if self.upright_frames == 2:

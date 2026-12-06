@@ -138,6 +138,14 @@ def pose_checks(points, mirror_bounds=None, *, direct_view=False, shoulders_opti
     return {"body": body, "center": center, "landmarks": landmarks}
 
 
+def shoulder_width(points, aspect):
+    """Projected distance between both shoulders in image-height units, if both are in the image."""
+    left, right = points[11], points[12]
+    if not all(0 <= value <= 1 for value in (*left[:2], *right[:2])):
+        return None
+    return abs(left[0] - right[0]) * aspect
+
+
 def all_count_landmarks_inside(points):
     return bool(points) and all(count_point_inside(points, i) for i in ALL_COUNT_POINTS)
 
@@ -603,17 +611,21 @@ class PiSquatPose:
                 profile.parallel_agreement = 0
             return Observation(None, False, quality=quality, confirm_upright=True,
                                replay_pose_continuity=profile.holding_bottom)
+        width = shoulder_width(points, aspect)
+        # Only a reference that is counting follows a turn; the setup
+        # observation of the inactive partial profile keeps its original limits.
+        follow = profile is getattr(self, "live_partial_profile", None) or bool(getattr(self, "partial_active", False))
         if (peers_enabled and profile.anchor is not None and profile.side not in candidates
                 and profile.parallel_agreement >= 2):
             peer = profile.parallel_peer
             if peer.anchor is not None and peer.side in candidates:
                 chain = tuple((x * aspect, y) for x, y, _, _ in candidates[peer.side])
-                angle = peer.observe(peer.side, chain)
+                angle = peer.observe(peer.side, chain, width, follow)
                 if angle is not None and peer.anchor is not None:
-                    profile.side, profile.anchor = peer.side, peer.anchor
+                    profile.side, profile.anchor, profile.facing = peer.side, peer.anchor, peer.facing
                     profile.upright_frames, profile.missing = peer.upright_frames, peer.missing
                     profile.bottom_seen = profile.bottom_seen or peer.bottom_seen
-                    profile.standing, profile.setup_adjustments = [], []
+                    profile.standing, profile.standing_widths, profile.setup_adjustments = [], [], []
                     profile.parallel_peer = PartialSquatProfile(require_thigh_return=profile.require_thigh_return,
                                                                 hold_after_bottom=profile.hold_after_bottom)
                     profile.parallel_agreement = 0
@@ -643,12 +655,13 @@ class PiSquatPose:
         side = profile.side if profile.side in selected_candidates else max(
             selected_candidates, key=lambda candidate: min(point[3] for point in selected_candidates[candidate]),
         )
-        angle = profile.observe(side, tuple((x * aspect, y) for x, y, _, _ in candidates[side]))
+        angle = profile.observe(side, tuple((x * aspect, y) for x, y, _, _ in candidates[side]), width, follow)
         if peers_enabled:
             peer = profile.parallel_peer
             other = 1 - side
             if angle is not None and other in candidates and (peer.anchor is not None or angle >= 174):
-                peer_angle = peer.observe(other, tuple((x * aspect, y) for x, y, _, _ in candidates[other]))
+                peer_angle = peer.observe(other, tuple((x * aspect, y) for x, y, _, _ in candidates[other]), width,
+                                          follow)
                 if peer_angle is not None and peer.anchor is not None:
                     agrees = ((angle >= 174) == (peer_angle >= 174)
                               and (angle <= 90) == (peer_angle <= 90))

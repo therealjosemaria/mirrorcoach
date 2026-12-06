@@ -15,6 +15,7 @@ from uuid import uuid4
 import numpy as np
 from PIL import Image
 
+from mirrorcoach.direct_view_geometry import PartialSquatProfile
 from mirrorcoach.pi_squat_browser import display_state
 from mirrorcoach.pi_squat_pose import SETUP_CROP_WAIT, PiSquatPose
 from mirrorcoach.pi_squat_service import SquatDevelopment
@@ -73,7 +74,8 @@ def side(depth=0., *, crop="ankles", bow=0., knee_raise=0., chain_hidden=False):
     return image, None
 
 
-def turned(depth=0., *, turn=1., bow=0., knee_raise=0.):
+def turned(depth=0., *, turn=1., bow=0., knee_raise=0., knee_forward=.045, shoulder_raise=0., hip_raise=0.,
+           chain_hidden=False):
     """The front() person turning toward image right; turn 1 is a side view.
 
     In the side view the right knee, ankle and foot are behind the near left
@@ -82,25 +84,37 @@ def turned(depth=0., *, turn=1., bow=0., knee_raise=0.):
     the near thigh points slightly forward of its front-view direction (0.08
     of the standing shoulder-to-knee height): within the partial profile's
     standing tolerance, beyond the 0.07 thigh-direction limit of the fallback
-    reference. Depth applies the side() squat motion to the side view.
+    reference. knee_forward sets that offset in image widths. shoulder_raise
+    lifts the shoulders and hip_raise the hips and knees by a fraction of the
+    image height at any turn, as hands on the hips and a side view did in
+    replays of recorded turns. chain_hidden drops the shoulder, hip and knee
+    visibility, as in a blurred frame. At depth 1 the side-view hip
+    and shoulder are about 0.37 of the span lower than standing, as in the
+    recorded side-view squats.
     """
     image, world = front()
     angle = radians(90 * turn)
     for index, point in enumerate(world):
         x, y, z = point
         world[index] = [x * cos(angle) + z * sin(angle), y, z * cos(angle) - x * sin(angle)]
-    profile = {0: (.55 + .06 * depth, .12 + .10 * depth, .95)}
+    profile = {0: (.55 + .06 * depth, .12 + .14 * depth, .95)}
     for side, offset in enumerate((0., .02)):
         near = side == 0
-        profile[11 + side] = (.47 + offset + .05 * depth, .24 + .10 * depth + bow, .95 if near else .7)
-        profile[23 + side] = (.47 + offset - .08 * depth, .44 + .12 * depth, .95 if near else .7)
-        profile[25 + side] = (.515 + offset + .12 * depth, .66 - (knee_raise if near else 0.), .95 if near else .3)
+        profile[11 + side] = (.47 + offset + .05 * depth, .24 + .15 * depth + bow, .95 if near else .7)
+        profile[23 + side] = (.47 + offset - .08 * depth, .44 + .16 * depth, .95 if near else .7)
+        profile[25 + side] = (.47 + knee_forward + offset + .12 * depth, .66 - (knee_raise if near else 0.),
+                              .95 if near else .3)
         for index, (x, y) in ((27, (.47, .86)), (29, (.45, .88)), (31, (.53, .93))):
             profile[index + side] = (x + offset, y, .95 if near else .3)
     for index, (x, y, visibility) in profile.items():
         start = image[index]
         image[index] = [start[0] + turn * (x - start[0]), start[1] + turn * (y - start[1]), 0.,
                         start[3] + turn * (visibility - start[3])]
+    for index, lift in ((11, shoulder_raise), (12, shoulder_raise), (23, hip_raise), (24, hip_raise),
+                        (25, hip_raise), (26, hip_raise)):
+        image[index][1] -= lift
+        if chain_hidden:
+            image[index][3] = .1
     return image, world
 
 
@@ -266,10 +280,10 @@ class LiveCroppedSetupTest(TestCase):
         self.squat(front, crop="toe")
         self.assertEqual(self.result["current_reps"], 1)
 
-    def turn(self, start, end):
+    def turn(self, start, end, **pose):
         """Turn while standing, over four frames (0.4 seconds)."""
         for step in range(1, 5):
-            self.feed(turned, turn=start + (end - start) * step / 4)
+            self.feed(turned, turn=start + (end - start) * step / 4, **pose)
 
     def cropped_front_setup(self, *, whole_body_seen):
         self.feed(front, 12, crop="foot")
@@ -315,3 +329,104 @@ class LiveCroppedSetupTest(TestCase):
         self.feed(turned, 6)
         self.squat(turned)
         self.assertEqual(self.result["current_reps"], 1)
+
+    def test_side_view_standing_above_the_front_reference_counts(self):
+        # Replayed recorded turns put the tracked shoulder 0.12-0.17 and the
+        # hip up to 0.14 of the shoulder-to-knee span above the front-view
+        # reference while the person stood side-on. After a full-body front
+        # setup the fallback reference measures the side view; after a cropped
+        # setup the partial profile does.
+        raised = {"shoulder": {"shoulder_raise": .06, "knee_forward": .02},
+                  "shoulder and hip": {"shoulder_raise": .05, "hip_raise": .05, "knee_forward": .02}}
+        for setup, crop in (("full view", "full"), ("cropped feet", "foot")):
+            for name, side in raised.items():
+                with self.subTest(setup=setup, raised=name):
+                    self.setUp()
+                    self.feed(front, 12, crop=crop)
+                    self.assertEqual(self.pose.counting_profile, "frontal" if crop == "full" else "partial")
+                    self.squat(front, crop=crop)
+                    self.assertEqual(self.result["current_reps"], 1)
+                    # Hands to the hips, still facing the camera, then the turn
+                    # with one blurred frame in which the tracked joints drop out.
+                    self.feed(turned, 6, turn=0., **side)
+                    self.turn(0., .5, **side)
+                    self.feed(turned, turn=.5, chain_hidden=True, **side)
+                    self.turn(.5, 1., **side)
+                    self.feed(turned, 6, **side)
+                    self.assertEqual(self.result["current_reps"], 1, "turning adds nothing")
+                    self.assertEqual(self.border(), "green", "side-view standing arms the counter")
+                    for reps in (2, 3, 4):
+                        self.squat(turned, **side)
+                        self.assertEqual(self.result["current_reps"], reps, "each side-view squat counts once")
+                    self.turn(1., 0., **side)
+                    self.feed(front, 6, crop=crop)
+                    self.assertEqual(self.result["current_reps"], 4, "turning back adds nothing")
+                    self.squat(front, crop=crop)
+                    self.assertEqual(self.result["current_reps"], 5)
+
+    def test_raised_side_view_shallow_squat_bow_or_knee_raise_never_counts(self):
+        side = {"shoulder_raise": .06, "hip_raise": .03, "knee_forward": .02}
+        for setup, crop in (("full view", "full"), ("cropped feet", "foot")):
+            with self.subTest(setup=setup):
+                self.setUp()
+                self.feed(front, 12, crop=crop)
+                self.turn(0., 1., **side)
+                self.feed(turned, 6, **side)
+                for depth in (.2, .35, .45, .45, .35, .2):
+                    self.feed(turned, depth=depth, **side)
+                self.feed(turned, 8, **side)
+                for motion in ({"bow": .13}, {"knee_raise": .14}):
+                    self.feed(turned, 8, **motion, **side)
+                    self.feed(turned, 8, **side)
+                for _ in range(2):
+                    self.turn(1., 0., **side)
+                    self.feed(front, 6, crop=crop)
+                    self.turn(0., 1., **side)
+                    self.feed(turned, 6, **side)
+                self.assertEqual(self.result["current_reps"], 0)
+                self.squat(turned, **side)
+                self.assertEqual(self.result["current_reps"], 1)
+
+
+class TurnedStandingToleranceTest(TestCase):
+    """The shoulder-hip-knee reference accepts a raised standing posture only after a turn."""
+
+    # Shoulder, hip and knee in image-height units; the span is 0.42.
+    STAND = ((.38, .24), (.38, .44), (.38, .66))
+    FRONT, SIDE = .15, .02  # projected shoulder widths: 0.36 and 0.05 of the span
+
+    def confirmed(self, width=FRONT):
+        profile = PartialSquatProfile()
+        for _ in range(4):
+            profile.observe(0, self.STAND, width, True)
+        self.assertTrue(profile.anchor_confirmed)
+        return profile
+
+    def moved(self, hip=0., shoulder=0.):
+        (sx, sy), (hx, hy), (kx, ky) = self.STAND
+        return (sx, sy - shoulder), (hx, hy - hip), (kx, ky - hip)
+
+    @staticmethod
+    def standing(profile, chain, width, follow_turns=True):
+        return [profile.observe(0, chain, width, follow_turns) for _ in range(2)][-1] == 180.
+
+    def test_a_raise_counts_as_standing_only_after_a_turn(self):
+        raised = self.moved(hip=.05, shoulder=.06)
+        self.assertEqual(self.confirmed().facing, "front")
+        self.assertTrue(self.standing(self.confirmed(), raised, self.SIDE))
+        self.assertFalse(self.standing(self.confirmed(), raised, self.FRONT), "no turn: original limits")
+        self.assertFalse(self.standing(self.confirmed(), raised, None), "unmeasured view: original limits")
+        self.assertFalse(self.standing(self.confirmed(None), raised, self.SIDE), "unknown reference view")
+        self.assertTrue(self.standing(self.confirmed(self.SIDE), raised, self.FRONT), "side to front")
+        self.assertFalse(self.standing(self.confirmed(), raised, self.SIDE, False), "a reference that is not counting")
+        unconfirmed = PartialSquatProfile()
+        for _ in range(3):
+            unconfirmed.observe(0, self.STAND, self.FRONT, True)
+        self.assertFalse(unconfirmed.anchor_confirmed)
+        self.assertFalse(self.standing(unconfirmed, raised, self.SIDE), "a reference that never measured standing")
+
+    def test_a_lowered_or_far_raised_posture_is_not_standing_after_a_turn(self):
+        for name, chain in (("lowered hip", self.moved(hip=-.05)), ("lowered shoulder", self.moved(shoulder=-.06)),
+                            ("raised beyond the limit", self.moved(hip=.12, shoulder=.12))):
+            with self.subTest(name):
+                self.assertFalse(self.standing(self.confirmed(), chain, self.SIDE))
