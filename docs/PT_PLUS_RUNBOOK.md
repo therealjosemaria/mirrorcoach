@@ -154,6 +154,11 @@ After an upright full-body setup, the public live counter can keep using
 the same visible shoulder, hip, and knee when other landmarks disappear.
 It needs a measured lowering and return. Losing that usable track or
 changing the lens invalidates unfinished motion and keeps completed reps.
+When the shoulder-hip-knee profile is already counting, as after a cropped
+setup, it keeps measuring against its own standing reference, including
+after a turn to the side mid-set. The full-body reference then covers only
+frames in which that profile has no measurement. Its return check also
+compares the thigh's on-screen direction, which a turn changes.
 Facing the camera, each heel is hidden behind its own shoe, so the framing
 check and the counter need an in-frame heel position, not a heel visibility
 score; ankles and toes still need both. After a measured bottom on that

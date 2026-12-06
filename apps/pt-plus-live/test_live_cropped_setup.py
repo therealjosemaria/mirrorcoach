@@ -1,4 +1,4 @@
-"""Live cold-start framing: cropped feet in front and side views through the Pi service.
+"""Live framing through the Pi service: cropped feet in front and side views, and a turn to the side mid-set.
 
 Frames pass through the same pose adapter, readiness checks and counter as the
 public live camera. The amber camera border clears only when the service
@@ -71,6 +71,37 @@ def side(depth=0., *, crop="ankles", bow=0., knee_raise=0., chain_hidden=False):
         image[29] = [.47, .88, 0., .95]
         image[31] = [.55, 1.02, 0., .9]
     return image, None
+
+
+def turned(depth=0., *, turn=1., bow=0., knee_raise=0.):
+    """The front() person turning toward image right; turn 1 is a side view.
+
+    In the side view the right knee, ankle and foot are behind the near left
+    leg, so the whole-body landmark check fails, as it did after the person
+    turned sideways in a 7 December 2026 phone workout. Standing in profile,
+    the near thigh points slightly forward of its front-view direction (0.08
+    of the standing shoulder-to-knee height): within the partial profile's
+    standing tolerance, beyond the 0.07 thigh-direction limit of the fallback
+    reference. Depth applies the side() squat motion to the side view.
+    """
+    image, world = front()
+    angle = radians(90 * turn)
+    for index, point in enumerate(world):
+        x, y, z = point
+        world[index] = [x * cos(angle) + z * sin(angle), y, z * cos(angle) - x * sin(angle)]
+    profile = {0: (.55 + .06 * depth, .12 + .10 * depth, .95)}
+    for side, offset in enumerate((0., .02)):
+        near = side == 0
+        profile[11 + side] = (.47 + offset + .05 * depth, .24 + .10 * depth + bow, .95 if near else .7)
+        profile[23 + side] = (.47 + offset - .08 * depth, .44 + .12 * depth, .95 if near else .7)
+        profile[25 + side] = (.515 + offset + .12 * depth, .66 - (knee_raise if near else 0.), .95 if near else .3)
+        for index, (x, y) in ((27, (.47, .86)), (29, (.45, .88)), (31, (.53, .93))):
+            profile[index + side] = (x + offset, y, .95 if near else .3)
+    for index, (x, y, visibility) in profile.items():
+        start = image[index]
+        image[index] = [start[0] + turn * (x - start[0]), start[1] + turn * (y - start[1]), 0.,
+                        start[3] + turn * (visibility - start[3])]
+    return image, world
 
 
 class LiveCroppedSetupTest(TestCase):
@@ -233,4 +264,54 @@ class LiveCroppedSetupTest(TestCase):
         self.assertEqual(self.border(), "green")
         self.assertEqual(self.pose.counting_profile, "partial")
         self.squat(front, crop="toe")
+        self.assertEqual(self.result["current_reps"], 1)
+
+    def turn(self, start, end):
+        """Turn while standing, over four frames (0.4 seconds)."""
+        for step in range(1, 5):
+            self.feed(turned, turn=start + (end - start) * step / 4)
+
+    def cropped_front_setup(self, *, whole_body_seen):
+        self.feed(front, 12, crop="foot")
+        self.assertEqual(self.pose.counting_profile, "partial")
+        if whole_body_seen:
+            # Both feet briefly in view: the fallback reference is set.
+            self.feed(front, 6)
+            self.assertIsNotNone(self.pose.live_partial_profile.anchor)
+        self.assertEqual(self.border(), "green")
+
+    def test_side_view_squats_count_after_turning_from_a_cropped_front_setup(self):
+        for whole_body_seen in (True, False):
+            with self.subTest(whole_body_seen=whole_body_seen):
+                self.setUp()
+                self.cropped_front_setup(whole_body_seen=whole_body_seen)
+                self.squat(front, crop="foot")
+                self.assertEqual(self.result["current_reps"], 1)
+                self.turn(0., 1.)
+                self.feed(turned, 6)
+                self.assertEqual(self.result["current_reps"], 1, "turning adds nothing")
+                self.assertEqual(self.border(), "green")
+                for reps in (2, 3, 4):
+                    self.squat(turned)
+                    self.assertEqual(self.result["current_reps"], reps, "each side-view squat counts once")
+                self.turn(1., 0.)
+                self.feed(front, 6, crop="foot")
+                self.assertEqual(self.result["current_reps"], 4, "turning back adds nothing")
+                self.squat(front, crop="foot")
+                self.assertEqual(self.result["current_reps"], 5)
+
+    def test_turning_bowing_or_raising_a_knee_in_the_side_view_never_counts(self):
+        self.cropped_front_setup(whole_body_seen=True)
+        for _ in range(2):
+            self.turn(0., 1.)
+            self.feed(turned, 6)
+            for motion in ({"bow": .13}, {"knee_raise": .14}):
+                self.feed(turned, 8, **motion)
+                self.feed(turned, 8)
+            self.turn(1., 0.)
+            self.feed(front, 6, crop="foot")
+        self.assertEqual(self.result["current_reps"], 0)
+        self.turn(0., 1.)
+        self.feed(turned, 6)
+        self.squat(turned)
         self.assertEqual(self.result["current_reps"], 1)

@@ -22,12 +22,16 @@ promotes the staged build whose `/preview-config.js` revision matches the Pi
 release and switches the Pi service to that revision at the same time. The Pi service
 (`pt-plus-public.service`) runs an extracted release directory under
 `~/.local/share/pt-plus/public/releases/<sha>`, not a Git checkout; never edit
-it in place. Live from 6 December 17:34: `65773c4` on both Vercel and the Pi
-(forward-lean counting and the experimental front-view lean cue; see
-`docs/COACHING_LANGUAGE.md`). The rollback release directory is `9ce099a`.
-Later `main` commits (cropped-view arming and counting, the oblique-turn lean
-guard) are staged, not live, until released together. Physical iPhone review
-of each change is still required. Check `git log <live>..origin/main` and the
+it in place. Live from 6 December 20:56: `770784b` on both Vercel and the Pi
+(cropped-view arming and counting and the oblique-turn lean guard, on top of
+forward-lean counting and the experimental front-view lean cue; see
+`docs/COACHING_LANGUAGE.md`). Its rollback release is `65773c4`
+(`previous-service.conf` in the release directory). In José's 7 December
+phone workout on `770784b`, stance, the lean cue and counting with the feet
+partly out of view worked; the final three or four squats, after he turned
+sideways, did not count. Later `main` commits (counting through that turn)
+are staged, not live, until released. Physical iPhone review of each change
+is still required. Check `git log <live>..origin/main` and the
 public `/preview-config.js` revision before describing what is live.
 
 Latest local reuse assessment10November2026: read

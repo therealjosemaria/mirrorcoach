@@ -333,13 +333,21 @@ class PiSquatPose:
                 profile.miss()
             if (allow_upper_occlusion and partial is not None and partial.framed
                     and (self.live_partial_rep or not all_count_landmarks_inside(points))):
-                if (not self.live_partial_rep and self.angle_profile.mode == "side"
-                        and all(inside_direct_view(points[i]) for i in (0, *TORSO))):
-                    # A calibrated profile can use one leg even when the
-                    # opposite landmarks are hidden. Prefer that measured angle.
+                # A calibrated side view can use one leg even when the opposite
+                # landmarks are hidden, and an active shoulder-hip-knee profile
+                # measures the same kind of chain against its own standing
+                # reference. Prefer that measured angle. The fallback's return
+                # test also matches the standing thigh direction, which a turn
+                # changes. In a 7 December 2026 phone workout the fallback took
+                # over after a turn to the side and its rep stayed open, so
+                # later squats went uncounted until the person faced the camera.
+                partial_view = getattr(self, "partial_active", False)
+                if partial_view or (not self.live_partial_rep and self.angle_profile.mode == "side"
+                                    and all(inside_direct_view(points[i]) for i in (0, *TORSO))):
                     observed = self._observe_landmarks(points, world, width, height, quality,
                                                        allow_upper_occlusion=allow_upper_occlusion)
                     if observed.framed and observed.angle is not None:
+                        self.live_partial_rep = False
                         return observed
                 # A reappearing shoe doesn't switch the measurement while
                 # the fallback is verifying its own return to standing.
