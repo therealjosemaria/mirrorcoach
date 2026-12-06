@@ -3,6 +3,16 @@ from math import acos, atan2, degrees, dist, hypot, isfinite
 from statistics import median
 
 CHAINS = ((23, 25, 27), (24, 26, 28))
+# Leaning toward a front camera shortens the projected shoulder-hip segment.
+# In the 6 December 2026 live session, forward-lean squats reached 0.32-0.45
+# of the standing length while the hips were 44-54% lowered; the previous 0.55
+# limit discarded those reps. Below 0.30 the segment is treated as unreliable.
+MIN_TORSO_RATIO = .30
+MAX_TORSO_RATIO = 1.45
+# After a measured bottom, keep the standing reference through brief tracking
+# loss, such as a knee hidden behind the torso or a frame without a pose. The
+# session's time limit decides whether the unfinished rep survives the gap.
+BOTTOM_HOLD_MISSES = 24
 
 
 def hip_turn(world):
@@ -80,21 +90,29 @@ class DirectViewProfile:
 class PartialSquatProfile:
     """Track a visible shoulder, hip and knee from a short standing reference."""
 
-    def __init__(self, *, require_thigh_return=False):
+    def __init__(self, *, require_thigh_return=False, hold_after_bottom=False):
         self.require_thigh_return = require_thigh_return
+        self.hold_after_bottom = hold_after_bottom
         self.side = None
         self.standing = []
         self.anchor = None
         self.upright_frames = 0
         self.missing = 0
+        self.bottom_seen = False
 
     def miss(self):
         self.standing.clear()
         self.upright_frames = 0
         self.missing += 1
-        if self.missing >= 3:
+        if self.missing >= (BOTTOM_HOLD_MISSES if self.hold_after_bottom and self.bottom_seen else 3):
             self.side = self.anchor = None
             self.missing = 0
+            self.bottom_seen = False
+
+    @property
+    def holding_bottom(self):
+        """A measured bottom is waiting for its return on the same reference."""
+        return self.hold_after_bottom and self.bottom_seen and self.anchor is not None
 
     def observe(self, side, points):
         shoulder, hip, knee = points
@@ -128,7 +146,7 @@ class PartialSquatProfile:
         span = lower[1] - upper[1]
         standing_torso = dist(upper, pelvis)
         if (abs(hip[0] - pelvis[0]) > .70 * span
-                or not .55 * standing_torso <= dist(shoulder, hip) <= 1.45 * standing_torso):
+                or not MIN_TORSO_RATIO * standing_torso <= dist(shoulder, hip) <= MAX_TORSO_RATIO * standing_torso):
             self.miss()
             return None
         self.missing = 0
@@ -144,10 +162,12 @@ class PartialSquatProfile:
             upright = dist(current_thigh, standing_thigh) <= .07 * span
         self.upright_frames = min(2, self.upright_frames + 1) if upright else 0
         if self.upright_frames == 2:
+            self.bottom_seen = False
             return 180.
         # Both the torso lowering and the hip–knee separation corroborate a
         # 20% hip drop. A pure camera pan or a head bob cannot supply depth.
         if hip_drop >= .20 and shoulder_drop >= .10 and thigh_compression >= .08:
+            self.bottom_seen = True
             return 75.
         return 174. if upright else 145.
 

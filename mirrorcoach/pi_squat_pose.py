@@ -201,11 +201,13 @@ class PiSquatPose:
         self.replay_ankle_view = False
         self.replay_upper_loss = 0
         self.previous_frame_scene = None
-        self.partial_profile = PartialSquatProfile()
+        # The live camera keeps a measured bottom through brief tracking loss.
+        hold = getattr(self, "live_continuity", False)
+        self.partial_profile = PartialSquatProfile(hold_after_bottom=hold)
         self.partial_active = False
         self.full_view_depth_observed = False
         self.recent_body = deque(maxlen=6)
-        self.live_partial_profile = PartialSquatProfile(require_thigh_return=True)
+        self.live_partial_profile = PartialSquatProfile(require_thigh_return=True, hold_after_bottom=hold)
         self.live_partial_rep = False
 
     def close(self):
@@ -315,6 +317,11 @@ class PiSquatPose:
         if observed is None:
             observed = self._observe_landmarks(points, world, width, height, quality,
                                                allow_upper_occlusion=allow_upper_occlusion)
+        if (partial is not None and partial.replay_pose_continuity and not partial.framed
+                and not (observed.framed and observed.angle is not None)):
+            # The fallback reference measured this bottom and is waiting for
+            # the return while the knee is hidden.
+            return partial
         if self.live_partial_profile.anchor is None:
             if (observed.framed and observed.angle is not None and observed.angle >= UPRIGHT_ANGLE
                     and all_count_landmarks_inside(points)
@@ -327,7 +334,14 @@ class PiSquatPose:
     def _observe_landmarks(self, points, world, width, height, quality, *, allow_upper_occlusion):
         self.front_metrics = None
         if not points:
-            if self.replay_near_edge:
+            # A dropped pose while a measured bottom waits for its return is a
+            # tracking gap, not a new camera view. Keep the standing reference.
+            holding = self._holding_bottom()
+            if holding:
+                if getattr(self, "partial_active", False):
+                    self.partial_profile.miss()
+                holding = self._holding_bottom()
+            elif self.replay_near_edge:
                 self.reset()
             elif self.phone_partial:
                 self.partial_profile.miss()
@@ -338,7 +352,8 @@ class PiSquatPose:
                     if self.phone_partial
                     else "Step into the camera view so your head and shoes are visible."
                 )
-            return Observation(None, False, quality={**quality, **camera_check})
+            return Observation(None, False, quality={**quality, **camera_check}, confirm_upright=holding,
+                               replay_pose_continuity=holding)
         shoulders_optional = (
             allow_upper_occlusion and self.direct_view and self.angle_profile.mode is not None
             and not all(inside_frame(points[i]) for i in SHOULDERS)
@@ -426,6 +441,14 @@ class PiSquatPose:
     def counting_profile(self):
         return "partial" if self.partial_active else self.angle_profile.mode
 
+    def _holding_bottom(self):
+        """A live partial reference measured a bottom and awaits the return."""
+        primary = getattr(self, "partial_profile", None)
+        fallback = getattr(self, "live_partial_profile", None)
+        return bool((getattr(self, "partial_active", False) and primary is not None
+                     and getattr(primary, "holding_bottom", False))
+                    or (fallback is not None and getattr(fallback, "holding_bottom", False)))
+
     def observe_browser_partial(self, points, quality, aspect):
         if self.partial_active:
             return self.observe_partial_squat(points, quality, aspect)
@@ -454,7 +477,8 @@ class PiSquatPose:
         # side in consecutive frames; never construct a baseline mid-squat.
         peers_enabled = getattr(self, "live_continuity", False)
         if peers_enabled and not hasattr(profile, "parallel_peer"):
-            profile.parallel_peer = PartialSquatProfile(require_thigh_return=profile.require_thigh_return)
+            profile.parallel_peer = PartialSquatProfile(require_thigh_return=profile.require_thigh_return,
+                                                        hold_after_bottom=profile.hold_after_bottom)
             profile.parallel_agreement = 0
         candidates = {}
         for side in (0, 1):
@@ -466,7 +490,8 @@ class PiSquatPose:
             if peers_enabled:
                 profile.parallel_peer.miss()
                 profile.parallel_agreement = 0
-            return Observation(None, False, quality=quality)
+            return Observation(None, False, quality=quality, confirm_upright=True,
+                               replay_pose_continuity=profile.holding_bottom)
         if (peers_enabled and profile.anchor is not None and profile.side not in candidates
                 and profile.parallel_agreement >= 2):
             peer = profile.parallel_peer
@@ -476,8 +501,10 @@ class PiSquatPose:
                 if angle is not None and peer.anchor is not None:
                     profile.side, profile.anchor = peer.side, peer.anchor
                     profile.upright_frames, profile.missing = peer.upright_frames, peer.missing
+                    profile.bottom_seen = profile.bottom_seen or peer.bottom_seen
                     profile.standing = []
-                    profile.parallel_peer = PartialSquatProfile(require_thigh_return=profile.require_thigh_return)
+                    profile.parallel_peer = PartialSquatProfile(require_thigh_return=profile.require_thigh_return,
+                                                                hold_after_bottom=profile.hold_after_bottom)
                     profile.parallel_agreement = 0
                     quality["center"] = check("green", "The tracked joints are inside camera view.")
                     quality["body"] = check("green", "A visible shoulder, hip and knee are enough for counting.")
@@ -490,6 +517,13 @@ class PiSquatPose:
             profile.miss()
             if peers_enabled:
                 profile.parallel_agreement = 0
+            if profile.holding_bottom:
+                # Leaning over the knees can hide them from a front camera.
+                # The measured bottom waits for an observed return.
+                quality["body"] = check("green", "Holding the measured squat bottom.")
+                quality["landmarks"] = check("unknown", "Knee hidden at the bottom. Stand back up to finish the rep.")
+                return Observation(None, False, quality=quality, confirm_upright=True,
+                                   replay_pose_continuity=True)
             quality["body"] = check("red", "Keep a shoulder, hip, and knee visible to count.")
             quality["landmarks"] = check("red", "No reliable shoulder, hip, and knee in this frame.")
             return Observation(None, False, quality=quality)
@@ -516,7 +550,8 @@ class PiSquatPose:
         quality["landmarks"] = (check("green", "Tracking lowering and return on the same side.")
                                 if angle is not None else check("unknown", "Finding your standing position."))
         return Observation(angle, angle is not None, quality=quality, confirm_upright=True,
-                           replay_setup_pose=True, replay_view_changed=not was_locked and angle is not None)
+                           replay_setup_pose=True, replay_view_changed=not was_locked and angle is not None,
+                           replay_pose_continuity=angle is None and profile.holding_bottom)
 
     def observe_replay_view(self, points, world, geometry, quality, prior_view, aspect=1.):
         upper_visible = all(inside_direct_view(points[i]) for i in (0, *TORSO))

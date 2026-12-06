@@ -154,6 +154,13 @@ After an upright full-body setup, the public live counter can keep using
 the same visible shoulder, hip, and knee when other landmarks disappear.
 It needs a measured lowering and return. Losing that usable track or
 changing the lens invalidates unfinished motion and keeps completed reps.
+A rep with poor form still counts when the measured lowering and return
+happen. Leaning the torso toward the camera makes it look shorter; the
+shoulder-hip segment may shrink to 0.30 of its standing length. After a
+measured bottom, a knee hidden behind the torso, a blurred frame or a frame
+without a detected pose keeps the rep open for up to 1.75 seconds while the
+camera border stays on counting. The rep then still needs an observed return
+to the standing position.
 Live stance-width, torso-inclination, and hip-back checks use their own view
 and landmark evidence. Torso uses the fitted private reference bank at
 `reference-posture.json` next to the Pi pose model. Verify its SHA-256

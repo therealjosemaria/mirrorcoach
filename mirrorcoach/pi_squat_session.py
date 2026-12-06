@@ -392,5 +392,7 @@ class PiSquatSession:
             "tracking": self.tracking.copy(),
             "candidate_pause": ready and self.started and not self.resting and self.upright_since is not None
                                and self.frame_time - self.upright_since >= PAUSE_CANDIDATE,
+            # A measured bottom is waiting through a short tracking gap.
+            "holding_rep": self.started and self.replay_pose_gap_started is not None,
             "events": list(events),
         }

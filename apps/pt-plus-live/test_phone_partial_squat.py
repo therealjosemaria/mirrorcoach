@@ -33,23 +33,24 @@ class PhonePartialSquatTest(TestCase):
         self.now = 0.
 
     @staticmethod
-    def points(*, descent=0., raised_knee=0., pan=0., bow=0., hidden_knee=False):
+    def points(*, descent=0., raised_knee=0., pan=0., bow=0., hidden_knee=False, lean=0.):
         landmarks = [(.5, 1.06, 0., .1)] * 33
         landmarks[0] = (.5, -.04 + pan, 0., .9)
         for side, x in enumerate((.38, .58)):
             confidence = .97 if side == 0 else .85
-            landmarks[11 + side] = (x, .24 + .12 * descent + bow + pan, 0., confidence)
+            # Leaning toward the camera lowers the shoulders on screen.
+            landmarks[11 + side] = (x, .24 + .12 * descent + lean * descent + bow + pan, 0., confidence)
             landmarks[23 + side] = (x, .44 + .103 * descent + pan, 0., confidence)
             landmarks[25 + side] = (x + .025 * descent, .66 + .027 * descent - raised_knee + pan, 0.,
                                     .2 if hidden_knee else confidence)
         return landmarks
 
-    def feed(self, frames=1, *, jpeg=None, **measurements):
+    def feed(self, frames=1, *, jpeg=None, no_pose=False, **measurements):
         for _ in range(frames):
             self.sequence += 1
             self.now += .1
             quality = {name: check("green", "Usable frame") for name in FRAME_CHECKS}
-            points = self.points(**measurements)
+            points = None if no_pose else self.points(**measurements)
             if jpeg is None:
                 observed = self.pose.observe_landmarks(points, None, 480, 640, quality)
             else:
@@ -93,6 +94,64 @@ class PhonePartialSquatTest(TestCase):
                 self.squat()
                 self.squat()
                 self.assertEqual(self.session.current, 2)
+
+    def live(self):
+        self.pose.browser_counting = self.pose.replay_near_edge = self.pose.live_continuity = True
+        self.pose.features = features
+        self.pose.reset()
+        self.session.begin(0, require_ready=False)
+        self.feed(8)
+        self.assertEqual(self.pose.counting_profile, "partial")
+
+    def test_live_forward_lean_squat_counts_while_the_torso_looks_short(self):
+        self.live()
+        bottom = self.points(descent=1, lean=.1)
+        standing_torso = self.points()[23][1] - self.points()[11][1]
+        self.assertLess((bottom[23][1] - bottom[11][1]) / standing_torso, .55, "below the previous limit")
+        for phase in (.25, .5, .8, 1., 1., 1., .8, .5, .25):
+            observed = self.feed(descent=phase, lean=.1)
+            self.assertTrue(observed.framed)
+        self.feed(3)
+        self.assertEqual(self.session.current, 1)
+        # A forward bow without lowering the hips still never counts.
+        self.feed(8, bow=.13)
+        self.feed(8)
+        self.assertEqual(self.session.current, 1)
+
+    def test_live_hidden_knee_and_dropped_pose_after_a_measured_bottom_keep_the_rep(self):
+        self.live()
+        for phase in (.25, .5, .8, 1., 1.):
+            self.feed(descent=phase, lean=.1)
+        self.assertTrue(self.session.pending_upright)
+        held = self.feed(5, descent=1, lean=.1, hidden_knee=True)
+        self.assertFalse(held.framed)
+        self.assertTrue(held.replay_pose_continuity)
+        self.assertTrue(self.session.status(self.now)["holding_rep"])
+        self.feed(no_pose=True)
+        self.feed(2, descent=1, lean=.1, hidden_knee=True)
+        self.assertEqual(self.session.current, 0)
+        for phase in (1., .8, .5, .25):
+            self.feed(descent=phase, lean=.1)
+        self.feed(3)
+        self.assertEqual(self.session.current, 1)
+        self.assertFalse(self.session.status(self.now)["holding_rep"])
+
+    def test_live_hold_without_a_measured_bottom_or_beyond_the_gap_limit_cannot_count(self):
+        self.live()
+        self.feed(4, descent=.5)
+        observed = self.feed(5, descent=.5, hidden_knee=True)
+        self.assertFalse(observed.replay_pose_continuity, "no bottom was measured")
+        self.feed(8)
+        self.assertEqual(self.session.current, 0)
+        for phase in (.25, .5, .8, 1., 1.):
+            self.feed(descent=phase)
+        self.feed(25, descent=1, hidden_knee=True)
+        for phase in (.8, .5, .25):
+            self.feed(descent=phase)
+        self.feed(3)
+        self.assertEqual(self.session.current, 0, "a 2.5 s hold exceeds the 1.75 s limit")
+        self.squat()
+        self.assertEqual(self.session.current, 1)
 
     def test_manual_start_keeps_fresh_standing_reference_when_user_descends_immediately(self):
         self.feed(6)

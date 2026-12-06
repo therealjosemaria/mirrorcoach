@@ -80,7 +80,8 @@ def display_state(status):
             "voice_start_pending": workout.get("voice_start_pending", False),
             "readiness_waits_for_view": workout.get("readiness_waits_for_view", False),
             "camera_reacquiring": status.get("camera_reacquiring", False),
-            "motion_ready": status["ready"] and not status.get("camera_reacquiring", False),
+            "motion_ready": ((status["ready"] or status.get("holding_rep", False))
+                             and not status.get("camera_reacquiring", False)),
             "tracking": status.get("tracking", {}),
             "elapsed": workout["elapsed_seconds"], "running": workout["timer_running"],
             "sets_done": status["sets_completed"], "current_reps": status["current_reps"],

@@ -218,6 +218,30 @@ class PhonePolicyTest(unittest.TestCase):
         self.frames(179, 18)
         self.assertFalse(any(e["kind"] == "quality" for e in self.events))
 
+    def test_a_held_bottom_keeps_the_view_counting_until_the_measured_return(self):
+        self.start()
+        self.frames(179, 8)
+        self.frames(70, 16)
+        self.assertTrue(self.app.session.pending_upright)
+        quality = {name: check("green", "Visible") for name in FRAME_CHECKS}
+        self.observation = Observation(None, False, quality=quality, confirm_upright=True,
+                                       replay_pose_continuity=True)
+        for _ in range(4):
+            self.now += .1
+            self.seq += 1
+            self.dispatch("frame", sequence=self.seq, seconds=self.now, jpeg="AA==")
+        status = self.app.status()
+        self.assertTrue(status["holding_rep"])
+        server = object.__new__(PhoneServer)
+        server.lease = self.generation
+        server.pi = SimpleNamespace(app=self.app)
+        server.token = Mock(return_value="fixture")
+        view = server.view(status)
+        self.assertTrue(view["motion_ready"] and status["count_armed"], "the camera border stays on counting")
+        self.frames(179, 9)
+        self.assertEqual(self.app.session.current, 1)
+        self.assertFalse(self.app.status()["holding_rep"])
+
     def test_legacy_counter_keeps_previous_gap_limit(self):
         self.assertEqual(PiSquatSession().active_frame_gap, .25)
         self.assertEqual(PiSquatSession(replay_tracking=True).active_frame_gap, .45)
