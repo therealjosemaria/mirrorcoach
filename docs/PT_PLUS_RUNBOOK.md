@@ -165,6 +165,11 @@ Live stance-width, torso-inclination, and hip-back checks use their own view
 and landmark evidence. Torso uses the fitted private reference bank at
 `reference-posture.json` next to the Pi pose model. Verify its SHA-256
 `6950ba79483915c595fdfe214e1b6e1afa794e8774febc16e18f7ccbd4764a74`.
+That side-view comparison is the supported torso check; trainers assess
+excessive forward lean from the side. Facing the camera, an experimental
+check compares the torso's on-screen height at squat depth with the same
+person's standing height. It gives the chest-lift cue only when that height
+stays below 0.45 of standing for two frames; see `docs/COACHING_LANGUAGE.md`.
 Corrections use the phone's available English system voice and give counting
 priority. Stance uses one selected demonstration reference and hip corrective
 precision is unverified on real trainees. The torso check has a real

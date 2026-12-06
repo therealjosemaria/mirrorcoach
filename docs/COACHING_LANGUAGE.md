@@ -172,3 +172,28 @@ sources. It applies only to the established forward-inclination comparison, not 
 measurement of spinal curvature. It does not prescribe a fixed upright angle; a
 normal squat can have a forward-inclined torso. The historical reference model,
 prior review videos, and their original wording remain unchanged.
+
+### Excessive forward lean from the front (experimental)
+
+Trainers call the chest dropping toward the knees "excessive forward lean". In
+NASM's overhead squat assessment it is a side-view checkpoint, listed apart from
+low-back arching and rounding ([NASM](https://www.nasm.org/resource-center/blog/training/how-to-perform-an-overhead-squat-assessment-osa)).
+The Cooper Institute describes the same pattern as excessive torso lean
+([Cooper Institute](https://www.cooperinstitute.org/blog/correcting-the-excess-forward-lean-during-the-squat)).
+"Keep your back straight" usually refers to spinal position, which these
+landmarks cannot measure, so the live coach keeps the chest-lift cue above.
+
+When the person faces the camera, the side-view reference comparison cannot
+run. An experimental check compares the on-screen shoulder-to-hip height at
+squat depth (hips lowered at least 20% of the standing shoulder-to-knee height)
+with the same person's standing height in that camera view. Two frames below
+0.45 of standing give the chest-lift cue. A rep that stays at 0.60 or more at
+depth, with no lean frame, clears it when the person stands again. A sideways
+lean, a turn, a blurred frame or missing shoulders or hips give no judgement.
+The limits come from one live session and one recorded video. In the 6 December
+2026 session, the two reps with the most pronounced lean fell to about 0.3 of
+standing height or below, three other reps stayed at 0.57 or more and one
+reached 0.55; only the first lean rep reached squat depth and received the cue
+in a replay of that session's logged landmarks. Replaying a recorded trainer's
+front-view squats gave no cue. These are not a validated population boundary.
+Use a side view for the supported torso comparison.

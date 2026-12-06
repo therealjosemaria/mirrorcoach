@@ -5,7 +5,7 @@
   const labels = {
     stance: "Stance narrower than reference",
     hips: "Hip movement differs from reference",
-    torso: "Torso inclination differs from reference",
+    torso: "Torso leaning forward",
   };
   const components = {
     "Place your feet about shoulder-width apart.": "stance",

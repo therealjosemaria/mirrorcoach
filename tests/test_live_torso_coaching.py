@@ -3,7 +3,8 @@ import math
 import unittest
 from pathlib import Path
 
-from mirrorcoach.live_torso_coaching import LiveTorsoCoach, projected_features, side_view
+from mirrorcoach.live_torso_coaching import (FRONT_LEAN_RATIO, LIVE_CHEST_CORRECTION, FrontTorsoLean,
+                                            LiveTorsoCoach, projected_features, side_view)
 
 
 class Bank:
@@ -226,3 +227,91 @@ class LiveTorsoTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def front(hip_drop=0., torso=.20, lateral=0., width=.20):
+    """A person facing a 360x480 camera; torso is the shoulder-to-hip screen height."""
+    points = [[.5, .9, 0., 1.] for _ in range(33)]
+    hip_y = .45 + hip_drop
+    for side, x in enumerate((.5 - width / 2, .5 + width / 2)):
+        points[11 + side][:2] = x + lateral, hip_y - torso
+        points[23 + side][:2] = x - width * .1 + width * .2 * side, hip_y
+        points[25 + side][:2] = x, .65
+        points[27 + side][:2] = x, .85
+    return points
+
+
+class FrontLeanTests(unittest.TestCase):
+    size = (360, 480)
+    quality = {x: {"state": "green"} for x in ("light", "blur")}
+
+    def standing(self, check, start=0.):
+        for step in range(3):
+            self.assertEqual(check.observe(front(), self.size, self.quality, start + .1 * step, True)["status"],
+                             "unknown")
+        return start + .3
+
+    def test_sustained_lean_at_depth_is_warranted_and_offered_once_per_second(self):
+        check = FrontTorsoLean()
+        t = self.standing(check)
+        lean = front(hip_drop=.12, torso=.06)
+        first = check.observe(lean, self.size, self.quality, t, False)
+        self.assertEqual((first["status"], first["correction"]), ("unknown", None), "one frame is not enough")
+        self.assertLess(first["torso_height_ratio"], FRONT_LEAN_RATIO)
+        second = check.observe(lean, self.size, self.quality, t + .1, False)
+        self.assertEqual((second["status"], second["correction"]), ("warranted", LIVE_CHEST_CORRECTION))
+        self.assertIsNone(check.observe(lean, self.size, self.quality, t + .5, False)["correction"])
+        self.assertEqual(check.observe(lean, self.size, self.quality, t + 1.2, False)["correction"],
+                         LIVE_CHEST_CORRECTION)
+        # Rising out of the lean is not evidence that the issue cleared.
+        check.observe(front(hip_drop=.12, torso=.16), self.size, self.quality, t + 1.4, False)
+        self.assertEqual(check.observe(front(), self.size, self.quality, t + 1.8, True)["status"], "unknown")
+
+    def test_a_rep_kept_upright_at_depth_clears_when_standing_again(self):
+        check = FrontTorsoLean()
+        t = self.standing(check)
+        for step in range(3):
+            result = check.observe(front(hip_drop=.12, torso=.15), self.size, self.quality, t + .1 * step, False)
+            self.assertEqual((result["status"], result["correction"]), ("unknown", None))
+        self.assertEqual(check.observe(front(), self.size, self.quality, t + .5, True)["status"], "cleared")
+        self.assertEqual(check.observe(front(), self.size, self.quality, t + .6, True)["status"], "unknown")
+
+    def test_no_judgement_without_depth_front_view_reference_or_clear_frames(self):
+        cases = {
+            "bow without lowering the hips": (front(torso=.06), self.quality),
+            "sideways lean": (front(hip_drop=.12, torso=.06, lateral=.15), self.quality),
+            "blurred frame": (front(hip_drop=.12, torso=.06), {**self.quality, "blur": {"state": "red"}}),
+        }
+        for name, (points, quality) in cases.items():
+            with self.subTest(name):
+                check = FrontTorsoLean()
+                t = self.standing(check)
+                for step in range(3):
+                    result = check.observe(points, self.size, quality, t + .1 * step, False)
+                    self.assertEqual((result["status"], result["correction"]), ("unknown", None))
+        oblique = FrontTorsoLean()
+        for step in range(3):
+            oblique.observe(front(width=.08), self.size, self.quality, .1 * step, True)
+        for step in range(3):
+            result = oblique.observe(front(hip_drop=.12, torso=.06, width=.08), self.size, self.quality,
+                                     .5 + .1 * step, False)
+            self.assertEqual(result["status"], "unknown", "not facing the camera")
+        unreferenced = FrontTorsoLean()
+        for step in range(3):
+            self.assertEqual(unreferenced.observe(front(hip_drop=.12, torso=.06), self.size, self.quality,
+                                                  .1 * step, False)["status"], "unknown")
+
+    def test_live_coach_uses_the_front_check_only_when_not_side_on(self):
+        coach = LiveTorsoCoach(Bank())
+        def observe(points, t, standing):
+            return coach.observe(points, None, self.size, self.quality, t, "front", 0, standing=standing)
+        for step in range(3):
+            observe(front(), .1 * step, True)
+        observe(front(hip_drop=.12, torso=.06), .4, False)
+        result = observe(front(hip_drop=.12, torso=.06), .5, False)
+        self.assertEqual((result["status"], result["correction"], result["view"]),
+                         ("warranted", LIVE_CHEST_CORRECTION, "front"))
+        # A side view resets the front reference; the side check takes over.
+        observe(pose(), .6, True)
+        self.assertEqual(len(coach.front.standing), 0)
+        self.assertEqual(observe(front(hip_drop=.12, torso=.06), .7, False)["status"], "unknown")

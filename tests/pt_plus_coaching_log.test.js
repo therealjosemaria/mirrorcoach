@@ -134,7 +134,7 @@ test('check flicker shorter than two seconds is not logged', () => {
 test('rep context reads before the first rep and never names the rep an observation belongs to', () => {
   const {list, observe} = harness();
   observe({torso:'warranted'}, 2, [], 'workout-a', [], 0);
-  assert.equal(list.children[0].children[0].textContent, '00:02 · Before rep 1 · Torso inclination differs from reference');
+  assert.equal(list.children[0].children[0].textContent, '00:02 · Before rep 1 · Torso leaning forward');
   assert.ok(!/Rep unknown|Rep [0-9]/.test(list.children[0].children[0].textContent));
 });
 
@@ -144,7 +144,7 @@ test('stance, hips, and torso each receive a separate not-spoken row', () => {
   assert.equal(list.children.length,3);
   assert.ok(list.children.some(row => row.children[0].textContent.includes('Stance')));
   assert.ok(list.children.some(row => row.children[0].textContent.includes('Hip movement')));
-  assert.ok(list.children.some(row => row.children[0].textContent.includes('Torso inclination')));
+  assert.ok(list.children.some(row => row.children[0].textContent.includes('Torso leaning forward')));
   assert.ok(list.children.every(row => row.children[1].textContent === 'Not spoken'));
 });
 

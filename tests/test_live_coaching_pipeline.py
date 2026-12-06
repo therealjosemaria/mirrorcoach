@@ -107,7 +107,7 @@ class LiveCoachingPipelineTest(unittest.TestCase):
         class FailingCoach:
             def reset(self):
                 pass
-            def observe(self, *args):
+            def observe(self, *args, **kwargs):
                 raise ValueError("Unavailable observation")
         app = SquatDevelopment(Pose(), clock=lambda: 1., split_voice=True,
                                phone_tracking=True, manual_counting=True, continuous_counting=True)
@@ -143,7 +143,7 @@ class LiveCoachingPipelineTest(unittest.TestCase):
         class Torso:
             def reset(self):
                 pass
-            def observe(self, points, world, size, quality, timestamp, generation, rep):
+            def observe(self, points, world, size, quality, timestamp, generation, rep, *, standing=False):
                 return {"correction": "As you squat, lift your chest and keep it facing forward.", "status": "warranted"}
 
         now = [1.]

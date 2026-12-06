@@ -264,7 +264,9 @@ class SquatDevelopment:
                         points, world, size, quality = data
                         try:
                             torso = self.live_torso_coach.observe(points, world, size, quality, seconds,
-                                                                  generation, self.session.current + sum(self.session.previous_sets))
+                                                                  generation, self.session.current + sum(self.session.previous_sets),
+                                                                  standing=(self.session.armed and not self.session.lowered
+                                                                            and self.session.framed))
                         except (ValueError, TypeError, IndexError, ArithmeticError):
                             self.live_torso_coach.reset()
                             torso = {}

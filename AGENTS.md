@@ -24,7 +24,10 @@ service from one tested revision and switches both together. The Pi service
 it in place. Live at 5 December: `9ce099a` on both Vercel and the Pi. `main`
 then carried undeployed changes: the coaching activity log and phone-first
 layout, same-rep speech deduplication, motion-reset diagnostics, a 0.9 s live
-delivery-gap allowance and Pi replay tools. Physical iPhone review of those
+delivery-gap allowance and Pi replay tools. On 6 December `main` added
+counting through forward-lean squats (torso foreshortening and a hidden knee
+after a measured bottom) and an experimental front-view forward-lean cue;
+see `docs/COACHING_LANGUAGE.md`. Physical iPhone review of those
 changes is still required; they do not establish that the missed-first-rep
 report is fixed. Check `git log 9ce099a..origin/main` and the public
 `/preview-config.js` revision before describing what is live.
